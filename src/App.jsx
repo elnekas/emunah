@@ -15,6 +15,7 @@ import EditorLessonWorkspace from './pages/editor/EditorLessonWorkspace';
 import EditorReview from './pages/editor/EditorReview';
 import EditorVersions from './pages/editor/EditorVersions';
 import EditorImport from './pages/editor/EditorImport';
+import EditorAgent from './pages/editor/EditorAgent';
 import EditorLayout from './components/editor/EditorLayout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import Login from '@/pages/Login';
@@ -64,6 +65,8 @@ const AuthenticatedApp = () => {
           <Route path="/editor/review" element={<EditorReview />} />
           <Route path="/editor/versions" element={<EditorVersions />} />
           <Route path="/editor/import" element={<EditorImport />} />
+          <Route path="/editor/agent" element={<EditorAgent />} />
+          <Route path="/editor/agent/:conversationId" element={<EditorAgent />} />
         </Route>
       </Route>
       <Route path="*" element={<PageNotFound />} />

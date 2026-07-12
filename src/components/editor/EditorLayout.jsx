@@ -1,7 +1,7 @@
 import React from 'react';
 import { Outlet, Navigate, Link, useLocation } from 'react-router-dom';
 import { useAuth } from '@/lib/AuthContext';
-import { LayoutDashboard, BookOpen, AlertCircle, GitCompare, Upload, ArrowLeft } from 'lucide-react';
+import { LayoutDashboard, BookOpen, AlertCircle, GitCompare, Upload, Bot, ArrowLeft } from 'lucide-react';
 
 const navItems = [
   { to: '/editor', label: 'Dashboard', icon: LayoutDashboard },
@@ -9,6 +9,7 @@ const navItems = [
   { to: '/editor/review', label: 'Review Queue', icon: AlertCircle },
   { to: '/editor/versions', label: 'Versions', icon: GitCompare },
   { to: '/editor/import', label: 'Import', icon: Upload },
+  { to: '/editor/agent', label: 'AI Agent', icon: Bot },
 ];
 
 export default function EditorLayout() {
