@@ -87,7 +87,7 @@ export default function Lesson() {
   const hasEs = !!(lesson.title_es || lesson.article_es);
 
   return (
-    <div className="ig-page" style={{ "--ig-gold": accentColor }}>
+    <div className="ig-page" style={{ "--ig-gold": accentColor, "--ig-gold-l": accentColor }}>
       <Topbar />
 
       {/* Back bar + breadcrumb */}
@@ -111,26 +111,26 @@ export default function Lesson() {
           <div className="ig-hero">
             <div className="ig-hero-l">
               <div className="ig-hero-top">
-                <div className="ig-medallion" style={{ color: accentColor, borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
+                <div className="ig-medallion">
                   {n}
                 </div>
                 <div>
-                  <div className="ig-hero-kicker" style={{ color: accentColor }}>Lesson {n} of {LESSON_LABELS.length}</div>
+                  <div className="ig-hero-kicker">Lesson {n} of {LESSON_LABELS.length}</div>
                   <div className="ig-hero-unit">{heroEyebrow || "Emunah Curriculum"}</div>
                 </div>
               </div>
               <h1 className="ig-hero-title">{title}</h1>
               {mode === 'both' && titleEs && titleEs !== title && (
-                <h2 className="ig-hero-sub" style={{ fontSize: "clamp(20px, 3.5vw, 28px)", color: "hsl(var(--ig-tx3))", marginBottom: "14px" }}>
+                <h2 className="ig-hero-sub">
                   {titleEs}
                 </h2>
               )}
               {coreQuestion && (
-                <div className="ig-hero-cq" style={{ borderColor: `${accentColor}55`, borderLeftColor: accentColor, background: `${accentColor}1a` }}>
-                  <div className="lbl" style={{ color: accentColor }}>✦ Core Question</div>
+                <div className="ig-hero-cq">
+                  <div className="lbl">✦ Core Question</div>
                   <div className="txt">{coreQuestion}</div>
                   {mode === 'both' && coreQuestionEs && coreQuestionEs !== coreQuestion && (
-                    <div className="txt" style={{ marginTop: "8px", color: "hsl(var(--ig-tx3))" }}>{coreQuestionEs}</div>
+                    <div className="txt" style={{ marginTop: "8px", opacity: 0.8 }}>{coreQuestionEs}</div>
                   )}
                 </div>
               )}

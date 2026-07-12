@@ -1,12 +1,12 @@
 import React from 'react';
 
 const statusConfig = {
-  done: { cls: 'badge-done', symbol: '●', title: 'Complete' },
-  inProgress: { cls: 'badge-progress', symbol: '◐', title: 'In progress' },
-  needsReview: { cls: 'badge-review', symbol: '○', title: 'Needs review' },
-  needsAttention: { cls: 'badge-attention', symbol: '▲', title: 'Needs attention' },
-  special: { cls: 'badge-special', symbol: '◆', title: 'Special handling' },
-  default: { cls: 'badge-default', symbol: '•', title: '' },
+  done: { cls: 'badge-ready', symbol: '●', title: 'Complete' },
+  inProgress: { cls: 'badge-draft', symbol: '◐', title: 'In progress' },
+  needsReview: { cls: 'badge-draft', symbol: '○', title: 'Needs review' },
+  needsAttention: { cls: 'badge-draft', symbol: '▲', title: 'Needs attention' },
+  special: { cls: 'badge-draft', symbol: '◆', title: 'Special handling' },
+  default: { cls: 'badge-draft', symbol: '•', title: '' },
 };
 
 function getStatusCategory(value) {

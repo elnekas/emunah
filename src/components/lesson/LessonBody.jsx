@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactMarkdown from 'react-markdown';
+import Diagram from '@/components/lesson/Diagram';
 
 export default function LessonBody({ lesson, language, accentColor }) {
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
@@ -20,8 +21,8 @@ export default function LessonBody({ lesson, language, accentColor }) {
   return (
     <>
       {paradigmShift && (
-        <div className="breakthrough" style={{ borderColor: `${accentColor}55`, background: `linear-gradient(135deg, ${accentColor}12, ${accentColor}05)` }}>
-          <div className="bt-label" style={{ color: accentColor }}>✦ Paradigm Shift</div>
+        <div className="breakthrough">
+          <div className="bt-label">✦ Paradigm Shift</div>
           <div className="bt-text">{paradigmShift}</div>
         </div>
       )}
@@ -30,7 +31,7 @@ export default function LessonBody({ lesson, language, accentColor }) {
         sections.map((sec, idx) => (
           <div key={idx} className="section">
             <div className="section-header">
-              <div className="section-num" style={{ color: accentColor, borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
+              <div className="section-num">
                 {idx + 1}
               </div>
               <div className="section-title">
@@ -48,13 +49,12 @@ export default function LessonBody({ lesson, language, accentColor }) {
               ) : sec.body || sec.body_en ? (
                 <p>{sec.body || sec.body_en}</p>
               ) : null}
-              {sec.diagram_url && (
-                <figure className="diag">
-                  <div className="diag-frame">
-                    <img src={sec.diagram_url} alt="" loading="lazy" />
-                  </div>
-                  {sec.diagram_caption && <figcaption className="diag-cap">{sec.diagram_caption}</figcaption>}
-                </figure>
+              {(sec.diagram_json || sec.diagram_url) && (
+                <Diagram
+                  diagramJson={sec.diagram_json}
+                  diagramUrl={sec.diagram_url}
+                  caption={sec.diagram_caption}
+                />
               )}
               {sec.pull_quote && (
                 <div className="th-quote">{sec.pull_quote}</div>
@@ -91,15 +91,15 @@ export default function LessonBody({ lesson, language, accentColor }) {
       )}
 
       {takeHome && (
-        <div className="takehome" style={{ borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
-          <div className="th-label" style={{ color: accentColor }}>✦ Take Home</div>
+        <div className="takehome">
+          <div className="th-label">✦ Take Home</div>
           <div dangerouslySetInnerHTML={{ __html: takeHome }} />
         </div>
       )}
 
       {tieIn && (
         <div className="course-tie">
-          <div className="th-label" style={{ color: accentColor }}>→ How this moves the course along</div>
+          <div className="th-label">→ How this moves the course along</div>
           <div dangerouslySetInnerHTML={{ __html: tieIn }} />
         </div>
       )}
