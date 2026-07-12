@@ -2,49 +2,68 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import ReactMarkdown from 'react-markdown';
-import { ArrowLeft, Volume2 } from 'lucide-react';
-import TerraFrame from '@/components/TerraFrame';
+import Topbar from '@/components/Topbar';
+
+const LESSON_LABELS = [
+  "Emunah?", "Da'at", "Shema", "Who is God", "Unity", "Creation",
+  "Free Will", "Am Yisrael", "Torah", "Tefila", "Hashgacha", "The Body",
+  "Teshuva", "Simcha", "Ahava", "Under Fire", "Sacred Time",
+  "Integration", "Inner Voices", "Bechira", "Inner Child", "Pain"
+];
+
+const LESSON_COLORS = [
+  "#3b6fe0", "#7b4fa5", "#a54f4f", "#4fa57b", "#a5784f",
+  "#4f8fa5", "#a54f7b", "#7ba54f", "#4a6fa5", "#a54f8f",
+  "#5f4fa5", "#4fa5a5", "#a55f4f", "#5fa54f", "#4f5fa5",
+  "#a54f5f", "#5fa5a5", "#a57b4f", "#7b4fa5", "#4fa57b",
+  "#a55f7b", "#5fa57b"
+];
 
 export default function Lesson() {
   const { lessonKey } = useParams();
   const [lesson, setLesson] = useState(null);
+  const [allLessons, setAllLessons] = useState([]);
   const [loading, setLoading] = useState(true);
   const [language, setLanguage] = useState('en');
 
   useEffect(() => {
-    const fetchLesson = async () => {
+    const fetchData = async () => {
       try {
-        const results = await base44.entities.LessonContent.filter({ lesson_key: lessonKey });
-        if (results.length > 0 && results[0].publication_status === 'published') {
-          setLesson(results[0]);
+        const [lessonResults, courseLessons] = await Promise.all([
+          base44.entities.LessonContent.filter({ lesson_key: lessonKey }),
+          base44.entities.LessonContent.list(),
+        ]);
+        if (lessonResults.length > 0) {
+          setLesson(lessonResults[0]);
         }
+        setAllLessons(courseLessons.sort((a, b) => (a.lesson_number || 0) - (b.lesson_number || 0)));
         setLoading(false);
       } catch (err) {
         setLoading(false);
       }
     };
-    fetchLesson();
+    fetchData();
   }, [lessonKey]);
 
   if (loading) {
     return (
-      <div className="emunah-shell flex items-center justify-center">
-        <div className="w-8 h-8 border-4 border-secondary border-t-foreground rounded-full animate-spin" />
+      <div className="min-h-screen flex items-center justify-center" style={{ background: "hsl(var(--bg))" }}>
+        <div className="w-8 h-8 border-2 rounded-full animate-spin" style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
       </div>
     );
   }
 
   if (!lesson) {
     return (
-      <div className="emunah-shell flex flex-col items-center justify-center">
-        <TerraFrame />
-        <div className="relative z-[1] text-center px-6">
-          <h1 className="emunah-display-xl" style={{ fontSize: 'clamp(4rem, 12vw, 8rem)' }}>
-            EMUNAH
+      <div className="min-h-screen flex flex-col items-center justify-center" style={{ background: "hsl(var(--bg))", paddingTop: "52px" }}>
+        <Topbar />
+        <div className="text-center px-6 relative z-[1]">
+          <h1 className="font-display" style={{ fontSize: "clamp(3rem, 10vw, 6rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
+            Emunah
           </h1>
-          <p className="emunah-eyebrow mt-6">Content Being Prepared</p>
-          <Link to="/" className="mt-8 inline-block text-sm underline text-muted-foreground hover:text-foreground transition-colors">
-            Return Home
+          <p className="mt-4 text-sm" style={{ color: "hsl(var(--ink-muted))" }}>This lesson is being prepared.</p>
+          <Link to="/curriculum" className="mt-6 inline-block text-sm font-medium" style={{ color: "hsl(var(--gold))" }}>
+            ← Back to Curriculum
           </Link>
         </div>
       </div>
@@ -52,135 +71,243 @@ export default function Lesson() {
   }
 
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
+  const n = lesson.lesson_number || 1;
+  const accentColor = LESSON_COLORS[(n - 1) % LESSON_COLORS.length] || "#4f46e5";
+
+  const title = t(lesson.title_en, lesson.title_es);
+  const coreQuestion = t(lesson.core_question_en, lesson.core_question_es);
+  const paradigmShift = t(lesson.paradigm_shift_en, lesson.paradigm_shift_es);
   const article = language === 'es' ? lesson.article_es : lesson.article_en;
+  const orderedSections = language === 'es' ? lesson.ordered_sections_es : lesson.ordered_sections_en;
+  const pullQuote = t(lesson.pull_quote_en, lesson.pull_quote_es);
+  const takeHome = t(lesson.take_home_en, lesson.take_home_es);
+  const tieIn = t(lesson.tie_in_en, lesson.tie_in_es);
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
-  const prerequisites = language === 'es' ? lesson.prerequisites_student_es : lesson.prerequisites_student_en;
-  const pullQuote = language === 'es' ? lesson.pull_quote_es : lesson.pull_quote_en;
-  const takeHome = language === 'es' ? lesson.take_home_es : lesson.take_home_en;
-  const tieIn = language === 'es' ? lesson.tie_in_es : lesson.tie_in_en;
+  const heroEyebrow = t(lesson.hero_eyebrow_en, lesson.hero_eyebrow_es);
+
+  // Check if orderedSections is an array of section objects
+  const sections = Array.isArray(orderedSections) ? orderedSections : null;
+
+  // Find prev/next lessons
+  const prevLesson = allLessons.find(l => l.lesson_number === n - 1);
+  const nextLesson = allLessons.find(l => l.lesson_number === n + 1);
 
   return (
-    <div className="emunah-shell">
-      <TerraFrame />
+    <div className="ig-page" style={{ "--ig-gold": accentColor }}>
+      <Topbar />
 
-      <article className="relative z-[1] max-w-reading mx-auto px-6 md:px-0 py-16 md:py-24">
-        {/* Back link */}
-        <Link to="/curriculum" className="flex items-center gap-2 text-sm mb-12 text-muted-foreground hover:text-foreground transition-colors">
-          <ArrowLeft className="w-4 h-4" /> Curriculum
-        </Link>
-
-        {/* Language toggle — preserves lesson and scroll position */}
-        {lesson.title_es && (
-          <div className="flex gap-1 mb-12">
-            {['en', 'es'].map((lang) => (
-              <button
-                key={lang}
-                onClick={() => setLanguage(lang)}
-                className={`px-3 py-1 text-xs tracking-wide uppercase rounded-sm transition-colors min-h-[44px] min-w-[44px] ${
-                  language === lang
-                    ? 'bg-foreground text-background'
-                    : 'text-muted-foreground hover:bg-secondary'
-                }`}
-              >
-                {lang === 'en' ? 'English' : 'Español'}
-              </button>
-            ))}
+      {/* Back bar + breadcrumb */}
+      <div className="ig-header">
+        <div className="ig-back-bar">
+          <Link to="/curriculum" className="ig-back-btn">← Back to Curriculum</Link>
+          <div className="ig-breadcrumb">
+            <span className="ig-bc-course">Emunah Curriculum</span>
+            <span className="ig-bc-sep">›</span>
+            <span className="ig-bc-unit">{heroEyebrow || `Lesson ${n}`}</span>
           </div>
-        )}
-
-        {/* Hero */}
-        <header className="mb-16">
-          {lesson.hero_eyebrow_en && (
-            <p className="emunah-eyebrow mb-4">
-              {t(lesson.hero_eyebrow_en, lesson.hero_eyebrow_es)}
-            </p>
-          )}
-          <h1 className="emunah-display-md mb-6">
-            {t(lesson.title_en, lesson.title_es)}
-          </h1>
-          {lesson.core_question_en && (
-            <p className="font-display text-xl italic font-light text-muted-foreground">
-              {t(lesson.core_question_en, lesson.core_question_es)}
-            </p>
-          )}
-          {lesson.audio_url && (
-            <div className="mt-8 flex items-center gap-3">
-              <Volume2 className="w-5 h-5 text-muted-foreground" />
-              <audio controls src={lesson.audio_url} className="h-8" />
+          {lesson.title_es && (
+            <div className="ml-auto flex gap-1">
+              {['en', 'es'].map((lang) => (
+                <button
+                  key={lang}
+                  onClick={() => setLanguage(lang)}
+                  className="px-3 py-1 text-xs font-medium rounded transition-all"
+                  style={{
+                    background: language === lang ? accentColor : "transparent",
+                    color: language === lang ? "#fff" : "hsl(var(--ig-tx3))",
+                    border: `1px solid ${language === lang ? accentColor : "hsl(var(--ig-bdr))"}`,
+                    minHeight: "32px",
+                    minWidth: "40px",
+                  }}
+                >
+                  {lang.toUpperCase()}
+                </button>
+              ))}
             </div>
           )}
-        </header>
+        </div>
 
-        {/* Prerequisites — brief, distinct, integrated */}
-        {prerequisites && (
-          <div className="mb-12 border-l-2 pl-6" style={{ borderColor: 'hsl(var(--accent) / 0.2)' }}>
-            <p className="emunah-eyebrow-tight mb-2">Before You Begin</p>
-            <p className="text-sm text-muted-foreground">{prerequisites}</p>
+        {/* Hero */}
+        <div className="ig-hero-wrap">
+          <div className="ig-hero">
+            <div className="ig-hero-l">
+              <div className="ig-hero-top">
+                <div className="ig-medallion" style={{ color: accentColor, borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
+                  {n}
+                </div>
+                <div>
+                  <div className="ig-hero-kicker" style={{ color: accentColor }}>Lesson {n} of {LESSON_LABELS.length}</div>
+                  <div className="ig-hero-unit">{heroEyebrow || "Emunah Curriculum"}</div>
+                </div>
+              </div>
+              <h1 className="ig-hero-title">{title}</h1>
+              {coreQuestion && (
+                <div className="ig-hero-cq" style={{ borderColor: `${accentColor}55`, borderLeftColor: accentColor, background: `${accentColor}1a` }}>
+                  <div className="lbl" style={{ color: accentColor }}>✦ Core Question</div>
+                  <div className="txt">{coreQuestion}</div>
+                </div>
+              )}
+            </div>
           </div>
-        )}
+        </div>
+      </div>
 
-        {/* Article body — ordered teaching movement */}
-        {article && (
-          <div className="mb-16">
-            <ReactMarkdown className="prose-emunah max-w-none">
-              {article}
-            </ReactMarkdown>
-          </div>
-        )}
+      {/* Arc timeline */}
+      <div className="ig-arc">
+        {LESSON_LABELS.map((label, i) => {
+          const num = i + 1;
+          const state = num === n ? "current" : (num < n ? "past" : "future");
+          const arcLesson = allLessons.find(l => l.lesson_number === num);
+          const to = arcLesson ? `/lesson/${arcLesson.lesson_key}` : "#";
+          return (
+            <Link key={num} to={to} className="arc-step">
+              <div className={`arc-dot ${state}`} style={state === "current" ? { background: accentColor, borderColor: accentColor } : state === "past" ? { background: `${accentColor}1a`, color: accentColor, borderColor: `${accentColor}55` } : {}}>
+                {num}
+              </div>
+              <div className={`arc-lbl ${state === "current" ? "curr-lbl" : ""}`} style={state === "current" ? { color: accentColor } : {}}>
+                {label}
+              </div>
+            </Link>
+          );
+        })}
+      </div>
 
-        {/* Pull quote */}
-        {pullQuote && (
-          <blockquote className="my-16 border-l-2 pl-6" style={{ borderColor: 'hsl(var(--accent) / 0.3)' }}>
-            <p className="font-display text-2xl font-light italic text-foreground">{pullQuote}</p>
-          </blockquote>
-        )}
-
+      {/* Content */}
+      <div className="ig-content">
         {/* Paradigm shift */}
-        {lesson.paradigm_shift_en && (
-          <div className="my-16 emunah-surface p-8">
-            <p className="emunah-eyebrow-tight mb-3">The Paradigm Shift</p>
-            <p className="text-base text-foreground">{t(lesson.paradigm_shift_en, lesson.paradigm_shift_es)}</p>
+        {paradigmShift && (
+          <div className="breakthrough" style={{ borderColor: `${accentColor}55`, background: `linear-gradient(135deg, ${accentColor}12, ${accentColor}05)` }}>
+            <div className="bt-label" style={{ color: accentColor }}>✦ Paradigm Shift</div>
+            <div className="bt-text">{paradigmShift}</div>
           </div>
         )}
 
-        {/* Take home — memorable phrase, not a marketing banner */}
+        {/* Sections (structured) or Article (markdown fallback) */}
+        {sections && sections.length > 0 ? (
+          sections.map((sec, idx) => (
+            <div key={idx} className="section">
+              <div className="section-header">
+                <div className="section-num" style={{ color: accentColor, borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
+                  {idx + 1}
+                </div>
+                <div className="section-title">{sec.heading || sec.title_en}</div>
+              </div>
+              <div className="section-body">
+                {sec.illustration_url && (
+                  <div className="sec-fig">
+                    <img src={sec.illustration_url} alt="" loading="lazy" />
+                  </div>
+                )}
+                {sec.body_html ? (
+                  <div dangerouslySetInnerHTML={{ __html: sec.body_html }} />
+                ) : sec.body || sec.body_en ? (
+                  <p>{sec.body || sec.body_en}</p>
+                ) : null}
+                {sec.diagram_url && (
+                  <figure className="diag">
+                    <div className="diag-frame">
+                      <img src={sec.diagram_url} alt="" loading="lazy" />
+                    </div>
+                    {sec.diagram_caption && <figcaption className="diag-cap">{sec.diagram_caption}</figcaption>}
+                  </figure>
+                )}
+                {sec.pull_quote && (
+                  <div className="th-quote">{sec.pull_quote}</div>
+                )}
+                {sec.glossary && Array.isArray(sec.glossary) && sec.glossary.length > 0 && (
+                  <div className="mt-3">
+                    {sec.glossary.map((g, gi) => (
+                      <div key={gi} className="gloss-item">
+                        <span className="gloss-term">{g.term}</span>
+                        <span className="gloss-def">{g.definition}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          ))
+        ) : article ? (
+          <div className="section">
+            <div className="section-body">
+              <ReactMarkdown className="prose-emunah">{article}</ReactMarkdown>
+            </div>
+          </div>
+        ) : (
+          <div className="section">
+            <div className="section-body">
+              <p style={{ color: "hsl(var(--ig-tx3))", fontStyle: "italic" }}>
+                This lesson's content is being prepared from the source transcripts. Check back soon.
+              </p>
+            </div>
+          </div>
+        )}
+
+        {/* Pull quote (lesson-level) */}
+        {pullQuote && !sections && (
+          <div className="th-quote">{pullQuote}</div>
+        )}
+
+        {/* Take home */}
         {takeHome && (
-          <div className="my-16 pt-8 border-t" style={{ borderColor: 'hsl(var(--accent) / 0.15)' }}>
-            <p className="emunah-eyebrow-tight mb-3">Take Home</p>
-            <p className="font-display text-xl italic font-light text-foreground">{takeHome}</p>
+          <div className="takehome" style={{ borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
+            <div className="th-label" style={{ color: accentColor }}>✦ Take Home</div>
+            <div dangerouslySetInnerHTML={{ __html: takeHome }} />
           </div>
         )}
 
-        {/* Tie-in — recap / looking forward */}
+        {/* Course tie-in */}
         {tieIn && (
-          <div className="my-16">
-            <p className="emunah-eyebrow-tight mb-3">Looking Forward</p>
-            <p className="text-base text-foreground">{tieIn}</p>
+          <div className="course-tie">
+            <div className="th-label" style={{ color: accentColor }}>→ How this moves the course along</div>
+            <div dangerouslySetInnerHTML={{ __html: tieIn }} />
           </div>
         )}
 
-        {/* Glossary */}
-        {glossary && Object.keys(glossary).length > 0 && (
-          <div className="my-16 border-t pt-8" style={{ borderColor: 'hsl(var(--accent) / 0.15)' }}>
-            <p className="emunah-eyebrow-tight mb-4">Glossary</p>
-            <dl className="space-y-3">
+        {/* Glossary (lesson-level) */}
+        {glossary && typeof glossary === "object" && !Array.isArray(glossary) && Object.keys(glossary).length > 0 && (
+          <div className="section mt-5">
+            <div className="section-header">
+              <div className="section-title">Glossary</div>
+            </div>
+            <div className="section-body">
               {Object.entries(glossary).map(([term, def]) => (
-                <div key={term}>
-                  <dt className="font-display text-base font-medium text-foreground">{term}</dt>
-                  <dd className="text-sm text-muted-foreground">{def}</dd>
+                <div key={term} className="gloss-item">
+                  <span className="gloss-term">{term}</span>
+                  <span className="gloss-def">{def}</span>
                 </div>
               ))}
-            </dl>
+            </div>
           </div>
         )}
 
-        {/* Footer */}
-        <div className="mt-16 pt-8 border-t" style={{ borderColor: 'hsl(var(--accent) / 0.15)' }}>
-          <Link to="/curriculum" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
-            <ArrowLeft className="w-4 h-4" /> Back to Curriculum
-          </Link>
+        {/* Audio */}
+        {lesson.audio_url && (
+          <div className="audio-row">
+            <a className="audio-chip" href={lesson.audio_url} target="_blank" rel="noopener noreferrer">
+              ▶ Listen to the source shiur
+            </a>
+          </div>
+        )}
+
+        {/* Pager */}
+        <div className="ig-pager">
+          {prevLesson ? (
+            <Link to={`/lesson/${prevLesson.lesson_key}`} className="ig-nav-btn">
+              ← Lesson {n - 1}
+            </Link>
+          ) : (
+            <span />
+          )}
+          {nextLesson ? (
+            <Link to={`/lesson/${nextLesson.lesson_key}`} className="ig-nav-btn">
+              Lesson {n + 1} →
+            </Link>
+          ) : (
+            <span />
+          )}
         </div>
-      </article>
+      </div>
     </div>
   );
 }

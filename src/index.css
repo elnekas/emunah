@@ -4,91 +4,112 @@
 
 @layer base {
   :root {
-    /* Terra & Ether — Foundation Palette */
-    --background: 40 33% 96.5%;       /* #F9F7F2 Warm Parchment */
-    --foreground: 0 0% 10%;            /* #1A1A1A Deep Obsidian */
-    --card: 40 33% 96.5%;
-    --card-foreground: 0 0% 10%;
-    --popover: 40 33% 96.5%;
-    --popover-foreground: 0 0% 10%;
-    --primary: 0 0% 10%;
-    --primary-foreground: 40 33% 96.5%;
-    --secondary: 36 16% 90%;           /* #EAE7E0 Soft Clay */
-    --secondary-foreground: 0 0% 10%;
-    --muted: 36 16% 90%;
-    --muted-foreground: 30 12% 48%;    /* #8C7D6B Weathered Stone */
-    --accent: 30 12% 48%;
-    --accent-foreground: 40 33% 96.5%;
+    /* === Emunah Design Tokens (from handoff) === */
+    --gold: 241 75% 59%;          /* #4f46e5 indigo */
+    --gold-l: 246 79% 69%;        /* #7c73f0 */
+    --gold-dim: 241 75% 59% / 0.10;
+    --gold-b: 241 75% 59% / 0.30;
+    --ink: 0 0% 10%;              /* #1a1a1a */
+    --ink-soft: 0 0% 24%;         /* #3d3d3d */
+    --ink-muted: 0 0% 48%;        /* #7a7a7a */
+    --border: 36 30% 87%;         /* #e8e0d0 */
+    --border2: 33 26% 80%;       /* #d8cec0 */
+    --bg: 40 33% 96.5%;           /* #f9f6f0 parchment */
+    --bg2: 36 31% 93%;            /* #f2ede4 */
+    --bg3: 35 29% 89%;            /* #ece6dc */
+    --white: 0 0% 100%;
+    --ready: 143 46% 33%;         /* #2e7d52 */
+    --draft: 44 38% 33%;          /* #7a6a2e */
+
+    /* Infographic (lesson page) tokens — light theme */
+    --ig-bg: 225 33% 95%;         /* #eef1f8 */
+    --ig-bg2: 0 0% 100%;          /* #ffffff */
+    --ig-bg3: 222 20% 96%;        /* #f4f6fc */
+    --ig-bg4: 223 28% 94%;        /* #eaeefb */
+    --ig-bg5: 222 33% 91%;        /* #e2e8f7 */
+    --ig-gold: 241 75% 59%;       /* #4f46e5 */
+    --ig-gold-l: 246 79% 69%;     /* #7c73f0 */
+    --ig-gold-dim: 241 75% 59% / 0.10;
+    --ig-gold-b: 241 75% 59% / 0.30;
+    --ig-tx: 222 24% 9%;           /* #141824 */
+    --ig-tx2: 222 24% 9% / 0.70;
+    --ig-tx3: 222 24% 9% / 0.48;
+    --ig-tx4: 222 24% 9% / 0.26;
+    --ig-bdr: 222 30% 12% / 0.09;
+    --ig-bdr2: 222 30% 12% / 0.16;
+
+    /* Map to shadcn tokens */
+    --background: var(--bg);
+    --foreground: var(--ink);
+    --card: var(--bg2);
+    --card-foreground: var(--ink);
+    --popover: var(--white);
+    --popover-foreground: var(--ink);
+    --primary: var(--ink);
+    --primary-foreground: var(--bg);
+    --secondary: var(--bg2);
+    --secondary-foreground: var(--ink);
+    --muted: var(--bg2);
+    --muted-foreground: var(--ink-muted);
+    --accent: var(--gold);
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 98%;
-    --border: 36 16% 85%;
-    --input: 36 16% 85%;
-    --ring: 30 12% 48%;
+    --border: var(--border);
+    --input: var(--border);
+    --ring: var(--gold);
 
-    /* Terra & Ether — Restrained Accents */
-    --ink: 222 30% 16%;          /* deep blue-black, ink */
-    --copper: 22 48% 42%;        /* oxidized metal, warm copper */
-    --earth: 28 30% 35%;         /* warm earth */
-    --moss: 130 22% 32%;         /* living green, restrained */
-    --parchment-raised: 40 33% 99%;
-
-    /* Editorial Measure */
-    --reading-measure: 68ch;
-    --editorial-measure: 56rem;
-
-    --chart-1: 30 12% 48%;
-    --chart-2: 36 16% 70%;
-    --chart-3: 0 0% 30%;
-    --chart-4: 40 33% 80%;
-    --chart-5: 30 20% 60%;
-    --radius: 0.25rem;
-    --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --radius: 0.375rem;
+    --font-heading: 'Crimson Pro', Georgia, 'Times New Roman', serif;
     --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-display: 'Crimson Pro', Georgia, 'Times New Roman', serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --sidebar-background: 40 33% 96.5%;
-    --sidebar-foreground: 0 0% 10%;
-    --sidebar-primary: 0 0% 10%;
-    --sidebar-primary-foreground: 40 33% 96.5%;
-    --sidebar-accent: 36 16% 90%;
-    --sidebar-accent-foreground: 0 0% 10%;
-    --sidebar-border: 36 16% 85%;
-    --sidebar-ring: 30 12% 48%;
+
+    --sidebar-background: var(--bg2);
+    --sidebar-foreground: var(--ink);
+    --sidebar-primary: var(--ink);
+    --sidebar-primary-foreground: var(--bg);
+    --sidebar-accent: var(--bg3);
+    --sidebar-accent-foreground: var(--ink);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--gold);
   }
 
   .dark {
-    --background: 222 30% 8%;
-    --foreground: 40 33% 92%;
-    --card: 222 25% 10%;
-    --card-foreground: 40 33% 92%;
-    --popover: 222 25% 10%;
-    --popover-foreground: 40 33% 92%;
-    --primary: 40 33% 92%;
-    --primary-foreground: 222 30% 8%;
-    --secondary: 222 20% 16%;
-    --secondary-foreground: 40 33% 92%;
-    --muted: 222 20% 16%;
-    --muted-foreground: 36 10% 60%;
-    --accent: 36 10% 60%;
-    --accent-foreground: 222 30% 8%;
-    --destructive: 0 70% 50%;
-    --destructive-foreground: 40 33% 92%;
-    --border: 222 15% 20%;
-    --input: 222 15% 20%;
-    --ring: 36 10% 60%;
-    --ink: 222 35% 75%;
-    --copper: 22 48% 55%;
-    --earth: 28 30% 50%;
-    --moss: 130 22% 45%;
-    --parchment-raised: 222 25% 12%;
-    --sidebar-background: 222 25% 10%;
-    --sidebar-foreground: 40 33% 92%;
-    --sidebar-primary: 40 33% 92%;
-    --sidebar-primary-foreground: 222 30% 8%;
-    --sidebar-accent: 222 20% 16%;
-    --sidebar-accent-foreground: 40 33% 92%;
-    --sidebar-border: 222 15% 20%;
-    --sidebar-ring: 36 10% 60%;
+    --bg: 230 20% 8%;
+    --bg2: 230 16% 12%;
+    --bg3: 230 14% 16%;
+    --white: 230 16% 16%;
+    --ink: 40 28% 88%;
+    --ink-soft: 40 28% 88% / 0.80;
+    --ink-muted: 40 28% 88% / 0.46;
+    --border: 0 0% 100% / 0.08;
+    --border2: 0 0% 100% / 0.13;
+    --background: var(--bg);
+    --foreground: var(--ink);
+    --card: var(--bg2);
+    --card-foreground: var(--ink);
+    --popover: var(--bg2);
+    --popover-foreground: var(--ink);
+    --primary: var(--ink);
+    --primary-foreground: var(--bg);
+    --secondary: var(--bg3);
+    --secondary-foreground: var(--ink);
+    --muted: var(--bg3);
+    --muted-foreground: var(--ink-muted);
+    --accent: var(--gold-l);
+    --accent-foreground: var(--bg);
+    --border: var(--border);
+    --input: var(--border);
+    --ring: var(--gold-l);
+    --sidebar-background: var(--bg2);
+    --sidebar-foreground: var(--ink);
+    --sidebar-primary: var(--ink);
+    --sidebar-primary-foreground: var(--bg);
+    --sidebar-accent: var(--bg3);
+    --sidebar-accent-foreground: var(--ink);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--gold-l);
   }
 }
 
@@ -98,13 +119,14 @@
   }
 
   body {
-    @apply bg-background text-foreground font-body;
-    font-size: 1.0625rem;
-    line-height: 1.65;
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.55;
   }
 
   *:focus-visible {
-    outline: 2px solid hsl(var(--accent));
+    outline: 2px solid hsl(var(--gold));
     outline-offset: 2px;
   }
 
@@ -119,195 +141,500 @@
 }
 
 @layer components {
-  /* === Emunah Shell === */
-  .emunah-shell {
-    @apply min-h-screen bg-background;
+  /* === Topbar === */
+  .topbar {
+    @apply fixed top-0 left-0 right-0 z-[200] flex items-center gap-3.5 px-5;
+    height: 52px;
+    background: hsl(var(--bg) / 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .topbar-logo {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 400;
+    color: hsl(var(--ink));
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .topbar-nav {
+    @apply flex items-center gap-1 ml-4;
+  }
+  .topbar-link {
+    @apply text-sm font-medium transition-colors;
+    color: hsl(var(--ink-muted));
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+  }
+  .topbar-link:hover {
+    color: hsl(var(--ink));
+    background: hsl(var(--bg2));
+  }
+  .topbar-spacer { @apply flex-1; }
+
+  /* === Curriculum List === */
+  .lesson-row {
+    @apply flex items-center gap-3.5 rounded-lg cursor-pointer transition-all;
+    background: hsl(var(--white));
+    border: 1px solid hsl(var(--border));
+    padding: 13px 16px;
+  }
+  .lesson-row:hover {
+    border-color: hsl(var(--gold-b));
+    background: hsl(var(--bg2));
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  }
+  .lesson-num-badge {
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    @apply flex items-center justify-center shrink-0;
+    font-size: 12px; font-weight: 700;
+    color: hsl(var(--white));
+  }
+  .lesson-row-title {
+    font-size: 14px; font-weight: 600;
+    color: hsl(var(--ink));
+    margin-bottom: 2px;
+  }
+  .lesson-row-question {
+    font-size: 12px; color: hsl(var(--ink-muted));
+    font-style: italic; line-height: 1.4;
   }
 
-  /* === Terra Frame — Inset border motif === */
-  .terra-frame {
-    @apply fixed inset-3 md:inset-6 border pointer-events-none z-10;
-    border-color: hsl(var(--accent) / 0.1);
+  /* === Lesson Infographic Page === */
+  .ig-page {
+    background: hsl(var(--ig-bg));
+    color: hsl(var(--ig-tx));
+    min-height: 100vh;
+    padding-top: 52px;
   }
 
-  /* === Terra Grain — Subtle noise overlay (public pages only) === */
-  .terra-grain-overlay {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0.03;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  .ig-header {
+    border-bottom: 1px solid hsl(var(--ig-gold-b));
+    padding: 0 0 32px;
+  }
+  .ig-back-bar {
+    @apply flex items-center gap-4 flex-wrap;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 12px 20px 20px;
+    border-bottom: 1px solid hsl(var(--ig-bdr));
+  }
+  .ig-back-btn {
+    font-size: 12px; font-weight: 600;
+    color: hsl(var(--ig-gold));
+    cursor: pointer; padding: 5px 12px;
+    background: hsl(var(--ig-gold-dim));
+    border: 1px solid hsl(var(--ig-gold-b));
+    border-radius: 6px;
+    transition: all .15s;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .ig-back-btn:hover {
+    background: hsl(var(--ig-gold) / 0.22);
+  }
+  .ig-breadcrumb {
+    @apply flex items-center gap-1.5 flex-wrap;
+  }
+  .ig-bc-course {
+    font-size: 11px; font-weight: 500;
+    padding: 2px 9px; border-radius: 4px;
+    background: hsl(var(--ig-gold-dim));
+    color: hsl(var(--ig-gold));
+    border: 1px solid hsl(var(--ig-gold-b));
+  }
+  .ig-bc-unit {
+    font-size: 11px; font-weight: 500;
+    padding: 2px 9px; border-radius: 4px;
+    background: hsl(212 30% 52% / 0.14);
+    color: hsl(210 40% 60%);
+    border: 1px solid hsl(212 30% 52% / 0.22);
+  }
+  .ig-bc-sep {
+    font-size: 10px;
+    color: hsl(var(--ig-tx4));
   }
 
-  /* === Vertical Rules === */
-  .terra-rules {
-    @apply fixed inset-0 pointer-events-none z-0;
+  /* Hero */
+  .ig-hero-wrap {
+    max-width: 1080px;
+    margin: 14px auto 0;
+    padding: 0 20px;
   }
-  .terra-rules-inner {
-    @apply max-w-[120rem] mx-auto h-full relative px-8 md:px-16;
+  .ig-hero {
+    @apply flex gap-8;
+    background: linear-gradient(150deg, hsl(var(--ig-bg2)) 0%, hsl(222 33% 95% / 0.6) 55%, hsl(var(--ig-bg4)) 100%);
+    border-radius: 14px;
+    padding: 28px 32px;
   }
-  .terra-rule-v {
-    @apply absolute top-0 bottom-0 w-px;
-    background: hsl(var(--accent) / 0.08);
+  .ig-hero-l { @apply flex-1; }
+  .ig-hero-top { @apply flex items-center gap-3 mb-3; }
+  .ig-medallion {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    @apply flex items-center justify-center shrink-0;
+    font-family: var(--font-heading);
+    font-size: 22px; font-weight: 600;
+    color: hsl(var(--ig-gold));
+    background: hsl(var(--ig-gold-dim));
+    border: 2px solid hsl(var(--ig-gold-b));
   }
-
-  /* === Eyebrow Labels === */
-  .emunah-eyebrow {
-    @apply text-xs uppercase tracking-[0.3em] text-muted-foreground;
+  .ig-hero-kicker {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: hsl(var(--ig-gold));
   }
-  .emunah-eyebrow-tight {
-    @apply text-xs uppercase tracking-[0.2em] text-muted-foreground;
+  .ig-hero-unit {
+    font-size: 12px; color: hsl(var(--ig-tx3));
   }
-  .emunah-eyebrow-wide {
-    @apply text-xs uppercase tracking-[0.15em] text-muted-foreground;
+  .ig-hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 300; line-height: 1.15;
+    color: hsl(var(--ig-tx));
+    margin-bottom: 5px;
   }
-
-  /* === Reading Measure === */
-  .emunah-reading {
-    max-width: var(--reading-measure);
+  .ig-hero-title em {
+    color: hsl(var(--ig-gold)); font-style: italic;
   }
-
-  /* === Dividers === */
-  .emunah-divider {
-    @apply w-full h-px;
-    background: hsl(var(--accent) / 0.15);
+  .ig-hero-sub {
+    font-family: var(--font-heading);
+    font-size: 19px; color: hsl(var(--ig-tx3));
+    font-style: italic; margin-bottom: 14px;
   }
-  .emunah-divider-thin {
-    @apply w-full h-px;
-    background: hsl(var(--accent) / 0.08);
+  .ig-hero-cq {
+    background: hsl(var(--ig-gold-dim));
+    border: 1px solid hsl(var(--ig-gold-b));
+    border-left: 3px solid hsl(var(--ig-gold));
+    border-radius: 0 8px 8px 0;
+    padding: 10px 16px;
+    max-width: 580px;
   }
-
-  /* === Editorial Surfaces === */
-  .emunah-surface {
-    @apply border rounded-sm;
-    border-color: hsl(var(--accent) / 0.15);
-    background: hsl(var(--parchment-raised));
+  .ig-hero-cq .lbl {
+    font-size: 9px; text-transform: uppercase;
+    letter-spacing: 0.14em; color: hsl(var(--ig-gold));
+    font-weight: 700; margin-bottom: 4px;
   }
-  .emunah-surface-muted {
-    @apply border rounded-sm;
-    border-color: hsl(var(--accent) / 0.1);
-    background: hsl(var(--background));
-  }
-
-  /* === Editor Select === */
-  .emunah-select {
-    @apply w-full border rounded-sm px-2 py-1.5 text-sm bg-background;
-    border-color: hsl(var(--accent) / 0.2);
-  }
-  .emunah-select:focus {
-    outline: 2px solid hsl(var(--accent));
-    outline-offset: 2px;
-  }
-
-  /* === Display Headings === */
-  .emunah-display-xl {
-    @apply font-display font-light leading-none text-foreground;
-    font-size: clamp(4rem, 15vw, 10rem);
-    letter-spacing: -0.03em;
-  }
-  .emunah-display-lg {
-    @apply font-display font-light leading-none text-foreground;
-    font-size: clamp(3rem, 8vw, 6rem);
-    letter-spacing: -0.02em;
-  }
-  .emunah-display-md {
-    @apply font-display font-light leading-tight text-foreground;
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
-    letter-spacing: -0.02em;
-  }
-  .emunah-display-sm {
-    @apply font-display font-light text-foreground;
-    font-size: 1.5rem;
+  .ig-hero-cq .txt {
+    font-family: var(--font-heading);
+    font-size: 16px; color: hsl(var(--ig-tx));
+    font-style: italic; line-height: 1.4;
   }
 
-  /* === Editor Dense Mode === */
+  /* Arc timeline */
+  .ig-arc {
+    max-width: 1080px; margin: 14px auto 0;
+    padding: 16px 20px;
+    background: hsl(var(--ig-bg2));
+    border: 1px solid hsl(var(--ig-bdr));
+    border-radius: 14px;
+    @apply flex items-start gap-1 overflow-x-auto;
+  }
+  .arc-step {
+    @apply flex flex-col items-center gap-1 shrink-0;
+    text-decoration: none;
+    min-width: 52px;
+  }
+  .arc-dot {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    @apply flex items-center justify-center;
+    font-size: 11px; font-weight: 700;
+    transition: all .15s;
+  }
+  .arc-dot.past {
+    background: hsl(var(--ig-gold-dim));
+    color: hsl(var(--ig-gold));
+    border: 1px solid hsl(var(--ig-gold-b));
+  }
+  .arc-dot.current {
+    background: hsl(var(--ig-gold));
+    color: white;
+    border: 2px solid hsl(var(--ig-gold-l));
+    box-shadow: 0 0 0 4px hsl(var(--ig-gold-dim));
+  }
+  .arc-dot.future {
+    background: hsl(var(--ig-bg3));
+    color: hsl(var(--ig-tx3));
+    border: 1px solid hsl(var(--ig-bdr));
+  }
+  .arc-lbl {
+    font-size: 9px; color: hsl(var(--ig-tx3));
+    text-align: center; line-height: 1.2;
+    max-width: 52px;
+    overflow: hidden; text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .curr-lbl {
+    color: hsl(var(--ig-gold)); font-weight: 600;
+  }
+
+  /* Content area */
+  .ig-content {
+    max-width: 1080px; margin: 22px auto 60px;
+    padding: 0 20px;
+  }
+
+  /* Core question + Paradigm shift */
+  .core-q {
+    background: hsl(var(--ig-gold-dim));
+    border: 1px solid hsl(var(--ig-gold-b));
+    border-radius: 10px; padding: 16px 20px;
+    margin-bottom: 20px;
+  }
+  .cq-label {
+    font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.14em; color: hsl(var(--ig-gold));
+    font-weight: 700; margin-bottom: 6px;
+  }
+  .cq-text {
+    font-family: var(--font-heading);
+    font-size: 17px; color: hsl(var(--ig-tx));
+    font-style: italic; line-height: 1.5;
+  }
+
+  .breakthrough {
+    background: linear-gradient(135deg, hsl(var(--ig-gold) / 0.07), hsl(212 30% 52% / 0.04));
+    border: 1px solid hsl(var(--ig-gold-b));
+    border-radius: 10px; padding: 20px 24px;
+    margin-bottom: 20px; position: relative; overflow: hidden;
+  }
+  .bt-label {
+    font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.15em; color: hsl(var(--ig-gold));
+    font-weight: 700; margin-bottom: 9px;
+  }
+  .bt-text {
+    font-family: var(--font-heading);
+    font-size: 18px; color: hsl(var(--ig-tx));
+    font-style: italic; line-height: 1.46;
+  }
+
+  /* Sections */
+  .section {
+    margin-bottom: 20px;
+    background: hsl(var(--ig-bg3));
+    border: 1px solid hsl(var(--ig-bdr));
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .section-header {
+    @apply flex items-center gap-2.5;
+    padding: 10px 18px;
+    background: hsl(var(--ig-gold-dim));
+    border-bottom: 1px solid hsl(var(--ig-bdr));
+  }
+  .section-num {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    @apply flex items-center justify-center shrink-0;
+    background: hsl(var(--ig-gold-dim));
+    border: 1px solid hsl(var(--ig-gold-b));
+    font-size: 11px; font-weight: 700;
+    color: hsl(var(--ig-gold));
+  }
+  .section-title {
+    font-family: var(--font-heading);
+    font-size: 17px; font-weight: 400;
+    color: hsl(var(--ig-tx));
+  }
+  .section-body {
+    padding: 14px 18px;
+    font-size: 13px; color: hsl(var(--ig-tx2));
+    line-height: 1.76;
+  }
+  .section-body strong { color: hsl(var(--ig-tx)); }
+  .section-body em { color: hsl(var(--ig-gold-l)); font-style: italic; }
+  .section-body p { margin-bottom: 8px; }
+  .section-body p:last-child { margin-bottom: 0; }
+  .sec-fig img {
+    width: 100%; border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  /* Pull quotes */
+  .th-quote {
+    background: hsl(var(--ig-bg4));
+    border: 1px solid hsl(var(--ig-bdr2));
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-family: var(--font-heading);
+    font-size: 15px; color: hsl(var(--ig-tx));
+    font-style: italic; line-height: 1.55;
+    margin: 10px 0;
+  }
+
+  /* Diagrams */
+  .diag { margin: 14px 0; }
+  .diag-frame {
+    background: hsl(var(--ig-bg2));
+    border: 1px solid hsl(var(--ig-bdr));
+    border-radius: 10px; padding: 12px;
+  }
+  .diag-frame img { width: 100%; border-radius: 6px; }
+  .diag-cap {
+    text-align: center; font-size: 12px;
+    color: hsl(var(--ig-tx3)); margin-top: 6px;
+    font-style: italic; line-height: 1.4;
+  }
+
+  /* Glossary */
+  .gloss-item {
+    @apply flex gap-3 items-baseline;
+    padding: 8px 0;
+    border-bottom: 1px solid hsl(var(--ig-bdr));
+  }
+  .gloss-item:last-child { border-bottom: none; }
+  .gloss-term {
+    font-family: var(--font-heading);
+    font-size: 14px; font-weight: 600;
+    color: hsl(var(--ig-tx));
+    flex-shrink: 0; min-width: 120px;
+  }
+  .gloss-def {
+    font-size: 12.5px; color: hsl(var(--ig-tx2));
+    line-height: 1.55;
+  }
+
+  /* Take home */
+  .takehome {
+    background: hsl(var(--ig-gold-dim));
+    border: 1px solid hsl(var(--ig-gold-b));
+    border-radius: 10px; padding: 20px 24px;
+    margin: 20px 0;
+  }
+  .th-label {
+    font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.14em; color: hsl(var(--ig-gold));
+    font-weight: 700; margin-bottom: 8px;
+  }
+
+  /* Course tie-in */
+  .course-tie {
+    border-top: 1px solid hsl(var(--ig-bdr));
+    padding: 18px 0;
+    margin-top: 20px;
+  }
+
+  /* Audio chips */
+  .audio-row {
+    @apply flex flex-wrap gap-2.5 mt-4;
+  }
+  .audio-chip {
+    font-size: 13px; font-weight: 600;
+    color: hsl(172 70% 30%);
+    background: hsl(172 70% 30% / 0.08);
+    border: 1px solid hsl(172 70% 30% / 0.25);
+    border-radius: 999px;
+    padding: 7px 14px;
+    text-decoration: none;
+    transition: all .15s;
+  }
+  .audio-chip:hover {
+    background: hsl(172 70% 30% / 0.15);
+  }
+
+  /* Pager */
+  .ig-pager {
+    @apply flex justify-between items-center mt-10 pt-5;
+    border-top: 1px solid hsl(var(--ig-bdr));
+  }
+  .ig-nav-btn {
+    font-size: 14px; font-weight: 600;
+    color: hsl(212 30% 52%);
+    background: hsl(212 30% 52% / 0.10);
+    border: 1px solid hsl(212 30% 52% / 0.25);
+    border-radius: 999px;
+    padding: 9px 18px;
+    text-decoration: none;
+    transition: all .15s;
+  }
+  .ig-nav-btn:hover {
+    background: hsl(212 30% 52% / 0.18);
+  }
+  .ig-nav-btn:disabled {
+    opacity: 0.3; pointer-events: none;
+  }
+
+  /* === Prose (article fallback) === */
+  .prose-emunah {
+    font-size: 14px; line-height: 1.76;
+    color: hsl(var(--ig-tx2));
+  }
+  .prose-emunah h2,
+  .prose-emunah h3 {
+    font-family: var(--font-heading);
+    font-weight: 500; color: hsl(var(--ig-tx));
+  }
+  .prose-emunah h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 0.75rem; }
+  .prose-emunah h3 { font-size: 1.25rem; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .prose-emunah p { margin-bottom: 0.75rem; }
+  .prose-emunah strong { color: hsl(var(--ig-tx)); }
+  .prose-emunah em { color: hsl(var(--ig-gold-l)); font-style: italic; }
+  .prose-emunah blockquote {
+    border-left: 3px solid hsl(var(--ig-gold));
+    padding-left: 1rem; margin: 1rem 0;
+    font-family: var(--font-heading);
+    font-style: italic; font-size: 1.1rem;
+    color: hsl(var(--ig-tx));
+  }
+
+  /* === Auth pages === */
+  .auth-shell {
+    @apply min-h-screen flex items-center justify-center px-4;
+    background: hsl(var(--bg));
+  }
+  .auth-card {
+    @apply w-full max-w-sm;
+  }
+  .auth-icon {
+    @apply w-6 h-6 mx-auto mb-4;
+    color: hsl(var(--ink-muted));
+  }
+  .auth-title {
+    font-family: var(--font-heading);
+    @apply text-3xl font-light text-center;
+    color: hsl(var(--ink));
+    letter-spacing: -0.01em;
+  }
+  .auth-subtitle {
+    @apply text-sm text-center mt-2;
+    color: hsl(var(--ink-muted));
+  }
+  .auth-surface {
+    @apply border rounded-xl p-8 mt-10;
+    background: hsl(var(--white));
+    border-color: hsl(var(--border));
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  }
+
+  /* === Editor === */
   .emunah-editor {
     font-size: 0.875rem;
     line-height: 1.5;
   }
-
-  /* === Hebrew Inline RTL === */
-  .hebrew {
-    direction: rtl;
-    unicode-bidi: isolate;
+  .emunah-surface {
+    @apply border rounded-lg;
+    border-color: hsl(var(--border));
+    background: hsl(var(--white));
   }
-
-  /* === Status Badge Variants — Terra & Ether palette === */
-  .badge-done { background: hsl(var(--moss) / 0.12); color: hsl(var(--moss)); }
-  .badge-progress { background: hsl(var(--copper) / 0.12); color: hsl(var(--copper)); }
-  .badge-review { background: hsl(var(--earth) / 0.12); color: hsl(var(--earth)); }
-  .badge-attention { background: hsl(var(--destructive) / 0.12); color: hsl(var(--destructive)); }
-  .badge-special { background: hsl(var(--ink) / 0.12); color: hsl(var(--ink)); }
-  .badge-default { background: hsl(var(--secondary)); color: hsl(var(--muted-foreground)); }
-
-  /* === Prose — Lesson Articles === */
-  .prose-emunah {
-    color: hsl(var(--foreground));
+  .emunah-surface-muted {
+    @apply border rounded-lg;
+    border-color: hsl(var(--border) / 0.6);
+    background: hsl(var(--bg2));
   }
-  .prose-emunah h1,
-  .prose-emunah h2,
-  .prose-emunah h3,
-  .prose-emunah h4 {
-    font-family: var(--font-heading);
-    font-weight: 500;
-    color: hsl(var(--foreground));
-    line-height: 1.3;
+  .emunah-select {
+    @apply w-full border rounded-md px-2 py-1.5 text-sm;
+    border-color: hsl(var(--border2));
+    background: hsl(var(--bg));
+    color: hsl(var(--ink));
   }
-  .prose-emunah h2 { font-size: 1.75rem; margin-top: 2.5rem; margin-bottom: 1rem; }
-  .prose-emunah h3 { font-size: 1.375rem; margin-top: 2rem; margin-bottom: 0.75rem; }
-  .prose-emunah h4 { font-size: 1.125rem; margin-top: 1.5rem; margin-bottom: 0.5rem; }
-  .prose-emunah p {
-    margin-bottom: 1.25rem;
-    font-size: 1.125rem;
-    line-height: 1.7;
-    unicode-bidi: plaintext;
+  .emunah-eyebrow {
+    @apply text-xs uppercase;
+    letter-spacing: 0.14em;
+    color: hsl(var(--ink-muted));
+    font-weight: 600;
   }
-  .prose-emunah ul,
-  .prose-emunah ol {
-    margin-bottom: 1.25rem;
-    padding-left: 1.5rem;
-  }
-  .prose-emunah ul { list-style: disc; }
-  .prose-emunah ol { list-style: decimal; }
-  .prose-emunah li { margin-bottom: 0.5rem; line-height: 1.6; }
-  .prose-emunah blockquote {
-    border-left: 2px solid hsl(var(--accent) / 0.3);
-    padding-left: 1.5rem;
-    margin: 1.5rem 0;
-    font-style: italic;
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    color: hsl(var(--foreground));
-  }
-  .prose-emunah strong { font-weight: 500; color: hsl(var(--foreground)); }
-  .prose-emunah em { font-style: italic; }
-  .prose-emunah a {
-    color: hsl(var(--accent));
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-  .prose-emunah a:hover { color: hsl(var(--foreground)); }
-  .prose-emunah code {
-    font-family: var(--font-mono);
-    font-size: 0.875rem;
-    background: hsl(var(--secondary));
-    padding: 0.125rem 0.375rem;
-    border-radius: 0.125rem;
-  }
-  .prose-emunah pre {
-    background: hsl(var(--foreground));
-    color: hsl(var(--background));
-    padding: 1rem 1.25rem;
-    border-radius: 0.25rem;
-    overflow-x: auto;
-    margin: 1.25rem 0;
-  }
-  .prose-emunah pre code { background: transparent; padding: 0; color: inherit; }
-  .prose-emunah hr { border: 0; height: 1px; background: hsl(var(--accent) / 0.15); margin: 2rem 0; }
-  .prose-emunah img { max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 0.25rem; }
-  .prose-emunah table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
-  .prose-emunah th,
-  .prose-emunah td { border: 1px solid hsl(var(--border)); padding: 0.5rem 0.75rem; text-align: left; }
-  .prose-emunah th { font-weight: 500; background: hsl(var(--secondary)); }
 }
