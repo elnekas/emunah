@@ -1,105 +1,218 @@
-import React, { useEffect, useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import Topbar from "@/components/Topbar";
+import { CURRICULUM_UNITS, LESSON_LABELS, CURRICULUM_STATS } from "@/data/curriculum";
+
+const HERO_IMAGE = "https://media.base44.com/images/public/69b7ce97ba10383cab6b7215/5a6e5b721_generated_image.png";
 
 export default function Home() {
-  const [lessonCount, setLessonCount] = useState(null);
-  const [mounted, setMounted] = useState(false);
+  const [activeTab, setActiveTab] = useState("overview");
+  const [apiLessons, setApiLessons] = useState([]);
+  const [sources, setSources] = useState([]);
+  const [loadingSources, setLoadingSources] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
     base44.entities.LessonContent.list()
-      .then((lessons) => setLessonCount(lessons.length))
-      .catch(() => setLessonCount(0));
+      .then(setApiLessons)
+      .catch(() => {});
   }, []);
+
+  useEffect(() => {
+    if (activeTab !== "sources") return;
+    setLoadingSources(true);
+    base44.entities.SourceTranscript.list()
+      .then(setSources)
+      .catch(() => {})
+      .finally(() => setLoadingSources(false));
+  }, [activeTab]);
+
+  const lessonByKey = {};
+  apiLessons.forEach((l) => {
+    if (l.lesson_number) lessonByKey[l.lesson_number] = l;
+  });
 
   return (
     <div className="min-h-screen" style={{ background: "hsl(var(--bg))", paddingTop: "52px" }}>
       <Topbar />
 
-      {/* Hero */}
-      <section className="px-6 md:px-12 pt-16 md:pt-24 pb-16">
-        <div className="max-w-5xl mx-auto">
-          <p
-            className="text-xs uppercase mb-6"
-            style={{ letterSpacing: "0.2em", color: "hsl(var(--gold))", fontWeight: 600 }}
-          >
-            A 20-Lesson Bilingual Curriculum
-          </p>
-          <h1
-            className="font-display leading-[1.1] mb-6"
-            style={{
-              fontSize: "clamp(2.5rem, 7vw, 5rem)",
-              fontWeight: 300,
-              color: "hsl(var(--ink))",
-              letterSpacing: "-0.02em",
-            }}
-          >
-            Emunah
-            <br />
-            <span style={{ color: "hsl(var(--gold))", fontStyle: "italic" }}>
-              The Sanctuary Within
-            </span>
-          </h1>
-          <p
-            className="font-display text-xl md:text-2xl mb-10 max-w-2xl"
-            style={{ color: "hsl(var(--ink-soft))", fontStyle: "italic", lineHeight: 1.4 }}
-          >
-            Rebuilt from 39 original shiurim into a traceable bilingual curriculum —
-            the foundational relationship you already know most intimately of all.
-          </p>
-          <div className="flex gap-4 flex-wrap">
-            <Link
-              to="/curriculum"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm transition-all"
-              style={{
-                background: "hsl(var(--ink))",
-                color: "hsl(var(--bg))",
-              }}
-            >
-              Enter the Curriculum
-            </Link>
-            <Link
-              to="/lesson/A01"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm transition-all border"
-              style={{
-                borderColor: "hsl(var(--gold-b))",
-                color: "hsl(var(--gold))",
-                background: "hsl(var(--gold-dim))",
-              }}
-            >
-              Begin Lesson 1
-            </Link>
+      {/* Editorial Hero */}
+      <div className="cur-header">
+        <div className="cur-header-text">
+          <div className="cur-header-eyebrow">Complete Curriculum · Rabbi Daniel Elnecave · Jerusalem</div>
+          <h1 className="cur-header-title">The Architecture of <em>Emunah</em></h1>
+          <div className="cur-header-sub">22 lessons across 9 thematic units · from foundations to daily practice</div>
+          <div className="cur-stats">
+            {CURRICULUM_STATS.map((s) => (
+              <div key={s.label} className="cur-stat">
+                <div className="cur-stat-num">{s.num}</div>
+                <div className="cur-stat-label">{s.label}</div>
+              </div>
+            ))}
           </div>
         </div>
-      </section>
+        <div className="cur-hero-art">
+          <img src={HERO_IMAGE} alt="Architecture of Emunah" />
+        </div>
+      </div>
 
-      {/* Three pillars */}
-      <section className="px-6 md:px-12 py-16" style={{ borderTop: "1px solid hsl(var(--border))" }}>
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-          {[
-            { num: "39", label: "Original Shiurim", desc: "Real source recordings, traceable to every teaching point." },
-            { num: "1,070", label: "Source Chunks", desc: "Atomic excerpts mapped to lessons — the provenance layer." },
-            { num: "176", label: "Teaching Beats", desc: "Planned beats ensuring complete coverage of each concept." },
-          ].map((stat) => (
-            <div key={stat.label}>
-              <p className="font-display text-4xl font-light mb-2" style={{ color: "hsl(var(--gold))" }}>
-                {stat.num}
-              </p>
-              <p className="text-sm font-semibold mb-1" style={{ color: "hsl(var(--ink))" }}>
-                {stat.label}
-              </p>
-              <p className="text-xs" style={{ color: "hsl(var(--ink-muted))", lineHeight: 1.5 }}>
-                {stat.desc}
-              </p>
+      {/* Tab Navigation */}
+      <nav className="cur-nav">
+        <button
+          className={`cur-tab ${activeTab === "overview" ? "active" : ""}`}
+          onClick={() => setActiveTab("overview")}
+        >
+          Units Overview
+        </button>
+        <button
+          className={`cur-tab ${activeTab === "lessons" ? "active" : ""}`}
+          onClick={() => setActiveTab("lessons")}
+        >
+          All Lessons
+        </button>
+        <button
+          className={`cur-tab ${activeTab === "sources" ? "active" : ""}`}
+          onClick={() => setActiveTab("sources")}
+        >
+          Source Library
+        </button>
+      </nav>
+
+      {/* Tab Content */}
+      {activeTab === "overview" && (
+        <div className="cur-main">
+          <div>
+            <h2 className="sec-heading">Course Architecture</h2>
+            <div className="sec-sub">9 thematic units building from epistemological foundations to practical daily Emunah — click any unit to explore its lessons</div>
+          </div>
+          <div className="units-grid">
+            {CURRICULUM_UNITS.map((unit) => (
+              <Link key={unit.num} to="/curriculum" className="unit-card">
+                <div className="unit-card-header">
+                  <div className="unit-color-bar" style={{ background: unit.color }} />
+                  <div>
+                    <div className="unit-number">Unit {unit.num}</div>
+                    <div className="unit-title">{unit.title}</div>
+                  </div>
+                </div>
+                <div className="unit-card-body">
+                  <div className="unit-desc">{unit.description}</div>
+                  <div className="unit-meta">
+                    <div className="unit-count"><strong>{unit.lessons.length}</strong> lessons</div>
+                    <span className="badge-draft">Draft</span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          {/* Syllabus */}
+          <div className="syl-header">
+            <h2 className="sec-heading">Syllabus at a Glance</h2>
+            <div className="sec-sub">All 22 lessons across 9 units on a single page — from foundations to daily practice.</div>
+          </div>
+          <div className="syllabus">
+            {CURRICULUM_UNITS.map((unit) => (
+              <div key={unit.num} className="syl-unit">
+                <div className="syl-unit-head">
+                  <span className="syl-bar" style={{ background: unit.color }} />
+                  <span className="syl-unit-label">Unit {unit.num}</span>
+                  <span className="syl-unit-title">{unit.title}</span>
+                  <span className="syl-unit-count">{unit.lessons.length} lessons</span>
+                </div>
+                <div className="syl-lessons">
+                  {unit.lessons.map((lesson) => (
+                    <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="syl-row">
+                      <span className="syl-n">{lesson.n}</span>
+                      <span className="syl-t">
+                        {lesson.title}
+                        <span className="syl-q">"{lesson.question}"</span>
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {activeTab === "lessons" && (
+        <div className="cur-main">
+          {CURRICULUM_UNITS.map((unit) => (
+            <div key={unit.num} className="unit-section">
+              <div className="unit-section-header">
+                <div className="unit-dot" style={{ background: unit.color }} />
+                <div className="unit-section-title">Unit {unit.num}: {unit.title}</div>
+                <div className="unit-section-count">{unit.lessons.length} lessons</div>
+              </div>
+              <div className="lessons-list">
+                {unit.lessons.map((lesson) => (
+                  <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="lesson-row">
+                    <div className="lesson-num-badge" style={{ background: unit.color }}>{lesson.n}</div>
+                    <div className="lesson-body">
+                      <div className="lesson-row-title">{lesson.title}</div>
+                      <div className="lesson-row-question">"{lesson.question}"</div>
+                    </div>
+                    <div className="lesson-meta">
+                      <div className="lesson-duration">⏱ {lesson.duration}</div>
+                      <span className="lesson-ig-btn">✦ Infographic</span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
             </div>
           ))}
         </div>
-      </section>
+      )}
+
+      {activeTab === "sources" && (
+        <div className="cur-main">
+          <div>
+            <h2 className="sec-heading">Source Library</h2>
+            <div className="sec-sub">
+              {sources.length > 0
+                ? `${sources.length} source recordings — every audio source, renamed and linked`
+                : "Source recordings will appear here once imported"}
+            </div>
+          </div>
+          {loadingSources ? (
+            <div className="flex items-center justify-center py-20">
+              <div className="w-8 h-8 border-2 rounded-full animate-spin"
+                style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
+            </div>
+          ) : sources.length > 0 ? (
+            <div className="source-grid">
+              {sources.map((src) => (
+                <div key={src.id} className="source-card">
+                  <div className="source-card-title">
+                    <span className="src-tag">{src.transcript_key || "Source"}</span>
+                    {src.date || "Untitled"}
+                  </div>
+                  {src.source_label_private && (
+                    <div className="source-meta">{src.source_label_private}</div>
+                  )}
+                  {src.audio_source_id && (
+                    <a className="source-listen" href={src.audio_source_id} target="_blank" rel="noopener">
+                      ▶ Listen
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="source-grid">
+              <div className="source-card" style={{ textAlign: "center", padding: "40px 20px" }}>
+                <div className="source-card-title" style={{ marginBottom: "8px" }}>No sources imported yet</div>
+                <div className="sec-sub">Source recordings will appear here after the import process completes.</div>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Footer */}
-      <footer className="px-6 md:px-12 py-12" style={{ borderTop: "1px solid hsl(var(--border))" }}>
+      <footer className="px-6 md:px-12 py-8" style={{ borderTop: "1px solid hsl(var(--border))" }}>
         <div className="max-w-5xl mx-auto flex justify-between items-center">
           <span className="font-display text-lg" style={{ color: "hsl(var(--ink))" }}>Emunah</span>
           <span className="text-xs" style={{ color: "hsl(var(--ink-muted))" }}>
@@ -109,4 +222,10 @@ export default function Home() {
       </footer>
     </div>
   );
+}
+
+function lessonKeyFor(num, lessonByKey) {
+  const apiLesson = lessonByKey[num];
+  if (apiLesson && apiLesson.lesson_key) return apiLesson.lesson_key;
+  return `L${String(num).padStart(2, "0")}`;
 }
