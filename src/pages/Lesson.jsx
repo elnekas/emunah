@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
-import ReactMarkdown from 'react-markdown';
 import Topbar from '@/components/Topbar';
+import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
+import LessonBody from '@/components/lesson/LessonBody';
 
 const LESSON_LABELS = [
   "Emunah?", "Da'at", "Shema", "Who is God", "Unity", "Creation",
@@ -24,7 +25,7 @@ export default function Lesson() {
   const [lesson, setLesson] = useState(null);
   const [allLessons, setAllLessons] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [language, setLanguage] = useState('en');
+  const [mode, setMode] = useState('en');
 
   useEffect(() => {
     const fetchData = async () => {
@@ -70,27 +71,20 @@ export default function Lesson() {
     );
   }
 
-  const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
   const n = lesson.lesson_number || 1;
   const accentColor = LESSON_COLORS[(n - 1) % LESSON_COLORS.length] || "#4f46e5";
 
+  const heroLang = mode === 'es' ? 'es' : 'en';
+  const t = (en, es) => (heroLang === 'es' ? (es || en) : (en || es));
   const title = t(lesson.title_en, lesson.title_es);
+  const titleEs = lesson.title_es;
   const coreQuestion = t(lesson.core_question_en, lesson.core_question_es);
-  const paradigmShift = t(lesson.paradigm_shift_en, lesson.paradigm_shift_es);
-  const article = language === 'es' ? lesson.article_es : lesson.article_en;
-  const orderedSections = language === 'es' ? lesson.ordered_sections_es : lesson.ordered_sections_en;
-  const pullQuote = t(lesson.pull_quote_en, lesson.pull_quote_es);
-  const takeHome = t(lesson.take_home_en, lesson.take_home_es);
-  const tieIn = t(lesson.tie_in_en, lesson.tie_in_es);
-  const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
+  const coreQuestionEs = lesson.core_question_es;
   const heroEyebrow = t(lesson.hero_eyebrow_en, lesson.hero_eyebrow_es);
 
-  // Check if orderedSections is an array of section objects
-  const sections = Array.isArray(orderedSections) ? orderedSections : null;
-
-  // Find prev/next lessons
   const prevLesson = allLessons.find(l => l.lesson_number === n - 1);
   const nextLesson = allLessons.find(l => l.lesson_number === n + 1);
+  const hasEs = !!(lesson.title_es || lesson.article_es);
 
   return (
     <div className="ig-page" style={{ "--ig-gold": accentColor }}>
@@ -105,24 +99,9 @@ export default function Lesson() {
             <span className="ig-bc-sep">›</span>
             <span className="ig-bc-unit">{heroEyebrow || `Lesson ${n}`}</span>
           </div>
-          {lesson.title_es && (
-            <div className="ml-auto flex gap-1">
-              {['en', 'es'].map((lang) => (
-                <button
-                  key={lang}
-                  onClick={() => setLanguage(lang)}
-                  className="px-3 py-1 text-xs font-medium rounded transition-all"
-                  style={{
-                    background: language === lang ? accentColor : "transparent",
-                    color: language === lang ? "#fff" : "hsl(var(--ig-tx3))",
-                    border: `1px solid ${language === lang ? accentColor : "hsl(var(--ig-bdr))"}`,
-                    minHeight: "32px",
-                    minWidth: "40px",
-                  }}
-                >
-                  {lang.toUpperCase()}
-                </button>
-              ))}
+          {hasEs && (
+            <div className="ml-auto">
+              <LanguageModeSwitcher mode={mode} onChange={setMode} accentColor={accentColor} />
             </div>
           )}
         </div>
@@ -141,10 +120,18 @@ export default function Lesson() {
                 </div>
               </div>
               <h1 className="ig-hero-title">{title}</h1>
+              {mode === 'both' && titleEs && titleEs !== title && (
+                <h2 className="ig-hero-sub" style={{ fontSize: "clamp(20px, 3.5vw, 28px)", color: "hsl(var(--ig-tx3))", marginBottom: "14px" }}>
+                  {titleEs}
+                </h2>
+              )}
               {coreQuestion && (
                 <div className="ig-hero-cq" style={{ borderColor: `${accentColor}55`, borderLeftColor: accentColor, background: `${accentColor}1a` }}>
                   <div className="lbl" style={{ color: accentColor }}>✦ Core Question</div>
                   <div className="txt">{coreQuestion}</div>
+                  {mode === 'both' && coreQuestionEs && coreQuestionEs !== coreQuestion && (
+                    <div className="txt" style={{ marginTop: "8px", color: "hsl(var(--ig-tx3))" }}>{coreQuestionEs}</div>
+                  )}
                 </div>
               )}
             </div>
@@ -174,111 +161,20 @@ export default function Lesson() {
 
       {/* Content */}
       <div className="ig-content">
-        {/* Paradigm shift */}
-        {paradigmShift && (
-          <div className="breakthrough" style={{ borderColor: `${accentColor}55`, background: `linear-gradient(135deg, ${accentColor}12, ${accentColor}05)` }}>
-            <div className="bt-label" style={{ color: accentColor }}>✦ Paradigm Shift</div>
-            <div className="bt-text">{paradigmShift}</div>
-          </div>
-        )}
-
-        {/* Sections (structured) or Article (markdown fallback) */}
-        {sections && sections.length > 0 ? (
-          sections.map((sec, idx) => (
-            <div key={idx} className="section">
-              <div className="section-header">
-                <div className="section-num" style={{ color: accentColor, borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
-                  {idx + 1}
-                </div>
-                <div className="section-title">{sec.heading || sec.title_en}</div>
-              </div>
-              <div className="section-body">
-                {sec.illustration_url && (
-                  <div className="sec-fig">
-                    <img src={sec.illustration_url} alt="" loading="lazy" />
-                  </div>
-                )}
-                {sec.body_html ? (
-                  <div dangerouslySetInnerHTML={{ __html: sec.body_html }} />
-                ) : sec.body || sec.body_en ? (
-                  <p>{sec.body || sec.body_en}</p>
-                ) : null}
-                {sec.diagram_url && (
-                  <figure className="diag">
-                    <div className="diag-frame">
-                      <img src={sec.diagram_url} alt="" loading="lazy" />
-                    </div>
-                    {sec.diagram_caption && <figcaption className="diag-cap">{sec.diagram_caption}</figcaption>}
-                  </figure>
-                )}
-                {sec.pull_quote && (
-                  <div className="th-quote">{sec.pull_quote}</div>
-                )}
-                {sec.glossary && Array.isArray(sec.glossary) && sec.glossary.length > 0 && (
-                  <div className="mt-3">
-                    {sec.glossary.map((g, gi) => (
-                      <div key={gi} className="gloss-item">
-                        <span className="gloss-term">{g.term}</span>
-                        <span className="gloss-def">{g.definition}</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
+        {mode === 'both' ? (
+          <div className="bilingual-grid">
+            <div className="bilingual-col">
+              <div className="bilingual-col-label">English</div>
+              <LessonBody lesson={lesson} language="en" accentColor={accentColor} />
             </div>
-          ))
-        ) : article ? (
-          <div className="section">
-            <div className="section-body">
-              <ReactMarkdown className="prose-emunah">{article}</ReactMarkdown>
+            <div className="bilingual-rule" />
+            <div className="bilingual-col">
+              <div className="bilingual-col-label">Español</div>
+              <LessonBody lesson={lesson} language="es" accentColor={accentColor} />
             </div>
           </div>
         ) : (
-          <div className="section">
-            <div className="section-body">
-              <p style={{ color: "hsl(var(--ig-tx3))", fontStyle: "italic" }}>
-                This lesson's content is being prepared from the source transcripts. Check back soon.
-              </p>
-            </div>
-          </div>
-        )}
-
-        {/* Pull quote (lesson-level) */}
-        {pullQuote && !sections && (
-          <div className="th-quote">{pullQuote}</div>
-        )}
-
-        {/* Take home */}
-        {takeHome && (
-          <div className="takehome" style={{ borderColor: `${accentColor}55`, background: `${accentColor}1a` }}>
-            <div className="th-label" style={{ color: accentColor }}>✦ Take Home</div>
-            <div dangerouslySetInnerHTML={{ __html: takeHome }} />
-          </div>
-        )}
-
-        {/* Course tie-in */}
-        {tieIn && (
-          <div className="course-tie">
-            <div className="th-label" style={{ color: accentColor }}>→ How this moves the course along</div>
-            <div dangerouslySetInnerHTML={{ __html: tieIn }} />
-          </div>
-        )}
-
-        {/* Glossary (lesson-level) */}
-        {glossary && typeof glossary === "object" && !Array.isArray(glossary) && Object.keys(glossary).length > 0 && (
-          <div className="section mt-5">
-            <div className="section-header">
-              <div className="section-title">Glossary</div>
-            </div>
-            <div className="section-body">
-              {Object.entries(glossary).map(([term, def]) => (
-                <div key={term} className="gloss-item">
-                  <span className="gloss-term">{term}</span>
-                  <span className="gloss-def">{def}</span>
-                </div>
-              ))}
-            </div>
-          </div>
+          <LessonBody lesson={lesson} language={mode} accentColor={accentColor} />
         )}
 
         {/* Audio */}

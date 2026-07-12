@@ -204,10 +204,59 @@
 
   /* === Lesson Infographic Page === */
   .ig-page {
-    background: hsl(var(--ig-bg));
+    background: hsl(var(--bg));
     color: hsl(var(--ig-tx));
     min-height: 100vh;
     padding-top: 52px;
+  }
+
+  /* === Bilingual side-by-side === */
+  .bilingual-grid {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 0;
+    align-items: start;
+  }
+  .bilingual-col {
+    padding: 0 20px;
+    min-width: 0;
+  }
+  .bilingual-col:first-child {
+    padding-left: 0;
+  }
+  .bilingual-col:last-child {
+    padding-right: 0;
+  }
+  .bilingual-rule {
+    background: hsl(var(--ig-bdr2));
+    width: 1px;
+    align-self: stretch;
+  }
+  .bilingual-col-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: hsl(var(--ig-tx3));
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid hsl(var(--ig-bdr));
+  }
+  @media (max-width: 860px) {
+    .bilingual-grid {
+      grid-template-columns: 1fr;
+    }
+    .bilingual-rule {
+      display: none;
+    }
+    .bilingual-col {
+      padding: 0;
+    }
+    .bilingual-col + .bilingual-col {
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid hsl(var(--ig-bdr));
+    }
   }
 
   .ig-header {
