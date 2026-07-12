@@ -1,0 +1,134 @@
+{
+  "name": "SourceChunk",
+  "type": "object",
+  "properties": {
+    "chunk_id": {
+      "type": "string",
+      "unique": true
+    },
+    "transcript_key": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "sentence_start": {
+      "type": "number"
+    },
+    "sentence_end": {
+      "type": "number"
+    },
+    "word_count": {
+      "type": "number"
+    },
+    "excerpt_original": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "language_profile": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "destination_lesson_key": {
+      "type": "string"
+    },
+    "primary_beat": {
+      "type": "number"
+    },
+    "secondary_beats": {
+      "type": "object"
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "PRIMARY_SOURCE",
+        "SECONDARY_SUPPORT",
+        "ALREADY_COVERED_ALTERNATE_WORDING",
+        "EDITORIAL_REVIEW"
+      ]
+    },
+    "duplicate_of_chunk_id": {
+      "type": "string"
+    },
+    "routing_score": {
+      "type": "number",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "editorial_note": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "human_routing_status": {
+      "type": "string",
+      "enum": [
+        "unresolved",
+        "accepted",
+        "moved",
+        "merged",
+        "alternate"
+      ],
+      "default": "unresolved",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "chunk_id",
+    "transcript_key"
+  ]
+}

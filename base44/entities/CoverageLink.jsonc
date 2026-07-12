@@ -1,0 +1,61 @@
+{
+  "name": "CoverageLink",
+  "type": "object",
+  "properties": {
+    "chunk_id": {
+      "type": "string"
+    },
+    "lesson_key": {
+      "type": "string"
+    },
+    "beat_number": {
+      "type": "number"
+    },
+    "final_section_id_en": {
+      "type": "string"
+    },
+    "final_section_id_es": {
+      "type": "string"
+    },
+    "treatment": {
+      "type": "string",
+      "enum": [
+        "FULL",
+        "MERGED",
+        "RECAP",
+        "ALTERNATE",
+        "OMIT_ADMIN"
+      ]
+    },
+    "absorbed_by_chunk_id": {
+      "type": "string"
+    },
+    "editorial_comment": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "verified_en": {
+      "type": "boolean",
+      "default": false
+    },
+    "verified_es": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "chunk_id",
+    "lesson_key"
+  ]
+}

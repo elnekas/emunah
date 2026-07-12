@@ -1,0 +1,240 @@
+{
+  "name": "LessonContent",
+  "type": "object",
+  "properties": {
+    "lesson_number": {
+      "type": "number"
+    },
+    "lesson_key": {
+      "type": "string",
+      "unique": true
+    },
+    "course_key": {
+      "type": "string"
+    },
+    "slug_en": {
+      "type": "string"
+    },
+    "slug_es": {
+      "type": "string"
+    },
+    "title_en": {
+      "type": "string"
+    },
+    "title_es": {
+      "type": "string"
+    },
+    "hero_eyebrow_en": {
+      "type": "string"
+    },
+    "hero_eyebrow_es": {
+      "type": "string"
+    },
+    "core_question_en": {
+      "type": "string"
+    },
+    "core_question_es": {
+      "type": "string"
+    },
+    "paradigm_shift_en": {
+      "type": "string"
+    },
+    "paradigm_shift_es": {
+      "type": "string"
+    },
+    "ordered_sections_en": {
+      "type": "object"
+    },
+    "ordered_sections_es": {
+      "type": "object"
+    },
+    "article_en": {
+      "type": "string"
+    },
+    "article_es": {
+      "type": "string"
+    },
+    "illustration": {
+      "type": "object"
+    },
+    "diagram": {
+      "type": "object"
+    },
+    "glossary_en": {
+      "type": "object"
+    },
+    "glossary_es": {
+      "type": "object"
+    },
+    "pull_quote_en": {
+      "type": "string"
+    },
+    "pull_quote_es": {
+      "type": "string"
+    },
+    "take_home_en": {
+      "type": "string"
+    },
+    "take_home_es": {
+      "type": "string"
+    },
+    "tie_in_en": {
+      "type": "string"
+    },
+    "tie_in_es": {
+      "type": "string"
+    },
+    "audio_url": {
+      "type": "string"
+    },
+    "teacher_notes": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "prerequisites_teacher": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "prerequisites_student_en": {
+      "type": "string"
+    },
+    "prerequisites_student_es": {
+      "type": "string"
+    },
+    "source_skeleton_path": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "source_word_count": {
+      "type": "number",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "final_word_count_en": {
+      "type": "number"
+    },
+    "final_word_count_es": {
+      "type": "number"
+    },
+    "coverage_status": {
+      "type": "string",
+      "enum": [
+        "not_imported",
+        "imported",
+        "review_needed",
+        "verified"
+      ],
+      "default": "not_imported"
+    },
+    "editorial_status": {
+      "type": "string",
+      "enum": [
+        "source_skeleton",
+        "prose_draft",
+        "editorial_review",
+        "approved"
+      ],
+      "default": "source_skeleton"
+    },
+    "prose_status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "drafting",
+        "ready_for_review",
+        "approved"
+      ],
+      "default": "not_started"
+    },
+    "infographic_status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "brief_ready",
+        "in_production",
+        "ready_for_review",
+        "approved"
+      ],
+      "default": "not_started"
+    },
+    "teacher_notes_status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "drafting",
+        "ready_for_review",
+        "approved"
+      ],
+      "default": "not_started"
+    },
+    "translation_status": {
+      "type": "string",
+      "enum": [
+        "not_started",
+        "in_progress",
+        "ready_for_review",
+        "approved"
+      ],
+      "default": "not_started"
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": [
+        "unpublished",
+        "ready_for_publish",
+        "published"
+      ],
+      "default": "unpublished"
+    },
+    "content_version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "lesson_key",
+    "course_key"
+  ]
+}

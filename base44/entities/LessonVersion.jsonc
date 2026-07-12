@@ -1,0 +1,69 @@
+{
+  "name": "LessonVersion",
+  "type": "object",
+  "properties": {
+    "lesson_key": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en",
+        "es",
+        "mixed"
+      ]
+    },
+    "body": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_coverage_snapshot": {
+      "type": "object",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "legacy",
+        "source_draft",
+        "prose_draft",
+        "reviewed",
+        "approved"
+      ]
+    }
+  },
+  "required": [
+    "lesson_key",
+    "version",
+    "language"
+  ]
+}

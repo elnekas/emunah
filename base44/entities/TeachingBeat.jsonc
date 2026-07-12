@@ -1,0 +1,49 @@
+{
+  "name": "TeachingBeat",
+  "type": "object",
+  "properties": {
+    "lesson_key": {
+      "type": "string"
+    },
+    "beat_number": {
+      "type": "number"
+    },
+    "plan_text_en": {
+      "type": "string"
+    },
+    "plan_text_es": {
+      "type": "string"
+    },
+    "editorial_notes": {
+      "type": "string",
+      "rls": {
+        "read": {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        "write": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "source_status": {
+      "type": "string",
+      "enum": [
+        "SUPPORTED",
+        "THIN",
+        "OVERLOADED",
+        "DEVELOP_OR_REROUTE"
+      ]
+    },
+    "sort_order": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "lesson_key",
+    "beat_number"
+  ]
+}

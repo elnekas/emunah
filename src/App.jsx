@@ -1,12 +1,22 @@
 import { Toaster } from "@/components/ui/toaster"
 import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClientInstance } from '@/lib/query-client'
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
 import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
+import Curriculum from './pages/Curriculum';
+import Lesson from './pages/Lesson';
+import EditorDashboard from './pages/editor/EditorDashboard';
+import EditorLessons from './pages/editor/EditorLessons';
+import EditorLessonWorkspace from './pages/editor/EditorLessonWorkspace';
+import EditorReview from './pages/editor/EditorReview';
+import EditorVersions from './pages/editor/EditorVersions';
+import EditorImport from './pages/editor/EditorImport';
+import EditorLayout from './components/editor/EditorLayout';
+import ProtectedRoute from '@/components/ProtectedRoute';
 // Add page imports here
 
 const AuthenticatedApp = () => {
@@ -36,6 +46,18 @@ const AuthenticatedApp = () => {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/curriculum" element={<Curriculum />} />
+      <Route path="/lesson/:lessonKey" element={<Lesson />} />
+      <Route element={<ProtectedRoute unauthenticatedElement={<Navigate to="/login" replace />} />}>
+        <Route element={<EditorLayout />}>
+          <Route path="/editor" element={<EditorDashboard />} />
+          <Route path="/editor/lessons" element={<EditorLessons />} />
+          <Route path="/editor/lessons/:lessonKey" element={<EditorLessonWorkspace />} />
+          <Route path="/editor/review" element={<EditorReview />} />
+          <Route path="/editor/versions" element={<EditorVersions />} />
+          <Route path="/editor/import" element={<EditorImport />} />
+        </Route>
+      </Route>
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );
