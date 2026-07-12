@@ -65,7 +65,7 @@ export default function Login() {
       </div>
 
       {error && (
-        <div className="mb-4 p-3 rounded-lg bg-destructive/10 text-destructive text-sm">
+        <div className="mb-4 p-3 rounded-sm bg-destructive/10 text-destructive text-sm">
           {error}
         </div>
       )}

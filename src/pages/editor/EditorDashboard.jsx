@@ -46,12 +46,12 @@ export default function EditorDashboard() {
   }, []);
 
   if (loading) return <div className="p-8 text-muted-foreground">Loading coverage data…</div>;
-  if (error) return <div className="p-8 text-red-600">Error: {error}</div>;
+  if (error) return <div className="p-8 text-destructive">Error: {error}</div>;
 
   const cards = [
     { label: 'Transcripts', value: stats.transcripts },
     { label: 'Source Chunks', value: stats.chunks },
-    { label: 'Source Words', value: stats.words },
+    { label: 'Source Words', value: stats.words.toLocaleString() },
     { label: 'Lessons', value: stats.lessons },
     { label: 'Alternates', value: stats.alternates },
     { label: 'Unresolved Reviews', value: stats.unresolved },
@@ -62,13 +62,13 @@ export default function EditorDashboard() {
 
   return (
     <div className="p-8">
-      <h1 className="font-display text-3xl font-light mb-2" style={{ color: 'hsl(0 0% 10%)' }}>Coverage Dashboard</h1>
-      <p className="text-sm mb-8" style={{ color: 'hsl(30 12% 48%)' }}>Editorial foundation overview</p>
+      <h1 className="font-body text-base font-medium text-foreground mb-1">Coverage Dashboard</h1>
+      <p className="text-sm text-muted-foreground mb-8">Editorial foundation overview</p>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {cards.map((card) => (
-          <div key={card.label} className="border rounded-sm p-6" style={{ borderColor: 'hsl(30 12% 48% / 0.15)', background: 'hsl(40 33% 99%)' }}>
-            <p className="text-xs tracking-[0.15em] uppercase mb-2" style={{ color: 'hsl(30 12% 48%)' }}>{card.label}</p>
-            <p className="font-display text-4xl font-light" style={{ color: 'hsl(0 0% 10%)' }}>{card.value}</p>
+          <div key={card.label} className="emunah-surface p-5">
+            <p className="emunah-eyebrow-wide mb-2">{card.label}</p>
+            <p className="font-body text-2xl font-light text-foreground">{card.value}</p>
           </div>
         ))}
       </div>

@@ -17,8 +17,8 @@ export default function EditorLayout() {
 
   if (isLoadingAuth) {
     return (
-      <div className="fixed inset-0 flex items-center justify-center" style={{ background: 'hsl(40 33% 96.5%)' }}>
-        <div className="w-8 h-8 border-4 border-stone-200 border-t-stone-800 rounded-full animate-spin" />
+      <div className="fixed inset-0 flex items-center justify-center bg-background">
+        <div className="w-8 h-8 border-4 border-secondary border-t-foreground rounded-full animate-spin" />
       </div>
     );
   }
@@ -28,11 +28,11 @@ export default function EditorLayout() {
   }
 
   return (
-    <div className="min-h-screen flex" style={{ background: 'hsl(40 33% 96.5%)' }}>
-      <aside className="w-64 border-r flex flex-col shrink-0" style={{ borderColor: 'hsl(30 12% 48% / 0.15)', background: 'hsl(40 33% 99%)' }}>
+    <div className="emunah-shell emunah-editor flex">
+      <aside className="w-64 border-r flex flex-col shrink-0 border-border" style={{ background: 'hsl(var(--parchment-raised))' }}>
         <div className="p-6">
-          <h2 className="font-display text-2xl font-light" style={{ color: 'hsl(0 0% 10%)' }}>Emunah</h2>
-          <p className="text-xs tracking-[0.2em] uppercase mt-1" style={{ color: 'hsl(30 12% 48%)' }}>Editorial</p>
+          <h2 className="font-display text-xl font-light text-foreground">Emunah</h2>
+          <p className="emunah-eyebrow-tight mt-1">Editorial</p>
         </div>
         <nav className="px-3 flex-1">
           {navItems.map((item) => {
@@ -42,8 +42,11 @@ export default function EditorLayout() {
               <Link
                 key={item.to}
                 to={item.to}
-                className={`flex items-center gap-3 px-3 py-3 rounded-sm text-sm transition-colors ${isActive ? 'bg-secondary text-secondary-foreground' : 'text-muted-foreground hover:bg-secondary/50'}`}
-                style={{ minHeight: '44px' }}
+                className={`flex items-center gap-3 px-3 py-2.5 rounded-sm text-sm transition-colors min-h-[44px] ${
+                  isActive
+                    ? 'bg-secondary text-secondary-foreground'
+                    : 'text-muted-foreground hover:bg-secondary/50'
+                }`}
               >
                 <Icon className="w-4 h-4" />
                 {item.label}
@@ -51,8 +54,8 @@ export default function EditorLayout() {
             );
           })}
         </nav>
-        <div className="p-3 border-t" style={{ borderColor: 'hsl(30 12% 48% / 0.15)' }}>
-          <Link to="/" className="flex items-center gap-3 px-3 py-3 text-sm text-muted-foreground hover:bg-secondary/50 rounded-sm" style={{ minHeight: '44px' }}>
+        <div className="p-3 border-t border-border">
+          <Link to="/" className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:bg-secondary/50 rounded-sm min-h-[44px]">
             <ArrowLeft className="w-4 h-4" />
             Back to Site
           </Link>

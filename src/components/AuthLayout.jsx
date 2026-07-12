@@ -1,17 +1,17 @@
 import React from "react";
+import TerraFrame from "@/components/TerraFrame";
 
 export default function AuthLayout({ icon: Icon, title, subtitle, footer, children }) {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background px-4">
-      <div className="w-full max-w-md">
+    <div className="emunah-shell flex items-center justify-center px-4">
+      <TerraFrame />
+      <div className="relative z-[1] w-full max-w-sm">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary mb-4">
-            <Icon className="w-7 h-7 text-primary-foreground" aria-hidden="true" />
-          </div>
-          <h1 className="text-3xl font-bold tracking-tight text-foreground">{title}</h1>
-          {subtitle && <p className="text-muted-foreground mt-2">{subtitle}</p>}
+          <Icon className="w-6 h-6 mx-auto mb-4 text-muted-foreground" aria-hidden="true" />
+          <h1 className="font-display text-3xl font-light text-foreground tracking-tight">{title}</h1>
+          {subtitle && <p className="text-sm text-muted-foreground mt-2">{subtitle}</p>}
         </div>
-        <div className="bg-card rounded-2xl shadow-sm border border-border p-8">
+        <div className="emunah-surface p-8">
           {children}
         </div>
         {footer && (

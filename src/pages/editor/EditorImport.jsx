@@ -38,21 +38,21 @@ export default function EditorImport() {
 
   return (
     <div className="p-8 max-w-4xl">
-      <h1 className="font-display text-3xl font-light mb-2" style={{ color: 'hsl(0 0% 10%)' }}>Import Corpus</h1>
-      <p className="text-sm mb-8" style={{ color: 'hsl(30 12% 48%)' }}>
+      <h1 className="font-body text-base font-medium text-foreground mb-1">Import Corpus</h1>
+      <p className="text-sm text-muted-foreground mb-8">
         Paste structured JSON (entity-by-entity). Preview first, then commit. Duplicate chunk_ids are rejected; orphans are reported.
       </p>
 
       <div className="mb-4">
-        <label className="text-xs tracking-[0.15em] uppercase block mb-2" style={{ color: 'hsl(30 12% 48%)' }}>
+        <label className="emunah-eyebrow-wide block mb-2">
           <FileJson className="w-3.5 h-3.5 inline mr-1" /> JSON Payload
         </label>
         <textarea
           value={jsonInput}
           onChange={(e) => setJsonInput(e.target.value)}
           placeholder={`{\n  "courses": [],\n  "lessons": [],\n  "teaching_beats": [],\n  "transcripts": [],\n  "chunks": [],\n  "coverage_links": [],\n  "lesson_versions": []\n}`}
-          className="w-full h-64 border rounded-sm p-4 font-mono text-xs bg-background"
-          style={{ borderColor: 'hsl(30 12% 48% / 0.2)', color: 'hsl(0 0% 10%)' }}
+          className="w-full h-64 border rounded-sm p-4 font-mono text-xs bg-background text-foreground"
+          style={{ borderColor: 'hsl(var(--accent) / 0.2)' }}
         />
       </div>
 
@@ -60,16 +60,14 @@ export default function EditorImport() {
         <button
           onClick={handlePreview}
           disabled={!jsonInput.trim()}
-          className="px-4 py-2 text-sm border rounded-sm disabled:opacity-50 hover:bg-secondary/50 transition-colors"
-          style={{ borderColor: 'hsl(30 12% 48% / 0.3)', color: 'hsl(0 0% 10%)', minHeight: '44px' }}
+          className="px-4 py-2 text-sm border rounded-sm disabled:opacity-50 hover:bg-secondary/50 transition-colors border-border text-foreground min-h-[44px]"
         >
           Preview
         </button>
         <button
           onClick={handleCommit}
           disabled={!jsonInput.trim() || committing}
-          className="px-4 py-2 text-sm rounded-sm disabled:opacity-50 transition-colors flex items-center gap-2"
-          style={{ background: 'hsl(0 0% 10%)', color: 'hsl(40 33% 96.5%)', minHeight: '44px' }}
+          className="px-4 py-2 text-sm rounded-sm disabled:opacity-50 transition-colors flex items-center gap-2 bg-foreground text-background min-h-[44px]"
         >
           <Upload className="w-4 h-4" />
           {committing ? 'Committing…' : 'Commit Import'}
@@ -77,34 +75,34 @@ export default function EditorImport() {
       </div>
 
       {error && (
-        <div className="border rounded-sm p-4 mb-6 flex items-start gap-3" style={{ borderColor: 'hsl(0 84% 60% / 0.3)', background: 'hsl(0 84% 60% / 0.05)' }}>
-          <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'hsl(0 84% 50%)' }} />
+        <div className="border-l-2 p-4 mb-6 flex items-start gap-3" style={{ borderColor: 'hsl(var(--destructive) / 0.4)', background: 'hsl(var(--destructive) / 0.05)' }}>
+          <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5 text-destructive" />
           <div>
-            <p className="text-sm font-medium" style={{ color: 'hsl(0 84% 40%)' }}>Error</p>
-            <p className="text-sm mt-1" style={{ color: 'hsl(0 84% 30%)' }}>{error}</p>
+            <p className="text-sm font-medium text-destructive">Error</p>
+            <p className="text-sm mt-1 text-destructive" style={{ opacity: 0.8 }}>{error}</p>
           </div>
         </div>
       )}
 
       {preview && (
-        <div className="border rounded-sm p-5 mb-6" style={{ borderColor: 'hsl(30 12% 48% / 0.15)', background: 'hsl(40 33% 99%)' }}>
-          <h3 className="font-display text-lg font-light mb-4" style={{ color: 'hsl(0 0% 10%)' }}>Preview</h3>
+        <div className="emunah-surface p-5 mb-6">
+          <h3 className="font-body text-sm font-medium mb-4 text-foreground">Preview</h3>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
             {Object.entries(preview.counts).map(([key, count]) => (
-              <div key={key} className="border rounded-sm p-3" style={{ borderColor: 'hsl(30 12% 48% / 0.1)' }}>
-                <p className="text-xs tracking-wide uppercase" style={{ color: 'hsl(30 12% 48%)' }}>{key.replace(/_/g, ' ')}</p>
-                <p className="font-display text-2xl font-light" style={{ color: 'hsl(0 0% 10%)' }}>{count}</p>
+              <div key={key} className="emunah-surface-muted p-3">
+                <p className="emunah-eyebrow-wide text-xs">{key.replace(/_/g, ' ')}</p>
+                <p className="font-body text-xl font-light text-foreground">{count}</p>
               </div>
             ))}
           </div>
 
           {preview.duplicates.length > 0 && (
             <div className="mb-4">
-              <p className="text-sm font-medium mb-2 flex items-center gap-2" style={{ color: 'hsl(0 84% 40%)' }}>
+              <p className="text-sm font-medium mb-2 flex items-center gap-2 text-destructive">
                 <AlertTriangle className="w-4 h-4" /> Duplicates ({preview.duplicates.length})
               </p>
-              <ul className="text-xs space-y-1 ml-6" style={{ color: 'hsl(0 84% 30%)' }}>
+              <ul className="text-xs space-y-1 ml-6 text-destructive" style={{ opacity: 0.8 }}>
                 {preview.duplicates.map((d, i) => <li key={i}>• {d.chunk_id}: {d.message}</li>)}
               </ul>
             </div>
@@ -112,17 +110,17 @@ export default function EditorImport() {
 
           {preview.orphans.length > 0 && (
             <div>
-              <p className="text-sm font-medium mb-2" style={{ color: 'hsl(30 80% 40%)' }}>
+              <p className="text-sm font-medium mb-2 text-earth">
                 Orphans ({preview.orphans.length})
               </p>
-              <ul className="text-xs space-y-1 ml-6" style={{ color: 'hsl(30 12% 40%)' }}>
+              <ul className="text-xs space-y-1 ml-6 text-earth" style={{ opacity: 0.8 }}>
                 {preview.orphans.map((o, i) => <li key={i}>• {o.entity} — {o.message}</li>)}
               </ul>
             </div>
           )}
 
           {preview.duplicates.length === 0 && preview.orphans.length === 0 && (
-            <p className="text-sm flex items-center gap-2" style={{ color: 'hsl(140 60% 40%)' }}>
+            <p className="text-sm flex items-center gap-2 text-moss">
               <CheckCircle className="w-4 h-4" /> No issues detected. Ready to commit.
             </p>
           )}
@@ -130,13 +128,13 @@ export default function EditorImport() {
       )}
 
       {commitResult && (
-        <div className="border rounded-sm p-5" style={{ borderColor: 'hsl(140 60% 40% / 0.3)', background: 'hsl(140 60% 40% / 0.05)' }}>
-          <h3 className="font-display text-lg font-light mb-4 flex items-center gap-2" style={{ color: 'hsl(0 0% 10%)' }}>
-            <CheckCircle className="w-5 h-5" style={{ color: 'hsl(140 60% 40%)' }} /> Import Complete
+        <div className="border-l-2 p-5" style={{ borderColor: 'hsl(var(--moss) / 0.4)', background: 'hsl(var(--moss) / 0.05)' }}>
+          <h3 className="font-body text-sm font-medium mb-4 flex items-center gap-2 text-foreground">
+            <CheckCircle className="w-5 h-5 text-moss" /> Import Complete
           </h3>
           <div className="space-y-2">
             {Object.entries(commitResult).map(([entity, counts]) => (
-              <div key={entity} className="flex justify-between text-sm" style={{ color: 'hsl(0 0% 10%)' }}>
+              <div key={entity} className="flex justify-between text-sm text-foreground">
                 <span className="capitalize">{entity.replace(/_/g, ' ')}</span>
                 <span>{counts.created} created, {counts.updated} updated</span>
               </div>

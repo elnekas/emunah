@@ -23,9 +23,8 @@ export default function EditorVersions() {
   }, []);
 
   if (loading) return <div className="p-8 text-muted-foreground">Loading versions…</div>;
-  if (error) return <div className="p-8 text-red-600">Error: {error}</div>;
+  if (error) return <div className="p-8 text-destructive">Error: {error}</div>;
 
-  // Group by lesson_key
   const grouped = versions.reduce((acc, v) => {
     if (!acc[v.lesson_key]) acc[v.lesson_key] = [];
     acc[v.lesson_key].push(v);
@@ -34,8 +33,8 @@ export default function EditorVersions() {
 
   return (
     <div className="p-8 max-w-5xl">
-      <h1 className="font-display text-3xl font-light mb-2" style={{ color: 'hsl(0 0% 10%)' }}>Version History</h1>
-      <p className="text-sm mb-8" style={{ color: 'hsl(30 12% 48%)' }}>Legacy and draft versions for comparison — these never overwrite live LessonContent</p>
+      <h1 className="font-body text-base font-medium text-foreground mb-1">Version History</h1>
+      <p className="text-sm text-muted-foreground mb-8">Legacy and draft versions for comparison — these never overwrite live LessonContent</p>
 
       {versions.length === 0 ? (
         <p className="text-sm text-muted-foreground">No version records stored.</p>
@@ -43,30 +42,29 @@ export default function EditorVersions() {
         <div className="space-y-6">
           {Object.entries(grouped).map(([lessonKey, lessonVersions]) => (
             <div key={lessonKey}>
-              <h2 className="font-mono text-sm mb-3" style={{ color: 'hsl(30 12% 48%)' }}>{lessonKey}</h2>
+              <h2 className="font-mono text-sm mb-3 text-muted-foreground">{lessonKey}</h2>
               <div className="space-y-2">
                 {lessonVersions.map((v) => (
-                  <div key={v.id} className="border rounded-sm p-4" style={{ borderColor: 'hsl(30 12% 48% / 0.15)', background: 'hsl(40 33% 99%)' }}>
+                  <div key={v.id} className="emunah-surface p-4">
                     <div className="flex items-center justify-between gap-3">
                       <div className="flex items-center gap-3">
-                        <span className="font-display text-lg font-light" style={{ color: 'hsl(0 0% 10%)' }}>v{v.version}</span>
-                        <span className="text-xs" style={{ color: 'hsl(30 12% 48%)' }}>{v.language}</span>
-                        {v.created_at && <span className="text-xs" style={{ color: 'hsl(30 12% 48% / 0.6)' }}>{v.created_at}</span>}
+                        <span className="font-body text-base font-light text-foreground">v{v.version}</span>
+                        <span className="text-xs text-muted-foreground">{v.language}</span>
+                        {v.created_at && <span className="text-xs text-muted-foreground" style={{ opacity: 0.6 }}>{v.created_at}</span>}
                       </div>
                       <div className="flex items-center gap-2">
                         {v.status && <StatusBadge value={v.status} />}
                         <button
                           onClick={() => setExpandedId(expandedId === v.id ? null : v.id)}
-                          className="text-xs underline"
-                          style={{ color: 'hsl(30 12% 48%)' }}
+                          className="text-xs underline text-muted-foreground hover:text-foreground transition-colors"
                         >
                           {expandedId === v.id ? 'Hide' : 'View'} Body
                         </button>
                       </div>
                     </div>
                     {expandedId === v.id && v.body && (
-                      <div className="mt-4 border-t pt-4" style={{ borderColor: 'hsl(30 12% 48% / 0.1)' }}>
-                        <pre className="text-xs whitespace-pre-wrap font-body" style={{ color: 'hsl(0 0% 10%)' }}>{v.body}</pre>
+                      <div className="mt-4 border-t pt-4" style={{ borderColor: 'hsl(var(--accent) / 0.1)' }}>
+                        <pre className="text-xs whitespace-pre-wrap font-body text-foreground">{v.body}</pre>
                       </div>
                     )}
                     {expandedId === v.id && !v.body && (
