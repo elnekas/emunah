@@ -3,7 +3,7 @@ import { base44 } from '@/api/base44Client';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 
 const blockId = (index = 0) => `${Date.now()}-${index}-${Math.random().toString(36).slice(2, 7)}`;
-const defaultImageStyle = 'Modern ethereal editorial illustration inspired by a luminous watercolor architectural painting of the Beit Hamikdash: sophisticated contemporary composition, layered watercolor washes over crisp architectural linework, floating dimensional symbolic objects, warm Jerusalem stone, parchment, gold, coral, indigo and turquoise accents, soft cinematic global illumination, atmospheric depth, expressive movement, elegant negative space, premium educational infographic quality, no written words, no letters, landscape 4:3';
+const defaultImageStyle = 'Modern ethereal editorial illustration with sophisticated contemporary composition, luminous layered watercolor washes, crisp hand-drawn linework, floating dimensional symbolic objects, warm parchment, mineral gold, coral, indigo and turquoise accents, soft cinematic global illumination, atmospheric depth, expressive movement, elegant negative space, premium educational infographic quality, no written words, no letters, landscape 4:3. Depict only the specific concept described in the block prompt. Do not depict the Beit Hamikdash, a temple, Jerusalem, columns, courtyards, or monumental religious architecture unless that exact subject is explicitly required by the block concept.';
 
 const planSchema = {
   type: 'object',
@@ -34,7 +34,7 @@ export default function useInfographicEditor(lesson, onSaved) {
   const [draft, setDraft] = useState({
     title: stored.title || lesson.title_en || '',
     subtitle: stored.subtitle || lesson.take_home_en || '',
-    image_style: stored.image_style || defaultImageStyle,
+    image_style: stored.image_style?.includes('Beit Hamikdash') ? defaultImageStyle : (stored.image_style || defaultImageStyle),
     blocks: stored.blocks || [],
   });
   const [busy, setBusy] = useState('');
