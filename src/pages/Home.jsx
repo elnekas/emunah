@@ -6,10 +6,10 @@ import { CURRICULUM_UNITS, LESSON_LABELS, CURRICULUM_STATS } from "@/data/curric
 
 const HERO_IMAGE = "https://media.base44.com/images/public/69b7ce97ba10383cab6b7215/5a6e5b721_generated_image.png";
 const UNIT_ART = [
-  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/679e1c675_generated_image.png",
-  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/4b469d31b_generated_image.png",
-  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/41a20fe18_generated_image.png",
-];
+"https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/679e1c675_generated_image.png",
+"https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/4b469d31b_generated_image.png",
+"https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/41a20fe18_generated_image.png"];
+
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState("overview");
@@ -18,18 +18,18 @@ export default function Home() {
   const [loadingSources, setLoadingSources] = useState(false);
 
   useEffect(() => {
-    base44.entities.LessonContent.list()
-      .then(setApiLessons)
-      .catch(() => {});
+    base44.entities.LessonContent.list().
+    then(setApiLessons).
+    catch(() => {});
   }, []);
 
   useEffect(() => {
     if (activeTab !== "sources") return;
     setLoadingSources(true);
-    base44.entities.SourceTranscript.list()
-      .then(setSources)
-      .catch(() => {})
-      .finally(() => setLoadingSources(false));
+    base44.entities.SourceTranscript.list().
+    then(setSources).
+    catch(() => {}).
+    finally(() => setLoadingSources(false));
   }, [activeTab]);
 
   const lessonByKey = {};
@@ -47,16 +47,16 @@ export default function Home() {
           <h1 className="cur-header-title">The Architecture<br />of <em>Emunah</em></h1>
           <div className="cur-header-eyebrow">Complete Curriculum | Rabbi Daniel Elnecave | Jerusalem</div>
           <div className="cur-stats">
-            {[...CURRICULUM_STATS, { num: "39", label: "Sources" }].map((s, index) => (
-              <div key={`${s.label}-${index}`} className="cur-stat">
+            {[...CURRICULUM_STATS, { num: "39", label: "Sources" }].map((s, index) =>
+            <div key={`${s.label}-${index}`} className="cur-stat">
                 <div className="cur-stat-num">{s.num}</div>
                 <div className="cur-stat-label">{s.label}</div>
               </div>
-            ))}
+            )}
           </div>
         </div>
         <div className="cur-hero-art">
-          <img src={HERO_IMAGE} alt="Architecture of Emunah" />
+          <img src="https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/23124932e_Mikdashfinal.png" alt="Architecture of Emunah" className="rounded-[28px]" />
         </div>
       </div>
 
@@ -64,39 +64,39 @@ export default function Home() {
       <nav className="cur-nav">
         <button
           className={`cur-tab ${activeTab === "overview" ? "active" : ""}`}
-          onClick={() => setActiveTab("overview")}
-        >
+          onClick={() => setActiveTab("overview")}>
+          
           Units Overview
         </button>
         <button
           className={`cur-tab ${activeTab === "lessons" ? "active" : ""}`}
-          onClick={() => setActiveTab("lessons")}
-        >
+          onClick={() => setActiveTab("lessons")}>
+          
           All Lessons
         </button>
         <button
           className={`cur-tab ${activeTab === "sources" ? "active" : ""}`}
-          onClick={() => setActiveTab("sources")}
-        >
+          onClick={() => setActiveTab("sources")}>
+          
           Source Library
         </button>
       </nav>
 
       {/* Tab Content */}
-      {activeTab === "overview" && (
-        <div className="cur-main">
+      {activeTab === "overview" &&
+      <div className="cur-main">
           <div>
             <h2 className="sec-heading">Course Architecture</h2>
             <div className="sec-sub">9 thematic units building from epistemological foundations to practical daily Emunah — click any unit to explore its lessons</div>
           </div>
           <div className="units-grid">
-            {CURRICULUM_UNITS.slice(0, 3).map((unit, index) => (
-              <Link
-                key={unit.num}
-                to="/curriculum"
-                className="unit-card"
-                style={{ backgroundImage: `linear-gradient(90deg, rgba(249,246,240,.98) 0%, rgba(249,246,240,.88) 44%, rgba(249,246,240,.2) 100%), url(${UNIT_ART[index]})` }}
-              >
+            {CURRICULUM_UNITS.slice(0, 3).map((unit, index) =>
+          <Link
+            key={unit.num}
+            to="/curriculum"
+            className="unit-card"
+            style={{ backgroundImage: `linear-gradient(90deg, rgba(249,246,240,.98) 0%, rgba(249,246,240,.88) 44%, rgba(249,246,240,.2) 100%), url(${UNIT_ART[index]})` }}>
+            
                 <div className="unit-card-header">
                   <div className="unit-color-bar" style={{ background: unit.color }} />
                   <div>
@@ -112,7 +112,7 @@ export default function Home() {
                   </div>
                 </div>
               </Link>
-            ))}
+          )}
           </div>
 
           {/* Syllabus */}
@@ -122,8 +122,8 @@ export default function Home() {
             <div className="sec-sub">All 22 lessons across 9 units on a single page — from foundations to daily practice.</div>
           </div>
           <div className="syllabus">
-            {CURRICULUM_UNITS.map((unit) => (
-              <div key={unit.num} className="syl-unit">
+            {CURRICULUM_UNITS.map((unit) =>
+          <div key={unit.num} className="syl-unit">
                 <div className="syl-unit-head">
                   <span className="syl-bar" style={{ background: unit.color }} />
                   <span className="syl-unit-label">Unit {unit.num}</span>
@@ -131,34 +131,34 @@ export default function Home() {
                   <span className="syl-unit-count">{unit.lessons.length} lessons</span>
                 </div>
                 <div className="syl-lessons">
-                  {unit.lessons.map((lesson) => (
-                    <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="syl-row">
+                  {unit.lessons.map((lesson) =>
+              <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="syl-row">
                       <span className="syl-n">{lesson.n}</span>
                       <span className="syl-t">
                         {lesson.title}
                         <span className="syl-q">"{lesson.question}"</span>
                       </span>
                     </Link>
-                  ))}
+              )}
                 </div>
               </div>
-            ))}
+          )}
           </div>
         </div>
-      )}
+      }
 
-      {activeTab === "lessons" && (
-        <div className="cur-main">
-          {CURRICULUM_UNITS.map((unit) => (
-            <div key={unit.num} className="unit-section">
+      {activeTab === "lessons" &&
+      <div className="cur-main">
+          {CURRICULUM_UNITS.map((unit) =>
+        <div key={unit.num} className="unit-section">
               <div className="unit-section-header">
                 <div className="unit-dot" style={{ background: unit.color }} />
                 <div className="unit-section-title">Unit {unit.num}: {unit.title}</div>
                 <div className="unit-section-count">{unit.lessons.length} lessons</div>
               </div>
               <div className="lessons-list">
-                {unit.lessons.map((lesson) => (
-                  <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="lesson-row">
+                {unit.lessons.map((lesson) =>
+            <Link key={lesson.n} to={`/lesson/${lessonKeyFor(lesson.n, lessonByKey)}`} className="lesson-row">
                     <div className="lesson-num-badge" style={{ background: unit.color }}>{lesson.n}</div>
                     <div className="lesson-body">
                       <div className="lesson-row-title">{lesson.title}</div>
@@ -169,57 +169,57 @@ export default function Home() {
                       <span className="lesson-ig-btn">✦ Infographic</span>
                     </div>
                   </Link>
-                ))}
+            )}
               </div>
             </div>
-          ))}
+        )}
         </div>
-      )}
+      }
 
-      {activeTab === "sources" && (
-        <div className="cur-main">
+      {activeTab === "sources" &&
+      <div className="cur-main">
           <div>
             <h2 className="sec-heading">Source Library</h2>
             <div className="sec-sub">
-              {sources.length > 0
-                ? `${sources.length} source recordings — every audio source, renamed and linked`
-                : "Source recordings will appear here once imported"}
+              {sources.length > 0 ?
+            `${sources.length} source recordings — every audio source, renamed and linked` :
+            "Source recordings will appear here once imported"}
             </div>
           </div>
-          {loadingSources ? (
-            <div className="flex items-center justify-center py-20">
+          {loadingSources ?
+        <div className="flex items-center justify-center py-20">
               <div className="w-8 h-8 border-2 rounded-full animate-spin"
-                style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
-            </div>
-          ) : sources.length > 0 ? (
-            <div className="source-grid">
-              {sources.map((src) => (
-                <div key={src.id} className="source-card">
+          style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
+            </div> :
+        sources.length > 0 ?
+        <div className="source-grid">
+              {sources.map((src) =>
+          <div key={src.id} className="source-card">
                   <div className="source-card-title">
                     <span className="src-tag">{src.transcript_key || "Source"}</span>
                     {src.date || "Untitled"}
                   </div>
-                  {src.source_label_private && (
-                    <div className="source-meta">{src.source_label_private}</div>
-                  )}
-                  {src.audio_source_id && (
-                    <a className="source-listen" href={src.audio_source_id} target="_blank" rel="noopener">
+                  {src.source_label_private &&
+            <div className="source-meta">{src.source_label_private}</div>
+            }
+                  {src.audio_source_id &&
+            <a className="source-listen" href={src.audio_source_id} target="_blank" rel="noopener">
                       ▶ Listen
                     </a>
-                  )}
+            }
                 </div>
-              ))}
-            </div>
-          ) : (
-            <div className="source-grid">
+          )}
+            </div> :
+
+        <div className="source-grid">
               <div className="source-card" style={{ textAlign: "center", padding: "40px 20px" }}>
                 <div className="source-card-title" style={{ marginBottom: "8px" }}>No sources imported yet</div>
                 <div className="sec-sub">Source recordings will appear here after the import process completes.</div>
               </div>
             </div>
-          )}
+        }
         </div>
-      )}
+      }
 
       {/* Footer */}
       <footer className="px-6 md:px-12 py-8" style={{ borderTop: "1px solid hsl(var(--border))" }}>
@@ -230,8 +230,8 @@ export default function Home() {
           </span>
         </div>
       </footer>
-    </div>
-  );
+    </div>);
+
 }
 
 function lessonKeyFor(num, lessonByKey) {
