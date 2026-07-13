@@ -16,6 +16,11 @@ const positions = [
 ];
 
 function OrbitCanvas({ value }) {
+  const imageNodeIndexes = value.blocks.reduce((indexes, block, index) => {
+    if (block.image_url && indexes.length < 3) indexes.push(index);
+    return indexes;
+  }, []);
+
   return (
     <div className="relative hidden min-h-[760px] bg-cover bg-center md:block" style={{ backgroundImage: "url('https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/cbaf19ad4_generated_image.png')" }}>
       <header className="absolute left-[4%] top-[6%] z-30 max-w-md">
@@ -29,7 +34,7 @@ function OrbitCanvas({ value }) {
         <motion.ellipse cx="350" cy="255" rx="176" ry="72" fill="none" stroke="hsl(var(--u5))" strokeWidth="2" opacity=".62" animate={{ rotate: 360 }} transition={{ duration: 28, repeat: Infinity, ease: 'linear' }} style={{ transformOrigin: '350px 255px' }} />
       </svg>
       <motion.div animate={{ scale: [1, 1.07, 1] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }} className="absolute left-1/2 top-[49%] z-20 flex h-36 w-36 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-ig-bdr bg-ig-bg2 p-5 text-center font-heading text-2xl font-semibold text-ig-tx shadow-xl">Thesis</motion.div>
-      {value.blocks.slice(0, 10).map((block, index) => <OrbitingArgumentNode key={block.id || index} block={block} index={index} position={positions[index]} />)}
+      {value.blocks.slice(0, 10).map((block, index) => <OrbitingArgumentNode key={block.id || index} block={block} index={index} position={positions[index]} showImage={imageNodeIndexes.includes(index)} />)}
     </div>
   );
 }
