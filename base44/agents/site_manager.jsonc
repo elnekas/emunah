@@ -68,6 +68,10 @@
     {
       "function_name": "importCorpus",
       "description": "Batch import the full editorial corpus from structured JSON"
+    },
+    {
+      "function_name": "externalAgentWebhook",
+      "description": ""
     }
   ],
   "context_files": [],
@@ -77,9 +81,9 @@
     "69bbd3b17084217464fd2c56"
   ],
   "model": "automatic",
-  "whatsapp_greeting": null,
-  "telegram_greeting": null,
-  "line_greeting": null,
+  "whatsapp_greeting": "",
+  "telegram_greeting": "",
+  "line_greeting": "",
   "memory_config": {
     "enabled": true,
     "scope": "both",
