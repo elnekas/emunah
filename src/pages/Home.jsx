@@ -5,6 +5,11 @@ import Topbar from "@/components/Topbar";
 import { CURRICULUM_UNITS, LESSON_LABELS, CURRICULUM_STATS } from "@/data/curriculum";
 
 const HERO_IMAGE = "https://media.base44.com/images/public/69b7ce97ba10383cab6b7215/5a6e5b721_generated_image.png";
+const UNIT_ART = [
+  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/679e1c675_generated_image.png",
+  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/4b469d31b_generated_image.png",
+  "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/41a20fe18_generated_image.png",
+];
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState("overview");
@@ -39,12 +44,11 @@ export default function Home() {
       {/* Editorial Hero */}
       <div className="cur-header">
         <div className="cur-header-text">
-          <div className="cur-header-eyebrow">Complete Curriculum · Rabbi Daniel Elnecave · Jerusalem</div>
-          <h1 className="cur-header-title">The Architecture of <em>Emunah</em></h1>
-          <div className="cur-header-sub">22 lessons across 9 thematic units · from foundations to daily practice</div>
+          <h1 className="cur-header-title">The Architecture<br />of <em>Emunah</em></h1>
+          <div className="cur-header-eyebrow">Complete Curriculum | Rabbi Daniel Elnecave | Jerusalem</div>
           <div className="cur-stats">
-            {CURRICULUM_STATS.map((s) => (
-              <div key={s.label} className="cur-stat">
+            {[...CURRICULUM_STATS, { num: "39", label: "Sources" }].map((s, index) => (
+              <div key={`${s.label}-${index}`} className="cur-stat">
                 <div className="cur-stat-num">{s.num}</div>
                 <div className="cur-stat-label">{s.label}</div>
               </div>
@@ -86,8 +90,13 @@ export default function Home() {
             <div className="sec-sub">9 thematic units building from epistemological foundations to practical daily Emunah — click any unit to explore its lessons</div>
           </div>
           <div className="units-grid">
-            {CURRICULUM_UNITS.map((unit) => (
-              <Link key={unit.num} to="/curriculum" className="unit-card">
+            {CURRICULUM_UNITS.slice(0, 3).map((unit, index) => (
+              <Link
+                key={unit.num}
+                to="/curriculum"
+                className="unit-card"
+                style={{ backgroundImage: `linear-gradient(90deg, rgba(249,246,240,.98) 0%, rgba(249,246,240,.88) 44%, rgba(249,246,240,.2) 100%), url(${UNIT_ART[index]})` }}
+              >
                 <div className="unit-card-header">
                   <div className="unit-color-bar" style={{ background: unit.color }} />
                   <div>
@@ -108,7 +117,8 @@ export default function Home() {
 
           {/* Syllabus */}
           <div className="syl-header">
-            <h2 className="sec-heading">Syllabus at a Glance</h2>
+            <div className="gallery-kicker">Modular Content Wall</div>
+            <h2 className="gallery-title">Syllabus at a Glance</h2>
             <div className="sec-sub">All 22 lessons across 9 units on a single page — from foundations to daily practice.</div>
           </div>
           <div className="syllabus">
