@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import StatusBadge from '@/components/StatusBadge';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ExternalLink } from 'lucide-react';
 
 const statusFields = [
   { key: 'coverage_status', label: 'Coverage', options: ['not_imported', 'imported', 'review_needed', 'verified'] },
@@ -98,6 +98,9 @@ export default function EditorLessonWorkspace() {
         {lesson.core_question_en && (
           <p className="mt-2 text-sm italic text-muted-foreground">{lesson.core_question_en}</p>
         )}
+        <Link to={`/lesson/${lesson.lesson_key}`} className="inline-flex items-center gap-1.5 mt-4 text-sm font-medium text-accent">
+          Preview lesson <ExternalLink className="w-3.5 h-3.5" />
+        </Link>
       </div>
 
       {/* Status Controls */}

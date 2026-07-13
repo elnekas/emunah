@@ -1,16 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
 import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
 import LessonBody from '@/components/lesson/LessonBody';
-
-const LESSON_LABELS = [
-  "Emunah?", "Da'at", "Shema", "Who is God", "Unity", "Creation",
-  "Free Will", "Am Yisrael", "Torah", "Tefila", "Hashgacha", "The Body",
-  "Teshuva", "Simcha", "Ahava", "Under Fire", "Sacred Time",
-  "Integration", "Inner Voices", "Bechira", "Inner Child", "Pain"
-];
+import { hydrateLessonArticles } from '@/lib/lesson-content';
 
 const LESSON_COLORS = [
   "#3b6fe0", "#7b4fa5", "#a54f4f", "#4fa57b", "#a5784f",
@@ -26,18 +20,43 @@ export default function Lesson() {
   const [allLessons, setAllLessons] = useState([]);
   const [loading, setLoading] = useState(true);
   const [mode, setMode] = useState('en');
+  const readingProgress = useRef(null);
 
   useEffect(() => {
     const fetchData = async () => {
+      setLoading(true);
+      setLesson(null);
       try {
-        const [lessonResults, courseLessons] = await Promise.all([
-          base44.entities.LessonContent.filter({ lesson_key: lessonKey }),
-          base44.entities.LessonContent.list(),
-        ]);
-        if (lessonResults.length > 0) {
-          setLesson(lessonResults[0]);
+        const lessonResults = await base44.entities.LessonContent.filter({ lesson_key: lessonKey });
+        const currentLesson = lessonResults[0];
+        if (!currentLesson) {
+          setLoading(false);
+          return;
         }
-        setAllLessons(courseLessons.sort((a, b) => (a.lesson_number || 0) - (b.lesson_number || 0)));
+
+        let isAdmin = false;
+        try {
+          const user = await base44.auth.me();
+          isAdmin = user?.role === 'admin';
+        } catch {
+          isAdmin = false;
+        }
+
+        if (currentLesson.publication_status !== 'published' && !isAdmin) {
+          setLoading(false);
+          return;
+        }
+
+        const [hydratedLesson, courseLessons] = await Promise.all([
+          hydrateLessonArticles(currentLesson),
+          base44.entities.LessonContent.filter({ course_key: currentLesson.course_key }),
+        ]);
+        const numberedLessons = courseLessons
+          .filter((item) => item.lesson_number >= 1 && item.lesson_number <= 20)
+          .filter((item) => isAdmin || item.publication_status === 'published')
+          .sort((a, b) => a.lesson_number - b.lesson_number);
+        setLesson(hydratedLesson);
+        setAllLessons(numberedLessons);
         setLoading(false);
       } catch (err) {
         setLoading(false);
@@ -45,6 +64,22 @@ export default function Lesson() {
     };
     fetchData();
   }, [lessonKey]);
+
+  const handleModeChange = (nextMode) => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    readingProgress.current = scrollable > 0 ? window.scrollY / scrollable : 0;
+    setMode(nextMode);
+  };
+
+  useLayoutEffect(() => {
+    if (readingProgress.current === null) return;
+    const progress = readingProgress.current;
+    readingProgress.current = null;
+    requestAnimationFrame(() => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      window.scrollTo({ top: scrollable * progress, behavior: 'auto' });
+    });
+  }, [mode]);
 
   if (loading) {
     return (
@@ -101,7 +136,7 @@ export default function Lesson() {
           </div>
           {hasEs && (
             <div className="ml-auto">
-              <LanguageModeSwitcher mode={mode} onChange={setMode} accentColor={accentColor} />
+              <LanguageModeSwitcher mode={mode} onChange={handleModeChange} accentColor={accentColor} />
             </div>
           )}
         </div>
@@ -115,7 +150,7 @@ export default function Lesson() {
                   {n}
                 </div>
                 <div>
-                  <div className="ig-hero-kicker">Lesson {n} of {LESSON_LABELS.length}</div>
+                  <div className="ig-hero-kicker">Lesson {n} of {allLessons.length || 20}</div>
                   <div className="ig-hero-unit">{heroEyebrow || "Emunah Curriculum"}</div>
                 </div>
               </div>
@@ -141,18 +176,16 @@ export default function Lesson() {
 
       {/* Arc timeline */}
       <div className="ig-arc">
-        {LESSON_LABELS.map((label, i) => {
-          const num = i + 1;
+        {allLessons.map((arcLesson) => {
+          const num = arcLesson.lesson_number;
           const state = num === n ? "current" : (num < n ? "past" : "future");
-          const arcLesson = allLessons.find(l => l.lesson_number === num);
-          const to = arcLesson ? `/lesson/${arcLesson.lesson_key}` : "#";
           return (
-            <Link key={num} to={to} className="arc-step">
+            <Link key={arcLesson.lesson_key} to={`/lesson/${arcLesson.lesson_key}`} className="arc-step">
               <div className={`arc-dot ${state}`} style={state === "current" ? { background: accentColor, borderColor: accentColor } : state === "past" ? { background: `${accentColor}1a`, color: accentColor, borderColor: `${accentColor}55` } : {}}>
                 {num}
               </div>
               <div className={`arc-lbl ${state === "current" ? "curr-lbl" : ""}`} style={state === "current" ? { color: accentColor } : {}}>
-                {label}
+                {arcLesson.title_en || arcLesson.title_es}
               </div>
             </Link>
           );

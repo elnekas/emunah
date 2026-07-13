@@ -1,22 +1,19 @@
 import React from 'react';
 import ReactMarkdown from 'react-markdown';
-import Diagram from '@/components/lesson/Diagram';
+import StructuredSections from '@/components/lesson/StructuredSections';
+import LessonSupplementary from '@/components/lesson/LessonSupplementary';
+import { getStructuredSections } from '@/lib/lesson-content';
 
-export default function LessonBody({ lesson, language, accentColor }) {
+export default function LessonBody({ lesson, language }) {
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
-
   const paradigmShift = t(lesson.paradigm_shift_en, lesson.paradigm_shift_es);
-  const article = language === 'es' ? lesson.article_es : lesson.article_en;
+  const article = language === 'es' ? lesson.article_markdown_es : lesson.article_markdown_en;
   const orderedSections = language === 'es' ? lesson.ordered_sections_es : lesson.ordered_sections_en;
+  const sections = getStructuredSections(orderedSections);
   const pullQuote = t(lesson.pull_quote_en, lesson.pull_quote_es);
   const takeHome = t(lesson.take_home_en, lesson.take_home_es);
   const tieIn = t(lesson.tie_in_en, lesson.tie_in_es);
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
-
-  const sections = Array.isArray(orderedSections) ? orderedSections : null;
-  const emptyText = language === 'es'
-    ? 'El contenido de esta lección se está preparando a partir de las transcripciones originales. Vuelve pronto.'
-    : "This lesson's content is being prepared from the source transcripts. Check back soon.";
 
   return (
     <>
@@ -26,99 +23,24 @@ export default function LessonBody({ lesson, language, accentColor }) {
           <div className="bt-text">{paradigmShift}</div>
         </div>
       )}
-
-      {sections && sections.length > 0 ? (
-        sections.map((sec, idx) => (
-          <div key={idx} className="section">
-            <div className="section-header">
-              <div className="section-num">
-                {idx + 1}
-              </div>
-              <div className="section-title">
-                {language === 'es' ? (sec.heading_es || sec.heading || sec.title_es) : (sec.heading || sec.title_en)}
-              </div>
-            </div>
-            <div className="section-body">
-              {sec.illustration_url && (
-                <div className="sec-fig">
-                  <img src={sec.illustration_url} alt="" loading="lazy" />
-                </div>
-              )}
-              {sec.body_html ? (
-                <div dangerouslySetInnerHTML={{ __html: sec.body_html }} />
-              ) : sec.body || sec.body_en ? (
-                <p>{sec.body || sec.body_en}</p>
-              ) : null}
-              {(sec.diagram_json || sec.diagram_url) && (
-                <Diagram
-                  diagramJson={sec.diagram_json}
-                  diagramUrl={sec.diagram_url}
-                  caption={sec.diagram_caption}
-                />
-              )}
-              {sec.pull_quote && (
-                <div className="th-quote">{sec.pull_quote}</div>
-              )}
-              {sec.glossary && Array.isArray(sec.glossary) && sec.glossary.length > 0 && (
-                <div className="mt-3">
-                  {sec.glossary.map((g, gi) => (
-                    <div key={gi} className="gloss-item">
-                      <span className="gloss-term">{g.term}</span>
-                      <span className="gloss-def">{g.definition}</span>
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-        ))
-      ) : article ? (
-        <div className="section">
-          <div className="section-body">
-            <ReactMarkdown className="prose-emunah">{article}</ReactMarkdown>
-          </div>
-        </div>
+      {article ? (
+        <article className="section">
+          <div className="section-body prose-emunah"><ReactMarkdown>{article}</ReactMarkdown></div>
+        </article>
+      ) : sections.length > 0 ? (
+        <StructuredSections value={orderedSections} language={language} />
       ) : (
-        <div className="section">
-          <div className="section-body">
-            <p style={{ color: 'hsl(var(--ig-tx3))', fontStyle: 'italic' }}>{emptyText}</p>
-          </div>
-        </div>
+        <div className="section"><div className="section-body italic text-ig-tx3">
+          {language === 'es' ? 'Esta lección se está preparando.' : 'This lesson is being prepared.'}
+        </div></div>
       )}
-
-      {pullQuote && !sections && (
-        <div className="th-quote">{pullQuote}</div>
-      )}
-
-      {takeHome && (
-        <div className="takehome">
-          <div className="th-label">✦ Take Home</div>
-          <div dangerouslySetInnerHTML={{ __html: takeHome }} />
-        </div>
-      )}
-
-      {tieIn && (
-        <div className="course-tie">
-          <div className="th-label">→ How this moves the course along</div>
-          <div dangerouslySetInnerHTML={{ __html: tieIn }} />
-        </div>
-      )}
-
-      {glossary && typeof glossary === 'object' && !Array.isArray(glossary) && Object.keys(glossary).length > 0 && (
-        <div className="section mt-5">
-          <div className="section-header">
-            <div className="section-title">Glossary</div>
-          </div>
-          <div className="section-body">
-            {Object.entries(glossary).map(([term, def]) => (
-              <div key={term} className="gloss-item">
-                <span className="gloss-term">{term}</span>
-                <span className="gloss-def">{def}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
+      <LessonSupplementary
+        pullQuote={pullQuote}
+        takeHome={takeHome}
+        tieIn={tieIn}
+        glossary={glossary}
+        showPullQuote={!article && sections.length === 0}
+      />
     </>
   );
 }

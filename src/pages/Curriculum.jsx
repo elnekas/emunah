@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
 
+const PRIMARY_COURSE_KEY = 'emunah-main';
+
 export default function Curriculum() {
   const [courses, setCourses] = useState([]);
   const [lessons, setLessons] = useState([]);
@@ -12,11 +14,15 @@ export default function Curriculum() {
     const fetchData = async () => {
       try {
         const [allCourses, allLessons] = await Promise.all([
-          base44.entities.Course.list(),
-          base44.entities.LessonContent.list(),
+          base44.entities.Course.filter({ course_key: PRIMARY_COURSE_KEY }),
+          base44.entities.LessonContent.filter({ course_key: PRIMARY_COURSE_KEY }),
         ]);
-        setCourses(allCourses);
-        setLessons(allLessons.sort((a, b) => (a.lesson_number || 0) - (b.lesson_number || 0)));
+        const course = allCourses[0];
+        const numberedLessons = allLessons
+          .filter((lesson) => lesson.lesson_number >= 1 && lesson.lesson_number <= (course?.lesson_count || 20))
+          .sort((a, b) => a.lesson_number - b.lesson_number);
+        setCourses(course ? [course] : []);
+        setLessons(numberedLessons);
         setLoading(false);
       } catch (err) {
         setLoading(false);
@@ -42,7 +48,7 @@ export default function Curriculum() {
               The Curriculum
             </p>
             <h1 className="font-display" style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
-              Foundations of Emunah
+              {courses[0]?.title_en || 'Emunah Curriculum'}
             </h1>
           </div>
 
@@ -76,29 +82,24 @@ export default function Curriculum() {
                         {courseLessons.map((lesson, idx) => {
                           const colors = ["#4f46e5", "#7b4fa5", "#a54f4f", "#4fa57b", "#a5784f", "#4f8fa5", "#a54f7b", "#7ba54f"];
                           const color = colors[(lesson.lesson_number - 1) % colors.length] || "#4f46e5";
-                          return (
-                            <Link
-                              key={lesson.id}
-                              to={`/lesson/${lesson.lesson_key}`}
-                              className="lesson-row"
-                            >
-                              <div
-                                className="lesson-num-badge"
-                                style={{ background: color }}
-                              >
+                          const isPublished = lesson.publication_status === 'published';
+                          const content = (
+                            <>
+                              <div className="lesson-num-badge" style={{ background: color }}>
                                 {lesson.lesson_number || idx + 1}
                               </div>
                               <div className="flex-1 min-w-0">
                                 <div className="lesson-row-title">
                                   {lesson.title_en || lesson.title_es || `Lesson ${lesson.lesson_number}`}
                                 </div>
-                                {lesson.core_question_en && (
-                                  <div className="lesson-row-question">
-                                    {lesson.core_question_en}
-                                  </div>
-                                )}
+                                {lesson.core_question_en && <div className="lesson-row-question">{lesson.core_question_en}</div>}
                               </div>
-                            </Link>
+                            </>
+                          );
+                          return isPublished ? (
+                            <Link key={lesson.id} to={`/lesson/${lesson.lesson_key}`} className="lesson-row">{content}</Link>
+                          ) : (
+                            <div key={lesson.id} className="lesson-row cursor-default opacity-60">{content}</div>
                           );
                         })}
                       </div>
