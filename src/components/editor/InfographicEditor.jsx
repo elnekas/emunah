@@ -12,7 +12,7 @@ export default function InfographicEditor({ lesson, onSaved }) {
     <section className="mb-8 emunah-surface p-5">
       <div className="mb-4">
         <h2 className="font-body text-sm font-semibold text-foreground">Infographic Studio</h2>
-        <p className="mt-1 text-xs text-muted-foreground">Create a visual summary from the article, then rework every word, image, and block.</p>
+        <p className="mt-1 text-xs text-muted-foreground">Map the article’s complete reasoning flow, then rework every step, connection, and illustration.</p>
       </div>
       <InfographicToolbar busy={editor.busy} onGenerate={editor.generate} onAdd={editor.addBlock} onSave={editor.save} />
       {editor.message && <p className="mt-3 text-xs text-muted-foreground" role="status">{editor.message}</p>}
@@ -20,6 +20,10 @@ export default function InfographicEditor({ lesson, onSaved }) {
         <div className="min-w-0 space-y-3">
           <input value={editor.draft.title} onChange={(e) => setField('title', e.target.value)} placeholder="Infographic title" className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm font-semibold" />
           <textarea value={editor.draft.subtitle} onChange={(e) => setField('subtitle', e.target.value)} placeholder="One-sentence overview" rows={2} className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 text-sm" />
+          <label className="block rounded-lg border border-border bg-muted p-3">
+            <span className="mb-2 block text-xs font-semibold text-foreground">General image styling prompt</span>
+            <textarea value={editor.draft.image_style || ''} onChange={(e) => setField('image_style', e.target.value)} rows={5} className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 text-xs leading-5" />
+          </label>
           <DragDropContext onDragEnd={editor.moveBlock}><Droppable droppableId="infographic-blocks">{(provided) => (
             <div ref={provided.innerRef} {...provided.droppableProps} className="space-y-3">
               {editor.draft.blocks.map((block, index) => <InfographicBlockEditor key={block.id} block={block} index={index} onChange={(value) => editor.updateBlock(block.id, value)} onRemove={() => editor.removeBlock(block.id)} onImage={() => editor.makeImage(block)} imageBusy={editor.imageBusy === block.id} />)}

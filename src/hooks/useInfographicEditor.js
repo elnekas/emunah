@@ -3,7 +3,7 @@ import { base44 } from '@/api/base44Client';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 
 const blockId = (index = 0) => `${Date.now()}-${index}-${Math.random().toString(36).slice(2, 7)}`;
-const imageStyle = 'Editorial symbolic illustration, warm parchment and weathered stone palette, deep obsidian ink, restrained indigo accent, refined archival printmaking, minimal composition, no text, no letters, landscape 4:3';
+const defaultImageStyle = 'Modern ethereal editorial illustration inspired by a luminous watercolor architectural painting of the Beit Hamikdash: sophisticated contemporary composition, layered watercolor washes over crisp architectural linework, floating dimensional symbolic objects, warm Jerusalem stone, parchment, gold, coral, indigo and turquoise accents, soft cinematic global illumination, atmospheric depth, expressive movement, elegant negative space, premium educational infographic quality, no written words, no letters, landscape 4:3';
 
 const planSchema = {
   type: 'object',
@@ -16,8 +16,10 @@ const planSchema = {
         type: 'object',
         properties: {
           type: { type: 'string', enum: ['key_point', 'illustration'] },
+          role: { type: 'string', enum: ['opening', 'premise', 'development', 'tension', 'bridge', 'resolution', 'takeaway'] },
           heading: { type: 'string' },
           body: { type: 'string' },
+          relation_to_next: { type: 'string' },
           image_prompt: { type: 'string' },
         },
         required: ['type', 'heading', 'body'],
@@ -32,6 +34,7 @@ export default function useInfographicEditor(lesson, onSaved) {
   const [draft, setDraft] = useState({
     title: stored.title || lesson.title_en || '',
     subtitle: stored.subtitle || lesson.take_home_en || '',
+    image_style: stored.image_style || defaultImageStyle,
     blocks: stored.blocks || [],
   });
   const [busy, setBusy] = useState('');
@@ -60,8 +63,8 @@ export default function useInfographicEditor(lesson, onSaved) {
     });
   };
 
-  const createImage = async (block) => {
-    const prompt = `${block.image_prompt || `${block.heading}. ${block.body}`}. ${imageStyle}`;
+  const createImage = async (block, style = draft.image_style) => {
+    const prompt = `${block.image_prompt || `${block.heading}. ${block.body}`}. ${style}`;
     const result = await base44.integrations.Core.GenerateImage({ prompt });
     return result.url;
   };
@@ -81,24 +84,24 @@ export default function useInfographicEditor(lesson, onSaved) {
 
   const generate = async () => {
     setBusy('generate');
-    setMessage('Reading the article…');
+    setMessage('Mapping the article’s argument…');
     try {
       const hydrated = await hydrateLessonArticles(lesson);
       const source = hydrated.article_markdown_en || lesson.article_en || JSON.stringify(lesson.ordered_sections_en || {});
-      const prompt = `Create an editable infographic plan for this lesson. Distill the argument, not just headings. Return exactly five concise blocks in a coherent narrative order: three key_point blocks and two illustration blocks. Illustration blocks need a precise symbolic image_prompt. Avoid quotations and invented claims.\n\nLesson: ${lesson.title_en}\nCore question: ${lesson.core_question_en || ''}\nArticle:\n${String(source).slice(0, 16000)}`;
+      const prompt = `Build a detailed, editable visual argument map for this lesson. Do not reproduce the full article and do not merely list section headings. Trace the reasoning across the complete article: opening question, foundational premises, conceptual developments, tensions or misconceptions, logical bridges, resolution, and final takeaway. Create 7 to 10 ordered nodes, with enough detail to make each reasoning step understandable on its own. Use 3 or 4 illustration nodes at the moments where a visual metaphor best clarifies the logic. For every node include a role and a short relation_to_next explaining why the next idea follows. Illustration prompts must describe a meaningful visual metaphor, spatial relationship, or architectural scene—not decoration. Avoid quotations and invented claims.\n\nLesson: ${lesson.title_en}\nCore question: ${lesson.core_question_en || ''}\nParadigm shift: ${lesson.paradigm_shift_en || ''}\nArticle:\n${String(source).slice(0, 20000)}`;
       const plan = await base44.integrations.Core.InvokeLLM({ prompt, response_json_schema: planSchema });
       const blocks = (plan.blocks || []).map((block, index) => ({ ...block, id: blockId(index), image_url: '' }));
-      setMessage('Creating illustrations…');
+      setMessage('Creating conceptual illustrations…');
       const illustratedBlocks = await Promise.all(blocks.map(async (block) => {
         if (block.type !== 'illustration') return block;
         try {
-          return { ...block, image_url: await createImage(block) };
+          return { ...block, image_url: await createImage(block, draft.image_style) };
         } catch {
           return block;
         }
       }));
-      setDraft({ title: plan.title || lesson.title_en, subtitle: plan.subtitle || '', blocks: illustratedBlocks });
-      setMessage('Infographic ready — every part remains editable');
+      setDraft((current) => ({ ...current, title: plan.title || lesson.title_en, subtitle: plan.subtitle || '', blocks: illustratedBlocks }));
+      setMessage('Animated argument map ready — every step remains editable');
     } catch (error) {
       setMessage(error.message || 'The infographic could not be created');
     } finally {
