@@ -2,6 +2,7 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import StructuredSections from '@/components/lesson/StructuredSections';
 import LessonSupplementary from '@/components/lesson/LessonSupplementary';
+import LessonInfographic from '@/components/lesson/LessonInfographic';
 import { getStructuredSections } from '@/lib/lesson-content';
 
 export default function LessonBody({ lesson, language }) {
@@ -23,6 +24,7 @@ export default function LessonBody({ lesson, language }) {
           <div className="bt-text">{paradigmShift}</div>
         </div>
       )}
+      <LessonInfographic value={lesson.diagram} />
       {article ? (
         <article className="section">
           <div className="section-body prose-emunah"><ReactMarkdown>{article}</ReactMarkdown></div>

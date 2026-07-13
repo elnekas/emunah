@@ -1,0 +1,35 @@
+import React from 'react';
+import { DragDropContext, Droppable } from '@hello-pangea/dnd';
+import useInfographicEditor from '@/hooks/useInfographicEditor';
+import InfographicToolbar from '@/components/editor/InfographicToolbar';
+import InfographicBlockEditor from '@/components/editor/InfographicBlockEditor';
+import LessonInfographic from '@/components/lesson/LessonInfographic';
+
+export default function InfographicEditor({ lesson, onSaved }) {
+  const editor = useInfographicEditor(lesson, onSaved);
+  const setField = (key, value) => editor.setDraft((draft) => ({ ...draft, [key]: value }));
+  return (
+    <section className="mb-8 emunah-surface p-5">
+      <div className="mb-4">
+        <h2 className="font-body text-sm font-semibold text-foreground">Infographic Studio</h2>
+        <p className="mt-1 text-xs text-muted-foreground">Create a visual summary from the article, then rework every word, image, and block.</p>
+      </div>
+      <InfographicToolbar busy={editor.busy} onGenerate={editor.generate} onAdd={editor.addBlock} onSave={editor.save} />
+      {editor.message && <p className="mt-3 text-xs text-muted-foreground" role="status">{editor.message}</p>}
+      <div className="mt-5 grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(360px,0.9fr)]">
+        <div className="min-w-0 space-y-3">
+          <input value={editor.draft.title} onChange={(e) => setField('title', e.target.value)} placeholder="Infographic title" className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm font-semibold" />
+          <textarea value={editor.draft.subtitle} onChange={(e) => setField('subtitle', e.target.value)} placeholder="One-sentence overview" rows={2} className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 text-sm" />
+          <DragDropContext onDragEnd={editor.moveBlock}><Droppable droppableId="infographic-blocks">{(provided) => (
+            <div ref={provided.innerRef} {...provided.droppableProps} className="space-y-3">
+              {editor.draft.blocks.map((block, index) => <InfographicBlockEditor key={block.id} block={block} index={index} onChange={(value) => editor.updateBlock(block.id, value)} onRemove={() => editor.removeBlock(block.id)} onImage={() => editor.makeImage(block)} imageBusy={editor.imageBusy === block.id} />)}
+              {provided.placeholder}
+              {!editor.draft.blocks.length && <div className="rounded-lg border border-dashed border-border p-8 text-center text-sm text-muted-foreground">Create from the article or add your first block.</div>}
+            </div>
+          )}</Droppable></DragDropContext>
+        </div>
+        <div className="min-w-0"><p className="emunah-eyebrow mb-3">Live preview</p><LessonInfographic value={editor.draft} /></div>
+      </div>
+    </section>
+  );
+}

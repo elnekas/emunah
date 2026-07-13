@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import StatusBadge from '@/components/StatusBadge';
+import InfographicEditor from '@/components/editor/InfographicEditor';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 
 const statusFields = [
@@ -121,6 +122,11 @@ export default function EditorLessonWorkspace() {
           ))}
         </div>
       </div>
+
+      <InfographicEditor
+        lesson={lesson}
+        onSaved={(diagram) => setLesson((current) => ({ ...current, diagram, infographic_status: 'in_production' }))}
+      />
 
       {/* Beat Outline */}
       <section className="mb-8">
