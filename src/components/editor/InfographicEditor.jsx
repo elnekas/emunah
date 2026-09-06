@@ -9,14 +9,14 @@ export default function InfographicEditor({ lesson, onSaved }) {
   const editor = useInfographicEditor(lesson, onSaved);
   const setField = (key, value) => editor.setDraft((draft) => ({ ...draft, [key]: value }));
   return (
-    <section className="mb-8 emunah-surface p-5">
+    <section className="mb-8 min-w-0 emunah-surface p-3 sm:p-5">
       <div className="mb-4">
         <h2 className="font-body text-sm font-semibold text-foreground">Infographic Studio</h2>
         <p className="mt-1 text-xs text-muted-foreground">Map the article’s complete reasoning flow, then rework every step, connection, and illustration.</p>
       </div>
       <InfographicToolbar busy={editor.busy || editor.imageBusy} onGenerate={editor.generate} onAdd={editor.addBlock} onSave={editor.save} />
       {editor.message && <p className="mt-3 text-xs text-muted-foreground" role="status">{editor.message}</p>}
-      <div className="mt-5 grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(360px,0.9fr)]">
+      <div className="mt-5 grid gap-6 2xl:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)]">
         <div className="min-w-0 space-y-3" inert={editor.busy || editor.imageBusy ? '' : undefined}>
           <input value={editor.draft.title} onChange={(e) => setField('title', e.target.value)} placeholder="Infographic title" className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm font-semibold" />
           <textarea value={editor.draft.subtitle} onChange={(e) => setField('subtitle', e.target.value)} placeholder="One-sentence overview" rows={2} className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 text-sm" />

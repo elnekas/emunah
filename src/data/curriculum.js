@@ -89,8 +89,7 @@ export const CURRICULUM_UNITS = [
     lessons: [
       { n: 19, title: "The Inner Theater — Your Voices Are Not You", question: "If I have all these conflicting voices inside me, which one is actually me?", duration: "75 min" },
       { n: 20, title: "Bechira in the Realm of the Permitted", question: "Where does free will actually happen — and how do I make a real choice instead of an automatic one?", duration: "75 min" },
-      { n: 21, title: "The Inner Child & the Three Needs", question: "Why do I overreact to small things — and who inside me is really reacting?", duration: "75 min" },
-      { n: 22, title: "The Anatomy of Pain — Suffering, Agency & Responsibility", question: "If God is complete and doesn't need my suffering, why does it hurt — and what am I responsible for?", duration: "75 min" },
+
     ],
   },
 ];
@@ -99,12 +98,10 @@ export const LESSON_LABELS = [
   "Emunah?", "Da'at", "Shema", "Who is God", "Unity", "Creation",
   "Free Will", "Am Yisrael", "Torah", "Tefila", "Hashgacha", "The Body",
   "Teshuva", "Simcha", "Ahava", "Under Fire", "Sacred Time",
-  "Integration", "Inner Voices", "Bechira", "Inner Child", "Pain"
+  "Integration", "Inner Voices", "Bechira"
 ];
 
 export const CURRICULUM_STATS = [
-  { num: "22", label: "Lessons" },
-  { num: "9", label: "Units" },
-  { num: "39", label: "Sources" },
-  { num: "~24h", label: "Content" },
+  { num: String(CURRICULUM_UNITS.reduce((count, unit) => count + unit.lessons.length, 0)), label: 'Planned lessons' },
+  { num: String(CURRICULUM_UNITS.length), label: 'Units' },
 ];

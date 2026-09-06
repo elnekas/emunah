@@ -126,7 +126,7 @@ export default function Lesson() {
 
   const currentIndex = allLessons.findIndex(l => l.lesson_key === lesson.lesson_key);
   const prevLesson = allLessons[currentIndex - 1];
-  const nextLesson = allLessons[currentIndex + 1];
+  const nextLesson = currentIndex >= 0 ? allLessons[currentIndex + 1] : null;
   const hasEs = !!(lesson.title_es || lesson.article_es);
 
   return (
@@ -158,7 +158,7 @@ export default function Lesson() {
                   {n}
                 </div>
                 <div>
-                  <div className="ig-hero-kicker">Lesson {n} of {allLessons.length || 20}</div>
+                  <div className="ig-hero-kicker">{heroLang === 'es' ? 'Lección' : 'Lesson'} {n}</div>
                   <div className="ig-hero-unit">{heroEyebrow || "Emunah Curriculum"}</div>
                 </div>
               </div>

@@ -27,7 +27,7 @@ export default function EditorLessons() {
   if (error) return <div className="p-8 text-destructive">Error: {error}</div>;
 
   return (
-    <div className="p-8">
+    <div className="p-4 md:p-8">
       <h1 className="font-body text-base font-medium text-foreground mb-1">Lessons</h1>
       <p className="text-sm text-muted-foreground mb-8">{lessons.length} lesson(s) in the editorial pipeline</p>
 

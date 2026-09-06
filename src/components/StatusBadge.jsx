@@ -2,11 +2,11 @@ import React from 'react';
 
 const statusConfig = {
   done: { cls: 'badge-ready', symbol: '●', title: 'Complete' },
-  inProgress: { cls: 'badge-draft', symbol: '◐', title: 'In progress' },
+  inProgress: { cls: 'border border-accent/30 bg-accent/10 text-accent', symbol: '◐', title: 'In progress' },
   needsReview: { cls: 'badge-draft', symbol: '○', title: 'Needs review' },
-  needsAttention: { cls: 'badge-draft', symbol: '▲', title: 'Needs attention' },
-  special: { cls: 'badge-draft', symbol: '◆', title: 'Special handling' },
-  default: { cls: 'badge-draft', symbol: '•', title: '' },
+  needsAttention: { cls: 'border border-destructive/30 bg-destructive/10 text-destructive', symbol: '▲', title: 'Needs attention' },
+  special: { cls: 'border border-border bg-secondary text-secondary-foreground', symbol: '◆', title: 'Special handling' },
+  default: { cls: 'border border-border bg-muted text-muted-foreground', symbol: '•', title: '' },
 };
 
 function getStatusCategory(value) {
@@ -29,11 +29,11 @@ export default function StatusBadge({ value, label }) {
   const config = statusConfig[getStatusCategory(value)];
   return (
     <span
-      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-sm text-xs font-medium ${config.cls}`}
+      className={`inline-flex max-w-full items-start [overflow-wrap:anywhere] gap-1 px-2 py-0.5 rounded-sm text-xs font-medium ${config.cls}`}
       title={config.title}
     >
       <span className="leading-none" aria-hidden="true">{config.symbol}</span>
-      {label ? `${label}: ${value}` : value}
+      <span className="min-w-0">{label ? `${label}: ${String(value).replaceAll('_', ' ')}` : String(value).replaceAll('_', ' ')}</span>
     </span>
   );
 }

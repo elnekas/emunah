@@ -15,6 +15,7 @@ const navItems = [
 export default function EditorLayout() {
   const { user, isLoadingAuth } = useAuth();
   const location = useLocation();
+  const isChat = location.pathname.startsWith('/editor/agent');
 
   if (isLoadingAuth) {
     return (
@@ -29,9 +30,9 @@ export default function EditorLayout() {
   }
 
   return (
-    <div className="emunah-editor flex min-h-screen flex-col md:flex-row bg-background">
+    <div className={`emunah-editor flex flex-col md:flex-row bg-background ${isChat ? 'h-[100dvh] overflow-hidden' : 'min-h-screen'}`}>
       <aside className="w-full md:w-56 border-r flex flex-col shrink-0 border-border bg-card">
-        <div className="p-6">
+        <div className={isChat ? 'hidden md:block p-6' : 'p-4 md:p-6'}>
           <h2 className="font-display text-xl font-light text-foreground">Emunah</h2>
           <p className="emunah-eyebrow-tight mt-1">Editorial</p>
         </div>
@@ -43,7 +44,7 @@ export default function EditorLayout() {
               <Link
                 key={item.to}
                 to={item.to}
-                className={`flex items-center gap-3 px-3 py-2.5 rounded-sm text-sm transition-colors min-h-[44px] ${
+                className={`flex shrink-0 whitespace-nowrap items-center gap-3 px-3 py-2.5 rounded-sm text-sm transition-colors min-h-[44px] ${
                   isActive
                     ? 'bg-secondary text-secondary-foreground'
                     : 'text-muted-foreground hover:bg-secondary/50'
@@ -55,14 +56,14 @@ export default function EditorLayout() {
             );
           })}
         </nav>
-        <div className="p-3 border-t border-border">
+        <div className={isChat ? 'hidden md:block p-3 border-t border-border' : 'p-2 md:p-3 border-t border-border'}>
           <Link to="/" className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:bg-secondary/50 rounded-sm min-h-[44px]">
             <ArrowLeft className="w-4 h-4" />
             Back to Site
           </Link>
         </div>
       </aside>
-      <main className="min-w-0 flex-1">
+      <main className="min-h-0 min-w-0 flex-1">
         <Outlet />
       </main>
     </div>

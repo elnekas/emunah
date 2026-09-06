@@ -1,8 +1,10 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import { Send, Plus, MessageSquare, Archive, Loader2 } from 'lucide-react';
-import MessageBubble from './MessageBubble';
+import MessageBubble from '@/components/agent/MessageBubble';
+import ConversationSidebar from '@/components/agent/ConversationSidebar';
+import useConversationMessages from '@/components/agent/useConversationMessages';
 
 const AGENT_NAME = 'site_manager';
 
@@ -11,13 +13,17 @@ export default function AgentChat() {
   const navigate = useNavigate();
   const [conversations, setConversations] = useState([]);
   const [activeId, setActiveId] = useState(routeId || null);
-  const [messages, setMessages] = useState([]);
+
   const [input, setInput] = useState('');
   const [loadingConvos, setLoadingConvos] = useState(true);
-  const [loadingMsgs, setLoadingMsgs] = useState(false);
+
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
   const scrollRef = useRef(null);
+  const busyRef = useRef(false);
+  const { messages, setMessages, loading: loadingMsgs, refresh } = useConversationMessages(activeId, setError);
+  const lastMessage = messages[messages.length - 1];
+  const awaitingReply = !error && (sending || lastMessage?.role === 'user' || lastMessage?.tool_calls?.some(call => ['pending', 'running', 'in_progress'].includes(call.status)));
 
   // Load conversation list
   useEffect(() => {
@@ -39,36 +45,6 @@ export default function AgentChat() {
     setActiveId(routeId || null);
   }, [routeId]);
 
-  // Load messages when activeId changes
-  const loadMessages = useCallback(async (convId) => {
-    if (!convId) {
-      setMessages([]);
-      return;
-    }
-    setLoadingMsgs(true);
-    try {
-      const conv = await base44.agents.getConversation(convId);
-      setMessages(conv.messages || []);
-    } catch (e) {
-      setError(e.message);
-    } finally {
-      setLoadingMsgs(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    loadMessages(activeId);
-  }, [activeId, loadMessages]);
-
-  // Subscribe to active conversation
-  useEffect(() => {
-    if (!activeId) return;
-    const unsub = base44.agents.subscribeToConversation(activeId, (data) => {
-      setMessages(data.messages || []);
-    });
-    return () => unsub();
-  }, [activeId]);
-
   // Auto-scroll to bottom
   useEffect(() => {
     if (scrollRef.current) {
@@ -77,6 +53,8 @@ export default function AgentChat() {
   }, [messages]);
 
   const handleNewConversation = async () => {
+    if (busyRef.current) return;
+    busyRef.current = true; setSending(true); setError(null);
     try {
       const conv = await base44.agents.createConversation({
         agent_name: AGENT_NAME,
@@ -88,7 +66,7 @@ export default function AgentChat() {
       setMessages([]);
     } catch (e) {
       setError(e.message);
-    }
+    } finally { busyRef.current = false; setSending(false); }
   };
 
   const handleSelectConversation = (convId) => {
@@ -113,7 +91,8 @@ export default function AgentChat() {
   };
 
   const handleSend = async () => {
-    if (!input.trim() || sending) return;
+    if (!input.trim() || busyRef.current) return;
+    busyRef.current = true;
     const text = input;
     setSending(true);
     setError(null);
@@ -131,10 +110,12 @@ export default function AgentChat() {
         setInput('');
         setSending(true);
         await base44.agents.addMessage(conv, { role: 'user', content: text });
+        refresh(conv.id).catch(e => setError(`Message sent, but history could not refresh: ${e.message}`));
       } catch (e) {
         setError(e.message);
         setInput(text);
       } finally {
+        busyRef.current = false;
         setSending(false);
       }
       return;
@@ -144,16 +125,18 @@ export default function AgentChat() {
     try {
       const conv = await base44.agents.getConversation(activeId);
       await base44.agents.addMessage(conv, { role: 'user', content: text });
+        refresh(conv.id).catch(e => setError(`Message sent, but history could not refresh: ${e.message}`));
     } catch (e) {
       setInput(text);
       setError(e.message);
     } finally {
+      busyRef.current = false;
       setSending(false);
     }
   };
 
   const handleKeyDown = (e) => {
-    if (e.key === 'Enter' && !e.shiftKey) {
+    if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
       e.preventDefault();
       handleSend();
     }
@@ -161,52 +144,10 @@ export default function AgentChat() {
 
   return (
     <div className="flex h-full flex-col md:flex-row">
-      {/* Conversation list */}
-      <div className="w-full md:w-52 max-h-48 md:max-h-none border-r border-border flex flex-col shrink-0" style={{ background: 'hsl(var(--bg2))' }}>
-        <div className="p-3">
-          <button
-            onClick={handleNewConversation}
-            className="flex items-center gap-2 w-full px-3 py-2 rounded-md text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
-          >
-            <Plus className="w-4 h-4" />
-            New Chat
-          </button>
-        </div>
-        <div className="flex-1 overflow-y-auto px-2 pb-2 space-y-0.5">
-          {loadingConvos ? (
-            <div className="flex justify-center py-8">
-              <Loader2 className="w-5 h-5 animate-spin text-muted-foreground" />
-            </div>
-          ) : conversations.length === 0 ? (
-            <p className="text-xs text-muted-foreground px-3 py-4 text-center">No conversations yet</p>
-          ) : (
-            conversations.map(conv => (
-              <button
-                key={conv.id}
-                onClick={() => handleSelectConversation(conv.id)}
-                className={`flex items-center gap-2 w-full px-3 py-2 rounded-md text-sm transition-colors group ${
-                  activeId === conv.id
-                    ? 'bg-secondary text-secondary-foreground'
-                    : 'text-muted-foreground hover:bg-secondary/50'
-                }`}
-              >
-                <MessageSquare className="w-3.5 h-3.5 shrink-0" />
-                <span className="flex-1 text-left truncate">
-                  {conv.metadata?.name || 'Conversation'}
-                </span>
-                <Archive
-                  aria-label="Archive conversation"
-                  className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 text-red-400 hover:text-red-600 shrink-0"
-                  onClick={(e) => handleDeleteConversation(conv.id, e)}
-                />
-              </button>
-            ))
-          )}
-        </div>
-      </div>
+      <ConversationSidebar conversations={conversations} activeId={activeId} loading={loadingConvos} busy={sending} onNew={handleNewConversation} onSelect={handleSelectConversation} onArchive={handleDeleteConversation} />
 
       {/* Chat area */}
-      <div className="flex-1 flex flex-col min-w-0">
+      <div className="min-h-0 flex-1 flex flex-col min-w-0">
         {error && (
           <div className="px-4 py-2 bg-red-50 border-b border-red-200 text-xs text-red-700">
             {error}
@@ -223,7 +164,7 @@ export default function AgentChat() {
           </div>
         ) : (
           <>
-            <div ref={scrollRef} className="flex-1 overflow-y-auto px-4 py-6 space-y-4">
+            <div ref={scrollRef} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4 sm:px-4 sm:py-6 space-y-4">
               {loadingMsgs ? (
                 <div className="flex justify-center py-8">
                   <Loader2 className="w-6 h-6 animate-spin text-muted-foreground" />
@@ -237,12 +178,13 @@ export default function AgentChat() {
                   <MessageBubble key={idx} message={msg} />
                 ))
               )}
+              {awaitingReply && <p role="status" className="flex items-center gap-2 text-xs text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Waiting for the assistant…</p>}
             </div>
           </>
         )}
 
         {/* Input */}
-        <div className="border-t border-border p-3" style={{ background: 'hsl(var(--bg2))' }}>
+        <div className="shrink-0 border-t border-border p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]" style={{ background: 'hsl(var(--bg2))' }}>
           <div className="flex gap-2 items-end">
             <textarea
               value={input}
@@ -250,12 +192,14 @@ export default function AgentChat() {
               onKeyDown={handleKeyDown}
               placeholder="Ask the agent to add a lesson, edit a course, import content…"
               rows={1}
-              className="flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
+              aria-label="Message the editorial assistant"
+              className="min-w-0 flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
               style={{ fontFamily: 'var(--font-body)' }}
               disabled={sending}
             />
             <button
               onClick={handleSend}
+              aria-label="Send message"
               disabled={!input.trim() || sending}
               className="rounded-md bg-primary text-primary-foreground p-2 hover:bg-primary/90 disabled:opacity-40 transition-colors shrink-0"
             >

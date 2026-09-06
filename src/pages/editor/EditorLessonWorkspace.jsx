@@ -143,7 +143,7 @@ export default function EditorLessonWorkspace() {
           <div className="space-y-2">
             {beats.map((beat) => (
               <div key={beat.id} className="emunah-surface p-4">
-                <div className="flex items-start gap-3">
+                <div className="flex flex-wrap items-start gap-3">
                   <span className="font-body text-base font-light shrink-0 text-muted-foreground">
                     {String(beat.beat_number).padStart(2, '0')}
                   </span>
@@ -170,9 +170,9 @@ export default function EditorLessonWorkspace() {
           <div className="space-y-2">
             {primaryChunks.map((chunk) => (
               <div key={chunk.id} className="emunah-surface p-4">
-                <div className="flex items-start justify-between gap-3 mb-2">
+                <div className="flex flex-wrap items-start justify-between gap-3 mb-2">
                   <span className="text-xs font-mono text-muted-foreground" style={{ opacity: 0.6 }}>{chunk.chunk_id}</span>
-                  <div className="flex gap-1.5">
+                  <div className="flex min-w-0 flex-wrap gap-1.5">
                     {chunk.disposition && <StatusBadge value={chunk.disposition} />}
                     {chunk.human_routing_status && <StatusBadge value={chunk.human_routing_status} label="Routing" />}
                   </div>
@@ -201,9 +201,9 @@ export default function EditorLessonWorkspace() {
           <div className="space-y-2">
             {duplicateChunks.map((chunk) => (
               <div key={chunk.id} className="emunah-surface-muted p-4">
-                <div className="flex items-start justify-between gap-3 mb-2">
+                <div className="flex flex-wrap items-start justify-between gap-3 mb-2">
                   <span className="text-xs font-mono text-muted-foreground" style={{ opacity: 0.6 }}>{chunk.chunk_id}</span>
-                  <div className="flex gap-1.5">
+                  <div className="flex min-w-0 flex-wrap gap-1.5">
                     {chunk.disposition && <StatusBadge value={chunk.disposition} />}
                     {chunk.duplicate_of_chunk_id && (
                       <span className="text-xs text-muted-foreground">dup of: {chunk.duplicate_of_chunk_id}</span>
@@ -237,7 +237,7 @@ export default function EditorLessonWorkspace() {
                       <span className="text-xs block mt-1 text-muted-foreground">Section: {link.final_section_id_en}</span>
                     )}
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className="flex min-w-0 flex-wrap items-center gap-3">
                     <select
                       value={link.treatment || ''}
                       onChange={(e) => updateCoverageLink(link.id, 'treatment', e.target.value)}

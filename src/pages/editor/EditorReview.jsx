@@ -31,7 +31,7 @@ export default function EditorReview() {
   if (error) return <div className="p-8 text-destructive">Error: {error}</div>;
 
   return (
-    <div className="p-8 max-w-5xl">
+    <div className="p-4 md:p-8 max-w-5xl">
       <h1 className="font-body text-base font-medium text-foreground mb-1">Review Queue</h1>
       <p className="text-sm text-muted-foreground mb-8">Unresolved source chunks and beats needing attention</p>
 
@@ -50,7 +50,7 @@ export default function EditorReview() {
                 to={chunk.destination_lesson_key ? `/editor/lessons/${chunk.destination_lesson_key}` : '/editor/lessons'}
                 className="block emunah-surface p-4 hover:bg-secondary/30 transition-colors"
               >
-                <div className="flex items-start justify-between gap-3 mb-2">
+                <div className="flex flex-wrap items-start justify-between gap-3 mb-2">
                   <span className="text-xs font-mono text-muted-foreground" style={{ opacity: 0.6 }}>{chunk.chunk_id}</span>
                   {chunk.disposition && <StatusBadge value={chunk.disposition} />}
                 </div>
@@ -85,7 +85,7 @@ export default function EditorReview() {
                 to={`/editor/lessons/${beat.lesson_key}`}
                 className="block emunah-surface p-4 hover:bg-secondary/30 transition-colors"
               >
-                <div className="flex items-start gap-3">
+                <div className="flex flex-wrap items-start gap-3">
                   <span className="font-body text-base font-light shrink-0 text-muted-foreground">
                     {String(beat.beat_number).padStart(2, '0')}
                   </span>

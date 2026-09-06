@@ -32,7 +32,7 @@ export default function EditorVersions() {
   }, {});
 
   return (
-    <div className="p-8 max-w-5xl">
+    <div className="p-4 md:p-8 max-w-5xl">
       <h1 className="font-body text-base font-medium text-foreground mb-1">Version History</h1>
       <p className="text-sm text-muted-foreground mb-8">Legacy and draft versions for comparison — these never overwrite live LessonContent</p>
 
@@ -46,13 +46,13 @@ export default function EditorVersions() {
               <div className="space-y-2">
                 {lessonVersions.map((v) => (
                   <div key={v.id} className="emunah-surface p-4">
-                    <div className="flex items-center justify-between gap-3">
-                      <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <div className="flex flex-wrap items-center gap-3">
                         <span className="font-body text-base font-light text-foreground">v{v.version}</span>
                         <span className="text-xs text-muted-foreground">{v.language}</span>
                         {v.created_at && <span className="text-xs text-muted-foreground" style={{ opacity: 0.6 }}>{v.created_at}</span>}
                       </div>
-                      <div className="flex items-center gap-2">
+                      <div className="flex flex-wrap items-center gap-2">
                         {v.status && <StatusBadge value={v.status} />}
                         <button
                           onClick={() => setExpandedId(expandedId === v.id ? null : v.id)}

@@ -61,7 +61,7 @@ export default function EditorDashboard() {
   ];
 
   return (
-    <div className="p-8">
+    <div className="p-4 md:p-8">
       <h1 className="font-body text-base font-medium text-foreground mb-1">Coverage Dashboard</h1>
       <p className="text-sm text-muted-foreground mb-8">Editorial foundation overview</p>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

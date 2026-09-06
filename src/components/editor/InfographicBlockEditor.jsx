@@ -6,11 +6,11 @@ export default function InfographicBlockEditor({ block, index, onChange, onRemov
   return (
     <Draggable draggableId={block.id} index={index}>{(provided) => (
       <div ref={provided.innerRef} {...provided.draggableProps} className="rounded-lg border border-border bg-card p-3 shadow-sm">
-        <div className="mb-3 flex items-center gap-2">
-          <button {...provided.dragHandleProps} aria-label="Reorder block" className="text-muted-foreground"><GripVertical className="h-4 w-4" /></button>
-          <select value={block.type} onChange={(e) => onChange({ ...block, type: e.target.value })} className="emunah-select max-w-36 text-xs"><option value="key_point">Key point</option><option value="illustration">Illustration</option></select>
-          <select value={block.role || 'development'} onChange={(e) => onChange({ ...block, role: e.target.value })} className="emunah-select max-w-40 text-xs"><option value="opening">Opening</option><option value="premise">Premise</option><option value="development">Development</option><option value="tension">Tension</option><option value="bridge">Bridge</option><option value="resolution">Resolution</option><option value="takeaway">Takeaway</option></select>
-          <button onClick={onRemove} aria-label="Delete block" className="ml-auto text-muted-foreground hover:text-destructive"><Trash2 className="h-4 w-4" /></button>
+        <div className="mb-3 flex flex-wrap items-center gap-2">
+          <button {...provided.dragHandleProps} aria-label="Reorder block" className="flex h-11 w-8 shrink-0 items-center justify-center text-muted-foreground"><GripVertical className="h-4 w-4" /></button>
+          <select value={block.type} onChange={(e) => onChange({ ...block, type: e.target.value })} className="emunah-select min-w-0 flex-1 text-xs"><option value="key_point">Key point</option><option value="illustration">Illustration</option></select>
+          <select value={block.role || 'development'} onChange={(e) => onChange({ ...block, role: e.target.value })} className="emunah-select min-w-0 flex-1 text-xs"><option value="opening">Opening</option><option value="premise">Premise</option><option value="development">Development</option><option value="tension">Tension</option><option value="bridge">Bridge</option><option value="resolution">Resolution</option><option value="takeaway">Takeaway</option></select>
+          <button onClick={onRemove} aria-label="Delete block" className="ml-auto flex h-11 w-8 shrink-0 items-center justify-center text-muted-foreground hover:text-destructive"><Trash2 className="h-4 w-4" /></button>
         </div>
         <input value={block.heading || ''} onChange={(e) => onChange({ ...block, heading: e.target.value })} placeholder="Heading" className="mb-2 w-full rounded-md border border-input bg-background px-3 py-2 text-sm font-medium" />
         <textarea value={block.body || ''} onChange={(e) => onChange({ ...block, body: e.target.value })} placeholder="Explain this reasoning step" rows={4} className="w-full resize-y rounded-md border border-input bg-background px-3 py-2 text-sm" />
