@@ -19,6 +19,8 @@ export async function hydrateLessonArticles(lesson) {
     ...lesson,
     article_markdown_en: en.status === 'fulfilled' ? en.value : null,
     article_markdown_es: es.status === 'fulfilled' ? es.value : null,
+    article_error_en: en.status === 'rejected',
+    article_error_es: es.status === 'rejected',
   };
 }
 

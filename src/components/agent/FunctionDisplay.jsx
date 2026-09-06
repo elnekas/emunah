@@ -18,9 +18,9 @@ function isFailed(toolCall) {
   if (['failed', 'error'].includes(toolCall.status)) return true;
   let parsed = toolCall.results;
   if (typeof parsed === 'string') {
-    try { parsed = JSON.parse(parsed); } catch { parsed = { raw: parsed }; }
+    try { parsed = JSON.parse(parsed); } catch { return /error|failed/i.test(parsed); }
   }
-  if (parsed && typeof parsed === 'object' && parsed.success === false) return true;
+  if (parsed && typeof parsed === 'object' && (parsed.success === false || !!parsed.error)) return true;
   if (typeof parsed === 'string' && /error|failed/i.test(parsed)) return true;
   return false;
 }
@@ -50,9 +50,9 @@ export default function FunctionDisplay({ toolCall }) {
         onClick={() => setExpanded(!expanded)}
         className="flex items-center gap-2 w-full px-3 py-2 hover:bg-secondary/50 transition-colors"
       >
-        {hideDetails ? <StatusIcon status={toolCall.status} /> : (expanded ? <ChevronDown className="w-3.5 h-3.5 shrink-0" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0" />)}
+        {hideDetails ? <StatusIcon status={failed ? 'error' : toolCall.status} /> : (expanded ? <ChevronDown className="w-3.5 h-3.5 shrink-0" /> : <ChevronRight className="w-3.5 h-3.5 shrink-0" />)}
         <span className="font-medium text-foreground">{label}</span>
-        {!hideDetails && <StatusIcon status={toolCall.status} />}
+        {!hideDetails && <StatusIcon status={failed ? 'error' : toolCall.status} />}
       </button>
       {!hideDetails && expanded && (
         <div className="px-3 pb-3 space-y-2">

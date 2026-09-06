@@ -6,6 +6,8 @@ export default function EditorImport() {
   const [jsonInput, setJsonInput] = useState('');
   const [preview, setPreview] = useState(null);
   const [committing, setCommitting] = useState(false);
+  const [previewing, setPreviewing] = useState(false);
+  const [previewInput, setPreviewInput] = useState('');
   const [commitResult, setCommitResult] = useState(null);
   const [error, setError] = useState(null);
 
@@ -13,16 +15,19 @@ export default function EditorImport() {
     setError(null);
     setPreview(null);
     setCommitResult(null);
+    setPreviewing(true);
     try {
       const data = JSON.parse(jsonInput);
       const response = await base44.functions.invoke('importCorpus', { data, commit: false });
       setPreview(response.data.preview);
+      setPreviewInput(jsonInput);
     } catch (err) {
       setError(err.response?.data?.error || err.message || 'Invalid JSON or request failed');
-    }
+    } finally { setPreviewing(false); }
   };
 
   const handleCommit = async () => {
+    if (!preview || previewInput !== jsonInput || preview.duplicates.length || preview.orphans.length) return;
     setCommitting(true);
     setError(null);
     try {
@@ -40,7 +45,7 @@ export default function EditorImport() {
     <div className="p-8 max-w-4xl">
       <h1 className="font-body text-base font-medium text-foreground mb-1">Import Corpus</h1>
       <p className="text-sm text-muted-foreground mb-8">
-        Paste structured JSON (entity-by-entity). Preview first, then commit. Duplicate chunk_ids are rejected; orphans are reported.
+        Paste structured JSON (entity-by-entity). Preview first, then commit. Duplicate keys and broken references are rejected before importing.
       </p>
 
       <div className="mb-4">
@@ -49,7 +54,8 @@ export default function EditorImport() {
         </label>
         <textarea
           value={jsonInput}
-          onChange={(e) => setJsonInput(e.target.value)}
+          onChange={(e) => { setJsonInput(e.target.value); setPreview(null); }}
+          disabled={previewing || committing}
           placeholder={`{\n  "courses": [],\n  "lessons": [],\n  "teaching_beats": [],\n  "transcripts": [],\n  "chunks": [],\n  "coverage_links": [],\n  "lesson_versions": []\n}`}
           className="w-full h-64 border rounded-sm p-4 font-mono text-xs bg-background text-foreground"
           style={{ borderColor: 'hsl(var(--accent) / 0.2)' }}
@@ -59,14 +65,14 @@ export default function EditorImport() {
       <div className="flex gap-3 mb-6">
         <button
           onClick={handlePreview}
-          disabled={!jsonInput.trim()}
+          disabled={!jsonInput.trim() || previewing || committing}
           className="px-4 py-2 text-sm border rounded-sm disabled:opacity-50 hover:bg-secondary/50 transition-colors border-border text-foreground min-h-[44px]"
         >
-          Preview
+          {previewing ? 'Checking…' : 'Preview'}
         </button>
         <button
           onClick={handleCommit}
-          disabled={!jsonInput.trim() || committing}
+          disabled={!preview || previewInput !== jsonInput || !!preview.duplicates.length || !!preview.orphans.length || committing || previewing}
           className="px-4 py-2 text-sm rounded-sm disabled:opacity-50 transition-colors flex items-center gap-2 bg-foreground text-background min-h-[44px]"
         >
           <Upload className="w-4 h-4" />
@@ -103,7 +109,7 @@ export default function EditorImport() {
                 <AlertTriangle className="w-4 h-4" /> Duplicates ({preview.duplicates.length})
               </p>
               <ul className="text-xs space-y-1 ml-6 text-destructive" style={{ opacity: 0.8 }}>
-                {preview.duplicates.map((d, i) => <li key={i}>• {d.chunk_id}: {d.message}</li>)}
+                {preview.duplicates.map((d, i) => <li key={i}>• {d.message}</li>)}
               </ul>
             </div>
           )}

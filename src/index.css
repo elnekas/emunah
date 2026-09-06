@@ -68,7 +68,6 @@
     --accent-foreground: 0 0% 100%;
     --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 98%;
-    --border: var(--border);
     --input: var(--border);
     --ring: var(--gold);
 
@@ -112,7 +111,6 @@
     --muted-foreground: var(--ink-muted);
     --accent: var(--gold-l);
     --accent-foreground: var(--bg);
-    --border: var(--border);
     --input: var(--border);
     --ring: var(--gold-l);
     --sidebar-background: var(--bg2);
@@ -1051,7 +1049,7 @@
   .cur-nav {
     position: fixed;
     top: 0;
-    left: 278px;
+    left: 320px;
     right: auto;
     height: 52px;
     z-index: 210;

@@ -27,7 +27,10 @@ export default function EditorLessonWorkspace() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
+    let cancelled = false;
     const fetchData = async () => {
+      setLoading(true);
+      setError(null);
       try {
         const [lessonResults, beatResults, chunkResults, coverageResults] = await Promise.all([
           base44.entities.LessonContent.filter({ lesson_key: lessonKey }),
@@ -36,23 +39,24 @@ export default function EditorLessonWorkspace() {
           base44.entities.CoverageLink.filter({ lesson_key: lessonKey }),
         ]);
 
+        if (cancelled) return;
         setLesson(lessonResults[0] || null);
         setBeats(beatResults.sort((a, b) => (a.sort_order || 0) - (b.sort_order || 0)));
         setChunks(chunkResults);
         setCoverageLinks(coverageResults);
         setLoading(false);
       } catch (err) {
-        setError(err.message);
-        setLoading(false);
+        if (!cancelled) { setError(err.message); setLoading(false); }
       }
     };
     fetchData();
+    return () => { cancelled = true; };
   }, [lessonKey]);
 
   const updateStatus = async (field, value) => {
     try {
       await base44.entities.LessonContent.update(lesson.id, { [field]: value });
-      setLesson({ ...lesson, [field]: value });
+      setLesson(current => ({ ...current, [field]: value }));
     } catch (err) {
       setError(err.message);
     }
@@ -61,14 +65,14 @@ export default function EditorLessonWorkspace() {
   const updateCoverageLink = async (linkId, field, value) => {
     try {
       await base44.entities.CoverageLink.update(linkId, { [field]: value });
-      setCoverageLinks(coverageLinks.map(l => l.id === linkId ? { ...l, [field]: value } : l));
+      setCoverageLinks(current => current.map(l => l.id === linkId ? { ...l, [field]: value } : l));
     } catch (err) {
       setError(err.message);
     }
   };
 
   if (loading) return <div className="p-8 text-muted-foreground">Loading lesson workspace…</div>;
-  if (error) return <div className="p-8 text-destructive">Error: {error}</div>;
+  if (error && !lesson) return <div className="p-8 text-destructive">Error: {error}</div>;
   if (!lesson) return (
     <div className="p-8">
       <Link to="/editor/lessons" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-4">
@@ -82,7 +86,8 @@ export default function EditorLessonWorkspace() {
   const primaryChunks = chunks.filter(c => c.disposition !== 'ALREADY_COVERED_ALTERNATE_WORDING' && !c.duplicate_of_chunk_id);
 
   return (
-    <div className="p-8 max-w-5xl">
+    <div className="p-4 md:p-8 max-w-5xl">
+      {error && <p role="alert" className="mb-4 text-destructive">{error}<button className="ml-3 underline" onClick={() => setError(null)}>Dismiss</button></p>}
       <Link to="/editor/lessons" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6">
         <ArrowLeft className="w-4 h-4" /> Back to Lessons
       </Link>
@@ -124,6 +129,7 @@ export default function EditorLessonWorkspace() {
       </div>
 
       <InfographicEditor
+        key={lesson.id}
         lesson={lesson}
         onSaved={(diagram) => setLesson((current) => ({ ...current, diagram, infographic_status: 'in_production' }))}
       />

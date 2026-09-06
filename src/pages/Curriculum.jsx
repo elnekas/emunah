@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
+import { useAuth } from '@/lib/AuthContext';
+import { CURRICULUM_UNITS } from '@/data/curriculum';
 
 const PRIMARY_COURSE_KEY = 'emunah-main';
 
@@ -9,27 +11,32 @@ export default function Curriculum() {
   const [courses, setCourses] = useState([]);
   const [lessons, setLessons] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const { user } = useAuth();
+  const isAdmin = user?.role === 'admin';
+  const unit = CURRICULUM_UNITS.find(item => item.num === Number(new URLSearchParams(window.location.search).get('unit')));
 
   useEffect(() => {
     const fetchData = async () => {
       try {
         const [allCourses, allLessons] = await Promise.all([
           base44.entities.Course.filter({ course_key: PRIMARY_COURSE_KEY }),
-          base44.entities.LessonContent.filter({ course_key: PRIMARY_COURSE_KEY }),
+          base44.entities.LessonContent.filter({ course_key: PRIMARY_COURSE_KEY, ...(isAdmin ? {} : { publication_status: 'published' }) }, 'lesson_number', 200),
         ]);
         const course = allCourses[0];
         const numberedLessons = allLessons
-          .filter((lesson) => lesson.lesson_number >= 1 && lesson.lesson_number <= (course?.lesson_count || 20))
+          .filter((lesson) => lesson.lesson_number >= 1)
           .sort((a, b) => a.lesson_number - b.lesson_number);
         setCourses(course ? [course] : []);
         setLessons(numberedLessons);
         setLoading(false);
       } catch (err) {
+        setError(err.message);
         setLoading(false);
       }
     };
     fetchData();
-  }, []);
+  }, [isAdmin]);
 
   const lessonsByCourse = lessons.reduce((acc, l) => {
     if (!acc[l.course_key]) acc[l.course_key] = [];
@@ -52,6 +59,8 @@ export default function Curriculum() {
             </h1>
           </div>
 
+          {unit && <h2 className="font-heading text-2xl mb-5">Unit {unit.num}: {unit.title}</h2>}
+          {error && <p role="alert" className="text-destructive mb-5">{error}</p>}
           {loading ? (
             <div className="flex items-center gap-3" style={{ color: "hsl(var(--ink-muted))" }}>
               <div className="w-5 h-5 border-2 rounded-full animate-spin" style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
@@ -64,7 +73,7 @@ export default function Curriculum() {
           ) : (
             <div className="space-y-8">
               {courses.map((course) => {
-                const courseLessons = lessonsByCourse[course.course_key] || [];
+                const courseLessons = (lessonsByCourse[course.course_key] || []).filter(lesson => !unit || unit.lessons.some(item => item.n === lesson.lesson_number));
                 return (
                   <div key={course.id}>
                     <div className="mb-4">
@@ -96,8 +105,8 @@ export default function Curriculum() {
                               </div>
                             </>
                           );
-                          return isPublished ? (
-                            <Link key={lesson.id} to={`/lesson/${lesson.lesson_key}`} className="lesson-row">{content}</Link>
+                          return isPublished || isAdmin ? (
+                            <Link key={lesson.id} to={`/lesson/${lesson.lesson_key}`} className="lesson-row">{content}{!isPublished && <span className="text-xs text-muted-foreground">Preview</span>}</Link>
                           ) : (
                             <div key={lesson.id} className="lesson-row cursor-default opacity-60">{content}</div>
                           );

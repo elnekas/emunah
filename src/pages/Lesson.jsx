@@ -19,15 +19,19 @@ export default function Lesson() {
   const [lesson, setLesson] = useState(null);
   const [allLessons, setAllLessons] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
   const [mode, setMode] = useState('en');
   const readingProgress = useRef(null);
 
   useEffect(() => {
+    let cancelled = false;
     const fetchData = async () => {
+      setError('');
       setLoading(true);
       setLesson(null);
       try {
         const lessonResults = await base44.entities.LessonContent.filter({ lesson_key: lessonKey });
+        if (cancelled) return;
         const currentLesson = lessonResults[0];
         if (!currentLesson) {
           setLoading(false);
@@ -42,6 +46,7 @@ export default function Lesson() {
           isAdmin = false;
         }
 
+        if (cancelled) return;
         if (currentLesson.publication_status !== 'published' && !isAdmin) {
           setLoading(false);
           return;
@@ -51,18 +56,20 @@ export default function Lesson() {
           hydrateLessonArticles(currentLesson),
           base44.entities.LessonContent.filter({ course_key: currentLesson.course_key }),
         ]);
+        if (cancelled) return;
         const numberedLessons = courseLessons
-          .filter((item) => item.lesson_number >= 1 && item.lesson_number <= 20)
+          .filter((item) => item.lesson_number >= 1)
           .filter((item) => isAdmin || item.publication_status === 'published')
           .sort((a, b) => a.lesson_number - b.lesson_number);
         setLesson(hydratedLesson);
         setAllLessons(numberedLessons);
         setLoading(false);
       } catch (err) {
-        setLoading(false);
+        if (!cancelled) { setError(err.message || 'Unable to load this lesson.'); setLoading(false); }
       }
     };
     fetchData();
+    return () => { cancelled = true; };
   }, [lessonKey]);
 
   const handleModeChange = (nextMode) => {
@@ -97,7 +104,7 @@ export default function Lesson() {
           <h1 className="font-display" style={{ fontSize: "clamp(3rem, 10vw, 6rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
             Emunah
           </h1>
-          <p className="mt-4 text-sm" style={{ color: "hsl(var(--ink-muted))" }}>This lesson is being prepared.</p>
+          <p className="mt-4 text-sm" style={{ color: "hsl(var(--ink-muted))" }}>{error || 'This lesson is not available yet.'}</p>
           <Link to="/curriculum" className="mt-6 inline-block text-sm font-medium" style={{ color: "hsl(var(--gold))" }}>
             ← Back to Curriculum
           </Link>
@@ -117,12 +124,13 @@ export default function Lesson() {
   const coreQuestionEs = lesson.core_question_es;
   const heroEyebrow = t(lesson.hero_eyebrow_en, lesson.hero_eyebrow_es);
 
-  const prevLesson = allLessons.find(l => l.lesson_number === n - 1);
-  const nextLesson = allLessons.find(l => l.lesson_number === n + 1);
+  const currentIndex = allLessons.findIndex(l => l.lesson_key === lesson.lesson_key);
+  const prevLesson = allLessons[currentIndex - 1];
+  const nextLesson = allLessons[currentIndex + 1];
   const hasEs = !!(lesson.title_es || lesson.article_es);
 
   return (
-    <div className="ig-page" style={{ "--ig-gold": accentColor, "--ig-gold-l": accentColor }}>
+    <div className="ig-page">
       <Topbar />
 
       {/* Back bar + breadcrumb */}
@@ -223,14 +231,14 @@ export default function Lesson() {
         <div className="ig-pager">
           {prevLesson ? (
             <Link to={`/lesson/${prevLesson.lesson_key}`} className="ig-nav-btn">
-              ← Lesson {n - 1}
+              ← Lesson {prevLesson.lesson_number}
             </Link>
           ) : (
             <span />
           )}
           {nextLesson ? (
             <Link to={`/lesson/${nextLesson.lesson_key}`} className="ig-nav-btn">
-              Lesson {n + 1} →
+              Lesson {nextLesson.lesson_number} →
             </Link>
           ) : (
             <span />

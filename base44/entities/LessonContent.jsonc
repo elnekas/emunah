@@ -236,5 +236,34 @@
   "required": [
     "lesson_key",
     "course_key"
-  ]
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.publication_status": "published"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
 }

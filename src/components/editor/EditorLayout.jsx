@@ -29,13 +29,13 @@ export default function EditorLayout() {
   }
 
   return (
-    <div className="emunah-shell emunah-editor flex">
-      <aside className="w-64 border-r flex flex-col shrink-0 border-border" style={{ background: 'hsl(var(--parchment-raised))' }}>
+    <div className="emunah-editor flex min-h-screen flex-col md:flex-row bg-background">
+      <aside className="w-full md:w-56 border-r flex flex-col shrink-0 border-border bg-card">
         <div className="p-6">
           <h2 className="font-display text-xl font-light text-foreground">Emunah</h2>
           <p className="emunah-eyebrow-tight mt-1">Editorial</p>
         </div>
-        <nav className="px-3 flex-1">
+        <nav className="px-3 flex md:block overflow-x-auto md:overflow-visible flex-1">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = location.pathname === item.to || (item.to !== '/editor' && location.pathname.startsWith(item.to));
@@ -62,7 +62,7 @@ export default function EditorLayout() {
           </Link>
         </div>
       </aside>
-      <main className="flex-1 overflow-auto">
+      <main className="min-w-0 flex-1">
         <Outlet />
       </main>
     </div>

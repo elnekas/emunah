@@ -34,8 +34,9 @@ export default function useInfographicEditor(lesson, onSaved) {
   const [draft, setDraft] = useState({
     title: stored.title || lesson.title_en || '',
     subtitle: stored.subtitle || lesson.take_home_en || '',
-    image_style: stored.image_style?.includes('Beit Hamikdash') ? defaultImageStyle : (stored.image_style || defaultImageStyle),
-    blocks: stored.blocks || [],
+    ...stored,
+    image_style: stored.image_style || defaultImageStyle,
+    blocks: Array.isArray(stored.blocks) ? stored.blocks.map((block, index) => ({ ...block, id: String(block.id || blockId(index)) })) : [],
   });
   const [busy, setBusy] = useState('');
   const [imageBusy, setImageBusy] = useState('');
@@ -87,7 +88,9 @@ export default function useInfographicEditor(lesson, onSaved) {
     setMessage('Mapping the article’s argument…');
     try {
       const hydrated = await hydrateLessonArticles(lesson);
-      const source = hydrated.article_markdown_en || lesson.article_en || JSON.stringify(lesson.ordered_sections_en || {});
+      if (hydrated.article_error_en) throw new Error('The article could not be loaded. Restore the article link before generating.');
+      const source = hydrated.article_markdown_en || JSON.stringify(lesson.ordered_sections_en || {});
+      if (!hydrated.article_markdown_en && !lesson.ordered_sections_en?.sections?.length) throw new Error('Add article content before generating an infographic.');
       const prompt = `Build a detailed, editable visual argument map for this lesson. Do not reproduce the full article and do not merely list section headings. Trace the reasoning across the complete article: opening question, foundational premises, conceptual developments, tensions or misconceptions, logical bridges, resolution, and final takeaway. Create 7 to 10 ordered nodes, with enough detail to make each reasoning step understandable on its own. Use 3 or 4 illustration nodes at the moments where a visual metaphor best clarifies the logic. For every node include a role and a short relation_to_next explaining why the next idea follows. Illustration prompts must describe a meaningful visual metaphor, spatial relationship, or architectural scene—not decoration. Avoid quotations and invented claims.\n\nLesson: ${lesson.title_en}\nCore question: ${lesson.core_question_en || ''}\nParadigm shift: ${lesson.paradigm_shift_en || ''}\nArticle:\n${String(source).slice(0, 20000)}`;
       const plan = await base44.integrations.Core.InvokeLLM({ prompt, response_json_schema: planSchema });
       const blocks = (plan.blocks || []).map((block, index) => ({ ...block, id: blockId(index), image_url: '' }));
@@ -101,7 +104,8 @@ export default function useInfographicEditor(lesson, onSaved) {
         }
       }));
       setDraft((current) => ({ ...current, title: plan.title || lesson.title_en, subtitle: plan.subtitle || '', blocks: illustratedBlocks }));
-      setMessage('Animated argument map ready — every step remains editable');
+      const missingImages = illustratedBlocks.filter(block => block.type === 'illustration' && !block.image_url).length;
+      setMessage(missingImages ? `Draft ready; ${missingImages} illustration(s) failed. Retry them individually, then save.` : 'Draft ready — review and save to apply it to the lesson.');
     } catch (error) {
       setMessage(error.message || 'The infographic could not be created');
     } finally {

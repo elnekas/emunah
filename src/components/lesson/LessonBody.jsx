@@ -20,11 +20,12 @@ export default function LessonBody({ lesson, language }) {
     <>
       {paradigmShift && (
         <div className="breakthrough">
-          <div className="bt-label">✦ Paradigm Shift</div>
+          <div className="bt-label">{language === 'es' ? 'Cambio de perspectiva' : 'Paradigm Shift'}</div>
           <div className="bt-text">{paradigmShift}</div>
         </div>
       )}
-      <LessonInfographic value={lesson.diagram} />
+      {lesson[`article_error_${language}`] && <p role="alert" className="mb-4 text-sm text-destructive">{language === 'es' ? 'No se pudo cargar el artículo completo. Recarga la página para intentarlo de nuevo.' : 'The full article could not be loaded. Reload the page to try again.'}</p>}
+      <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
         <article className="section">
           <div className="section-body prose-emunah"><ReactMarkdown>{article}</ReactMarkdown></div>
@@ -41,6 +42,7 @@ export default function LessonBody({ lesson, language }) {
         takeHome={takeHome}
         tieIn={tieIn}
         glossary={glossary}
+        language={language}
         showPullQuote={!article && sections.length === 0}
       />
     </>

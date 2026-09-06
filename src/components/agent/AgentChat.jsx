@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
-import { Send, Plus, MessageSquare, Trash2, Loader2 } from 'lucide-react';
+import { Send, Plus, MessageSquare, Archive, Loader2 } from 'lucide-react';
 import MessageBubble from './MessageBubble';
 
 const AGENT_NAME = 'site_manager';
@@ -24,7 +24,7 @@ export default function AgentChat() {
     const loadConvos = async () => {
       try {
         const list = await base44.agents.listConversations({ agent_name: AGENT_NAME });
-        setConversations(list || []);
+        setConversations((list || []).filter(conv => !conv.metadata?.archived));
       } catch (e) {
         setError(e.message);
       } finally {
@@ -36,9 +36,7 @@ export default function AgentChat() {
 
   // Sync activeId with route
   useEffect(() => {
-    if (routeId && routeId !== activeId) {
-      setActiveId(routeId);
-    }
+    setActiveId(routeId || null);
   }, [routeId]);
 
   // Load messages when activeId changes
@@ -101,7 +99,8 @@ export default function AgentChat() {
   const handleDeleteConversation = async (convId, e) => {
     e.stopPropagation();
     try {
-      // Delete via SDK if available, otherwise just remove from list
+      const conversation = conversations.find(c => c.id === convId);
+      await base44.agents.updateConversation(convId, { metadata: { ...conversation?.metadata, archived: true } });
       setConversations(prev => prev.filter(c => c.id !== convId));
       if (activeId === convId) {
         setActiveId(null);
@@ -115,6 +114,9 @@ export default function AgentChat() {
 
   const handleSend = async () => {
     if (!input.trim() || sending) return;
+    const text = input;
+    setSending(true);
+    setError(null);
     if (!activeId) {
       // Create a conversation first
       try {
@@ -126,24 +128,24 @@ export default function AgentChat() {
         setActiveId(conv.id);
         navigate(`/editor/agent/${conv.id}`);
 
-        const text = input;
         setInput('');
         setSending(true);
         await base44.agents.addMessage(conv, { role: 'user', content: text });
       } catch (e) {
         setError(e.message);
+        setInput(text);
+      } finally {
         setSending(false);
       }
       return;
     }
 
-    const text = input;
     setInput('');
-    setSending(true);
     try {
-      const conv = conversations.find(c => c.id === activeId) || { id: activeId };
+      const conv = await base44.agents.getConversation(activeId);
       await base44.agents.addMessage(conv, { role: 'user', content: text });
     } catch (e) {
+      setInput(text);
       setError(e.message);
     } finally {
       setSending(false);
@@ -158,9 +160,9 @@ export default function AgentChat() {
   };
 
   return (
-    <div className="flex h-full">
+    <div className="flex h-full flex-col md:flex-row">
       {/* Conversation list */}
-      <div className="w-64 border-r border-border flex flex-col shrink-0" style={{ background: 'hsl(var(--bg2))' }}>
+      <div className="w-full md:w-52 max-h-48 md:max-h-none border-r border-border flex flex-col shrink-0" style={{ background: 'hsl(var(--bg2))' }}>
         <div className="p-3">
           <button
             onClick={handleNewConversation}
@@ -192,7 +194,8 @@ export default function AgentChat() {
                 <span className="flex-1 text-left truncate">
                   {conv.metadata?.name || 'Conversation'}
                 </span>
-                <Trash2
+                <Archive
+                  aria-label="Archive conversation"
                   className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 text-red-400 hover:text-red-600 shrink-0"
                   onClick={(e) => handleDeleteConversation(conv.id, e)}
                 />

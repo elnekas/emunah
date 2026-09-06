@@ -1,8 +1,10 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useAuth } from '@/lib/AuthContext';
 
 export default function Topbar() {
   const location = useLocation();
+  const { user } = useAuth();
   const isLesson = location.pathname.startsWith('/lesson/');
 
   return (
@@ -13,6 +15,7 @@ export default function Topbar() {
         <Link to="/curriculum" className={`topbar-link ${location.pathname === '/curriculum' ? 'text-foreground' : ''}`}>Curriculum</Link>
       </div>
       <div className="topbar-spacer" />
+      {user?.role === 'admin' && <Link to="/editor" className="text-xs text-muted-foreground hover:text-foreground">Editor</Link>}
     </nav>
   );
 }

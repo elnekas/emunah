@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import Diagram from '@/components/lesson/Diagram';
+import { Image } from '@/components/ui/image';
 import { getStructuredSections } from '@/lib/lesson-content';
 
 export default function StructuredSections({ value, language }) {
@@ -9,8 +10,10 @@ export default function StructuredSections({ value, language }) {
   return sections.map((section, index) => {
     const heading = language === 'es'
       ? section.heading_es || section.heading || section.title_es
-      : section.heading || section.title_en;
-    const markdown = section.body_markdown || section.body || section.body_en;
+      : section.heading_en || section.heading || section.title_en;
+    const markdown = language === 'es'
+      ? section.body_markdown_es || section.body_es || section.body_markdown || section.body
+      : section.body_markdown_en || section.body_en || section.body_markdown || section.body;
 
     return (
       <section key={section.id || index} className="section">
@@ -19,7 +22,7 @@ export default function StructuredSections({ value, language }) {
           <h2 className="section-title">{heading}</h2>
         </div>
         <div className="section-body prose-emunah">
-          {section.illustration_url && <img className="mb-4 w-full rounded-lg" src={section.illustration_url} alt="" loading="lazy" />}
+          {section.illustration_url && <Image className="mb-4 aspect-[4/3] w-full rounded-lg overflow-hidden" src={section.illustration_url} alt="" loading="lazy" />}
           {markdown ? <ReactMarkdown>{markdown}</ReactMarkdown> : null}
           {(section.diagram_json || section.diagram_url) && (
             <Diagram diagramJson={section.diagram_json} diagramUrl={section.diagram_url} caption={section.diagram_caption} />
