@@ -2,12 +2,14 @@ import React, { useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import ArticleSection from '@/components/lesson/ArticleSection';
 import LessonGlossary from '@/components/lesson/LessonGlossary';
-import { linkGlossaryTerms, scrollToSection } from '@/lib/article-parts';
+import { linkGlossaryTerms } from '@/lib/article-parts';
 
-export default function LessonArticle({ parts, language, idPrefix, visuals = [], images = [] }) {
-  const total = parts.sections.length;
+const key = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+
+export default function LessonArticle({ parts, language, idPrefix, chapters = [], lessonNumber }) {
   const bodies = useMemo(() => linkGlossaryTerms(parts.sections, parts.glossary), [parts]);
   const es = language === 'es';
+  const figureLabel = (i) => `${es ? 'Figura' : 'Figure'} ${lessonNumber ? `${lessonNumber}.` : ''}${i + 1}`;
 
   return (
     <div className="min-w-0">
@@ -19,14 +21,12 @@ export default function LessonArticle({ parts, language, idPrefix, visuals = [],
           key={`${idPrefix}-${index}`}
           id={`${idPrefix}-s${index + 1}`}
           index={index}
-          total={total}
           heading={section.heading}
           body={bodies[index]}
           glossary={parts.glossary}
-          visual={visuals[index]}
-          image={images.length ? images[Math.floor((index * images.length) / total)] : undefined}
+          chapter={key(chapters[index]?.heading) === key(section.heading) ? chapters[index] : null}
+          figureLabel={figureLabel(index)}
           language={language}
-          onJump={(k) => scrollToSection(`${idPrefix}-s${k + 1}`)}
         />
       ))}
       {parts.reflection && (

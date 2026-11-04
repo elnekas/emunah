@@ -5,7 +5,8 @@ import { waitUntil } from 'base44:runtime';
 // conceptual ledger (TeachingBeat) and the original transcripts (SourceChunk) -> machine checks.
 // Stages: "en" (design + review), "es" (faithful Spanish adaptation), "images" (generate missing plates).
 
-const REVIEW_MODEL = 'claude-sonnet-5';
+// Default model keeps the review affordable; pass `model` to use a premium reviewer for a lesson.
+const REVIEW_MODEL = undefined;
 const MIN = { analogy: 2, contrast: 2, chain: 2, stages: 3, branches: 2, facets: 3, levels: 2 };
 const MAX = { analogy: 4, contrast: 4, chain: 5, stages: 6, branches: 3, facets: 6, levels: 5 };
 const ROWS = ['analogy', 'contrast', 'stages', 'facets', 'levels'];
@@ -110,7 +111,7 @@ const getMd = async (v) => (/^https?:/i.test(v || '') ? (await fetch(v, { signal
 async function llm(sr, payload, ms) {
   for (let attempt = 0; attempt < 2; attempt++) {
     try { return await withTimeout(sr.integrations.Core.InvokeLLM(payload), ms); }
-    catch (e) { if (attempt === 1) throw e; await sleep(4000); }
+    catch (e) { if (attempt === 1 || e.message === 'timeout') throw e; await sleep(4000); }
   }
 }
 
@@ -189,16 +190,20 @@ ${esBlocks.map((b, k) => `[P${k}] ${b}`).join('\n\n')}
 
 ENGLISH (reviewed): ${JSON.stringify(src)}`;
 
-async function runEnglish(sr, key) {
+async function runEnglish(sr, key, only, reviewModel = REVIEW_MODEL) {
   const L = await loadLesson(sr, key);
   const images = (L.lesson.diagram?.blocks || []).filter((b) => b.image_url).map((b) => ({ heading: b.heading, prompt: b.image_prompt || b.body || '', url: b.image_url }));
-  const reviewed = await pool(L.en, 6, async (sec, i) => {
+  const reviewed = await pool(L.en, 9, async (sec, i) => {
+    if (only && !only.includes(i)) return { skip: true };
+    const t0 = Date.now();
     const blocks = blocksOf(sec.b);
     const ctx = context(L, i, blocks);
     try {
       const d = await llm(sr, { prompt: r1Prompt(ctx, images), response_json_schema: R1S }, 60000);
       const existing = images[d.existing_image] || null;
-      const v = await llm(sr, { prompt: r2Prompt(ctx, d, blocks, existing), response_json_schema: R2S, model: REVIEW_MODEL }, 150000);
+      const t1 = Date.now();
+      const v = await llm(sr, { prompt: r2Prompt(ctx, d, blocks, existing), response_json_schema: R2S, model: reviewModel }, 110000);
+      console.log(key, i, 'draft ms', t1 - t0, 'review ms', Date.now() - t1);
       const raw = v.verdict === 'drop' ? null : v.verdict === 'revise' ? v.figure : (d.figure_helps ? d.figure : null);
       return { heading: sec.h, point: v.central_point || d.central_point, figure: finalize(raw, blocks, true), verdict: v.verdict, issues: v.issues || [],
         candidate: existing && v.existing_fit >= 2 ? { index: d.existing_image, fit: v.existing_fit, caption: v.existing_caption || '' } : null,
@@ -208,11 +213,12 @@ async function runEnglish(sr, key) {
     }
   });
   // Each existing illustration goes to at most one chapter: the one it embodies best.
-  const used = new Set();
+  const previous = L.lesson.section_visuals_en?.version === 2 ? L.lesson.section_visuals_en.sections || [] : [];
+  const used = new Set(reviewed.map((s, i) => (s.skip && previous[i]?.image?.source === 'existing' ? previous[i].image.url : null)).filter(Boolean).map((url) => images.findIndex((im) => im.url === url)));
   reviewed.map((s, i) => ({ s, i })).filter((x) => x.s.candidate).sort((a, b) => b.s.candidate.fit - a.s.candidate.fit || a.i - b.i)
     .forEach(({ s }) => { if (!used.has(s.candidate.index)) { used.add(s.candidate.index); s.useExisting = true; } });
-  const previous = L.lesson.section_visuals_en?.version === 2 ? L.lesson.section_visuals_en.sections || [] : [];
   const sections = reviewed.map((s, i) => {
+    if (s.skip || s.verdict === 'error') return previous[i] || { heading: L.en[i].h, point: '', figure: null, image: { url: '', caption: '', brief: '', source: '' } };
     const keep = previous[i]?.heading === s.heading && previous[i]?.image?.source === 'generated' && !s.useExisting ? previous[i].image : null;
     const image = s.useExisting
       ? { url: images[s.candidate.index].url, caption: s.candidate.caption || s.briefCaption, brief: s.brief, source: 'existing' }
@@ -221,7 +227,7 @@ async function runEnglish(sr, key) {
   });
   await sr.entities.LessonContent.update(L.lesson.id, { section_visuals_en: { version: 2, updated_at: new Date().toISOString(), sections } });
   return {
-    key, sections: reviewed.map((s, i) => ({ i, heading: s.heading, verdict: s.verdict, figure: sections[i].figure?.kind || null, steps: sections[i].figure?.steps.length || 0, image: sections[i].image.source || 'pending', issues: s.issues.length })),
+    key, sections: reviewed.map((s, i) => ({ i, heading: sections[i].heading, verdict: s.verdict || 'kept', figure: sections[i].figure?.kind || null, steps: sections[i].figure?.steps.length || 0, image: sections[i].image?.source || 'pending', issues: (s.issues || []).length })),
     errors: reviewed.filter((s) => s.verdict === 'error').map((s) => s.issues[0]),
   };
 }
@@ -284,10 +290,10 @@ export default async function (req) {
     const user = await base44.auth.me().catch((e) => (e.status === 401 ? null : Promise.reject(e)));
     if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 });
     if (user.role !== 'admin') return Response.json({ error: 'Forbidden' }, { status: 403 });
-    const { lessonKey, stage, background, maxImages } = await req.json().catch(() => ({}));
+    const { lessonKey, stage, background, maxImages, sections: only, model } = await req.json().catch(() => ({}));
     if (!lessonKey || !['en', 'es', 'images'].includes(stage)) return Response.json({ error: 'lessonKey and stage (en, es or images) are required' }, { status: 400 });
     const sr = base44.asServiceRole;
-    const run = () => (stage === 'en' ? runEnglish(sr, lessonKey) : stage === 'es' ? runSpanish(sr, lessonKey) : runImages(sr, lessonKey, Number(maxImages) || 0));
+    const run = () => (stage === 'en' ? runEnglish(sr, lessonKey, Array.isArray(only) ? only : null, model || REVIEW_MODEL) : stage === 'es' ? runSpanish(sr, lessonKey) : runImages(sr, lessonKey, Number(maxImages) || 0));
     if (background) {
       waitUntil(run().then((r) => console.log('done', JSON.stringify(r))).catch((e) => console.error('failed', lessonKey, stage, e.message)));
       return Response.json({ started: true, lessonKey, stage });

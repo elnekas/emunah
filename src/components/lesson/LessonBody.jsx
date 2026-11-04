@@ -20,9 +20,9 @@ export default function LessonBody({ lesson, language, showToc = false }) {
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
   const overview = t(lesson.overview_en, lesson.overview_es);
   const parts = useMemo(() => splitArticle(article), [article]);
-  const visuals = lesson[`section_visuals_${language}`]?.sections || [];
-  const images = (lesson.diagram?.blocks || []).map((block) => block.image_url).filter(Boolean);
-  const withToc = showToc && parts.sections.length > 2 && !visuals.length;
+  const visuals = lesson[`section_visuals_${language}`];
+  const chapters = visuals?.version === 2 ? visuals.sections || [] : [];
+  const withToc = showToc && parts.sections.length > 2 && !chapters.length;
 
   return (
     <>
@@ -37,7 +37,7 @@ export default function LessonBody({ lesson, language, showToc = false }) {
       <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
         <div className={withToc ? 'lesson-layout' : ''}>
-          <LessonArticle parts={parts} language={language} idPrefix={language} visuals={visuals} images={images} />
+          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} />
           {withToc && <LessonToc sections={parts.sections} idPrefix={language} language={language} />}
         </div>
       ) : sections.length > 0 ? (
