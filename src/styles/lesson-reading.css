@@ -92,7 +92,60 @@
 .lesson-gloss-card {
   background: hsl(var(--ig-bg3)); border: 1px solid hsl(var(--ig-bdr)); border-radius: 12px; padding: 14px 16px;
 }
+/* === Immersive chapters === */
+.chapter { position: relative; padding: 64px 0 36px; scroll-margin-top: 64px; border-top: 1px solid hsl(var(--ig-bdr)); }
+.chapter-head { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 30px; max-width: 780px; }
+.chapter-num {
+  flex-shrink: 0; font-family: var(--font-heading); font-size: clamp(52px, 7vw, 86px); line-height: .78;
+  font-weight: 300; color: hsl(var(--ig-gold) / .38);
+}
+.chapter-title {
+  font-family: var(--font-heading); font-size: clamp(26px, 3.2vw, 38px); line-height: 1.1;
+  font-weight: 600; color: hsl(var(--ig-tx)); padding-top: 6px;
+}
+.chapter-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 390px); gap: 48px; align-items: start; }
+.chapter-sticky { position: sticky; top: 68px; max-height: calc(100vh - 84px); overflow-y: auto; scrollbar-width: none; }
+.chapter-text { position: relative; padding-left: 28px; max-width: 68ch; }
+.chapter-text::before {
+  content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px; border-radius: 2px;
+  background: hsl(var(--ig-bdr));
+}
+.chapter-thread {
+  position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px; border-radius: 2px; z-index: 1;
+  background: var(--ig-accent-grad); transform-origin: top;
+}
+.chapter-text > p:first-of-type { font-size: 1.1em; line-height: 1.7; color: hsl(var(--ig-tx)); }
+.chapter.is-immersive .chapter-text { padding-bottom: 16vh; }
+.chapter.is-immersive .chapter-text p { margin-bottom: 1.7em; }
+.chapter.is-immersive .chapter-text [data-beat] {
+  opacity: .32; filter: blur(.4px); transition: opacity .7s ease, transform .7s cubic-bezier(.22,1,.36,1), filter .7s ease;
+}
+.chapter.is-immersive .chapter-text [data-beat].is-lit { opacity: 1; filter: none; transform: translateX(6px); }
+.visual-card {
+  overflow: hidden; border-radius: 22px; background: hsl(var(--ig-bg2)); border: 1px solid hsl(var(--ig-bdr));
+  box-shadow: 0 28px 70px -34px rgba(20,30,80,.42);
+}
+.visual-card p { margin-bottom: 0; }
+.visual-image { position: relative; height: clamp(110px, 21vh, 190px); overflow: hidden; background: hsl(var(--ig-bg4)); }
+.visual-image-fade { position: absolute; left: 0; right: 0; bottom: 0; height: 65%; background: linear-gradient(to top, hsl(var(--ig-bg2)), transparent); }
+.visual-phrase {
+  position: absolute; left: 18px; right: 18px; bottom: 8px; font-family: var(--font-heading);
+  font-style: italic; font-size: 15px; line-height: 1.3; color: hsl(var(--ig-tx));
+}
+.visual-stage { height: 250px; padding: 12px 20px 14px; }
+.visual-nav {
+  display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex-shrink: 0;
+  border-radius: 999px; border: 1px solid hsl(var(--ig-bdr2)); color: hsl(var(--ig-tx2)); transition: all .2s;
+}
+.visual-nav:hover:not(:disabled) { border-color: hsl(var(--ig-gold)); color: hsl(var(--ig-gold)); }
+.visual-nav:disabled { opacity: .3; }
+
 @media (max-width: 640px) {
+  .chapter { padding: 44px 0 24px; }
+  .chapter-head { gap: 12px; margin-bottom: 20px; }
+  .chapter-text { padding-left: 16px; }
+  .visual-stage { padding-inline: 14px; }
+  .visual-nav { width: 40px; height: 40px; }
   .lesson-sec { padding: 24px 18px; }
   .lesson-sec-head { gap: 12px; }
   .lesson-sec-num { font-size: 28px; min-width: 34px; }

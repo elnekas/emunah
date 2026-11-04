@@ -2,9 +2,10 @@ import React, { useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import ArticleSection from '@/components/lesson/ArticleSection';
 import LessonGlossary from '@/components/lesson/LessonGlossary';
-import { linkGlossaryTerms } from '@/lib/article-parts';
+import { linkGlossaryTerms, scrollToSection } from '@/lib/article-parts';
 
-export default function LessonArticle({ parts, language, idPrefix }) {
+export default function LessonArticle({ parts, language, idPrefix, visuals = [], images = [] }) {
+  const total = parts.sections.length;
   const bodies = useMemo(() => linkGlossaryTerms(parts.sections, parts.glossary), [parts]);
   const es = language === 'es';
 
@@ -18,9 +19,14 @@ export default function LessonArticle({ parts, language, idPrefix }) {
           key={`${idPrefix}-${index}`}
           id={`${idPrefix}-s${index + 1}`}
           index={index}
+          total={total}
           heading={section.heading}
           body={bodies[index]}
           glossary={parts.glossary}
+          visual={visuals[index]}
+          image={images.length ? images[Math.floor((index * images.length) / total)] : undefined}
+          language={language}
+          onJump={(k) => scrollToSection(`${idPrefix}-s${k + 1}`)}
         />
       ))}
       {parts.reflection && (

@@ -72,6 +72,12 @@
     "diagram": {
       "type": "object"
     },
+    "section_visuals_en": {
+      "type": "object"
+    },
+    "section_visuals_es": {
+      "type": "object"
+    },
     "glossary_en": {
       "type": "object"
     },
