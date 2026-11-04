@@ -4,6 +4,7 @@ import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
 import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
 import LessonBody from '@/components/lesson/LessonBody';
+import ReadingProgress from '@/components/lesson/ReadingProgress';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 
 const LESSON_COLORS = [
@@ -132,6 +133,7 @@ export default function Lesson() {
   return (
     <div className="ig-page">
       <Topbar />
+      <ReadingProgress />
 
       {/* Back bar + breadcrumb */}
       <div className="ig-header">
@@ -215,7 +217,7 @@ export default function Lesson() {
             </div>
           </div>
         ) : (
-          <LessonBody lesson={lesson} language={mode} accentColor={accentColor} />
+          <LessonBody lesson={lesson} language={mode} accentColor={accentColor} showToc />
         )}
 
         {/* Audio */}

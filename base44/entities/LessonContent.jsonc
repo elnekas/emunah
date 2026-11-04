@@ -36,6 +36,18 @@
     "core_question_es": {
       "type": "string"
     },
+    "overview_en": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "overview_es": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "paradigm_shift_en": {
       "type": "string"
     },

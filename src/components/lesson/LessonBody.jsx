@@ -1,11 +1,14 @@
-import React from 'react';
-import ReactMarkdown from 'react-markdown';
+import React, { useMemo } from 'react';
 import StructuredSections from '@/components/lesson/StructuredSections';
 import LessonSupplementary from '@/components/lesson/LessonSupplementary';
 import LessonInfographic from '@/components/lesson/LessonInfographic';
+import LessonOverview from '@/components/lesson/LessonOverview';
+import LessonArticle from '@/components/lesson/LessonArticle';
+import LessonToc from '@/components/lesson/LessonToc';
 import { getStructuredSections } from '@/lib/lesson-content';
+import { splitArticle } from '@/lib/article-parts';
 
-export default function LessonBody({ lesson, language }) {
+export default function LessonBody({ lesson, language, showToc = false }) {
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
   const paradigmShift = t(lesson.paradigm_shift_en, lesson.paradigm_shift_es);
   const article = language === 'es' ? lesson.article_markdown_es : lesson.article_markdown_en;
@@ -15,6 +18,9 @@ export default function LessonBody({ lesson, language }) {
   const takeHome = t(lesson.take_home_en, lesson.take_home_es);
   const tieIn = t(lesson.tie_in_en, lesson.tie_in_es);
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
+  const overview = t(lesson.overview_en, lesson.overview_es);
+  const parts = useMemo(() => splitArticle(article), [article]);
+  const withToc = showToc && parts.sections.length > 2;
 
   return (
     <>
@@ -25,11 +31,13 @@ export default function LessonBody({ lesson, language }) {
         </div>
       )}
       {lesson[`article_error_${language}`] && <p role="alert" className="mb-4 text-sm text-destructive">{language === 'es' ? 'No se pudo cargar el artículo completo. Recarga la página para intentarlo de nuevo.' : 'The full article could not be loaded. Reload the page to try again.'}</p>}
+      <LessonOverview items={overview} sections={parts.sections} words={parts.words} idPrefix={language} language={language} />
       <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
-        <article className="section">
-          <div className="section-body prose-emunah"><ReactMarkdown>{article}</ReactMarkdown></div>
-        </article>
+        <div className={withToc ? 'lesson-layout' : ''}>
+          <LessonArticle parts={parts} language={language} idPrefix={language} />
+          {withToc && <LessonToc sections={parts.sections} idPrefix={language} language={language} />}
+        </div>
       ) : sections.length > 0 ? (
         <StructuredSections value={orderedSections} language={language} />
       ) : (
