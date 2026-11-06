@@ -272,7 +272,7 @@ async function runImages(sr, key, max) {
     const prompt = `${STYLE}\n\nScene: ${s.image.brief}`;
     for (let attempt = 0; attempt < 2; attempt++) {
       try { const r = await withTimeout(sr.integrations.Core.GenerateImage({ prompt }), 90000); if (r?.url) return { i, url: r.url, prompt }; }
-      catch (e) { await sleep(5000); }
+      catch (e) { console.error('image failed', key, i, attempt, e.message); await sleep(5000); }
     }
     return { i, url: '' };
   });
