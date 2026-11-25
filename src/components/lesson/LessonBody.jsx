@@ -5,11 +5,11 @@ import LessonInfographic from '@/components/lesson/LessonInfographic';
 import LessonOverview from '@/components/lesson/LessonOverview';
 import LessonArticle from '@/components/lesson/LessonArticle';
 import LessonToc from '@/components/lesson/LessonToc';
-import { getStructuredSections } from '@/lib/lesson-content';
+import { getStructuredSections, getStructuredHeading } from '@/lib/lesson-content';
 import { splitArticle } from '@/lib/article-parts';
-import useSectionClipLookup from '@/hooks/useSectionClipLookup';
+import { teachingSectionClips } from '@/lib/section-audio';
 
-export default function LessonBody({ lesson, language, showToc = false }) {
+export default function LessonBody({ lesson, language, clipsByKey, showToc = false }) {
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
   const paradigmShift = t(lesson.paradigm_shift_en, lesson.paradigm_shift_es);
   const article = language === 'es' ? lesson.article_markdown_es : lesson.article_markdown_en;
@@ -21,8 +21,9 @@ export default function LessonBody({ lesson, language, showToc = false }) {
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
   const overview = t(lesson.overview_en, lesson.overview_es);
   const parts = useMemo(() => splitArticle(article), [article]);
-  const clipFor = useSectionClipLookup(lesson.lesson_key, language, lesson.audio_url);
   const visuals = lesson[`section_visuals_${language}`];
+  const headings = article ? parts.sections.map((s) => s.heading) : sections.map((s) => getStructuredHeading(s, language));
+  const sectionClips = teachingSectionClips(clipsByKey, lesson.lesson_key, language, getStructuredSections(visuals), headings);
   const chapters = visuals?.version === 2 ? visuals.sections || [] : [];
   const withToc = showToc && parts.sections.length > 2 && !chapters.length;
 
@@ -39,11 +40,11 @@ export default function LessonBody({ lesson, language, showToc = false }) {
       <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
         <div className={withToc ? 'lesson-layout' : ''}>
-          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} clipFor={clipFor} />
+          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} sectionClips={sectionClips} />
           {withToc && <LessonToc sections={parts.sections} idPrefix={language} language={language} />}
         </div>
       ) : sections.length > 0 ? (
-        <StructuredSections value={orderedSections} language={language} clipFor={clipFor} />
+        <StructuredSections value={orderedSections} language={language} sectionClips={sectionClips} />
       ) : (
         <div className="section"><div className="section-body italic text-ig-tx3">
           {language === 'es' ? 'Esta lección se está preparando.' : 'This lesson is being prepared.'}

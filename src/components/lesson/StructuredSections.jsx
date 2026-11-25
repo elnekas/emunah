@@ -2,17 +2,15 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import Diagram from '@/components/lesson/Diagram';
 import { Image } from '@/components/ui/image';
-import { getStructuredSections } from '@/lib/lesson-content';
+import { getStructuredSections, getStructuredHeading } from '@/lib/lesson-content';
 import SectionAudio from '@/components/lesson/SectionAudio';
 
-export default function StructuredSections({ value, language, clipFor }) {
+export default function StructuredSections({ value, language, sectionClips }) {
   const sections = getStructuredSections(value);
 
   return sections.map((section, index) => {
-    const heading = language === 'es'
-      ? section.heading_es || section.heading || section.title_es
-      : section.heading_en || section.heading || section.title_en;
-    const clip = clipFor(index + 1, heading);
+    const heading = getStructuredHeading(section, language);
+    const clip = sectionClips[index];
     const markdown = language === 'es'
       ? section.body_markdown_es || section.body_es || section.body_markdown || section.body
       : section.body_markdown_en || section.body_en || section.body_markdown || section.body;

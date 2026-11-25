@@ -6,6 +6,7 @@ import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
 import LessonBody from '@/components/lesson/LessonBody';
 import ReadingProgress from '@/components/lesson/ReadingProgress';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
+import useSectionClipLookup from '@/hooks/useSectionClipLookup';
 
 const LESSON_COLORS = [
   "#3b6fe0", "#7b4fa5", "#a54f4f", "#4fa57b", "#a5784f",
@@ -23,6 +24,7 @@ export default function Lesson() {
   const [error, setError] = useState('');
   const [mode, setMode] = useState('en');
   const readingProgress = useRef(null);
+  const clipsByKey = useSectionClipLookup(lessonKey, lesson?.audio_url);
 
   useEffect(() => {
     let cancelled = false;
@@ -216,16 +218,16 @@ export default function Lesson() {
           <div className="bilingual-grid">
             <div className="bilingual-col">
               <div className="bilingual-col-label">English</div>
-              <LessonBody lesson={lesson} language="en" accentColor={accentColor} />
+              <LessonBody lesson={lesson} clipsByKey={clipsByKey} language="en" accentColor={accentColor} />
             </div>
             <div className="bilingual-rule" />
             <div className="bilingual-col">
               <div className="bilingual-col-label">Español</div>
-              <LessonBody lesson={lesson} language="es" accentColor={accentColor} />
+              <LessonBody lesson={lesson} clipsByKey={clipsByKey} language="es" accentColor={accentColor} />
             </div>
           </div>
         ) : (
-          <LessonBody lesson={lesson} language={mode} accentColor={accentColor} showToc />
+          <LessonBody lesson={lesson} clipsByKey={clipsByKey} language={mode} accentColor={accentColor} showToc />
         )}
 
         {/* Audio */}

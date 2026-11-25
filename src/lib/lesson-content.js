@@ -24,6 +24,12 @@ export async function hydrateLessonArticles(lesson) {
   };
 }
 
+export function getStructuredHeading(section, language) {
+  return language === 'es'
+    ? section.heading_es || section.heading || section.title_es
+    : section.heading_en || section.heading || section.title_en;
+}
+
 export function getStructuredSections(value) {
   if (Array.isArray(value)) return value;
   return Array.isArray(value?.sections) ? value.sections : [];

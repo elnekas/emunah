@@ -9,22 +9,44 @@ function isExcerptUrl(value, masterUrl) {
     && !/(?:^|[/_. -])(?:master|full[-_ ]?(?:class|lesson|recording))(?:$|[/_. -])/i.test(url.pathname);
 }
 
-// Records arrive newest first. Resolve once per heading, never one player per row.
-export function getSectionClip(records, lessonKey, lang, ordinal, heading, masterUrl) {
-  const key = `${lessonKey}#s${ordinal}@${lang}`;
-  return records.find((row) => row.section_key === key && row.lesson_key === lessonKey
-    && row.lang === lang && row.ordinal === ordinal && row.heading === heading
-    && row.status === 'verified' && row.label?.trim() && row.source_language?.trim()
-    && Number.isFinite(row.duration_seconds) && row.duration_seconds > 0
-    && isExcerptUrl(row.clip_url, masterUrl)) || null;
+// The query is newest first: even if an import repeats a key, it gets one player.
+export function indexSectionClips(records, masterUrl) {
+  const byKey = new Map();
+  for (const row of records) {
+    if (row.status !== 'verified' || !row.section_key || byKey.has(row.section_key)) continue;
+    if (!isExcerptUrl(row.clip_url, masterUrl) || !row.label?.trim()
+      || !Number.isFinite(row.duration_seconds) || row.duration_seconds <= 0) continue;
+    byKey.set(row.section_key, row);
+  }
+  return byKey;
 }
 
-export function sectionAudioCaption(clip, seconds = clip.duration_seconds) {
-  const spoken = clip.source_language.trim();
-  const es = clip.lang === 'es';
-  const language = /^(en|english|inglés)$/i.test(spoken) ? (es ? 'inglés' : 'English')
-    : /^(es|spanish|español)$/i.test(spoken) ? (es ? 'español' : 'Spanish') : spoken;
-  const whole = Math.floor(seconds);
-  const time = `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
-  return `${clip.label} · ${es ? 'Audio original:' : 'Original audio:'} ${language} · ${time}`;
+const headingId = (text) => String(text || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+
+export function teachingSectionClips(byKey, lessonKey, lang, visuals, headings) {
+  const at = (ordinal) => byKey.get(`${lessonKey}#s${ordinal}@${lang}`) ?? null;
+  if (!visuals.length) return headings.map((_, i) => at(i + 1));
+
+  // Align rendered teaching sections with the visual order. A clip's heading is never consulted.
+  const slots = new Map();
+  visuals.forEach((visual, i) => {
+    const name = headingId(visual?.heading);
+    if (!name) return;
+    if (!slots.has(name)) slots.set(name, []);
+    slots.get(name).push(i + 1);
+  });
+  const ordinals = headings.map((h) => slots.get(headingId(h))?.shift());
+  const assigned = new Set(ordinals);
+  // Edited headings still use the remaining visual slots in order, without reusing a slot.
+  const remaining = visuals.length === headings.length
+    ? visuals.map((_, i) => i + 1).filter((ordinal) => !assigned.has(ordinal)) : [];
+  return ordinals.map((match) => {
+    const ordinal = match ?? remaining.shift();
+    return ordinal ? at(ordinal) : null;
+  });
+}
+
+export function sectionAudioCaption(clip) {
+  const whole = Math.floor(clip.duration_seconds);
+  return `${clip.label} · ${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
 }
