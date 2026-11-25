@@ -25,11 +25,11 @@
     "ordinal": {
       "type": "integer",
       "minimum": 1,
-      "description": "One-based teaching H2 number within this language. Excludes introductory and supplementary material."
+      "description": "One-based teaching section position in section_visuals_en or section_visuals_es, excluding supplementary material."
     },
     "heading": {
       "type": "string",
-      "description": "Exact displayed teaching heading, including case, accents and punctuation."
+      "description": "Lesson heading for editorial reference. Playback is matched by section_key, not this text."
     },
     "clip_url": {
       "type": "string",
@@ -64,18 +64,7 @@
     "status"
   ],
   "rls": {
-    "read": {
-      "$or": [
-        {
-          "data.status": "verified"
-        },
-        {
-          "user_condition": {
-            "role": "admin"
-          }
-        }
-      ]
-    },
+    "read": {},
     "create": {
       "user_condition": {
         "role": "admin"
