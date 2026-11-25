@@ -7,6 +7,7 @@ import LessonArticle from '@/components/lesson/LessonArticle';
 import LessonToc from '@/components/lesson/LessonToc';
 import { getStructuredSections } from '@/lib/lesson-content';
 import { splitArticle } from '@/lib/article-parts';
+import useSectionClipLookup from '@/hooks/useSectionClipLookup';
 
 export default function LessonBody({ lesson, language, showToc = false }) {
   const t = (en, es) => (language === 'es' ? (es || en) : (en || es));
@@ -20,6 +21,7 @@ export default function LessonBody({ lesson, language, showToc = false }) {
   const glossary = language === 'es' ? lesson.glossary_es : lesson.glossary_en;
   const overview = t(lesson.overview_en, lesson.overview_es);
   const parts = useMemo(() => splitArticle(article), [article]);
+  const clipFor = useSectionClipLookup(lesson.lesson_key, language, lesson.audio_url);
   const visuals = lesson[`section_visuals_${language}`];
   const chapters = visuals?.version === 2 ? visuals.sections || [] : [];
   const withToc = showToc && parts.sections.length > 2 && !chapters.length;
@@ -37,11 +39,11 @@ export default function LessonBody({ lesson, language, showToc = false }) {
       <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
         <div className={withToc ? 'lesson-layout' : ''}>
-          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} lessonKey={lesson.lesson_key} />
+          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} clipFor={clipFor} />
           {withToc && <LessonToc sections={parts.sections} idPrefix={language} language={language} />}
         </div>
       ) : sections.length > 0 ? (
-        <StructuredSections value={orderedSections} language={language} />
+        <StructuredSections value={orderedSections} language={language} clipFor={clipFor} />
       ) : (
         <div className="section"><div className="section-body italic text-ig-tx3">
           {language === 'es' ? 'Esta lección se está preparando.' : 'This lesson is being prepared.'}

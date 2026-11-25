@@ -1,14 +1,30 @@
-// Verified audio cuts, keyed by lesson, language and section heading.
-// Add an entry only after the cut has been reviewed; sections without an entry get no player.
-const normalize = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+function isExcerptUrl(value, masterUrl) {
+  if (typeof value !== 'string' || !/^https:\/\/\S+$/i.test(value)) return false;
+  let url;
+  try { url = new URL(value); } catch { return false; }
+  const file = url.origin + url.pathname;
+  return !url.username && !url.password && file !== masterUrl?.split(/[?#]/)[0]
+    && !/^(drive|docs)\.google\.com$/i.test(url.hostname)
+    && !/^#t=/i.test(url.hash) && !url.searchParams.has('t')
+    && !/(?:^|[/_. -])(?:master|full[-_ ]?(?:class|lesson|recording))(?:$|[/_. -])/i.test(url.pathname);
+}
 
-const CLIPS = {
-  'A01:en:emunahisdirectfoundationalawarenessnotproof': {
-    src: 'https://media.base44.com/files/public/69b7ce97ba10383cab6b7215/3e33b23301cd218f5b83b1bc7a16fa2d_A01_s7_trust_and_knowledge_complete.mp3',
-    label: 'Hear Daniel explain: trusting versus knowing (English, 2:02)',
-  },
-};
+// Records arrive newest first. Resolve once per heading, never one player per row.
+export function getSectionClip(records, lessonKey, lang, ordinal, heading, masterUrl) {
+  const key = `${lessonKey}#s${ordinal}@${lang}`;
+  return records.find((row) => row.section_key === key && row.lesson_key === lessonKey
+    && row.lang === lang && row.ordinal === ordinal && row.heading === heading
+    && row.status === 'verified' && row.label?.trim() && row.source_language?.trim()
+    && Number.isFinite(row.duration_seconds) && row.duration_seconds > 0
+    && isExcerptUrl(row.clip_url, masterUrl)) || null;
+}
 
-export function getSectionClip(lessonKey, language, heading) {
-  return CLIPS[`${lessonKey}:${language}:${normalize(heading)}`] || null;
+export function sectionAudioCaption(clip, seconds = clip.duration_seconds) {
+  const spoken = clip.source_language.trim();
+  const es = clip.lang === 'es';
+  const language = /^(en|english|inglés)$/i.test(spoken) ? (es ? 'inglés' : 'English')
+    : /^(es|spanish|español)$/i.test(spoken) ? (es ? 'español' : 'Spanish') : spoken;
+  const whole = Math.floor(seconds);
+  const time = `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+  return `${clip.label} · ${es ? 'Audio original:' : 'Original audio:'} ${language} · ${time}`;
 }

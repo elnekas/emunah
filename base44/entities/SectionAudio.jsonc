@@ -1,0 +1,95 @@
+{
+  "name": "SectionAudio",
+  "type": "object",
+  "properties": {
+    "section_key": {
+      "type": "string",
+      "description": "Stable lesson_key#sordinal@lang identifier, for example A01#s7@en. Match this key when updating a cut."
+    },
+    "lesson_key": {
+      "type": "string",
+      "description": "The existing curriculum lesson key."
+    },
+    "lang": {
+      "type": "string",
+      "enum": [
+        "en",
+        "es"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ],
+      "description": "Language of the target lesson heading, not necessarily the recording language."
+    },
+    "ordinal": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based teaching H2 number within this language. Excludes introductory and supplementary material."
+    },
+    "heading": {
+      "type": "string",
+      "description": "Exact displayed teaching heading, including case, accents and punctuation."
+    },
+    "clip_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Permanent direct HTTPS URL of the reviewed excerpt only. Never a full class, timed master link or preview."
+    },
+    "source_language": {
+      "type": "string",
+      "description": "Original spoken language of the excerpt, for example en or es."
+    },
+    "label": {
+      "type": "string",
+      "description": "Student-facing title of the excerpt in the target lesson language."
+    },
+    "status": {
+      "type": "string",
+      "default": "unverified",
+      "description": "Only the exact value verified makes a reviewed excerpt eligible to play."
+    },
+    "duration_seconds": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Measured length of the finished excerpt in seconds, including any fractional part."
+    }
+  },
+  "required": [
+    "section_key",
+    "lesson_key",
+    "lang",
+    "ordinal",
+    "heading",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.status": "verified"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

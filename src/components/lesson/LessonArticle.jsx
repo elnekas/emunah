@@ -6,7 +6,7 @@ import { linkGlossaryTerms } from '@/lib/article-parts';
 
 const key = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-export default function LessonArticle({ parts, language, idPrefix, chapters = [], lessonNumber, lessonKey }) {
+export default function LessonArticle({ parts, language, idPrefix, chapters = [], lessonNumber, clipFor }) {
   const bodies = useMemo(() => linkGlossaryTerms(parts.sections, parts.glossary), [parts]);
   const es = language === 'es';
   const figureLabel = (i) => `${es ? 'Figura' : 'Figure'} ${lessonNumber ? `${lessonNumber}.` : ''}${i + 1}`;
@@ -27,7 +27,7 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
           chapter={key(chapters[index]?.heading) === key(section.heading) ? chapters[index] : null}
           figureLabel={figureLabel(index)}
           language={language}
-          lessonKey={lessonKey}
+          clip={clipFor(index + 1, section.heading)}
         />
       ))}
       {parts.reflection && (

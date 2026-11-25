@@ -7,10 +7,8 @@ import { scrollToBlock } from '@/components/lesson/chapter/figureState';
 import useWide from '@/components/lesson/immersive/useWide';
 import useParagraphFocus from '@/components/lesson/immersive/useParagraphFocus';
 import SectionAudio from '@/components/lesson/SectionAudio';
-import { getSectionClip } from '@/lib/section-audio';
 
-export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, lessonKey }) {
-  const clip = getSectionClip(lessonKey, language, heading);
+export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip }) {
   const sectionRef = useRef(null);
   const textRef = useRef(null);
   const wide = useWide(sectionRef);
@@ -29,7 +27,7 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
         <span className="chapter-num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
         <h2 className="chapter-title">{heading}</h2>
       </motion.header>
-      {clip && <SectionAudio clip={clip} />}
+      {clip && <SectionAudio key={clip.clip_url} clip={clip} />}
       {image && <ChapterPlate image={image} />}
       <div className={side ? 'chapter-grid' : ''}>
         <ChapterText ref={textRef} blocks={blocks} glossary={glossary} figure={figure} after={!side && card} />
