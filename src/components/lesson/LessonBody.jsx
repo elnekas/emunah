@@ -37,7 +37,7 @@ export default function LessonBody({ lesson, language, showToc = false }) {
       <LessonInfographic key={`${lesson.lesson_key}-${language}`} value={lesson.diagram?.[language] || lesson.diagram} language={language} />
       {article ? (
         <div className={withToc ? 'lesson-layout' : ''}>
-          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} />
+          <LessonArticle parts={parts} language={language} idPrefix={language} chapters={chapters} lessonNumber={lesson.lesson_number} lessonKey={lesson.lesson_key} />
           {withToc && <LessonToc sections={parts.sections} idPrefix={language} language={language} />}
         </div>
       ) : sections.length > 0 ? (

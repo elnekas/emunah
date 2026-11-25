@@ -89,6 +89,14 @@ export default function Lesson() {
     });
   }, [mode]);
 
+  useEffect(() => {
+    if (loading || !lesson || !window.location.hash) return;
+    const timer = window.setTimeout(() => {
+      document.getElementById(decodeURIComponent(window.location.hash.slice(1)))?.scrollIntoView({ block: 'start' });
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [loading, lesson]);
+
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ background: "hsl(var(--bg))" }}>
