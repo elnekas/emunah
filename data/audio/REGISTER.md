@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **55** ready to import · **121** not cut yet.
+**398** section-language slots · **222** verified live records · **57** ready to import · **119** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -94,6 +94,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A07#s2@en | The Intricate Architecture of Human Experience | [A07_s2@en.mp3](ready/A07_s2@en.mp3) | T33 13:30.400–14:13.740 (T33-C008) | 43.392 | Live — verified record |
 | A07#s3@en | Pshitut: Hashem’s Absolute Simplicity | [A07_s3@en.mp3](ready/A07_s3@en.mp3) | T33 15:38.730–17:15.940 (T33-C009, T33-C010) | 97.272 | Live — verified record |
 | A07#s5@en | The Necessity of Unity | [A07_s5@en.mp3](ready/A07_s5@en.mp3) | T33 17:39.530–18:47.730 (T33-C011) | 68.256 | Live — verified record |
+| A07#s8@en | Distinguishing Realms: Physical, Spiritual, and the Divine Source | [A07_s8@en.mp3](ready/A07_s8@en.mp3) | T27 30:19.440–32:11.900 (T27-C019, T27-C020) | 112.512 | Ready to import |
 | A07#s1@es | La complejidad de la percepción humana | [A07_s1@es.mp3](ready/A07_s1@es.mp3) | T02 28:04.090–29:02.580 (T02-C020) | 58.560 | Live — verified record |
 | A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Live — verified record |
 | A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Live — verified record |
@@ -233,6 +234,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A20#s8@es | Más allá del libro contable: Dar sin llevar la cuenta | [A20_s8@es.mp3](ready/A20_s8@es.mp3) | T16 43:39.020–44:16.030 (T16-C022) | 37.080 | Ready to import |
 | A20#s9@es | Compartiendo el horizonte de la realidad | [A20_s9@es.mp3](ready/A20_s9@es.mp3) | T22 4:54.330–6:44.790 (T22-C004, T22-C005) | 110.520 | Ready to import |
 | A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | [A20_s10@es.mp3](ready/A20_s10@es.mp3) | T22 41:16.770–42:41.800 (T22-C031, T22-C032) | 85.080 | Ready to import |
+| A20#s11@es | Gan Eden, Gehinom y la consciencia expandida de nuestras acciones | [A20_s11@es.mp3](ready/A20_s11@es.mp3) | T22 43:12.480–44:06.840 (T22-C032) | 54.408 | Ready to import |
 | S01#s1@es | El eco diagnóstico: De Eicha a Purim | [S01_s1@es.mp3](ready/S01_s1@es.mp3) | T21 5:06.340–7:09.220 (T21-C004, T21-C005) | 122.928 | Ready to import |
 | S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | [S01_s2@es.mp3](ready/S01_s2@es.mp3) | T21 20:47.180–21:08.950 (T21-C013) | 21.840 | Ready to import |
 | S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | [S01_s3@es.mp3](ready/S01_s3@es.mp3) | T21 26:52.400–28:10.340 (T21-C017, T21-C018) | 78.000 | Ready to import |
@@ -274,7 +276,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A05 | es | 7 / 1 / 0 / 0 | — |
 | A06 | en | 6 / 2 / 0 / 0 | — |
 | A06 | es | 8 / 0 / 0 / 0 | — |
-| A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
+| A07 | en | 6 / 1 / 2 / 0 | 4, 9 |
 | A07 | es | 5 / 3 / 1 / 0 | 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 8 / 0 / 0 / 0 | — |
@@ -301,7 +303,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A19 | es | 7 / 3 / 0 / 0 | — |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 3 / 7 / 2 / 0 | 11, 12 |
+| A20 | es | 3 / 8 / 1 / 0 | 12 |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S01 | es | 0 / 4 / 0 / 0 | — |
 | S02 | en | 7 / 0 / 0 / 0 | — |

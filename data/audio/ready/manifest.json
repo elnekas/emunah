@@ -4441,5 +4441,44 @@
     "file": "A06_s2@en.mp3",
     "duration_seconds": 30.216,
     "sha256": "bc463a5f41dd3f683f1bbd3a902e235ee6af4e0f8622298e9e2c2a9e5999ea93"
+  },
+  {
+    "section_key": "A20#s11@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C032"
+    ],
+    "source_language": "es",
+    "start": 2592.48,
+    "end": 2646.84,
+    "label": "Gan Eden y Gehinom: experimentar las consecuencias de nuestros actos desde ambos lados",
+    "routing_note": "T22 maps to A20. The closing teaching in C032 names Gan Eden and Gehinom and explains the full lived consequences; it follows the distinct A20 section 10 excerpt. The broader chunk routes to A07.",
+    "lesson_key": "A20",
+    "ordinal": 11,
+    "lang": "es",
+    "heading": "Gan Eden, Gehinom y la consciencia expandida de nuestras acciones",
+    "file": "A20_s11@es.mp3",
+    "duration_seconds": 54.408,
+    "sha256": "e8c8fba35126065bbb402b9207c40ffe99bd6b2ef036a64565ad3a021fcf0c04"
+  },
+  {
+    "section_key": "A07#s8@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C019",
+      "T27-C020"
+    ],
+    "source_language": "en",
+    "start": 1819.44,
+    "end": 1931.9,
+    "label": "Ownership as an invisible relationship with real consequences",
+    "routing_note": "T27 maps to A07. The excerpt distinguishes a physical object from possession and its nonphysical information and laws; it is a distinct treatment from the number example in section 7. The wider discussion is routed to A01.",
+    "lesson_key": "A07",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Distinguishing Realms: Physical, Spiritual, and the Divine Source",
+    "file": "A07_s8@en.mp3",
+    "duration_seconds": 112.512,
+    "sha256": "c3c64e54016e70332def815fbc976de8a80c7c544a3adfdd2b9369a2ec0cca0f"
   }
 ]
