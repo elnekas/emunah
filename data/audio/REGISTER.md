@@ -1,8 +1,8 @@
 # Emunah lesson-audio register
 
-Live record snapshot: **2026-12-07T13:46:40Z** (record readback, not a playback test).
+Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **115** verified live records · **7** ready to import · **276** not cut yet.
+**398** section-language slots · **115** verified live records · **22** ready to import · **261** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -100,12 +100,27 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A08#s7@en | Earned Development Changes What the Receiver Is | [A08_s7@en.mp3](ready/A08_s7@en.mp3) | T33 57:22.020–58:59.230 (T33-C035) | 97.272 | Live — verified record |
 | A08#s1@es | La autosuficiencia absoluta de Hashem | [A08_s1@es.mp3](ready/A08_s1@es.mp3) | T12 9:33.550–10:02.850 (T12-C006) | 29.352 | Ready to import |
 | A08#s2@es | La creación es para el bien del receptor. | [A08_s2@es.mp3](ready/A08_s2@es.mp3) | T12 10:46.140–11:16.190 (T12-C007) | 30.120 | Ready to import |
+| A08#s3@es | El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito | [A08_s3@es.mp3](ready/A08_s3@es.mp3) | T12 41:57.420–43:49.940 (T12-C027, T12-C028) | 112.584 | Ready to import |
 | A09#s1@en | The Impossibility of a Granted Independence | [A09_s1@en.mp3](ready/A09_s1@en.mp3) | T33 45:03.420–46:25.810 (T33-C029, T33-C030) | 82.440 | Live — verified record |
 | A09#s2@en | The Hollow Echo of Compulsion | [A09_s2@en.mp3](ready/A09_s2@en.mp3) | T33 81:23.530–81:51.780 (T33-C051) | 28.320 | Ready to import |
 | A09#s4@en | The possibility of self-damage is not incidental to agency | [A09_s4@en.mp3](ready/A09_s4@en.mp3) | T33 61:18.590–62:51.100 (T33-C037, T33-C038) | 92.568 | Ready to import |
 | A09#s5@en | Choosing Construction When Destruction is Possible | [A09_s5@en.mp3](ready/A09_s5@en.mp3) | T33 64:57.470–65:42.720 (T33-C039) | 45.312 | Ready to import |
+| A09#s6@es | Instintos: Energía dirigida, no maldad | [A09_s6@es.mp3](ready/A09_s6@es.mp3) | T17 0:00.000–0:26.050 (T17-C001) | 26.112 | Ready to import |
+| A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Ready to import |
+| A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Ready to import |
+| A11#s1@es | El microcosmos humano: Adam como Olam Katan | [A11_s1@es.mp3](ready/A11_s1@es.mp3) | T23 2:28.040–2:48.340 (T23-C002) | 20.352 | Ready to import |
+| A11#s2@es | Olam como Adam Gadol | [A11_s2@es.mp3](ready/A11_s2@es.mp3) | T23 2:49.000–3:08.500 (T23-C002) | 19.560 | Ready to import |
+| A11#s3@es | El Plan Maestro del Arquitecto Divino | [A11_s3@es.mp3](ready/A11_s3@es.mp3) | T23 3:10.000–3:26.950 (T23-C002, T23-C003) | 17.016 | Ready to import |
+| A11#s4@es | La arquitectura de la existencia: La Torá como código subyacente | [A11_s4@es.mp3](ready/A11_s4@es.mp3) | T23 3:28.230–4:14.380 (T23-C003) | 46.200 | Ready to import |
+| A11#s6@es | El Mapa Interior de la Parashá | [A11_s6@es.mp3](ready/A11_s6@es.mp3) | T23 1:19.790–2:20.750 (T23-C001, T23-C002) | 61.008 | Ready to import |
 | A12#s1@en | The Straits of the Soul: Metzar Yam | [A12_s1@en.mp3](ready/A12_s1@en.mp3) | T31 0:50.130–1:38.380 (T31-C001, T31-C002) | 48.312 | Ready to import |
 | A12#s4@en | The Childhood Encounter with Limitation | [A12_s4@en.mp3](ready/A12_s4@en.mp3) | T31 7:34.130–10:32.270 (T31-C005, T31-C006, T31-C007) | 178.200 | Ready to import |
+| A12#s5@en | The Weight of Names and the Fragility of Vision | [A12_s5@en.mp3](ready/A12_s5@en.mp3) | T32 5:18.560–5:40.230 (T32-C003) | 21.720 | Ready to import |
+| A12#s7@en | The Allure of Limitation | [A12_s7@en.mp3](ready/A12_s7@en.mp3) | T32 16:54.490–18:44.390 (T32-C009, T32-C010, T32-C011) | 109.968 | Ready to import |
+| A12#s8@en | The Architecture of Self-Identification | [A12_s8@en.mp3](ready/A12_s8@en.mp3) | T32 18:46.500–20:27.280 (T32-C012, T32-C013) | 100.848 | Ready to import |
+| A12#s9@en | The Inversion of Purpose: When Mitzvot Become Mere Routine | [A12_s9@en.mp3](ready/A12_s9@en.mp3) | T32 25:57.320–26:44.400 (T32-C016, T32-C017) | 47.136 | Ready to import |
+| A12#s10@en | The Necessity of Conscious Breath | [A12_s10@en.mp3](ready/A12_s10@en.mp3) | T32 23:09.800–23:41.800 (T32-C015) | 32.064 | Ready to import |
+| A12#s10@es | La necesidad de la respiración consciente | [A12_s10@es.mp3](ready/A12_s10@es.mp3) | T23 9:16.440–10:25.910 (T23-C006, T23-C007) | 69.528 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -128,15 +143,15 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
 | A07 | es | 5 / 0 / 4 / 0 | 5, 6, 7, 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
-| A08 | es | 1 / 2 / 5 / 0 | 3, 4, 5, 6, 7 |
+| A08 | es | 1 / 3 / 4 / 0 | 4, 5, 6, 7 |
 | A09 | en | 1 / 3 / 4 / 0 | 3, 6, 7, 8 |
-| A09 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A09 | es | 0 / 2 / 6 / 0 | 1, 2, 3, 4, 5, 8 |
 | A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A10 | es | 2 / 0 / 6 / 0 | 1, 2, 3, 4, 7, 8 |
+| A10 | es | 2 / 1 / 5 / 0 | 1, 3, 4, 7, 8 |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A11 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 6, 7, 8 |
-| A12 | en | 1 / 2 / 7 / 0 | 2, 3, 5, 7, 8, 9, 10 |
-| A12 | es | 2 / 0 / 8 / 0 | 3, 4, 5, 6, 7, 8, 9, 10 |
+| A11 | es | 1 / 5 / 2 / 0 | 7, 8 |
+| A12 | en | 1 / 7 / 2 / 0 | 2, 3 |
+| A12 | es | 2 / 1 / 7 / 0 | 3, 4, 5, 6, 7, 8, 9 |
 | A13 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A13 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |

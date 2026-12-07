@@ -1670,5 +1670,285 @@
     "file": "A12_s4@en.mp3",
     "duration_seconds": 178.2,
     "sha256": "6026404f4af2b25b6cdc84f966e8c1323e0fbdbd4eafa0b91858a4ba63f78529"
+  },
+  {
+    "section_key": "A12#s5@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C003"
+    ],
+    "source_language": "en",
+    "start": 318.56,
+    "end": 340.23,
+    "label": "When school labels begin to define us",
+    "lesson_key": "A12",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Weight of Names and the Fragility of Vision",
+    "file": "A12_s5@en.mp3",
+    "duration_seconds": 21.72,
+    "sha256": "f15d228231fb2a1e47f08fb5a4cfbfc095e06ff99112b6b11ba983cf52ebb0cc"
+  },
+  {
+    "section_key": "A12#s7@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C009",
+      "T32-C010",
+      "T32-C011"
+    ],
+    "source_language": "en",
+    "start": 1014.49,
+    "end": 1124.39,
+    "label": "How the security of Egypt becomes a comfort zone",
+    "lesson_key": "A12",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Allure of Limitation",
+    "file": "A12_s7@en.mp3",
+    "duration_seconds": 109.968,
+    "sha256": "7eb3b7d6d6875db9788f630f91b2fb239e3d6c6c5f6b653da1b03ecdeb4342fa"
+  },
+  {
+    "section_key": "A12#s8@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C012",
+      "T32-C013"
+    ],
+    "source_language": "en",
+    "start": 1126.5,
+    "end": 1227.28,
+    "label": "The identity we build around roles and habits",
+    "lesson_key": "A12",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "The Architecture of Self-Identification",
+    "file": "A12_s8@en.mp3",
+    "duration_seconds": 100.848,
+    "sha256": "66b566d94297c5cc170940df5ef6bba6d13a66ad810007381e1c7f6fc5c397d2"
+  },
+  {
+    "section_key": "A09#s6@es",
+    "source": "T17",
+    "chunks": [
+      "T17-C001"
+    ],
+    "source_language": "es",
+    "start": 0,
+    "end": 26.05,
+    "label": "El hambre es un instinto que se puede orientar",
+    "lesson_key": "A09",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Instintos: Energía dirigida, no maldad",
+    "file": "A09_s6@es.mp3",
+    "duration_seconds": 26.112,
+    "sha256": "41bee7cf68df7914d040b6554a173020fb482ea51c13cef496b5a2bbd349af2a"
+  },
+  {
+    "section_key": "A11#s1@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 148.04,
+    "end": 168.34,
+    "label": "El ser humano como un microcosmos",
+    "lesson_key": "A11",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El microcosmos humano: Adam como Olam Katan",
+    "file": "A11_s1@es.mp3",
+    "duration_seconds": 20.352,
+    "sha256": "8fa435102ede4b47fba6b425d15f80eb83dcdd230b868653c587b598bd9f8ab1"
+  },
+  {
+    "section_key": "A11#s2@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 169.0,
+    "end": 188.5,
+    "label": "El universo también refleja al ser humano",
+    "lesson_key": "A11",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Olam como Adam Gadol",
+    "file": "A11_s2@es.mp3",
+    "duration_seconds": 19.56,
+    "sha256": "0d1a09b266e2699a664b281893ec536967db3812119b15653be77856792364ee"
+  },
+  {
+    "section_key": "A11#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002",
+      "T23-C003"
+    ],
+    "source_language": "es",
+    "start": 190.0,
+    "end": 206.95,
+    "label": "La Torá como el plano de la creación",
+    "lesson_key": "A11",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El Plan Maestro del Arquitecto Divino",
+    "file": "A11_s3@es.mp3",
+    "duration_seconds": 17.016,
+    "sha256": "8e50f2f7ad2e8546aac5eecc984dd44724b385e3a442416764cb9f8560660f0b"
+  },
+  {
+    "section_key": "A11#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C003"
+    ],
+    "source_language": "es",
+    "start": 208.23,
+    "end": 254.38,
+    "label": "El código de la Torá se refleja dentro de nosotros",
+    "lesson_key": "A11",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la existencia: La Torá como código subyacente",
+    "file": "A11_s4@es.mp3",
+    "duration_seconds": 46.2,
+    "sha256": "1879ec783e715483560706933bd0a35dd639993677f4b98920b388ef1668d4dd"
+  },
+  {
+    "section_key": "A12#s10@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C015"
+    ],
+    "source_language": "en",
+    "start": 1389.8,
+    "end": 1421.8,
+    "label": "Kotzer ruach: being too busy to stop and think",
+    "lesson_key": "A12",
+    "ordinal": 10,
+    "lang": "en",
+    "heading": "The Necessity of Conscious Breath",
+    "file": "A12_s10@en.mp3",
+    "duration_seconds": 32.064,
+    "sha256": "a90fbb5c590e3ae7fa7ff3b8e626baf849b81119b80a49f769c2540425eb7f8f"
+  },
+  {
+    "section_key": "A12#s9@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C016",
+      "T32-C017"
+    ],
+    "source_language": "en",
+    "start": 1557.32,
+    "end": 1604.4,
+    "label": "When the body performs mitzvot and the mind stays at work",
+    "lesson_key": "A12",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+    "file": "A12_s9@en.mp3",
+    "duration_seconds": 47.136,
+    "sha256": "0f8ec54ab4072f03f648cc826eac0e72574850598bcebbd8813946b44a45ec9c"
+  },
+  {
+    "section_key": "A08#s3@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C027",
+      "T12-C028"
+    ],
+    "source_language": "es",
+    "start": 2517.42,
+    "end": 2629.94,
+    "label": "La cercanía a Hashem no es una copia del bien",
+    "routing_note": "The adjoining transcript chunks garble parts of the spoken transition. The audible Dvekut and ocean analogy explains why the highest good is closeness to the source, rather than a separate gift.",
+    "lesson_key": "A08",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+    "file": "A08_s3@es.mp3",
+    "duration_seconds": 112.584,
+    "sha256": "7a24176e3685b46cb87d3b31aebe6871779fe1f3df31968b656dce23e165f868"
+  },
+  {
+    "section_key": "A10#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C004",
+      "T12-C005"
+    ],
+    "source_language": "es",
+    "start": 345.15,
+    "end": 385.75,
+    "label": "El tzimtzum no es un encogimiento físico",
+    "lesson_key": "A10",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El arte del retiro sagrado",
+    "file": "A10_s2@es.mp3",
+    "duration_seconds": 40.656,
+    "sha256": "fc999497314cfc59e9ce0c987963501ed4928a859b14984781434c9b444bdd5a"
+  },
+  {
+    "section_key": "A09#s7@es",
+    "source": "T13",
+    "chunks": [
+      "T13-C014"
+    ],
+    "source_language": "es",
+    "start": 1581.49,
+    "end": 1617.66,
+    "label": "Caballo y jinete: el cuidado permite que el alma guíe al cuerpo",
+    "lesson_key": "A09",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+    "file": "A09_s7@es.mp3",
+    "duration_seconds": 36.24,
+    "sha256": "0503264843770955050372420d57162f33c407a83dc278464fb1c093ee806ed1"
+  },
+  {
+    "section_key": "A11#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C001",
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 79.79,
+    "end": 140.75,
+    "label": "Cómo la parashá se vuelve un mapa para el estudio personal",
+    "lesson_key": "A11",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El Mapa Interior de la Parashá",
+    "file": "A11_s6@es.mp3",
+    "duration_seconds": 61.008,
+    "sha256": "fb275f0839c3db7ac74c6ae5407ae376d5a286429dac7a60756965a8153bb238"
+  },
+  {
+    "section_key": "A12#s10@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C006",
+      "T23-C007"
+    ],
+    "source_language": "es",
+    "start": 556.44,
+    "end": 625.91,
+    "label": "Kotzer ruaj: el trabajo que no deja espacio para pensar",
+    "lesson_key": "A12",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "La necesidad de la respiración consciente",
+    "file": "A12_s10@es.mp3",
+    "duration_seconds": 69.528,
+    "sha256": "d28d5f24fcb4f5bb11d0cdff28bdce059ddaeab10ff06eeb2558911b259393f9"
   }
 ]
