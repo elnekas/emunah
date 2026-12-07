@@ -2854,5 +2854,567 @@
     "file": "A16_s8@es.mp3",
     "duration_seconds": 91.968,
     "sha256": "83a1279448234e33d249528f666b0fe2ddfa6ae34bf4e9c60c973e41b95410d9"
+  },
+  {
+    "section_key": "A17#s1@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C004"
+    ],
+    "source_language": "es",
+    "start": 383.11,
+    "end": 434.84,
+    "label": "Distinguir alma, conciencia e intelecto antes de hablar del cuerpo",
+    "lesson_key": "A17",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+    "file": "A17_s1@es.mp3",
+    "duration_seconds": 51.792,
+    "sha256": "6e560689427908d61a96b6f5d04f24dfeef7ea1cb6125db8af506982a768651a"
+  },
+  {
+    "section_key": "A17#s2@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C005",
+      "T39-C006"
+    ],
+    "source_language": "es",
+    "start": 435.06,
+    "end": 571.85,
+    "label": "El intelecto y la memoria en la interacción entre alma y cuerpo",
+    "lesson_key": "A17",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Neshama, intelecto y la interfaz física",
+    "file": "A17_s2@es.mp3",
+    "duration_seconds": 136.848,
+    "sha256": "8817f0a1dca5694628112bcc716a7a10608f7b12061f898813be8a5c445a9811"
+  },
+  {
+    "section_key": "A17#s3@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C008",
+      "T39-C009"
+    ],
+    "source_language": "es",
+    "start": 593.88,
+    "end": 691.99,
+    "label": "Una asociación no indica por sí sola qué causa qué",
+    "lesson_key": "A17",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Distinguiendo la correlación de la causalidad",
+    "file": "A17_s3@es.mp3",
+    "duration_seconds": 98.16,
+    "sha256": "7b1d83fcddf205ce226ca58c3e9da7dab4fbc02aea6be34ac4b391ce28c2cdf5"
+  },
+  {
+    "section_key": "A17#s4@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C011",
+      "T39-C012"
+    ],
+    "source_language": "es",
+    "start": 896.16,
+    "end": 922.22,
+    "label": "El Dimyon hace que una escena imaginada se sienta como experiencia",
+    "lesson_key": "A17",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la imaginación: Aprovechando el Dimyon",
+    "file": "A17_s4@es.mp3",
+    "duration_seconds": 26.112,
+    "sha256": "a3d4d028f9a6b810e5046d49c253854fb4b31cc09114ceda687298d2039a1116"
+  },
+  {
+    "section_key": "A17#s5@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C013"
+    ],
+    "source_language": "es",
+    "start": 1006.73,
+    "end": 1106.84,
+    "label": "El reino interior y las distintas voces que lo habitan",
+    "lesson_key": "A17",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura de nuestro reino interior",
+    "file": "A17_s5@es.mp3",
+    "duration_seconds": 100.176,
+    "sha256": "0ac8ffee910c3b3995d02543a5064b1e85d022ae1f7979f1b2da63b1c5383309"
+  },
+  {
+    "section_key": "A18#s2@es",
+    "source": "T36",
+    "chunks": [
+      "T36-C010",
+      "T36-C011"
+    ],
+    "source_language": "es",
+    "start": 940.79,
+    "end": 1050.77,
+    "label": "Dos capas de dolor: la falta y la herida de sentirse disminuido",
+    "lesson_key": "A18",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+    "file": "A18_s2@es.mp3",
+    "duration_seconds": 110.04,
+    "sha256": "7956cf4bed84ef3c25f974d2335ffbd268243b0ea095df1e34642ccc3e9a7013"
+  },
+  {
+    "section_key": "A18#s6@es",
+    "source": "T36",
+    "chunks": [
+      "T36-C011"
+    ],
+    "source_language": "es",
+    "start": 1061.48,
+    "end": 1098.16,
+    "label": "La diferencia entre culparse y recuperar la capacidad de actuar",
+    "lesson_key": "A18",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+    "file": "A18_s6@es.mp3",
+    "duration_seconds": 36.744,
+    "sha256": "39d241d2d45b786e796e0d6fe6e4fff78d13d70440f70a51992767fe198be087"
+  },
+  {
+    "section_key": "A18#s7@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C014",
+      "T38-C015",
+      "T38-C016"
+    ],
+    "source_language": "es",
+    "start": 1150.23,
+    "end": 1257.61,
+    "label": "Reconocer la forma propia en vez de intentar ser otra pieza",
+    "lesson_key": "A18",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+    "file": "A18_s7@es.mp3",
+    "duration_seconds": 107.448,
+    "sha256": "276e0f5e273f762e8589b7a2aa38dbb8d327329a166283ec95b7abd037ec6a2d"
+  },
+  {
+    "section_key": "A18#s8@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C018",
+      "T38-C019"
+    ],
+    "source_language": "es",
+    "start": 1436.93,
+    "end": 1491.07,
+    "label": "Elegir un entorno acorde con tu naturaleza sin dejar tus responsabilidades",
+    "lesson_key": "A18",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+    "file": "A18_s8@es.mp3",
+    "duration_seconds": 54.192,
+    "sha256": "3a9490f5f9840fbf35f563ff12e058ea573fc9c4e14dd24a794c670f2a4d09be"
+  },
+  {
+    "section_key": "A19#s1@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C001"
+    ],
+    "source_language": "es",
+    "start": 23.89,
+    "end": 43.27,
+    "label": "Hanagat mishpat: la justicia responde a nuestras acciones",
+    "lesson_key": "A19",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La realidad de la justicia humana",
+    "file": "A19_s1@es.mp3",
+    "duration_seconds": 19.44,
+    "sha256": "f7431553fff0deaed759e9bb229b1e1fa2833ab31466226ad05e5f1c2fe0dbe9"
+  },
+  {
+    "section_key": "A19#s2@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C002"
+    ],
+    "source_language": "es",
+    "start": 85.3,
+    "end": 129.95,
+    "label": "La libertad personal puede repercutir en muchas vidas",
+    "lesson_key": "A19",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Las ondas expansivas de la agencia humana",
+    "file": "A19_s2@es.mp3",
+    "duration_seconds": 44.712,
+    "sha256": "405ab90311fd66370435e5712e7656cd34a8bbb7611282d6acec303c4637f52d"
+  },
+  {
+    "section_key": "A19#s3@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C002",
+      "T38-C003"
+    ],
+    "source_language": "es",
+    "start": 143.6,
+    "end": 175.22,
+    "label": "Las decisiones del pasado se propagan a otras generaciones",
+    "lesson_key": "A19",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Los ecos heredados de la elección",
+    "file": "A19_s3@es.mp3",
+    "duration_seconds": 31.68,
+    "sha256": "dedfb3a433182ee8dcc528c71b828ccedd2276249ac4d54b2031cec4e0b8fdd6"
+  },
+  {
+    "section_key": "A19#s4@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C003"
+    ],
+    "source_language": "es",
+    "start": 175.56,
+    "end": 206.06,
+    "label": "Por qué la justicia por sí sola no da dirección al mundo",
+    "lesson_key": "A19",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Los límites de la justicia y la necesidad del propósito divino",
+    "file": "A19_s4@es.mp3",
+    "duration_seconds": 30.552,
+    "sha256": "0eebccb591dd58765272f6db145d608168f8574b1ecd6264d3e23f741288e165"
+  },
+  {
+    "section_key": "A19#s5@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C004",
+      "T38-C005"
+    ],
+    "source_language": "es",
+    "start": 270.05,
+    "end": 334.36,
+    "label": "El ocultamiento deja espacio para que las decisiones sean reales",
+    "lesson_key": "A19",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La necesidad del ocultamiento divino",
+    "file": "A19_s5@es.mp3",
+    "duration_seconds": 64.368,
+    "sha256": "8e8aceccf6f88e7177b987d6a41b61803e07ed4162e887dfbdf0fa37177f3114"
+  },
+  {
+    "section_key": "A19#s6@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C006",
+      "T38-C007"
+    ],
+    "source_language": "es",
+    "start": 410.3,
+    "end": 508.43,
+    "label": "El propósito de la creación continúa a pesar de nuestras elecciones",
+    "lesson_key": "A19",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El despliegue del propósito divino",
+    "file": "A19_s6@es.mp3",
+    "duration_seconds": 98.184,
+    "sha256": "7ff67c5199064992caa1595605104e785b8c6036d50e66d1fcccc85b1a68703b"
+  },
+  {
+    "section_key": "A19#s7@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C022"
+    ],
+    "source_language": "es",
+    "start": 1703.75,
+    "end": 1765.92,
+    "label": "La pieza, el rompecabezas y las dos formas de gobierno",
+    "routing_note": "The ledger files this analogy under A18, but the speaker explicitly names and contrasts both models of divine governance in this passage.",
+    "lesson_key": "A19",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+    "file": "A19_s7@es.mp3",
+    "duration_seconds": 62.232,
+    "sha256": "15b5aca67681b78b4b2549e3d50d3a671265f0cc02961da3ac235348c4839305"
+  },
+  {
+    "section_key": "S02#s1@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C001"
+    ],
+    "source_language": "en",
+    "start": 41.6,
+    "end": 93.56,
+    "label": "Awareness: asking whether an action moves you toward your goal",
+    "lesson_key": "S02",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Path of the Just: Foundation for Growth",
+    "file": "S02_s1@en.mp3",
+    "duration_seconds": 52.008,
+    "sha256": "8bbc38c5cefb4981db96c233bfa23587030d8b96af4a8c4bde0ce21900639cf1"
+  },
+  {
+    "section_key": "S02#s2@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C005",
+      "T34-C006"
+    ],
+    "source_language": "en",
+    "start": 461.73,
+    "end": 505.57,
+    "label": "Zirizut means finishing the job, not just starting it",
+    "lesson_key": "S02",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Qualities of Zirizut",
+    "file": "S02_s2@en.mp3",
+    "duration_seconds": 43.896,
+    "sha256": "ae9912672f8b87b5aee7bff32de4daabc559ed84d8f6644cfb7e2f7e04281939"
+  },
+  {
+    "section_key": "S02#s3@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C008",
+      "T34-C009"
+    ],
+    "source_language": "en",
+    "start": 792.36,
+    "end": 843.86,
+    "label": "How bodily ease can make hard work feel optional",
+    "lesson_key": "S02",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "The Trap of Bodily Comfort",
+    "file": "S02_s3@en.mp3",
+    "duration_seconds": 51.552,
+    "sha256": "31a57501398224d3eb8025e133b821c2ce758cc18edca9b8ff9b24e4d056913c"
+  },
+  {
+    "section_key": "S02#s4@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C011",
+      "T34-C012"
+    ],
+    "source_language": "en",
+    "start": 1035.71,
+    "end": 1113.94,
+    "label": "How excessive comfort makes ordinary duties feel heavy",
+    "lesson_key": "S02",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Weight of Excessive Comfort",
+    "file": "S02_s4@en.mp3",
+    "duration_seconds": 78.288,
+    "sha256": "ff948722b5f66f831950d38d4a116a4a2165a27161d312c928ee35ff65ea8152"
+  },
+  {
+    "section_key": "A20#s1@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C002",
+      "T22-C003",
+      "T22-C004"
+    ],
+    "source_language": "es",
+    "start": 135.28,
+    "end": 307.06,
+    "label": "Cinco dimensiones de la dignidad en los Diez Mandamientos",
+    "lesson_key": "A20",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Cinco Pilares de la Dignidad: Mapeando los Mandamientos",
+    "file": "A20_s1@es.mp3",
+    "duration_seconds": 171.84,
+    "sha256": "6c217fd7e4905e6504ff912fe254b0d4057b18fe9998a603a9bdcd42055ddf40"
+  },
+  {
+    "section_key": "A20#s2@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C007"
+    ],
+    "source_language": "es",
+    "start": 514.61,
+    "end": 599.36,
+    "label": "La enseñanza de Hillel protege lo necesario para que una persona florezca",
+    "lesson_key": "A20",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Del Límite a la Benevolencia: Protegiendo el Núcleo Humano",
+    "file": "A20_s2@es.mp3",
+    "duration_seconds": 84.816,
+    "sha256": "d7d54553c8010ff35f5d13d24093d167af62207a4e4996d9125c70adbfa01d69"
+  },
+  {
+    "section_key": "A20#s3@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C008",
+      "T22-C009"
+    ],
+    "source_language": "es",
+    "start": 711.27,
+    "end": 782.21,
+    "label": "El amor empieza reconociendo el valor de quien eres",
+    "lesson_key": "A20",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Honrar al ser como fundamento del amor",
+    "file": "A20_s3@es.mp3",
+    "duration_seconds": 70.992,
+    "sha256": "3ada68559addb60c75894684bbcd3c16b8e270efda688a81293509ba7478dbd9"
+  },
+  {
+    "section_key": "S02#s5@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C016"
+    ],
+    "source_language": "en",
+    "start": 1455.84,
+    "end": 1519.69,
+    "label": "Imagined danger and the lion in the street",
+    "lesson_key": "S02",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Trap of Irrational Fear",
+    "file": "S02_s5@en.mp3",
+    "duration_seconds": 63.912,
+    "sha256": "3bd2151fba9ce83afb00772371558ea17175d39b8f0a9b59e3584c7411fb032e"
+  },
+  {
+    "section_key": "S02#s6@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C017",
+      "T34-C018"
+    ],
+    "source_language": "en",
+    "start": 1625.37,
+    "end": 1677.27,
+    "label": "Appropriate caution is different from fear that prevents growth",
+    "lesson_key": "S02",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Navigating the Threshold of Growth: Recklessness versus Discomfort",
+    "file": "S02_s6@en.mp3",
+    "duration_seconds": 51.96,
+    "sha256": "ce7e2d3f4118fdcdf0e776c334f208364ef9ba464444efb765cfbdea33a621af"
+  },
+  {
+    "section_key": "A18#s1@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C016",
+      "T39-C017"
+    ],
+    "source_language": "es",
+    "start": 1297.32,
+    "end": 1431.58,
+    "label": "Lo que necesita el niño interior y cómo reaparece su sensación de amenaza",
+    "lesson_key": "A18",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El niño interior: semillas de estabilidad",
+    "file": "A18_s1@es.mp3",
+    "duration_seconds": 134.328,
+    "sha256": "50a8ec347b8dfba20d2941a5998a945223d7d1c4199f900185dfeed2caea6003"
+  },
+  {
+    "section_key": "A18#s3@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C032",
+      "T39-C033"
+    ],
+    "source_language": "es",
+    "start": 2648.31,
+    "end": 2722.99,
+    "label": "Un juicio imaginado da espacio para expresarse sin actuar contra nadie",
+    "lesson_key": "A18",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Diálogo imaginativo y justicia: El juicio interno",
+    "file": "A18_s3@es.mp3",
+    "duration_seconds": 74.736,
+    "sha256": "2182f469d134c196a531b9ea29ed4a20aea28cc2f467ddb607385ab66bee8b28"
+  },
+  {
+    "section_key": "A18#s4@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C025",
+      "T39-C026"
+    ],
+    "source_language": "es",
+    "start": 2016.36,
+    "end": 2086.45,
+    "label": "Escuchar y reconocer el miedo antes de responder como adulto",
+    "lesson_key": "A18",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las explicaciones adultas no pueden reemplazar el reconocimiento al nivel donde se formó el dolor",
+    "file": "A18_s4@es.mp3",
+    "duration_seconds": 70.152,
+    "sha256": "ebd4ffd4194ae595cfc709430d12a467b80294376085636b873b246b4fcbfe14"
+  },
+  {
+    "section_key": "A18#s5@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C039"
+    ],
+    "source_language": "es",
+    "start": 3212.08,
+    "end": 3262.44,
+    "label": "Decidir qué entra en tu espacio interior sin renunciar a la cercanía",
+    "lesson_key": "A18",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Reclamando nuestro espacio interno",
+    "file": "A18_s5@es.mp3",
+    "duration_seconds": 50.424,
+    "sha256": "2e10972657ad3124ff329a5f1df615b628f854ffb7db4199a415e31322eee723"
+  },
+  {
+    "section_key": "S02#s7@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C025",
+      "T34-C026"
+    ],
+    "source_language": "en",
+    "start": 2444.31,
+    "end": 2478.35,
+    "label": "The courage to sound imperfect when learning a language",
+    "lesson_key": "S02",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Fruit of Choosing Challenge",
+    "file": "S02_s7@en.mp3",
+    "duration_seconds": 34.104,
+    "sha256": "7df77655aa6705d042707ca825d1e782a0f08ca111f3717b3a51725abe5202dd"
   }
 ]

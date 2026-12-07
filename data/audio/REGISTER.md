@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **122** verified live records · **70** ready to import · **206** not cut yet.
+**398** section-language slots · **122** verified live records · **100** ready to import · **176** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -170,6 +170,36 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A16#s6@es | Identificando la voz antes de la elección | [A16_s6@es.mp3](ready/A16_s6@es.mp3) | T35 11:54.640–12:35.520 (T35-C009, T35-C010) | 40.944 | Ready to import |
 | A16#s7@es | Navegando el coro de demandas en conflicto | [A16_s7@es.mp3](ready/A16_s7@es.mp3) | T35 13:37.960–14:48.990 (T35-C010) | 71.088 | Ready to import |
 | A16#s8@es | El santuario de la pausa | [A16_s8@es.mp3](ready/A16_s8@es.mp3) | T29 14:26.100–15:58.020 (T29-C010) | 91.968 | Ready to import |
+| A17#s1@es | Mapeando el mundo interior: alma, conciencia y cuerpo | [A17_s1@es.mp3](ready/A17_s1@es.mp3) | T39 6:23.110–7:14.840 (T39-C004) | 51.792 | Ready to import |
+| A17#s2@es | Neshama, intelecto y la interfaz física | [A17_s2@es.mp3](ready/A17_s2@es.mp3) | T39 7:15.060–9:31.850 (T39-C005, T39-C006) | 136.848 | Ready to import |
+| A17#s3@es | Distinguiendo la correlación de la causalidad | [A17_s3@es.mp3](ready/A17_s3@es.mp3) | T39 9:53.880–11:31.990 (T39-C008, T39-C009) | 98.160 | Ready to import |
+| A17#s4@es | La arquitectura de la imaginación: Aprovechando el Dimyon | [A17_s4@es.mp3](ready/A17_s4@es.mp3) | T39 14:56.160–15:22.220 (T39-C011, T39-C012) | 26.112 | Ready to import |
+| A17#s5@es | La arquitectura de nuestro reino interior | [A17_s5@es.mp3](ready/A17_s5@es.mp3) | T39 16:46.730–18:26.840 (T39-C013) | 100.176 | Ready to import |
+| A18#s1@es | El niño interior: semillas de estabilidad | [A18_s1@es.mp3](ready/A18_s1@es.mp3) | T39 21:37.320–23:51.580 (T39-C016, T39-C017) | 134.328 | Ready to import |
+| A18#s2@es | La naturaleza dual del dolor: Deficiencia frente a disminución | [A18_s2@es.mp3](ready/A18_s2@es.mp3) | T36 15:40.790–17:30.770 (T36-C010, T36-C011) | 110.040 | Ready to import |
+| A18#s3@es | Diálogo imaginativo y justicia: El juicio interno | [A18_s3@es.mp3](ready/A18_s3@es.mp3) | T39 44:08.310–45:22.990 (T39-C032, T39-C033) | 74.736 | Ready to import |
+| A18#s4@es | Las explicaciones adultas no pueden reemplazar el reconocimiento al nivel donde se formó el dolor | [A18_s4@es.mp3](ready/A18_s4@es.mp3) | T39 33:36.360–34:46.450 (T39-C025, T39-C026) | 70.152 | Ready to import |
+| A18#s5@es | Reclamando nuestro espacio interno | [A18_s5@es.mp3](ready/A18_s5@es.mp3) | T39 53:32.080–54:22.440 (T39-C039) | 50.424 | Ready to import |
+| A18#s6@es | Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción | [A18_s6@es.mp3](ready/A18_s6@es.mp3) | T36 17:41.480–18:18.160 (T36-C011) | 36.744 | Ready to import |
+| A18#s7@es | El Reshimu: Aceptando su pieza de rompecabezas única | [A18_s7@es.mp3](ready/A18_s7@es.mp3) | T38 19:10.230–20:57.610 (T38-C014, T38-C015, T38-C016) | 107.448 | Ready to import |
+| A18#s8@es | Honrando su diseño: Aceptación, responsabilidad y propósito | [A18_s8@es.mp3](ready/A18_s8@es.mp3) | T38 23:56.930–24:51.070 (T38-C018, T38-C019) | 54.192 | Ready to import |
+| A19#s1@es | La realidad de la justicia humana | [A19_s1@es.mp3](ready/A19_s1@es.mp3) | T38 0:23.890–0:43.270 (T38-C001) | 19.440 | Ready to import |
+| A19#s2@es | Las ondas expansivas de la agencia humana | [A19_s2@es.mp3](ready/A19_s2@es.mp3) | T38 1:25.300–2:09.950 (T38-C002) | 44.712 | Ready to import |
+| A19#s3@es | Los ecos heredados de la elección | [A19_s3@es.mp3](ready/A19_s3@es.mp3) | T38 2:23.600–2:55.220 (T38-C002, T38-C003) | 31.680 | Ready to import |
+| A19#s4@es | Los límites de la justicia y la necesidad del propósito divino | [A19_s4@es.mp3](ready/A19_s4@es.mp3) | T38 2:55.560–3:26.060 (T38-C003) | 30.552 | Ready to import |
+| A19#s5@es | La necesidad del ocultamiento divino | [A19_s5@es.mp3](ready/A19_s5@es.mp3) | T38 4:30.050–5:34.360 (T38-C004, T38-C005) | 64.368 | Ready to import |
+| A19#s6@es | El despliegue del propósito divino | [A19_s6@es.mp3](ready/A19_s6@es.mp3) | T38 6:50.300–8:28.430 (T38-C006, T38-C007) | 98.184 | Ready to import |
+| A19#s7@es | La Interacción Armoniosa de Dos Modelos de Gobierno | [A19_s7@es.mp3](ready/A19_s7@es.mp3) | T38 28:23.750–29:25.920 (T38-C022) | 62.232 | Ready to import |
+| A20#s1@es | Cinco Pilares de la Dignidad: Mapeando los Mandamientos | [A20_s1@es.mp3](ready/A20_s1@es.mp3) | T22 2:15.280–5:07.060 (T22-C002, T22-C003, T22-C004) | 171.840 | Ready to import |
+| A20#s2@es | Del Límite a la Benevolencia: Protegiendo el Núcleo Humano | [A20_s2@es.mp3](ready/A20_s2@es.mp3) | T22 8:34.610–9:59.360 (T22-C007) | 84.816 | Ready to import |
+| A20#s3@es | Honrar al ser como fundamento del amor | [A20_s3@es.mp3](ready/A20_s3@es.mp3) | T22 11:51.270–13:02.210 (T22-C008, T22-C009) | 70.992 | Ready to import |
+| S02#s1@en | The Path of the Just: Foundation for Growth | [S02_s1@en.mp3](ready/S02_s1@en.mp3) | T34 0:41.600–1:33.560 (T34-C001) | 52.008 | Ready to import |
+| S02#s2@en | The Qualities of Zirizut | [S02_s2@en.mp3](ready/S02_s2@en.mp3) | T34 7:41.730–8:25.570 (T34-C005, T34-C006) | 43.896 | Ready to import |
+| S02#s3@en | The Trap of Bodily Comfort | [S02_s3@en.mp3](ready/S02_s3@en.mp3) | T34 13:12.360–14:03.860 (T34-C008, T34-C009) | 51.552 | Ready to import |
+| S02#s4@en | The Weight of Excessive Comfort | [S02_s4@en.mp3](ready/S02_s4@en.mp3) | T34 17:15.710–18:33.940 (T34-C011, T34-C012) | 78.288 | Ready to import |
+| S02#s5@en | The Trap of Irrational Fear | [S02_s5@en.mp3](ready/S02_s5@en.mp3) | T34 24:15.840–25:19.690 (T34-C016) | 63.912 | Ready to import |
+| S02#s6@en | Navigating the Threshold of Growth: Recklessness versus Discomfort | [S02_s6@en.mp3](ready/S02_s6@en.mp3) | T34 27:05.370–27:57.270 (T34-C017, T34-C018) | 51.960 | Ready to import |
+| S02#s7@en | The Fruit of Choosing Challenge | [S02_s7@en.mp3](ready/S02_s7@en.mp3) | T34 40:44.310–41:18.350 (T34-C025, T34-C026) | 34.104 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -210,16 +240,16 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A16 | es | 2 / 6 / 0 / 0 | — |
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| A17 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A17 | es | 0 / 5 / 4 / 0 | 6, 7, 8, 9 |
 | A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| A18 | es | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| A18 | es | 0 / 8 / 3 / 0 | 9, 10, 11 |
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| A19 | es | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A19 | es | 0 / 7 / 3 / 0 | 8, 9, 10 |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| A20 | es | 0 / 3 / 9 / 0 | 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S01 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
-| S02 | en | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
+| S02 | en | 0 / 7 / 0 / 0 | — |
 | S02 | es | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
 | S03 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S03 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
