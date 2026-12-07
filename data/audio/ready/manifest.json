@@ -221,5 +221,246 @@
     "file": "A02_s5@es.mp3",
     "duration_seconds": 104.328,
     "sha256": "dbab4c88e81ffe235cc70b22c40f3b8a7879e12f7881f8d52914a84992b516dd"
+  },
+  {
+    "section_key": "A02#s3@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C014",
+      "T01-C015"
+    ],
+    "source_language": "es",
+    "start": 1243.19,
+    "end": 1338.33,
+    "label": "Ni el planeta ni el universo son su creadora",
+    "routing_note": "This ledger routes the larger chunks to A04; the zoom-out example directly continues A02 T01-C013.",
+    "lesson_key": "A02",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Definiendo lo infinito: El peligro de los términos finitos",
+    "file": "A02_s3@es.mp3",
+    "duration_seconds": 95.208,
+    "sha256": "1c3c306610f79a200f920c085359b56d8ce70c00b181d07942ab399f609e57a6"
+  },
+  {
+    "section_key": "A02#s4@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C015"
+    ],
+    "source_language": "es",
+    "start": 1338.31,
+    "end": 1419.1,
+    "label": "Una aparición no es la creadora",
+    "routing_note": "The ledger routes the longer Juan discussion to A04; this specific projected appearance is the A02 revelation example.",
+    "lesson_key": "A02",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La revelación como una expresión filtrada",
+    "file": "A02_s4@es.mp3",
+    "duration_seconds": 80.856,
+    "sha256": "3727b6e00f8dafe58d39d451c282b9eb968e12424506e3e6559ebf503d560097"
+  },
+  {
+    "section_key": "A02#s6@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C002"
+    ],
+    "source_language": "es",
+    "start": 75.23,
+    "end": 116.18,
+    "label": "Sham significa más allá de nuestro marco",
+    "lesson_key": "A02",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Entendiendo 'Sham' como más allá de la coordenada",
+    "file": "A02_s6@es.mp3",
+    "duration_seconds": 41.016,
+    "sha256": "c721f1c71304342fde3ec66b15aa704a4847a02892521187a93eb0d6bff3b33e"
+  },
+  {
+    "section_key": "A02#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C002",
+      "T02-C003"
+    ],
+    "source_language": "es",
+    "start": 171.27,
+    "end": 198.78,
+    "label": "El mundo depende de Hashem sin ser Hashem",
+    "lesson_key": "A02",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Dependencia sin divinización",
+    "file": "A02_s8@es.mp3",
+    "duration_seconds": 27.576,
+    "sha256": "7c7ae730afeb6894b3374588f8370968766d534bbe45fc50561431e0bf157972"
+  },
+  {
+    "section_key": "A03#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C003"
+    ],
+    "source_language": "es",
+    "start": 198.76,
+    "end": 261.42,
+    "label": "Las preguntas que meten a Hashem dentro del tiempo",
+    "lesson_key": "A03",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El lenguaje defectuoso del conocimiento divino",
+    "file": "A03_s1@es.mp3",
+    "duration_seconds": 62.712,
+    "sha256": "ce77c88106759e4c5909da701f31d66a8646cc76b93e0e617db87f07e47e9070"
+  },
+  {
+    "section_key": "A03#s2@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C004"
+    ],
+    "source_language": "es",
+    "start": 288.72,
+    "end": 373.0,
+    "label": "La paradoja de la piedra presupone un antes y un después",
+    "lesson_key": "A03",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Hashem existiendo fuera del marco temporal",
+    "file": "A03_s2@es.mp3",
+    "duration_seconds": 84.336,
+    "sha256": "748e30ceb30f76e9fd71f3d33652186f1318c0651be10e5d6298c533f4dc056c"
+  },
+  {
+    "section_key": "A03#s4@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C006"
+    ],
+    "source_language": "es",
+    "start": 420.12,
+    "end": 557.13,
+    "label": "La dieta y la libertad de sostener un límite",
+    "lesson_key": "A03",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Límites y la elección de la autolimitación",
+    "file": "A03_s4@es.mp3",
+    "duration_seconds": 137.064,
+    "sha256": "9be0aae152661180f42c7e0dc9eb46ee719fc04829877e1ad1ab7665061bfd0a"
+  },
+  {
+    "section_key": "A03#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C011"
+    ],
+    "source_language": "es",
+    "start": 939.31,
+    "end": 974.05,
+    "label": "Una decisión eterna puede incluir condiciones",
+    "lesson_key": "A03",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Decisiones condicionales y una realidad unificada",
+    "file": "A03_s5@es.mp3",
+    "duration_seconds": 34.8,
+    "sha256": "8cbd2243dfae6dabfaba96acdb5ea44d1e28512cd213e930ba2f9f33e000780d"
+  },
+  {
+    "section_key": "A03#s6@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C005"
+    ],
+    "source_language": "es",
+    "start": 440.65,
+    "end": 466.2,
+    "label": "El error de decir que Hashem «ya» sabía",
+    "lesson_key": "A03",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El error temporal de saber ya",
+    "file": "A03_s6@es.mp3",
+    "duration_seconds": 25.608,
+    "sha256": "165228a8f413ea400f64fba312253cf0047d09ad3fd2eca443795d149272a88e"
+  },
+  {
+    "section_key": "A03#s7@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C006",
+      "T01-C007"
+    ],
+    "source_language": "es",
+    "start": 478.33,
+    "end": 569.42,
+    "label": "Elegir un camino en una historia ya escrita",
+    "lesson_key": "A03",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Conocimiento divino y agencia humana genuina",
+    "file": "A03_s7@es.mp3",
+    "duration_seconds": 91.152,
+    "sha256": "4f479f2b3ec70325ced8a75500cefa1a4d1096da4d729a124c6c99f734c54572"
+  },
+  {
+    "section_key": "A02#s8@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C007",
+      "T28-C008"
+    ],
+    "source_language": "en",
+    "start": 585.81,
+    "end": 655.22,
+    "label": "The imagined world can tell you about its author without being the author",
+    "routing_note": "Ledger routes this part of the Dumbo example to A01; the no-identification distinction follows the A02 example in T28-C005.",
+    "lesson_key": "A02",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Dependence Without Divinization",
+    "file": "A02_s8@en.mp3",
+    "duration_seconds": 69.48,
+    "sha256": "2ec37138fd9df0b2c51a0c993f70f54639150fe858a44c6987fc1e80e9aee407"
+  },
+  {
+    "section_key": "A03#s1@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C026"
+    ],
+    "source_language": "en",
+    "start": 2477.24,
+    "end": 2495.98,
+    "label": "Why before and after are the wrong way to ask",
+    "lesson_key": "A03",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Flawed Language of Divine Knowledge",
+    "file": "A03_s1@en.mp3",
+    "duration_seconds": 18.792,
+    "sha256": "fda27db1e6d139a391bc63920f925ade33b896a6e9178c139c7a233924b7052b"
+  },
+  {
+    "section_key": "A03#s2@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C025"
+    ],
+    "source_language": "en",
+    "start": 2445.39,
+    "end": 2472.46,
+    "label": "The Creator sustains time from outside it",
+    "lesson_key": "A03",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Hashem Existing Outside the Temporal Framework",
+    "file": "A03_s2@en.mp3",
+    "duration_seconds": 27.12,
+    "sha256": "f811971405b515b31d4e927bed3d90193116b279a10972a19e93306f7768ccdf"
   }
 ]
