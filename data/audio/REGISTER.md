@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **115** verified live records · **46** ready to import · **237** not cut yet.
+**398** section-language slots · **122** verified live records · **70** ready to import · **206** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -114,8 +114,13 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A09#s5@es | Elegir la construcción cuando la destrucción es posible | [A09_s5@es.mp3](ready/A09_s5@es.mp3) | T12 52:05.340–52:49.990 (T12-C029, T12-C030) | 44.712 | Ready to import |
 | A09#s6@es | Instintos: Energía dirigida, no maldad | [A09_s6@es.mp3](ready/A09_s6@es.mp3) | T17 0:00.000–0:26.050 (T17-C001) | 26.112 | Ready to import |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Ready to import |
-| A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Ready to import |
+| A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Live — verified record |
+| A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Ready to import |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Ready to import |
+| A10#s3@es | Un mundo finito requiere una revelación medida. | [A10_s3@es.mp3](ready/A10_s3@es.mp3) | T38 10:24.480–11:54.360 (T38-C008, T38-C009) | 89.928 | Ready to import |
+| A10#s4@es | La arquitectura de la voluntad divina | [A10_s4@es.mp3](ready/A10_s4@es.mp3) | T38 11:59.410–13:10.430 (T38-C010) | 71.088 | Ready to import |
+| A10#s7@es | Tzimtzum Ético: Creando Espacio para los Demás | [A10_s7@es.mp3](ready/A10_s7@es.mp3) | T26 30:18.930–30:41.230 (T26-C020, T26-C021) | 22.368 | Ready to import |
+| A10#s8@es | Espacio saludable: Limitación, no borrado | [A10_s8@es.mp3](ready/A10_s8@es.mp3) | T26 34:58.540–36:04.020 (T26-C023) | 65.544 | Ready to import |
 | A11#s1@es | El microcosmos humano: Adam como Olam Katan | [A11_s1@es.mp3](ready/A11_s1@es.mp3) | T23 2:28.040–2:48.340 (T23-C002) | 20.352 | Ready to import |
 | A11#s2@es | Olam como Adam Gadol | [A11_s2@es.mp3](ready/A11_s2@es.mp3) | T23 2:49.000–3:08.500 (T23-C002) | 19.560 | Ready to import |
 | A11#s3@es | El Plan Maestro del Arquitecto Divino | [A11_s3@es.mp3](ready/A11_s3@es.mp3) | T23 3:10.000–3:26.950 (T23-C002, T23-C003) | 17.016 | Ready to import |
@@ -144,7 +149,27 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s7@en | The Sea as a Threshold of Infinite Grace | [A13_s7@en.mp3](ready/A13_s7@en.mp3) | T32 40:46.880–41:47.830 (T32-C028) | 61.008 | Ready to import |
 | A13#s9@en | The Architecture of Trust: Strategy, Effort, and Prayer | [A13_s9@en.mp3](ready/A13_s9@en.mp3) | T32 46:42.890–47:36.080 (T32-C033) | 53.256 | Ready to import |
 | A13#s1@es | El colapso del yo construido | [A13_s1@es.mp3](ready/A13_s1@es.mp3) | T23 46:49.130–48:12.660 (T23-C031) | 83.592 | Ready to import |
+| A13#s2@es | El dolor de desprenderse de una piel falsa | [A13_s2@es.mp3](ready/A13_s2@es.mp3) | T23 49:53.910–51:15.100 (T23-C032, T23-C033) | 81.240 | Ready to import |
+| A13#s3@es | El camino de la minoría: Despertar y elección | [A13_s3@es.mp3](ready/A13_s3@es.mp3) | T23 51:15.100–51:43.580 (T23-C033) | 28.536 | Ready to import |
 | A13#s4@es | Revolución interna a través de la oración | [A13_s4@es.mp3](ready/A13_s4@es.mp3) | T23 48:27.350–48:50.550 (T23-C032) | 23.256 | Ready to import |
+| A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Ready to import |
+| A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Ready to import |
+| A14#s7@es | Coreografiando la conciencia: El teatro de la vida interior | [A14_s7@es.mp3](ready/A14_s7@es.mp3) | T29 13:20.560–14:23.500 (T29-C009) | 63.000 | Ready to import |
+| A15#s1@es | La paradoja de la presencia: ver y vivir | [A15_s1@es.mp3](ready/A15_s1@es.mp3) | T24 25:19.600–26:14.060 (T24-C018, T24-C019) | 54.528 | Ready to import |
+| A15#s3@es | El momento del colapso: la impaciencia en el umbral | [A15_s3@es.mp3](ready/A15_s3@es.mp3) | T24 11:37.070–12:26.990 (T24-C009, T24-C010, T24-C011, T24-C012) | 49.968 | Ready to import |
+| A15#s4@es | Las tablas rotas como recipiente de esperanza | [A15_s4@es.mp3](ready/A15_s4@es.mp3) | T24 15:27.000–17:03.080 (T24-C012, T24-C013) | 96.144 | Ready to import |
+| A15#s5@es | Panim y Kavod: Esencia y Expresión | [A15_s5@es.mp3](ready/A15_s5@es.mp3) | T24 20:39.900–22:02.140 (T24-C015, T24-C016) | 82.296 | Ready to import |
+| A15#s6@es | La visibilidad de la soberanía divina | [A15_s6@es.mp3](ready/A15_s6@es.mp3) | T24 27:40.720–28:28.000 (T24-C020) | 47.328 | Ready to import |
+| A15#s7@es | Perspectiva más allá del participante | [A15_s7@es.mp3](ready/A15_s7@es.mp3) | T24 24:33.000–25:19.910 (T24-C018) | 46.968 | Ready to import |
+| A15#s8@es | La sabiduría de mirar hacia atrás: Achorai | [A15_s8@es.mp3](ready/A15_s8@es.mp3) | T24 32:19.830–33:37.640 (T24-C022, T24-C023) | 77.880 | Ready to import |
+| A15#s9@es | La lógica viva de la compasión | [A15_s9@es.mp3](ready/A15_s9@es.mp3) | T24 30:05.400–30:46.000 (T24-C021) | 40.656 | Ready to import |
+| A15#s10@es | Rachamim: El corazón interior del amor divino | [A15_s10@es.mp3](ready/A15_s10@es.mp3) | T24 29:14.120–30:05.390 (T24-C020, T24-C021) | 51.336 | Ready to import |
+| A16#s1@es | La sinfonía del ser interno | [A16_s1@es.mp3](ready/A16_s1@es.mp3) | T29 4:01.670–4:44.120 (T29-C003) | 42.504 | Ready to import |
+| A16#s2@es | Los personajes dramáticos del alma | [A16_s2@es.mp3](ready/A16_s2@es.mp3) | T35 0:00.000–1:22.180 (T35-C001) | 82.248 | Ready to import |
+| A16#s5@es | Interrumpiendo el piloto automático | [A16_s5@es.mp3](ready/A16_s5@es.mp3) | T35 5:22.470–6:13.700 (T35-C004) | 51.288 | Ready to import |
+| A16#s6@es | Identificando la voz antes de la elección | [A16_s6@es.mp3](ready/A16_s6@es.mp3) | T35 11:54.640–12:35.520 (T35-C009, T35-C010) | 40.944 | Ready to import |
+| A16#s7@es | Navegando el coro de demandas en conflicto | [A16_s7@es.mp3](ready/A16_s7@es.mp3) | T35 13:37.960–14:48.990 (T35-C010) | 71.088 | Ready to import |
+| A16#s8@es | El santuario de la pausa | [A16_s8@es.mp3](ready/A16_s8@es.mp3) | T29 14:26.100–15:58.020 (T29-C010) | 91.968 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -154,13 +179,13 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | --- | --- | --- | --- |
 | A01 | en | 8 / 0 / 0 / 0 | — |
 | A01 | es | 8 / 0 / 0 / 0 | — |
-| A02 | en | 7 / 0 / 1 / 0 | 5 |
+| A02 | en | 8 / 0 / 0 / 0 | — |
 | A02 | es | 8 / 0 / 0 / 0 | — |
 | A03 | en | 7 / 0 / 0 / 0 | — |
 | A03 | es | 7 / 0 / 0 / 0 | — |
-| A04 | en | 7 / 0 / 2 / 0 | 5, 9 |
+| A04 | en | 8 / 0 / 1 / 0 | 9 |
 | A04 | es | 7 / 0 / 2 / 0 | 1, 9 |
-| A05 | en | 4 / 0 / 4 / 0 | 4, 5, 7, 8 |
+| A05 | en | 6 / 0 / 2 / 0 | 7, 8 |
 | A05 | es | 7 / 0 / 1 / 0 | 8 |
 | A06 | en | 6 / 0 / 2 / 0 | 2, 8 |
 | A06 | es | 8 / 0 / 0 / 0 | — |
@@ -169,21 +194,21 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 1 / 7 / 0 / 0 | — |
 | A09 | en | 1 / 3 / 4 / 0 | 3, 6, 7, 8 |
-| A09 | es | 0 / 6 / 2 / 0 | 2, 3 |
+| A09 | es | 2 / 5 / 1 / 0 | 2 |
 | A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A10 | es | 2 / 1 / 5 / 0 | 1, 3, 4, 7, 8 |
+| A10 | es | 2 / 6 / 0 / 0 | — |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 1 / 5 / 2 / 0 | 7, 8 |
 | A12 | en | 1 / 7 / 2 / 0 | 2, 3 |
 | A12 | es | 2 / 8 / 0 / 0 | — |
 | A13 | en | 0 / 7 / 2 / 0 | 3, 8 |
-| A13 | es | 0 / 2 / 7 / 0 | 2, 3, 5, 6, 7, 8, 9 |
+| A13 | es | 1 / 6 / 2 / 0 | 5, 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A14 | es | 2 / 0 / 6 / 0 | 1, 3, 5, 6, 7, 8 |
+| A14 | es | 2 / 1 / 5 / 0 | 1, 3, 5, 6, 8 |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| A15 | es | 1 / 0 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A15 | es | 1 / 9 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A16 | es | 2 / 0 / 6 / 0 | 1, 2, 5, 6, 7, 8 |
+| A16 | es | 2 / 6 / 0 / 0 | — |
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A17 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
@@ -225,6 +250,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A02#s2@en | The Search for the Creator: A Fundamental Error | Live — verified record |
 | A02#s3@en | Defining the Infinite: The Danger of Finite Terms | Live — verified record |
 | A02#s4@en | Revelation as a Filtered Expression | Live — verified record |
+| A02#s5@en | Pressure-Testing the Presence of Hashem | Live — verified record |
 | A02#s6@en | Understanding 'Sham' as Beyond the Coordinate | Live — verified record |
 | A02#s7@en | The Frame of Reality: Olam, Shanah, and Nefesh | Live — verified record |
 | A02#s8@en | Dependence Without Divinization | Live — verified record |
@@ -254,6 +280,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A04#s2@en | The Vocabulary of Action Versus Essence | Live — verified record |
 | A04#s3@en | Shalem: The Affirmative Center | Live — verified record |
 | A04#s4@en | The Implications of Change and Limitation | Live — verified record |
+| A04#s5@en | Beyond Sequential Temperament | Live — verified record |
 | A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | Live — verified record |
 | A04#s7@en | Divine Will as Complete from the Outset | Live — verified record |
 | A04#s8@en | Preparing the Ground for Purpose and Creation | Live — verified record |
@@ -267,6 +294,8 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A05#s1@en | The Necessary Reality | Live — verified record |
 | A05#s2@en | Reality Requires a Source | Live — verified record |
 | A05#s3@en | Beyond the Domino Effect | Live — verified record |
+| A05#s4@en | The Constant Current of Being | Live — verified record |
+| A05#s5@en | The Unbroken Pulse of Creation | Live — verified record |
 | A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | Live — verified record |
 | A05#s1@es | La Realidad Necesaria | Live — verified record |
 | A05#s2@es | La realidad requiere una fuente | Live — verified record |
@@ -309,12 +338,15 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A08#s7@en | Earned Development Changes What the Receiver Is | Live — verified record |
 | A08#s8@es | El alcance infinito de una misión singular | Live — verified record |
 | A09#s1@en | The Impossibility of a Granted Independence | Live — verified record |
+| A09#s3@es | La arquitectura del ser interior | Live — verified record |
+| A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | Live — verified record |
 | A10#s5@es | Los límites pueden dar forma en lugar de solo privar. | Live — verified record |
 | A10#s6@es | La arquitectura interna de la hospitalidad | Live — verified record |
 | A11#s5@es | El mapa arquitectónico de la existencia | Live — verified record |
 | A12#s6@en | Yosef/Brothers: The Exile of the Dreamer | Live — verified record |
 | A12#s1@es | Los estrechos del alma: Metzar Yam | Live — verified record |
 | A12#s2@es | El océano: Nuestro primer vistazo a lo infinito | Live — verified record |
+| A13#s8@es | La arquitectura de la confianza: conectando Emuná y Bitajón | Live — verified record |
 | A14#s2@es | Un santuario de encuentro | Live — verified record |
 | A14#s4@es | Shabat: Santuario en el tiempo | Live — verified record |
 | A15#s2@es | La arquitectura de la espera: Del Edén al Sinaí | Live — verified record |

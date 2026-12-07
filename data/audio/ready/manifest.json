@@ -2391,5 +2391,468 @@
     "file": "A13_s4@es.mp3",
     "duration_seconds": 23.256,
     "sha256": "8d7882d06e647e651dc441c7ba2dbef1040e17fff8f6bf0a3b39d09a0618d6fc"
+  },
+  {
+    "section_key": "A10#s1@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C009"
+    ],
+    "source_language": "es",
+    "start": 727.03,
+    "end": 799.17,
+    "label": "Rabí Akiva: el patrón de un talit revela al tejedor",
+    "lesson_key": "A10",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El patrón de la presencia",
+    "file": "A10_s1@es.mp3",
+    "duration_seconds": 72.192,
+    "sha256": "8394f2fb7aa6858df251d5ce275febaa2ef4b4dd4b23c08929b8adfee54179f4"
+  },
+  {
+    "section_key": "A10#s3@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C008",
+      "T38-C009"
+    ],
+    "source_language": "es",
+    "start": 624.48,
+    "end": 714.36,
+    "label": "El espacio finito y la luz medida que le da forma",
+    "lesson_key": "A10",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Un mundo finito requiere una revelación medida.",
+    "file": "A10_s3@es.mp3",
+    "duration_seconds": 89.928,
+    "sha256": "7b54f0ec2900a77730bc8c6f2667093eb0310eee6dfd369eaa593a5768d09f8b"
+  },
+  {
+    "section_key": "A10#s4@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C010"
+    ],
+    "source_language": "es",
+    "start": 719.41,
+    "end": 790.43,
+    "label": "El molde: cómo la forma del límite organiza lo creado",
+    "lesson_key": "A10",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la voluntad divina",
+    "file": "A10_s4@es.mp3",
+    "duration_seconds": 71.088,
+    "sha256": "45da429cd686d4cb54308f72a37adab63681bba4c00058eddefdbb43d259c917"
+  },
+  {
+    "section_key": "A10#s7@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C020",
+      "T26-C021"
+    ],
+    "source_language": "es",
+    "start": 1818.93,
+    "end": 1841.23,
+    "label": "Limitar el propio ego para dar espacio a los demás",
+    "lesson_key": "A10",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Tzimtzum Ético: Creando Espacio para los Demás",
+    "file": "A10_s7@es.mp3",
+    "duration_seconds": 22.368,
+    "sha256": "36ae09d6729ee6abacfdc4ad4c76a134994a1d1114af5739c207e382c5673a76"
+  },
+  {
+    "section_key": "A10#s8@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C023"
+    ],
+    "source_language": "es",
+    "start": 2098.54,
+    "end": 2164.02,
+    "label": "Dos anfitriones, una misma acción y dos intenciones",
+    "lesson_key": "A10",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Espacio saludable: Limitación, no borrado",
+    "file": "A10_s8@es.mp3",
+    "duration_seconds": 65.544,
+    "sha256": "61644f167e64a7c1742b7462f51ddc37fd7562da12d224caf1cea15405767d4c"
+  },
+  {
+    "section_key": "A13#s2@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C032",
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 2993.91,
+    "end": 3075.1,
+    "label": "Cuando perder la zona de confort parece perderse a uno mismo",
+    "lesson_key": "A13",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El dolor de desprenderse de una piel falsa",
+    "file": "A13_s2@es.mp3",
+    "duration_seconds": 81.24,
+    "sha256": "18e59a4e89f58fd02bde6ae2dcdfe745f85465731e7a8024622f25972977d516"
+  },
+  {
+    "section_key": "A13#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 3075.1,
+    "end": 3103.58,
+    "label": "Incluso después de las plagas, elegir salir sigue siendo personal",
+    "lesson_key": "A13",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El camino de la minoría: Despertar y elección",
+    "file": "A13_s3@es.mp3",
+    "duration_seconds": 28.536,
+    "sha256": "a686d367dac6c78e80fea307906926f275faff9aa318fff39392f4de60ce1978"
+  },
+  {
+    "section_key": "A13#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C035"
+    ],
+    "source_language": "es",
+    "start": 3241.02,
+    "end": 3263.39,
+    "label": "La entrega de entrar al mar cuando todo parece derrumbarse",
+    "lesson_key": "A13",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Adentrándose en el mar: El coraje de dejar ir",
+    "file": "A13_s6@es.mp3",
+    "duration_seconds": 22.44,
+    "sha256": "ed9fd57e24f7afdcd524ed2407b4c39318c77b3382362ef7e98575ccffd79dd4"
+  },
+  {
+    "section_key": "A13#s7@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C034",
+      "T23-C035"
+    ],
+    "source_language": "es",
+    "start": 3110.75,
+    "end": 3202.45,
+    "label": "El mismo mar que parecía un límite se abre para salir",
+    "lesson_key": "A13",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El mar como umbral de la gracia infinita",
+    "file": "A13_s7@es.mp3",
+    "duration_seconds": 91.752,
+    "sha256": "bfc31955a94fe0689f96893c835b224a2ce0eab562c3410609ba6a188c6a37a5"
+  },
+  {
+    "section_key": "A14#s7@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C009"
+    ],
+    "source_language": "es",
+    "start": 800.56,
+    "end": 863.5,
+    "label": "El teatro interior: dejar que cada voz tome la palabra",
+    "lesson_key": "A14",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Coreografiando la conciencia: El teatro de la vida interior",
+    "file": "A14_s7@es.mp3",
+    "duration_seconds": 63.0,
+    "sha256": "3713c7d255bdbdc9131621cee7f9cb3af13356f025386c462d51a4ce020cd2d7"
+  },
+  {
+    "section_key": "A15#s1@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C018",
+      "T24-C019"
+    ],
+    "source_language": "es",
+    "start": 1519.6,
+    "end": 1574.06,
+    "label": "Por qué la perspectiva del Creador no cabe en la experiencia de la criatura",
+    "lesson_key": "A15",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La paradoja de la presencia: ver y vivir",
+    "file": "A15_s1@es.mp3",
+    "duration_seconds": 54.528,
+    "sha256": "b2f143be304880b1a47cc9147dc200508bae37d1efea7695e0e5a3f53cae423d"
+  },
+  {
+    "section_key": "A15#s3@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C009",
+      "T24-C010",
+      "T24-C011",
+      "T24-C012"
+    ],
+    "source_language": "es",
+    "start": 697.07,
+    "end": 746.99,
+    "label": "Sinaí y el colapso justo antes de completar la reparación",
+    "lesson_key": "A15",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El momento del colapso: la impaciencia en el umbral",
+    "file": "A15_s3@es.mp3",
+    "duration_seconds": 49.968,
+    "sha256": "63cb4205c78b91d18304186e46f823d63213697f479613303edeaf3d09ef93bf"
+  },
+  {
+    "section_key": "A15#s4@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C012",
+      "T24-C013"
+    ],
+    "source_language": "es",
+    "start": 927.0,
+    "end": 1023.08,
+    "label": "Las tablas rotas, la libertad y la posibilidad de reconstruir",
+    "lesson_key": "A15",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las tablas rotas como recipiente de esperanza",
+    "file": "A15_s4@es.mp3",
+    "duration_seconds": 96.144,
+    "sha256": "da7486ff2384deb1d3290e6c9528f2616b5e6d1f1dce77af548ddc671d9afb69"
+  },
+  {
+    "section_key": "A15#s5@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C015",
+      "T24-C016"
+    ],
+    "source_language": "es",
+    "start": 1239.9,
+    "end": 1322.14,
+    "label": "El honor interior se reconoce a través de su expresión visible",
+    "lesson_key": "A15",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Panim y Kavod: Esencia y Expresión",
+    "file": "A15_s5@es.mp3",
+    "duration_seconds": 82.296,
+    "sha256": "1133d837758458b9b3cabfa6c2be825adf02a8170fee273bbfcee41165f23696"
+  },
+  {
+    "section_key": "A15#s6@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C020"
+    ],
+    "source_language": "es",
+    "start": 1660.72,
+    "end": 1708.0,
+    "label": "La pregunta de Moshé: ¿hacia dónde estás llevando el mundo?",
+    "lesson_key": "A15",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "La visibilidad de la soberanía divina",
+    "file": "A15_s6@es.mp3",
+    "duration_seconds": 47.328,
+    "sha256": "ff38f3dd1d07fb7218fcc7d333b64b4ebb3fd3704083fd88870f57226719de55"
+  },
+  {
+    "section_key": "A15#s7@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C018"
+    ],
+    "source_language": "es",
+    "start": 1473.0,
+    "end": 1519.91,
+    "label": "Un personaje no puede salir del mundo que su autor creó",
+    "lesson_key": "A15",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Perspectiva más allá del participante",
+    "file": "A15_s7@es.mp3",
+    "duration_seconds": 46.968,
+    "sha256": "558f8e4d745e53a41e6ef0cfc6582f5cdf1687ec449c236766d396417f970f2b"
+  },
+  {
+    "section_key": "A15#s8@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C022",
+      "T24-C023"
+    ],
+    "source_language": "es",
+    "start": 1939.83,
+    "end": 2017.64,
+    "label": "Achorai: reconocer el sentido al mirar hacia atrás",
+    "lesson_key": "A15",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La sabiduría de mirar hacia atrás: Achorai",
+    "file": "A15_s8@es.mp3",
+    "duration_seconds": 77.88,
+    "sha256": "9fea1279e95ce0e720dcd03d7659d50f3d62860f0fe984f90ee7c25f7cbfec85"
+  },
+  {
+    "section_key": "A15#s9@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C021"
+    ],
+    "source_language": "es",
+    "start": 1805.4,
+    "end": 1846.0,
+    "label": "Las trece midot: aprender a actuar con la misma compasión",
+    "lesson_key": "A15",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La lógica viva de la compasión",
+    "file": "A15_s9@es.mp3",
+    "duration_seconds": 40.656,
+    "sha256": "3fb24097d98c4b410570d66217bd67c8de1353f4951825a06252bdfa62cff06b"
+  },
+  {
+    "section_key": "A15#s10@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C020",
+      "T24-C021"
+    ],
+    "source_language": "es",
+    "start": 1754.12,
+    "end": 1805.39,
+    "label": "Rachamim sostiene a la persona incluso cuando falla",
+    "lesson_key": "A15",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Rachamim: El corazón interior del amor divino",
+    "file": "A15_s10@es.mp3",
+    "duration_seconds": 51.336,
+    "sha256": "8ffbc0effd29ce328d2f855852dd0a3252b4a832816a47780ef66802960beb75"
+  },
+  {
+    "section_key": "A16#s1@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C003"
+    ],
+    "source_language": "es",
+    "start": 241.67,
+    "end": 284.12,
+    "label": "No tenemos una sola voz: el microcosmos interior",
+    "lesson_key": "A16",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La sinfonía del ser interno",
+    "file": "A16_s1@es.mp3",
+    "duration_seconds": 42.504,
+    "sha256": "37a34c8901f6f9efa14a9d729d08dcdb0069205d26840cf9de0ab8f8bf79b6cd"
+  },
+  {
+    "section_key": "A16#s2@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C001"
+    ],
+    "source_language": "es",
+    "start": 0,
+    "end": 82.18,
+    "label": "Cada instinto tiene su propio personaje y su propio diálogo",
+    "lesson_key": "A16",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Los personajes dramáticos del alma",
+    "file": "A16_s2@es.mp3",
+    "duration_seconds": 82.248,
+    "sha256": "dcb242506a2ad15ac3f52bab5e393c25b684972f28a1a89ca88eaa8679fb4cc3"
+  },
+  {
+    "section_key": "A16#s5@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C004"
+    ],
+    "source_language": "es",
+    "start": 322.47,
+    "end": 373.7,
+    "label": "Reconocer el automatismo y examinar cómo se produjo",
+    "lesson_key": "A16",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Interrumpiendo el piloto automático",
+    "file": "A16_s5@es.mp3",
+    "duration_seconds": 51.288,
+    "sha256": "a923c2e4e6369aa877f5d53d34fdb17c6e79e63407b636dd95a1fbd39a7e83c5"
+  },
+  {
+    "section_key": "A16#s6@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C009",
+      "T35-C010"
+    ],
+    "source_language": "es",
+    "start": 714.64,
+    "end": 755.52,
+    "label": "Identificar qué voz orienta una decisión entre opciones permitidas",
+    "lesson_key": "A16",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Identificando la voz antes de la elección",
+    "file": "A16_s6@es.mp3",
+    "duration_seconds": 40.944,
+    "sha256": "2cb3e41d2994875602b5a6ee9bfa0c96d7085ab32339d311182b28ddb52bd3b0"
+  },
+  {
+    "section_key": "A16#s7@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C010"
+    ],
+    "source_language": "es",
+    "start": 817.96,
+    "end": 888.99,
+    "label": "Escuchar fuerzas contrapuestas antes de decidir",
+    "lesson_key": "A16",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Navegando el coro de demandas en conflicto",
+    "file": "A16_s7@es.mp3",
+    "duration_seconds": 71.088,
+    "sha256": "51e6d295d899fdeb0be2ae0e884cd514ca461eb46a5a10e719617bbf339f556a"
+  },
+  {
+    "section_key": "A16#s8@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C010"
+    ],
+    "source_language": "es",
+    "start": 866.1,
+    "end": 958.02,
+    "label": "La pausa para escuchar el miedo sin cederle el mando",
+    "lesson_key": "A16",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El santuario de la pausa",
+    "file": "A16_s8@es.mp3",
+    "duration_seconds": 91.968,
+    "sha256": "83a1279448234e33d249528f666b0fe2ddfa6ae34bf4e9c60c973e41b95410d9"
   }
 ]
