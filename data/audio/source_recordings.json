@@ -1,0 +1,676 @@
+[
+  {
+    "transcript_key": "T01",
+    "date": "2026-01-04",
+    "language_profile": "mixed",
+    "source_word_count": 4734,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A06"
+    ],
+    "drive_file_id": "1_pdGDuwBmUONZPLFk7jD5Z7btdzXQrRf",
+    "drive_name": "2026-01-04_1857_35m_+54-9-11-2871-6481.opus",
+    "mime_type": "application/ogg",
+    "size_bytes": 4629192,
+    "drive_view_url": "https://drive.google.com/file/d/1_pdGDuwBmUONZPLFk7jD5Z7btdzXQrRf/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T02",
+    "date": "2026-01-07",
+    "language_profile": "mixed",
+    "source_word_count": 7030,
+    "mapped_lessons": [
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A17"
+    ],
+    "drive_file_id": "1ZKVOfIMXT8-40HTMqWrMSX3gaAly8Ddz",
+    "drive_name": "2026-01-07_1459_44m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 22454145,
+    "drive_view_url": "https://drive.google.com/file/d/1ZKVOfIMXT8-40HTMqWrMSX3gaAly8Ddz/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T03",
+    "date": "2026-01-08",
+    "language_profile": "mixed",
+    "source_word_count": 4513,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A10",
+      "A11",
+      "A18"
+    ],
+    "drive_file_id": "11SAKuZ-c7FLTlC7npstdNBNS0xAG2AVr",
+    "drive_name": "2026-01-08_2326_26m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 51015054,
+    "drive_view_url": "https://drive.google.com/file/d/11SAKuZ-c7FLTlC7npstdNBNS0xAG2AVr/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T04",
+    "date": "2026-01-11",
+    "language_profile": "mixed",
+    "source_word_count": 7267,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A04",
+      "A07",
+      "A13"
+    ],
+    "drive_file_id": "18-BXBZnpJC2lcwimYujVTfMYeW-0MhcJ",
+    "drive_name": "2026-01-11_1900_45m_+54-9-11-2871-6481.opus",
+    "mime_type": "application/ogg",
+    "size_bytes": 6170890,
+    "drive_view_url": "https://drive.google.com/file/d/18-BXBZnpJC2lcwimYujVTfMYeW-0MhcJ/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T05",
+    "date": "2026-01-11",
+    "language_profile": "mixed",
+    "source_word_count": 4401,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A06",
+      "A07"
+    ],
+    "drive_file_id": "1NVsaowWyYPoH5G_mbVsGA1m2YGUynZRy",
+    "drive_name": "2026-01-11_1913_34m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 62456637,
+    "drive_view_url": "https://drive.google.com/file/d/1NVsaowWyYPoH5G_mbVsGA1m2YGUynZRy/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T06",
+    "date": "2026-01-11",
+    "language_profile": "mixed",
+    "source_word_count": 7049,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A04",
+      "A07",
+      "A13"
+    ],
+    "drive_file_id": "1CYkuM6-yG7LUVO85HkZ6AwF9z334k7Zy",
+    "drive_name": "2026-01-11_1914_44m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 82064164,
+    "drive_view_url": "https://drive.google.com/file/d/1CYkuM6-yG7LUVO85HkZ6AwF9z334k7Zy/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T07",
+    "date": "2026-01-14",
+    "language_profile": "mixed",
+    "source_word_count": 6421,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A08"
+    ],
+    "drive_file_id": "1HWKuRnLPhCW7930Yu13moDpX0SDIqupL",
+    "drive_name": "2026-01-14_1212_38m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 73231020,
+    "drive_view_url": "https://drive.google.com/file/d/1HWKuRnLPhCW7930Yu13moDpX0SDIqupL/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T08",
+    "date": "2026-01-19",
+    "language_profile": "mixed",
+    "source_word_count": 7366,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A04",
+      "A06",
+      "A07",
+      "A09",
+      "A17",
+      "A18"
+    ],
+    "drive_file_id": "138_DOkW4cKmb44pX4-ktNTNGuAhBxuVd",
+    "drive_name": "2026-01-19_0839_46m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 23819459,
+    "drive_view_url": "https://drive.google.com/file/d/138_DOkW4cKmb44pX4-ktNTNGuAhBxuVd/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T09",
+    "date": "2026-01-19",
+    "language_profile": "mixed",
+    "source_word_count": 5109,
+    "mapped_lessons": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A09"
+    ],
+    "drive_file_id": "1C7S_z-XBTls1noLq8ZxkGSAnHGj2alkm",
+    "drive_name": "2026-01-19_1901_32m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 16254481,
+    "drive_view_url": "https://drive.google.com/file/d/1C7S_z-XBTls1noLq8ZxkGSAnHGj2alkm/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T10",
+    "date": "2026-01-21",
+    "language_profile": "mixed",
+    "source_word_count": 8076,
+    "mapped_lessons": [
+      "A03",
+      "A04",
+      "A06",
+      "A07"
+    ],
+    "drive_file_id": "14MUL7287jtrMFQrJ0uSP84k0aQmwvfxL",
+    "drive_name": "2026-01-21_1600_50m_Downloads.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 25571807,
+    "drive_view_url": "https://drive.google.com/file/d/14MUL7287jtrMFQrJ0uSP84k0aQmwvfxL/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T11",
+    "date": "2026-01-29",
+    "language_profile": "mixed",
+    "source_word_count": 3393,
+    "mapped_lessons": [
+      "A07",
+      "A08"
+    ],
+    "drive_file_id": "1ll8felKrWzgTg3p45P_8dB57cx7cK3IJ",
+    "drive_name": "2026-01-29_1844_28m_+58-424-2099400.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 14569995,
+    "drive_view_url": "https://drive.google.com/file/d/1ll8felKrWzgTg3p45P_8dB57cx7cK3IJ/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T12",
+    "date": "2026-02-03",
+    "language_profile": "mixed",
+    "source_word_count": 7351,
+    "mapped_lessons": [
+      "A02",
+      "A03",
+      "A07",
+      "A08",
+      "A09",
+      "A10"
+    ],
+    "drive_file_id": "1Hg8_v526G_Mg-hivsqtVNBvRaJKjHmjy",
+    "drive_name": "2026-02-03_2152_55m_Rina.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 28294249,
+    "drive_view_url": "https://drive.google.com/file/d/1Hg8_v526G_Mg-hivsqtVNBvRaJKjHmjy/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T13",
+    "date": "2026-02-03",
+    "language_profile": "mixed",
+    "source_word_count": 4881,
+    "mapped_lessons": [
+      "A08",
+      "A09",
+      "A18"
+    ],
+    "drive_file_id": "1h1IDl9172jyjzx2umsPXA5U5rBzAVWX8",
+    "drive_name": "2026-02-03_2154_36m_Rina.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 19256493,
+    "drive_view_url": "https://drive.google.com/file/d/1h1IDl9172jyjzx2umsPXA5U5rBzAVWX8/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T14",
+    "date": "2026-02-04",
+    "language_profile": "mixed",
+    "source_word_count": 4761,
+    "mapped_lessons": [
+      "A08",
+      "A09",
+      "A18"
+    ],
+    "drive_file_id": "1QB2N1riS1WTvTOIxG87YwKdNfLmuQFC_",
+    "drive_name": "2026-02-04_1429_36m_Esther-Levy.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 19256493,
+    "drive_view_url": "https://drive.google.com/file/d/1QB2N1riS1WTvTOIxG87YwKdNfLmuQFC_/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T15",
+    "date": "2026-02-08",
+    "language_profile": "mixed",
+    "source_word_count": 4656,
+    "mapped_lessons": [
+      "A03",
+      "A20"
+    ],
+    "drive_file_id": "1w0F97RGI350V-POV5oBwmdbwgpTXqFou",
+    "drive_name": "2026-02-08_2207_35m_Salomon-Masri.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 17761551,
+    "drive_view_url": "https://drive.google.com/file/d/1w0F97RGI350V-POV5oBwmdbwgpTXqFou/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T16",
+    "date": "2026-02-11",
+    "language_profile": "mixed",
+    "source_word_count": 6650,
+    "mapped_lessons": [
+      "A20"
+    ],
+    "drive_file_id": "1Oz56b1LjIYwVmka95gQ24rt8UAuMu2ma",
+    "drive_name": "2026-02-11_1605_52m_Esther-Levy.opus",
+    "mime_type": "application/ogg",
+    "size_bytes": 7214247,
+    "drive_view_url": "https://drive.google.com/file/d/1Oz56b1LjIYwVmka95gQ24rt8UAuMu2ma/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T17",
+    "date": "2026-02-11",
+    "language_profile": "mixed",
+    "source_word_count": 3994,
+    "mapped_lessons": [
+      "A03",
+      "A07",
+      "A09",
+      "A12",
+      "A18"
+    ],
+    "drive_file_id": "1U62m0t6076Mr_dMHrNkY2iKyXQXhF7El",
+    "drive_name": "2026-02-11_1609_25m_Rina.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 12923805,
+    "drive_view_url": "https://drive.google.com/file/d/1U62m0t6076Mr_dMHrNkY2iKyXQXhF7El/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T18",
+    "date": "2026-02-11",
+    "language_profile": "mixed",
+    "source_word_count": 3880,
+    "mapped_lessons": [
+      "S03"
+    ],
+    "drive_file_id": "1OfdP95u8s-swEsbQgO1lpmIChboS5fd9",
+    "drive_name": "2026-02-11_1859_27m_Salomon-Masri.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 45455540,
+    "drive_view_url": "https://drive.google.com/file/d/1OfdP95u8s-swEsbQgO1lpmIChboS5fd9/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T19",
+    "date": "2026-02-11",
+    "language_profile": "mixed",
+    "source_word_count": 7581,
+    "mapped_lessons": [
+      "S04"
+    ],
+    "drive_file_id": "1RVwrDIndJULrj1MgxluQ3xFEv0oI5-El",
+    "drive_name": "2026-02-11_1901_52m_Salomon-Masri.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 88603984,
+    "drive_view_url": "https://drive.google.com/file/d/1RVwrDIndJULrj1MgxluQ3xFEv0oI5-El/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T20",
+    "date": "2026-02-12",
+    "language_profile": "mixed",
+    "source_word_count": 6364,
+    "mapped_lessons": [
+      "A03",
+      "A04",
+      "A07",
+      "A17"
+    ],
+    "drive_file_id": "1qPC_c6CpaNoLiM70vXtdQNYOqTV91Fh1",
+    "drive_name": "2026-02-12_1641_50m_Salomon-Masri.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 84953652,
+    "drive_view_url": "https://drive.google.com/file/d/1qPC_c6CpaNoLiM70vXtdQNYOqTV91Fh1/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T21",
+    "date": "2026-02-18",
+    "language_profile": "mixed",
+    "source_word_count": 5681,
+    "mapped_lessons": [
+      "A04",
+      "A07",
+      "A11",
+      "A15",
+      "A19",
+      "S01"
+    ],
+    "drive_file_id": "1VC2vGBIGd3nj6Rk6YnvjXVRf5FqXAex8",
+    "drive_name": "2026-02-18_1433_37m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 19022751,
+    "drive_view_url": "https://drive.google.com/file/d/1VC2vGBIGd3nj6Rk6YnvjXVRf5FqXAex8/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T22",
+    "date": "2026-02-24",
+    "language_profile": "mixed",
+    "source_word_count": 7307,
+    "mapped_lessons": [
+      "A06",
+      "A07",
+      "A09",
+      "A18",
+      "A20"
+    ],
+    "drive_file_id": "1w3tLFbc2zWSZyd3kJ1SFPtQHBlGwaRlC",
+    "drive_name": "2026-02-24_2005_45m_Rina.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 23057076,
+    "drive_view_url": "https://drive.google.com/file/d/1w3tLFbc2zWSZyd3kJ1SFPtQHBlGwaRlC/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T23",
+    "date": "2026-02-25",
+    "language_profile": "mixed",
+    "source_word_count": 8383,
+    "mapped_lessons": [
+      "A11",
+      "A12",
+      "A13"
+    ],
+    "drive_file_id": "1Fnf69t3tzeP7JUMLKdC3-Rd8wLxIQYyh",
+    "drive_name": "2026-02-25_1605_55m_Esther-Levy.opus",
+    "mime_type": "application/ogg",
+    "size_bytes": 7403814,
+    "drive_view_url": "https://drive.google.com/file/d/1Fnf69t3tzeP7JUMLKdC3-Rd8wLxIQYyh/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T24",
+    "date": "2026-03-09",
+    "language_profile": "mixed",
+    "source_word_count": 7101,
+    "mapped_lessons": [
+      "A14",
+      "A15"
+    ],
+    "drive_file_id": "1L6yU66rgnRT-6zyszpi3rhCETFT-NkWi",
+    "drive_name": "2026-03-09_2242_45m_Pnina-Latam.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 23281296,
+    "drive_view_url": "https://drive.google.com/file/d/1L6yU66rgnRT-6zyszpi3rhCETFT-NkWi/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T25",
+    "date": "2026-03-15",
+    "language_profile": "mixed",
+    "source_word_count": 6897,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A04",
+      "A07",
+      "A14"
+    ],
+    "drive_file_id": "1OmQYa2UUuNQLwnf0TI3bnlhrJg-6_87U",
+    "drive_name": "2026-03-15_1202_44m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 22646848,
+    "drive_view_url": "https://drive.google.com/file/d/1OmQYa2UUuNQLwnf0TI3bnlhrJg-6_87U/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T26",
+    "date": "2026-03-22",
+    "language_profile": "mixed",
+    "source_word_count": 5558,
+    "mapped_lessons": [
+      "A01",
+      "A04",
+      "A07",
+      "A10",
+      "A20"
+    ],
+    "drive_file_id": "1pCxj3sH5fX6FPCLgmy7-ns9LhzT0uCVF",
+    "drive_name": "2026-03-22_1432_37m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 18800536,
+    "drive_view_url": "https://drive.google.com/file/d/1pCxj3sH5fX6FPCLgmy7-ns9LhzT0uCVF/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T27",
+    "date": "2026-03-24",
+    "language_profile": "mixed",
+    "source_word_count": 6469,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A03",
+      "A07"
+    ],
+    "drive_file_id": "1Ez6igpygeVwRSDlh202hFHm4V3zsPQWP",
+    "drive_name": "2026-03-24_0956_43m_+1-(732)-599-4472.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 21675463,
+    "drive_view_url": "https://drive.google.com/file/d/1Ez6igpygeVwRSDlh202hFHm4V3zsPQWP/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T28",
+    "date": "2026-03-24",
+    "language_profile": "mixed",
+    "source_word_count": 8169,
+    "mapped_lessons": [
+      "A01",
+      "A02",
+      "A04"
+    ],
+    "drive_file_id": "1x1CS_RgAHKkYy7KGEoQ19j2ZakN0SAr2",
+    "drive_name": "2026-03-24_0956_50m_+1-(732)-599-4472.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 25556048,
+    "drive_view_url": "https://drive.google.com/file/d/1x1CS_RgAHKkYy7KGEoQ19j2ZakN0SAr2/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T29",
+    "date": "2026-03-24",
+    "language_profile": "mixed",
+    "source_word_count": 6196,
+    "mapped_lessons": [
+      "A01",
+      "A03",
+      "A09",
+      "A12",
+      "A14",
+      "A16",
+      "A20"
+    ],
+    "drive_file_id": "1IyeNn7Dhts6YSZAOuZ8Hvi8x8U8dB20f",
+    "drive_name": "2026-03-24_1913_39m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 20501596,
+    "drive_view_url": "https://drive.google.com/file/d/1IyeNn7Dhts6YSZAOuZ8Hvi8x8U8dB20f/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T30",
+    "date": "2026-03-25",
+    "language_profile": "mixed",
+    "source_word_count": 7624,
+    "mapped_lessons": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A17",
+      "A18"
+    ],
+    "drive_file_id": "1GGlrpcArdoUNy12TPROqytOWZ9BuLpDz",
+    "drive_name": "2026-03-25_1258_51m_Ayelet-Raymond.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 26285868,
+    "drive_view_url": "https://drive.google.com/file/d/1GGlrpcArdoUNy12TPROqytOWZ9BuLpDz/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T31",
+    "date": "2026-03-26",
+    "language_profile": "mixed",
+    "source_word_count": 5577,
+    "mapped_lessons": [
+      "A12"
+    ],
+    "drive_file_id": "167EB7slyWQ9THmEP1FkOQAt5XD_UcNaB",
+    "drive_name": "2026-03-26_1526_35m_Rachel-Abrams.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 18193525,
+    "drive_view_url": "https://drive.google.com/file/d/167EB7slyWQ9THmEP1FkOQAt5XD_UcNaB/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T32",
+    "date": "2026-03-26",
+    "language_profile": "mixed",
+    "source_word_count": 7755,
+    "mapped_lessons": [
+      "A12",
+      "A13"
+    ],
+    "drive_file_id": "1RpnSZ_356mrNeTyOtpLFgYg9m8xArwZK",
+    "drive_name": "2026-03-26_1526_48m_Rachel-Abrams.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 24755522,
+    "drive_view_url": "https://drive.google.com/file/d/1RpnSZ_356mrNeTyOtpLFgYg9m8xArwZK/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T33",
+    "date": "2026-03-26",
+    "language_profile": "mixed",
+    "source_word_count": 12426,
+    "mapped_lessons": [
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A18"
+    ],
+    "drive_file_id": "17KgOKGa2vhHnwjPu4JkRYZ0Xdva9C9hq",
+    "drive_name": "2026-03-26_1620_82m_Ayelet-Raymond.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 41583037,
+    "drive_view_url": "https://drive.google.com/file/d/17KgOKGa2vhHnwjPu4JkRYZ0Xdva9C9hq/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T34",
+    "date": "2026-04-12",
+    "language_profile": "mixed",
+    "source_word_count": 7025,
+    "mapped_lessons": [
+      "S02"
+    ],
+    "drive_file_id": "16Qsq9xE948OFvwLrKWALRxjkrPOmCFF_",
+    "drive_name": "2026-04-12_1555_45m_Ayelet-My-Angel.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 23107824,
+    "drive_view_url": "https://drive.google.com/file/d/16Qsq9xE948OFvwLrKWALRxjkrPOmCFF_/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T35",
+    "date": "2026-04-15",
+    "language_profile": "mixed",
+    "source_word_count": 4845,
+    "mapped_lessons": [
+      "A03",
+      "A04",
+      "A16",
+      "A18"
+    ],
+    "drive_file_id": "1xNFSJawRPoaYMiMRnKstnHE3sOD52Wiv",
+    "drive_name": "2026-04-15_1224_31m_Vivian-Or-HaJaim.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 15755964,
+    "drive_view_url": "https://drive.google.com/file/d/1xNFSJawRPoaYMiMRnKstnHE3sOD52Wiv/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T36",
+    "date": "2026-05-20",
+    "language_profile": "mixed",
+    "source_word_count": 8114,
+    "mapped_lessons": [
+      "A06",
+      "A09",
+      "A18"
+    ],
+    "drive_file_id": "1IiCmT55Qxz_ntSqN7LY5m0TYmgAafS7T",
+    "drive_name": "2026-05-20_1043_51m_Mijal-Maslaton.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 25441655,
+    "drive_view_url": "https://drive.google.com/file/d/1IiCmT55Qxz_ntSqN7LY5m0TYmgAafS7T/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T37",
+    "date": "2026-05-20",
+    "language_profile": "mixed",
+    "source_word_count": 7025,
+    "mapped_lessons": [
+      "A06",
+      "A09",
+      "A18"
+    ],
+    "drive_file_id": "1-QXAmALDa2deNzMDjTF80wGyXpTbUPXT",
+    "drive_name": "2026-05-20_1141_45m_Mijal-Maslaton.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 21751063,
+    "drive_view_url": "https://drive.google.com/file/d/1-QXAmALDa2deNzMDjTF80wGyXpTbUPXT/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T38",
+    "date": "2026-05-24",
+    "language_profile": "mixed",
+    "source_word_count": 8939,
+    "mapped_lessons": [
+      "A10",
+      "A18",
+      "A19"
+    ],
+    "drive_file_id": "1eOMNrPWobxXF6nsPfkC92a9GOweR737T",
+    "drive_name": "2026-05-24_1140_55m_Deby-Alfon.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 29101885,
+    "drive_view_url": "https://drive.google.com/file/d/1eOMNrPWobxXF6nsPfkC92a9GOweR737T/view?usp=drivesdk"
+  },
+  {
+    "transcript_key": "T39",
+    "date": "2026-05-31",
+    "language_profile": "mixed",
+    "source_word_count": 9875,
+    "mapped_lessons": [
+      "A17",
+      "A18"
+    ],
+    "drive_file_id": "1wlI-DlinyJ1ELqlHJQNLi3iKCouSHXKn",
+    "drive_name": "2026-05-31_1135_60m_Deby-Alfon.m4a",
+    "mime_type": "audio/mpeg",
+    "size_bytes": 32632817,
+    "drive_view_url": "https://drive.google.com/file/d/1wlI-DlinyJ1ELqlHJQNLi3iKCouSHXKn/view?usp=drivesdk"
+  }
+]
