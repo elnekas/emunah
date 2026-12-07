@@ -1,0 +1,18 @@
+[
+  {
+    "lesson_count": 20,
+    "course_key": "emunah-main",
+    "description_en": "A 20-lesson course rebuilt from 39 original shiurim into a traceable bilingual curriculum.",
+    "title_en": "Emunah: The Sanctuary Within",
+    "description_es": "",
+    "curriculum_version": "2026-07-12",
+    "source_hash": "a5cb0bbbec606064",
+    "default_language": "en",
+    "title_es": "Emuná: El Santuario Interior",
+    "id": "6a53ab7cbb56d714870fcf12",
+    "created_date": "2026-07-12T14:58:04.888000",
+    "updated_date": "2026-07-12T14:58:04.888000",
+    "created_by_id": "service_0e1f5a68-8645-4752-a202-ca42c95a5419",
+    "is_sample": false
+  }
+]
