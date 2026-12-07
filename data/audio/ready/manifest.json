@@ -3658,5 +3658,266 @@
     "file": "S03_s4@es.mp3",
     "duration_seconds": 32.328,
     "sha256": "c71d785ed0b1fae1ddeef74ec49a97e9f3d926bfd64d8481defd7460648e9233"
+  },
+  {
+    "section_key": "S04#s5@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C013",
+      "T19-C014"
+    ],
+    "source_language": "es",
+    "start": 1289.35,
+    "end": 1370.77,
+    "label": "Los niveles de la ciudad y los rasgos que se vuelven visibles",
+    "lesson_key": "S04",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura de los niveles ascendentes del alma",
+    "file": "S04_s5@es.mp3",
+    "duration_seconds": 81.48,
+    "sha256": "4a39d967768e5f3ac94eb67f282e4033b1eddc5fc710ddb1643f48e83a3f0f3d"
+  },
+  {
+    "section_key": "S04#s6@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C018",
+      "T19-C019"
+    ],
+    "source_language": "es",
+    "start": 1763.52,
+    "end": 1826.82,
+    "label": "La música, la luz y la comunicación sin palabras",
+    "lesson_key": "S04",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+    "file": "S04_s6@es.mp3",
+    "duration_seconds": 63.36,
+    "sha256": "89f9b6ec07b7a6b684a2a9b742803c4b834e3d0179650ad14a734e9e5c02e31a"
+  },
+  {
+    "section_key": "S04#s7@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C024"
+    ],
+    "source_language": "es",
+    "start": 2256.35,
+    "end": 2315.64,
+    "label": "Por qué quien ya recorrió ambos mundos puede tender un puente",
+    "lesson_key": "S04",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El puente entre mundos: El papel del intermediario",
+    "file": "S04_s7@es.mp3",
+    "duration_seconds": 59.352,
+    "sha256": "d99a1d7c47c704969e429aa72ce7068b9162d5239220520f55376d7bb043e469"
+  },
+  {
+    "section_key": "S04#s8@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C027",
+      "T19-C028"
+    ],
+    "source_language": "es",
+    "start": 2705.9,
+    "end": 2746.36,
+    "label": "Torá, mitzvot y ayuda mutua como ocupación en el sueño",
+    "lesson_key": "S04",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El ascenso del alma: Propósito en el plano físico",
+    "file": "S04_s8@es.mp3",
+    "duration_seconds": 40.512,
+    "sha256": "fbff3f01e23d5c568625e9e49d06cc4330fff88da5739dc183cdb749fd1b1c02"
+  },
+  {
+    "section_key": "A20#s6@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C019"
+    ],
+    "source_language": "es",
+    "start": 2353.62,
+    "end": 2373.02,
+    "label": "Por qué un intercambio no es lo mismo que dar",
+    "lesson_key": "A20",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Más allá del acto de dar",
+    "file": "A20_s6@es.mp3",
+    "duration_seconds": 19.464,
+    "sha256": "6c09e38229f958c20cbb9a1051708c0bdd99dcaf2fe2f50f748e435cb4713c9d"
+  },
+  {
+    "section_key": "A20#s8@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C022"
+    ],
+    "source_language": "es",
+    "start": 2619.02,
+    "end": 2656.03,
+    "label": "Preparar café para alguien sin apuntarlo en una cuenta",
+    "lesson_key": "A20",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Más allá del libro contable: Dar sin llevar la cuenta",
+    "file": "A20_s8@es.mp3",
+    "duration_seconds": 37.08,
+    "sha256": "9755a918f696a46cceda5c92f6a5cfbacc0a97a38d351111f79a797e67349bb7"
+  },
+  {
+    "section_key": "A20#s9@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C004",
+      "T22-C005"
+    ],
+    "source_language": "es",
+    "start": 294.33,
+    "end": 404.79,
+    "label": "El lugar de cada persona: de honrar a los padres a no codiciar",
+    "lesson_key": "A20",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Compartiendo el horizonte de la realidad",
+    "file": "A20_s9@es.mp3",
+    "duration_seconds": 110.52,
+    "sha256": "fa5d15c94791a8bd6f9f4fe450175f66e07d18920e7c564f857f1140525cf697"
+  },
+  {
+    "section_key": "A20#s10@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C031",
+      "T22-C032"
+    ],
+    "source_language": "es",
+    "start": 2476.77,
+    "end": 2561.8,
+    "label": "La memoria divina conserva más que lo que recordamos de nosotros mismos",
+    "routing_note": "The ledger files this explanation under A07. The recording also maps to A20 and the excerpt explicitly describes the enduring record of a person’s thoughts, feelings and experiences.",
+    "lesson_key": "A20",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "El registro viviente: Entendiendo nuestra Neshama superior",
+    "file": "A20_s10@es.mp3",
+    "duration_seconds": 85.08,
+    "sha256": "8924e44c2651fde9c1b066a1047140a2cb6f7530bcae39d9dc065c993ccc1e0c"
+  },
+  {
+    "section_key": "A18#s10@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C018",
+      "T22-C019"
+    ],
+    "source_language": "es",
+    "start": 1439.26,
+    "end": 1499.74,
+    "label": "Cada crítica facilita la siguiente y cambia cómo nos vemos",
+    "lesson_key": "A18",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Reentrenando la lente: Más allá del hábito de la crítica",
+    "file": "A18_s10@es.mp3",
+    "duration_seconds": 60.528,
+    "sha256": "840e48da57155ba15eb6961542d7d09cafd784e257538d8c7ad7f684b0981cf0"
+  },
+  {
+    "section_key": "A19#s8@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C005"
+    ],
+    "source_language": "es",
+    "start": 376.49,
+    "end": 403.02,
+    "label": "Guehinom como reparación después de la vida",
+    "lesson_key": "A19",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La naturaleza transformadora del Guehinom",
+    "file": "A19_s8@es.mp3",
+    "duration_seconds": 26.592,
+    "sha256": "18fa4b7d108ffc6d2f0332f8684de03e1847fd63010c7a911101f2757d199cc6"
+  },
+  {
+    "section_key": "S01#s1@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C004",
+      "T21-C005"
+    ],
+    "source_language": "es",
+    "start": 306.34,
+    "end": 429.22,
+    "label": "Las preguntas a Adán como clave para leer Purim y Eijá",
+    "lesson_key": "S01",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El eco diagnóstico: De Eicha a Purim",
+    "file": "S01_s1@es.mp3",
+    "duration_seconds": 122.928,
+    "sha256": "74a0889c04153cd6c1004611f1df2859143a45f818176b1a194a4ade37060197"
+  },
+  {
+    "section_key": "S01#s2@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C013"
+    ],
+    "source_language": "es",
+    "start": 1247.18,
+    "end": 1268.95,
+    "label": "Cuando el cambio es interior pero parece que el mundo se movió",
+    "lesson_key": "S01",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+    "file": "S01_s2@es.mp3",
+    "duration_seconds": 21.84,
+    "sha256": "29ae491a7244d8b6c4a13c527e222f94703e24b0d6bbee81fa82f86a1607f279"
+  },
+  {
+    "section_key": "S01#s3@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C017",
+      "T21-C018"
+    ],
+    "source_language": "es",
+    "start": 1612.4,
+    "end": 1690.34,
+    "label": "Ester no pierde su lugar: lo que se esconde es su identidad",
+    "lesson_key": "S01",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+    "file": "S01_s3@es.mp3",
+    "duration_seconds": 78.0,
+    "sha256": "15d52b74165b9f074bbbea113c6bbbcd8d93c621733b5ba0b6f37c31f882de25"
+  },
+  {
+    "section_key": "S01#s4@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C019"
+    ],
+    "source_language": "es",
+    "start": 1844.08,
+    "end": 1903.17,
+    "label": "La risa de Purim cuando una sorpresa ilumina toda la situación",
+    "lesson_key": "S01",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La revelación de la risa",
+    "file": "S01_s4@es.mp3",
+    "duration_seconds": 59.16,
+    "sha256": "043b6fbc2c856c7ca1174d2635c7b3c1d95ac149c026de7d024157c3e9f5dd4f"
   }
 ]

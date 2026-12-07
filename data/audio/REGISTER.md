@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **13** ready to import · **163** not cut yet.
+**398** section-language slots · **222** verified live records · **27** ready to import · **149** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -187,6 +187,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A18#s6@es | Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción | [A18_s6@es.mp3](ready/A18_s6@es.mp3) | T36 17:41.480–18:18.160 (T36-C011) | 36.744 | Live — verified record |
 | A18#s7@es | El Reshimu: Aceptando su pieza de rompecabezas única | [A18_s7@es.mp3](ready/A18_s7@es.mp3) | T38 19:10.230–20:57.610 (T38-C014, T38-C015, T38-C016) | 107.448 | Live — verified record |
 | A18#s8@es | Honrando su diseño: Aceptación, responsabilidad y propósito | [A18_s8@es.mp3](ready/A18_s8@es.mp3) | T38 23:56.930–24:51.070 (T38-C018, T38-C019) | 54.192 | Live — verified record |
+| A18#s10@es | Reentrenando la lente: Más allá del hábito de la crítica | [A18_s10@es.mp3](ready/A18_s10@es.mp3) | T22 23:59.260–24:59.740 (T22-C018, T22-C019) | 60.528 | Ready to import |
 | A19#s1@es | La realidad de la justicia humana | [A19_s1@es.mp3](ready/A19_s1@es.mp3) | T38 0:23.890–0:43.270 (T38-C001) | 19.440 | Live — verified record |
 | A19#s2@es | Las ondas expansivas de la agencia humana | [A19_s2@es.mp3](ready/A19_s2@es.mp3) | T38 1:25.300–2:09.950 (T38-C002) | 44.712 | Live — verified record |
 | A19#s3@es | Los ecos heredados de la elección | [A19_s3@es.mp3](ready/A19_s3@es.mp3) | T38 2:23.600–2:55.220 (T38-C002, T38-C003) | 31.680 | Live — verified record |
@@ -194,11 +195,20 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A19#s5@es | La necesidad del ocultamiento divino | [A19_s5@es.mp3](ready/A19_s5@es.mp3) | T38 4:30.050–5:34.360 (T38-C004, T38-C005) | 64.368 | Live — verified record |
 | A19#s6@es | El despliegue del propósito divino | [A19_s6@es.mp3](ready/A19_s6@es.mp3) | T38 6:50.300–8:28.430 (T38-C006, T38-C007) | 98.184 | Live — verified record |
 | A19#s7@es | La Interacción Armoniosa de Dos Modelos de Gobierno | [A19_s7@es.mp3](ready/A19_s7@es.mp3) | T38 28:23.750–29:25.920 (T38-C022) | 62.232 | Live — verified record |
+| A19#s8@es | La naturaleza transformadora del Guehinom | [A19_s8@es.mp3](ready/A19_s8@es.mp3) | T38 6:16.490–6:43.020 (T38-C005) | 26.592 | Ready to import |
 | A20#s1@es | Cinco Pilares de la Dignidad: Mapeando los Mandamientos | [A20_s1@es.mp3](ready/A20_s1@es.mp3) | T22 2:15.280–5:07.060 (T22-C002, T22-C003, T22-C004) | 171.840 | Live — verified record |
 | A20#s2@es | Del Límite a la Benevolencia: Protegiendo el Núcleo Humano | [A20_s2@es.mp3](ready/A20_s2@es.mp3) | T22 8:34.610–9:59.360 (T22-C007) | 84.816 | Live — verified record |
 | A20#s3@es | Honrar al ser como fundamento del amor | [A20_s3@es.mp3](ready/A20_s3@es.mp3) | T22 11:51.270–13:02.210 (T22-C008, T22-C009) | 70.992 | Live — verified record |
 | A20#s4@es | Más allá del principio del placer | [A20_s4@es.mp3](ready/A20_s4@es.mp3) | T16 37:18.530–38:46.420 (T16-C017, T16-C018) | 87.960 | Ready to import |
 | A20#s5@es | La alquimia de dar | [A20_s5@es.mp3](ready/A20_s5@es.mp3) | T16 38:46.720–39:13.570 (T16-C018, T16-C019) | 26.904 | Ready to import |
+| A20#s6@es | Más allá del acto de dar | [A20_s6@es.mp3](ready/A20_s6@es.mp3) | T16 39:13.620–39:33.020 (T16-C019) | 19.464 | Ready to import |
+| A20#s8@es | Más allá del libro contable: Dar sin llevar la cuenta | [A20_s8@es.mp3](ready/A20_s8@es.mp3) | T16 43:39.020–44:16.030 (T16-C022) | 37.080 | Ready to import |
+| A20#s9@es | Compartiendo el horizonte de la realidad | [A20_s9@es.mp3](ready/A20_s9@es.mp3) | T22 4:54.330–6:44.790 (T22-C004, T22-C005) | 110.520 | Ready to import |
+| A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | [A20_s10@es.mp3](ready/A20_s10@es.mp3) | T22 41:16.770–42:41.800 (T22-C031, T22-C032) | 85.080 | Ready to import |
+| S01#s1@es | El eco diagnóstico: De Eicha a Purim | [S01_s1@es.mp3](ready/S01_s1@es.mp3) | T21 5:06.340–7:09.220 (T21-C004, T21-C005) | 122.928 | Ready to import |
+| S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | [S01_s2@es.mp3](ready/S01_s2@es.mp3) | T21 20:47.180–21:08.950 (T21-C013) | 21.840 | Ready to import |
+| S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | [S01_s3@es.mp3](ready/S01_s3@es.mp3) | T21 26:52.400–28:10.340 (T21-C017, T21-C018) | 78.000 | Ready to import |
+| S01#s4@es | La revelación de la risa | [S01_s4@es.mp3](ready/S01_s4@es.mp3) | T21 30:44.080–31:43.170 (T21-C019) | 59.160 | Ready to import |
 | S02#s1@en | The Path of the Just: Foundation for Growth | [S02_s1@en.mp3](ready/S02_s1@en.mp3) | T34 0:41.600–1:33.560 (T34-C001) | 52.008 | Live — verified record |
 | S02#s2@en | The Qualities of Zirizut | [S02_s2@en.mp3](ready/S02_s2@en.mp3) | T34 7:41.730–8:25.570 (T34-C005, T34-C006) | 43.896 | Live — verified record |
 | S02#s3@en | The Trap of Bodily Comfort | [S02_s3@en.mp3](ready/S02_s3@en.mp3) | T34 13:12.360–14:03.860 (T34-C008, T34-C009) | 51.552 | Live — verified record |
@@ -213,6 +223,10 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | S04#s2@es | La presencia delegada: La IA y la ilusión de la conexión | [S04_s2@es.mp3](ready/S04_s2@es.mp3) | T19 2:56.850–3:56.620 (T19-C003) | 59.832 | Ready to import |
 | S04#s3@es | La desconexión de la realidad | [S04_s3@es.mp3](ready/S04_s3@es.mp3) | T19 10:39.390–12:39.700 (T19-C008, T19-C009) | 120.360 | Ready to import |
 | S04#s4@es | Más allá del horizonte corporativo: La realidad fracturada | [S04_s4@es.mp3](ready/S04_s4@es.mp3) | T19 14:09.680–15:49.250 (T19-C010, T19-C011) | 99.624 | Ready to import |
+| S04#s5@es | La arquitectura de los niveles ascendentes del alma | [S04_s5@es.mp3](ready/S04_s5@es.mp3) | T19 21:29.350–22:50.770 (T19-C013, T19-C014) | 81.480 | Ready to import |
+| S04#s6@es | Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores | [S04_s6@es.mp3](ready/S04_s6@es.mp3) | T19 29:23.520–30:26.820 (T19-C018, T19-C019) | 63.360 | Ready to import |
+| S04#s7@es | El puente entre mundos: El papel del intermediario | [S04_s7@es.mp3](ready/S04_s7@es.mp3) | T19 37:36.350–38:35.640 (T19-C024) | 59.352 | Ready to import |
+| S04#s8@es | El ascenso del alma: Propósito en el plano físico | [S04_s8@es.mp3](ready/S04_s8@es.mp3) | T19 45:05.900–45:46.360 (T19-C027, T19-C028) | 40.512 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -255,19 +269,19 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A17 | es | 5 / 0 / 4 / 0 | 6, 7, 8, 9 |
 | A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| A18 | es | 8 / 0 / 3 / 0 | 9, 10, 11 |
+| A18 | es | 8 / 1 / 2 / 0 | 9, 11 |
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| A19 | es | 7 / 0 / 3 / 0 | 8, 9, 10 |
+| A19 | es | 7 / 1 / 2 / 0 | 9, 10 |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 3 / 2 / 7 / 0 | 6, 7, 8, 9, 10, 11, 12 |
+| A20 | es | 3 / 6 / 3 / 0 | 7, 11, 12 |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
-| S01 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S01 | es | 0 / 4 / 0 / 0 | — |
 | S02 | en | 7 / 0 / 0 / 0 | — |
 | S02 | es | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
 | S03 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S03 | es | 0 / 3 / 1 / 0 | 1 |
 | S04 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| S04 | es | 0 / 4 / 4 / 0 | 5, 6, 7, 8 |
+| S04 | es | 0 / 8 / 0 / 0 | — |
 
 ## Live record baseline
 
