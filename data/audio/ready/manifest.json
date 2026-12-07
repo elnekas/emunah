@@ -4121,5 +4121,193 @@
     "file": "A07_s7@es.mp3",
     "duration_seconds": 61.656,
     "sha256": "6cfaf28cdacc59bbf7c71b40d70a5e67241e8a102dc547cba6b3df93959e520c"
+  },
+  {
+    "section_key": "A04#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C001"
+    ],
+    "source_language": "es",
+    "start": 16.59,
+    "end": 40.48,
+    "label": "Seis puntos como perspectivas de una sola realidad",
+    "lesson_key": "A04",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Ángulos sobre una realidad singular",
+    "file": "A04_s1@es.mp3",
+    "duration_seconds": 23.952,
+    "sha256": "df120df6fda422912b4bd0b88a56aad5482f76ab090f5c2dffab6be628ce39e4"
+  },
+  {
+    "section_key": "A04#s9@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C001",
+      "T09-C002"
+    ],
+    "source_language": "es",
+    "start": 75.95,
+    "end": 134.28,
+    "label": "Lo que las seis afirmaciones permiten decir sobre Hashem",
+    "lesson_key": "A04",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Síntesis",
+    "file": "A04_s9@es.mp3",
+    "duration_seconds": 58.392,
+    "sha256": "239fc8385067ddad6783a14b61a20368dc9e133f8fbf65f8b09143c4d8635914"
+  },
+  {
+    "section_key": "A04#s9@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C013"
+    ],
+    "source_language": "en",
+    "start": 1244.09,
+    "end": 1287.77,
+    "label": "Six perspectives on what absolute completeness means",
+    "routing_note": "This source also maps to A04. This recap is filed under A07 but explicitly synthesizes the attributes summarized in A04.",
+    "lesson_key": "A04",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "Synthesis",
+    "file": "A04_s9@en.mp3",
+    "duration_seconds": 43.728,
+    "sha256": "668a78d01f35be8f07956b892f6342ce7e8545715c6681e6aee63863a7b9ee92"
+  },
+  {
+    "section_key": "A05#s8@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C013"
+    ],
+    "source_language": "es",
+    "start": 1207.0,
+    "end": 1240.73,
+    "label": "La creación presente como una pantalla sostenida por la corriente",
+    "lesson_key": "A05",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El pulso del presente: Emuná como conexión constante",
+    "file": "A05_s8@es.mp3",
+    "duration_seconds": 33.792,
+    "sha256": "c3f110ef1b5d19a6cfc87d2d3703a0460fd8ac221ab2d2d7af4a7575c61d5b31"
+  },
+  {
+    "section_key": "A06#s8@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C048"
+    ],
+    "source_language": "en",
+    "start": 4573.74,
+    "end": 4600.75,
+    "label": "Bringing a real discomfort to prayer as a starting point for reflection",
+    "routing_note": "The ledger files this passage in A03; T33 also maps to A06 and the speaker explicitly models bringing his experienced discomfort to prayer.",
+    "lesson_key": "A06",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Validating Experience in Prayer",
+    "file": "A06_s8@en.mp3",
+    "duration_seconds": 27.072,
+    "sha256": "f18acaee1973618fa28cc94a94c3ef073a63a9f1b48a4dd3e2e4421832596e3d"
+  },
+  {
+    "section_key": "A10#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C040",
+      "T33-C041"
+    ],
+    "source_language": "en",
+    "start": 4018.4,
+    "end": 4056.02,
+    "label": "Making room for someone else with our time, comfort, or space",
+    "lesson_key": "A10",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Ethical Tzimtzum: Creating Space for Others",
+    "file": "A10_s7@en.mp3",
+    "duration_seconds": 37.68,
+    "sha256": "6e2b6e0b6cf97d5ac8a65aa1fa1fd662df73b577d03a0885bcd6c068d3feacb0"
+  },
+  {
+    "section_key": "A19#s9@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C016"
+    ],
+    "source_language": "es",
+    "start": 1465.05,
+    "end": 1547.22,
+    "label": "La falta interiorizada y la respuesta de teshuvá, ayuno y tefilá",
+    "lesson_key": "A19",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Alinearse con la revelación a través de la tefilah y la acción",
+    "file": "A19_s9@es.mp3",
+    "duration_seconds": 82.224,
+    "sha256": "fba0a3a892e141241a5a02fff742e64b4f163c7954e790379c1e38e6063a98d4"
+  },
+  {
+    "section_key": "A19#s10@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C019"
+    ],
+    "source_language": "es",
+    "start": 1811.17,
+    "end": 1843.92,
+    "label": "En el momento de mayor ocultamiento se revela quién guiaba el camino",
+    "routing_note": "T21 also maps to A19. The ledger places the full Purim discussion in S01, while this specific excerpt explains hidden divine governance.",
+    "lesson_key": "A19",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Retornando a la raíz: El ocultamiento como gobierno divino",
+    "file": "A19_s10@es.mp3",
+    "duration_seconds": 32.808,
+    "sha256": "9c968941f98b2bbabf1ee7d8724cb24eb6312a21ae34482f838638c7ac3e4cde"
+  },
+  {
+    "section_key": "A20#s7@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C019",
+      "T26-C020"
+    ],
+    "source_language": "es",
+    "start": 1680.17,
+    "end": 1781.85,
+    "label": "Avraham hace lugar a otros compartiendo su agua, su comida y su espacio",
+    "routing_note": "T26 also maps to A20. The ledger places the longer discussion in A10; this excerpt is the direct example of making personal space available to others.",
+    "lesson_key": "A20",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Tzimtzum: Hacer espacio para el otro",
+    "file": "A20_s7@es.mp3",
+    "duration_seconds": 101.736,
+    "sha256": "f820c74c330b58d73c8de2221fa6c30aa7cd21edbe647b6f48cd74efd2ba1047"
+  },
+  {
+    "section_key": "A10#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C021"
+    ],
+    "source_language": "en",
+    "start": 1943.12,
+    "end": 1993.65,
+    "label": "Why a finite recipient needs a bounded space in which to exist",
+    "routing_note": "The broader discussion is filed in A05. T33 also maps to A10 and this excerpt describes the conceptual limit required for created existence.",
+    "lesson_key": "A10",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "A finite world requires measured revelation.",
+    "file": "A10_s3@en.mp3",
+    "duration_seconds": 50.592,
+    "sha256": "613f12733ceef87352fdb41b3412e418f75ad470e1edfef8a938d5459304632c"
   }
 ]

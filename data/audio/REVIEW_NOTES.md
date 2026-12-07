@@ -13,3 +13,18 @@ The original recordings mapped by the ledger to S01 (T21), S03 (T18), and S04 (T
 S03 Spanish section 1 remains open: the opening question of T18 names the two camps briefly, but a standalone passage that cleanly supports the written section has not been selected.
 
 A09 Spanish section 2 (forced gratitude): T02 22:35–23:19 gives a close classroom example about gratitude prompted by a parent versus gratitude that comes from within. The ledger maps that passage to A06, not A09, and the T02 source is not mapped to A09. Leave it as an editorial candidate, not an import item, unless the ledger routing is reviewed and corrected.
+
+## Original English recordings not yet located
+
+No original English class is mapped in the current inventory for these lessons (56 open English section slots). This is a finding about the current inventory, not a claim that an English class was never taught. The inventory's generic “mixed” flag is not a recording-language label; these are Spanish teaching recordings with Hebrew terms, or recap material as noted.
+
+| Lesson | Open English sections | Mapped material reviewed |
+| --- | ---: | --- |
+| A11 | 8 | T21 and T23 Spanish; T03 recap is not cleared as an original class |
+| A14 | 8 | T24, T25, T29 Spanish |
+| A15 | 10 | T21, T24 Spanish |
+| A16 | 8 | T29, T35 Spanish |
+| A19 | 10 | T21, T38 Spanish |
+| A20 | 12 | T15, T16, T22, T26, T29 Spanish |
+
+A10, A17 and A18 are not in this list: the inventory does contain some mapped English material (T30 and/or T33). Check exact headings rather than assuming those recordings cover the entire lessons.
