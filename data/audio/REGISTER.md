@@ -1,0 +1,135 @@
+# Emunah lesson-audio register
+
+Live record snapshot: **2026-12-07** (record readback, not a playback test).
+
+**398** section-language slots · **33** verified live records · **25** ready to import · **340** not cut yet.
+
+## Handoff for the Base44 agent
+
+1. Use [the queue manifest](ready/manifest.json) as input. Match by the exact section key, not by heading text alone. Check the live lesson heading and language before writing. Do not substitute the full Drive recording.
+2. Check whether the earlier audio workflow is still active. Use one writer at a time. Skip verified rows already present, and flag duplicates, drafts, or changed headings rather than replacing them.
+3. Import one ready clip first using [the import instructions](ready/README.md). Verify the uploaded audio, the exact live row, and playback from the student lesson page in the correct language. Then finish the queue and report any exceptions.
+4. Export the resulting live SectionAudio rows and regenerate this register with the export as `--live` and its UTC date as `--as-of`. Do not mark a clip live just because its MP3 is present in Git.
+
+## Cut and paired
+
+| Section key | Lesson heading | Audio | Source and exact excerpt | Duration (s) | Status |
+| --- | --- | --- | --- | --- | --- |
+| A01#s1@es | Palabras familiares y la búsqueda de claridad | [A01_s1@es.mp3](ready/A01_s1@es.mp3) | T01 0:18.280–1:36.750 (T01-C001) | 78.528 | Ready to import |
+| A01#s2@es | Cómo Daat construye un mundo lógico | [A01_s2@es.mp3](ready/A01_s2@es.mp3) | T25 14:47.900–17:27.400 (T25-C010, T25-C011, T25-C012) | 159.552 | Ready to import |
+| A01#s3@es | Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva | [A01_s3@es.mp3](ready/A01_s3@es.mp3) | T25 20:36.000–23:31.340 (T25-C014, T25-C015) | 175.392 | Ready to import |
+| A01#s7@es | La Emunah es una conciencia fundacional directa, no una prueba | [A01_s7@es.mp3](ready/A01_s7@es.mp3) | T25 6:48.270–8:51.700 (T25-C005, T25-C006) | 123.480 | Ready to import |
+| A01#s8@es | Viviendo dentro del espacio infinito de Hamakom | [A01_s8@es.mp3](ready/A01_s8@es.mp3) | T04 33:08.570–34:38.600 (T04-C022) | 90.096 | Ready to import |
+| A02#s2@en | The Search for the Creator: A Fundamental Error | [A02_s2@en.mp3](ready/A02_s2@en.mp3) | T28 6:25.500–7:55.660 (T28-C005) | 90.216 | Ready to import |
+| A02#s3@en | Defining the Infinite: The Danger of Finite Terms | [A02_s3@en.mp3](ready/A02_s3@en.mp3) | T27 8:41.080–9:51.080 (T27-C006) | 70.056 | Ready to import |
+| A02#s4@en | Revelation as a Filtered Expression | [A02_s4@en.mp3](ready/A02_s4@en.mp3) | T28 12:16.560–13:24.000 (T28-C009) | 67.488 | Ready to import |
+| A02#s6@en | Understanding 'Sham' as Beyond the Coordinate | [A02_s6@en.mp3](ready/A02_s6@en.mp3) | T27 9:51.120–11:09.850 (T27-C006, T27-C007) | 78.792 | Ready to import |
+| A02#s8@en | Dependence Without Divinization | [A02_s8@en.mp3](ready/A02_s8@en.mp3) | T28 9:45.810–10:55.220 (T28-C007, T28-C008) | 69.480 | Ready to import |
+| A02#s1@es | Creando al personaje y al mundo: El experimento mental | [A02_s1@es.mp3](ready/A02_s1@es.mp3) | T01 17:38.030–18:15.250 (T01-C012) | 37.272 | Ready to import |
+| A02#s2@es | La búsqueda del Creador: Un error fundamental | [A02_s2@es.mp3](ready/A02_s2@es.mp3) | T01 18:59.400–20:12.500 (T01-C013) | 73.152 | Ready to import |
+| A02#s3@es | Definiendo lo infinito: El peligro de los términos finitos | [A02_s3@es.mp3](ready/A02_s3@es.mp3) | T01 20:43.190–22:18.330 (T01-C014, T01-C015) | 95.208 | Ready to import |
+| A02#s4@es | La revelación como una expresión filtrada | [A02_s4@es.mp3](ready/A02_s4@es.mp3) | T01 22:18.310–23:39.100 (T01-C015) | 80.856 | Ready to import |
+| A02#s5@es | Poniendo a prueba la presencia de Hashem | [A02_s5@es.mp3](ready/A02_s5@es.mp3) | T01 1:52.280–3:36.550 (T01-C002, T01-C003) | 104.328 | Ready to import |
+| A02#s6@es | Entendiendo 'Sham' como más allá de la coordenada | [A02_s6@es.mp3](ready/A02_s6@es.mp3) | T02 1:15.230–1:56.180 (T02-C002) | 41.016 | Ready to import |
+| A02#s8@es | Dependencia sin divinización | [A02_s8@es.mp3](ready/A02_s8@es.mp3) | T02 2:51.270–3:18.780 (T02-C002, T02-C003) | 27.576 | Ready to import |
+| A03#s1@en | The Flawed Language of Divine Knowledge | [A03_s1@en.mp3](ready/A03_s1@en.mp3) | T27 41:17.240–41:35.980 (T27-C026) | 18.792 | Ready to import |
+| A03#s2@en | Hashem Existing Outside the Temporal Framework | [A03_s2@en.mp3](ready/A03_s2@en.mp3) | T27 40:45.390–41:12.460 (T27-C025) | 27.120 | Ready to import |
+| A03#s1@es | El lenguaje defectuoso del conocimiento divino | [A03_s1@es.mp3](ready/A03_s1@es.mp3) | T02 3:18.760–4:21.420 (T02-C003) | 62.712 | Ready to import |
+| A03#s2@es | Hashem existiendo fuera del marco temporal | [A03_s2@es.mp3](ready/A03_s2@es.mp3) | T01 4:48.720–6:13.000 (T01-C004) | 84.336 | Ready to import |
+| A03#s4@es | Límites y la elección de la autolimitación | [A03_s4@es.mp3](ready/A03_s4@es.mp3) | T09 7:00.120–9:17.130 (T09-C006) | 137.064 | Ready to import |
+| A03#s5@es | Decisiones condicionales y una realidad unificada | [A03_s5@es.mp3](ready/A03_s5@es.mp3) | T01 15:39.310–16:14.050 (T01-C011) | 34.800 | Ready to import |
+| A03#s6@es | El error temporal de saber ya | [A03_s6@es.mp3](ready/A03_s6@es.mp3) | T01 7:20.650–7:46.200 (T01-C005) | 25.608 | Ready to import |
+| A03#s7@es | Conocimiento divino y agencia humana genuina | [A03_s7@es.mp3](ready/A03_s7@es.mp3) | T01 7:58.330–9:29.420 (T01-C006, T01-C007) | 91.152 | Ready to import |
+
+## Remaining coverage by lesson
+
+The numbers under Open are teaching-section ordinals. Not all open slots necessarily have a suitable original excerpt.
+
+| Lesson | Language | Verified / Ready / Open / Review | Open section ordinals |
+| --- | --- | --- | --- |
+| A01 | en | 8 / 0 / 0 / 0 | — |
+| A01 | es | 3 / 5 / 0 / 0 | — |
+| A02 | en | 2 / 5 / 1 / 0 | 5 |
+| A02 | es | 1 / 7 / 0 / 0 | — |
+| A03 | en | 0 / 2 / 5 / 0 | 3, 4, 5, 6, 7 |
+| A03 | es | 1 / 6 / 0 / 0 | — |
+| A04 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A04 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A05 | en | 1 / 0 / 7 / 0 | 1, 3, 4, 5, 6, 7, 8 |
+| A05 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A06 | en | 1 / 0 / 7 / 0 | 1, 2, 4, 5, 6, 7, 8 |
+| A06 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 7, 8 |
+| A07 | en | 2 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 8, 9 |
+| A07 | es | 1 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 9 |
+| A08 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A08 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
+| A09 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A09 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A10 | es | 2 / 0 / 6 / 0 | 1, 2, 3, 4, 7, 8 |
+| A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A11 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 6, 7, 8 |
+| A12 | en | 1 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 7, 8, 9, 10 |
+| A12 | es | 2 / 0 / 8 / 0 | 3, 4, 5, 6, 7, 8, 9, 10 |
+| A13 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A13 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A14 | es | 2 / 0 / 6 / 0 | 1, 3, 5, 6, 7, 8 |
+| A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A15 | es | 1 / 0 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A16 | es | 2 / 0 / 6 / 0 | 1, 2, 5, 6, 7, 8 |
+| A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A17 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| A18 | es | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A19 | es | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| A20 | es | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S01 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S02 | en | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
+| S02 | es | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
+| S03 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S03 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S04 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| S04 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+
+## Live record baseline
+
+| Section key | Lesson heading | Live status |
+| --- | --- | --- |
+| A01#s1@en | Familiar Words and the Search for Clarity | Live — verified record |
+| A01#s2@en | How Daat Builds a Logical World | Live — verified record |
+| A01#s3@en | The Hidden Vulnerabilities Within Our Cognitive Architecture | Live — verified record |
+| A01#s4@en | Axioms: The Foundation of Our Mental World | Live — verified record |
+| A01#s5@en | Placing Known Objects on the Stage of Consciousness | Live — verified record |
+| A01#s6@en | Ani b'metziut: The Awareness of Existing | Live — verified record |
+| A01#s7@en | Emunah Is Direct Foundational Awareness Not Proof | Live — verified record |
+| A01#s8@en | Living Within the Infinite Space of Hamakom | Live — verified record |
+| A01#s4@es | Axiomas: Los cimientos de nuestro mundo mental | Live — verified record |
+| A01#s5@es | Colocar objetos conocidos en el escenario de la conciencia | Live — verified record |
+| A01#s6@es | Ani b'metziut: La conciencia de existir | Live — verified record |
+| A02#s1@en | Creating the Character and the World: The Thought Experiment | Live — verified record |
+| A02#s7@en | The Frame of Reality: Olam, Shanah, and Nefesh | Live — verified record |
+| A02#s7@es | El marco de la realidad: Olam, Shaná y Nefesh | Live — verified record |
+| A03#s3@es | Poder definido por la voluntad eterna perfecta | Live — verified record |
+| A05#s2@en | Reality Requires a Source | Live — verified record |
+| A06#s3@en | The Reflexive Nature of Tefilah | Live — verified record |
+| A06#s6@es | Tefilah preventiva y despertar interno | Live — verified record |
+| A07#s6@en | The Singularity Beyond Limitation | Live — verified record |
+| A07#s7@en | Defining the Realm of the Nonphysical | Live — verified record |
+| A07#s8@es | Distinguiendo reinos: el físico, el espiritual y la Fuente Divina | Live — verified record |
+| A08#s8@es | El alcance infinito de una misión singular | Live — verified record |
+| A10#s5@es | Los límites pueden dar forma en lugar de solo privar. | Live — verified record |
+| A10#s6@es | La arquitectura interna de la hospitalidad | Live — verified record |
+| A11#s5@es | El mapa arquitectónico de la existencia | Live — verified record |
+| A12#s6@en | Yosef/Brothers: The Exile of the Dreamer | Live — verified record |
+| A12#s1@es | Los estrechos del alma: Metzar Yam | Live — verified record |
+| A12#s2@es | El océano: Nuestro primer vistazo a lo infinito | Live — verified record |
+| A14#s2@es | Un santuario de encuentro | Live — verified record |
+| A14#s4@es | Shabat: Santuario en el tiempo | Live — verified record |
+| A15#s2@es | La arquitectura de la espera: Del Edén al Sinaí | Live — verified record |
+| A16#s3@es | Los ecos de nuestra crianza | Live — verified record |
+| A16#s4@es | El director del teatro interior | Live — verified record |
