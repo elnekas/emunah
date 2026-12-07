@@ -3416,5 +3416,247 @@
     "file": "S02_s7@en.mp3",
     "duration_seconds": 34.104,
     "sha256": "7df77655aa6705d042707ca825d1e782a0f08ca111f3717b3a51725abe5202dd"
+  },
+  {
+    "section_key": "A14#s3@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C027"
+    ],
+    "source_language": "es",
+    "start": 2442.8,
+    "end": 2465.47,
+    "label": "El Mishkán en el desierto como santuario en el espacio",
+    "lesson_key": "A14",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Olam: La geografía de la presencia",
+    "file": "A14_s3@es.mp3",
+    "duration_seconds": 22.728,
+    "sha256": "1a17c33c27a183328a0f841b9ee7d3e204d0756784acbd3113d6d28b60e4e435"
+  },
+  {
+    "section_key": "A14#s5@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C027"
+    ],
+    "source_language": "es",
+    "start": 2466.43,
+    "end": 2509.69,
+    "label": "El trabajo de las midot construye un santuario en el nefesh",
+    "lesson_key": "A14",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Nefesh: El santuario interior",
+    "file": "A14_s5@es.mp3",
+    "duration_seconds": 43.32,
+    "sha256": "bf60dcea455ba6fc1a7789b57ab71d90ba64029be63782434f51c8234198ca3d"
+  },
+  {
+    "section_key": "A14#s6@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C028"
+    ],
+    "source_language": "es",
+    "start": 2616.23,
+    "end": 2628.61,
+    "label": "Detenerse y respirar para volver al santuario interior",
+    "lesson_key": "A14",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El aliento y la quietud: El santuario interior",
+    "file": "A14_s6@es.mp3",
+    "duration_seconds": 12.432,
+    "sha256": "368e2927969c9306755d5e5bf62389541a5d890183c5105e1957e67e9791e8eb"
+  },
+  {
+    "section_key": "A14#s8@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C028"
+    ],
+    "source_language": "es",
+    "start": 2541.93,
+    "end": 2597.94,
+    "label": "El santuario que viaja contigo después de salir de Egipto",
+    "lesson_key": "A14",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Un santuario en movimiento",
+    "file": "A14_s8@es.mp3",
+    "duration_seconds": 56.064,
+    "sha256": "4c63d8fad934e8a14c3ed572cb60ab1c32d442ff713e722e59414bdb577aaf0a"
+  },
+  {
+    "section_key": "A20#s4@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C017",
+      "T16-C018"
+    ],
+    "source_language": "es",
+    "start": 2238.53,
+    "end": 2326.42,
+    "label": "El amor no se reduce al placer que recibimos",
+    "lesson_key": "A20",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Más allá del principio del placer",
+    "file": "A20_s4@es.mp3",
+    "duration_seconds": 87.96,
+    "sha256": "e3ccc421ed281ce86c08ca372920702bd2e24cc172122e3f8fdaf4c2a44d241f"
+  },
+  {
+    "section_key": "A20#s5@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C018",
+      "T16-C019"
+    ],
+    "source_language": "es",
+    "start": 2326.72,
+    "end": 2353.57,
+    "label": "La entrega de tiempo, esfuerzo y atención despierta el amor",
+    "lesson_key": "A20",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La alquimia de dar",
+    "file": "A20_s5@es.mp3",
+    "duration_seconds": 26.904,
+    "sha256": "1e25c071e1f7cc7915b93365b3e7802ff8ee2c318607cb1946ca22be338ffb3f"
+  },
+  {
+    "section_key": "S03#s2@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C003",
+      "T18-C004"
+    ],
+    "source_language": "es",
+    "start": 330.33,
+    "end": 356.81,
+    "label": "El exilio en Babel y quienes no regresaron a la tierra de Israel",
+    "lesson_key": "S03",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La cuna de nuestro exilio: Babilonia y la Diáspora",
+    "file": "S03_s2@es.mp3",
+    "duration_seconds": 26.544,
+    "sha256": "fac6c9ebbb6f816112990bc872053999f81d3b9fa635bea3de50989d97030168"
+  },
+  {
+    "section_key": "S03#s3@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C005",
+      "T18-C006",
+      "T18-C007"
+    ],
+    "source_language": "es",
+    "start": 394.97,
+    "end": 535.85,
+    "label": "Un sueño sobre el libre albedrío y la relación entre la intención y la materia",
+    "lesson_key": "S03",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La arquitectura de nuestra realidad futura",
+    "file": "S03_s3@es.mp3",
+    "duration_seconds": 140.928,
+    "sha256": "013e108ee0c0d2372f7b78d2b891849ca6eeef36ab677126c668951c47d727db"
+  },
+  {
+    "section_key": "S04#s1@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C001",
+      "T19-C002"
+    ],
+    "source_language": "es",
+    "start": 13.99,
+    "end": 135.0,
+    "label": "Vivir dentro de edificios corporativos con lentes de realidad virtual",
+    "lesson_key": "S04",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La arquitectura del control total: La vida bajo el gobierno corporativo",
+    "file": "S04_s1@es.mp3",
+    "duration_seconds": 121.08,
+    "sha256": "c8e4929ddb21fdfa1944215cf370a6869068ebc4051c35c0fee11e26a8e263ce"
+  },
+  {
+    "section_key": "S04#s2@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C003"
+    ],
+    "source_language": "es",
+    "start": 176.85,
+    "end": 236.62,
+    "label": "El avatar digital que asiste al trabajo y devuelve un informe",
+    "lesson_key": "S04",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La presencia delegada: La IA y la ilusión de la conexión",
+    "file": "S04_s2@es.mp3",
+    "duration_seconds": 59.832,
+    "sha256": "aac78db5f60237b5fe99435352d1c48950ca79908e6a72eb91c73554d3239fc6"
+  },
+  {
+    "section_key": "S04#s3@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C008",
+      "T19-C009"
+    ],
+    "source_language": "es",
+    "start": 639.39,
+    "end": 759.7,
+    "label": "Cuando los lentes se apagan, desaparece la ciudad que conocías",
+    "lesson_key": "S04",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La desconexión de la realidad",
+    "file": "S04_s3@es.mp3",
+    "duration_seconds": 120.36,
+    "sha256": "ea9e9de4fe11c086e191bc1350e902d8dc8a4b582f8e47d3215f6c3fc53dc548"
+  },
+  {
+    "section_key": "S04#s4@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C010",
+      "T19-C011"
+    ],
+    "source_language": "es",
+    "start": 849.68,
+    "end": 949.25,
+    "label": "Quienes dejaron la ciudad corporativa y por qué salieron",
+    "lesson_key": "S04",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Más allá del horizonte corporativo: La realidad fracturada",
+    "file": "S04_s4@es.mp3",
+    "duration_seconds": 99.624,
+    "sha256": "ac9335e3d8a8666e1596c12680ba743195f9a773ac12dfb09b87e3686fa9ba2d"
+  },
+  {
+    "section_key": "S03#s4@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C015"
+    ],
+    "source_language": "es",
+    "start": 1408.85,
+    "end": 1441.11,
+    "label": "La forma de una vasija puede cambiar antes de entrar al horno",
+    "lesson_key": "S03",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "El vaso viviente: moldeando nuestra alma antes del horno",
+    "file": "S03_s4@es.mp3",
+    "duration_seconds": 32.328,
+    "sha256": "c71d785ed0b1fae1ddeef74ec49a97e9f3d926bfd64d8481defd7460648e9233"
   }
 ]

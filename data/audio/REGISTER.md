@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **0** ready to import · **176** not cut yet.
+**398** section-language slots · **222** verified live records · **13** ready to import · **163** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -154,7 +154,11 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s4@es | Revolución interna a través de la oración | [A13_s4@es.mp3](ready/A13_s4@es.mp3) | T23 48:27.350–48:50.550 (T23-C032) | 23.256 | Live — verified record |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
+| A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Ready to import |
+| A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Ready to import |
+| A14#s6@es | El aliento y la quietud: El santuario interior | [A14_s6@es.mp3](ready/A14_s6@es.mp3) | T25 43:36.230–43:48.610 (T25-C028) | 12.432 | Ready to import |
 | A14#s7@es | Coreografiando la conciencia: El teatro de la vida interior | [A14_s7@es.mp3](ready/A14_s7@es.mp3) | T29 13:20.560–14:23.500 (T29-C009) | 63.000 | Live — verified record |
+| A14#s8@es | Un santuario en movimiento | [A14_s8@es.mp3](ready/A14_s8@es.mp3) | T25 42:21.930–43:17.940 (T25-C028) | 56.064 | Ready to import |
 | A15#s1@es | La paradoja de la presencia: ver y vivir | [A15_s1@es.mp3](ready/A15_s1@es.mp3) | T24 25:19.600–26:14.060 (T24-C018, T24-C019) | 54.528 | Live — verified record |
 | A15#s3@es | El momento del colapso: la impaciencia en el umbral | [A15_s3@es.mp3](ready/A15_s3@es.mp3) | T24 11:37.070–12:26.990 (T24-C009, T24-C010, T24-C011, T24-C012) | 49.968 | Live — verified record |
 | A15#s4@es | Las tablas rotas como recipiente de esperanza | [A15_s4@es.mp3](ready/A15_s4@es.mp3) | T24 15:27.000–17:03.080 (T24-C012, T24-C013) | 96.144 | Live — verified record |
@@ -193,6 +197,8 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A20#s1@es | Cinco Pilares de la Dignidad: Mapeando los Mandamientos | [A20_s1@es.mp3](ready/A20_s1@es.mp3) | T22 2:15.280–5:07.060 (T22-C002, T22-C003, T22-C004) | 171.840 | Live — verified record |
 | A20#s2@es | Del Límite a la Benevolencia: Protegiendo el Núcleo Humano | [A20_s2@es.mp3](ready/A20_s2@es.mp3) | T22 8:34.610–9:59.360 (T22-C007) | 84.816 | Live — verified record |
 | A20#s3@es | Honrar al ser como fundamento del amor | [A20_s3@es.mp3](ready/A20_s3@es.mp3) | T22 11:51.270–13:02.210 (T22-C008, T22-C009) | 70.992 | Live — verified record |
+| A20#s4@es | Más allá del principio del placer | [A20_s4@es.mp3](ready/A20_s4@es.mp3) | T16 37:18.530–38:46.420 (T16-C017, T16-C018) | 87.960 | Ready to import |
+| A20#s5@es | La alquimia de dar | [A20_s5@es.mp3](ready/A20_s5@es.mp3) | T16 38:46.720–39:13.570 (T16-C018, T16-C019) | 26.904 | Ready to import |
 | S02#s1@en | The Path of the Just: Foundation for Growth | [S02_s1@en.mp3](ready/S02_s1@en.mp3) | T34 0:41.600–1:33.560 (T34-C001) | 52.008 | Live — verified record |
 | S02#s2@en | The Qualities of Zirizut | [S02_s2@en.mp3](ready/S02_s2@en.mp3) | T34 7:41.730–8:25.570 (T34-C005, T34-C006) | 43.896 | Live — verified record |
 | S02#s3@en | The Trap of Bodily Comfort | [S02_s3@en.mp3](ready/S02_s3@en.mp3) | T34 13:12.360–14:03.860 (T34-C008, T34-C009) | 51.552 | Live — verified record |
@@ -200,6 +206,13 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | S02#s5@en | The Trap of Irrational Fear | [S02_s5@en.mp3](ready/S02_s5@en.mp3) | T34 24:15.840–25:19.690 (T34-C016) | 63.912 | Live — verified record |
 | S02#s6@en | Navigating the Threshold of Growth: Recklessness versus Discomfort | [S02_s6@en.mp3](ready/S02_s6@en.mp3) | T34 27:05.370–27:57.270 (T34-C017, T34-C018) | 51.960 | Live — verified record |
 | S02#s7@en | The Fruit of Choosing Challenge | [S02_s7@en.mp3](ready/S02_s7@en.mp3) | T34 40:44.310–41:18.350 (T34-C025, T34-C026) | 34.104 | Live — verified record |
+| S03#s2@es | La cuna de nuestro exilio: Babilonia y la Diáspora | [S03_s2@es.mp3](ready/S03_s2@es.mp3) | T18 5:30.330–5:56.810 (T18-C003, T18-C004) | 26.544 | Ready to import |
+| S03#s3@es | La arquitectura de nuestra realidad futura | [S03_s3@es.mp3](ready/S03_s3@es.mp3) | T18 6:34.970–8:55.850 (T18-C005, T18-C006, T18-C007) | 140.928 | Ready to import |
+| S03#s4@es | El vaso viviente: moldeando nuestra alma antes del horno | [S03_s4@es.mp3](ready/S03_s4@es.mp3) | T18 23:28.850–24:01.110 (T18-C015) | 32.328 | Ready to import |
+| S04#s1@es | La arquitectura del control total: La vida bajo el gobierno corporativo | [S04_s1@es.mp3](ready/S04_s1@es.mp3) | T19 0:13.990–2:15.000 (T19-C001, T19-C002) | 121.080 | Ready to import |
+| S04#s2@es | La presencia delegada: La IA y la ilusión de la conexión | [S04_s2@es.mp3](ready/S04_s2@es.mp3) | T19 2:56.850–3:56.620 (T19-C003) | 59.832 | Ready to import |
+| S04#s3@es | La desconexión de la realidad | [S04_s3@es.mp3](ready/S04_s3@es.mp3) | T19 10:39.390–12:39.700 (T19-C008, T19-C009) | 120.360 | Ready to import |
+| S04#s4@es | Más allá del horizonte corporativo: La realidad fracturada | [S04_s4@es.mp3](ready/S04_s4@es.mp3) | T19 14:09.680–15:49.250 (T19-C010, T19-C011) | 99.624 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -234,7 +247,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
 | A13 | es | 7 / 0 / 2 / 0 | 5, 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A14 | es | 3 / 0 / 5 / 0 | 1, 3, 5, 6, 8 |
+| A14 | es | 3 / 4 / 1 / 0 | 1 |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A15 | es | 10 / 0 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
@@ -246,15 +259,15 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A19 | es | 7 / 0 / 3 / 0 | 8, 9, 10 |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 3 / 0 / 9 / 0 | 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| A20 | es | 3 / 2 / 7 / 0 | 6, 7, 8, 9, 10, 11, 12 |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S01 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S02 | en | 7 / 0 / 0 / 0 | — |
 | S02 | es | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
 | S03 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
-| S03 | es | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
+| S03 | es | 0 / 3 / 1 / 0 | 1 |
 | S04 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| S04 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| S04 | es | 0 / 4 / 4 / 0 | 5, 6, 7, 8 |
 
 ## Live record baseline
 
