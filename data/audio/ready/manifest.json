@@ -1950,5 +1950,446 @@
     "file": "A12_s10@es.mp3",
     "duration_seconds": 69.528,
     "sha256": "d28d5f24fcb4f5bb11d0cdff28bdce059ddaeab10ff06eeb2558911b259393f9"
+  },
+  {
+    "section_key": "A08#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C028"
+    ],
+    "source_language": "es",
+    "start": 2916.58,
+    "end": 3021.85,
+    "label": "Por qué la independencia no se puede entregar como un regalo",
+    "lesson_key": "A08",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "¿Por qué no crear a la persona ya perfecta?",
+    "file": "A08_s4@es.mp3",
+    "duration_seconds": 105.336,
+    "sha256": "3f4ead7d1af8ac456520ef457fef8ccd7ae77442719531f3dcaf6045270af282"
+  },
+  {
+    "section_key": "A08#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C028",
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3021.85,
+    "end": 3062.52,
+    "label": "La jirafa y el largo desarrollo del recién nacido humano",
+    "lesson_key": "A08",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura del desarrollo humano: un diseño divino",
+    "file": "A08_s5@es.mp3",
+    "duration_seconds": 40.728,
+    "sha256": "f0f36055e2b33e3252ee463b184567901403d9826a7aaac9a87e861af226e369"
+  },
+  {
+    "section_key": "A08#s6@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C025",
+      "T12-C026"
+    ],
+    "source_language": "es",
+    "start": 2048.65,
+    "end": 2089.88,
+    "label": "El pan de la vergüenza: por qué una dádiva puede incomodar",
+    "lesson_key": "A08",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+    "file": "A08_s6@es.mp3",
+    "duration_seconds": 41.28,
+    "sha256": "eb168c6659f3fc5e264e1a594632729fa56dfba108df232ab69298e5cc5d685e"
+  },
+  {
+    "section_key": "A08#s7@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3062.77,
+    "end": 3084.5,
+    "label": "Perfeccionarse transforma la independencia del receptor",
+    "lesson_key": "A08",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El desarrollo ganado cambia lo que el receptor es",
+    "file": "A08_s7@es.mp3",
+    "duration_seconds": 21.792,
+    "sha256": "0ae4e819ac3bdd367b4fa3a7923a18adb22046fca6249405c4bc3857e6a8e41c"
+  },
+  {
+    "section_key": "A09#s1@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C030"
+    ],
+    "source_language": "es",
+    "start": 3219.34,
+    "end": 3267.0,
+    "label": "La independencia no puede imponerse desde fuera",
+    "lesson_key": "A09",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La Imposibilidad de una Independencia Otorgada",
+    "file": "A09_s1@es.mp3",
+    "duration_seconds": 47.712,
+    "sha256": "ef2b96c25090327413b7e9a83ba57855c8445481e7bad9c69fc257ac572e0509"
+  },
+  {
+    "section_key": "A09#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3085.34,
+    "end": 3124.37,
+    "label": "La agencia incluye la posibilidad de echar a perder lo que construimos",
+    "routing_note": "The discussion of a real possibility of undoing growth in T12-C029 is routed under A08, but is the defining claim of A09 section 4.",
+    "lesson_key": "A09",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La posibilidad del auto-daño no es incidental a la agencia",
+    "file": "A09_s4@es.mp3",
+    "duration_seconds": 39.096,
+    "sha256": "ece61a73f2d936d1be2269b6dbee992dd15c8bbf52d9815c9971ab70061757e1"
+  },
+  {
+    "section_key": "A09#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029",
+      "T12-C030"
+    ],
+    "source_language": "es",
+    "start": 3125.34,
+    "end": 3169.99,
+    "label": "Cuando el desarrollo es fruto de una decisión propia",
+    "lesson_key": "A09",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Elegir la construcción cuando la destrucción es posible",
+    "file": "A09_s5@es.mp3",
+    "duration_seconds": 44.712,
+    "sha256": "a4a98bf5b84b8c718d0b8a1df53a445afe40e2c0578afd908f54034f18850cda"
+  },
+  {
+    "section_key": "A09#s8@es",
+    "source": "T13",
+    "chunks": [
+      "T13-C020"
+    ],
+    "source_language": "es",
+    "start": 2089.48,
+    "end": 2157.79,
+    "label": "Tu mejor amigo y las herramientas para realizar tu misión",
+    "lesson_key": "A09",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Tu propio mejor amigo: El fundamento de la misión",
+    "file": "A09_s8@es.mp3",
+    "duration_seconds": 68.376,
+    "sha256": "c5cf13f05448d890ea5b237a397a4e4723f9b7667873b8978c28f4d7396fe902"
+  },
+  {
+    "section_key": "A12#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C016"
+    ],
+    "source_language": "es",
+    "start": 1437.42,
+    "end": 1500.05,
+    "label": "El Faraón: todo se limita y yo me hice a mí mismo",
+    "lesson_key": "A12",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+    "file": "A12_s3@es.mp3",
+    "duration_seconds": 62.688,
+    "sha256": "81990c0e0e634cf60947dd77540456764769c50541c32b78a50eb76775480725"
+  },
+  {
+    "section_key": "A12#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C020",
+      "T23-C021"
+    ],
+    "source_language": "es",
+    "start": 1848.32,
+    "end": 1977.83,
+    "label": "El primer choque del niño con sus límites",
+    "lesson_key": "A12",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "El encuentro infantil con la limitación",
+    "file": "A12_s4@es.mp3",
+    "duration_seconds": 129.576,
+    "sha256": "15e57894456ecca14c354e7cc2e3e8de62d1d95849549a55927bc60a143d1cfe"
+  },
+  {
+    "section_key": "A12#s5@es",
+    "source": "T17",
+    "chunks": [
+      "T17-C017"
+    ],
+    "source_language": "es",
+    "start": 1423.53,
+    "end": 1465.17,
+    "label": "Hacer una lista de los títulos que nos ponemos",
+    "lesson_key": "A12",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El peso de los nombres y la fragilidad de la visión",
+    "file": "A12_s5@es.mp3",
+    "duration_seconds": 41.688,
+    "sha256": "3dd149acc8ece15d7e75c410d79fe5c6db0eb9828920a4c97477eca9b1e078dc"
+  },
+  {
+    "section_key": "A12#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C022",
+      "T23-C023",
+      "T23-C024"
+    ],
+    "source_language": "es",
+    "start": 1993.1,
+    "end": 2198.54,
+    "label": "Yosef y los hermanos como voces internas en la adolescencia",
+    "lesson_key": "A12",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Yosef y sus hermanos: El exilio del soñador",
+    "file": "A12_s6@es.mp3",
+    "duration_seconds": 205.488,
+    "sha256": "7f429694d0db9951a50c5f5aa76a77263a1bfb5e147ca4d94dfa7323ed11c1bb"
+  },
+  {
+    "section_key": "A13#s1@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C025"
+    ],
+    "source_language": "en",
+    "start": 2179.93,
+    "end": 2250.14,
+    "label": "When the plagues dismantle the routine that held us",
+    "lesson_key": "A13",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Collapse of the Constructed Self",
+    "file": "A13_s1@en.mp3",
+    "duration_seconds": 70.272,
+    "sha256": "9ac18f3905ae62a4334ac7be88668983ab2854d806d8a9906e53073287b19737"
+  },
+  {
+    "section_key": "A13#s2@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C026"
+    ],
+    "source_language": "en",
+    "start": 2260.06,
+    "end": 2291.35,
+    "label": "Losing a shell is not losing yourself",
+    "lesson_key": "A13",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Pain of Shedding a False Skin",
+    "file": "A13_s2@en.mp3",
+    "duration_seconds": 31.344,
+    "sha256": "c0287630aa13cf4fbd4dc7275ddc854752717e0ad205bf52e8cd200e8f483cdb"
+  },
+  {
+    "section_key": "A13#s4@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C026"
+    ],
+    "source_language": "en",
+    "start": 2302.16,
+    "end": 2338.88,
+    "label": "Prayer as a deliberate awakening",
+    "lesson_key": "A13",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Internal Revolution Through Prayer",
+    "file": "A13_s4@en.mp3",
+    "duration_seconds": 36.768,
+    "sha256": "7b405a5cc868767e93079b5ab24deb292eace28b091fcfac93133c0db66b83bc"
+  },
+  {
+    "section_key": "A13#s5@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C027"
+    ],
+    "source_language": "en",
+    "start": 2392.36,
+    "end": 2429.67,
+    "label": "Why walking out of old habits feels like losing an identity",
+    "lesson_key": "A13",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Terror of Transformation",
+    "file": "A13_s5@en.mp3",
+    "duration_seconds": 37.368,
+    "sha256": "4b4f40cd31388b6507ac3bd8692ff209efbf88c367b3c74bf04cb76817b72691"
+  },
+  {
+    "section_key": "A13#s6@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C027"
+    ],
+    "source_language": "en",
+    "start": 2351.98,
+    "end": 2377.61,
+    "label": "Nachshon and the courage to enter the sea",
+    "lesson_key": "A13",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Entering the Sea: The Courage to Let Go",
+    "file": "A13_s6@en.mp3",
+    "duration_seconds": 25.68,
+    "sha256": "6997f1d35018d84e9b67b16f50885fc9cf0a736df515ee34ff3cc2f13ce6952c"
+  },
+  {
+    "section_key": "A13#s7@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C028"
+    ],
+    "source_language": "en",
+    "start": 2446.88,
+    "end": 2507.83,
+    "label": "The sea that once marked a limit becomes a passage",
+    "lesson_key": "A13",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Sea as a Threshold of Infinite Grace",
+    "file": "A13_s7@en.mp3",
+    "duration_seconds": 61.008,
+    "sha256": "f28242bda28e5093f9973ab2f7f06ae9840ae9c3968c6380c33c83a74e89d54e"
+  },
+  {
+    "section_key": "A13#s9@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C033"
+    ],
+    "source_language": "en",
+    "start": 2802.89,
+    "end": 2856.08,
+    "label": "Yaakov prepares with gifts, strategy, and prayer",
+    "lesson_key": "A13",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "The Architecture of Trust: Strategy, Effort, and Prayer",
+    "file": "A13_s9@en.mp3",
+    "duration_seconds": 53.256,
+    "sha256": "7df4fe524eef1e3befb9237b631b28f99b874529d89676d3098915f78fe9d438"
+  },
+  {
+    "section_key": "A12#s7@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C026",
+      "T23-C027"
+    ],
+    "source_language": "es",
+    "start": 2453.8,
+    "end": 2492.66,
+    "label": "La zona de confort de Egipto",
+    "lesson_key": "A12",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El atractivo de la limitación",
+    "file": "A12_s7@es.mp3",
+    "duration_seconds": 38.928,
+    "sha256": "d37b2ad28b1648fa86f3ba60b412b2ed730010df84cdfcad9389deb1dba59382"
+  },
+  {
+    "section_key": "A12#s8@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C027"
+    ],
+    "source_language": "es",
+    "start": 2501.72,
+    "end": 2581.24,
+    "label": "Cuando los errores se vuelven una identidad",
+    "lesson_key": "A12",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La arquitectura de la autoidentificación",
+    "file": "A12_s8@es.mp3",
+    "duration_seconds": 79.584,
+    "sha256": "2c8000a223bd9b7f366d0a7a14934dd41ef5f290a167aaab3db36bb7c3a897e5"
+  },
+  {
+    "section_key": "A12#s9@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C028",
+      "T23-C029"
+    ],
+    "source_language": "es",
+    "start": 2638.22,
+    "end": 2749.7,
+    "label": "Las mitzvot de rutina y la inversión del propósito",
+    "lesson_key": "A12",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+    "file": "A12_s9@es.mp3",
+    "duration_seconds": 111.528,
+    "sha256": "81e52b71a6dc0826259253df2df31ffb0652238cfecabc746a57cf687e361fa2"
+  },
+  {
+    "section_key": "A13#s1@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C031"
+    ],
+    "source_language": "es",
+    "start": 2809.13,
+    "end": 2892.66,
+    "label": "Las plagas desarman el sistema de la rutina",
+    "lesson_key": "A13",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El colapso del yo construido",
+    "file": "A13_s1@es.mp3",
+    "duration_seconds": 83.592,
+    "sha256": "a146c88f21842496e471e2049ae07c95ba50444b9dd91ba5a8be3efef12fbecd"
+  },
+  {
+    "section_key": "A13#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C032"
+    ],
+    "source_language": "es",
+    "start": 2907.35,
+    "end": 2930.55,
+    "label": "La tefilá como despertar y revolución interior",
+    "lesson_key": "A13",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Revolución interna a través de la oración",
+    "file": "A13_s4@es.mp3",
+    "duration_seconds": 23.256,
+    "sha256": "8d7882d06e647e651dc441c7ba2dbef1040e17fff8f6bf0a3b39d09a0618d6fc"
   }
 ]

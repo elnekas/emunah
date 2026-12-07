@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **115** verified live records · **22** ready to import · **261** not cut yet.
+**398** section-language slots · **115** verified live records · **46** ready to import · **237** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -101,12 +101,20 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A08#s1@es | La autosuficiencia absoluta de Hashem | [A08_s1@es.mp3](ready/A08_s1@es.mp3) | T12 9:33.550–10:02.850 (T12-C006) | 29.352 | Ready to import |
 | A08#s2@es | La creación es para el bien del receptor. | [A08_s2@es.mp3](ready/A08_s2@es.mp3) | T12 10:46.140–11:16.190 (T12-C007) | 30.120 | Ready to import |
 | A08#s3@es | El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito | [A08_s3@es.mp3](ready/A08_s3@es.mp3) | T12 41:57.420–43:49.940 (T12-C027, T12-C028) | 112.584 | Ready to import |
+| A08#s4@es | ¿Por qué no crear a la persona ya perfecta? | [A08_s4@es.mp3](ready/A08_s4@es.mp3) | T12 48:36.580–50:21.850 (T12-C028) | 105.336 | Ready to import |
+| A08#s5@es | La arquitectura del desarrollo humano: un diseño divino | [A08_s5@es.mp3](ready/A08_s5@es.mp3) | T12 50:21.850–51:02.520 (T12-C028, T12-C029) | 40.728 | Ready to import |
+| A08#s6@es | El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos | [A08_s6@es.mp3](ready/A08_s6@es.mp3) | T12 34:08.650–34:49.880 (T12-C025, T12-C026) | 41.280 | Ready to import |
+| A08#s7@es | El desarrollo ganado cambia lo que el receptor es | [A08_s7@es.mp3](ready/A08_s7@es.mp3) | T12 51:02.770–51:24.500 (T12-C029) | 21.792 | Ready to import |
 | A09#s1@en | The Impossibility of a Granted Independence | [A09_s1@en.mp3](ready/A09_s1@en.mp3) | T33 45:03.420–46:25.810 (T33-C029, T33-C030) | 82.440 | Live — verified record |
 | A09#s2@en | The Hollow Echo of Compulsion | [A09_s2@en.mp3](ready/A09_s2@en.mp3) | T33 81:23.530–81:51.780 (T33-C051) | 28.320 | Ready to import |
 | A09#s4@en | The possibility of self-damage is not incidental to agency | [A09_s4@en.mp3](ready/A09_s4@en.mp3) | T33 61:18.590–62:51.100 (T33-C037, T33-C038) | 92.568 | Ready to import |
 | A09#s5@en | Choosing Construction When Destruction is Possible | [A09_s5@en.mp3](ready/A09_s5@en.mp3) | T33 64:57.470–65:42.720 (T33-C039) | 45.312 | Ready to import |
+| A09#s1@es | La Imposibilidad de una Independencia Otorgada | [A09_s1@es.mp3](ready/A09_s1@es.mp3) | T12 53:39.340–54:27.000 (T12-C030) | 47.712 | Ready to import |
+| A09#s4@es | La posibilidad del auto-daño no es incidental a la agencia | [A09_s4@es.mp3](ready/A09_s4@es.mp3) | T12 51:25.340–52:04.370 (T12-C029) | 39.096 | Ready to import |
+| A09#s5@es | Elegir la construcción cuando la destrucción es posible | [A09_s5@es.mp3](ready/A09_s5@es.mp3) | T12 52:05.340–52:49.990 (T12-C029, T12-C030) | 44.712 | Ready to import |
 | A09#s6@es | Instintos: Energía dirigida, no maldad | [A09_s6@es.mp3](ready/A09_s6@es.mp3) | T17 0:00.000–0:26.050 (T17-C001) | 26.112 | Ready to import |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Ready to import |
+| A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Ready to import |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Ready to import |
 | A11#s1@es | El microcosmos humano: Adam como Olam Katan | [A11_s1@es.mp3](ready/A11_s1@es.mp3) | T23 2:28.040–2:48.340 (T23-C002) | 20.352 | Ready to import |
 | A11#s2@es | Olam como Adam Gadol | [A11_s2@es.mp3](ready/A11_s2@es.mp3) | T23 2:49.000–3:08.500 (T23-C002) | 19.560 | Ready to import |
@@ -120,7 +128,23 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A12#s8@en | The Architecture of Self-Identification | [A12_s8@en.mp3](ready/A12_s8@en.mp3) | T32 18:46.500–20:27.280 (T32-C012, T32-C013) | 100.848 | Ready to import |
 | A12#s9@en | The Inversion of Purpose: When Mitzvot Become Mere Routine | [A12_s9@en.mp3](ready/A12_s9@en.mp3) | T32 25:57.320–26:44.400 (T32-C016, T32-C017) | 47.136 | Ready to import |
 | A12#s10@en | The Necessity of Conscious Breath | [A12_s10@en.mp3](ready/A12_s10@en.mp3) | T32 23:09.800–23:41.800 (T32-C015) | 32.064 | Ready to import |
+| A12#s3@es | La doble ilusión del Faraón: La arquitectura de la limitación | [A12_s3@es.mp3](ready/A12_s3@es.mp3) | T23 23:57.420–25:00.050 (T23-C016) | 62.688 | Ready to import |
+| A12#s4@es | El encuentro infantil con la limitación | [A12_s4@es.mp3](ready/A12_s4@es.mp3) | T23 30:48.320–32:57.830 (T23-C020, T23-C021) | 129.576 | Ready to import |
+| A12#s5@es | El peso de los nombres y la fragilidad de la visión | [A12_s5@es.mp3](ready/A12_s5@es.mp3) | T17 23:43.530–24:25.170 (T17-C017) | 41.688 | Ready to import |
+| A12#s6@es | Yosef y sus hermanos: El exilio del soñador | [A12_s6@es.mp3](ready/A12_s6@es.mp3) | T23 33:13.100–36:38.540 (T23-C022, T23-C023, T23-C024) | 205.488 | Ready to import |
+| A12#s7@es | El atractivo de la limitación | [A12_s7@es.mp3](ready/A12_s7@es.mp3) | T23 40:53.800–41:32.660 (T23-C026, T23-C027) | 38.928 | Ready to import |
+| A12#s8@es | La arquitectura de la autoidentificación | [A12_s8@es.mp3](ready/A12_s8@es.mp3) | T23 41:41.720–43:01.240 (T23-C027) | 79.584 | Ready to import |
+| A12#s9@es | La inversión del propósito: cuando las mitzvot se convierten en simple rutina | [A12_s9@es.mp3](ready/A12_s9@es.mp3) | T23 43:58.220–45:49.700 (T23-C028, T23-C029) | 111.528 | Ready to import |
 | A12#s10@es | La necesidad de la respiración consciente | [A12_s10@es.mp3](ready/A12_s10@es.mp3) | T23 9:16.440–10:25.910 (T23-C006, T23-C007) | 69.528 | Ready to import |
+| A13#s1@en | The Collapse of the Constructed Self | [A13_s1@en.mp3](ready/A13_s1@en.mp3) | T32 36:19.930–37:30.140 (T32-C025) | 70.272 | Ready to import |
+| A13#s2@en | The Pain of Shedding a False Skin | [A13_s2@en.mp3](ready/A13_s2@en.mp3) | T32 37:40.060–38:11.350 (T32-C026) | 31.344 | Ready to import |
+| A13#s4@en | Internal Revolution Through Prayer | [A13_s4@en.mp3](ready/A13_s4@en.mp3) | T32 38:22.160–38:58.880 (T32-C026) | 36.768 | Ready to import |
+| A13#s5@en | The Terror of Transformation | [A13_s5@en.mp3](ready/A13_s5@en.mp3) | T32 39:52.360–40:29.670 (T32-C027) | 37.368 | Ready to import |
+| A13#s6@en | Entering the Sea: The Courage to Let Go | [A13_s6@en.mp3](ready/A13_s6@en.mp3) | T32 39:11.980–39:37.610 (T32-C027) | 25.680 | Ready to import |
+| A13#s7@en | The Sea as a Threshold of Infinite Grace | [A13_s7@en.mp3](ready/A13_s7@en.mp3) | T32 40:46.880–41:47.830 (T32-C028) | 61.008 | Ready to import |
+| A13#s9@en | The Architecture of Trust: Strategy, Effort, and Prayer | [A13_s9@en.mp3](ready/A13_s9@en.mp3) | T32 46:42.890–47:36.080 (T32-C033) | 53.256 | Ready to import |
+| A13#s1@es | El colapso del yo construido | [A13_s1@es.mp3](ready/A13_s1@es.mp3) | T23 46:49.130–48:12.660 (T23-C031) | 83.592 | Ready to import |
+| A13#s4@es | Revolución interna a través de la oración | [A13_s4@es.mp3](ready/A13_s4@es.mp3) | T23 48:27.350–48:50.550 (T23-C032) | 23.256 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -143,17 +167,17 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
 | A07 | es | 5 / 0 / 4 / 0 | 5, 6, 7, 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
-| A08 | es | 1 / 3 / 4 / 0 | 4, 5, 6, 7 |
+| A08 | es | 1 / 7 / 0 / 0 | — |
 | A09 | en | 1 / 3 / 4 / 0 | 3, 6, 7, 8 |
-| A09 | es | 0 / 2 / 6 / 0 | 1, 2, 3, 4, 5, 8 |
+| A09 | es | 0 / 6 / 2 / 0 | 2, 3 |
 | A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A10 | es | 2 / 1 / 5 / 0 | 1, 3, 4, 7, 8 |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 1 / 5 / 2 / 0 | 7, 8 |
 | A12 | en | 1 / 7 / 2 / 0 | 2, 3 |
-| A12 | es | 2 / 1 / 7 / 0 | 3, 4, 5, 6, 7, 8, 9 |
-| A13 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| A13 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A12 | es | 2 / 8 / 0 / 0 | — |
+| A13 | en | 0 / 7 / 2 / 0 | 3, 8 |
+| A13 | es | 0 / 2 / 7 / 0 | 2, 3, 5, 6, 7, 8, 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A14 | es | 2 / 0 / 6 / 0 | 1, 3, 5, 6, 7, 8 |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
