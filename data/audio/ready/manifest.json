@@ -462,5 +462,158 @@
     "file": "A03_s2@en.mp3",
     "duration_seconds": 27.12,
     "sha256": "f811971405b515b31d4e927bed3d90193116b279a10972a19e93306f7768ccdf"
+  },
+  {
+    "section_key": "A03#s3@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C021",
+      "T30-C022"
+    ],
+    "source_language": "en",
+    "start": 2064.48,
+    "end": 2138.03,
+    "label": "The speck of dust and a decision that never changes",
+    "lesson_key": "A03",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Power Defined by Perfect Eternal Will",
+    "file": "A03_s3@en.mp3",
+    "duration_seconds": 73.608,
+    "sha256": "4cd80502fc20fb96f0eef1ea470ba17cc6515886a646b9664ea94a22c1874dda"
+  },
+  {
+    "section_key": "A03#s4@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C012",
+      "T30-C013",
+      "T30-C014",
+      "T30-C015"
+    ],
+    "source_language": "en",
+    "start": 1233.46,
+    "end": 1449.5,
+    "label": "Two friends, one commitment: who is freer?",
+    "routing_note": "The lesson-level burger example spans several routed chunks; it is the original committed-diet example in the A03 article.",
+    "lesson_key": "A03",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Boundaries and the Choice of Self-Limitation",
+    "file": "A03_s4@en.mp3",
+    "duration_seconds": 216.096,
+    "sha256": "f35e1fa9b97978455b574c2fb228e593516c0fd613537854eb37b4fda41fae97"
+  },
+  {
+    "section_key": "A03#s7@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C025"
+    ],
+    "source_language": "en",
+    "start": 2356.44,
+    "end": 2435.27,
+    "label": "Why our choices are genuinely ours",
+    "lesson_key": "A03",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Divine Knowledge and Genuine Human Agency",
+    "file": "A03_s7@en.mp3",
+    "duration_seconds": 78.888,
+    "sha256": "13fc51356d7792bfc73f6624268062a3c9853760dd170326009c7b9569fe6d44"
+  },
+  {
+    "section_key": "A04#s3@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C002",
+      "T09-C003"
+    ],
+    "source_language": "es",
+    "start": 120.99,
+    "end": 218.6,
+    "label": "Shalem: no le falta nada",
+    "lesson_key": "A04",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Shalem: El centro afirmativo",
+    "file": "A04_s3@es.mp3",
+    "duration_seconds": 97.68,
+    "sha256": "81cfcb08972ed119c3835179b600022923a1a90b74fa156f1da2504215eaf293"
+  },
+  {
+    "section_key": "A04#s4@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C009"
+    ],
+    "source_language": "es",
+    "start": 775.19,
+    "end": 814.32,
+    "label": "Cuándo nueva información justifica cambiar de parecer",
+    "lesson_key": "A04",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las implicaciones del cambio y la limitación",
+    "file": "A04_s4@es.mp3",
+    "duration_seconds": 39.192,
+    "sha256": "e212b841be99d62ba4048c6391dc0e279300a1169fbbeef456dc78897910ecb9"
+  },
+  {
+    "section_key": "A04#s7@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C009"
+    ],
+    "source_language": "es",
+    "start": 815.3,
+    "end": 837.23,
+    "label": "Una voluntad que abarca todo el tiempo",
+    "routing_note": "Excerpt from the sustained explanation following T09-C009, which contrasts imperfect human decisions with a complete decree.",
+    "lesson_key": "A04",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La voluntad divina como completa desde el principio",
+    "file": "A04_s7@es.mp3",
+    "duration_seconds": 21.984,
+    "sha256": "78fb69db5420eba3f4e14b15729e141db2c2552da1768978bc4442457beb5a2b"
+  },
+  {
+    "section_key": "A04#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018",
+      "T33-C019"
+    ],
+    "source_language": "en",
+    "start": 1734.72,
+    "end": 1790.45,
+    "label": "Shalem means lacking nothing",
+    "routing_note": "Adjacent chunks are routed to A18 and A02; this answer specifically explains the affirmative meaning of shalem for A04.",
+    "lesson_key": "A04",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Shalem: The Affirmative Center",
+    "file": "A04_s3@en.mp3",
+    "duration_seconds": 55.8,
+    "sha256": "02673542fcd70ff6ed80641a6c2444ba8d8c9fb7758b9b6991bdcf92258163b6"
+  },
+  {
+    "section_key": "A04#s4@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C024"
+    ],
+    "source_language": "en",
+    "start": 2283.53,
+    "end": 2337.04,
+    "label": "Why changing course reveals an earlier limit",
+    "lesson_key": "A04",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Implications of Change and Limitation",
+    "file": "A04_s4@en.mp3",
+    "duration_seconds": 53.568,
+    "sha256": "b34ef57c2f1057d907f4d9a776e8a68a95bda355ce85e72d3717c4be26984aa6"
   }
 ]

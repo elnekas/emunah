@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **33** verified live records · **25** ready to import · **340** not cut yet.
+**398** section-language slots · **33** verified live records · **33** ready to import · **332** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -34,12 +34,20 @@ Live record snapshot: **2026-12-07** (record readback, not a playback test).
 | A02#s8@es | Dependencia sin divinización | [A02_s8@es.mp3](ready/A02_s8@es.mp3) | T02 2:51.270–3:18.780 (T02-C002, T02-C003) | 27.576 | Ready to import |
 | A03#s1@en | The Flawed Language of Divine Knowledge | [A03_s1@en.mp3](ready/A03_s1@en.mp3) | T27 41:17.240–41:35.980 (T27-C026) | 18.792 | Ready to import |
 | A03#s2@en | Hashem Existing Outside the Temporal Framework | [A03_s2@en.mp3](ready/A03_s2@en.mp3) | T27 40:45.390–41:12.460 (T27-C025) | 27.120 | Ready to import |
+| A03#s3@en | Power Defined by Perfect Eternal Will | [A03_s3@en.mp3](ready/A03_s3@en.mp3) | T30 34:24.480–35:38.030 (T30-C021, T30-C022) | 73.608 | Ready to import |
+| A03#s4@en | Boundaries and the Choice of Self-Limitation | [A03_s4@en.mp3](ready/A03_s4@en.mp3) | T30 20:33.460–24:09.500 (T30-C012, T30-C013, T30-C014, T30-C015) | 216.096 | Ready to import |
+| A03#s7@en | Divine Knowledge and Genuine Human Agency | [A03_s7@en.mp3](ready/A03_s7@en.mp3) | T30 39:16.440–40:35.270 (T30-C025) | 78.888 | Ready to import |
 | A03#s1@es | El lenguaje defectuoso del conocimiento divino | [A03_s1@es.mp3](ready/A03_s1@es.mp3) | T02 3:18.760–4:21.420 (T02-C003) | 62.712 | Ready to import |
 | A03#s2@es | Hashem existiendo fuera del marco temporal | [A03_s2@es.mp3](ready/A03_s2@es.mp3) | T01 4:48.720–6:13.000 (T01-C004) | 84.336 | Ready to import |
 | A03#s4@es | Límites y la elección de la autolimitación | [A03_s4@es.mp3](ready/A03_s4@es.mp3) | T09 7:00.120–9:17.130 (T09-C006) | 137.064 | Ready to import |
 | A03#s5@es | Decisiones condicionales y una realidad unificada | [A03_s5@es.mp3](ready/A03_s5@es.mp3) | T01 15:39.310–16:14.050 (T01-C011) | 34.800 | Ready to import |
 | A03#s6@es | El error temporal de saber ya | [A03_s6@es.mp3](ready/A03_s6@es.mp3) | T01 7:20.650–7:46.200 (T01-C005) | 25.608 | Ready to import |
 | A03#s7@es | Conocimiento divino y agencia humana genuina | [A03_s7@es.mp3](ready/A03_s7@es.mp3) | T01 7:58.330–9:29.420 (T01-C006, T01-C007) | 91.152 | Ready to import |
+| A04#s3@en | Shalem: The Affirmative Center | [A04_s3@en.mp3](ready/A04_s3@en.mp3) | T33 28:54.720–29:50.450 (T33-C018, T33-C019) | 55.800 | Ready to import |
+| A04#s4@en | The Implications of Change and Limitation | [A04_s4@en.mp3](ready/A04_s4@en.mp3) | T30 38:03.530–38:57.040 (T30-C024) | 53.568 | Ready to import |
+| A04#s3@es | Shalem: El centro afirmativo | [A04_s3@es.mp3](ready/A04_s3@es.mp3) | T09 2:00.990–3:38.600 (T09-C002, T09-C003) | 97.680 | Ready to import |
+| A04#s4@es | Las implicaciones del cambio y la limitación | [A04_s4@es.mp3](ready/A04_s4@es.mp3) | T09 12:55.190–13:34.320 (T09-C009) | 39.192 | Ready to import |
+| A04#s7@es | La voluntad divina como completa desde el principio | [A04_s7@es.mp3](ready/A04_s7@es.mp3) | T09 13:35.300–13:57.230 (T09-C009) | 21.984 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -51,10 +59,10 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A01 | es | 3 / 5 / 0 / 0 | — |
 | A02 | en | 2 / 5 / 1 / 0 | 5 |
 | A02 | es | 1 / 7 / 0 / 0 | — |
-| A03 | en | 0 / 2 / 5 / 0 | 3, 4, 5, 6, 7 |
+| A03 | en | 0 / 5 / 2 / 0 | 5, 6 |
 | A03 | es | 1 / 6 / 0 / 0 | — |
-| A04 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| A04 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A04 | en | 0 / 2 / 7 / 0 | 1, 2, 5, 6, 7, 8, 9 |
+| A04 | es | 0 / 3 / 6 / 0 | 1, 2, 5, 6, 8, 9 |
 | A05 | en | 1 / 0 / 7 / 0 | 1, 3, 4, 5, 6, 7, 8 |
 | A05 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A06 | en | 1 / 0 / 7 / 0 | 1, 2, 4, 5, 6, 7, 8 |
