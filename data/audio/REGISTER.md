@@ -1,8 +1,8 @@
 # Emunah lesson-audio register
 
-Live record snapshot: **2026-12-07** (record readback, not a playback test).
+Live record snapshot: **2026-12-07T13:46:40Z** (record readback, not a playback test).
 
-**398** section-language slots · **33** verified live records · **82** ready to import · **283** not cut yet.
+**398** section-language slots · **115** verified live records · **7** ready to import · **276** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -17,88 +17,95 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 
 | Section key | Lesson heading | Audio | Source and exact excerpt | Duration (s) | Status |
 | --- | --- | --- | --- | --- | --- |
-| A01#s1@es | Palabras familiares y la búsqueda de claridad | [A01_s1@es.mp3](ready/A01_s1@es.mp3) | T01 0:18.280–1:36.750 (T01-C001) | 78.528 | Ready to import |
-| A01#s2@es | Cómo Daat construye un mundo lógico | [A01_s2@es.mp3](ready/A01_s2@es.mp3) | T25 14:47.900–17:27.400 (T25-C010, T25-C011, T25-C012) | 159.552 | Ready to import |
-| A01#s3@es | Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva | [A01_s3@es.mp3](ready/A01_s3@es.mp3) | T25 20:36.000–23:31.340 (T25-C014, T25-C015) | 175.392 | Ready to import |
-| A01#s7@es | La Emunah es una conciencia fundacional directa, no una prueba | [A01_s7@es.mp3](ready/A01_s7@es.mp3) | T25 6:48.270–8:51.700 (T25-C005, T25-C006) | 123.480 | Ready to import |
-| A01#s8@es | Viviendo dentro del espacio infinito de Hamakom | [A01_s8@es.mp3](ready/A01_s8@es.mp3) | T04 33:08.570–34:38.600 (T04-C022) | 90.096 | Ready to import |
-| A02#s2@en | The Search for the Creator: A Fundamental Error | [A02_s2@en.mp3](ready/A02_s2@en.mp3) | T28 6:25.500–7:55.660 (T28-C005) | 90.216 | Ready to import |
-| A02#s3@en | Defining the Infinite: The Danger of Finite Terms | [A02_s3@en.mp3](ready/A02_s3@en.mp3) | T27 8:41.080–9:51.080 (T27-C006) | 70.056 | Ready to import |
-| A02#s4@en | Revelation as a Filtered Expression | [A02_s4@en.mp3](ready/A02_s4@en.mp3) | T28 12:16.560–13:24.000 (T28-C009) | 67.488 | Ready to import |
-| A02#s6@en | Understanding 'Sham' as Beyond the Coordinate | [A02_s6@en.mp3](ready/A02_s6@en.mp3) | T27 9:51.120–11:09.850 (T27-C006, T27-C007) | 78.792 | Ready to import |
-| A02#s8@en | Dependence Without Divinization | [A02_s8@en.mp3](ready/A02_s8@en.mp3) | T28 9:45.810–10:55.220 (T28-C007, T28-C008) | 69.480 | Ready to import |
-| A02#s1@es | Creando al personaje y al mundo: El experimento mental | [A02_s1@es.mp3](ready/A02_s1@es.mp3) | T01 17:38.030–18:15.250 (T01-C012) | 37.272 | Ready to import |
-| A02#s2@es | La búsqueda del Creador: Un error fundamental | [A02_s2@es.mp3](ready/A02_s2@es.mp3) | T01 18:59.400–20:12.500 (T01-C013) | 73.152 | Ready to import |
-| A02#s3@es | Definiendo lo infinito: El peligro de los términos finitos | [A02_s3@es.mp3](ready/A02_s3@es.mp3) | T01 20:43.190–22:18.330 (T01-C014, T01-C015) | 95.208 | Ready to import |
-| A02#s4@es | La revelación como una expresión filtrada | [A02_s4@es.mp3](ready/A02_s4@es.mp3) | T01 22:18.310–23:39.100 (T01-C015) | 80.856 | Ready to import |
-| A02#s5@es | Poniendo a prueba la presencia de Hashem | [A02_s5@es.mp3](ready/A02_s5@es.mp3) | T01 1:52.280–3:36.550 (T01-C002, T01-C003) | 104.328 | Ready to import |
-| A02#s6@es | Entendiendo 'Sham' como más allá de la coordenada | [A02_s6@es.mp3](ready/A02_s6@es.mp3) | T02 1:15.230–1:56.180 (T02-C002) | 41.016 | Ready to import |
-| A02#s8@es | Dependencia sin divinización | [A02_s8@es.mp3](ready/A02_s8@es.mp3) | T02 2:51.270–3:18.780 (T02-C002, T02-C003) | 27.576 | Ready to import |
-| A03#s1@en | The Flawed Language of Divine Knowledge | [A03_s1@en.mp3](ready/A03_s1@en.mp3) | T27 41:17.240–41:35.980 (T27-C026) | 18.792 | Ready to import |
-| A03#s2@en | Hashem Existing Outside the Temporal Framework | [A03_s2@en.mp3](ready/A03_s2@en.mp3) | T27 40:45.390–41:12.460 (T27-C025) | 27.120 | Ready to import |
-| A03#s3@en | Power Defined by Perfect Eternal Will | [A03_s3@en.mp3](ready/A03_s3@en.mp3) | T30 34:24.480–35:38.030 (T30-C021, T30-C022) | 73.608 | Ready to import |
-| A03#s4@en | Boundaries and the Choice of Self-Limitation | [A03_s4@en.mp3](ready/A03_s4@en.mp3) | T30 20:33.460–24:09.500 (T30-C012, T30-C013, T30-C014, T30-C015) | 216.096 | Ready to import |
-| A03#s5@en | Conditional Decisions and a Unified Reality | [A03_s5@en.mp3](ready/A03_s5@en.mp3) | T33 74:26.220–74:56.080 (T33-C046, T33-C047) | 29.928 | Ready to import |
-| A03#s6@en | The Temporal Error of Already Knowing | [A03_s6@en.mp3](ready/A03_s6@en.mp3) | T33 74:59.250–76:03.970 (T33-C047) | 64.776 | Ready to import |
-| A03#s7@en | Divine Knowledge and Genuine Human Agency | [A03_s7@en.mp3](ready/A03_s7@en.mp3) | T30 39:16.440–40:35.270 (T30-C025) | 78.888 | Ready to import |
-| A03#s1@es | El lenguaje defectuoso del conocimiento divino | [A03_s1@es.mp3](ready/A03_s1@es.mp3) | T02 3:18.760–4:21.420 (T02-C003) | 62.712 | Ready to import |
-| A03#s2@es | Hashem existiendo fuera del marco temporal | [A03_s2@es.mp3](ready/A03_s2@es.mp3) | T01 4:48.720–6:13.000 (T01-C004) | 84.336 | Ready to import |
-| A03#s4@es | Límites y la elección de la autolimitación | [A03_s4@es.mp3](ready/A03_s4@es.mp3) | T09 7:00.120–9:17.130 (T09-C006) | 137.064 | Ready to import |
-| A03#s5@es | Decisiones condicionales y una realidad unificada | [A03_s5@es.mp3](ready/A03_s5@es.mp3) | T01 15:39.310–16:14.050 (T01-C011) | 34.800 | Ready to import |
-| A03#s6@es | El error temporal de saber ya | [A03_s6@es.mp3](ready/A03_s6@es.mp3) | T01 7:20.650–7:46.200 (T01-C005) | 25.608 | Ready to import |
-| A03#s7@es | Conocimiento divino y agencia humana genuina | [A03_s7@es.mp3](ready/A03_s7@es.mp3) | T01 7:58.330–9:29.420 (T01-C006, T01-C007) | 91.152 | Ready to import |
-| A04#s1@en | Angles on a Singular Reality | [A04_s1@en.mp3](ready/A04_s1@en.mp3) | T33 14:28.420–15:19.710 (T33-C008, T33-C009) | 51.360 | Ready to import |
-| A04#s2@en | The Vocabulary of Action Versus Essence | [A04_s2@en.mp3](ready/A04_s2@en.mp3) | T33 24:09.160–25:39.340 (T33-C015, T33-C016) | 90.240 | Ready to import |
-| A04#s3@en | Shalem: The Affirmative Center | [A04_s3@en.mp3](ready/A04_s3@en.mp3) | T33 28:54.720–29:50.450 (T33-C018, T33-C019) | 55.800 | Ready to import |
-| A04#s4@en | The Implications of Change and Limitation | [A04_s4@en.mp3](ready/A04_s4@en.mp3) | T30 38:03.530–38:57.040 (T30-C024) | 53.568 | Ready to import |
-| A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | [A04_s6@en.mp3](ready/A04_s6@en.mp3) | T33 68:48.810–69:15.430 (T33-C042, T33-C043) | 26.688 | Ready to import |
-| A04#s7@en | Divine Will as Complete from the Outset | [A04_s7@en.mp3](ready/A04_s7@en.mp3) | T33 27:23.620–28:17.020 (T33-C018) | 53.448 | Ready to import |
-| A04#s8@en | Preparing the Ground for Purpose and Creation | [A04_s8@en.mp3](ready/A04_s8@en.mp3) | T33 22:29.450–23:13.940 (T33-C014) | 44.544 | Ready to import |
-| A04#s2@es | El vocabulario de la acción frente a la esencia | [A04_s2@es.mp3](ready/A04_s2@es.mp3) | T02 10:09.480–11:01.100 (T02-C008) | 51.672 | Ready to import |
-| A04#s3@es | Shalem: El centro afirmativo | [A04_s3@es.mp3](ready/A04_s3@es.mp3) | T09 2:00.990–3:38.600 (T09-C002, T09-C003) | 97.680 | Ready to import |
-| A04#s4@es | Las implicaciones del cambio y la limitación | [A04_s4@es.mp3](ready/A04_s4@es.mp3) | T09 12:55.190–13:34.320 (T09-C009) | 39.192 | Ready to import |
-| A04#s5@es | Más allá del temperamento secuencial | [A04_s5@es.mp3](ready/A04_s5@es.mp3) | T01 16:15.260–17:15.460 (T01-C011, T01-C012) | 60.264 | Ready to import |
-| A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | [A04_s6@es.mp3](ready/A04_s6@es.mp3) | T09 28:24.230–29:48.620 (T09-C019, T09-C020) | 84.456 | Ready to import |
-| A04#s7@es | La voluntad divina como completa desde el principio | [A04_s7@es.mp3](ready/A04_s7@es.mp3) | T09 13:35.300–13:57.230 (T09-C009) | 21.984 | Ready to import |
-| A04#s8@es | Preparando el terreno para el propósito y la creación | [A04_s8@es.mp3](ready/A04_s8@es.mp3) | T02 12:14.210–13:12.050 (T02-C009, T02-C010) | 57.888 | Ready to import |
-| A05#s1@en | The Necessary Reality | [A05_s1@en.mp3](ready/A05_s1@en.mp3) | T33 6:50.980–8:01.700 (T33-C004) | 70.776 | Ready to import |
-| A05#s3@en | Beyond the Domino Effect | [A05_s3@en.mp3](ready/A05_s3@en.mp3) | T33 3:13.890–4:52.290 (T33-C001, T33-C002) | 98.448 | Ready to import |
-| A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | [A05_s6@en.mp3](ready/A05_s6@en.mp3) | T33 5:46.910–6:34.970 (T33-C003) | 48.120 | Ready to import |
-| A05#s1@es | La Realidad Necesaria | [A05_s1@es.mp3](ready/A05_s1@es.mp3) | T02 13:22.990–13:59.260 (T02-C010) | 36.336 | Ready to import |
-| A05#s2@es | La realidad requiere una fuente | [A05_s2@es.mp3](ready/A05_s2@es.mp3) | T09 19:08.280–20:00.140 (T09-C013) | 51.912 | Ready to import |
-| A05#s3@es | Más allá del efecto dominó | [A05_s3@es.mp3](ready/A05_s3@es.mp3) | T02 13:59.270–14:30.390 (T02-C010, T02-C011) | 31.176 | Ready to import |
-| A05#s4@es | La corriente constante del ser | [A05_s4@es.mp3](ready/A05_s4@es.mp3) | T02 14:30.440–14:54.560 (T02-C011) | 24.168 | Ready to import |
-| A05#s5@es | El pulso ininterrumpido de la creación | [A05_s5@es.mp3](ready/A05_s5@es.mp3) | T02 9:35.810–10:09.390 (T02-C008) | 33.648 | Ready to import |
-| A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | [A05_s6@es.mp3](ready/A05_s6@es.mp3) | T02 14:54.650–15:10.840 (T02-C011) | 16.248 | Ready to import |
-| A05#s7@es | El regalo de la existencia | [A05_s7@es.mp3](ready/A05_s7@es.mp3) | T02 22:24.480–23:33.600 (T02-C016) | 69.168 | Ready to import |
-| A06#s1@en | The Immutability of the Divine Plan | [A06_s1@en.mp3](ready/A06_s1@en.mp3) | T33 74:01.700–74:24.630 (T33-C046) | 22.992 | Ready to import |
-| A06#s4@en | Aligning Requests with Our Unique Mission | [A06_s4@en.mp3](ready/A06_s4@en.mp3) | T33 71:00.240–71:19.290 (T33-C044) | 19.104 | Ready to import |
-| A06#s5@en | A changed person occupies a different relation to the same divine plan. | [A06_s5@en.mp3](ready/A06_s5@en.mp3) | T33 72:38.380–73:09.030 (T33-C045) | 30.720 | Ready to import |
-| A06#s6@en | Preventive Tefilah and Internal Awakening | [A06_s6@en.mp3](ready/A06_s6@en.mp3) | T33 73:10.770–73:31.930 (T33-C045) | 21.216 | Ready to import |
-| A06#s7@en | Prayer as Real Speech and Internal Movement | [A06_s7@en.mp3](ready/A06_s7@en.mp3) | T33 70:31.010–71:00.140 (T33-C043) | 29.184 | Ready to import |
-| A06#s1@es | La inmutabilidad del Plan Divino | [A06_s1@es.mp3](ready/A06_s1@es.mp3) | T02 15:38.440–16:36.320 (T02-C012) | 57.936 | Ready to import |
-| A06#s2@es | La ilusión del buzón de sugerencias divino | [A06_s2@es.mp3](ready/A06_s2@es.mp3) | T02 17:21.230–17:45.440 (T02-C013) | 24.264 | Ready to import |
-| A06#s3@es | La naturaleza reflexiva de la Tefilah | [A06_s3@es.mp3](ready/A06_s3@es.mp3) | T01 29:36.340–29:54.070 (T01-C016, T01-C017) | 17.784 | Ready to import |
-| A06#s4@es | Alinear nuestras peticiones con nuestra misión única | [A06_s4@es.mp3](ready/A06_s4@es.mp3) | T08 15:11.760–17:09.170 (T08-C010) | 117.480 | Ready to import |
-| A06#s5@es | Una persona transformada ocupa una relación distinta frente al mismo plan divino. | [A06_s5@es.mp3](ready/A06_s5@es.mp3) | T01 31:14.610–32:21.130 (T01-C018, T01-C019) | 66.576 | Ready to import |
-| A06#s7@es | La oración como discurso real y movimiento interno | [A06_s7@es.mp3](ready/A06_s7@es.mp3) | T02 18:21.890–19:06.160 (T02-C014, T02-C015) | 44.328 | Ready to import |
-| A06#s8@es | Validating Experience in Prayer | [A06_s8@es.mp3](ready/A06_s8@es.mp3) | T02 23:34.550–23:56.890 (T02-C016, T02-C017) | 22.392 | Ready to import |
-| A07#s1@en | The Complexity of Human Perception | [A07_s1@en.mp3](ready/A07_s1@en.mp3) | T33 11:59.090–13:28.990 (T33-C007) | 89.952 | Ready to import |
-| A07#s2@en | The Intricate Architecture of Human Experience | [A07_s2@en.mp3](ready/A07_s2@en.mp3) | T33 13:30.400–14:13.740 (T33-C008) | 43.392 | Ready to import |
-| A07#s3@en | Pshitut: Hashem’s Absolute Simplicity | [A07_s3@en.mp3](ready/A07_s3@en.mp3) | T33 15:38.730–17:15.940 (T33-C009, T33-C010) | 97.272 | Ready to import |
-| A07#s5@en | The Necessity of Unity | [A07_s5@en.mp3](ready/A07_s5@en.mp3) | T33 17:39.530–18:47.730 (T33-C011) | 68.256 | Ready to import |
-| A07#s1@es | La complejidad de la percepción humana | [A07_s1@es.mp3](ready/A07_s1@es.mp3) | T02 28:04.090–29:02.580 (T02-C020) | 58.560 | Ready to import |
-| A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Ready to import |
-| A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Ready to import |
-| A07#s4@es | La unidad del pensamiento y la creación | [A07_s4@es.mp3](ready/A07_s4@es.mp3) | T12 14:48.620–16:36.810 (T12-C010) | 108.240 | Ready to import |
-| A08#s1@en | The Absolute Self-Sufficiency of Hashem | [A08_s1@en.mp3](ready/A08_s1@en.mp3) | T33 25:44.480–26:53.120 (T33-C016, T33-C017) | 68.688 | Ready to import |
-| A08#s2@en | Creation is for the recipient's good. | [A08_s2@en.mp3](ready/A08_s2@en.mp3) | T33 37:02.150–37:48.530 (T33-C024) | 46.440 | Ready to import |
-| A08#s3@en | The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure | [A08_s3@en.mp3](ready/A08_s3@en.mp3) | T33 37:52.620–39:31.100 (T33-C024, T33-C025, T33-C026) | 98.544 | Ready to import |
-| A08#s4@en | Why not create the person already perfected? | [A08_s4@en.mp3](ready/A08_s4@en.mp3) | T33 53:09.580–54:16.580 (T33-C034) | 67.056 | Ready to import |
-| A08#s5@en | The Architecture of Human Development: A Divine Design | [A08_s5@en.mp3](ready/A08_s5@en.mp3) | T33 55:31.030–57:20.960 (T33-C034, T33-C035) | 109.992 | Ready to import |
-| A08#s6@en | The Bread of Shame: Why Free Gifts Can Feel Empty | [A08_s6@en.mp3](ready/A08_s6@en.mp3) | T33 49:54.190–50:54.180 (T33-C032, T33-C033) | 60.048 | Ready to import |
-| A08#s7@en | Earned Development Changes What the Receiver Is | [A08_s7@en.mp3](ready/A08_s7@en.mp3) | T33 57:22.020–58:59.230 (T33-C035) | 97.272 | Ready to import |
-| A09#s1@en | The Impossibility of a Granted Independence | [A09_s1@en.mp3](ready/A09_s1@en.mp3) | T33 45:03.420–46:25.810 (T33-C029, T33-C030) | 82.440 | Ready to import |
+| A01#s1@es | Palabras familiares y la búsqueda de claridad | [A01_s1@es.mp3](ready/A01_s1@es.mp3) | T01 0:18.280–1:36.750 (T01-C001) | 78.528 | Live — verified record |
+| A01#s2@es | Cómo Daat construye un mundo lógico | [A01_s2@es.mp3](ready/A01_s2@es.mp3) | T25 14:47.900–17:27.400 (T25-C010, T25-C011, T25-C012) | 159.552 | Live — verified record |
+| A01#s3@es | Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva | [A01_s3@es.mp3](ready/A01_s3@es.mp3) | T25 20:36.000–23:31.340 (T25-C014, T25-C015) | 175.392 | Live — verified record |
+| A01#s7@es | La Emunah es una conciencia fundacional directa, no una prueba | [A01_s7@es.mp3](ready/A01_s7@es.mp3) | T25 6:48.270–8:51.700 (T25-C005, T25-C006) | 123.480 | Live — verified record |
+| A01#s8@es | Viviendo dentro del espacio infinito de Hamakom | [A01_s8@es.mp3](ready/A01_s8@es.mp3) | T04 33:08.570–34:38.600 (T04-C022) | 90.096 | Live — verified record |
+| A02#s2@en | The Search for the Creator: A Fundamental Error | [A02_s2@en.mp3](ready/A02_s2@en.mp3) | T28 6:25.500–7:55.660 (T28-C005) | 90.216 | Live — verified record |
+| A02#s3@en | Defining the Infinite: The Danger of Finite Terms | [A02_s3@en.mp3](ready/A02_s3@en.mp3) | T27 8:41.080–9:51.080 (T27-C006) | 70.056 | Live — verified record |
+| A02#s4@en | Revelation as a Filtered Expression | [A02_s4@en.mp3](ready/A02_s4@en.mp3) | T28 12:16.560–13:24.000 (T28-C009) | 67.488 | Live — verified record |
+| A02#s6@en | Understanding 'Sham' as Beyond the Coordinate | [A02_s6@en.mp3](ready/A02_s6@en.mp3) | T27 9:51.120–11:09.850 (T27-C006, T27-C007) | 78.792 | Live — verified record |
+| A02#s8@en | Dependence Without Divinization | [A02_s8@en.mp3](ready/A02_s8@en.mp3) | T28 9:45.810–10:55.220 (T28-C007, T28-C008) | 69.480 | Live — verified record |
+| A02#s1@es | Creando al personaje y al mundo: El experimento mental | [A02_s1@es.mp3](ready/A02_s1@es.mp3) | T01 17:38.030–18:15.250 (T01-C012) | 37.272 | Live — verified record |
+| A02#s2@es | La búsqueda del Creador: Un error fundamental | [A02_s2@es.mp3](ready/A02_s2@es.mp3) | T01 18:59.400–20:12.500 (T01-C013) | 73.152 | Live — verified record |
+| A02#s3@es | Definiendo lo infinito: El peligro de los términos finitos | [A02_s3@es.mp3](ready/A02_s3@es.mp3) | T01 20:43.190–22:18.330 (T01-C014, T01-C015) | 95.208 | Live — verified record |
+| A02#s4@es | La revelación como una expresión filtrada | [A02_s4@es.mp3](ready/A02_s4@es.mp3) | T01 22:18.310–23:39.100 (T01-C015) | 80.856 | Live — verified record |
+| A02#s5@es | Poniendo a prueba la presencia de Hashem | [A02_s5@es.mp3](ready/A02_s5@es.mp3) | T01 1:52.280–3:36.550 (T01-C002, T01-C003) | 104.328 | Live — verified record |
+| A02#s6@es | Entendiendo 'Sham' como más allá de la coordenada | [A02_s6@es.mp3](ready/A02_s6@es.mp3) | T02 1:15.230–1:56.180 (T02-C002) | 41.016 | Live — verified record |
+| A02#s8@es | Dependencia sin divinización | [A02_s8@es.mp3](ready/A02_s8@es.mp3) | T02 2:51.270–3:18.780 (T02-C002, T02-C003) | 27.576 | Live — verified record |
+| A03#s1@en | The Flawed Language of Divine Knowledge | [A03_s1@en.mp3](ready/A03_s1@en.mp3) | T27 41:17.240–41:35.980 (T27-C026) | 18.792 | Live — verified record |
+| A03#s2@en | Hashem Existing Outside the Temporal Framework | [A03_s2@en.mp3](ready/A03_s2@en.mp3) | T27 40:45.390–41:12.460 (T27-C025) | 27.120 | Live — verified record |
+| A03#s3@en | Power Defined by Perfect Eternal Will | [A03_s3@en.mp3](ready/A03_s3@en.mp3) | T30 34:24.480–35:38.030 (T30-C021, T30-C022) | 73.608 | Live — verified record |
+| A03#s4@en | Boundaries and the Choice of Self-Limitation | [A03_s4@en.mp3](ready/A03_s4@en.mp3) | T30 20:33.460–24:09.500 (T30-C012, T30-C013, T30-C014, T30-C015) | 216.096 | Live — verified record |
+| A03#s5@en | Conditional Decisions and a Unified Reality | [A03_s5@en.mp3](ready/A03_s5@en.mp3) | T33 74:26.220–74:56.080 (T33-C046, T33-C047) | 29.928 | Live — verified record |
+| A03#s6@en | The Temporal Error of Already Knowing | [A03_s6@en.mp3](ready/A03_s6@en.mp3) | T33 74:59.250–76:03.970 (T33-C047) | 64.776 | Live — verified record |
+| A03#s7@en | Divine Knowledge and Genuine Human Agency | [A03_s7@en.mp3](ready/A03_s7@en.mp3) | T30 39:16.440–40:35.270 (T30-C025) | 78.888 | Live — verified record |
+| A03#s1@es | El lenguaje defectuoso del conocimiento divino | [A03_s1@es.mp3](ready/A03_s1@es.mp3) | T02 3:18.760–4:21.420 (T02-C003) | 62.712 | Live — verified record |
+| A03#s2@es | Hashem existiendo fuera del marco temporal | [A03_s2@es.mp3](ready/A03_s2@es.mp3) | T01 4:48.720–6:13.000 (T01-C004) | 84.336 | Live — verified record |
+| A03#s4@es | Límites y la elección de la autolimitación | [A03_s4@es.mp3](ready/A03_s4@es.mp3) | T09 7:00.120–9:17.130 (T09-C006) | 137.064 | Live — verified record |
+| A03#s5@es | Decisiones condicionales y una realidad unificada | [A03_s5@es.mp3](ready/A03_s5@es.mp3) | T01 15:39.310–16:14.050 (T01-C011) | 34.800 | Live — verified record |
+| A03#s6@es | El error temporal de saber ya | [A03_s6@es.mp3](ready/A03_s6@es.mp3) | T01 7:20.650–7:46.200 (T01-C005) | 25.608 | Live — verified record |
+| A03#s7@es | Conocimiento divino y agencia humana genuina | [A03_s7@es.mp3](ready/A03_s7@es.mp3) | T01 7:58.330–9:29.420 (T01-C006, T01-C007) | 91.152 | Live — verified record |
+| A04#s1@en | Angles on a Singular Reality | [A04_s1@en.mp3](ready/A04_s1@en.mp3) | T33 14:28.420–15:19.710 (T33-C008, T33-C009) | 51.360 | Live — verified record |
+| A04#s2@en | The Vocabulary of Action Versus Essence | [A04_s2@en.mp3](ready/A04_s2@en.mp3) | T33 24:09.160–25:39.340 (T33-C015, T33-C016) | 90.240 | Live — verified record |
+| A04#s3@en | Shalem: The Affirmative Center | [A04_s3@en.mp3](ready/A04_s3@en.mp3) | T33 28:54.720–29:50.450 (T33-C018, T33-C019) | 55.800 | Live — verified record |
+| A04#s4@en | The Implications of Change and Limitation | [A04_s4@en.mp3](ready/A04_s4@en.mp3) | T30 38:03.530–38:57.040 (T30-C024) | 53.568 | Live — verified record |
+| A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | [A04_s6@en.mp3](ready/A04_s6@en.mp3) | T33 68:48.810–69:15.430 (T33-C042, T33-C043) | 26.688 | Live — verified record |
+| A04#s7@en | Divine Will as Complete from the Outset | [A04_s7@en.mp3](ready/A04_s7@en.mp3) | T33 27:23.620–28:17.020 (T33-C018) | 53.448 | Live — verified record |
+| A04#s8@en | Preparing the Ground for Purpose and Creation | [A04_s8@en.mp3](ready/A04_s8@en.mp3) | T33 22:29.450–23:13.940 (T33-C014) | 44.544 | Live — verified record |
+| A04#s2@es | El vocabulario de la acción frente a la esencia | [A04_s2@es.mp3](ready/A04_s2@es.mp3) | T02 10:09.480–11:01.100 (T02-C008) | 51.672 | Live — verified record |
+| A04#s3@es | Shalem: El centro afirmativo | [A04_s3@es.mp3](ready/A04_s3@es.mp3) | T09 2:00.990–3:38.600 (T09-C002, T09-C003) | 97.680 | Live — verified record |
+| A04#s4@es | Las implicaciones del cambio y la limitación | [A04_s4@es.mp3](ready/A04_s4@es.mp3) | T09 12:55.190–13:34.320 (T09-C009) | 39.192 | Live — verified record |
+| A04#s5@es | Más allá del temperamento secuencial | [A04_s5@es.mp3](ready/A04_s5@es.mp3) | T01 16:15.260–17:15.460 (T01-C011, T01-C012) | 60.264 | Live — verified record |
+| A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | [A04_s6@es.mp3](ready/A04_s6@es.mp3) | T09 28:24.230–29:48.620 (T09-C019, T09-C020) | 84.456 | Live — verified record |
+| A04#s7@es | La voluntad divina como completa desde el principio | [A04_s7@es.mp3](ready/A04_s7@es.mp3) | T09 13:35.300–13:57.230 (T09-C009) | 21.984 | Live — verified record |
+| A04#s8@es | Preparando el terreno para el propósito y la creación | [A04_s8@es.mp3](ready/A04_s8@es.mp3) | T02 12:14.210–13:12.050 (T02-C009, T02-C010) | 57.888 | Live — verified record |
+| A05#s1@en | The Necessary Reality | [A05_s1@en.mp3](ready/A05_s1@en.mp3) | T33 6:50.980–8:01.700 (T33-C004) | 70.776 | Live — verified record |
+| A05#s3@en | Beyond the Domino Effect | [A05_s3@en.mp3](ready/A05_s3@en.mp3) | T33 3:13.890–4:52.290 (T33-C001, T33-C002) | 98.448 | Live — verified record |
+| A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | [A05_s6@en.mp3](ready/A05_s6@en.mp3) | T33 5:46.910–6:34.970 (T33-C003) | 48.120 | Live — verified record |
+| A05#s1@es | La Realidad Necesaria | [A05_s1@es.mp3](ready/A05_s1@es.mp3) | T02 13:22.990–13:59.260 (T02-C010) | 36.336 | Live — verified record |
+| A05#s2@es | La realidad requiere una fuente | [A05_s2@es.mp3](ready/A05_s2@es.mp3) | T09 19:08.280–20:00.140 (T09-C013) | 51.912 | Live — verified record |
+| A05#s3@es | Más allá del efecto dominó | [A05_s3@es.mp3](ready/A05_s3@es.mp3) | T02 13:59.270–14:30.390 (T02-C010, T02-C011) | 31.176 | Live — verified record |
+| A05#s4@es | La corriente constante del ser | [A05_s4@es.mp3](ready/A05_s4@es.mp3) | T02 14:30.440–14:54.560 (T02-C011) | 24.168 | Live — verified record |
+| A05#s5@es | El pulso ininterrumpido de la creación | [A05_s5@es.mp3](ready/A05_s5@es.mp3) | T02 9:35.810–10:09.390 (T02-C008) | 33.648 | Live — verified record |
+| A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | [A05_s6@es.mp3](ready/A05_s6@es.mp3) | T02 14:54.650–15:10.840 (T02-C011) | 16.248 | Live — verified record |
+| A05#s7@es | El regalo de la existencia | [A05_s7@es.mp3](ready/A05_s7@es.mp3) | T02 22:24.480–23:33.600 (T02-C016) | 69.168 | Live — verified record |
+| A06#s1@en | The Immutability of the Divine Plan | [A06_s1@en.mp3](ready/A06_s1@en.mp3) | T33 74:01.700–74:24.630 (T33-C046) | 22.992 | Live — verified record |
+| A06#s4@en | Aligning Requests with Our Unique Mission | [A06_s4@en.mp3](ready/A06_s4@en.mp3) | T33 71:00.240–71:19.290 (T33-C044) | 19.104 | Live — verified record |
+| A06#s5@en | A changed person occupies a different relation to the same divine plan. | [A06_s5@en.mp3](ready/A06_s5@en.mp3) | T33 72:38.380–73:09.030 (T33-C045) | 30.720 | Live — verified record |
+| A06#s6@en | Preventive Tefilah and Internal Awakening | [A06_s6@en.mp3](ready/A06_s6@en.mp3) | T33 73:10.770–73:31.930 (T33-C045) | 21.216 | Live — verified record |
+| A06#s7@en | Prayer as Real Speech and Internal Movement | [A06_s7@en.mp3](ready/A06_s7@en.mp3) | T33 70:31.010–71:00.140 (T33-C043) | 29.184 | Live — verified record |
+| A06#s1@es | La inmutabilidad del Plan Divino | [A06_s1@es.mp3](ready/A06_s1@es.mp3) | T02 15:38.440–16:36.320 (T02-C012) | 57.936 | Live — verified record |
+| A06#s2@es | La ilusión del buzón de sugerencias divino | [A06_s2@es.mp3](ready/A06_s2@es.mp3) | T02 17:21.230–17:45.440 (T02-C013) | 24.264 | Live — verified record |
+| A06#s3@es | La naturaleza reflexiva de la Tefilah | [A06_s3@es.mp3](ready/A06_s3@es.mp3) | T01 29:36.340–29:54.070 (T01-C016, T01-C017) | 17.784 | Live — verified record |
+| A06#s4@es | Alinear nuestras peticiones con nuestra misión única | [A06_s4@es.mp3](ready/A06_s4@es.mp3) | T08 15:11.760–17:09.170 (T08-C010) | 117.480 | Live — verified record |
+| A06#s5@es | Una persona transformada ocupa una relación distinta frente al mismo plan divino. | [A06_s5@es.mp3](ready/A06_s5@es.mp3) | T01 31:14.610–32:21.130 (T01-C018, T01-C019) | 66.576 | Live — verified record |
+| A06#s7@es | La oración como discurso real y movimiento interno | [A06_s7@es.mp3](ready/A06_s7@es.mp3) | T02 18:21.890–19:06.160 (T02-C014, T02-C015) | 44.328 | Live — verified record |
+| A06#s8@es | Validating Experience in Prayer | [A06_s8@es.mp3](ready/A06_s8@es.mp3) | T02 23:34.550–23:56.890 (T02-C016, T02-C017) | 22.392 | Live — verified record |
+| A07#s1@en | The Complexity of Human Perception | [A07_s1@en.mp3](ready/A07_s1@en.mp3) | T33 11:59.090–13:28.990 (T33-C007) | 89.952 | Live — verified record |
+| A07#s2@en | The Intricate Architecture of Human Experience | [A07_s2@en.mp3](ready/A07_s2@en.mp3) | T33 13:30.400–14:13.740 (T33-C008) | 43.392 | Live — verified record |
+| A07#s3@en | Pshitut: Hashem’s Absolute Simplicity | [A07_s3@en.mp3](ready/A07_s3@en.mp3) | T33 15:38.730–17:15.940 (T33-C009, T33-C010) | 97.272 | Live — verified record |
+| A07#s5@en | The Necessity of Unity | [A07_s5@en.mp3](ready/A07_s5@en.mp3) | T33 17:39.530–18:47.730 (T33-C011) | 68.256 | Live — verified record |
+| A07#s1@es | La complejidad de la percepción humana | [A07_s1@es.mp3](ready/A07_s1@es.mp3) | T02 28:04.090–29:02.580 (T02-C020) | 58.560 | Live — verified record |
+| A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Live — verified record |
+| A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Live — verified record |
+| A07#s4@es | La unidad del pensamiento y la creación | [A07_s4@es.mp3](ready/A07_s4@es.mp3) | T12 14:48.620–16:36.810 (T12-C010) | 108.240 | Live — verified record |
+| A08#s1@en | The Absolute Self-Sufficiency of Hashem | [A08_s1@en.mp3](ready/A08_s1@en.mp3) | T33 25:44.480–26:53.120 (T33-C016, T33-C017) | 68.688 | Live — verified record |
+| A08#s2@en | Creation is for the recipient's good. | [A08_s2@en.mp3](ready/A08_s2@en.mp3) | T33 37:02.150–37:48.530 (T33-C024) | 46.440 | Live — verified record |
+| A08#s3@en | The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure | [A08_s3@en.mp3](ready/A08_s3@en.mp3) | T33 37:52.620–39:31.100 (T33-C024, T33-C025, T33-C026) | 98.544 | Live — verified record |
+| A08#s4@en | Why not create the person already perfected? | [A08_s4@en.mp3](ready/A08_s4@en.mp3) | T33 53:09.580–54:16.580 (T33-C034) | 67.056 | Live — verified record |
+| A08#s5@en | The Architecture of Human Development: A Divine Design | [A08_s5@en.mp3](ready/A08_s5@en.mp3) | T33 55:31.030–57:20.960 (T33-C034, T33-C035) | 109.992 | Live — verified record |
+| A08#s6@en | The Bread of Shame: Why Free Gifts Can Feel Empty | [A08_s6@en.mp3](ready/A08_s6@en.mp3) | T33 49:54.190–50:54.180 (T33-C032, T33-C033) | 60.048 | Live — verified record |
+| A08#s7@en | Earned Development Changes What the Receiver Is | [A08_s7@en.mp3](ready/A08_s7@en.mp3) | T33 57:22.020–58:59.230 (T33-C035) | 97.272 | Live — verified record |
+| A08#s1@es | La autosuficiencia absoluta de Hashem | [A08_s1@es.mp3](ready/A08_s1@es.mp3) | T12 9:33.550–10:02.850 (T12-C006) | 29.352 | Ready to import |
+| A08#s2@es | La creación es para el bien del receptor. | [A08_s2@es.mp3](ready/A08_s2@es.mp3) | T12 10:46.140–11:16.190 (T12-C007) | 30.120 | Ready to import |
+| A09#s1@en | The Impossibility of a Granted Independence | [A09_s1@en.mp3](ready/A09_s1@en.mp3) | T33 45:03.420–46:25.810 (T33-C029, T33-C030) | 82.440 | Live — verified record |
+| A09#s2@en | The Hollow Echo of Compulsion | [A09_s2@en.mp3](ready/A09_s2@en.mp3) | T33 81:23.530–81:51.780 (T33-C051) | 28.320 | Ready to import |
+| A09#s4@en | The possibility of self-damage is not incidental to agency | [A09_s4@en.mp3](ready/A09_s4@en.mp3) | T33 61:18.590–62:51.100 (T33-C037, T33-C038) | 92.568 | Ready to import |
+| A09#s5@en | Choosing Construction When Destruction is Possible | [A09_s5@en.mp3](ready/A09_s5@en.mp3) | T33 64:57.470–65:42.720 (T33-C039) | 45.312 | Ready to import |
+| A12#s1@en | The Straits of the Soul: Metzar Yam | [A12_s1@en.mp3](ready/A12_s1@en.mp3) | T31 0:50.130–1:38.380 (T31-C001, T31-C002) | 48.312 | Ready to import |
+| A12#s4@en | The Childhood Encounter with Limitation | [A12_s4@en.mp3](ready/A12_s4@en.mp3) | T31 7:34.130–10:32.270 (T31-C005, T31-C006, T31-C007) | 178.200 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -107,28 +114,28 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | Lesson | Language | Verified / Ready / Open / Review | Open section ordinals |
 | --- | --- | --- | --- |
 | A01 | en | 8 / 0 / 0 / 0 | — |
-| A01 | es | 3 / 5 / 0 / 0 | — |
-| A02 | en | 2 / 5 / 1 / 0 | 5 |
-| A02 | es | 1 / 7 / 0 / 0 | — |
-| A03 | en | 0 / 7 / 0 / 0 | — |
-| A03 | es | 1 / 6 / 0 / 0 | — |
-| A04 | en | 0 / 7 / 2 / 0 | 5, 9 |
-| A04 | es | 0 / 7 / 2 / 0 | 1, 9 |
-| A05 | en | 1 / 3 / 4 / 0 | 4, 5, 7, 8 |
-| A05 | es | 0 / 7 / 1 / 0 | 8 |
-| A06 | en | 1 / 5 / 2 / 0 | 2, 8 |
-| A06 | es | 1 / 7 / 0 / 0 | — |
-| A07 | en | 2 / 4 / 3 / 0 | 4, 8, 9 |
-| A07 | es | 1 / 4 / 4 / 0 | 5, 6, 7, 9 |
-| A08 | en | 0 / 7 / 1 / 0 | 8 |
-| A08 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
-| A09 | en | 0 / 1 / 7 / 0 | 2, 3, 4, 5, 6, 7, 8 |
+| A01 | es | 8 / 0 / 0 / 0 | — |
+| A02 | en | 7 / 0 / 1 / 0 | 5 |
+| A02 | es | 8 / 0 / 0 / 0 | — |
+| A03 | en | 7 / 0 / 0 / 0 | — |
+| A03 | es | 7 / 0 / 0 / 0 | — |
+| A04 | en | 7 / 0 / 2 / 0 | 5, 9 |
+| A04 | es | 7 / 0 / 2 / 0 | 1, 9 |
+| A05 | en | 4 / 0 / 4 / 0 | 4, 5, 7, 8 |
+| A05 | es | 7 / 0 / 1 / 0 | 8 |
+| A06 | en | 6 / 0 / 2 / 0 | 2, 8 |
+| A06 | es | 8 / 0 / 0 / 0 | — |
+| A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
+| A07 | es | 5 / 0 / 4 / 0 | 5, 6, 7, 9 |
+| A08 | en | 7 / 0 / 1 / 0 | 8 |
+| A08 | es | 1 / 2 / 5 / 0 | 3, 4, 5, 6, 7 |
+| A09 | en | 1 / 3 / 4 / 0 | 3, 6, 7, 8 |
 | A09 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A10 | es | 2 / 0 / 6 / 0 | 1, 2, 3, 4, 7, 8 |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 6, 7, 8 |
-| A12 | en | 1 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 7, 8, 9, 10 |
+| A12 | en | 1 / 2 / 7 / 0 | 2, 3, 5, 7, 8, 9, 10 |
 | A12 | es | 2 / 0 / 8 / 0 | 3, 4, 5, 6, 7, 8, 9, 10 |
 | A13 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A13 | es | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
@@ -167,20 +174,102 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A01#s6@en | Ani b'metziut: The Awareness of Existing | Live — verified record |
 | A01#s7@en | Emunah Is Direct Foundational Awareness Not Proof | Live — verified record |
 | A01#s8@en | Living Within the Infinite Space of Hamakom | Live — verified record |
+| A01#s1@es | Palabras familiares y la búsqueda de claridad | Live — verified record |
+| A01#s2@es | Cómo Daat construye un mundo lógico | Live — verified record |
+| A01#s3@es | Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva | Live — verified record |
 | A01#s4@es | Axiomas: Los cimientos de nuestro mundo mental | Live — verified record |
 | A01#s5@es | Colocar objetos conocidos en el escenario de la conciencia | Live — verified record |
 | A01#s6@es | Ani b'metziut: La conciencia de existir | Live — verified record |
+| A01#s7@es | La Emunah es una conciencia fundacional directa, no una prueba | Live — verified record |
+| A01#s8@es | Viviendo dentro del espacio infinito de Hamakom | Live — verified record |
 | A02#s1@en | Creating the Character and the World: The Thought Experiment | Live — verified record |
+| A02#s2@en | The Search for the Creator: A Fundamental Error | Live — verified record |
+| A02#s3@en | Defining the Infinite: The Danger of Finite Terms | Live — verified record |
+| A02#s4@en | Revelation as a Filtered Expression | Live — verified record |
+| A02#s6@en | Understanding 'Sham' as Beyond the Coordinate | Live — verified record |
 | A02#s7@en | The Frame of Reality: Olam, Shanah, and Nefesh | Live — verified record |
+| A02#s8@en | Dependence Without Divinization | Live — verified record |
+| A02#s1@es | Creando al personaje y al mundo: El experimento mental | Live — verified record |
+| A02#s2@es | La búsqueda del Creador: Un error fundamental | Live — verified record |
+| A02#s3@es | Definiendo lo infinito: El peligro de los términos finitos | Live — verified record |
+| A02#s4@es | La revelación como una expresión filtrada | Live — verified record |
+| A02#s5@es | Poniendo a prueba la presencia de Hashem | Live — verified record |
+| A02#s6@es | Entendiendo 'Sham' como más allá de la coordenada | Live — verified record |
 | A02#s7@es | El marco de la realidad: Olam, Shaná y Nefesh | Live — verified record |
+| A02#s8@es | Dependencia sin divinización | Live — verified record |
+| A03#s1@en | The Flawed Language of Divine Knowledge | Live — verified record |
+| A03#s2@en | Hashem Existing Outside the Temporal Framework | Live — verified record |
+| A03#s3@en | Power Defined by Perfect Eternal Will | Live — verified record |
+| A03#s4@en | Boundaries and the Choice of Self-Limitation | Live — verified record |
+| A03#s5@en | Conditional Decisions and a Unified Reality | Live — verified record |
+| A03#s6@en | The Temporal Error of Already Knowing | Live — verified record |
+| A03#s7@en | Divine Knowledge and Genuine Human Agency | Live — verified record |
+| A03#s1@es | El lenguaje defectuoso del conocimiento divino | Live — verified record |
+| A03#s2@es | Hashem existiendo fuera del marco temporal | Live — verified record |
 | A03#s3@es | Poder definido por la voluntad eterna perfecta | Live — verified record |
+| A03#s4@es | Límites y la elección de la autolimitación | Live — verified record |
+| A03#s5@es | Decisiones condicionales y una realidad unificada | Live — verified record |
+| A03#s6@es | El error temporal de saber ya | Live — verified record |
+| A03#s7@es | Conocimiento divino y agencia humana genuina | Live — verified record |
+| A04#s1@en | Angles on a Singular Reality | Live — verified record |
+| A04#s2@en | The Vocabulary of Action Versus Essence | Live — verified record |
+| A04#s3@en | Shalem: The Affirmative Center | Live — verified record |
+| A04#s4@en | The Implications of Change and Limitation | Live — verified record |
+| A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | Live — verified record |
+| A04#s7@en | Divine Will as Complete from the Outset | Live — verified record |
+| A04#s8@en | Preparing the Ground for Purpose and Creation | Live — verified record |
+| A04#s2@es | El vocabulario de la acción frente a la esencia | Live — verified record |
+| A04#s3@es | Shalem: El centro afirmativo | Live — verified record |
+| A04#s4@es | Las implicaciones del cambio y la limitación | Live — verified record |
+| A04#s5@es | Más allá del temperamento secuencial | Live — verified record |
+| A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | Live — verified record |
+| A04#s7@es | La voluntad divina como completa desde el principio | Live — verified record |
+| A04#s8@es | Preparando el terreno para el propósito y la creación | Live — verified record |
+| A05#s1@en | The Necessary Reality | Live — verified record |
 | A05#s2@en | Reality Requires a Source | Live — verified record |
+| A05#s3@en | Beyond the Domino Effect | Live — verified record |
+| A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | Live — verified record |
+| A05#s1@es | La Realidad Necesaria | Live — verified record |
+| A05#s2@es | La realidad requiere una fuente | Live — verified record |
+| A05#s3@es | Más allá del efecto dominó | Live — verified record |
+| A05#s4@es | La corriente constante del ser | Live — verified record |
+| A05#s5@es | El pulso ininterrumpido de la creación | Live — verified record |
+| A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | Live — verified record |
+| A05#s7@es | El regalo de la existencia | Live — verified record |
+| A06#s1@en | The Immutability of the Divine Plan | Live — verified record |
 | A06#s3@en | The Reflexive Nature of Tefilah | Live — verified record |
+| A06#s4@en | Aligning Requests with Our Unique Mission | Live — verified record |
+| A06#s5@en | A changed person occupies a different relation to the same divine plan. | Live — verified record |
+| A06#s6@en | Preventive Tefilah and Internal Awakening | Live — verified record |
+| A06#s7@en | Prayer as Real Speech and Internal Movement | Live — verified record |
+| A06#s1@es | La inmutabilidad del Plan Divino | Live — verified record |
+| A06#s2@es | La ilusión del buzón de sugerencias divino | Live — verified record |
+| A06#s3@es | La naturaleza reflexiva de la Tefilah | Live — verified record |
+| A06#s4@es | Alinear nuestras peticiones con nuestra misión única | Live — verified record |
+| A06#s5@es | Una persona transformada ocupa una relación distinta frente al mismo plan divino. | Live — verified record |
 | A06#s6@es | Tefilah preventiva y despertar interno | Live — verified record |
+| A06#s7@es | La oración como discurso real y movimiento interno | Live — verified record |
+| A06#s8@es | Validating Experience in Prayer | Live — verified record |
+| A07#s1@en | The Complexity of Human Perception | Live — verified record |
+| A07#s2@en | The Intricate Architecture of Human Experience | Live — verified record |
+| A07#s3@en | Pshitut: Hashem’s Absolute Simplicity | Live — verified record |
+| A07#s5@en | The Necessity of Unity | Live — verified record |
 | A07#s6@en | The Singularity Beyond Limitation | Live — verified record |
 | A07#s7@en | Defining the Realm of the Nonphysical | Live — verified record |
+| A07#s1@es | La complejidad de la percepción humana | Live — verified record |
+| A07#s2@es | La intrincada arquitectura de la experiencia humana | Live — verified record |
+| A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | Live — verified record |
+| A07#s4@es | La unidad del pensamiento y la creación | Live — verified record |
 | A07#s8@es | Distinguiendo reinos: el físico, el espiritual y la Fuente Divina | Live — verified record |
+| A08#s1@en | The Absolute Self-Sufficiency of Hashem | Live — verified record |
+| A08#s2@en | Creation is for the recipient's good. | Live — verified record |
+| A08#s3@en | The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure | Live — verified record |
+| A08#s4@en | Why not create the person already perfected? | Live — verified record |
+| A08#s5@en | The Architecture of Human Development: A Divine Design | Live — verified record |
+| A08#s6@en | The Bread of Shame: Why Free Gifts Can Feel Empty | Live — verified record |
+| A08#s7@en | Earned Development Changes What the Receiver Is | Live — verified record |
 | A08#s8@es | El alcance infinito de una misión singular | Live — verified record |
+| A09#s1@en | The Impossibility of a Granted Independence | Live — verified record |
 | A10#s5@es | Los límites pueden dar forma en lugar de solo privar. | Live — verified record |
 | A10#s6@es | La arquitectura interna de la hospitalidad | Live — verified record |
 | A11#s5@es | El mapa arquitectónico de la existencia | Live — verified record |

@@ -1538,5 +1538,137 @@
     "file": "A09_s1@en.mp3",
     "duration_seconds": 82.44,
     "sha256": "5960ab1553a6ad9701e1c3ec5be3b860870ebe81eb347afacb2695ac0eed583b"
+  },
+  {
+    "section_key": "A08#s1@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C006"
+    ],
+    "source_language": "es",
+    "start": 573.55,
+    "end": 602.85,
+    "label": "La existencia de Hashem no depende de la creación",
+    "lesson_key": "A08",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La autosuficiencia absoluta de Hashem",
+    "file": "A08_s1@es.mp3",
+    "duration_seconds": 29.352,
+    "sha256": "6817ae533cf8f7ea48f6bf28fbabf308e8e77db753ed5196f2d714ee3e2db99c"
+  },
+  {
+    "section_key": "A08#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C007"
+    ],
+    "source_language": "es",
+    "start": 646.14,
+    "end": 676.19,
+    "label": "El bien de la creación es para quien lo recibe",
+    "lesson_key": "A08",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La creación es para el bien del receptor.",
+    "file": "A08_s2@es.mp3",
+    "duration_seconds": 30.12,
+    "sha256": "5ea373211b7e01837ee1dc0d00f280d15858e6940a40d871d5e529bb3da9bcf6"
+  },
+  {
+    "section_key": "A09#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C051"
+    ],
+    "source_language": "en",
+    "start": 4883.53,
+    "end": 4911.78,
+    "label": "An apology under pressure is not your own act",
+    "lesson_key": "A09",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Hollow Echo of Compulsion",
+    "file": "A09_s2@en.mp3",
+    "duration_seconds": 28.32,
+    "sha256": "a7127d220567b86df80aeb0b9be879ff3743455f58e404cd3be555d01306de80"
+  },
+  {
+    "section_key": "A09#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C037",
+      "T33-C038"
+    ],
+    "source_language": "en",
+    "start": 3678.59,
+    "end": 3771.1,
+    "label": "Why genuine agency includes the risk of getting it wrong",
+    "routing_note": "The ledger routes this stretch to A02/A08, but the speaker explicitly ties the power to undo development to genuine human agency, the central claim of A09 section 4.",
+    "lesson_key": "A09",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The possibility of self-damage is not incidental to agency",
+    "file": "A09_s4@en.mp3",
+    "duration_seconds": 92.568,
+    "sha256": "c4cb22a3fd602a9f70cf8422c9ea687724f68264a88ec1569265ca0d24d7e18a"
+  },
+  {
+    "section_key": "A09#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C039"
+    ],
+    "source_language": "en",
+    "start": 3897.47,
+    "end": 3942.72,
+    "label": "Choosing what is good rather than pursuing immediate gain",
+    "routing_note": "T33-C039 routes to A03, but this passage applies constructive choice to daily discretionary decisions in the exact terms of A09 section 5.",
+    "lesson_key": "A09",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Choosing Construction When Destruction is Possible",
+    "file": "A09_s5@en.mp3",
+    "duration_seconds": 45.312,
+    "sha256": "f5d31220c5566b11b5a62f147e4224c13d97b68925d5336e408a4ae0ff1c8b62"
+  },
+  {
+    "section_key": "A12#s1@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C001",
+      "T31-C002"
+    ],
+    "source_language": "en",
+    "start": 50.13,
+    "end": 98.38,
+    "label": "The straits of the sea as an inner limit",
+    "lesson_key": "A12",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Straits of the Soul: Metzar Yam",
+    "file": "A12_s1@en.mp3",
+    "duration_seconds": 48.312,
+    "sha256": "e8eef939d9febfb78af598007b1220f2924ffd1796b1234e77b455e293118c89"
+  },
+  {
+    "section_key": "A12#s4@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C005",
+      "T31-C006",
+      "T31-C007"
+    ],
+    "source_language": "en",
+    "start": 454.13,
+    "end": 632.27,
+    "label": "Avraham and Sarah: when childhood meets its first limit",
+    "lesson_key": "A12",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Childhood Encounter with Limitation",
+    "file": "A12_s4@en.mp3",
+    "duration_seconds": 178.2,
+    "sha256": "6026404f4af2b25b6cdc84f966e8c1323e0fbdbd4eafa0b91858a4ba63f78529"
   }
 ]
