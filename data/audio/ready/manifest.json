@@ -1068,5 +1068,475 @@
     "file": "A06_s6@en.mp3",
     "duration_seconds": 21.216,
     "sha256": "16a0987db464df879244ecaa4071b7732a3255623879da78340a69b7ec3e57bf"
+  },
+  {
+    "section_key": "A04#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C042",
+      "T33-C043"
+    ],
+    "source_language": "en",
+    "start": 4128.81,
+    "end": 4155.43,
+    "label": "Moving your piece, not rewriting the rules",
+    "lesson_key": "A04",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Consequence, Not Caprice: The Mechanics of Interaction",
+    "file": "A04_s6@en.mp3",
+    "duration_seconds": 26.688,
+    "sha256": "1dcc64643ada4b6c20f3f77ce6a7337ffabf4392c65f036e0bd639f52bb0913f"
+  },
+  {
+    "section_key": "A04#s8@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C014"
+    ],
+    "source_language": "en",
+    "start": 1349.45,
+    "end": 1393.94,
+    "label": "The will to reveal without needing to become complete",
+    "routing_note": "The lesson-specific explanation of actualized will lies in a larger stretch routed to A03.",
+    "lesson_key": "A04",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Preparing the Ground for Purpose and Creation",
+    "file": "A04_s8@en.mp3",
+    "duration_seconds": 44.544,
+    "sha256": "b1069dfc07d890ff67cec7b88b36d5631e16f2e7cbae4dce6c76bbc1837eb81e"
+  },
+  {
+    "section_key": "A05#s2@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C013"
+    ],
+    "source_language": "es",
+    "start": 1148.28,
+    "end": 1200.14,
+    "label": "Las leyes naturales necesitan una fuente",
+    "lesson_key": "A05",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La realidad requiere una fuente",
+    "file": "A05_s2@es.mp3",
+    "duration_seconds": 51.912,
+    "sha256": "373fa7e80130369911ba528ee49c32ff6d854e9c894f8dd54075664f3ef12b18"
+  },
+  {
+    "section_key": "A05#s7@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C016"
+    ],
+    "source_language": "es",
+    "start": 1344.48,
+    "end": 1413.6,
+    "label": "Reconocer el bien que recibimos",
+    "routing_note": "The section on freely offered gratitude is routed to A06 as prayer context; it matches this A05 gift/recognition passage.",
+    "lesson_key": "A05",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El regalo de la existencia",
+    "file": "A05_s7@es.mp3",
+    "duration_seconds": 69.168,
+    "sha256": "d1f04bc291c77b73e475c26507933f6dd3059ed0247fa9064f40f5df5bfe5f32"
+  },
+  {
+    "section_key": "A06#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C046"
+    ],
+    "source_language": "en",
+    "start": 4441.7,
+    "end": 4464.63,
+    "label": "Prayer changes what you do, not the Divine plan",
+    "lesson_key": "A06",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Immutability of the Divine Plan",
+    "file": "A06_s1@en.mp3",
+    "duration_seconds": 22.992,
+    "sha256": "ac6cfd6d5178c776e45978573acf24b392034d11c08f561b5e9de1730cf7d94e"
+  },
+  {
+    "section_key": "A06#s4@es",
+    "source": "T08",
+    "chunks": [
+      "T08-C010"
+    ],
+    "source_language": "es",
+    "start": 911.76,
+    "end": 1029.17,
+    "label": "Poner la fuerza donde está tu misión",
+    "lesson_key": "A06",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Alinear nuestras peticiones con nuestra misión única",
+    "file": "A06_s4@es.mp3",
+    "duration_seconds": 117.48,
+    "sha256": "2aa66714697a1e670fbbfabd9bd8acf9953d1c02d78ed6abbd2b20b555207fc7"
+  },
+  {
+    "section_key": "A06#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C043"
+    ],
+    "source_language": "en",
+    "start": 4231.01,
+    "end": 4260.14,
+    "label": "How speaking a prayer changes what you do",
+    "lesson_key": "A06",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Prayer as Real Speech and Internal Movement",
+    "file": "A06_s7@en.mp3",
+    "duration_seconds": 29.184,
+    "sha256": "3ed299c81e9634118f6c720ab7364b17dbea700e3cead8b1005016f9aadf0cd7"
+  },
+  {
+    "section_key": "A06#s7@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C014",
+      "T02-C015"
+    ],
+    "source_language": "es",
+    "start": 1101.89,
+    "end": 1146.16,
+    "label": "El reconocimiento que cambia a quien reza",
+    "lesson_key": "A06",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La oración como discurso real y movimiento interno",
+    "file": "A06_s7@es.mp3",
+    "duration_seconds": 44.328,
+    "sha256": "8a88c474b6c5e5693f6964a3010077681bef519784514ed3587a84e6e6c98840"
+  },
+  {
+    "section_key": "A06#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C016",
+      "T02-C017"
+    ],
+    "source_language": "es",
+    "start": 1414.55,
+    "end": 1436.89,
+    "label": "Modim: la gratitud como parte de la tefilá",
+    "lesson_key": "A06",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Validating Experience in Prayer",
+    "file": "A06_s8@es.mp3",
+    "duration_seconds": 22.392,
+    "sha256": "137d8bab2fdc9315fbd88d580d8d367b9ec1ae081cb6cf9d4a9a43544dd177b2"
+  },
+  {
+    "section_key": "A07#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C007"
+    ],
+    "source_language": "en",
+    "start": 719.09,
+    "end": 808.99,
+    "label": "What has to happen for you to see",
+    "lesson_key": "A07",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Complexity of Human Perception",
+    "file": "A07_s1@en.mp3",
+    "duration_seconds": 89.952,
+    "sha256": "5f77c9f7f1ddc13b699bdd50217bf67b65c8973e8ed4f287bf755bb701c248d2"
+  },
+  {
+    "section_key": "A07#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C008"
+    ],
+    "source_language": "en",
+    "start": 810.4,
+    "end": 853.74,
+    "label": "A human being is made of parts and stages",
+    "routing_note": "The physical architecture example begins a larger ledger chunk routed to A04.",
+    "lesson_key": "A07",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Intricate Architecture of Human Experience",
+    "file": "A07_s2@en.mp3",
+    "duration_seconds": 43.392,
+    "sha256": "6446d07df3af6e0f283b41be118bc98d17baae653a361df444c9600f3407cd13"
+  },
+  {
+    "section_key": "A07#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C009",
+      "T33-C010"
+    ],
+    "source_language": "en",
+    "start": 938.73,
+    "end": 1035.94,
+    "label": "What simplicity means beyond our separate faculties",
+    "lesson_key": "A07",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Pshitut: Hashem’s Absolute Simplicity",
+    "file": "A07_s3@en.mp3",
+    "duration_seconds": 97.272,
+    "sha256": "d6410ad10e56b27f92028ba7c7744d31141640d972d6370b3ad0968fe1644ed9"
+  },
+  {
+    "section_key": "A07#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C011"
+    ],
+    "source_language": "en",
+    "start": 1059.53,
+    "end": 1127.73,
+    "label": "Why there cannot be two complete realities",
+    "routing_note": "The ledger groups the argument for unity with another A05 source argument.",
+    "lesson_key": "A07",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Necessity of Unity",
+    "file": "A07_s5@en.mp3",
+    "duration_seconds": 68.256,
+    "sha256": "5a7632bba0d5feb66219d9ac3f78453017c952306bed409c474e9e1e3ccaef56"
+  },
+  {
+    "section_key": "A08#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C016",
+      "T33-C017"
+    ],
+    "source_language": "en",
+    "start": 1544.48,
+    "end": 1613.12,
+    "label": "Creation is not something Hashem needed",
+    "routing_note": "The excerpt continues the dependence distinction in the mapped A08 source; these nearby chunks are routed to different lessons.",
+    "lesson_key": "A08",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Absolute Self-Sufficiency of Hashem",
+    "file": "A08_s1@en.mp3",
+    "duration_seconds": 68.688,
+    "sha256": "8a7ec842c35f44dff688372b8b5717b672b96f20ed962e75cc2344b49d3fc0b9"
+  },
+  {
+    "section_key": "A08#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C024"
+    ],
+    "source_language": "en",
+    "start": 2222.15,
+    "end": 2268.53,
+    "label": "Creation makes a receiver for the greatest good",
+    "lesson_key": "A08",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Creation is for the recipient's good.",
+    "file": "A08_s2@en.mp3",
+    "duration_seconds": 46.44,
+    "sha256": "11705c425bd84db7c6c3c37df3f202263b47da39f16f891fcaa980813eea008a"
+  },
+  {
+    "section_key": "A08#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C024",
+      "T33-C025",
+      "T33-C026"
+    ],
+    "source_language": "en",
+    "start": 2272.62,
+    "end": 2371.1,
+    "label": "Spiritual closeness means resemblance",
+    "lesson_key": "A08",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+    "file": "A08_s3@en.mp3",
+    "duration_seconds": 98.544,
+    "sha256": "9ccf68ad32d17460ce6eb3bbacd50b330ae73f414cef8c28f0fb8fae117c1add"
+  },
+  {
+    "section_key": "A08#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C034"
+    ],
+    "source_language": "en",
+    "start": 3189.58,
+    "end": 3256.58,
+    "label": "Why creating us already perfect would be artificial",
+    "routing_note": "The ledger routes this longer section to A05 independence; this explicit question and answer matches A08.",
+    "lesson_key": "A08",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Why not create the person already perfected?",
+    "file": "A08_s4@en.mp3",
+    "duration_seconds": 67.056,
+    "sha256": "a2f77e967be367a220770cbf62133d2a7c78e9d3e2c258a643ecba56f6c5512e"
+  },
+  {
+    "section_key": "A08#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C034",
+      "T33-C035"
+    ],
+    "source_language": "en",
+    "start": 3331.03,
+    "end": 3440.96,
+    "label": "A newborn starts a process of becoming",
+    "routing_note": "This development argument is part of the same original class discussion and is routed to A05 as supporting context.",
+    "lesson_key": "A08",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Architecture of Human Development: A Divine Design",
+    "file": "A08_s5@en.mp3",
+    "duration_seconds": 109.992,
+    "sha256": "39bbd6b7855fef3d4909407f7fe3a42b76b5a128f9e7c8cc76558f85514a34f9"
+  },
+  {
+    "section_key": "A08#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C035"
+    ],
+    "source_language": "en",
+    "start": 3442.02,
+    "end": 3539.23,
+    "label": "What we become cannot be given from the outside",
+    "routing_note": "This part of the mapped recording explains earned development; the longer chunk is routed to A05.",
+    "lesson_key": "A08",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Earned Development Changes What the Receiver Is",
+    "file": "A08_s7@en.mp3",
+    "duration_seconds": 97.272,
+    "sha256": "98336ac37b06b7129f5c2f57870ca9ac4976c15aac0050100e80dc584adef499"
+  },
+  {
+    "section_key": "A07#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C020"
+    ],
+    "source_language": "es",
+    "start": 1684.09,
+    "end": 1742.58,
+    "label": "Cuántos pasos hacen falta para ver",
+    "lesson_key": "A07",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La complejidad de la percepción humana",
+    "file": "A07_s1@es.mp3",
+    "duration_seconds": 58.56,
+    "sha256": "d4a89960c318622bd66b4ff135e50406a6f94aa4b67ad3857df368680ba82760"
+  },
+  {
+    "section_key": "A07#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C009"
+    ],
+    "source_language": "es",
+    "start": 806.72,
+    "end": 858.0,
+    "label": "Del tímpano al sonido: una cadena de dependencias",
+    "lesson_key": "A07",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La intrincada arquitectura de la experiencia humana",
+    "file": "A07_s2@es.mp3",
+    "duration_seconds": 51.336,
+    "sha256": "db10e21c3f07c3b096ba236a6260534636daa444acceed43acf90b37d6841c6d"
+  },
+  {
+    "section_key": "A07#s3@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C020",
+      "T02-C021"
+    ],
+    "source_language": "es",
+    "start": 1742.58,
+    "end": 1813.54,
+    "label": "Hashem no necesita órganos ni procesos",
+    "lesson_key": "A07",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Pshitut: La simplicidad absoluta de Hashem",
+    "file": "A07_s3@es.mp3",
+    "duration_seconds": 71.016,
+    "sha256": "3871e98d6dbd3bfe5ca61f1fdb584982e80953bb05af10947400187b9664ee6c"
+  },
+  {
+    "section_key": "A07#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C010"
+    ],
+    "source_language": "es",
+    "start": 888.62,
+    "end": 996.81,
+    "label": "Para Hashem, imaginar y crear no son pasos separados",
+    "lesson_key": "A07",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La unidad del pensamiento y la creación",
+    "file": "A07_s4@es.mp3",
+    "duration_seconds": 108.24,
+    "sha256": "296ae3e6e53d0c205eca99dc8a313d19123cf3f232b8780ece5c81cfc567675a"
+  },
+  {
+    "section_key": "A08#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C032",
+      "T33-C033"
+    ],
+    "source_language": "en",
+    "start": 2994.19,
+    "end": 3054.18,
+    "label": "The bread of shame: why receiving was not enough",
+    "lesson_key": "A08",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+    "file": "A08_s6@en.mp3",
+    "duration_seconds": 60.048,
+    "sha256": "525df5634bded49542a96bd7f169c2def2e040c3059fc5e1ec55994436595d92"
+  },
+  {
+    "section_key": "A09#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C029",
+      "T33-C030"
+    ],
+    "source_language": "en",
+    "start": 2703.42,
+    "end": 2785.81,
+    "label": "Independence cannot be granted from outside",
+    "routing_note": "The larger discussion is routed to A08, but the explicitly stated definition of independence is the A09 opening argument.",
+    "lesson_key": "A09",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Impossibility of a Granted Independence",
+    "file": "A09_s1@en.mp3",
+    "duration_seconds": 82.44,
+    "sha256": "5960ab1553a6ad9701e1c3ec5be3b860870ebe81eb347afacb2695ac0eed583b"
   }
 ]
