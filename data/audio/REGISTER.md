@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **27** ready to import · **149** not cut yet.
+**398** section-language slots · **222** verified live records · **38** ready to import · **138** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -64,6 +64,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A05#s1@en | The Necessary Reality | [A05_s1@en.mp3](ready/A05_s1@en.mp3) | T33 6:50.980–8:01.700 (T33-C004) | 70.776 | Live — verified record |
 | A05#s3@en | Beyond the Domino Effect | [A05_s3@en.mp3](ready/A05_s3@en.mp3) | T33 3:13.890–4:52.290 (T33-C001, T33-C002) | 98.448 | Live — verified record |
 | A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | [A05_s6@en.mp3](ready/A05_s6@en.mp3) | T33 5:46.910–6:34.970 (T33-C003) | 48.120 | Live — verified record |
+| A05#s8@en | The Pulse of the Present: Emunah as Constant Connection | [A05_s8@en.mp3](ready/A05_s8@en.mp3) | T30 4:23.220–5:22.510 (T30-C003) | 59.352 | Ready to import |
 | A05#s1@es | La Realidad Necesaria | [A05_s1@es.mp3](ready/A05_s1@es.mp3) | T02 13:22.990–13:59.260 (T02-C010) | 36.336 | Live — verified record |
 | A05#s2@es | La realidad requiere una fuente | [A05_s2@es.mp3](ready/A05_s2@es.mp3) | T09 19:08.280–20:00.140 (T09-C013) | 51.912 | Live — verified record |
 | A05#s3@es | Más allá del efecto dominó | [A05_s3@es.mp3](ready/A05_s3@es.mp3) | T02 13:59.270–14:30.390 (T02-C010, T02-C011) | 31.176 | Live — verified record |
@@ -91,6 +92,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Live — verified record |
 | A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Live — verified record |
 | A07#s4@es | La unidad del pensamiento y la creación | [A07_s4@es.mp3](ready/A07_s4@es.mp3) | T12 14:48.620–16:36.810 (T12-C010) | 108.240 | Live — verified record |
+| A07#s7@es | Definiendo el reino de lo no físico | [A07_s7@es.mp3](ready/A07_s7@es.mp3) | T22 39:45.550–40:47.140 (T22-C030) | 61.656 | Ready to import |
 | A08#s1@en | The Absolute Self-Sufficiency of Hashem | [A08_s1@en.mp3](ready/A08_s1@en.mp3) | T33 25:44.480–26:53.120 (T33-C016, T33-C017) | 68.688 | Live — verified record |
 | A08#s2@en | Creation is for the recipient's good. | [A08_s2@en.mp3](ready/A08_s2@en.mp3) | T33 37:02.150–37:48.530 (T33-C024) | 46.440 | Live — verified record |
 | A08#s3@en | The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure | [A08_s3@en.mp3](ready/A08_s3@en.mp3) | T33 37:52.620–39:31.100 (T33-C024, T33-C025, T33-C026) | 98.544 | Live — verified record |
@@ -126,7 +128,9 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A11#s3@es | El Plan Maestro del Arquitecto Divino | [A11_s3@es.mp3](ready/A11_s3@es.mp3) | T23 3:10.000–3:26.950 (T23-C002, T23-C003) | 17.016 | Live — verified record |
 | A11#s4@es | La arquitectura de la existencia: La Torá como código subyacente | [A11_s4@es.mp3](ready/A11_s4@es.mp3) | T23 3:28.230–4:14.380 (T23-C003) | 46.200 | Live — verified record |
 | A11#s6@es | El Mapa Interior de la Parashá | [A11_s6@es.mp3](ready/A11_s6@es.mp3) | T23 1:19.790–2:20.750 (T23-C001, T23-C002) | 61.008 | Live — verified record |
+| A11#s8@es | Mapeando el diseño interior | [A11_s8@es.mp3](ready/A11_s8@es.mp3) | T23 7:51.150–8:34.000 (T23-C006) | 42.912 | Ready to import |
 | A12#s1@en | The Straits of the Soul: Metzar Yam | [A12_s1@en.mp3](ready/A12_s1@en.mp3) | T31 0:50.130–1:38.380 (T31-C001, T31-C002) | 48.312 | Live — verified record |
+| A12#s2@en | The Ocean: Our First Glimpse of the Infinite | [A12_s2@en.mp3](ready/A12_s2@en.mp3) | T31 0:22.160–0:43.590 (T31-C001) | 21.480 | Ready to import |
 | A12#s4@en | The Childhood Encounter with Limitation | [A12_s4@en.mp3](ready/A12_s4@en.mp3) | T31 7:34.130–10:32.270 (T31-C005, T31-C006, T31-C007) | 178.200 | Live — verified record |
 | A12#s5@en | The Weight of Names and the Fragility of Vision | [A12_s5@en.mp3](ready/A12_s5@en.mp3) | T32 5:18.560–5:40.230 (T32-C003) | 21.720 | Live — verified record |
 | A12#s7@en | The Allure of Limitation | [A12_s7@en.mp3](ready/A12_s7@en.mp3) | T32 16:54.490–18:44.390 (T32-C009, T32-C010, T32-C011) | 109.968 | Live — verified record |
@@ -152,6 +156,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s2@es | El dolor de desprenderse de una piel falsa | [A13_s2@es.mp3](ready/A13_s2@es.mp3) | T23 49:53.910–51:15.100 (T23-C032, T23-C033) | 81.240 | Live — verified record |
 | A13#s3@es | El camino de la minoría: Despertar y elección | [A13_s3@es.mp3](ready/A13_s3@es.mp3) | T23 51:15.100–51:43.580 (T23-C033) | 28.536 | Live — verified record |
 | A13#s4@es | Revolución interna a través de la oración | [A13_s4@es.mp3](ready/A13_s4@es.mp3) | T23 48:27.350–48:50.550 (T23-C032) | 23.256 | Live — verified record |
+| A13#s5@es | El terror de la transformación | [A13_s5@es.mp3](ready/A13_s5@es.mp3) | T23 49:53.910–50:34.390 (T23-C033) | 40.536 | Ready to import |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
 | A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Ready to import |
@@ -179,6 +184,10 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A17#s3@es | Distinguiendo la correlación de la causalidad | [A17_s3@es.mp3](ready/A17_s3@es.mp3) | T39 9:53.880–11:31.990 (T39-C008, T39-C009) | 98.160 | Live — verified record |
 | A17#s4@es | La arquitectura de la imaginación: Aprovechando el Dimyon | [A17_s4@es.mp3](ready/A17_s4@es.mp3) | T39 14:56.160–15:22.220 (T39-C011, T39-C012) | 26.112 | Live — verified record |
 | A17#s5@es | La arquitectura de nuestro reino interior | [A17_s5@es.mp3](ready/A17_s5@es.mp3) | T39 16:46.730–18:26.840 (T39-C013) | 100.176 | Live — verified record |
+| A17#s6@es | Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales | [A17_s6@es.mp3](ready/A17_s6@es.mp3) | T39 57:51.320–58:14.110 (T39-C042) | 22.848 | Ready to import |
+| A17#s7@es | El Orden Melech: Moach, Lev, Kaved | [A17_s7@es.mp3](ready/A17_s7@es.mp3) | T39 57:36.190–57:51.290 (T39-C042) | 15.168 | Ready to import |
+| A17#s8@es | Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza | [A17_s8@es.mp3](ready/A17_s8@es.mp3) | T39 34:43.760–35:08.550 (T39-C026) | 24.840 | Ready to import |
+| A17#s9@es | La arquitectura de la justificación retrospectiva | [A17_s9@es.mp3](ready/A17_s9@es.mp3) | T39 58:14.230–58:57.520 (T39-C043) | 43.344 | Ready to import |
 | A18#s1@es | El niño interior: semillas de estabilidad | [A18_s1@es.mp3](ready/A18_s1@es.mp3) | T39 21:37.320–23:51.580 (T39-C016, T39-C017) | 134.328 | Live — verified record |
 | A18#s2@es | La naturaleza dual del dolor: Deficiencia frente a disminución | [A18_s2@es.mp3](ready/A18_s2@es.mp3) | T36 15:40.790–17:30.770 (T36-C010, T36-C011) | 110.040 | Live — verified record |
 | A18#s3@es | Diálogo imaginativo y justicia: El juicio interno | [A18_s3@es.mp3](ready/A18_s3@es.mp3) | T39 44:08.310–45:22.990 (T39-C032, T39-C033) | 74.736 | Live — verified record |
@@ -187,7 +196,9 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A18#s6@es | Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción | [A18_s6@es.mp3](ready/A18_s6@es.mp3) | T36 17:41.480–18:18.160 (T36-C011) | 36.744 | Live — verified record |
 | A18#s7@es | El Reshimu: Aceptando su pieza de rompecabezas única | [A18_s7@es.mp3](ready/A18_s7@es.mp3) | T38 19:10.230–20:57.610 (T38-C014, T38-C015, T38-C016) | 107.448 | Live — verified record |
 | A18#s8@es | Honrando su diseño: Aceptación, responsabilidad y propósito | [A18_s8@es.mp3](ready/A18_s8@es.mp3) | T38 23:56.930–24:51.070 (T38-C018, T38-C019) | 54.192 | Live — verified record |
+| A18#s9@es | La arquitectura del esfuerzo: Más allá de las apariencias superficiales | [A18_s9@es.mp3](ready/A18_s9@es.mp3) | T38 15:47.230–16:46.470 (T38-C013, T38-C014) | 59.304 | Ready to import |
 | A18#s10@es | Reentrenando la lente: Más allá del hábito de la crítica | [A18_s10@es.mp3](ready/A18_s10@es.mp3) | T22 23:59.260–24:59.740 (T22-C018, T22-C019) | 60.528 | Ready to import |
+| A18#s11@es | Redescubriendo fortalezas ocultas | [A18_s11@es.mp3](ready/A18_s11@es.mp3) | T38 51:48.810–53:07.930 (T38-C037, T38-C038) | 79.176 | Ready to import |
 | A19#s1@es | La realidad de la justicia humana | [A19_s1@es.mp3](ready/A19_s1@es.mp3) | T38 0:23.890–0:43.270 (T38-C001) | 19.440 | Live — verified record |
 | A19#s2@es | Las ondas expansivas de la agencia humana | [A19_s2@es.mp3](ready/A19_s2@es.mp3) | T38 1:25.300–2:09.950 (T38-C002) | 44.712 | Live — verified record |
 | A19#s3@es | Los ecos heredados de la elección | [A19_s3@es.mp3](ready/A19_s3@es.mp3) | T38 2:23.600–2:55.220 (T38-C002, T38-C003) | 31.680 | Live — verified record |
@@ -242,12 +253,12 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A03 | es | 7 / 0 / 0 / 0 | — |
 | A04 | en | 8 / 0 / 1 / 0 | 9 |
 | A04 | es | 7 / 0 / 2 / 0 | 1, 9 |
-| A05 | en | 6 / 0 / 2 / 0 | 7, 8 |
+| A05 | en | 6 / 1 / 1 / 0 | 7 |
 | A05 | es | 7 / 0 / 1 / 0 | 8 |
 | A06 | en | 6 / 0 / 2 / 0 | 2, 8 |
 | A06 | es | 8 / 0 / 0 / 0 | — |
 | A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
-| A07 | es | 5 / 0 / 4 / 0 | 5, 6, 7, 9 |
+| A07 | es | 5 / 1 / 3 / 0 | 5, 6, 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 8 / 0 / 0 / 0 | — |
 | A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
@@ -255,11 +266,11 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A10 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A11 | es | 6 / 0 / 2 / 0 | 7, 8 |
-| A12 | en | 8 / 0 / 2 / 0 | 2, 3 |
+| A11 | es | 6 / 1 / 1 / 0 | 7 |
+| A12 | en | 8 / 1 / 1 / 0 | 3 |
 | A12 | es | 10 / 0 / 0 / 0 | — |
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
-| A13 | es | 7 / 0 / 2 / 0 | 5, 9 |
+| A13 | es | 7 / 1 / 1 / 0 | 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A14 | es | 3 / 4 / 1 / 0 | 1 |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
@@ -267,9 +278,9 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A16 | es | 8 / 0 / 0 / 0 | — |
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| A17 | es | 5 / 0 / 4 / 0 | 6, 7, 8, 9 |
+| A17 | es | 5 / 4 / 0 / 0 | — |
 | A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
-| A18 | es | 8 / 1 / 2 / 0 | 9, 11 |
+| A18 | es | 8 / 3 / 0 / 0 | — |
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A19 | es | 7 / 1 / 2 / 0 | 9, 10 |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |

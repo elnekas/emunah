@@ -3919,5 +3919,207 @@
     "file": "S01_s4@es.mp3",
     "duration_seconds": 59.16,
     "sha256": "043b6fbc2c856c7ca1174d2635c7b3c1d95ac149c026de7d024157c3e9f5dd4f"
+  },
+  {
+    "section_key": "A05#s8@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C003"
+    ],
+    "source_language": "en",
+    "start": 263.22,
+    "end": 322.51,
+    "label": "Emunah as awareness of our relationship with reality in the present",
+    "lesson_key": "A05",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "The Pulse of the Present: Emunah as Constant Connection",
+    "file": "A05_s8@en.mp3",
+    "duration_seconds": 59.352,
+    "sha256": "94fa707366bd6e6748aaf6b391d0260e17033ee768cae16769eea8905048a4b8"
+  },
+  {
+    "section_key": "A11#s8@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C006"
+    ],
+    "source_language": "es",
+    "start": 471.15,
+    "end": 514.0,
+    "label": "Cómo reconocer al Faraón y a la serpiente en el mapa interior",
+    "routing_note": "The ledger routes this applied example to A12; T23 also maps to A11, and the speaker explicitly asks what these characters represent within us.",
+    "lesson_key": "A11",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Mapeando el diseño interior",
+    "file": "A11_s8@es.mp3",
+    "duration_seconds": 42.912,
+    "sha256": "8e1f7a9e3cc611e2108119c5e37d769ebcd5019af6d25be20cfe19f624a25af5"
+  },
+  {
+    "section_key": "A12#s2@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C001"
+    ],
+    "source_language": "en",
+    "start": 22.16,
+    "end": 43.59,
+    "label": "The open sea as a first experience of the infinite",
+    "lesson_key": "A12",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Ocean: Our First Glimpse of the Infinite",
+    "file": "A12_s2@en.mp3",
+    "duration_seconds": 21.48,
+    "sha256": "cf7f997a57d0a30f12a0751efa1f7b14cb805d4618fd0f95d1cd46f32f0aa89e"
+  },
+  {
+    "section_key": "A13#s5@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 2993.91,
+    "end": 3034.39,
+    "label": "Por qué salir de Egipto se siente como perder el mundo que conocías",
+    "lesson_key": "A13",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El terror de la transformación",
+    "file": "A13_s5@es.mp3",
+    "duration_seconds": 40.536,
+    "sha256": "cf9aca77ee13190804e4f50280a4e63402b7d1f243dd4f51a576031f6b64dc14"
+  },
+  {
+    "section_key": "A17#s6@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C042"
+    ],
+    "source_language": "es",
+    "start": 3471.32,
+    "end": 3494.11,
+    "label": "Cuando la sensación corporal toma el control y la mente inventa excusas",
+    "lesson_key": "A17",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales",
+    "file": "A17_s6@es.mp3",
+    "duration_seconds": 22.848,
+    "sha256": "7fac12662bec1ca6172a79b4ed5554554034087bf43b9124a24dbc1a97017c2d"
+  },
+  {
+    "section_key": "A17#s7@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C042"
+    ],
+    "source_language": "es",
+    "start": 3456.19,
+    "end": 3471.29,
+    "label": "Moach, Lev, Kaved: de la imaginación a la emoción y a la acción",
+    "lesson_key": "A17",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El Orden Melech: Moach, Lev, Kaved",
+    "file": "A17_s7@es.mp3",
+    "duration_seconds": 15.168,
+    "sha256": "8364f234d29cd2f37e86a08e3a6c283a0d9b9f5beed1dfbb34d0fd4b516df8ea"
+  },
+  {
+    "section_key": "A17#s8@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C026"
+    ],
+    "source_language": "es",
+    "start": 2083.76,
+    "end": 2108.55,
+    "label": "Considerar el miedo sin dejar que tome el control",
+    "routing_note": "The ledger routes the broader exchange to A18; this conclusion isolates the listening-before-governance principle described in A17.",
+    "lesson_key": "A17",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza",
+    "file": "A17_s8@es.mp3",
+    "duration_seconds": 24.84,
+    "sha256": "b834277eaf16e5420c9a1a91e60e3e1cd3c147cb67ddfcba70f10de7441b9e0f"
+  },
+  {
+    "section_key": "A17#s9@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C043"
+    ],
+    "source_language": "es",
+    "start": 3494.23,
+    "end": 3537.52,
+    "label": "La explicación intelectual puede llegar después de la reacción emocional",
+    "lesson_key": "A17",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La arquitectura de la justificación retrospectiva",
+    "file": "A17_s9@es.mp3",
+    "duration_seconds": 43.344,
+    "sha256": "a254632f9ad7895470967b8417d36a86268e6abce96e1bb9dc1b46b6a527addd"
+  },
+  {
+    "section_key": "A18#s9@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C013",
+      "T38-C014"
+    ],
+    "source_language": "es",
+    "start": 947.23,
+    "end": 1006.47,
+    "label": "Los taxistas y cómo cambia el significado del esfuerzo según el punto de partida",
+    "lesson_key": "A18",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+    "file": "A18_s9@es.mp3",
+    "duration_seconds": 59.304,
+    "sha256": "e6726bc801f663301075c80659d3f7f3be6bda4c613c9f3c357f702103af8956"
+  },
+  {
+    "section_key": "A18#s11@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C037",
+      "T38-C038"
+    ],
+    "source_language": "es",
+    "start": 3108.81,
+    "end": 3187.93,
+    "label": "Reconocer y cultivar los talentos que ya existen en ti",
+    "lesson_key": "A18",
+    "ordinal": 11,
+    "lang": "es",
+    "heading": "Redescubriendo fortalezas ocultas",
+    "file": "A18_s11@es.mp3",
+    "duration_seconds": 79.176,
+    "sha256": "2b435b73cd47a4b4cd50c9268dc21a3383610777842aced0acdcce7a7e1cd551"
+  },
+  {
+    "section_key": "A07#s7@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C030"
+    ],
+    "source_language": "es",
+    "start": 2385.55,
+    "end": 2447.14,
+    "label": "Los números y otras realidades que no ocupan un lugar físico",
+    "lesson_key": "A07",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Definiendo el reino de lo no físico",
+    "file": "A07_s7@es.mp3",
+    "duration_seconds": 61.656,
+    "sha256": "6cfaf28cdacc59bbf7c71b40d70a5e67241e8a102dc547cba6b3df93959e520c"
   }
 ]
