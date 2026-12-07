@@ -1,0 +1,225 @@
+[
+  {
+    "section_key": "A01#s1@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C001"
+    ],
+    "source_language": "es",
+    "start": 18.28,
+    "end": 96.75,
+    "label": "Palabras que creemos entender: ¿qué es la neshamá?",
+    "lesson_key": "A01",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Palabras familiares y la búsqueda de claridad",
+    "file": "A01_s1@es.mp3",
+    "duration_seconds": 78.528,
+    "sha256": "807370806336707be2510a5f1b407a4aa3f2e4d7851ac489d4fd564fbc4e2b98"
+  },
+  {
+    "section_key": "A01#s2@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C010",
+      "T25-C011",
+      "T25-C012"
+    ],
+    "source_language": "es",
+    "start": 887.9,
+    "end": 1047.4,
+    "label": "Cómo el daat convierte información en conocimiento",
+    "lesson_key": "A01",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Cómo Daat construye un mundo lógico",
+    "file": "A01_s2@es.mp3",
+    "duration_seconds": 159.552,
+    "sha256": "126a7c6836db1253e68c620cb0b1b702bf6f71957f32820bf75a1ab3bf602583"
+  },
+  {
+    "section_key": "A01#s3@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C014",
+      "T25-C015"
+    ],
+    "source_language": "es",
+    "start": 1236.0,
+    "end": 1411.34,
+    "label": "Dónde falla el daat: los ladrillos de paja",
+    "lesson_key": "A01",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+    "file": "A01_s3@es.mp3",
+    "duration_seconds": 175.392,
+    "sha256": "6a2dae8c9af26457849af10890e2ee788c1e363d34de4f053f9fff2da72515f2"
+  },
+  {
+    "section_key": "A01#s7@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C005",
+      "T25-C006"
+    ],
+    "source_language": "es",
+    "start": 408.27,
+    "end": 531.7,
+    "label": "Confiar y saber: el préstamo de cien dólares",
+    "lesson_key": "A01",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La Emunah es una conciencia fundacional directa, no una prueba",
+    "file": "A01_s7@es.mp3",
+    "duration_seconds": 123.48,
+    "sha256": "60ecbd6f387cf4f635bf0112459bc1c364cbe1766b11360310e37a4ea9967046"
+  },
+  {
+    "section_key": "A01#s8@es",
+    "source": "T04",
+    "chunks": [
+      "T04-C022"
+    ],
+    "source_language": "es",
+    "start": 1988.57,
+    "end": 2078.6,
+    "label": "Hamakom: la realidad que nos sostiene",
+    "lesson_key": "A01",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Viviendo dentro del espacio infinito de Hamakom",
+    "file": "A01_s8@es.mp3",
+    "duration_seconds": 90.096,
+    "sha256": "e59d15f53e676488180b102b67bdd708f2538e153dd577a9ad32f6e5c9a73b07"
+  },
+  {
+    "section_key": "A02#s2@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C005"
+    ],
+    "source_language": "en",
+    "start": 385.5,
+    "end": 475.66,
+    "label": "Dumbo looks for his maker in the world",
+    "lesson_key": "A02",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Search for the Creator: A Fundamental Error",
+    "file": "A02_s2@en.mp3",
+    "duration_seconds": 90.216,
+    "sha256": "7b3a0639204008c9758b80973ddbaca7da47a22b22138d307126728c6bfe24c6"
+  },
+  {
+    "section_key": "A02#s3@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C006"
+    ],
+    "source_language": "en",
+    "start": 521.08,
+    "end": 591.08,
+    "label": "The creator is not a thing inside the story",
+    "lesson_key": "A02",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Defining the Infinite: The Danger of Finite Terms",
+    "file": "A02_s3@en.mp3",
+    "duration_seconds": 70.056,
+    "sha256": "6ee5e47c52e85ff0434534c839da51cfddc3d37ebfc96dc67ea2f60030638ced"
+  },
+  {
+    "section_key": "A02#s4@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C009"
+    ],
+    "source_language": "en",
+    "start": 736.56,
+    "end": 804.0,
+    "label": "An appearance is not the one who appears",
+    "lesson_key": "A02",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Revelation as a Filtered Expression",
+    "file": "A02_s4@en.mp3",
+    "duration_seconds": 67.488,
+    "sha256": "e5e3e6b70dee13af333e71c9cb8f8f9dd0a71d2e34ac4771cc20c887b1f5342b"
+  },
+  {
+    "section_key": "A02#s6@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C006",
+      "T27-C007"
+    ],
+    "source_language": "en",
+    "start": 591.12,
+    "end": 669.85,
+    "label": "Sham means outside the coordinates",
+    "lesson_key": "A02",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Understanding 'Sham' as Beyond the Coordinate",
+    "file": "A02_s6@en.mp3",
+    "duration_seconds": 78.792,
+    "sha256": "0cca344e424e98d3336d4db47048b385eea1777335d0e669c3f6063802b014c5"
+  },
+  {
+    "section_key": "A02#s1@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C012"
+    ],
+    "source_language": "es",
+    "start": 1058.03,
+    "end": 1095.25,
+    "label": "Cierra los ojos e inventa un mundo",
+    "routing_note": "The ledger routes the whole chunk to A04; this sentence range is the A02 thought experiment immediately before Juan’s search in A02-linked T01-C013.",
+    "lesson_key": "A02",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Creando al personaje y al mundo: El experimento mental",
+    "file": "A02_s1@es.mp3",
+    "duration_seconds": 37.272,
+    "sha256": "0e47f3c80f58e6903a485eb92e211cf3434f397bb5567461a976110b7fcf16e1"
+  },
+  {
+    "section_key": "A02#s2@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C013"
+    ],
+    "source_language": "es",
+    "start": 1139.4,
+    "end": 1212.5,
+    "label": "Juan busca a su creadora en el cielo",
+    "lesson_key": "A02",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La búsqueda del Creador: Un error fundamental",
+    "file": "A02_s2@es.mp3",
+    "duration_seconds": 73.152,
+    "sha256": "f80011282cc69a03ba655035fe70175c6e41d38f13cd56a52fe65a34555e94fd"
+  },
+  {
+    "section_key": "A02#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C002",
+      "T01-C003"
+    ],
+    "source_language": "es",
+    "start": 112.28,
+    "end": 216.55,
+    "label": "¿Qué quiere decir que Hashem está en todas partes?",
+    "lesson_key": "A02",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Poniendo a prueba la presencia de Hashem",
+    "file": "A02_s5@es.mp3",
+    "duration_seconds": 104.328,
+    "sha256": "dbab4c88e81ffe235cc70b22c40f3b8a7879e12f7881f8d52914a84992b516dd"
+  }
+]
