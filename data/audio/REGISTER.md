@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **48** ready to import · **128** not cut yet.
+**398** section-language slots · **222** verified live records · **55** ready to import · **121** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -77,6 +77,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A05#s7@es | El regalo de la existencia | [A05_s7@es.mp3](ready/A05_s7@es.mp3) | T02 22:24.480–23:33.600 (T02-C016) | 69.168 | Live — verified record |
 | A05#s8@es | El pulso del presente: Emuná como conexión constante | [A05_s8@es.mp3](ready/A05_s8@es.mp3) | T09 20:07.000–20:40.730 (T09-C013) | 33.792 | Ready to import |
 | A06#s1@en | The Immutability of the Divine Plan | [A06_s1@en.mp3](ready/A06_s1@en.mp3) | T33 74:01.700–74:24.630 (T33-C046) | 22.992 | Live — verified record |
+| A06#s2@en | The Illusion of the Divine Suggestion Box | [A06_s2@en.mp3](ready/A06_s2@en.mp3) | T30 50:11.900–50:42.050 (T30-C031) | 30.216 | Ready to import |
 | A06#s4@en | Aligning Requests with Our Unique Mission | [A06_s4@en.mp3](ready/A06_s4@en.mp3) | T33 71:00.240–71:19.290 (T33-C044) | 19.104 | Live — verified record |
 | A06#s5@en | A changed person occupies a different relation to the same divine plan. | [A06_s5@en.mp3](ready/A06_s5@en.mp3) | T33 72:38.380–73:09.030 (T33-C045) | 30.720 | Live — verified record |
 | A06#s6@en | Preventive Tefilah and Internal Awakening | [A06_s6@en.mp3](ready/A06_s6@en.mp3) | T33 73:10.770–73:31.930 (T33-C045) | 21.216 | Live — verified record |
@@ -97,6 +98,8 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Live — verified record |
 | A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Live — verified record |
 | A07#s4@es | La unidad del pensamiento y la creación | [A07_s4@es.mp3](ready/A07_s4@es.mp3) | T12 14:48.620–16:36.810 (T12-C010) | 108.240 | Live — verified record |
+| A07#s5@es | La Necesidad de la Unidad | [A07_s5@es.mp3](ready/A07_s5@es.mp3) | T12 19:38.750–20:10.870 (T12-C013) | 32.184 | Ready to import |
+| A07#s6@es | La Singularidad más allá de la Limitación | [A07_s6@es.mp3](ready/A07_s6@es.mp3) | T12 20:10.930–20:23.260 (T12-C014) | 12.384 | Ready to import |
 | A07#s7@es | Definiendo el reino de lo no físico | [A07_s7@es.mp3](ready/A07_s7@es.mp3) | T22 39:45.550–40:47.140 (T22-C030) | 61.656 | Ready to import |
 | A08#s1@en | The Absolute Self-Sufficiency of Hashem | [A08_s1@en.mp3](ready/A08_s1@en.mp3) | T33 25:44.480–26:53.120 (T33-C016, T33-C017) | 68.688 | Live — verified record |
 | A08#s2@en | Creation is for the recipient's good. | [A08_s2@en.mp3](ready/A08_s2@en.mp3) | T33 37:02.150–37:48.530 (T33-C024) | 46.440 | Live — verified record |
@@ -123,6 +126,8 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Live — verified record |
 | A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Live — verified record |
 | A10#s3@en | A finite world requires measured revelation. | [A10_s3@en.mp3](ready/A10_s3@en.mp3) | T33 32:23.120–33:13.650 (T33-C021) | 50.592 | Ready to import |
+| A10#s4@en | The Architecture of Divine Will | [A10_s4@en.mp3](ready/A10_s4@en.mp3) | T33 26:53.330–27:20.020 (T33-C017) | 26.760 | Ready to import |
+| A10#s5@en | Limits can give form rather than merely deprive. | [A10_s5@en.mp3](ready/A10_s5@en.mp3) | T33 28:16.770–28:30.100 (T33-C018) | 13.392 | Ready to import |
 | A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Ready to import |
 | A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Live — verified record |
@@ -195,6 +200,8 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A17#s7@es | El Orden Melech: Moach, Lev, Kaved | [A17_s7@es.mp3](ready/A17_s7@es.mp3) | T39 57:36.190–57:51.290 (T39-C042) | 15.168 | Ready to import |
 | A17#s8@es | Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza | [A17_s8@es.mp3](ready/A17_s8@es.mp3) | T39 34:43.760–35:08.550 (T39-C026) | 24.840 | Ready to import |
 | A17#s9@es | La arquitectura de la justificación retrospectiva | [A17_s9@es.mp3](ready/A17_s9@es.mp3) | T39 58:14.230–58:57.520 (T39-C043) | 43.344 | Ready to import |
+| A18#s2@en | The Dual Nature of Pain: Deficiency Versus Diminishment | [A18_s2@en.mp3](ready/A18_s2@en.mp3) | T30 13:02.180–13:43.560 (T30-C007) | 41.448 | Ready to import |
+| A18#s11@en | Rediscovering Buried Strengths | [A18_s11@en.mp3](ready/A18_s11@en.mp3) | T33 23:16.980–24:16.780 (T33-C015) | 59.856 | Ready to import |
 | A18#s1@es | El niño interior: semillas de estabilidad | [A18_s1@es.mp3](ready/A18_s1@es.mp3) | T39 21:37.320–23:51.580 (T39-C016, T39-C017) | 134.328 | Live — verified record |
 | A18#s2@es | La naturaleza dual del dolor: Deficiencia frente a disminución | [A18_s2@es.mp3](ready/A18_s2@es.mp3) | T36 15:40.790–17:30.770 (T36-C010, T36-C011) | 110.040 | Live — verified record |
 | A18#s3@es | Diálogo imaginativo y justicia: El juicio interno | [A18_s3@es.mp3](ready/A18_s3@es.mp3) | T39 44:08.310–45:22.990 (T39-C032, T39-C033) | 74.736 | Live — verified record |
@@ -265,15 +272,15 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A04 | es | 7 / 2 / 0 / 0 | — |
 | A05 | en | 6 / 1 / 1 / 0 | 7 |
 | A05 | es | 7 / 1 / 0 / 0 | — |
-| A06 | en | 6 / 1 / 1 / 0 | 2 |
+| A06 | en | 6 / 2 / 0 / 0 | — |
 | A06 | es | 8 / 0 / 0 / 0 | — |
 | A07 | en | 6 / 0 / 3 / 0 | 4, 8, 9 |
-| A07 | es | 5 / 1 / 3 / 0 | 5, 6, 9 |
+| A07 | es | 5 / 3 / 1 / 0 | 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 8 / 0 / 0 / 0 | — |
 | A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
-| A10 | en | 0 / 2 / 6 / 0 | 1, 2, 4, 5, 6, 8 |
+| A10 | en | 0 / 4 / 4 / 0 | 1, 2, 6, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 6 / 1 / 1 / 0 | 7 |
@@ -289,7 +296,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A16 | es | 8 / 0 / 0 / 0 | — |
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | A17 | es | 5 / 4 / 0 / 0 | — |
-| A18 | en | 0 / 0 / 11 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 |
+| A18 | en | 0 / 2 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A18 | es | 8 / 3 / 0 / 0 | — |
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A19 | es | 7 / 3 / 0 / 0 | — |

@@ -28,3 +28,5 @@ No original English class is mapped in the current inventory for these lessons (
 | A20 | 12 | T15, T16, T22, T26, T29 Spanish |
 
 A10, A17 and A18 are not in this list: the inventory does contain some mapped English material (T30 and/or T33). Check exact headings rather than assuming those recordings cover the entire lessons.
+
+A11 Spanish section 7: the architectural repair example at T23 about 04:53–05:48 is already contained inside the live A11 Spanish section 5 clip. A read-only audio comparison matched that live clip to T23 about 03:28–05:48. It would be redundant to queue the same passage under section 7; a distinct passage on preserving the integrity of the map is still needed.

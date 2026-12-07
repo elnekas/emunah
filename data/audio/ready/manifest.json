@@ -4309,5 +4309,137 @@
     "file": "A10_s3@en.mp3",
     "duration_seconds": 50.592,
     "sha256": "613f12733ceef87352fdb41b3412e418f75ad470e1edfef8a938d5459304632c"
+  },
+  {
+    "section_key": "A07#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C013"
+    ],
+    "source_language": "es",
+    "start": 1178.75,
+    "end": 1210.87,
+    "label": "Por qué la plenitud y simplicidad absolutas implican unidad",
+    "routing_note": "T12 is mapped to A07. This closing paragraph of C013 synthesizes the attributes and why absolute completeness cannot occur twice.",
+    "lesson_key": "A07",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La Necesidad de la Unidad",
+    "file": "A07_s5@es.mp3",
+    "duration_seconds": 32.184,
+    "sha256": "9e64d473d80185c1eed6c91c535b9cde7915ed1457ec9c2ae4ebbe09262ab7ba"
+  },
+  {
+    "section_key": "A07#s6@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C014"
+    ],
+    "source_language": "es",
+    "start": 1210.93,
+    "end": 1223.26,
+    "label": "Dos seres ilimitados no podrían tener una frontera entre sí",
+    "routing_note": "T12 is mapped to A07. This excerpt is the precise discussion of singularity beyond boundaries, even though the ledger routes the broader chunk to A08.",
+    "lesson_key": "A07",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "La Singularidad más allá de la Limitación",
+    "file": "A07_s6@es.mp3",
+    "duration_seconds": 12.384,
+    "sha256": "aa7a29012c814eccdea5ca50ba4e22b36db85927b1c80342a22ac8d650c2b5df"
+  },
+  {
+    "section_key": "A10#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C017"
+    ],
+    "source_language": "en",
+    "start": 1613.33,
+    "end": 1640.02,
+    "label": "Ratzon allows an already complete reality to express itself in a limited way",
+    "routing_note": "T33 maps to A10; the exact passage explains how will makes a limited expression possible, within a broader discussion filed under A07.",
+    "lesson_key": "A10",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Architecture of Divine Will",
+    "file": "A10_s4@en.mp3",
+    "duration_seconds": 26.76,
+    "sha256": "99a4fbe741b40c31ddcf52aab7bc92d0b9bf6d2ea0500c7510388f5b8632080b"
+  },
+  {
+    "section_key": "A10#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018"
+    ],
+    "source_language": "en",
+    "start": 1696.77,
+    "end": 1710.1,
+    "label": "The strength you hold back is what gives the music its form",
+    "routing_note": "T33 maps to A10. This isolated piano analogy, routed within a broader discussion to A18, is the concrete example of limits giving form.",
+    "lesson_key": "A10",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Limits can give form rather than merely deprive.",
+    "file": "A10_s5@en.mp3",
+    "duration_seconds": 13.392,
+    "sha256": "aa9fa788040c0066fa2324280bb643f0a1478b52819914919850d9bafe8babfb"
+  },
+  {
+    "section_key": "A18#s2@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C007"
+    ],
+    "source_language": "en",
+    "start": 782.18,
+    "end": 823.56,
+    "label": "A real hurt is not the same as what we infer about someone else’s intent",
+    "routing_note": "T30 maps to A18; the dinner example distinguishes the felt hurt from what actually occurred. The ledger files this wider discussion in A05.",
+    "lesson_key": "A18",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Dual Nature of Pain: Deficiency Versus Diminishment",
+    "file": "A18_s2@en.mp3",
+    "duration_seconds": 41.448,
+    "sha256": "46781270e784b681f7c0b6a0dd043c6ef5843aa1eb93cb04b137297582c3affa"
+  },
+  {
+    "section_key": "A18#s11@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C015"
+    ],
+    "source_language": "en",
+    "start": 1396.98,
+    "end": 1456.78,
+    "label": "Learn which skills you have and which ones need developing",
+    "routing_note": "T33 maps to A18; the natural-talent example covers identifying existing abilities, within a broader discussion filed under A07.",
+    "lesson_key": "A18",
+    "ordinal": 11,
+    "lang": "en",
+    "heading": "Rediscovering Buried Strengths",
+    "file": "A18_s11@en.mp3",
+    "duration_seconds": 59.856,
+    "sha256": "adf0c60d32724d6d78ad54be477371147dd688e1498bc3a3038767004e95749e"
+  },
+  {
+    "section_key": "A06#s2@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C031"
+    ],
+    "source_language": "en",
+    "start": 3011.9,
+    "end": 3042.05,
+    "label": "Prayer can change our relationship, not the Creator’s mind",
+    "lesson_key": "A06",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Illusion of the Divine Suggestion Box",
+    "file": "A06_s2@en.mp3",
+    "duration_seconds": 30.216,
+    "sha256": "bc463a5f41dd3f683f1bbd3a902e235ee6af4e0f8622298e9e2c2a9e5999ea93"
   }
 ]
