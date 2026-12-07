@@ -67,6 +67,7 @@ lines = [
     '2. Check whether the earlier audio workflow is still active. Use one writer at a time. Skip verified rows already present, and flag duplicates, drafts, or changed headings rather than replacing them.',
     '3. Import one ready clip first using [the import instructions](ready/README.md). Verify the uploaded audio, the exact live row, and playback from the student lesson page in the correct language. Then finish the queue and report any exceptions.',
     '4. Export the resulting live SectionAudio rows and regenerate this register with the export as `--live` and its UTC date as `--as-of`. Do not mark a clip live just because its MP3 is present in Git.',
+    '', 'See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.',
     '', '## Cut and paired',
     '', row('Section key', 'Lesson heading', 'Audio', 'Source and exact excerpt', 'Duration (s)', 'Status'),
     row(*['---']*6),

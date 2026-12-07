@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-07** (record readback, not a playback test).
 
-**398** section-language slots · **33** verified live records · **33** ready to import · **332** not cut yet.
+**398** section-language slots · **33** verified live records · **57** ready to import · **308** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -10,6 +10,8 @@ Live record snapshot: **2026-12-07** (record readback, not a playback test).
 2. Check whether the earlier audio workflow is still active. Use one writer at a time. Skip verified rows already present, and flag duplicates, drafts, or changed headings rather than replacing them.
 3. Import one ready clip first using [the import instructions](ready/README.md). Verify the uploaded audio, the exact live row, and playback from the student lesson page in the correct language. Then finish the queue and report any exceptions.
 4. Export the resulting live SectionAudio rows and regenerate this register with the export as `--live` and its UTC date as `--as-of`. Do not mark a clip live just because its MP3 is present in Git.
+
+See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 
 ## Cut and paired
 
@@ -36,6 +38,8 @@ Live record snapshot: **2026-12-07** (record readback, not a playback test).
 | A03#s2@en | Hashem Existing Outside the Temporal Framework | [A03_s2@en.mp3](ready/A03_s2@en.mp3) | T27 40:45.390–41:12.460 (T27-C025) | 27.120 | Ready to import |
 | A03#s3@en | Power Defined by Perfect Eternal Will | [A03_s3@en.mp3](ready/A03_s3@en.mp3) | T30 34:24.480–35:38.030 (T30-C021, T30-C022) | 73.608 | Ready to import |
 | A03#s4@en | Boundaries and the Choice of Self-Limitation | [A03_s4@en.mp3](ready/A03_s4@en.mp3) | T30 20:33.460–24:09.500 (T30-C012, T30-C013, T30-C014, T30-C015) | 216.096 | Ready to import |
+| A03#s5@en | Conditional Decisions and a Unified Reality | [A03_s5@en.mp3](ready/A03_s5@en.mp3) | T33 74:26.220–74:56.080 (T33-C046, T33-C047) | 29.928 | Ready to import |
+| A03#s6@en | The Temporal Error of Already Knowing | [A03_s6@en.mp3](ready/A03_s6@en.mp3) | T33 74:59.250–76:03.970 (T33-C047) | 64.776 | Ready to import |
 | A03#s7@en | Divine Knowledge and Genuine Human Agency | [A03_s7@en.mp3](ready/A03_s7@en.mp3) | T30 39:16.440–40:35.270 (T30-C025) | 78.888 | Ready to import |
 | A03#s1@es | El lenguaje defectuoso del conocimiento divino | [A03_s1@es.mp3](ready/A03_s1@es.mp3) | T02 3:18.760–4:21.420 (T02-C003) | 62.712 | Ready to import |
 | A03#s2@es | Hashem existiendo fuera del marco temporal | [A03_s2@es.mp3](ready/A03_s2@es.mp3) | T01 4:48.720–6:13.000 (T01-C004) | 84.336 | Ready to import |
@@ -43,11 +47,33 @@ Live record snapshot: **2026-12-07** (record readback, not a playback test).
 | A03#s5@es | Decisiones condicionales y una realidad unificada | [A03_s5@es.mp3](ready/A03_s5@es.mp3) | T01 15:39.310–16:14.050 (T01-C011) | 34.800 | Ready to import |
 | A03#s6@es | El error temporal de saber ya | [A03_s6@es.mp3](ready/A03_s6@es.mp3) | T01 7:20.650–7:46.200 (T01-C005) | 25.608 | Ready to import |
 | A03#s7@es | Conocimiento divino y agencia humana genuina | [A03_s7@es.mp3](ready/A03_s7@es.mp3) | T01 7:58.330–9:29.420 (T01-C006, T01-C007) | 91.152 | Ready to import |
+| A04#s1@en | Angles on a Singular Reality | [A04_s1@en.mp3](ready/A04_s1@en.mp3) | T33 14:28.420–15:19.710 (T33-C008, T33-C009) | 51.360 | Ready to import |
+| A04#s2@en | The Vocabulary of Action Versus Essence | [A04_s2@en.mp3](ready/A04_s2@en.mp3) | T33 24:09.160–25:39.340 (T33-C015, T33-C016) | 90.240 | Ready to import |
 | A04#s3@en | Shalem: The Affirmative Center | [A04_s3@en.mp3](ready/A04_s3@en.mp3) | T33 28:54.720–29:50.450 (T33-C018, T33-C019) | 55.800 | Ready to import |
 | A04#s4@en | The Implications of Change and Limitation | [A04_s4@en.mp3](ready/A04_s4@en.mp3) | T30 38:03.530–38:57.040 (T30-C024) | 53.568 | Ready to import |
+| A04#s7@en | Divine Will as Complete from the Outset | [A04_s7@en.mp3](ready/A04_s7@en.mp3) | T33 27:23.620–28:17.020 (T33-C018) | 53.448 | Ready to import |
+| A04#s2@es | El vocabulario de la acción frente a la esencia | [A04_s2@es.mp3](ready/A04_s2@es.mp3) | T02 10:09.480–11:01.100 (T02-C008) | 51.672 | Ready to import |
 | A04#s3@es | Shalem: El centro afirmativo | [A04_s3@es.mp3](ready/A04_s3@es.mp3) | T09 2:00.990–3:38.600 (T09-C002, T09-C003) | 97.680 | Ready to import |
 | A04#s4@es | Las implicaciones del cambio y la limitación | [A04_s4@es.mp3](ready/A04_s4@es.mp3) | T09 12:55.190–13:34.320 (T09-C009) | 39.192 | Ready to import |
+| A04#s5@es | Más allá del temperamento secuencial | [A04_s5@es.mp3](ready/A04_s5@es.mp3) | T01 16:15.260–17:15.460 (T01-C011, T01-C012) | 60.264 | Ready to import |
+| A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | [A04_s6@es.mp3](ready/A04_s6@es.mp3) | T09 28:24.230–29:48.620 (T09-C019, T09-C020) | 84.456 | Ready to import |
 | A04#s7@es | La voluntad divina como completa desde el principio | [A04_s7@es.mp3](ready/A04_s7@es.mp3) | T09 13:35.300–13:57.230 (T09-C009) | 21.984 | Ready to import |
+| A04#s8@es | Preparando el terreno para el propósito y la creación | [A04_s8@es.mp3](ready/A04_s8@es.mp3) | T02 12:14.210–13:12.050 (T02-C009, T02-C010) | 57.888 | Ready to import |
+| A05#s1@en | The Necessary Reality | [A05_s1@en.mp3](ready/A05_s1@en.mp3) | T33 6:50.980–8:01.700 (T33-C004) | 70.776 | Ready to import |
+| A05#s3@en | Beyond the Domino Effect | [A05_s3@en.mp3](ready/A05_s3@en.mp3) | T33 3:13.890–4:52.290 (T33-C001, T33-C002) | 98.448 | Ready to import |
+| A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | [A05_s6@en.mp3](ready/A05_s6@en.mp3) | T33 5:46.910–6:34.970 (T33-C003) | 48.120 | Ready to import |
+| A05#s1@es | La Realidad Necesaria | [A05_s1@es.mp3](ready/A05_s1@es.mp3) | T02 13:22.990–13:59.260 (T02-C010) | 36.336 | Ready to import |
+| A05#s3@es | Más allá del efecto dominó | [A05_s3@es.mp3](ready/A05_s3@es.mp3) | T02 13:59.270–14:30.390 (T02-C010, T02-C011) | 31.176 | Ready to import |
+| A05#s4@es | La corriente constante del ser | [A05_s4@es.mp3](ready/A05_s4@es.mp3) | T02 14:30.440–14:54.560 (T02-C011) | 24.168 | Ready to import |
+| A05#s5@es | El pulso ininterrumpido de la creación | [A05_s5@es.mp3](ready/A05_s5@es.mp3) | T02 9:35.810–10:09.390 (T02-C008) | 33.648 | Ready to import |
+| A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | [A05_s6@es.mp3](ready/A05_s6@es.mp3) | T02 14:54.650–15:10.840 (T02-C011) | 16.248 | Ready to import |
+| A06#s4@en | Aligning Requests with Our Unique Mission | [A06_s4@en.mp3](ready/A06_s4@en.mp3) | T33 71:00.240–71:19.290 (T33-C044) | 19.104 | Ready to import |
+| A06#s5@en | A changed person occupies a different relation to the same divine plan. | [A06_s5@en.mp3](ready/A06_s5@en.mp3) | T33 72:38.380–73:09.030 (T33-C045) | 30.720 | Ready to import |
+| A06#s6@en | Preventive Tefilah and Internal Awakening | [A06_s6@en.mp3](ready/A06_s6@en.mp3) | T33 73:10.770–73:31.930 (T33-C045) | 21.216 | Ready to import |
+| A06#s1@es | La inmutabilidad del Plan Divino | [A06_s1@es.mp3](ready/A06_s1@es.mp3) | T02 15:38.440–16:36.320 (T02-C012) | 57.936 | Ready to import |
+| A06#s2@es | La ilusión del buzón de sugerencias divino | [A06_s2@es.mp3](ready/A06_s2@es.mp3) | T02 17:21.230–17:45.440 (T02-C013) | 24.264 | Ready to import |
+| A06#s3@es | La naturaleza reflexiva de la Tefilah | [A06_s3@es.mp3](ready/A06_s3@es.mp3) | T01 29:36.340–29:54.070 (T01-C016, T01-C017) | 17.784 | Ready to import |
+| A06#s5@es | Una persona transformada ocupa una relación distinta frente al mismo plan divino. | [A06_s5@es.mp3](ready/A06_s5@es.mp3) | T01 31:14.610–32:21.130 (T01-C018, T01-C019) | 66.576 | Ready to import |
 
 ## Remaining coverage by lesson
 
@@ -59,14 +85,14 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A01 | es | 3 / 5 / 0 / 0 | — |
 | A02 | en | 2 / 5 / 1 / 0 | 5 |
 | A02 | es | 1 / 7 / 0 / 0 | — |
-| A03 | en | 0 / 5 / 2 / 0 | 5, 6 |
+| A03 | en | 0 / 7 / 0 / 0 | — |
 | A03 | es | 1 / 6 / 0 / 0 | — |
-| A04 | en | 0 / 2 / 7 / 0 | 1, 2, 5, 6, 7, 8, 9 |
-| A04 | es | 0 / 3 / 6 / 0 | 1, 2, 5, 6, 8, 9 |
-| A05 | en | 1 / 0 / 7 / 0 | 1, 3, 4, 5, 6, 7, 8 |
-| A05 | es | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A06 | en | 1 / 0 / 7 / 0 | 1, 2, 4, 5, 6, 7, 8 |
-| A06 | es | 1 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 7, 8 |
+| A04 | en | 0 / 5 / 4 / 0 | 5, 6, 8, 9 |
+| A04 | es | 0 / 7 / 2 / 0 | 1, 9 |
+| A05 | en | 1 / 3 / 4 / 0 | 4, 5, 7, 8 |
+| A05 | es | 0 / 5 / 3 / 0 | 2, 7, 8 |
+| A06 | en | 1 / 3 / 4 / 0 | 1, 2, 7, 8 |
+| A06 | es | 1 / 4 / 3 / 0 | 4, 7, 8 |
 | A07 | en | 2 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 8, 9 |
 | A07 | es | 1 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 9 |
 | A08 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |

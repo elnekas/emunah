@@ -615,5 +615,458 @@
     "file": "A04_s4@en.mp3",
     "duration_seconds": 53.568,
     "sha256": "b34ef57c2f1057d907f4d9a776e8a68a95bda355ce85e72d3717c4be26984aa6"
+  },
+  {
+    "section_key": "A04#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C008",
+      "T33-C009"
+    ],
+    "source_language": "en",
+    "start": 868.42,
+    "end": 919.71,
+    "label": "Six perspectives on one complete reality",
+    "lesson_key": "A04",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "Angles on a Singular Reality",
+    "file": "A04_s1@en.mp3",
+    "duration_seconds": 51.36,
+    "sha256": "f00156aeb7e1d856aa489a4a85affa4e539eccecce4bc05c92b7d26a8c6dc927"
+  },
+  {
+    "section_key": "A04#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C015",
+      "T33-C016"
+    ],
+    "source_language": "en",
+    "start": 1449.16,
+    "end": 1539.34,
+    "label": "What expression tells us, and what it does not",
+    "routing_note": "The actualized musician illustrates the distinction between the creator’s full being and its expression; the longer source passages have mixed routing.",
+    "lesson_key": "A04",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Vocabulary of Action Versus Essence",
+    "file": "A04_s2@en.mp3",
+    "duration_seconds": 90.24,
+    "sha256": "d6a29590b331d8afee1612a37e61e5a812ac2caa4bd3a014e26537fd62832cab"
+  },
+  {
+    "section_key": "A04#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C011",
+      "T01-C012"
+    ],
+    "source_language": "es",
+    "start": 975.26,
+    "end": 1035.46,
+    "label": "La secuencia de la Torá no es un cambio en Hashem",
+    "lesson_key": "A04",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Más allá del temperamento secuencial",
+    "file": "A04_s5@es.mp3",
+    "duration_seconds": 60.264,
+    "sha256": "afce4bdf361e6be8c7a744943b59a6658aeb8b60a6a62014e700ae8578ad2d24"
+  },
+  {
+    "section_key": "A04#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018"
+    ],
+    "source_language": "en",
+    "start": 1643.62,
+    "end": 1697.02,
+    "label": "Will chooses what to reveal and what to hold back",
+    "routing_note": "That precise limitation is the A04 subsection’s theme; the longer passage is routed to A18.",
+    "lesson_key": "A04",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Divine Will as Complete from the Outset",
+    "file": "A04_s7@en.mp3",
+    "duration_seconds": 53.448,
+    "sha256": "f1559b47a6ff234dea7d41c991199a5a4b824a0f605d003b9158dd03e9900ad3"
+  },
+  {
+    "section_key": "A06#s3@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C016",
+      "T01-C017"
+    ],
+    "source_language": "es",
+    "start": 1776.34,
+    "end": 1794.07,
+    "label": "La tefilá es un verbo reflexivo",
+    "lesson_key": "A06",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La naturaleza reflexiva de la Tefilah",
+    "file": "A06_s3@es.mp3",
+    "duration_seconds": 17.784,
+    "sha256": "09c3d531c4ac4a7b2901640a7da690c76ada2623c0a42c273d2bfd3c89c4f21c"
+  },
+  {
+    "section_key": "A06#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C018",
+      "T01-C019"
+    ],
+    "source_language": "es",
+    "start": 1874.61,
+    "end": 1941.13,
+    "label": "Cambiar de lugar dentro del mismo decreto",
+    "lesson_key": "A06",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+    "file": "A06_s5@es.mp3",
+    "duration_seconds": 66.576,
+    "sha256": "c70a6a7729594975c25d7e345dc50be289d346cbc7c3f871346b224799d44fd7"
+  },
+  {
+    "section_key": "A04#s2@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C008"
+    ],
+    "source_language": "es",
+    "start": 609.48,
+    "end": 661.1,
+    "label": "Lo que Hashem hace no describe su esencia",
+    "lesson_key": "A04",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El vocabulario de la acción frente a la esencia",
+    "file": "A04_s2@es.mp3",
+    "duration_seconds": 51.672,
+    "sha256": "901e3d4221a57868bbf1471f0048f8b826d6b7161b8c4b726a0a4a38eac6382c"
+  },
+  {
+    "section_key": "A04#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C009",
+      "T02-C010"
+    ],
+    "source_language": "es",
+    "start": 734.21,
+    "end": 792.05,
+    "label": "El vitral: limitar la luz para formar una imagen",
+    "lesson_key": "A04",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Preparando el terreno para el propósito y la creación",
+    "file": "A04_s8@es.mp3",
+    "duration_seconds": 57.888,
+    "sha256": "a096262e5aa9bf99bf8076bdedaf73e9a1243ca1d23dbd0bf113dc09d5223ad8"
+  },
+  {
+    "section_key": "A05#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C004"
+    ],
+    "source_language": "en",
+    "start": 410.98,
+    "end": 481.7,
+    "label": "Why the source of being does not need a cause",
+    "lesson_key": "A05",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Necessary Reality",
+    "file": "A05_s1@en.mp3",
+    "duration_seconds": 70.776,
+    "sha256": "228ac949e2c9d78bb578855a4a60efd1d528c8abb13f387fae62a8304b0d07ba"
+  },
+  {
+    "section_key": "A05#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C001",
+      "T33-C002"
+    ],
+    "source_language": "en",
+    "start": 193.89,
+    "end": 292.29,
+    "label": "Creation is not a row of dominoes",
+    "lesson_key": "A05",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Beyond the Domino Effect",
+    "file": "A05_s3@en.mp3",
+    "duration_seconds": 98.448,
+    "sha256": "97518fb5f455655ae87d9cb210edeb9a98a2a8440da223b302413f8d4f70fc7b"
+  },
+  {
+    "section_key": "A05#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C003"
+    ],
+    "source_language": "en",
+    "start": 346.91,
+    "end": 394.97,
+    "label": "Everything depends on Hashem, who depends on nothing",
+    "lesson_key": "A05",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Divine independence: everything depends on Hashem while He depends on nothing",
+    "file": "A05_s6@en.mp3",
+    "duration_seconds": 48.12,
+    "sha256": "daf84a8f7f326791949c217e6687962bef7f42677f6bf20d46c9e6fa00732411"
+  },
+  {
+    "section_key": "A05#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C010"
+    ],
+    "source_language": "es",
+    "start": 802.99,
+    "end": 839.26,
+    "label": "Una realidad comprensible apunta a una fuente necesaria",
+    "routing_note": "The ledger routes the broader prior section to A04; this ending introduces the A05 necessary existence theme.",
+    "lesson_key": "A05",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La Realidad Necesaria",
+    "file": "A05_s1@es.mp3",
+    "duration_seconds": 36.336,
+    "sha256": "b54489d46322401efb14f59b1ff027e4889666d27b22f95662a18b549634803f"
+  },
+  {
+    "section_key": "A05#s3@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C010",
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 839.27,
+    "end": 870.39,
+    "label": "La creación no es una máquina que Dios encendió y dejó",
+    "routing_note": "These adjacent spans reject the picture of a creator who makes the world and walks away.",
+    "lesson_key": "A05",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Más allá del efecto dominó",
+    "file": "A05_s3@es.mp3",
+    "duration_seconds": 31.176,
+    "sha256": "05d0dc2889397999c419dfd7c1bb95eb2b82c646b6fc9a4629a0a22fc9e9df99"
+  },
+  {
+    "section_key": "A05#s4@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 870.44,
+    "end": 894.56,
+    "label": "La existencia depende de su fuente a cada instante",
+    "routing_note": "This passage is routed as context for prayer but directly explains moment-by-moment sustenance.",
+    "lesson_key": "A05",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La corriente constante del ser",
+    "file": "A05_s4@es.mp3",
+    "duration_seconds": 24.168,
+    "sha256": "dc54a13317df0dac0a82e571acbc414fe027673ce0568a0130515992d8465978"
+  },
+  {
+    "section_key": "A05#s5@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C008"
+    ],
+    "source_language": "es",
+    "start": 575.81,
+    "end": 609.39,
+    "label": "Bereshit no quedó en el pasado",
+    "routing_note": "The recording’s before/after recap directly states that creation is ongoing, the A05 section’s thesis.",
+    "lesson_key": "A05",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El pulso ininterrumpido de la creación",
+    "file": "A05_s5@es.mp3",
+    "duration_seconds": 33.648,
+    "sha256": "a6d7c6806d75b62ee9d9565fe01018a71b6806af505ab2495dbf1bf1051aad2d"
+  },
+  {
+    "section_key": "A05#s6@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 894.65,
+    "end": 910.84,
+    "label": "Todo depende de Hashem; Él no depende de nada",
+    "routing_note": "The exact beginning of the fourth point in a longer chunk routed to A06.",
+    "lesson_key": "A05",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+    "file": "A05_s6@es.mp3",
+    "duration_seconds": 16.248,
+    "sha256": "a2113d3b6fe77f8532cb8b7a9cb8a4c54f3452f64d324c022c5e63723b839080"
+  },
+  {
+    "section_key": "A06#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C012"
+    ],
+    "source_language": "es",
+    "start": 938.44,
+    "end": 996.32,
+    "label": "¿Puede mi rezo cambiar un plan perfecto?",
+    "lesson_key": "A06",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La inmutabilidad del Plan Divino",
+    "file": "A06_s1@es.mp3",
+    "duration_seconds": 57.936,
+    "sha256": "429aa118313edc09b8660cca704f0ef099e4fd6eab185d60cade02b70356eb94"
+  },
+  {
+    "section_key": "A06#s2@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C013"
+    ],
+    "source_language": "es",
+    "start": 1041.23,
+    "end": 1065.44,
+    "label": "Pedirle las llaves del coche a papá",
+    "routing_note": "The classroom analogy is routed to A05 but answers the A06 “suggestion box” question.",
+    "lesson_key": "A06",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La ilusión del buzón de sugerencias divino",
+    "file": "A06_s2@es.mp3",
+    "duration_seconds": 24.264,
+    "sha256": "fc64f22cef12291e4cf0465fcb85b915729e3cd348fe86f749b1cb4f00cc3704"
+  },
+  {
+    "section_key": "A03#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C046",
+      "T33-C047"
+    ],
+    "source_language": "en",
+    "start": 4466.22,
+    "end": 4496.08,
+    "label": "A conditional decision is not a change of mind",
+    "lesson_key": "A03",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Conditional Decisions and a Unified Reality",
+    "file": "A03_s5@en.mp3",
+    "duration_seconds": 29.928,
+    "sha256": "f367971e0ce3883f90ca7a0a58f5a11013c1adc884a51acde649b420dbb12636"
+  },
+  {
+    "section_key": "A03#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C047"
+    ],
+    "source_language": "en",
+    "start": 4499.25,
+    "end": 4563.97,
+    "label": "Why it is not as if the choices were written earlier in time",
+    "lesson_key": "A03",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Temporal Error of Already Knowing",
+    "file": "A03_s6@en.mp3",
+    "duration_seconds": 64.776,
+    "sha256": "7fcca6506b191d6f8fd8a8a80abd2c8c09218c7c6183c7d80416a2b4a4153405"
+  },
+  {
+    "section_key": "A04#s6@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C019",
+      "T09-C020"
+    ],
+    "source_language": "es",
+    "start": 1704.23,
+    "end": 1788.62,
+    "label": "Mover una pieza sin cambiar las reglas del tablero",
+    "routing_note": "A prayer discussion provides the A04 conditional consequence example: new position, same framework.",
+    "lesson_key": "A04",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Consecuencia, no capricho: La mecánica de la interacción",
+    "file": "A04_s6@es.mp3",
+    "duration_seconds": 84.456,
+    "sha256": "a1725a6f16d9e966ce7ea83033cf26a7cd913ef0c0743bd9818d9be2c63e8f47"
+  },
+  {
+    "section_key": "A06#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C044"
+    ],
+    "source_language": "en",
+    "start": 4260.24,
+    "end": 4279.29,
+    "label": "Ask for what you need to do your work",
+    "lesson_key": "A06",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Aligning Requests with Our Unique Mission",
+    "file": "A06_s4@en.mp3",
+    "duration_seconds": 19.104,
+    "sha256": "1c3b00d8b168039ef90c25a6c505a7724c8497f7ccf71651947acfd45655ec2b"
+  },
+  {
+    "section_key": "A06#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C045"
+    ],
+    "source_language": "en",
+    "start": 4358.38,
+    "end": 4389.03,
+    "label": "Prayer moves you under a roof; it does not stop the rain",
+    "routing_note": "The ledger routes the full chunk to A03; this shorter analogy is directly about A06 prayer and changed position.",
+    "lesson_key": "A06",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "A changed person occupies a different relation to the same divine plan.",
+    "file": "A06_s5@en.mp3",
+    "duration_seconds": 30.72,
+    "sha256": "85d732980d9aceb6e1d458961b7fc7f4f956188fb4c73ee09a7707806f731d9f"
+  },
+  {
+    "section_key": "A06#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C045"
+    ],
+    "source_language": "en",
+    "start": 4390.77,
+    "end": 4411.93,
+    "label": "A wake-up call before the alarm gets louder",
+    "routing_note": "The ledger routes the larger chunk to A03; this is the A06 preventive prayer analogy.",
+    "lesson_key": "A06",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Preventive Tefilah and Internal Awakening",
+    "file": "A06_s6@en.mp3",
+    "duration_seconds": 21.216,
+    "sha256": "16a0987db464df879244ecaa4071b7732a3255623879da78340a69b7ec3e57bf"
   }
 ]
