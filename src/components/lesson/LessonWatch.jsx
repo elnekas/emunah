@@ -1,4 +1,5 @@
 import React, { useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { ArrowDown, BookOpen, Play } from 'lucide-react';
 import LessonWatchPlayer from '@/components/lesson/LessonWatchPlayer';
 import { buildWatchScenes } from '@/lib/lesson-watch';
@@ -12,6 +13,18 @@ export default function LessonWatch({ lesson, language, clipsByKey }) {
   const [override, setOverride] = useState(null);
   const [open, setOpen] = useState(false);
   const watchButton = useRef(null);
+  const player = useRef(null);
+  const panel = useRef(null);
+  const toggle = () => {
+    if (open) { setOpen(false); return; }
+    flushSync(() => setOpen(true));
+    player.current?.start();
+    requestAnimationFrame(() => {
+      if (panel.current && panel.current.getBoundingClientRect().top > innerHeight * .4) {
+        panel.current.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      }
+    });
+  };
   const available = value => scenesByLanguage[value]?.length ? value : (scenesByLanguage.en.length ? 'en' : 'es');
   const preferred = available(language);
   const other = preferred === 'en' ? 'es' : 'en';
@@ -26,7 +39,7 @@ export default function LessonWatch({ lesson, language, clipsByKey }) {
   return (
     <section className="lesson-watch-entry" aria-label={es ? 'Cómo explorar la lección' : 'How to explore the lesson'}>
       <div className="lesson-watch-switch">
-        <button ref={watchButton} type="button" className="lesson-watch-launch" aria-expanded={open} aria-controls="lesson-watch-inline" onClick={() => setOpen(!open)}>
+        <button ref={watchButton} type="button" className="lesson-watch-launch" aria-expanded={open} aria-controls="lesson-watch-inline" onClick={toggle}>
           <span className="lesson-watch-play-icon"><Play size={15} aria-hidden="true" fill="currentColor" /></span>
           <strong>{open ? (es ? 'Cerrar vista visual' : 'Close visual lesson') : (es ? 'Ver la lección' : 'Watch the lesson')}</strong>
         </button>
@@ -35,7 +48,7 @@ export default function LessonWatch({ lesson, language, clipsByKey }) {
         </a>
       </div>
       <div id="lesson-watch-inline" hidden={!open}>
-        {open && <div className="lesson-watch-panel" lang={active}>
+        {open && <div ref={panel} className="lesson-watch-panel" lang={active}>
           <header className="lesson-watch-header">
             <div>
               <p className="lesson-watch-eyebrow"><span aria-hidden="true">✦</span> {esAudio ? 'Lección audiovisual' : 'Audiovisual lesson'}</p>
@@ -45,7 +58,7 @@ export default function LessonWatch({ lesson, language, clipsByKey }) {
               {Object.keys(scenesByLanguage).map(lang => <button key={lang} lang={lang} type="button" aria-pressed={active === lang} onClick={() => setOverride({ forLanguage: language, value: lang })}>{label(lang)}</button>)}
             </div>}
           </header>
-          <LessonWatchPlayer key={active} scenes={scenes} language={active} title={lesson['title_' + active] || lesson.title_en} />
+          <LessonWatchPlayer ref={player} key={active} scenes={scenes} language={active} title={lesson['title_' + active] || lesson.title_en} />
           <footer className="lesson-watch-footer">
             <a href="#lesson-reading" onClick={() => setOpen(false)}>{esAudio ? 'Ir al texto completo' : 'Go to the full lesson text'} <ArrowDown size={15} aria-hidden="true" /></a>
             <button type="button" onClick={() => { setOpen(false); watchButton.current?.focus(); }}>{esAudio ? 'Cerrar vista visual' : 'Close visual lesson'}</button>

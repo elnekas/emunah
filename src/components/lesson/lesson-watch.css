@@ -9,7 +9,7 @@
 .lesson-watch-play-icon{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--watch-ink);color:var(--watch-page)}
 .lesson-watch-readlink{color:var(--watch-muted);text-underline-offset:4px}
 .lesson-watch-readlink:hover,.lesson-watch-footer a:hover,.lesson-watch-footer button:hover{text-decoration:underline}
-.lesson-watch-panel{background:linear-gradient(155deg,var(--watch-wash),var(--watch-page) 70%);border:1px solid var(--watch-rule);border-radius:clamp(1rem,3vw,1.65rem);margin-top:1rem;padding:clamp(.9rem,3vw,2rem);animation:emunah-watch-enter .4s cubic-bezier(.22,.72,.33,1) both}
+.lesson-watch-panel{scroll-margin-top:4.5rem;background:linear-gradient(155deg,var(--watch-wash),var(--watch-page) 70%);border:1px solid var(--watch-rule);border-radius:clamp(1rem,3vw,1.65rem);margin-top:1rem;padding:clamp(.9rem,3vw,2rem);animation:emunah-watch-enter .4s cubic-bezier(.22,.72,.33,1) both}
 .lesson-watch-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1rem}
 .lesson-watch-eyebrow{margin:0;color:var(--watch-muted);font-size:.71rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;line-height:1.5}
 .lesson-watch-eyebrow span{color:var(--watch-gold);margin-inline-end:.2rem}

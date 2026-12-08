@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState, useMemo } from 'react';
+import React, { useEffect, useRef, useState, useMemo, useImperativeHandle, forwardRef } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { nextWatchIndex } from '@/lib/lesson-watch';
@@ -8,7 +8,7 @@ const timeLabel = seconds => {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 };
 
-export default function LessonWatchPlayer({ scenes, language, title }) {
+const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, language, title }, ref) {
   const es = language === 'es'; const t = (en, sp) => es ? sp : en;
   const element = useRef(null); const current = useRef(0); const command = useRef(0);
   const [index, setIndex] = useState(0); const [playing, setPlaying] = useState(false);
@@ -30,7 +30,6 @@ export default function LessonWatchPlayer({ scenes, language, title }) {
     const media = element.current;
     return () => { ++command.current; media?.pause(); };
   }, []);
-  if (!scene) return null;
   const playAt = (idx, autoplay, reset = true, startTime = 0) => {
     const next = scenes[idx]; const audio = element.current; if (!next || !audio) return;
     const epoch = ++command.current;
@@ -64,6 +63,8 @@ export default function LessonWatchPlayer({ scenes, language, title }) {
     if (!scene.clip) { advance(true); return; }
     playAt(index, true, audio.ended || audio.getAttribute('src') !== scene.clip.clip_url);
   };
+  useImperativeHandle(ref, () => ({ start() { if (scene?.clip) playAt(index, true); } }));
+  if (!scene) return null;
   const length = duration || scene.clip?.duration_seconds || 0;
   const lessonNow = Math.min(cueTrack.total, cueTrack.starts[index] + time);
   const cue = scene.cues?.findLast(beat => beat.at <= time + 0.04);
@@ -124,4 +125,6 @@ export default function LessonWatchPlayer({ scenes, language, title }) {
         onError={() => { if (scenes[current.current]?.clip) { setPlaying(false); setError(t('Audio could not load. You can read or move on.', 'No se pudo cargar el audio. Puedes leer o continuar.')); } }} />
     </div>
   );
-}
+});
+
+export default LessonWatchPlayer;
