@@ -8,6 +8,7 @@
 .torah-citation{display:grid;gap:.43rem;border:1px solid hsl(var(--ig-bdr,var(--border)));background:hsl(var(--ig-bg2,var(--background)));border-radius:.68rem;padding:.74rem .87rem;margin:0}
 .torah-citation h3{margin:0;font-size:.93rem;font-weight:650}.torah-citation h3 a{display:inline-flex;align-items:center;gap:.32rem;text-decoration:underline;text-underline-offset:.16em}.torah-citation h3 a svg{flex:none}
 .torah-citation-hebrew{margin:0;padding:.3rem .55rem;border-inline-start:2px solid hsl(var(--ig-gold,var(--accent)));font:550 clamp(1.02rem,2.5vw,1.18rem)/1.55 var(--font-heading,Georgia),serif}
+.torah-citation-caution{font-size:.75rem;line-height:1.4;color:hsl(var(--ig-tx3,var(--muted-foreground)));margin:.1rem 0 0}.source-watch-torah .torah-citation-caution{color:var(--reel-muted)}
 .torah-citation-translation{margin:0;font-size:.87rem;line-height:1.45}
 .torah-citation-links{list-style:none;margin:0;padding:0}.torah-citation-links a,.source-watch-cues button.torah-citation-seek{display:inline-flex;align-items:center;gap:.38rem;width:fit-content;min-height:38px;line-height:1.2;padding:.16rem .4rem;font-size:.76rem;text-decoration:underline;text-underline-offset:.18em;border-radius:.3rem}
 .torah-citation-links time,.torah-citation-seek time{font-variant-numeric:tabular-nums;white-space:nowrap}
