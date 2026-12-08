@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import useStudyLink from '@/hooks/useStudyLink';
 import { classMeta, linkedLessons } from '@/data/source-library';
 import { sourceBlurbs } from '@/data/source-blurbs';
 import SourceWatch from '@/components/home/SourceWatch';
@@ -8,6 +9,7 @@ import { sourceTitle } from '@/data/source-titles';
 export default function SourceReferenceCard({ source, lessonsByKey, isAdmin, requestedTime }) {
   const meta = classMeta(source.transcript_key);
   const title = sourceTitle(source.transcript_key, meta?.lang);
+  const studyLink = useStudyLink();
   const language = meta?.lang || (source.language_profile === 'es' ? 'es' : 'en');
   const blurb = sourceBlurbs[source.transcript_key];
   const related = linkedLessons(source.transcript_key).filter(key => lessonsByKey.has(key));
@@ -25,7 +27,7 @@ export default function SourceReferenceCard({ source, lessonsByKey, isAdmin, req
         <ul className="mt-3 space-y-2 text-sm">
           {related.map(key => (
             <li key={key}>
-              <Link className="underline underline-offset-2" to={'/lesson/' + key}>
+              <Link className="underline underline-offset-2" to={studyLink('/lesson/' + key)}>
                 {lessonsByKey.get(key)?.[meta?.lang === 'es' ? 'title_es' : 'title_en'] || key}
               </Link>
               {meta?.exact.includes(key) && <span className="ml-2 text-xs text-muted-foreground">Excerpt source</span>}
