@@ -1,22 +1,43 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Image } from '@/components/ui/image';
+import { ArrowUpRight } from 'lucide-react';
 import HomeLessonRows from '@/components/home/HomeLessonRows';
+import useStudyLink from '@/hooks/useStudyLink';
 
-const art = ['https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/679e1c675_generated_image.png', 'https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/4b469d31b_generated_image.png', 'https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/41a20fe18_generated_image.png'];
-export default function HomeOverview({ units, lessons, overview }) {
-  const rows = unit => lessons.filter(lesson => unit.lessons.some(item => item.n === lesson.lesson_number));
+export default function HomeOverview({ units, lessons, overview, language='en' }) {
+  const link=useStudyLink();
+  const es=language==='es';
+  const t=(en,spanish)=>es?spanish:en;
+  const rows=unit=>lessons.filter(lesson=>!lesson.lesson_key?.startsWith('S')&&unit.lessons.some(item=>item.n===lesson.lesson_number));
+  const extras=lessons.filter(lesson=>lesson.lesson_key?.startsWith('S')||!units.some(u=>u.lessons.some(x=>x.n===lesson.lesson_number)));
+  const unitLabel=n=>t('Unit ','Unidad ')+String(n).padStart(2,'0');
   return <>
-    {overview && <><h2 className="sec-heading">Course Architecture</h2><p className="sec-sub">{units.length} thematic units — open a unit to see its available lessons.</p>
-      <div className="units-grid">{units.map((unit, index) => <Link to={`/curriculum?unit=${unit.num}`} key={unit.num} className="unit-card overflow-hidden bg-card">
-        <Image src={art[index % art.length]} alt="" className="absolute inset-0 w-full h-full opacity-20" />
-        <div className="relative"><div className="unit-card-header"><div><div className="unit-number">Unit {unit.num}</div><div className="unit-title">{unit.title}</div></div></div><div className="unit-card-body"><p className="unit-desc">{unit.description}</p><div className="unit-meta"><span className="unit-count">{rows(unit).filter(l => l.publication_status === 'published').length} published</span></div></div></div>
-      </Link>)}</div>
-      <div className="syl-header"><h2 className="gallery-title">Syllabus at a Glance</h2><p className="sec-sub">Published lessons are available below; administrators can also open draft previews.</p></div>
-    </>}
-    <div className={overview ? 'syllabus' : 'space-y-8'}>{units.map(unit => <section key={unit.num} className={overview ? 'syl-unit' : 'unit-section'}>
-      <div className={overview ? 'syl-unit-head' : 'unit-section-header'}><span className={overview ? 'syl-unit-title' : 'unit-section-title'}>Unit {unit.num}: {unit.title}</span></div>
-      <HomeLessonRows lessons={rows(unit)} compact={overview} />
-    </section>)}</div>
+    {overview&&<section aria-labelledby="study-units">
+      <div className="study-section-heading"><span className="study-kicker">{t('Course map','Mapa del curso')}</span>
+        <h2 id="study-units">{t('Course architecture','Arquitectura del curso')}</h2>
+        <p>{t('Choose a unit to see its lessons, or follow the full syllabus below.','Elige una unidad para ver sus lecciones o consulta el programa completo abajo.')}</p>
+      </div>
+      <div className="study-unit-grid">
+        {units.map(unit=><Link className="study-unit-card" to={link('/curriculum?unit='+unit.num)} key={unit.num}>
+          <span className="study-unit-accent" aria-hidden="true"/>
+          <span className="study-unit-label">{unitLabel(unit.num)} <ArrowUpRight size={16} aria-hidden="true"/></span>
+          <h3>{unit.title}</h3>
+          <p>{unit.description}</p>
+          <span className="study-unit-count">{rows(unit).filter(l=>l.publication_status==='published').length} {t('published','publicadas')}</span>
+        </Link>)}
+      </div>
+    </section>}
+    <section className="study-syllabus" aria-labelledby="study-syllabus">
+      {overview&&<div className="study-section-heading"><span className="study-kicker">{t('Reading order','Orden de lectura')}</span><h2 id="study-syllabus">{t('The syllabus','El programa')}</h2></div>}
+      {!overview&&<h2 id="study-syllabus" className="sr-only">{t('The syllabus','El programa')}</h2>}
+      {units.map(unit=><section key={unit.num} className="study-syllabus-unit">
+        <div className="study-syllabus-header"><span className="study-kicker">{unitLabel(unit.num)}</span><h3>{unit.title}</h3></div>
+        <HomeLessonRows lessons={rows(unit)} language={language}/>
+      </section>)}
+      {extras.length>0&&<section className="study-syllabus-unit">
+        <div className="study-syllabus-header"><span className="study-kicker">{t('Reading room','Sala de lectura')}</span><h3>{t('Supplementary lessons','Lecciones complementarias')}</h3></div>
+        <HomeLessonRows lessons={extras} language={language}/>
+      </section>}
+    </section>
   </>;
 }
