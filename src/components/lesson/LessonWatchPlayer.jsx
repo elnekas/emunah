@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
+import { nextWatchIndex } from '@/lib/lesson-watch';
 
 const timeLabel = seconds => {
   const s = Math.floor(Number.isFinite(seconds) ? seconds : 0);
@@ -45,15 +46,14 @@ export default function LessonWatchPlayer({ scenes, language }) {
     }
   };
   const advance = (autoplay, from = current.current) => {
-    let next = from + 1;
-    if (skip) while (next < scenes.length && !scenes[next].clip) next++;
-    if (next < scenes.length) playAt(next, autoplay);
+    const next = nextWatchIndex(scenes, from, skip);
+    if (next >= 0) playAt(next, autoplay);
     else { setPlaying(false); setDone(true); }
   };
   const toggle = () => {
     const audio = element.current;
     if (playing) { ++command.current; audio.pause(); return; }
-    if (done) { playAt(0, true); return; }
+    if (done) { playAt(Math.max(0, nextWatchIndex(scenes, -1, skip)), true); return; }
     if (!scene.clip) { advance(true); return; }
     playAt(index, true, audio.ended || audio.getAttribute('src') !== scene.clip.clip_url);
   };
