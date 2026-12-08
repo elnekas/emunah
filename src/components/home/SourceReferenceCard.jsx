@@ -11,7 +11,7 @@ export default function SourceReferenceCard({ source, lessonsByKey, isAdmin, req
   const title = sourceTitle(source.transcript_key, meta?.lang);
   const studyLink = useStudyLink();
   const language = meta?.lang || (source.language_profile === 'es' ? 'es' : 'en');
-  const blurb = sourceBlurbs[source.transcript_key];
+  const blurb = meta?.description || sourceBlurbs[source.transcript_key];
   const related = linkedLessons(source.transcript_key).filter(key => lessonsByKey.has(key));
   const driveId = isAdmin && /^[A-Za-z0-9_-]{20,}$/.test(source.audio_source_id || '') ? source.audio_source_id : '';
   return (

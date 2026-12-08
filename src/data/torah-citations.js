@@ -1,5 +1,7 @@
+import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  ...editedClassCitations,
   "avodah-zarah-8a-adam-winter": {
     "ref": "Avodah Zarah 8a:8",
     "url": "https://www.sefaria.org/Avodah_Zarah.8a.8",
@@ -641,6 +643,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  ...editedClassMentions,
   {
     "id": "avodah-zarah-8a-adam-winter",
     "sourceKey": "EMU-L26-R056",

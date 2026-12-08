@@ -1,5 +1,7 @@
+import { editedClassCatalog } from './edited-classes-2026-12-08.js';
 // Public catalogue metadata only. Original recording IDs stay in SourceTranscript's admin-only field.
 export const recentClasses = [
+  ...editedClassCatalog,
   {
     "key": "EMU-L26-R040",
     "n": 40,
@@ -514,6 +516,7 @@ export const legacyLessonLinks = {
     "A18"
   ]
 };
+export const editedSourceReferences = editedClassCatalog.map(s => ({transcript_key:s.key, date:s.date, language_profile:s.lang}));
 const recentByKey = new Map(recentClasses.map(source => [source.key, source]));
 export const classMeta = key => recentByKey.get(key);
 export const linkedLessons = key => classMeta(key)?.lessons ?? legacyLessonLinks[key] ?? [];

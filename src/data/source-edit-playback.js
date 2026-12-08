@@ -1,6 +1,4 @@
-/**
- * Approved edited media only. Source keys absent here use original media.
- * An entry must be versioned with its reviewed export: {revision, mediaUrl,
- * sourceDuration, keptSpans}. No original media paths or private data belong here.
- */
-export const sourceEditPlayback = Object.freeze({});
+import { editedClassPlayback } from './edited-classes-2026-12-08.js';
+
+// Published edited assets only. A registered key never falls back to original audio.
+export const sourceEditPlayback = Object.freeze(editedClassPlayback);
