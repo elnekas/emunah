@@ -263,6 +263,171 @@ export const torahCitations = {
       "en": "The spirit of folly",
       "es": "El espíritu de insensatez"
     }
+  },
+  "mishnah-shabbat-7-2-labors": {
+    "ref": "Mishnah Shabbat 7:2",
+    "url": "https://www.sefaria.org/Mishnah_Shabbat.7.2",
+    "he": "אבות מלאכות ארבעים חסר אחת",
+    "en": "There are forty minus one primary categories of labor.",
+    "es": "Hay cuarenta menos una categorías principales de labor.",
+    "titles": {
+      "en": "The thirty-nine labors",
+      "es": "Las treinta y nueve labores"
+    }
+  },
+  "shabbat-49b-7-mishkan-labors": {
+    "ref": "Shabbat 49b:7",
+    "url": "https://www.sefaria.org/Shabbat.49b.7",
+    "he": "אמר להו רבי חנינא בר חמא כנגד עבודות המשכן",
+    "en": "Rabbi Ḥanina bar Ḥama said to them: They correspond to the labors of the Mishkan.",
+    "es": "Rabí Janiná bar Jamá les dijo: Corresponden a las labores del Mishkán.",
+    "titles": {
+      "en": "The Mishkan and Shabbat labor",
+      "es": "El Mishkán y las labores de Shabat"
+    }
+  },
+  "shabbat-75b-5-finishing": {
+    "ref": "Shabbat 75b:5",
+    "url": "https://www.sefaria.org/Shabbat.75b.5",
+    "he": "כל מידי דאית ביה גמר מלאכה חייב משום מכה בפטיש",
+    "en": "Any act that completes the work incurs liability under the category of striking the final hammer blow.",
+    "es": "Todo acto que completa la labor genera responsabilidad bajo la categoría de dar el golpe final de martillo.",
+    "titles": {
+      "en": "What counts as the finishing blow",
+      "es": "Qué cuenta como golpe final"
+    }
+  },
+  "genesis-2-3-blessed-seventh-day": {
+    "ref": "Genesis 2:3",
+    "url": "https://www.sefaria.org/Genesis.2.3",
+    "he": "ויברך אלהים את יום השביעי ויקדש אתו כי בו שבת מכל מלאכתו",
+    "en": "God blessed the seventh day and made it holy, for on it He ceased from all His work.",
+    "es": "Dios bendijo el séptimo día y lo santificó, porque en él cesó toda Su labor.",
+    "titles": {
+      "en": "The seventh day made holy",
+      "es": "La santificación del séptimo día"
+    }
+  },
+  "megillah-9a-10-greek": {
+    "ref": "Megillah 9a:10",
+    "url": "https://www.sefaria.org/Megillah.9a.10",
+    "he": "אף כשהתירו רבותינו יונית לא התירו אלא בספר תורה",
+    "en": "Even when our teachers allowed Greek, they permitted it only in a Torah scroll.",
+    "es": "Incluso cuando nuestros maestros permitieron el griego, lo permitieron sólo en un rollo de la Torá.",
+    "titles": {
+      "en": "Greek and the Torah scroll",
+      "es": "El griego y el rollo de la Torá"
+    }
+  },
+  "megillah-9a-11-septuagint": {
+    "ref": "Megillah 9a:11",
+    "url": "https://www.sefaria.org/Megillah.9a.11",
+    "he": "מעשה בתלמי המלך שכינס שבעים ושנים זקנים והכניסן בשבעים ושנים בתים",
+    "en": "King Ptolemy once gathered seventy-two elders and put them in seventy-two separate rooms.",
+    "es": "En una ocasión, el rey Ptolomeo reunió a setenta y dos ancianos y los puso en setenta y dos habitaciones separadas.",
+    "titles": {
+      "en": "Ptolemy and the seventy-two elders",
+      "es": "Ptolomeo y los setenta y dos ancianos"
+    }
+  },
+  "rosh-hashanah-20a-16-postponement": {
+    "ref": "Rosh Hashanah 20a:16",
+    "url": "https://www.sefaria.org/Rosh_Hashanah.20a.16",
+    "he": "מאיימין על העדים על החדש שנראה בזמנו לעברו",
+    "en": "The court may put pressure on witnesses when the new moon was seen on time, so as to extend the month.",
+    "es": "El tribunal puede presionar a los testigos cuando se vio la luna nueva a tiempo, a fin de prolongar el mes.",
+    "titles": {
+      "en": "A debated case of calendar discretion",
+      "es": "Un caso debatido de decisión calendárica"
+    }
+  },
+  "leviticus-23-16-fifty": {
+    "ref": "Leviticus 23:16",
+    "url": "https://www.sefaria.org/Leviticus.23.16",
+    "he": "עד ממחרת השבת השביעת תספרו חמשים יום",
+    "en": "Count fifty days, through the day after the seventh sabbath.",
+    "es": "Cuenten cincuenta días, hasta el día siguiente al séptimo sábado.",
+    "titles": {
+      "en": "Counting fifty days",
+      "es": "La cuenta de cincuenta días"
+    }
+  },
+  "exodus-19-10-11-preparation": {
+    "ref": "Exodus 19:10-11",
+    "url": "https://www.sefaria.org/Exodus.19.10-11",
+    "he": "וקדשתם היום ומחר וכבסו שמלתם והיו נכנים ליום השלישי",
+    "en": "Sanctify them today and tomorrow; let them wash their clothes and be ready for the third day.",
+    "es": "Santifícalos hoy y mañana; que laven su ropa y estén preparados para el tercer día.",
+    "titles": {
+      "en": "Preparing for Sinai",
+      "es": "La preparación para el Sinaí"
+    }
+  },
+  "shabbat-86b-5-sinai-dispute": {
+    "ref": "Shabbat 86b:5",
+    "url": "https://www.sefaria.org/Shabbat.86b.5",
+    "he": "בששי בחדש ניתנו עשרת הדברות לישראל רבי יוסי אומר בשבעה בו",
+    "en": "The Ten Commandments were given to Israel on the sixth of the month. Rabbi Yose says: on the seventh.",
+    "es": "Los Diez Mandamientos fueron dados a Israel el día seis del mes. Rabí Yosé dice: el día siete.",
+    "titles": {
+      "en": "Sinai: the sixth or the seventh?",
+      "es": "Sinaí: ¿el seis o el siete?"
+    }
+  },
+  "i-kings-6-4-temple-windows": {
+    "ref": "I Kings 6:4",
+    "url": "https://www.sefaria.org/I_Kings.6.4",
+    "he": "ויעש לבית חלוני שקפים אטומים",
+    "en": "He made recessed, latticed windows for the House.",
+    "es": "Hizo para el Templo ventanas retranqueadas y enrejadas.",
+    "titles": {
+      "en": "Windows of the Temple",
+      "es": "Las ventanas del Templo"
+    }
+  },
+  "rashi-kings-6-4-outward-windows": {
+    "ref": "Rashi on I Kings 6:4",
+    "url": "https://www.sefaria.org/Rashi_on_I_Kings.6.4",
+    "he": "פתוחים מבחוץ ואטומים מבפנים קצרים מבפנים",
+    "en": "They opened wide on the outside and were closed in, narrow, on the inside.",
+    "es": "Se abrían hacia fuera y se cerraban hacia dentro: eran estrechas en el interior.",
+    "titles": {
+      "en": "Why the windows faced outward",
+      "es": "Por qué las ventanas se abrían hacia fuera"
+    }
+  },
+  "shabbat-21b-8-door-window": {
+    "ref": "Shabbat 21b:8",
+    "url": "https://www.sefaria.org/Shabbat.21b.8",
+    "he": "נר חנוכה מצוה להניחה על פתח ביתו מבחוץ אם היה דר בעלייה מניחה בחלון הסמוכה לרשות הרבים",
+    "en": "The mitzvah is to place the Hanukkah lamp outside the entrance to one's home. If one lives upstairs, place it at the window next to the public domain.",
+    "es": "La mitzvá consiste en poner la lámpara de Janucá fuera, a la entrada de la casa. Si se vive arriba, se coloca en la ventana junto a la vía pública.",
+    "titles": {
+      "en": "The lamp at the door or window",
+      "es": "La lámpara en la puerta o la ventana"
+    }
+  },
+  "rashi-genesis-24-67-sarah-tent": {
+    "ref": "Rashi on Genesis 24:67:1",
+    "url": "https://www.sefaria.org/Rashi_on_Genesis.24.67.1",
+    "he": "היה נר דלוק מערב שבת לערב שבת וברכה מצויה בעסה וענן קשור על האהל",
+    "en": "A lamp stayed lit from one Shabbat eve to the next, the dough was blessed, and a cloud hung over the tent.",
+    "es": "Una lámpara seguía encendida de una víspera de Shabat a la siguiente, había bendición en la masa y una nube permanecía sobre la tienda.",
+    "titles": {
+      "en": "The signs in Sarah’s tent",
+      "es": "Las señales en la tienda de Sara"
+    }
+  },
+  "isaiah-49-6-light-to-nations": {
+    "ref": "Isaiah 49:6",
+    "url": "https://www.sefaria.org/Isaiah.49.6",
+    "he": "ונתתיך לאור גוים להיות ישועתי עד קצה הארץ",
+    "en": "I will make you a light to the nations, so that My salvation reaches the ends of the earth.",
+    "es": "Te pondré como luz para las naciones, para que Mi salvación llegue hasta los confines de la tierra.",
+    "titles": {
+      "en": "A light to the nations",
+      "es": "Una luz para las naciones"
+    }
   }
 };
 
@@ -501,6 +666,236 @@ export const torahMentions = [
     "notes": {
       "en": "The saying is from the Gemara; its application to clarifying what one asks for in prayer is the teacher's.",
       "es": "El dicho es de la Guemará; su aplicación a aclarar lo que pedimos al rezar es del maestro."
+    }
+  },
+  {
+    "id": "mishnah-shabbat-7-2-labors",
+    "sourceKey": "EMU-L26-R054",
+    "at": 103.38,
+    "lessonKeys": [
+      "A14"
+    ],
+    "notes": {
+      "en": "The Mishnah lists the labors. The connections to habits and the inner life are the teacher’s workshop application.",
+      "es": "La Mishná enumera las labores. Su relación con los hábitos y la vida interior es una aplicación del taller."
+    }
+  },
+  {
+    "id": "shabbat-75b-5-finishing",
+    "sourceKey": "EMU-L26-R054",
+    "at": 2479.62,
+    "lessonKeys": [
+      "A14"
+    ],
+    "notes": {
+      "en": "The practical examples of completing an object and shaping a habit are the teacher’s, not part of the Talmudic wording.",
+      "es": "Los ejemplos de completar un objeto y forjar un hábito son del maestro, no del texto del Talmud."
+    }
+  },
+  {
+    "id": "mishnah-shabbat-7-2-labors",
+    "sourceKey": "EMU-L26-R054",
+    "at": 2527.98,
+    "lessonKeys": [
+      "A14"
+    ],
+    "notes": {
+      "en": "The Mishnah lists the labors. The connections to habits and the inner life are the teacher’s workshop application.",
+      "es": "La Mishná enumera las labores. Su relación con los hábitos y la vida interior es una aplicación del taller."
+    }
+  },
+  {
+    "id": "shabbat-49b-7-mishkan-labors",
+    "sourceKey": "EMU-L26-R060",
+    "at": 149.2,
+    "lessonKeys": [
+      "A14"
+    ],
+    "notes": {
+      "en": "This is one explanation of the count in the passage. The sanctuary of the heart is the class’s application.",
+      "es": "Es una de las explicaciones del número en el pasaje. El santuario del corazón es una aplicación de la clase."
+    }
+  },
+  {
+    "id": "megillat-antiochus-10-three-observances",
+    "sourceKey": "EMU-L26-R060",
+    "at": 326.28,
+    "lessonKeys": [],
+    "parallel": true,
+    "notes": {
+      "en": "The recording describes the traditional triad without naming this text. The source is not independent historical confirmation of the decrees.",
+      "es": "La grabación describe la tríada tradicional sin nombrar este escrito. El texto no es una confirmación histórica independiente de los decretos."
+    }
+  },
+  {
+    "id": "bereshit-rabbah-2-4-horn",
+    "sourceKey": "EMU-L26-R060",
+    "at": 359.5,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The Midrash gives the inscription on an ox’s horn; the analogy to a bottle is not part of its wording.",
+      "es": "El midrash recoge la inscripción en el cuerno de un buey; la analogía con un biberón no está en el texto."
+    }
+  },
+  {
+    "id": "genesis-2-3-blessed-seventh-day",
+    "sourceKey": "EMU-L26-R060",
+    "at": 440.56,
+    "lessonKeys": [
+      "A14"
+    ]
+  },
+  {
+    "id": "genesis-2-17-do-not-eat",
+    "sourceKey": "EMU-L26-R060",
+    "at": 454.02,
+    "lessonKeys": []
+  },
+  {
+    "id": "avodah-zarah-8a-adam-winter",
+    "sourceKey": "EMU-L26-R060",
+    "at": 505.42,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The winter story appears in the Babylonian Talmud, which does not identify Adam’s festival with Hanukkah.",
+      "es": "El relato invernal aparece en el Talmud de Babilonia, que no identifica la celebración de Adán con Janucá."
+    }
+  },
+  {
+    "id": "megillah-9a-10-greek",
+    "sourceKey": "EMU-L26-R060",
+    "at": 636.32,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The passage discusses Greek with textual and historical qualifications. It is not a practical ruling about modern Torah scrolls.",
+      "es": "El pasaje trata del griego con matices textuales e históricos. No es un dictamen práctico sobre rollos de Torá actuales."
+    }
+  },
+  {
+    "id": "megillah-9a-11-septuagint",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1223.38,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The class gives two possible numbers; this baraita says 72 elders.",
+      "es": "La clase da dos cifras posibles; esta baraita dice que eran 72 ancianos."
+    }
+  },
+  {
+    "id": "mishnah-rh-2-6-testimony",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1355.5,
+    "lessonKeys": []
+  },
+  {
+    "id": "mishnah-rh-2-7-declaration",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1370,
+    "lessonKeys": []
+  },
+  {
+    "id": "rosh-hashanah-20a-16-postponement",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1382.12,
+    "lessonKeys": [],
+    "notes": {
+      "en": "This passage records a specific position about delaying acceptance of testimony. A second version reverses it; it does not make calendar discretion unlimited.",
+      "es": "El pasaje recoge una posición concreta sobre demorar la aceptación de un testimonio. Otra versión la invierte; no concede discreción ilimitada sobre el calendario."
+    }
+  },
+  {
+    "id": "sanhedrin-11b-intercalation",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1450.5,
+    "lessonKeys": [],
+    "parallel": true,
+    "notes": {
+      "en": "The class summarizes the calendar’s seasonal alignment; this text offers more detailed criteria and is not cited by name.",
+      "es": "La clase resume cómo se ajusta el calendario a las estaciones; este texto da criterios más detallados y no se lo cita por nombre."
+    }
+  },
+  {
+    "id": "leviticus-23-16-fifty",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1552.78,
+    "lessonKeys": [],
+    "notes": {
+      "en": "This count starts in the Omer context. The teacher’s shorthand about the Exodus and Sinai is not the literal wording of the verse.",
+      "es": "La cuenta empieza en el contexto del Ómer. El resumen del maestro sobre el Éxodo y el Sinaí no es la redacción literal del versículo."
+    }
+  },
+  {
+    "id": "exodus-19-10-11-preparation",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1564.84,
+    "lessonKeys": []
+  },
+  {
+    "id": "shabbat-87a-2-added-day",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1572.8,
+    "lessonKeys": []
+  },
+  {
+    "id": "shabbat-86b-5-sinai-dispute",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1578.86,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The seventh is Rabbi Yose’s opinion. The other opinion says the sixth.",
+      "es": "El día siete es la opinión de Rabí Yose. La otra opinión dice que fue el sexto."
+    }
+  },
+  {
+    "id": "i-kings-6-4-temple-windows",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1766.62,
+    "lessonKeys": [],
+    "parallel": true,
+    "notes": {
+      "en": "The verse describes the windows; Rashi supplies the architectural interpretation discussed in the recording.",
+      "es": "El versículo describe las ventanas; Rashi aporta la interpretación arquitectónica que se trata en la grabación."
+    }
+  },
+  {
+    "id": "rashi-kings-6-4-outward-windows",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1766.62,
+    "lessonKeys": [],
+    "notes": {
+      "en": "Rashi’s windows narrow inward. The metaphor about the light shining outward is the teacher’s application.",
+      "es": "En Rashi las ventanas se estrechan hacia adentro. La metáfora de la luz que sale es una aplicación del maestro."
+    }
+  },
+  {
+    "id": "shabbat-21b-8-door-window",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1841.86,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The text distinguishes the doorway, an upper-floor window, and the exception for danger. It does not distinguish Ashkenazi from Sephardi customs.",
+      "es": "El texto distingue entre la entrada, una ventana en un piso alto y la excepción por peligro. No distingue entre costumbres asquenazíes y sefardíes."
+    }
+  },
+  {
+    "id": "rashi-genesis-24-67-sarah-tent",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1868.94,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The written account names a lamp, a blessing in the dough, and a cloud. The link to Shabbat or the Temple is the lesson’s application.",
+      "es": "El relato escrito menciona una lámpara, una bendición en la masa y una nube. El vínculo con Shabat o el Templo es una aplicación de la clase."
+    }
+  },
+  {
+    "id": "isaiah-49-6-light-to-nations",
+    "sourceKey": "EMU-L26-R060",
+    "at": 1904.72,
+    "lessonKeys": [],
+    "parallel": true,
+    "notes": {
+      "en": "Isaiah uses this phrase in both 49:6 and 42:6. The recording does not establish which verse the teacher meant.",
+      "es": "Isaías usa la frase tanto en 49:6 como en 42:6. La grabación no aclara cuál de los dos versículos tenía en mente el maestro."
     }
   }
 ];
