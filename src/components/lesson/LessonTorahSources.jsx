@@ -18,11 +18,11 @@ export default function LessonTorahSources({ lessonKey, language }) {
     <div className="torah-sources-body">
       <p className="torah-sources-note">{es ? 'Textos verificados mencionados en las grabaciones de esta lección.' : 'Verified texts mentioned in this lesson’s recordings.'}</p>
       {citations.map(citation => <TorahCitationQuote key={citation.id} citation={citation} language={language}>
-        <ul className="torah-citation-links">{citation.mentions.map(({sourceKey, at}, index) => <li key={sourceKey + ':' + at + ':' + index}>
-          <Link to={nav(libraryPath({ source: sourceKey }) + '&t=' + at)}>
+        {citation.mentions.length > 0 && <ul className="torah-citation-links">{citation.mentions.map(({sourceKey, at}, index) => <li key={sourceKey + ':' + at + ':' + index}>
+          <Link to={nav(libraryPath({ source: sourceKey, time: at }))}>
             <Headphones size={14} aria-hidden="true" /><time>{torahTime(at)}</time><span>{sourceTitle(sourceKey, es ? 'es' : 'en')}</span>
           </Link>
-        </li>)}</ul>
+        </li>)}</ul>}
       </TorahCitationQuote>)}
     </div>
   </details>;
