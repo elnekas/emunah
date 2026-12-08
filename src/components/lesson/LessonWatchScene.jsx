@@ -25,7 +25,7 @@ export default function LessonWatchScene({ scene, index, language }) {
           <span className="lesson-watch-stepno" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           <div><b>{step.primary}</b>{step.secondary && <span>{step.secondary}</span>}
             {i < steps.length - 1 && (fig.kind === 'chain' || fig.kind === 'stages') && <small className="lesson-watch-connector">{step.connector || '↓'}</small>}</div>
-        </li>)}</ol> 
+        </li>)}</ol>}
         {fig.takeaway && <p className="lesson-watch-takeaway">{fig.takeaway}</p>}
       </figure>}
       {scene.diagram && !fig && <Diagram diagramJson={scene.diagram.diagram_json} diagramUrl={scene.diagram.diagram_url} caption={scene.diagram.diagram_caption} />}
