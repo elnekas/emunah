@@ -106,3 +106,10 @@
 .reel-visual-options button{padding:.3rem .54rem;min-height:32px;border-radius:999px;color:var(--reel-ink);font-size:.66rem;font-weight:680}
 .reel-visual-options button[aria-pressed=true]{background:var(--reel-ink);color:#221618}
 @media(max-height:480px) and (orientation:landscape){.reel-visual-options{top:calc(var(--reel-top) + 2.98rem)}.reel-visual-options button{min-height:27px;padding:.21rem .42rem}}
+/* A soft, continuous plate behind the animation, with the ink darkest at the edges. */
+.reel-image-layer img{transition:opacity .32s,filter .54s ease}
+.explainer-screen[data-view=diagram] .reel-image-layer{opacity:1!important}
+.explainer-screen[data-view=diagram] .reel-image-layer img{filter:blur(15px) saturate(.73) brightness(.68)}
+.explainer-screen[data-view=diagram] .reel-film{background:linear-gradient(180deg,#180f18cb 0%,#1b1117a3 18%,#1e131a63 45%,#1b1118ad 76%,#130d15ed 100%),radial-gradient(ellipse at center,transparent 15%,#170b1561 100%)}
+.explainer-visual{position:relative;isolation:isolate}
+.explainer-visual::before{content:"";position:absolute;inset:-2% -10% 1%;z-index:-1;background:radial-gradient(ellipse,#150f1894,transparent 72%);pointer-events:none}

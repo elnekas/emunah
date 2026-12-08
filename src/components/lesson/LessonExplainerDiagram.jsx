@@ -1,5 +1,5 @@
-import React from 'react';
-import { ArrowDown, BookOpen, Fingerprint, Heart, House, Layers3, Scale, Sparkles } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowDown, BookOpen, ChevronLeft, ChevronRight, Fingerprint, Heart, House, Layers3, Scale, Sparkles } from 'lucide-react';
 import './lesson-explainer-diagram.css';
 
 const pillarIcons = [Sparkles, Heart, House, BookOpen, Scale];
@@ -17,6 +17,8 @@ function activeIndex(highlight, steps) {
   return Number.isInteger(highlight) && highlight >= 0 && highlight < steps.length ? highlight : -1;
 }
 
+const stateAt = (position, stage) => position > stage ? 'future' : position === stage ? 'active' : 'quiet';
+
 function Pillars({ figure, steps, active }) {
   const current = steps[active];
   const labels = steps.some(step => /existencia/i.test(plain(step.primary)))
@@ -30,7 +32,7 @@ function Pillars({ figure, steps, active }) {
     <ol className="leed-portico">
       {steps.map((step, index) => {
         const Icon = pillarIcons[index];
-        return <li key={index} data-state={active === index ? 'active' : active >= 0 ? 'quiet' : 'rest'}>
+        return <li key={index} aria-hidden={index > active || undefined} data-state={stateAt(index, active)}>
           <div className="leed-shaft"><Icon size={23} strokeWidth={1.6} aria-hidden="true" /></div>
           <strong aria-hidden="true">{labels[index]}</strong>
           <span className="sr-only">{step.primary}{step.secondary ? ': ' + step.secondary : ''}</span>
@@ -45,7 +47,7 @@ function Pillars({ figure, steps, active }) {
 function Relation({ figure, steps, active }) {
   return <div className="leed-relation">
     {(figure.columns?.length === 2) && <div className="leed-relation-head" aria-hidden="true"><span>{figure.columns[0]}</span><span>{figure.columns[1]}</span></div>}
-    <ul>{steps.map((step, i) => <li key={i} data-state={active === i ? 'active' : active >= 0 ? 'quiet' : 'rest'}>
+    <ul>{steps.map((step, i) => <li key={i} aria-hidden={i > active || undefined} data-state={stateAt(i, active)}>
       <strong><span className="sr-only">{figure.columns?.[0]}: </span>{step.primary}</strong>
       <span className="leed-relation-mark" aria-hidden="true">{figure.kind === 'contrast' ? '↔' : '≈'}</span>
       <strong><span className="sr-only">{figure.columns?.[1]}: </span>{step.secondary}</strong>
@@ -61,25 +63,38 @@ function Nodes({ figure, steps, active }) {
   if (levels) shown.reverse();
   return <div className="leed-nodes" data-grammar={flow ? 'flow' : levels ? 'levels' : topic ? 'facets' : 'collection'}>
     {topic && !flow && <div className="leed-hub"><Fingerprint aria-hidden="true" size={19} />{topic}</div>}
-    <ol>{shown.map(({step, original}, i) => <li key={original} data-state={active === original ? 'active' : active >= 0 ? 'quiet' : 'rest'}>
+    <ol>{shown.map(({step, original}, i) => <li key={original} aria-hidden={i > active || undefined} data-state={stateAt(i, active)}>
       <div className="leed-node" style={{ '--inset': levels ? Math.max(0, (shown.length - i - 1) * 4) + '%' : '0%' }}>
         <span className="leed-glyph" aria-hidden="true">{levels ? <Layers3 size={17} /> : flow ? String(i + 1).padStart(2, '0') : <Sparkles size={16} />}</span>
-        <span><strong>{step.primary}</strong>{step.secondary && (steps.length <= 3 || active === original) && <small>{step.secondary}</small>}</span>
+        <span><strong>{step.primary}</strong>{step.secondary && (steps.length <= 3 || i === active) && <small>{step.secondary}</small>}</span>
       </div>
-      {flow && i + 1 < shown.length && <div className="leed-arrow"><ArrowDown size={16} aria-hidden="true" />{step.connector && <span>{step.connector}</span>}</div>}
+      {flow && i + 1 < shown.length && <div className="leed-arrow" data-pending={i + 1 > active} aria-hidden={i + 1 > active || undefined}><ArrowDown size={16} aria-hidden="true" />{step.connector && <span>{step.connector}</span>}</div>}
     </li>)}</ol>
   </div>;
 }
 
-export default function LessonExplainerDiagram({ figure, highlight }) {
+export default function LessonExplainerDiagram({ figure, highlight, progress, language }) {
+  const [manualStep, setManualStep] = useState(0);
   const steps = (Array.isArray(figure?.steps) ? figure.steps : []).filter(step => plain(step?.primary));
   if (!steps.length) return null;
-  const active = activeIndex(highlight, steps);
+  const explicit = activeIndex(highlight, steps);
+  const manual = explicit < 0 && !Number.isFinite(progress);
+  const active = explicit >= 0
+    ? (figure.kind === 'levels' ? steps.length - 1 - explicit : explicit)
+    : Math.min(steps.length - 1, manual ? manualStep : Math.max(0, Math.floor(progress * steps.length)));
+  const es = language === 'es';
   const pair = ['analogy', 'contrast'].includes(figure.kind) && steps.every(step => plain(step.secondary));
   const pillars = isPillars({ ...figure, steps });
-  return <figure className="leed-diagram" data-grammar={pillars ? 'pillars' : pair ? 'relation' : 'nodes'}>
+  return <figure className="leed-diagram" data-shown={active+1} data-grammar={pillars ? 'pillars' : pair ? 'relation' : 'nodes'}>
     {figure.title && <figcaption className="leed-title">{figure.title}</figcaption>}
     {pillars ? <Pillars figure={figure} steps={steps} active={active} /> :
       pair ? <Relation figure={figure} steps={steps} active={active} /> : <Nodes figure={figure} steps={steps} active={active} />}
+    {manual && steps.length > 1 && <div className="leed-step-controls" role="group" aria-label={es ? 'Pasos del diagrama' : 'Diagram steps'}>
+      <button type="button" disabled={active === 0} aria-label={es ? 'Paso anterior' : 'Previous diagram step'}
+        onClick={() => setManualStep(active - 1)}><ChevronLeft size={18} aria-hidden="true" /></button>
+      <output aria-live="polite">{es ? 'Paso' : 'Step'} {active+1} / {steps.length}</output>
+      <button type="button" disabled={active === steps.length - 1} aria-label={es ? 'Paso siguiente' : 'Next diagram step'}
+        onClick={() => setManualStep(active + 1)}><ChevronRight size={18} aria-hidden="true" /></button>
+    </div>}
   </figure>;
 }

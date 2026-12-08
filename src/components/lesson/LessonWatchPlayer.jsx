@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState, useMemo, useImperativeHandle, forwardRef } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
-import { nextWatchIndex, sectionVisualAt } from '@/lib/lesson-watch';
+import { diagramProgressAt, nextWatchIndex, sectionVisualAt } from '@/lib/lesson-watch';
 
 const timeLabel = seconds => {
   const s = Math.floor(Number.isFinite(seconds) ? seconds : 0);
@@ -107,7 +107,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
           if (scenes[next]) playAt(next, playing);
         } else if (Math.hypot(x,y) < 8 && scene.clip) toggle();
       }}>
-        <LessonWatchScene scene={scene} cue={cue} visualOverride={visualOverride}
+        <LessonWatchScene scene={scene} cue={cue} visualOverride={visualOverride} diagramProgress={diagramProgressAt(scene, cue, time)}
           onPickVisual={!playing || visualOverride ? setVisual : undefined}
           title={title} index={index} total={scenes.length} language={language} />
       </div>

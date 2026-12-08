@@ -30,3 +30,19 @@
 .leed-diagram[data-grammar="pillars"] .leed-inscription{margin:.65rem 0 0;padding:.65rem .24rem 0;font-size:clamp(13px,4.1cqi,20px);line-height:1.22}
 @keyframes leed-pillar-on{0%{filter:brightness(.8)}60%{filter:brightness(1.25)}100%{filter:none}}
 @media(max-height:500px) and (orientation:landscape){.leed-diagram[data-grammar="pillars"] .leed-shaft{min-height:48px}.leed-diagram[data-grammar="pillars"] .leed-pediment{height:30px}}
+
+/* Treat unintroduced ideas as faint scaffolding; keep the meaning of the connections. */
+.leed-diagram li,.leed-diagram .leed-arrow{transition:opacity .31s ease,filter .31s ease}
+.leed-diagram li[data-state=future]{opacity:.24}
+.leed-diagram li[data-state=future] :is(strong,small,.leed-glyph,.leed-relation-mark,.leed-shaft svg),.leed-diagram .leed-arrow[data-pending=true]{visibility:hidden}
+.leed-diagram li[data-state=future] :is(.leed-shaft,.leed-node){border-style:dashed}
+.leed-diagram .leed-relation li[data-state=future] strong{visibility:visible;color:transparent;border-style:dashed}
+.leed-diagram li[data-state=active] :is(.leed-node,.leed-shaft){box-shadow:0 0 22px #ffba4a24}
+.leed-diagram .leed-inscription,.leed-diagram li[data-state=active] :is(.leed-node,.leed-relation-mark){animation:leed-ink-settle .38s ease both;animation-play-state:var(--reel-motion,running)}
+.leed-diagram .leed-inscription{min-height:3.9rem}
+.leed-step-controls{display:flex;align-items:center;justify-self:center;gap:.42rem;padding:.15rem;border:1px solid var(--leed-line);border-radius:999px;margin-top:.55rem;background:#170f18e6;color:var(--leed-soft)}
+.leed-step-controls button{display:grid;place-items:center;width:36px;height:36px;border-radius:100%;color:var(--leed-gold)}
+.leed-step-controls button:disabled{opacity:.32}
+.leed-step-controls button:not(:disabled):hover{background:#f2bd6533}
+.leed-step-controls output{min-width:5rem;text-align:center;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+@keyframes leed-ink-settle{from{filter:brightness(.72);transform:translateY(3px)}to{filter:none;transform:none}}

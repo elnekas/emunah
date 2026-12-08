@@ -40,7 +40,7 @@ function readLegacy(item) {
 }
 
 
-export default function LessonWatchScene({ scene, cue, visualOverride, onPickVisual, title, index, total, language }) {
+export default function LessonWatchScene({ scene, cue, visualOverride, diagramProgress, onPickVisual, title, index, total, language }) {
   const reduce = useReducedMotion();
   const keepsPairedPillars = cue?.highlight != null && scene.figure?.kind === 'analogy' && scene.figure.steps?.length === cue?.labels?.length;
   const fig = cue?.labels && !keepsPairedPillars
@@ -73,15 +73,17 @@ export default function LessonWatchScene({ scene, cue, visualOverride, onPickVis
       <button type="button" aria-pressed={visual === 'diagram'} onClick={() => onPickVisual('diagram')}>{t(language, 'Diagram', 'Diagrama')}</button>
     </div>}
     <AnimatePresence initial={false}>
-      <motion.article key={index + ':' + (cue?.at ?? 0) + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
+      <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }}
         transition={fade}>
         <div className="explainer-title">
           {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
-          <h3>{words}</h3>
+          <motion.h3 key={words} initial={{ opacity: reduce ? 1 : .45 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : .24 }}>{words}</motion.h3>
         </div>
         {showFigure && <div className="explainer-visual">
-          {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} highlight={cue?.highlight} /> :
+          {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} language={language}
+            progress={visualOverride ? null : diagramProgress}
+            highlight={visualOverride ? undefined : cue?.highlight} /> :
             legacy?.diagram ? <Diagram diagramJson={legacy.diagram} caption={scene.diagram.diagram_caption} /> :
               <Artwork key={legacy.url} source={legacy.url} alt={scene.diagram.diagram_caption || words} />}
         </div>}

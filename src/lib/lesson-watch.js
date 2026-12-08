@@ -23,8 +23,16 @@ export function sectionVisualAt(scene, seconds) {
   const diagramAt = Math.min(5, length * .24);
   const returnAt = Math.min(23, length * .76);
   if (seconds < diagramAt) return { view: 'art', at: 0 };
-  if (seconds < returnAt) return { view: 'diagram', at: diagramAt };
+  if (seconds < returnAt) return { view: 'diagram', at: diagramAt, until: returnAt };
   return { view: 'art', at: returnAt };
+}
+
+// Derive the diagram build from the same clock as narration and seeking.
+export function diagramProgressAt(scene, cue, seconds) {
+  if (cue?.view !== 'diagram' || !scene.clip) return null;
+  const end = cue.until ?? scene.cues?.find(beat => beat.at > cue.at)?.at ?? scene.clip.duration_seconds;
+  const period = Math.max(.1, (end - cue.at) * .78);
+  return Math.min(1, Math.max(0, (seconds - cue.at) / period));
 }
 
 const headingKey = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
