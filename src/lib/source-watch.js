@@ -12,10 +12,11 @@ const figure = (kind, labels) => ({
     ({ primary: compact(row.primary), secondary: compact(row.secondary) })),
 });
 const chapterId = row => row.type + ':' + (row.lesson || row.key) + ':' + (row.ordinal || row.heading || '');
-export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[key]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
+const exactSourceKey = key => key === 'T14' ? 'T13' : key;
+export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[exactSourceKey(key)]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
 export function sourceLessonKeys(sourceKey) {
   return [...new Set([
-    ...(sourceWatchTiming[sourceKey] || []).map(row => row[2]),
+    ...(sourceWatchTiming[exactSourceKey(sourceKey)] || []).map(row => row[2]),
     ...(recentTopicCues[sourceKey] || []).map(row => row.lesson),
     ...(legacyTopicCues[sourceKey] || []).map(row => row[2]),
   ].filter(Boolean))];
@@ -31,7 +32,7 @@ export function sourceIntervals(sourceKey, lessons) {
   };
   const entry = (start, end, key, ordinal, language, heading, scene, level, type) =>
     ({ start,end,key,lesson:key,ordinal,language,heading,level,type,scene:{...scene,heading,cues:[],clip:{duration_seconds:end-start}} });
-  const exact = (sourceWatchTiming[sourceKey] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
+  const exact = (sourceWatchTiming[exactSourceKey(sourceKey)] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
     if (!Number.isFinite(start) || end - start < 4) return [];
     const options = scenes(key, language);
     const target = normalize(heading);

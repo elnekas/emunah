@@ -18,6 +18,8 @@ export default function SourceReferenceCard({ source, lessonsByKey, isAdmin }) {
       <p className="text-sm text-muted-foreground">
         {[source.date, meta && (meta.lang === 'es' ? 'Español' : 'English'), meta && Math.round(meta.seconds / 60) + ' min'].filter(Boolean).join(' · ') || 'Source reference'}
       </p>
+      {source.transcript_key === 'T14' && <p className="mt-1 text-xs text-muted-foreground">Same audio as another catalogue entry, indexed here under a different topic.</p>}
+      {['T03','T07'].includes(source.transcript_key) && <p className="mt-1 text-xs text-muted-foreground">Study recap, not a live class recording.</p>}
       {blurb && <p lang={meta?.lang || 'en'} className="mt-2 text-sm leading-relaxed text-foreground">{blurb}</p>}
       {related.length > 0 && (
         <ul className="mt-3 space-y-2 text-sm">
