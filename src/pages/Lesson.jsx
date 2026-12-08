@@ -177,7 +177,6 @@ export default function Lesson() {
                 </div>
               </div>
               <h1 className="ig-hero-title">{title}</h1>
-              <LessonWatch key={lesson.lesson_key} lesson={lesson} language={heroLang} clipsByKey={clipsByKey} />
               {mode === 'both' && titleEs && titleEs !== title && (
                 <h2 className="ig-hero-sub">
                   {titleEs}
@@ -192,6 +191,7 @@ export default function Lesson() {
                   )}
                 </div>
               )}
+              <LessonWatch key={lesson.lesson_key} lesson={lesson} language={heroLang} clipsByKey={clipsByKey} />
             </div>
           </div>
         </div>
@@ -216,7 +216,7 @@ export default function Lesson() {
       </div>
 
       {/* Content */}
-      <div className="ig-content">
+      <div id="lesson-reading" className="ig-content">
         {mode === 'both' ? (
           <div className="bilingual-grid">
             <div className="bilingual-col">

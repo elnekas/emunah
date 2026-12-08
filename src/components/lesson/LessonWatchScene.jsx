@@ -3,14 +3,17 @@ import ReactMarkdown from 'react-markdown';
 import { Image } from '@/components/ui/image';
 import Diagram from '@/components/lesson/Diagram';
 
-export default function LessonWatchScene({ scene, index, language }) {
+export default function LessonWatchScene({ scene, index, total, language }) {
   const es = language === 'es';
   const fig = scene.figure;
   const paired = (fig?.kind === 'analogy' || fig?.kind === 'contrast') && fig?.columns?.length === 2;
   const steps = fig?.kind === 'levels' ? [...fig.steps].reverse() : fig?.steps;
   return (
     <article className="lesson-watch-scene" key={index} lang={language}>
-      <h3>{scene.heading}</h3>
+      <header className="lesson-watch-scenehead">
+        <p className="lesson-watch-eyebrow">{es ? 'Sección' : 'Section'} {String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</p>
+        <h3>{scene.heading}</h3>
+      </header>
       {scene.image?.url && <figure className="lesson-watch-art">
         <Image className="lesson-watch-image" src={scene.image.url} alt={scene.image.alt || scene.image.caption || ''} fittingType="fit" />
         {scene.image.caption && <figcaption>{scene.image.caption}</figcaption>}
