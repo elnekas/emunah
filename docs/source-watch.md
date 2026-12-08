@@ -1,0 +1,7 @@
+# Original-class Watch mode
+Each Source Library reference keeps its original Drive permissions. An admin can open the original-class viewer and select the full recording from Files or their computer. The media element uses a local Blob URL for a single continuous audio stream. The app does not upload the file or replace the recording with excerpts.
+
+## Cue provenance
+The ledger's CoverageLink rows connect transcript chunks to lessons and teaching beats. They do not store elapsed seconds, and the final section ID fields in this snapshot are empty. The frontend cue index uses the independently reviewed cut register's exact offsets within the **original**, not clip durations joined in course order. Each window is bound to the exact published lesson heading and language. Artwork and figure rendering use the same lesson scene source as normal Watch mode. The index has no recording URLs, transcripts, personal filenames or Drive IDs. Text is a lesson heading, not a subtitle.
+
+To extend it: identify a spoken idea in the full source (not just a similarity in a neighbouring passage), record its bounded original start and end, and link the exact heading and language from the ledger lesson. Verify the same source (including duration) and its heading in production content. Add only the reviewed coordinates and public lesson reference to the index. The player never extrapolates cues into gaps; it continues full audio, including material not represented in a published lesson.

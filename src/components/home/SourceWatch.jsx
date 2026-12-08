@@ -99,6 +99,10 @@ function Screen({ sourceKey, title, language, lessons, expected, driveId, close 
         <p>{message || (duration && expected ? t('This file has a different duration. Choose the uncut original.', 'El archivo tiene otra duración. Elige la grabación íntegra.') : t('Your audio stays on this device. Nothing is uploaded.', 'El audio se queda en este dispositivo. No se sube nada.'))}</p>
         {expected > 0 && <small>{t('Approx. length', 'Duración aproximada')} · {labelTime(expected)}</small>}
       </div>}
+      {valid && intervals.length > 0 && <div className="source-watch-coverage" aria-hidden="true">
+        {intervals.map(({start,end},i) => <span key={i} data-current={active?.index === i}
+          style={{left:100*start/duration+'%',width:100*(Math.min(end,duration)-start)/duration+'%'}}/>)}
+      </div>}
       {valid && <div className="lesson-watch-controls">
         <div className="lesson-watch-transport">
           <button type="button" aria-label={t('Previous visual cue', 'Escena anterior')} disabled={!previous} onClick={() => seek(previous.start)}><ChevronLeft size={21}/></button>
