@@ -4,8 +4,9 @@ import { ChevronLeft, ChevronRight, Pause, Play, X } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { diagramProgressAt, sectionVisualAt } from '@/lib/lesson-watch';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
-import { sourceWatchTiming, originalDurations } from '@/data/source-watch-timing';
-import { intervalAt, navigationFor, sourceIntervals } from '@/lib/source-watch';
+import { originalDurations } from '@/data/source-watch-timing';
+import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, sourceLessonKeys } from '@/lib/source-watch';
+import { linkedLessons } from '@/data/source-library';
 import '@/components/lesson/lesson-watch.css';
 import './source-watch.css';
 
@@ -25,7 +26,9 @@ function Screen({ sourceKey, title, language, lessons, expected, close }) {
   const [playing, setPlaying] = useState(false);
   const [message, setMessage] = useState('');
   const [indexOpen, setIndexOpen] = useState(false);
+  const [overviewOnly, setOverviewOnly] = useState(false);
   const intervals = useMemo(() => sourceIntervals(sourceKey, lessonMap), [sourceKey, lessonMap]);
+  const overview = useMemo(() => classOverviewScene(sourceKey,title,intervals,linkedLessons(sourceKey),lessonMap,language), [sourceKey,title,intervals,lessonMap,language]);
 
   useLayoutEffect(() => {
     const body = document.body, root = document.getElementById('root'), overflow = body.style.overflow, inert = root?.inert;
@@ -43,20 +46,22 @@ function Screen({ sourceKey, title, language, lessons, expected, close }) {
   }, [close]);
   useEffect(() => {
     let active = true;
-    const keys = [...new Set((sourceWatchTiming[sourceKey] || []).map(row => row[2]))];
+    const keys = [...new Set([...sourceLessonKeys(sourceKey), ...linkedLessons(sourceKey)])];
     Promise.all(keys.flatMap(key => lessons.has(key) ? [hydrateLessonArticles(lessons.get(key)).then(lesson => [key, lesson]).catch(() => null)] : []))
       .then(rows => { if (active) setLessonMap(new Map(rows.filter(Boolean))); });
     return () => { active = false; };
   }, [sourceKey, lessons]);
   const valid = duration > 0;
-  const active = valid ? intervalAt(intervals, time) : null;
+  const active = valid && !overviewOnly ? intervalAt(intervals, time) : null;
   const { previous, next } = navigationFor(intervals, time);
-  const scene = active?.scene || { heading: title };
+  const scene = active ? (active.scene.image?.url || !overview.image?.url ? active.scene : { ...active.scene, image: overview.image }) : overview;
   const dt = active ? time - active.start : 0;
-  const cue = active ? sectionVisualAt(scene, dt) : { view: 'idea', text: title };
+  const cue = active ? (active.type === 'passage' ? sectionVisualAt(scene, dt) : {
+    view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note,
+  }) : { view: overview.figure ? 'diagram' : overview.image ? 'art' : 'idea', text: title };
   const seek = value => {
     if (!player.current || !valid) return;
-    const here = Math.min(duration, Math.max(0,value)); player.current.currentTime = here; setTime(here);
+    const here = Math.min(duration, Math.max(0,value)); player.current.currentTime = here; setTime(here); setOverviewOnly(false);
   };
   const toggle = () => {
     if (!player.current) return;
@@ -70,12 +75,12 @@ function Screen({ sourceKey, title, language, lessons, expected, close }) {
     <header className="explainer-chrome">
       <button ref={closeRef} className="explainer-exit" type="button" onClick={close} aria-label={t('Back to Source Library', 'Volver a la biblioteca')}><X size={21}/></button>
       <span className="explainer-brand">{t('ORIGINAL CLASS', 'CLASE ORIGINAL')}</span>
-      <button type="button" className="source-watch-index" onClick={() => setIndexOpen(v => !v)} aria-expanded={indexOpen} disabled={!intervals.length}>{t('Visual cues', 'Escenas')}</button>
+      <button type="button" className="source-watch-index" onClick={() => setIndexOpen(v => !v)} aria-expanded={indexOpen}>{t('Visual cues', 'Escenas')}</button>
     </header>
     <div className="lesson-watch-layout" style={{'--reel-motion':playing ? 'running' : 'paused'}}>
       <div className="lesson-watch-stage">
         <LessonWatchScene scene={scene} cue={cue} title={title} index={active?.index ?? -1} total={intervals.length}
-          badge={active ? active.key : t('UNCUT RECORDING', 'GRABACIÓN ÍNTEGRA')} language={active?.language || language}
+          badge={active ? (active.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : t('TIMED SCENE','ESCENA SINCRONIZADA')) : t('CLASS OVERVIEW','MAPA DE LA CLASE')} language={active?.language || language}
           diagramProgress={active ? diagramProgressAt(scene, cue, dt) : null} />
       </div>
       {valid && intervals.length > 0 && <div className="source-watch-coverage" aria-hidden="true">
@@ -95,13 +100,16 @@ function Screen({ sourceKey, title, language, lessons, expected, close }) {
         </label>
         <p className="lesson-watch-status" role="status">{message}</p>
       </div>
-      {valid && !active && <p className="source-watch-gap">{t('No timed visual here. The original audio continues.', 'No hay una escena sincronizada aquí. El audio original continúa.')}</p>}
       {indexOpen && <aside className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
         <header>{t('Visual cues in recording order', 'Escenas en orden de grabación')}</header>
-        <ol>{intervals.map(({start,end,key,scene},i) => <li key={i}>
+        <button type="button" className="source-overview-button" aria-pressed={overviewOnly} onClick={() => {setOverviewOnly(v=>!v);setIndexOpen(false);}}>
+          {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
+        </button>
+        {!intervals.length && <p>{t('This class has a concept map but no reviewed timing yet.', 'Esta clase tiene un mapa, pero aún no tiene marcas revisadas.')}</p>}
+        <ol>{intervals.map(({start,end,key,type,scene},i) => <li key={i}>
           <button type="button" disabled={!valid} aria-current={active?.index === i ? 'step' : undefined}
             onClick={() => { seek(start); setIndexOpen(false); }}>
-            <time>{labelTime(start)}–{labelTime(end)}</time><span>{scene.heading}</span><small>{key}</small>
+            <time>{labelTime(start)}–{labelTime(end)}</time><span>{scene.heading}</span><small>{type === 'ledger' ? t('Topic','Tema') : /^([AS])\d{2}$/.test(key) ? key : t('Scene','Escena')}</small>
           </button>
         </li>)}</ol>
         {!valid && <p>{t('Press Play to load the recording.', 'Pulsa Reproducir para cargar la grabación.')}</p>}
@@ -123,8 +131,7 @@ export default function SourceWatch({ sourceKey, title, language, seconds, lesso
       <button type="button" className="source-watch-launch" aria-expanded={open} onClick={() => setOpen(true)}>
         <Play size={15} fill="currentColor"/>{es ? 'Ver clase original' : 'Watch original class'}
       </button>
-      <small>{(sourceWatchTiming[sourceKey]?.length || 0) === 0 ? (es ? 'Sin escenas sincronizadas aún' : 'No synced visuals yet') :
-        (es ? 'Incluye escenas sincronizadas' : 'Includes synced visuals')}</small>
+      <small>{sourceHasTimedVisuals(sourceKey) ? (es ? 'Mapa y escenas sincronizadas' : 'Class map and timed visuals') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
     </div>
     {open && createPortal(<Screen sourceKey={sourceKey} title={title} language={language} lessons={lessons}
       expected={seconds || originalDurations[sourceKey]} close={close}/>,document.body)}

@@ -21,3 +21,6 @@
 .source-watch-gap{bottom:calc(3.7rem + var(--reel-bottom))}
 @media(max-height:480px) and (orientation:landscape){.source-watch-coverage{bottom:calc(2.75rem + var(--reel-bottom))}.source-watch-gap{bottom:calc(3.3rem + var(--reel-bottom))}}
 .source-watch-gap{position:absolute;inset-inline:.8rem;bottom:calc(3.7rem + var(--reel-bottom));z-index:4}
+.source-watch-screen .source-overview-button{display:block;width:fit-content;min-height:35px;margin:.15rem 0 .55rem;padding:.35rem .65rem;border-radius:99px;border:1px solid #fff2d54f;background:#f3d9a915;color:var(--reel-accent)}
+.source-watch-screen .explainer-screen-top{max-width:100%;letter-spacing:.10em}
+.source-watch-screen .explainer-frame[data-view=diagram] .explainer-title h3{font-size:clamp(1.28rem,6.9cqw,2.52rem)}

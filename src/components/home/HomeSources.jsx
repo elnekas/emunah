@@ -31,7 +31,7 @@ export default function HomeSources({ isAdmin = false }) {
     </div>}
     {state.loading ? <p role="status" className="text-muted-foreground">Loading sources…</p> : state.error ? <p role="alert" className="text-destructive">{state.error}</p> : <>
       <p className="sec-sub">{filtered.length} source {filtered.length === 1 ? 'reference' : 'references'}{lesson && !sourceKey ? ' · ' + (lessons.get(lesson)?.title_en || lesson) : ''}</p>
-      <p className="mb-5 text-sm text-muted-foreground">Play the original class recordings here. When a passage matches a lesson section, its artwork and diagrams appear alongside the audio.</p>
+      <p className="mb-5 text-sm text-muted-foreground">Play an original class with its visual map. Artwork and diagrams change at matched passages; the class overview fills the gaps.</p>
       {!lesson && !sourceKey && publicFull.length > 0 && <div className="source-grid mb-6">{publicFull.map(l => <a className="source-card" key={l.id} href={l.audio_url} target="_blank" rel="noopener noreferrer"><h3 className="source-card-title">{l.title_en}</h3>Listen to recording</a>)}</div>}
       {recent.length > 0 && <><h3 className="mb-3 text-sm font-semibold">{sourceKey ? 'Class reference' : 'Recent classes'}</h3>{renderGrid(recent)}</>}
       {earlier.length > 0 && (lesson || sourceKey ? renderGrid(earlier) : <section className="mt-7 border-t border-border pt-3"><h3 className="mb-4 text-sm font-semibold">Earlier classes ({earlier.length})</h3>{renderGrid(earlier)}</section>)}
