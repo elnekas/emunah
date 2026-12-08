@@ -6,6 +6,8 @@ import Diagram from '@/components/lesson/Diagram';
 export default function LessonWatchScene({ scene, index, language }) {
   const es = language === 'es';
   const fig = scene.figure;
+  const paired = (fig?.kind === 'analogy' || fig?.kind === 'contrast') && fig?.columns?.length === 2;
+  const steps = fig?.kind === 'levels' ? [...fig.steps].reverse() : fig?.steps;
   return (
     <article className="lesson-watch-scene" key={index} lang={language}>
       <h3>{scene.heading}</h3>
@@ -15,12 +17,15 @@ export default function LessonWatchScene({ scene, index, language }) {
       </figure>}
       {fig && <figure className="lesson-watch-diagram">
         <figcaption><strong>{fig.title}</strong>{fig.caption && <span>{fig.caption}</span>}</figcaption>
-        {Array.isArray(fig.columns) && <div className="lesson-watch-pairhead">{fig.columns.map((label, i) => <b key={i}>{label}</b>)}</div>}
         {fig.center && <p className="lesson-watch-diagramcenter">{fig.center}</p>}
-        <ol data-kind={fig.kind}>{fig.steps.map((step, i) => <li key={i}>
+        {paired ? <table className="lesson-watch-table">
+          <thead><tr>{fig.columns.map((label, i) => <th key={i} scope="col">{label}</th>)}</tr></thead>
+          <tbody>{steps.map((step, i) => <tr key={i}><td>{step.primary}</td><td>{step.secondary}</td></tr>)}</tbody>
+        </table> : <ol data-kind={fig.kind} data-arrangement={fig.arrangement}>{steps.map((step, i) => <li key={i}>
           <span className="lesson-watch-stepno" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-          <div><b>{step.primary}</b>{step.secondary && <span>{step.secondary}</span>}</div>
-        </li>)}</ol>
+          <div><b>{step.primary}</b>{step.secondary && <span>{step.secondary}</span>}
+            {i < steps.length - 1 && (fig.kind === 'chain' || fig.kind === 'stages') && <small className="lesson-watch-connector">{step.connector || '↓'}</small>}</div>
+        </li>)}</ol> 
         {fig.takeaway && <p className="lesson-watch-takeaway">{fig.takeaway}</p>}
       </figure>}
       {scene.diagram && !fig && <Diagram diagramJson={scene.diagram.diagram_json} diagramUrl={scene.diagram.diagram_url} caption={scene.diagram.diagram_caption} />}
