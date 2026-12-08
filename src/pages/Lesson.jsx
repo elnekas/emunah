@@ -191,9 +191,9 @@ export default function Lesson() {
                   )}
                 </div>
               )}
-              <LessonWatch key={lesson.lesson_key} lesson={lesson} language={heroLang} clipsByKey={clipsByKey} />
             </div>
           </div>
+          <LessonWatch key={lesson.lesson_key} lesson={lesson} language={heroLang} clipsByKey={clipsByKey} />
         </div>
       </div>
 
