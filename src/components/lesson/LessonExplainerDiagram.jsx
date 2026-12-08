@@ -21,8 +21,7 @@ function activeIndex(highlight, steps) {
 
 const stateAt = (position, stage) => position > stage ? 'future' : position === stage ? 'active' : 'quiet';
 
-function Pillars({ figure, steps, active }) {
-  const current = steps[active];
+function Pillars({ steps, active }) {
   const labels = steps.some(step => /existencia/i.test(plain(step.primary)))
     ? ['Existir', 'Vínculos', 'Lugar', 'Verdad', 'Mérito']
     : ['Being', 'Bonds', 'Place', 'Truth', 'Merit'];
@@ -41,8 +40,6 @@ function Pillars({ figure, steps, active }) {
         </li>;
       })}
     </ol>
-    {current?.secondary && <div className="leed-inscription" key={active}><strong>{current.primary}</strong><span>{current.secondary}</span></div>}
-    {!current && figure.caption && <div className="leed-inscription">{figure.caption}</div>}
   </div>;
 }
 
@@ -93,9 +90,10 @@ export default function LessonExplainerDiagram({ figure, highlight, progress, la
   return <figure className="leed-diagram" data-shown={active+1} data-grammar={pillars ? 'pillars' : pair ? 'relation' : 'nodes'}>
     {figure.title && <figcaption className="leed-title">{figure.title}</figcaption>}
     <LessonDiagramCamera plan={camera} active={active}>
-      {pillars ? <Pillars figure={figure} steps={steps} active={active} /> :
+      {pillars ? <Pillars steps={steps} active={active} /> :
         pair ? <Relation figure={figure} steps={steps} active={active} /> : <Nodes figure={figure} steps={steps} active={active} />}
     </LessonDiagramCamera>
+    {pillars && subject?.secondary && <div className="leed-inscription" key={active}><strong>{subject.primary}</strong><span>{subject.secondary}</span></div>}
     {manual && steps.length > 1 && <div className="leed-step-controls" role="group" aria-label={es ? 'Pasos del diagrama' : 'Diagram steps'}>
       <button type="button" disabled={active === 0} aria-label={es ? 'Paso anterior' : 'Previous diagram step'}
         onClick={() => setManualStep(active - 1)}><ChevronLeft size={18} aria-hidden="true" /></button>
