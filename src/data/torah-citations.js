@@ -428,6 +428,215 @@ export const torahCitations = {
       "en": "A light to the nations",
       "es": "Una luz para las naciones"
     }
+  },
+  "rambam-helek-thirteen": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:15",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.15",
+    "he": "שעיקרי דתנו ויסודותיה שלשה עשר יסודות",
+    "en": "The essential beliefs of our religion and its foundations are thirteen principles.",
+    "es": "Los elementos esenciales de nuestra religión y sus fundamentos son trece principios.",
+    "titles": {
+      "en": "Thirteen foundations",
+      "es": "Trece fundamentos"
+    }
+  },
+  "rambam-helek-denial": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:30",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.30",
+    "he": "וכשנתקלקל לאדם יסוד מאלה היסודות הרי יצא מן הכלל וכפר בעיקר",
+    "en": "When a person corrupts one of these foundations, that person has stepped out of the community and denied a fundamental belief.",
+    "es": "Cuando alguien desvirtúa uno de estos fundamentos, se ha apartado de la comunidad y ha negado una creencia fundamental.",
+    "titles": {
+      "en": "The status of the principles",
+      "es": "La condición de los principios"
+    }
+  },
+  "albo-ikkarim-three": {
+    "ref": "Sefer HaIkkarim, Maamar 1 13:1",
+    "url": "https://www.sefaria.org/Sefer_HaIkkarim,_Maamar_1.13.1",
+    "he": "מציאות השם ושכר ועונש ותורה מן השמים שהם עקרים כוללים לדת האלהית",
+    "en": "God’s existence, reward and punishment, and Torah from Heaven are general principles of divine religion.",
+    "es": "La existencia de Dios, la recompensa y el castigo, y la Torá del Cielo son principios generales de la religión divina.",
+    "titles": {
+      "en": "Albo’s three principles",
+      "es": "Los tres principios de Albo"
+    }
+  },
+  "rambam-helek-creator": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:16",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.16",
+    "he": "הוא עילת מציאות הנמצאים כלם בו קיום מציאותם וממנו קיומם",
+    "en": "He is the cause of the existence of all beings; their existence endures in Him and is sustained by Him.",
+    "es": "Él es la causa de la existencia de todos los seres; en Él subsiste su existencia y de Él reciben su sustento.",
+    "titles": {
+      "en": "First principle: the source of existence",
+      "es": "Primer principio: la fuente de la existencia"
+    }
+  },
+  "rambam-helek-unity": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:17",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.17",
+    "he": "שנאמין שזה שהוא סבת הכל אחד ואינו כאחד הזוג ולא כאחד המין",
+    "en": "We believe that the cause of everything is one, not as one of a pair or as the unity of a kind.",
+    "es": "Creemos que la causa de todo es una, no como uno de un par ni como la unidad de una especie.",
+    "titles": {
+      "en": "Second principle: unity without division",
+      "es": "Segundo principio: unidad sin división"
+    }
+  },
+  "rambam-helek-incorporeal": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:18",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.18",
+    "he": "כי האחד הזה שזכרנו אינו גוף ולא כח בגוף",
+    "en": "This One of whom we have spoken is neither a body nor a force within a body.",
+    "es": "Este Uno del que hemos hablado no es un cuerpo ni una fuerza que actúe en un cuerpo.",
+    "titles": {
+      "en": "Third principle: not a body",
+      "es": "Tercer principio: no es un cuerpo"
+    }
+  },
+  "genesis-1-27-image": {
+    "ref": "Genesis 1:27",
+    "url": "https://www.sefaria.org/Genesis.1.27",
+    "he": "ויברא אלהים את האדם בצלמו בצלם אלהים ברא אתו",
+    "en": "God created the human being in His image; in the image of God He created the human being.",
+    "es": "Dios creó al ser humano a Su imagen; a imagen de Dios lo creó.",
+    "titles": {
+      "en": "The human being in God’s image",
+      "es": "El ser humano a imagen de Dios"
+    }
+  },
+  "rambam-helek-priority": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:19",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.19",
+    "he": "כי זה האחד האמור הוא קדמון בהחלט וכל נמצא זולתו בלתי קדמון בערכו אליו",
+    "en": "This One is absolutely primordial; no other being is primordial in relation to Him.",
+    "es": "Este Uno es absolutamente primordial; ningún otro ser es primordial con respecto a Él.",
+    "titles": {
+      "en": "Fourth principle: absolute priority",
+      "es": "Cuarto principio: prioridad absoluta"
+    }
+  },
+  "rambam-helek-worship": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:20",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.20",
+    "he": "וכן אין ראוי לעבדם כדי להיותם אמצעים לקרבם אליו אלא אליו בלבד יכוונו המחשבות",
+    "en": "Nor should they be worshiped as intermediaries to draw near to Him. One should direct one’s thoughts to Him alone.",
+    "es": "Tampoco se les debe rendir culto como intermediarios para acercarse a Él. Sólo a Él se deben dirigir los pensamientos.",
+    "titles": {
+      "en": "Fifth principle: no intermediary in worship",
+      "es": "Quinto principio: ningún intermediario en el culto"
+    }
+  },
+  "rambam-helek-knowledge": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:27",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.27",
+    "he": "כי הוא הש\"י יודע מעשיהם של בני אדם ואינו מעלים עינו מהם",
+    "en": "God knows what people do and does not turn His eyes away from them.",
+    "es": "Dios conoce lo que hacen las personas y no aparta Su mirada de ellas.",
+    "titles": {
+      "en": "Tenth principle: God knows human actions",
+      "es": "Décimo principio: Dios conoce los actos humanos"
+    }
+  },
+  "chagigah-12a-15-enough": {
+    "ref": "Chagigah 12a:15",
+    "url": "https://www.sefaria.org/Chagigah.12a.15",
+    "he": "אני אל שדי אני הוא שאמרתי לעולם די",
+    "en": "“I am El Shaddai”: I am the One who said to the world, “Enough.”",
+    "es": "«Yo soy El Shaddai»: Yo soy quien le dijo al mundo: «Basta».",
+    "titles": {
+      "en": "Shaddai and the limits of the world",
+      "es": "Shaddai y los límites del mundo"
+    }
+  },
+  "dayenu-giving-torah": {
+    "ref": "Pesach Haggadah, Magid, Dayenu 13",
+    "url": "https://www.sefaria.org/Pesach_Haggadah,_Magid,_Dayenu.13",
+    "he": "אלו קרבנו לפני הר סיני ולא נתן לנו את התורה דינו",
+    "en": "Had He brought us to Mount Sinai but not given us the Torah, that would have been enough for us.",
+    "es": "Si nos hubiera acercado al monte Sinaí sin darnos la Torá, nos habría bastado.",
+    "titles": {
+      "en": "Dayenu: Sinai and the Torah",
+      "es": "Dayenu: el Sinaí y la Torá"
+    }
+  },
+  "exodus-19-9-sinai-witness": {
+    "ref": "Exodus 19:9",
+    "url": "https://www.sefaria.org/Exodus.19.9",
+    "he": "בעבור ישמע העם בדברי עמך וגם בך יאמינו לעולם",
+    "en": "So that the people hear when I speak with you, and trust you ever after.",
+    "es": "Para que el pueblo oiga cuando Yo hable contigo y confíe en ti para siempre.",
+    "titles": {
+      "en": "Public witness at Sinai",
+      "es": "El testimonio público en el Sinaí"
+    }
+  },
+  "deuteronomy-34-10-moses": {
+    "ref": "Deuteronomy 34:10",
+    "url": "https://www.sefaria.org/Deuteronomy.34.10",
+    "he": "ולא קם נביא עוד בישראל כמשה אשר ידעו יהוה פנים אל פנים",
+    "en": "No prophet arose again in Israel like Moses, whom the Lord knew face to face.",
+    "es": "No volvió a surgir en Israel un profeta como Moshé, a quien el Señor conoció cara a cara.",
+    "titles": {
+      "en": "Moses’s distinctive prophecy",
+      "es": "La profecía singular de Moshé"
+    }
+  },
+  "rambam-helek-moses": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:22",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.22",
+    "he": "כי הוא אביהם של כל הנביאים אשר היו מלפניו ואשר קמו מאחריו כלם הם תחתיו במעלה",
+    "en": "He is the father of all the prophets; those before him and those who arose after him all rank beneath him.",
+    "es": "Es el padre de todos los profetas; los anteriores y los que surgieron después de él están por debajo de su grado.",
+    "titles": {
+      "en": "Seventh principle: Moses’s prophecy",
+      "es": "Séptimo principio: la profecía de Moshé"
+    }
+  },
+  "exodus-20-16-speak": {
+    "ref": "Exodus 20:16",
+    "url": "https://www.sefaria.org/Exodus.20.16",
+    "he": "דבר אתה עמנו ונשמעה ואל ידבר עמנו אלהים פן נמות",
+    "en": "Speak with us yourself, and we will listen; do not let God speak with us, lest we die.",
+    "es": "Háblanos tú y escucharemos; que Dios no nos hable, no sea que muramos.",
+    "titles": {
+      "en": "The people ask Moses to speak",
+      "es": "El pueblo le pide a Moshé que hable"
+    }
+  },
+  "makkot-24a-1-first-two": {
+    "ref": "Makkot 24a:1",
+    "url": "https://www.sefaria.org/Makkot.24a.1",
+    "he": "״אנכי״ ו״לא יהיה לך״ מפי הגבורה שמענום",
+    "en": "“I am” and “You shall have no other”: we heard them directly from God.",
+    "es": "«Yo soy» y «No tendrás otros»: los oímos directamente de Dios.",
+    "titles": {
+      "en": "Two commandments heard directly",
+      "es": "Dos mandamientos oídos directamente"
+    }
+  },
+  "rambam-helek-torah-heaven": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:25",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.25",
+    "he": "כי כל התורה הזאת הנתונה ע\"י משה רבינו ע\"ה שהיא כולה מפי הגבורה",
+    "en": "The entire Torah given through Moses our teacher came directly from God.",
+    "es": "Toda la Torá entregada por medio de Moshé, nuestro maestro, provino directamente de Dios.",
+    "titles": {
+      "en": "Eighth principle: Torah from Heaven",
+      "es": "Octavo principio: la Torá del Cielo"
+    }
+  },
+  "rambam-helek-no-addition": {
+    "ref": "Rambam on Mishnah Sanhedrin 10:1:26",
+    "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.26",
+    "he": "ועליה אין להוסיף וממנה אין לגרוע לא בתורה שבכתב ולא בתורה שבעל פה",
+    "en": "Nothing may be added to it or taken from it, whether in the Written Torah or the Oral Torah.",
+    "es": "No se le puede añadir ni quitar nada, ni en la Torá escrita ni en la Torá oral.",
+    "titles": {
+      "en": "Ninth principle: the Torah is not replaced",
+      "es": "Noveno principio: la Torá no se reemplaza"
+    }
   }
 };
 
@@ -897,5 +1106,234 @@ export const torahMentions = [
       "en": "Isaiah uses this phrase in both 49:6 and 42:6. The recording does not establish which verse the teacher meant.",
       "es": "Isaías usa la frase tanto en 49:6 como en 42:6. La grabación no aclara cuál de los dos versículos tenía en mente el maestro."
     }
+  },
+  {
+    "id": "rambam-helek-thirteen",
+    "sourceKey": "EMU-L26-R057",
+    "at": 928.16,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The displayed Hebrew translates Rambam’s Judeo-Arabic original. The later Ani Maamin wording is a separate formulation.",
+      "es": "El hebreo mostrado traduce el original judeoárabe de Rambam. La redacción posterior de Ani Maamín es una formulación distinta."
+    }
+  },
+  {
+    "id": "rambam-helek-denial",
+    "sourceKey": "EMU-L26-R057",
+    "at": 940.22,
+    "lessonKeys": [],
+    "notes": {
+      "en": "Rambam discusses doctrinal classification and a share in the World to Come. This is not a general ruling that a person ceases to be Jewish.",
+      "es": "Rambam trata de una clasificación doctrinal y de la parte en el Mundo Venidero. No es un dictamen general de que una persona deje de ser judía."
+    }
+  },
+  {
+    "id": "albo-ikkarim-three",
+    "sourceKey": "EMU-L26-R057",
+    "at": 955.48,
+    "lessonKeys": []
+  },
+  {
+    "id": "rambam-helek-creator",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1411.78,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "rambam-helek-unity",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1465.5,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "rambam-helek-incorporeal",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1681.1,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "genesis-1-27-image",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1711.72,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The recording discusses being made in God’s image. Its account of what that resemblance means is the teacher’s interpretation.",
+      "es": "La grabación trata de haber sido creados a imagen de Dios. Su explicación de en qué consiste esa semejanza es una interpretación del maestro."
+    }
+  },
+  {
+    "id": "rambam-helek-priority",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1737.16,
+    "lessonKeys": [
+      "A07"
+    ],
+    "notes": {
+      "en": "The principle affirms God’s absolute priority. The explanation in terms of being outside time is the teacher’s.",
+      "es": "El principio afirma la prioridad absoluta de Dios. La explicación en términos de estar fuera del tiempo es del maestro."
+    }
+  },
+  {
+    "id": "rambam-helek-worship",
+    "sourceKey": "EMU-L26-R057",
+    "at": 1774.4,
+    "lessonKeys": [
+      "A05"
+    ]
+  },
+  {
+    "id": "rambam-helek-knowledge",
+    "sourceKey": "EMU-L26-R057",
+    "at": 2043.96,
+    "lessonKeys": [],
+    "notes": {
+      "en": "In Rambam’s list this is the tenth principle. The displayed text speaks of actions; the teacher’s explanation of thoughts and time is an extension.",
+      "es": "En la lista de Rambam es el décimo principio. El texto habla de acciones; el maestro amplía la idea al tratar los pensamientos y el tiempo."
+    }
+  },
+  {
+    "id": "rambam-helek-thirteen",
+    "sourceKey": "EMU-L26-R058",
+    "at": 764.54,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The displayed Hebrew translates Rambam’s Judeo-Arabic original. The later Ani Maamin wording is a separate formulation.",
+      "es": "El hebreo mostrado traduce el original judeoárabe de Rambam. La redacción posterior de Ani Maamín es una formulación distinta."
+    }
+  },
+  {
+    "id": "rambam-helek-creator",
+    "sourceKey": "EMU-L26-R058",
+    "at": 845.92,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "rambam-helek-unity",
+    "sourceKey": "EMU-L26-R058",
+    "at": 916.28,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "chagigah-12a-15-enough",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1049.82,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The Talmud offers a rabbinic interpretation of Shaddai and created limits, not a claim about biblical name order.",
+      "es": "El Talmud ofrece una interpretación rabínica de Shaddai y los límites creados, no una afirmación sobre el orden de los nombres bíblicos."
+    }
+  },
+  {
+    "id": "rambam-helek-incorporeal",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1145.34,
+    "lessonKeys": [
+      "A07"
+    ]
+  },
+  {
+    "id": "rambam-helek-priority",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1151.08,
+    "lessonKeys": [
+      "A07"
+    ],
+    "notes": {
+      "en": "The principle affirms God’s absolute priority. The explanation in terms of being outside time is the teacher’s.",
+      "es": "El principio afirma la prioridad absoluta de Dios. La explicación en términos de estar fuera del tiempo es del maestro."
+    }
+  },
+  {
+    "id": "rambam-helek-worship",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1216.9,
+    "lessonKeys": [
+      "A05"
+    ]
+  },
+  {
+    "id": "rambam-helek-knowledge",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1358.08,
+    "lessonKeys": [],
+    "notes": {
+      "en": "In Rambam’s list this is the tenth principle. The displayed text speaks of actions; the teacher’s explanation of thoughts and time is an extension.",
+      "es": "En la lista de Rambam es el décimo principio. El texto habla de acciones; el maestro amplía la idea al tratar los pensamientos y el tiempo."
+    }
+  },
+  {
+    "id": "dayenu-giving-torah",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1745.8,
+    "lessonKeys": []
+  },
+  {
+    "id": "exodus-19-9-sinai-witness",
+    "sourceKey": "EMU-L26-R058",
+    "at": 1823.34,
+    "lessonKeys": [],
+    "parallel": true,
+    "notes": {
+      "en": "The verse is a textual parallel to the Sinai discussion; it says the people will hear God speaking to Moses.",
+      "es": "El versículo es un paralelo textual al tema del Sinaí; dice que el pueblo oirá a Dios hablar con Moshé."
+    }
+  },
+  {
+    "id": "deuteronomy-34-10-moses",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2020.3,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The verse speaks of a prophet in Israel and of face-to-face knowledge. The broader comparison is the teacher’s.",
+      "es": "El versículo habla de un profeta en Israel y de conocer cara a cara. La comparación más amplia es del maestro."
+    }
+  },
+  {
+    "id": "rambam-helek-moses",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2010.88,
+    "lessonKeys": []
+  },
+  {
+    "id": "exodus-20-16-speak",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2084.5,
+    "lessonKeys": [],
+    "notes": {
+      "en": "This verse gives the people’s request for a mediator; it does not say how many commandments they had heard directly.",
+      "es": "Este versículo recoge la petición de un intermediario; no dice cuántos mandamientos había oído el pueblo directamente."
+    }
+  },
+  {
+    "id": "makkot-24a-1-first-two",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2087.04,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The first two commandments heard directly are the rabbinic tradition in this passage.",
+      "es": "Que los dos primeros mandamientos se oyeron directamente es la tradición rabínica de este pasaje."
+    }
+  },
+  {
+    "id": "rambam-helek-torah-heaven",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2113.88,
+    "lessonKeys": []
+  },
+  {
+    "id": "rambam-helek-no-addition",
+    "sourceKey": "EMU-L26-R058",
+    "at": 2120.04,
+    "lessonKeys": []
   }
 ];

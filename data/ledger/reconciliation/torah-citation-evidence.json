@@ -428,6 +428,215 @@
         "en": "A light to the nations",
         "es": "Una luz para las naciones"
       }
+    },
+    "rambam-helek-thirteen": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:15",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.15",
+      "he": "שעיקרי דתנו ויסודותיה שלשה עשר יסודות",
+      "en": "The essential beliefs of our religion and its foundations are thirteen principles.",
+      "es": "Los elementos esenciales de nuestra religión y sus fundamentos son trece principios.",
+      "titles": {
+        "en": "Thirteen foundations",
+        "es": "Trece fundamentos"
+      }
+    },
+    "rambam-helek-denial": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:30",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.30",
+      "he": "וכשנתקלקל לאדם יסוד מאלה היסודות הרי יצא מן הכלל וכפר בעיקר",
+      "en": "When a person corrupts one of these foundations, that person has stepped out of the community and denied a fundamental belief.",
+      "es": "Cuando alguien desvirtúa uno de estos fundamentos, se ha apartado de la comunidad y ha negado una creencia fundamental.",
+      "titles": {
+        "en": "The status of the principles",
+        "es": "La condición de los principios"
+      }
+    },
+    "albo-ikkarim-three": {
+      "ref": "Sefer HaIkkarim, Maamar 1 13:1",
+      "url": "https://www.sefaria.org/Sefer_HaIkkarim,_Maamar_1.13.1",
+      "he": "מציאות השם ושכר ועונש ותורה מן השמים שהם עקרים כוללים לדת האלהית",
+      "en": "God’s existence, reward and punishment, and Torah from Heaven are general principles of divine religion.",
+      "es": "La existencia de Dios, la recompensa y el castigo, y la Torá del Cielo son principios generales de la religión divina.",
+      "titles": {
+        "en": "Albo’s three principles",
+        "es": "Los tres principios de Albo"
+      }
+    },
+    "rambam-helek-creator": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:16",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.16",
+      "he": "הוא עילת מציאות הנמצאים כלם בו קיום מציאותם וממנו קיומם",
+      "en": "He is the cause of the existence of all beings; their existence endures in Him and is sustained by Him.",
+      "es": "Él es la causa de la existencia de todos los seres; en Él subsiste su existencia y de Él reciben su sustento.",
+      "titles": {
+        "en": "First principle: the source of existence",
+        "es": "Primer principio: la fuente de la existencia"
+      }
+    },
+    "rambam-helek-unity": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:17",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.17",
+      "he": "שנאמין שזה שהוא סבת הכל אחד ואינו כאחד הזוג ולא כאחד המין",
+      "en": "We believe that the cause of everything is one, not as one of a pair or as the unity of a kind.",
+      "es": "Creemos que la causa de todo es una, no como uno de un par ni como la unidad de una especie.",
+      "titles": {
+        "en": "Second principle: unity without division",
+        "es": "Segundo principio: unidad sin división"
+      }
+    },
+    "rambam-helek-incorporeal": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:18",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.18",
+      "he": "כי האחד הזה שזכרנו אינו גוף ולא כח בגוף",
+      "en": "This One of whom we have spoken is neither a body nor a force within a body.",
+      "es": "Este Uno del que hemos hablado no es un cuerpo ni una fuerza que actúe en un cuerpo.",
+      "titles": {
+        "en": "Third principle: not a body",
+        "es": "Tercer principio: no es un cuerpo"
+      }
+    },
+    "genesis-1-27-image": {
+      "ref": "Genesis 1:27",
+      "url": "https://www.sefaria.org/Genesis.1.27",
+      "he": "ויברא אלהים את האדם בצלמו בצלם אלהים ברא אתו",
+      "en": "God created the human being in His image; in the image of God He created the human being.",
+      "es": "Dios creó al ser humano a Su imagen; a imagen de Dios lo creó.",
+      "titles": {
+        "en": "The human being in God’s image",
+        "es": "El ser humano a imagen de Dios"
+      }
+    },
+    "rambam-helek-priority": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:19",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.19",
+      "he": "כי זה האחד האמור הוא קדמון בהחלט וכל נמצא זולתו בלתי קדמון בערכו אליו",
+      "en": "This One is absolutely primordial; no other being is primordial in relation to Him.",
+      "es": "Este Uno es absolutamente primordial; ningún otro ser es primordial con respecto a Él.",
+      "titles": {
+        "en": "Fourth principle: absolute priority",
+        "es": "Cuarto principio: prioridad absoluta"
+      }
+    },
+    "rambam-helek-worship": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:20",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.20",
+      "he": "וכן אין ראוי לעבדם כדי להיותם אמצעים לקרבם אליו אלא אליו בלבד יכוונו המחשבות",
+      "en": "Nor should they be worshiped as intermediaries to draw near to Him. One should direct one’s thoughts to Him alone.",
+      "es": "Tampoco se les debe rendir culto como intermediarios para acercarse a Él. Sólo a Él se deben dirigir los pensamientos.",
+      "titles": {
+        "en": "Fifth principle: no intermediary in worship",
+        "es": "Quinto principio: ningún intermediario en el culto"
+      }
+    },
+    "rambam-helek-knowledge": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:27",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.27",
+      "he": "כי הוא הש\"י יודע מעשיהם של בני אדם ואינו מעלים עינו מהם",
+      "en": "God knows what people do and does not turn His eyes away from them.",
+      "es": "Dios conoce lo que hacen las personas y no aparta Su mirada de ellas.",
+      "titles": {
+        "en": "Tenth principle: God knows human actions",
+        "es": "Décimo principio: Dios conoce los actos humanos"
+      }
+    },
+    "chagigah-12a-15-enough": {
+      "ref": "Chagigah 12a:15",
+      "url": "https://www.sefaria.org/Chagigah.12a.15",
+      "he": "אני אל שדי אני הוא שאמרתי לעולם די",
+      "en": "“I am El Shaddai”: I am the One who said to the world, “Enough.”",
+      "es": "«Yo soy El Shaddai»: Yo soy quien le dijo al mundo: «Basta».",
+      "titles": {
+        "en": "Shaddai and the limits of the world",
+        "es": "Shaddai y los límites del mundo"
+      }
+    },
+    "dayenu-giving-torah": {
+      "ref": "Pesach Haggadah, Magid, Dayenu 13",
+      "url": "https://www.sefaria.org/Pesach_Haggadah,_Magid,_Dayenu.13",
+      "he": "אלו קרבנו לפני הר סיני ולא נתן לנו את התורה דינו",
+      "en": "Had He brought us to Mount Sinai but not given us the Torah, that would have been enough for us.",
+      "es": "Si nos hubiera acercado al monte Sinaí sin darnos la Torá, nos habría bastado.",
+      "titles": {
+        "en": "Dayenu: Sinai and the Torah",
+        "es": "Dayenu: el Sinaí y la Torá"
+      }
+    },
+    "exodus-19-9-sinai-witness": {
+      "ref": "Exodus 19:9",
+      "url": "https://www.sefaria.org/Exodus.19.9",
+      "he": "בעבור ישמע העם בדברי עמך וגם בך יאמינו לעולם",
+      "en": "So that the people hear when I speak with you, and trust you ever after.",
+      "es": "Para que el pueblo oiga cuando Yo hable contigo y confíe en ti para siempre.",
+      "titles": {
+        "en": "Public witness at Sinai",
+        "es": "El testimonio público en el Sinaí"
+      }
+    },
+    "deuteronomy-34-10-moses": {
+      "ref": "Deuteronomy 34:10",
+      "url": "https://www.sefaria.org/Deuteronomy.34.10",
+      "he": "ולא קם נביא עוד בישראל כמשה אשר ידעו יהוה פנים אל פנים",
+      "en": "No prophet arose again in Israel like Moses, whom the Lord knew face to face.",
+      "es": "No volvió a surgir en Israel un profeta como Moshé, a quien el Señor conoció cara a cara.",
+      "titles": {
+        "en": "Moses’s distinctive prophecy",
+        "es": "La profecía singular de Moshé"
+      }
+    },
+    "rambam-helek-moses": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:22",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.22",
+      "he": "כי הוא אביהם של כל הנביאים אשר היו מלפניו ואשר קמו מאחריו כלם הם תחתיו במעלה",
+      "en": "He is the father of all the prophets; those before him and those who arose after him all rank beneath him.",
+      "es": "Es el padre de todos los profetas; los anteriores y los que surgieron después de él están por debajo de su grado.",
+      "titles": {
+        "en": "Seventh principle: Moses’s prophecy",
+        "es": "Séptimo principio: la profecía de Moshé"
+      }
+    },
+    "exodus-20-16-speak": {
+      "ref": "Exodus 20:16",
+      "url": "https://www.sefaria.org/Exodus.20.16",
+      "he": "דבר אתה עמנו ונשמעה ואל ידבר עמנו אלהים פן נמות",
+      "en": "Speak with us yourself, and we will listen; do not let God speak with us, lest we die.",
+      "es": "Háblanos tú y escucharemos; que Dios no nos hable, no sea que muramos.",
+      "titles": {
+        "en": "The people ask Moses to speak",
+        "es": "El pueblo le pide a Moshé que hable"
+      }
+    },
+    "makkot-24a-1-first-two": {
+      "ref": "Makkot 24a:1",
+      "url": "https://www.sefaria.org/Makkot.24a.1",
+      "he": "״אנכי״ ו״לא יהיה לך״ מפי הגבורה שמענום",
+      "en": "“I am” and “You shall have no other”: we heard them directly from God.",
+      "es": "«Yo soy» y «No tendrás otros»: los oímos directamente de Dios.",
+      "titles": {
+        "en": "Two commandments heard directly",
+        "es": "Dos mandamientos oídos directamente"
+      }
+    },
+    "rambam-helek-torah-heaven": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:25",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.25",
+      "he": "כי כל התורה הזאת הנתונה ע\"י משה רבינו ע\"ה שהיא כולה מפי הגבורה",
+      "en": "The entire Torah given through Moses our teacher came directly from God.",
+      "es": "Toda la Torá entregada por medio de Moshé, nuestro maestro, provino directamente de Dios.",
+      "titles": {
+        "en": "Eighth principle: Torah from Heaven",
+        "es": "Octavo principio: la Torá del Cielo"
+      }
+    },
+    "rambam-helek-no-addition": {
+      "ref": "Rambam on Mishnah Sanhedrin 10:1:26",
+      "url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1.26",
+      "he": "ועליה אין להוסיף וממנה אין לגרוע לא בתורה שבכתב ולא בתורה שבעל פה",
+      "en": "Nothing may be added to it or taken from it, whether in the Written Torah or the Oral Torah.",
+      "es": "No se le puede añadir ni quitar nada, ni en la Torá escrita ni en la Torá oral.",
+      "titles": {
+        "en": "Ninth principle: the Torah is not replaced",
+        "es": "Noveno principio: la Torá no se reemplaza"
+      }
     }
   },
   "torahMentions": [
@@ -751,6 +960,182 @@
       "id": "isaiah-49-6-light-to-nations",
       "sourceKey": "EMU-L26-R060",
       "at": 1904.72,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-thirteen",
+      "sourceKey": "EMU-L26-R057",
+      "at": 928.16,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-denial",
+      "sourceKey": "EMU-L26-R057",
+      "at": 940.22,
+      "lessonKeys": []
+    },
+    {
+      "id": "albo-ikkarim-three",
+      "sourceKey": "EMU-L26-R057",
+      "at": 955.48,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-creator",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1411.78,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-unity",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1465.5,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-incorporeal",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1681.1,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "genesis-1-27-image",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1711.72,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-priority",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1737.16,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-worship",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1774.4,
+      "lessonKeys": [
+        "A05"
+      ]
+    },
+    {
+      "id": "rambam-helek-knowledge",
+      "sourceKey": "EMU-L26-R057",
+      "at": 2043.96,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-thirteen",
+      "sourceKey": "EMU-L26-R058",
+      "at": 764.54,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-creator",
+      "sourceKey": "EMU-L26-R058",
+      "at": 845.92,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-unity",
+      "sourceKey": "EMU-L26-R058",
+      "at": 916.28,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "chagigah-12a-15-enough",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1049.82,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-incorporeal",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1145.34,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-priority",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1151.08,
+      "lessonKeys": [
+        "A07"
+      ]
+    },
+    {
+      "id": "rambam-helek-worship",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1216.9,
+      "lessonKeys": [
+        "A05"
+      ]
+    },
+    {
+      "id": "rambam-helek-knowledge",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1358.08,
+      "lessonKeys": []
+    },
+    {
+      "id": "dayenu-giving-torah",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1745.8,
+      "lessonKeys": []
+    },
+    {
+      "id": "exodus-19-9-sinai-witness",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1823.34,
+      "lessonKeys": []
+    },
+    {
+      "id": "deuteronomy-34-10-moses",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2020.3,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-moses",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2010.88,
+      "lessonKeys": []
+    },
+    {
+      "id": "exodus-20-16-speak",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2084.5,
+      "lessonKeys": []
+    },
+    {
+      "id": "makkot-24a-1-first-two",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2087.04,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-torah-heaven",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2113.88,
+      "lessonKeys": []
+    },
+    {
+      "id": "rambam-helek-no-addition",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2120.04,
       "lessonKeys": []
     }
   ],
@@ -1104,7 +1489,189 @@
       "at": 1904.72,
       "identification": "Explicit phrase in translation; two possible loci",
       "note": "Light to nations is an unmistakable Isaiah phrase at both 49:6 and 42:6, with 49:6 selected as reference, not proof of which verse the teacher meant. Global personal-development application is the teacher’s reading."
+    },
+    {
+      "id": "rambam-helek-thirteen",
+      "sourceKey": "EMU-L26-R057",
+      "at": 928.16,
+      "identification": "Named source in summary",
+      "note": "Explicitly attributes the thirteen foundations to Rambam. The displayed classical Hebrew is a translation of Rambam’s original Judeo-Arabic."
+    },
+    {
+      "id": "rambam-helek-denial",
+      "sourceKey": "EMU-L26-R057",
+      "at": 940.22,
+      "identification": "Named source with interpretive caveat",
+      "note": "The teacher links denial to loss of a share in the World to Come and speaks colloquially about Jewish identity. Do not turn Rambam’s doctrinal classification into a claim that a person ceases to be Jewish in all halakhic contexts."
+    },
+    {
+      "id": "albo-ikkarim-three",
+      "sourceKey": "EMU-L26-R057",
+      "at": 955.48,
+      "identification": "Explicit book and author",
+      "note": "Teacher names Sefer HaIkkarim and R. Yosef Albo’s count of three. The foundations listed in the excerpt specify the three; the excerpt also has a larger context about dependent roots."
+    },
+    {
+      "id": "rambam-helek-creator",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1411.78,
+      "identification": "Numbered paraphrase",
+      "note": "Existence and continuous sustaining of all beings closely track the first principle; the teacher’s personal examples are applications."
+    },
+    {
+      "id": "rambam-helek-unity",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1465.5,
+      "identification": "Numbered paraphrase",
+      "note": "Unity of the ultimate source corresponds to A07 §6. The argument from limits and structure is the teacher’s exposition."
+    },
+    {
+      "id": "rambam-helek-incorporeal",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1681.1,
+      "identification": "Numbered paraphrase",
+      "note": "Formally introduces the third principle, with the source’s denial of body or bodily force. The analogy from bounded objects is the teacher’s."
+    },
+    {
+      "id": "genesis-1-27-image",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1711.72,
+      "identification": "Recognizable scriptural allusion",
+      "note": "Teacher explicitly addresses being made in God's image but does not voice the verse in Hebrew. What the resemblance consists in is the teacher’s interpretation, not the plain language of the verse."
+    },
+    {
+      "id": "rambam-helek-priority",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1737.16,
+      "identification": "Numbered paraphrase with interpretation",
+      "note": "Rambam affirms absolute priority; being outside time is the teacher’s explicit explanation of that idea here."
+    },
+    {
+      "id": "rambam-helek-worship",
+      "sourceKey": "EMU-L26-R057",
+      "at": 1774.4,
+      "identification": "Numbered paraphrase",
+      "note": "Teacher voices the liturgical phrase about worshiping none beside Him and expands on true source versus intermediaries."
+    },
+    {
+      "id": "rambam-helek-knowledge",
+      "sourceKey": "EMU-L26-R057",
+      "at": 2043.96,
+      "identification": "Distinctive paraphrase with extension",
+      "note": "The classical text speaks of actions; the teacher’s lecture extends the claim explicitly to thoughts and explains God's non-temporal knowledge. Do not quote that explanation as Rambam’s words."
+    },
+    {
+      "id": "rambam-helek-thirteen",
+      "sourceKey": "EMU-L26-R058",
+      "at": 764.54,
+      "identification": "Named series",
+      "note": "Introduces the pedagogical run through the thirteen principles. At 813.24 he distinguishes the later Ani Maamin wording from the original Rambam."
+    },
+    {
+      "id": "rambam-helek-creator",
+      "sourceKey": "EMU-L26-R058",
+      "at": 845.92,
+      "identification": "Numbered paraphrase",
+      "note": "Recognizable first principle. The teacher adds language of providence and discusses source versus intermediary."
+    },
+    {
+      "id": "rambam-helek-unity",
+      "sourceKey": "EMU-L26-R058",
+      "at": 916.28,
+      "identification": "Numbered paraphrase",
+      "note": "Recognizable second principle; the logical explanation from two entities and delimitation is the teacher’s."
+    },
+    {
+      "id": "chagigah-12a-15-enough",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1049.82,
+      "identification": "Recognizable rabbinic name interpretation",
+      "note": "The interpretation of Shaddai as setting limits echoes the teaching of Resh Lakish. It need not be taken as an etymology or as verification that this is God’s first name in biblical text order."
+    },
+    {
+      "id": "rambam-helek-incorporeal",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1145.34,
+      "identification": "Numbered paraphrase",
+      "note": "Recognizable third principle even though combined immediately with discussion of absolute priority."
+    },
+    {
+      "id": "rambam-helek-priority",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1151.08,
+      "identification": "Recognizable conceptual paraphrase",
+      "note": "Teacher joins this to the third in exposition; it is Rambam’s fourth principle. Outside-time interpretation is teacher synthesis."
+    },
+    {
+      "id": "rambam-helek-worship",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1216.9,
+      "identification": "Recognizable liturgical phrasing and paraphrase",
+      "note": "Worship directed uniquely to God, never to entities as spiritual intermediaries."
+    },
+    {
+      "id": "rambam-helek-knowledge",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1358.08,
+      "identification": "Distinctive paraphrase with ordering caveat",
+      "note": "The speaker calls divine knowledge the sixth point in his presentation; it is the tenth in Rambam’s numbering. His claim about knowledge of thoughts and explanation from outside time are not literal quotations of this passage."
+    },
+    {
+      "id": "dayenu-giving-torah",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1745.8,
+      "identification": "Explicit liturgical reference",
+      "note": "Names the song while summarizing the movement from Egypt to receiving Torah; displayed stanza is the Sinai-to-Torah step, not the whole song."
+    },
+    {
+      "id": "exodus-19-9-sinai-witness",
+      "sourceKey": "EMU-L26-R058",
+      "at": 1823.34,
+      "identification": "Recognizable premise of the spoken Sinai retelling",
+      "note": "The people hear God address Moses. Rambam develops the argument about Moses’s reliability in Foundations of the Torah 8:1; neither text asserts the lecture’s history-of-all-religions comparison."
+    },
+    {
+      "id": "deuteronomy-34-10-moses",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2020.3,
+      "identification": "Recognizable biblical source for explicitly ascribed Torah claim",
+      "note": "Speaker says the Torah itself says Moses was greatest. The verse is phrased of Israel and knowing him face to face; distinguish from the teacher’s universal framing."
+    },
+    {
+      "id": "rambam-helek-moses",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2010.88,
+      "identification": "Recognizable numbered theme",
+      "note": "The exceptional rank of Moses closely tracks the seventh principle. Earlier at 1587.82 the teacher foreshadows the discussion without fully articulating Moses’s rank."
+    },
+    {
+      "id": "exodus-20-16-speak",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2084.5,
+      "identification": "Close narrative paraphrase",
+      "note": "People ask for a mediator; also Deut. 5:24. The verse does not say how many commandments they had heard directly."
+    },
+    {
+      "id": "makkot-24a-1-first-two",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2087.04,
+      "identification": "Specific rabbinic tradition closely paraphrased",
+      "note": "The first two heard directly are the teaching in Makkot, not explicit in the biblical verse."
+    },
+    {
+      "id": "rambam-helek-torah-heaven",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2113.88,
+      "identification": "Recognizable consecutive principle",
+      "note": "Teacher now turns to Torah given from God at Sinai. This follows Moses’s prophecy in Rambam’s order."
+    },
+    {
+      "id": "rambam-helek-no-addition",
+      "sourceKey": "EMU-L26-R058",
+      "at": 2120.04,
+      "identification": "Recognizable consecutive principle",
+      "note": "Teacher turns to Torah’s enduring validity. Other religions and practices mentioned are rhetorical illustrations by the teacher, not wording of Rambam. Bracketed wording varies by edition, so the quote gives the verified invariant prohibition on addition or removal in this edition."
     }
   ],
-  "coverageNote": "Pilot covering verified source anchor points in public R056 and selected explicit R043 passages. The seconds are starts of the relevant aligned transcript segments. Hebrew/Aramaic short excerpts have punctuation and vowels simplified; EN/ES are fresh translations. Unassigned references belong in the recording source panel only. Nothing proves all sources in either recording are exhausted. Evidence-audited sources and identifiable allusions in R054 and R060, with only substantiated canonical lesson homes. Public Torah excerpts and fresh EN/ES translations; no original recording transcripts. Timestamps are source audio seconds aligned to transcript segments. Where named text, exact paraphrase, allusion, or teacher interpretation differ, see separate evidence. Existing stable IDs intentionally reused across recordings."
+  "coverageNote": "Pilot covering verified source anchor points in public R056 and selected explicit R043 passages. The seconds are starts of the relevant aligned transcript segments. Hebrew/Aramaic short excerpts have punctuation and vowels simplified; EN/ES are fresh translations. Unassigned references belong in the recording source panel only. Nothing proves all sources in either recording are exhausted. Evidence-audited sources and identifiable allusions in R054 and R060, with only substantiated canonical lesson homes. Public Torah excerpts and fresh EN/ES translations; no original recording transcripts. Timestamps are source audio seconds aligned to transcript segments. Where named text, exact paraphrase, allusion, or teacher interpretation differ, see separate evidence. Existing stable IDs intentionally reused across recordings. Evidence-audited sources and identifiable allusions in R057 and R058, with only substantiated canonical lesson homes. Public Torah excerpts and fresh EN/ES translations; no original recording transcripts. Timestamps are source audio seconds aligned to transcript segments. Where named text, exact paraphrase, allusion, or teacher interpretation differ, see separate evidence. Existing stable IDs intentionally reused across recordings."
 }
