@@ -1,6 +1,8 @@
+import { batch3Catalog, batch3Films, batch3Playback, batch3Citations, batch3Mentions } from './edited-classes-2026-12-08-batch3.js';
 import { batch2Catalog, batch2Films, batch2Playback, batch2Citations, batch2Mentions } from './edited-classes-2026-12-08-batch2.js';
 // Editorial cuts: timelines and visual beats are on the original recording clock.
 export const editedClassCatalog = [
+  ...batch3Catalog,
   ...batch2Catalog,
   {
     "key": "EMU-NATIVE-2026-10-14-R26",
@@ -34,6 +36,7 @@ export const editedClassCatalog = [
   }
 ];
 export const editedClassFilms = {
+  ...batch3Films,
   ...batch2Films,
   "EMU-NATIVE-2026-10-14-R26": {
     "sourceKey": "EMU-NATIVE-2026-10-14-R26",
@@ -1196,6 +1199,7 @@ export const editedClassFilms = {
   }
 };
 export const editedClassPlayback = {
+  ...batch3Playback,
   ...batch2Playback,
   "EMU-NATIVE-2026-10-14-R26": {
     "revision": "editorial-2026-12-08-v1",
@@ -1241,6 +1245,7 @@ export const editedClassPlayback = {
   }
 };
 export const editedClassCitations = {
+  ...batch3Citations,
   ...batch2Citations,
   "ramchal-derekh-hashem-creator-1": {
     "ref": "Derekh Hashem, Part One, On the Creator 1",
@@ -1277,6 +1282,7 @@ export const editedClassCitations = {
   }
 };
 export const editedClassMentions = [
+  ...batch3Mentions,
   ...batch2Mentions,
   {
     "id": "ramchal-derekh-hashem-creator-1",
