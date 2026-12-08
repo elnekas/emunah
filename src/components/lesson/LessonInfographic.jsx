@@ -7,7 +7,7 @@ import InfographicScrollStep from '@/components/lesson/InfographicScrollStep';
 
 export default function LessonInfographic({ value, compact = false, language = 'en' }) {
   const blocks = Array.isArray(value?.blocks) ? value.blocks.filter(Boolean) : [];
-  const { containerRef, steps, wide, activeIndex, select } = useSceneProgress(blocks.length, compact);
+  const { containerRef, wide, activeIndex, select } = useSceneProgress(blocks.length);
   const englishFallback = language === 'es' && value?.language !== 'es';
   const es = language === 'es';
 
@@ -26,7 +26,7 @@ export default function LessonInfographic({ value, compact = false, language = '
       ) : wide ? (
         <div className="lesson-atlas-grid grid grid-cols-[minmax(0,1fr)_230px] gap-6">
           <div className="sticky top-[68px] h-fit"><CinematicInfographicStage value={{ ...value, blocks }} language={englishFallback ? 'en' : language} activeIndex={activeIndex} onSelect={select} /></div>
-          <div>{blocks.map((block, index) => <div key={block.id || index} ref={el => { steps.current[index] = el; }}><InfographicScrollStep block={block} index={index} active={index === activeIndex} onActivate={select} language={englishFallback ? 'en' : language} /></div>)}</div>
+          <nav aria-label={es ? 'Índice del recorrido' : 'Argument outline'}>{blocks.map((block, index) => <InfographicScrollStep key={block.id || index} block={block} index={index} active={index === activeIndex} onActivate={select} language={englishFallback ? 'en' : language} />)}</nav>
         </div>
       ) : <div className="lesson-atlas-mobile-list">{blocks.map((block, index) => <CinematicMobileScene key={block.id || index} block={block} index={index} language={englishFallback ? 'en' : language} />)}</div>}
     </section>
