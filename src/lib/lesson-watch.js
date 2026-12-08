@@ -1,0 +1,36 @@
+import { splitArticle } from './article-parts.js';
+import { getStructuredHeading, getStructuredSections } from './lesson-content.js';
+import { teachingSectionClips } from './section-audio.js';
+
+const headingKey = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const localizedBody = (part, lang) => part['body_markdown_' + lang] || part['body_' + lang] || part.body_markdown || part.body || '';
+
+export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
+  const article = splitArticle(lesson['article_markdown_' + language]);
+  const structured = getStructuredSections(lesson['ordered_sections_' + language]);
+  const source = article.sections.length ? article.sections : structured.map(part => ({
+    heading: getStructuredHeading(part, language), body: localizedBody(part, language)
+  }));
+  const visuals = getStructuredSections(lesson['section_visuals_' + language]);
+  const clips = teachingSectionClips(clipsByKey, lesson.lesson_key, language, visuals, source.map(part => part.heading));
+  const byHeading = new Map();
+  for (const v of visuals) {
+    const key = headingKey(v?.heading);
+    if (!key) continue;
+    if (!byHeading.has(key)) byHeading.set(key, []);
+    byHeading.get(key).push(v);
+  }
+  return source.map((part, i) => {
+    const vision = byHeading.get(headingKey(part.heading))?.shift();
+    const matchingStructured = !article.sections.length ? structured[i] :
+      structured.find(entry => headingKey(getStructuredHeading(entry, language)) === headingKey(part.heading));
+    return {
+      heading: part.heading,
+      body: part.body || '',
+      image: vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),
+      figure: vision?.figure?.steps?.length ? vision.figure : null,
+      diagram: matchingStructured?.diagram_json || matchingStructured?.diagram_url ? matchingStructured : null,
+      clip: clips[i] || null,
+    };
+  });
+}
