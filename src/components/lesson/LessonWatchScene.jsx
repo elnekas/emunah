@@ -40,7 +40,7 @@ function readLegacy(item) {
 }
 
 
-export default function LessonWatchScene({ scene, cue, visualOverride, diagramProgress, onPickVisual, title, index, total, language, badge, foregroundArt = false }) {
+export default function LessonWatchScene({ scene, cue, visualOverride, diagramProgress, onPickVisual, title, index, total, language, badge }) {
   const reduce = useReducedMotion();
   const keepsPairedPillars = cue?.highlight != null && scene.figure?.kind === 'analogy' && scene.figure.steps?.length === cue?.labels?.length;
   const fig = cue?.labels && !keepsPairedPillars
@@ -56,12 +56,11 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
   const transform = reduce ? {} : { y: 13, scale: .985 };
   const fade = { duration: reduce ? 0 : .42, ease: [.21,.65,.27,1] };
   const image = scene.image?.url;
-  const spotlight = foregroundArt && showFigure && !!image;
-  return <div className="explainer-screen" lang={language} data-view={visual} data-spotlight={spotlight || undefined}>
+  return <div className="explainer-screen" lang={language} data-view={visual}>
     <AnimatePresence initial={false}>
       {image && <motion.div key={image} className="reel-image-layer" initial={{opacity:0}} animate={{opacity:1}}
-        exit={{opacity:0}} transition={fade} aria-hidden={showFigure || undefined}>
-        <Artwork source={image} alt={scene.image.alt || scene.image.caption || ''} />
+        exit={{opacity:0}} transition={fade} aria-hidden="true">
+        <Artwork source={image} />
       </motion.div>}
     </AnimatePresence>
     <div className="reel-film" aria-hidden="true" />
@@ -77,10 +76,13 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
       <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, visibility: 'hidden' }}
         transition={fade}>
-        {spotlight && <Artwork key={image} className="explainer-spotlight" source={image} alt={scene.image.alt || scene.image.caption || ''} />}
-        <div className="explainer-title">
-          {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
-          <motion.h3 key={words} initial={{ opacity: reduce ? 1 : .68 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : .32 }}>{words}</motion.h3>
+        {visual === 'art' && <Artwork key={image} className="explainer-gallery" source={image} alt={scene.image.alt || scene.image.caption || ''} />}
+        <div className="explainer-caption">
+          <div className="explainer-title">
+            {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
+            <motion.h3 key={words} initial={{ opacity: reduce ? 1 : .68 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : .32 }}>{words}</motion.h3>
+          </div>
+          {!showFigure && cue?.note && <p className="explainer-note">{cue.note}</p>}
         </div>
         {showFigure && <div className="explainer-visual">
           {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} language={language}
@@ -90,7 +92,7 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
               <Artwork key={legacy.url} source={legacy.url} alt={scene.diagram.diagram_caption || words} />}
         </div>}
         {!showFigure && !hasArt && <Motif variant={cue?.variant} />}
-        {cue?.note && <p className="explainer-note">{cue.note}</p>}
+        {showFigure && cue?.note && <p className="explainer-note">{cue.note}</p>}
       </motion.article>
     </AnimatePresence>
   </div>;

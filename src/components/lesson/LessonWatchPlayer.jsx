@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState, useMemo, useImperativeHandle, forwardRef } from 'react';
-import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
+import { WatchTransport } from './WatchChrome';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { diagramProgressAt, nextWatchIndex, pacedBeats, sectionVisualAt } from '@/lib/lesson-watch';
 
@@ -109,7 +109,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
         } else if (Math.hypot(x,y) < 8 && scene.clip) toggle();
       }}>
         <LessonWatchScene scene={scene} cue={cue} visualOverride={visualOverride} diagramProgress={diagramProgressAt(scene, cue, time)}
-          onPickVisual={!playing || visualOverride ? setVisual : undefined}
+          onPickVisual={setVisual}
           title={title} index={index} total={scenes.length} language={language} />
       </div>
       <div className="lesson-watch-progress" role="group" aria-label={t('Lesson sections', 'Secciones de la lección')}>
@@ -120,14 +120,10 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
         </button>)}
       </div>
       <div className="lesson-watch-controls">
-        <div className="lesson-watch-transport">
-          <button type="button" aria-label={t('Previous section', 'Sección anterior')} disabled={!index} onClick={() => playAt(index - 1, playing)}><ChevronLeft aria-hidden="true" size={21} /></button>
-          <button type="button" className="lesson-watch-primary" aria-label={playLabel} onClick={toggle}>
-            {done ? <RotateCcw aria-hidden="true" size={17} /> : playing ? <Pause aria-hidden="true" size={17} fill="currentColor" /> : <Play aria-hidden="true" size={17} fill="currentColor" />}
-            <span>{playLabel}</span>
-          </button>
-          <button type="button" aria-label={t('Next section', 'Sección siguiente')} disabled={index >= scenes.length - 1} onClick={() => playAt(index + 1, playing)}><ChevronRight aria-hidden="true" size={21} /></button>
-        </div>
+        <WatchTransport playing={playing} done={done} playLabel={playLabel} onPlay={toggle}
+          backLabel={t('Previous section', 'Sección anterior')} nextLabel={t('Next section', 'Sección siguiente')}
+          onBack={index ? () => playAt(index - 1, playing) : undefined}
+          onNext={index < scenes.length - 1 ? () => playAt(index + 1, playing) : undefined} />
         {cueTrack.total > 0 && <label className="lesson-watch-seek">
           <span className="sr-only">{t('Seek through the lesson', 'Posición en la lección')}</span>
           <input type="range" min="0" max={cueTrack.total} step="0.25" value={done ? cueTrack.total : lessonNow} onChange={e => seekLesson(Number(e.target.value))} />

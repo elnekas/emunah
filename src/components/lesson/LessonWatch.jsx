@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal, flushSync } from 'react-dom';
-import { BookOpen, Play, X } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
+import { WatchChrome, WatchLaunch } from './WatchChrome';
 import LessonWatchPlayer from '@/components/lesson/LessonWatchPlayer';
 import { buildWatchScenes } from '@/lib/lesson-watch';
 import './lesson-watch.css';
@@ -55,27 +56,23 @@ export default function LessonWatch({ lesson, language, clipsByKey }) {
   return (
     <section className="lesson-watch-entry" aria-label={es ? 'Cómo explorar la lección' : 'How to explore the lesson'}>
       <div className="lesson-watch-switch">
-        <button ref={watchButton} type="button" className="lesson-watch-launch" aria-expanded={open} aria-controls={open ? 'lesson-watch-presentation' : undefined} onClick={toggle}>
-          <span className="lesson-watch-play-icon"><Play size={15} aria-hidden="true" fill="currentColor" /></span>
-          <strong>{es ? 'Ver la lección' : 'Watch the lesson'}</strong>
-        </button>
+        <WatchLaunch buttonRef={watchButton} open={open} controls="lesson-watch-presentation" onClick={toggle}>
+          {es ? 'Ver la lección' : 'Watch the lesson'}
+        </WatchLaunch>
         <a className="lesson-watch-readlink" href="#lesson-reading">
           <BookOpen size={16} aria-hidden="true" /> {es ? 'Leer la lección' : 'Read the lesson'}
         </a>
       </div>
       {open && createPortal(
         <section id="lesson-watch-presentation" className="lesson-watch-entry lesson-watch-presentation" role="dialog" aria-modal="true" aria-label={title} lang={active}>
-          <header className="explainer-chrome">
-            <button ref={closeButton} type="button" className="explainer-exit" aria-label={esAudio ? 'Volver a la lección' : 'Back to lesson'} onClick={() => setOpen(false)}>
-              <X size={21} aria-hidden="true" /><span>{esAudio ? 'Lección' : 'Lesson'}</span>
-            </button>
-            <span className="explainer-brand">EMUNAH</span>
+          <WatchChrome closeRef={closeButton} closeLabel={esAudio ? 'Volver a la lección' : 'Back to lesson'}
+            onClose={() => setOpen(false)} typeLabel={esAudio ? 'Lección' : 'Lesson'}>
             {Object.values(scenesByLanguage).every(list => list.length) && <div className="lesson-watch-language" role="group" aria-label={esAudio ? 'Idioma de la lección visual' : 'Visual lesson language'}>
               {Object.keys(scenesByLanguage).map(lang => <button key={lang} lang={lang} type="button"
                 aria-label={lang === 'es' ? 'Español' : 'English'} aria-pressed={active === lang}
                 onClick={() => setOverride({ forLanguage: language, value: lang })}>{lang.toUpperCase()}</button>)}
             </div>}
-          </header>
+          </WatchChrome>
           <p className="sr-only">{status}</p>
           <LessonWatchPlayer ref={player} key={active} scenes={scenes} language={active} title={title} />
         </section>, document.body)}

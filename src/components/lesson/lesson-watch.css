@@ -242,3 +242,47 @@
 }
 .lesson-watch-presentation .leed-step-controls {background:var(--leed-field)}
 .lesson-watch-presentation .leed-step-controls button:not(:disabled):hover {background:hsl(241 68% 86%)}
+
+/* One theater for lessons and originals. The sharp image occupies its own canvas;
+   titles have dedicated space instead of sitting on top of the artwork. */
+.lesson-watch-presentation {
+  --reel-w:min(100vw,clamp(18rem, calc(64dvh + 1.5rem),48rem));
+  --reel-scene-top:calc(var(--reel-top) + 6.65rem);
+}
+.explainer-brand {display:grid;gap:.28rem;text-align:center;font-size:1.26rem;line-height:.9;}
+.explainer-brand small {font:650 .56rem/1.2 var(--watch-ui);text-transform:uppercase;letter-spacing:.145em;color:var(--reel-muted);white-space:nowrap}
+.explainer-actions {justify-self:end;display:flex}
+.watch-scenes-button {min-height:38px;padding:.2rem .68rem;border:1px solid var(--cinema-border);border-radius:999px;background:var(--cinema-control);color:var(--reel-ink);font-size:.69rem;font-weight:680;white-space:nowrap}
+.watch-scenes-button[aria-expanded=true] {background:var(--cinema-paper);color:var(--cinema-ink)}
+.explainer-screen-top {max-width:54%;letter-spacing:.085em;text-wrap:balance;line-height:1.18}
+.explainer-screen-top > span:nth-child(2) {white-space:nowrap;font-variant-numeric:tabular-nums}
+.reel-visual-options button {min-height:38px}
+.explainer-frame {inset:var(--reel-scene-top) 0 var(--reel-caption-bottom);padding:.2rem clamp(.9rem,4.8cqw,2rem) .25rem}
+.explainer-frame[data-view=art] {display:grid;grid-template-rows:minmax(0,1fr) auto;align-items:stretch;gap:clamp(.58rem,2dvh,1.06rem)}
+.explainer-screen .reel-image-layer img {filter:blur(24px) brightness(.77);opacity:.48}
+.explainer-screen .reel-film {background:linear-gradient(180deg,hsl(237 32% 9% / .85),hsl(237 32% 9% / .48) 33%,hsl(237 32% 9% / .55) 69%,var(--cinema-night-deep))}
+.explainer-gallery {
+  min-height:0;
+  background:radial-gradient(ellipse at center,hsl(237 20% 22% / .78),hsl(237 32% 9% / .55));
+  border:1px solid var(--cinema-border);border-radius:clamp(.65rem,2.6cqw,1.1rem);
+  box-shadow:0 12px 35px hsl(237 32% 9% / .3);
+}
+.explainer-gallery img {object-fit:contain;object-position:center;filter:none;transform:none}
+.explainer-caption {min-width:0;max-width:65ch}
+.explainer-caption .explainer-title h3 {font-size:clamp(1.35rem,7.5cqw,3rem);line-height:1.04}
+.explainer-caption .explainer-title::before {margin-bottom:.46rem}
+.explainer-caption .explainer-note {margin-top:.42rem;max-height:3em;overflow:auto;pointer-events:auto}
+.explainer-frame[data-view=diagram] {scrollbar-width:thin;scrollbar-color:var(--cinema-border) transparent}
+.explainer-visual {flex:0 0 auto}
+.explainer-frame[data-view=diagram] .explainer-title h3 {font-size:clamp(1.28rem,6.6cqw,2.65rem)}
+.lesson-watch-controls {bottom:calc(var(--reel-bottom) + .2rem)}
+@media(orientation:portrait) and (max-width:700px){
+  .lesson-watch-presentation {--reel-w:100vw}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .lesson-watch-presentation {--reel-w:min(100vw,38rem);--reel-scene-top:calc(var(--reel-top) + 5.68rem);--reel-caption-bottom:calc(4.8rem + var(--reel-bottom))}
+  .explainer-frame[data-view=art] {grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center}
+  .explainer-gallery {align-self:stretch}
+  .explainer-caption .explainer-title h3,.explainer-frame[data-view=diagram] .explainer-title h3 {font-size:clamp(1.03rem,4.7dvh,1.65rem)}
+  .reel-visual-options button {min-height:30px}
+}

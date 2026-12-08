@@ -1,103 +1,18 @@
 .source-watch-entry{margin-top:1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .65rem}
-.source-watch-entry small{font-size:.68rem;color:hsl(var(--ink-muted))}
-.source-watch-launch{display:inline-flex;align-items:center;gap:.5rem;border:1px solid currentColor;border-radius:99px;padding:.5rem .75rem;min-height:42px;font-size:.8rem;font-weight:650;color:hsl(var(--ink))}
-.source-watch-launch:hover{box-shadow:0 0 0 2px hsl(var(--gold) / .4)}
-.source-watch-screen .explainer-brand{font-size:.60rem;letter-spacing:.16em}
-.source-watch-index{justify-self:end;color:var(--reel-ink);background:#140e14dc;border:1px solid #fff3d94c;border-radius:999px;font-size:.68rem;padding:.4rem .6rem;white-space:nowrap;min-height:36px}
-.source-watch-index:disabled{opacity:.35}
-.source-watch-screen .lesson-watch-layout:has(.source-watch-gap){--reel-caption-bottom:calc(7rem + var(--reel-bottom))}
-.source-watch-gap{font-size:.72rem;color:var(--reel-muted);margin:0;bottom:calc(3.5rem + var(--reel-bottom))}
-.source-watch-cues{position:absolute;z-index:6;background:#21171bf5;color:var(--reel-ink);border:1px solid #fff2d543;border-radius:.85rem;top:calc(3.9rem + var(--reel-top));inset-inline:.75rem;max-height:min(60dvh,28rem);overflow:auto;padding:.75rem;font-size:.77rem}
-.source-watch-cues header{color:var(--reel-accent);font-weight:700;margin:.25rem 0 .45rem}
+.source-watch-entry small{font-size:.72rem;color:hsl(var(--ink-muted))}
+.source-watch-cues{position:absolute;z-index:6;top:calc(3.9rem + var(--reel-top));inset-inline:.75rem;max-height:min(60dvh,28rem);overflow:auto;padding:.8rem;font-size:.79rem;color:var(--reel-ink);border:1px solid var(--cinema-border);border-radius:.85rem;background:var(--cinema-night);box-shadow:0 8px 40px #0006}
+.source-watch-cues header{font:650 1.35rem/1.15 var(--font-display);color:var(--reel-ink);margin:.25rem 0 .5rem}
 .source-watch-cues ol{margin:0;padding:0;list-style:none}
-.source-watch-cues li+li{border-top:1px solid #fff2d526}
-.source-watch-cues button{display:grid;width:100%;grid-template-columns:6rem 1fr auto;gap:.35rem;align-items:center;text-align:start;color:inherit;padding:.5rem .2rem;min-height:36px}
-.source-watch-cues button[aria-current]{color:var(--reel-accent)}
-.source-watch-cues time{font-variant-numeric:tabular-nums}
-.source-watch-screen .lesson-watch-controls>button{padding:.3rem;min-height:40px}
-.source-watch-coverage{position:absolute;bottom:calc(3.15rem + var(--reel-bottom));left:1rem;right:1rem;z-index:4;height:3px;border-radius:99px;background:#ffe9ce35;overflow:hidden}
-.source-watch-coverage span{position:absolute;inset-block:0;background:#f1c68ca3}
-.source-watch-coverage span[data-current=true]{background:var(--reel-accent)}
-.source-watch-gap{bottom:calc(3.7rem + var(--reel-bottom))}
-@media(max-height:480px) and (orientation:landscape){.source-watch-coverage{bottom:calc(2.75rem + var(--reel-bottom))}.source-watch-gap{bottom:calc(3.3rem + var(--reel-bottom))}}
-.source-watch-gap{position:absolute;inset-inline:.8rem;bottom:calc(3.7rem + var(--reel-bottom));z-index:4}
-.source-watch-screen .source-overview-button{display:block;width:fit-content;min-height:35px;margin:.15rem 0 .55rem;padding:.35rem .65rem;border-radius:99px;border:1px solid #fff2d54f;background:#f3d9a915;color:var(--reel-accent)}
-.source-watch-screen .explainer-screen-top{max-width:100%;letter-spacing:.10em}
-.source-watch-screen .explainer-frame[data-view=diagram] .explainer-title h3{font-size:clamp(1.28rem,6.9cqw,2.52rem)}
-.source-watch-coverage span[data-kind=unreviewed]{background:repeating-linear-gradient(90deg,#e0c4a04d 0 3px,transparent 3px 6px)}
-.source-watch-coverage span[data-kind=noninstructional]{background:#d7bf9d45}
-.source-watch-coverage span[data-kind=ledger-gap]{background:#a8c4bd}
-.source-watch-coverage span[data-current=true]{outline:1px solid var(--reel-accent);outline-offset:-1px}
-.source-film-status{margin:.35rem 0 .75rem;line-height:1.35;color:var(--reel-muted)}
-
-/* Source reels keep the original artwork in focus as a foreground plate, not just a wash. */
-.source-watch-screen .explainer-screen[data-spotlight=true] .reel-image-layer img{filter:blur(19px) saturate(.62) brightness(.54)}
-.source-watch-screen .explainer-frame[data-view=diagram]:has(.explainer-spotlight){
-  padding-inline:clamp(.75rem,4cqw,1.65rem);
-}
-.source-watch-screen .explainer-spotlight{
-  flex:none;
-  height:clamp(7rem,28dvh,20rem);
-  border-radius:.8rem;
-  background:#120e12;
-  border:1px solid #ffe5bf40;
-  box-shadow:0 8px 34px #09060b69;
-  margin:0 0 clamp(.62rem,1.55dvh,1.15rem);
-}
-.source-watch-screen .explainer-spotlight img{object-fit:contain;filter:none;animation:none}
-.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title h3{
-  font-size:clamp(1.18rem,6.1cqw,2.2rem);line-height:1.07;
-}
-.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title::before{margin-bottom:.45rem}
-.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-visual{
-  flex:0 0 auto;padding-top:.55rem;
-}
-.source-watch-screen .explainer-screen-top{max-width:52%;text-wrap:wrap;line-height:1.15}
-.source-watch-screen .reel-visual-options{max-width:47%}
-.source-watch-screen .reel-visual-options button{min-height:38px}
-.source-watch-screen .explainer-screen[data-view=art] .reel-film{
-  background:linear-gradient(180deg,#130e1290,transparent 21%,transparent 64%,#140c12bc 82%,#110a10 100%);
-}
-@media(max-height:480px) and (orientation:landscape){
-  .source-watch-screen .explainer-spotlight{height:clamp(5.1rem,27dvh,9.2rem)}
-  .source-watch-screen .reel-visual-options button{min-height:29px}
-  .source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title h3{font-size:clamp(1.05rem,4.4dvh,1.45rem)}
-}
-
-/* Same parchment, ink and indigo as the lesson player, not a second theme. */
-.source-watch-launch {
-  color:hsl(var(--gold));background:hsl(var(--bg));border-color:hsl(var(--gold) / .4);
-  border-radius:.75rem;
-}
-.source-watch-launch:hover {background:hsl(var(--gold) / .09);box-shadow:none}
-.source-watch-screen .explainer-brand {
-  font-family:var(--font-display,Georgia,serif);font-size:1.05rem;
-  font-weight:650;letter-spacing:.035em;
-}
-.source-watch-index,.source-watch-cues {
-  background:var(--cinema-control);border-color:var(--cinema-border);
-}
-.source-watch-cues li+li {border-color:var(--cinema-border)}
-.source-watch-screen .source-overview-button {
-  border-color:var(--cinema-border);background:hsl(237 76% 86% / .1);
-}
-.source-watch-coverage {background:var(--reel-rail)}
-.source-watch-coverage span {background:hsl(237 76% 86% / .66)}
-.source-watch-coverage span[data-kind=unreviewed] {
-  background:repeating-linear-gradient(90deg,hsl(230 36% 88% / .5) 0 3px,transparent 3px 6px);
-}
-.source-watch-coverage span[data-kind=noninstructional] {background:hsl(230 36% 88% / .36)}
-.source-watch-coverage span[data-kind=ledger-gap] {background:hsl(163 49% 73%)}
-.source-watch-coverage span[data-current=true] {background:var(--reel-accent)}
-.source-watch-screen .explainer-screen[data-spotlight=true] .reel-image-layer img {filter:blur(19px) brightness(.64)}
-.source-watch-screen .explainer-spotlight {
-  border-color:var(--cinema-border);background:var(--cinema-night-deep);
-  box-shadow:0 8px 22px hsl(237 32% 9% / .33);
-}
-.source-watch-screen .explainer-spotlight img {filter:none}
-.source-watch-screen .explainer-screen[data-view=art] .reel-film {
-  background:linear-gradient(180deg,hsl(237 32% 9% / .54),transparent 19%,transparent 70%,hsl(237 32% 9% / .78) 92%,var(--cinema-night-deep));
-}
-.source-watch-screen .explainer-brand {
-  font-size:clamp(.78rem,3.75vw,1.05rem);white-space:normal;text-align:center;text-wrap:balance;
-}
+.source-watch-cues li+li{border-top:1px solid var(--cinema-border)}
+.source-watch-cues button{display:grid;width:100%;grid-template-columns:minmax(5.4rem,auto) minmax(0,1fr) auto;gap:.4rem;align-items:center;text-align:start;color:inherit;padding:.46rem .25rem;min-height:44px}
+.source-watch-cues button[aria-current],.source-watch-cues button:not(:disabled):hover{color:var(--reel-accent)}
+.source-watch-cues time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.source-watch-coverage{position:absolute;bottom:calc(4.2rem + var(--reel-bottom));left:1rem;right:1rem;z-index:4;height:3px;border-radius:99px;background:var(--reel-rail);overflow:hidden;pointer-events:none}
+.source-watch-coverage span{position:absolute;inset-block:0;background:hsl(237 76% 86% / .66)}
+.source-watch-coverage span[data-kind=unreviewed]{background:repeating-linear-gradient(90deg,hsl(230 36% 88% / .5) 0 3px,transparent 3px 6px)}
+.source-watch-coverage span[data-kind=noninstructional]{background:hsl(230 36% 88% / .36)}
+.source-watch-coverage span[data-kind=ledger-gap]{background:hsl(163 49% 73%)}
+.source-watch-coverage span[data-current=true]{background:var(--reel-accent);outline:1px solid var(--reel-ink);outline-offset:-1px}
+.source-watch-cues .source-overview-button{display:block;width:fit-content;margin:.15rem 0 .55rem;padding:.35rem .65rem;border-radius:99px;border:1px solid var(--cinema-border);background:hsl(237 76% 86% / .1);color:var(--reel-accent)}
+.source-film-status{margin:.35rem 0 .75rem;line-height:1.4;color:var(--reel-muted)}
+@media(max-height:480px) and (orientation:landscape){.source-watch-coverage{bottom:calc(3.4rem + var(--reel-bottom))}}
