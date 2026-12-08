@@ -63,6 +63,13 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     if (!scene.clip) { advance(true); return; }
     playAt(index, true, audio.ended || audio.getAttribute('src') !== scene.clip.clip_url);
   };
+  useEffect(() => {
+    const warm = scenes.slice(index, index + 3).flatMap(item => [item.image?.url, item.diagram?.diagram_url]).filter(Boolean);
+    for (const source of new Set(warm)) {
+      const image = new Image();
+      image.src = source;
+    }
+  }, [index, scenes]);
   useImperativeHandle(ref, () => ({ start() { if (scene?.clip) playAt(index, true); } }));
   if (!scene) return null;
   const length = duration || scene.clip?.duration_seconds || 0;

@@ -84,3 +84,63 @@
 .explainer-motif{max-height:118px;width:64%}.explainer-frame[data-view=diagram] h3,.explainer-frame[data-view=both] h3{font-size:clamp(1.6rem,7.4cqw,2.45rem)}
 }
 @media(prefers-reduced-motion:reduce){.lesson-watch-entry *,.lesson-watch-panel{animation:none!important;transition:none!important}}
+
+/* A dedicated, edge-to-edge presentation surface, including on mobile Safari. */
+.lesson-watch-presentation{position:fixed;inset:0;z-index:10000;width:100%;height:100vh;height:100dvh;margin:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;background:var(--watch-page);overscroll-behavior:contain}
+.explainer-chrome{z-index:4;display:grid;grid-template-columns:1fr auto 1fr;gap:.65rem;align-items:center;padding:.2rem clamp(.55rem,2.2vw,1.45rem);border-bottom:1px solid var(--watch-rule);background:var(--watch-page);min-height:49px}
+.explainer-chrome .lesson-watch-language{margin-left:auto;grid-column:3}
+.explainer-chrome .lesson-watch-language button{min-width:40px;min-height:36px}
+.explainer-exit{justify-self:start;display:inline-flex;align-items:center;gap:.37rem;min-height:44px;color:var(--watch-ink);font-size:.78rem}
+.explainer-brand{grid-column:2;color:var(--watch-muted);letter-spacing:.23em;font-size:.67rem;font-weight:700}
+.lesson-watch-presentation .lesson-watch-layout{min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto auto}
+.lesson-watch-presentation .lesson-watch-stage{min-height:0;margin:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.lesson-watch-presentation .explainer-screen{min-height:0;border:none;border-radius:0;overflow:auto;overscroll-behavior:contain;grid-template-rows:minmax(100%,auto);background:radial-gradient(ellipse at 50% 70%,color-mix(in srgb,var(--watch-wash) 85%,var(--watch-gold)),var(--watch-page) 74%)}
+.lesson-watch-presentation .explainer-screen-top{inset:.1rem 0 auto auto;padding:.5rem clamp(.7rem,2.6vw,1.8rem);font-size:.65rem;z-index:3;border-radius:0 0 0 .6rem;background:color-mix(in srgb,var(--watch-page) 85%,transparent);letter-spacing:.09em}
+.lesson-watch-presentation .explainer-frame{min-height:0;position:relative;padding:clamp(2rem,5dvh,4rem) clamp(1rem,4vw,3.35rem) clamp(.85rem,3dvh,2rem);align-content:center;gap:clamp(.65rem,2dvh,1.55rem)}
+.lesson-watch-presentation .explainer-title h3{font-size:clamp(1.9rem,min(5.4vw,7dvh),4.65rem);line-height:1.02}
+.lesson-watch-presentation .explainer-frame[data-view=art]{display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;align-content:stretch;gap:0;padding:0;min-height:100%;background:color-mix(in srgb,var(--watch-page) 94%,var(--watch-ink))}
+.lesson-watch-presentation .explainer-frame[data-view=art] .explainer-title{grid-area:2 / 1;justify-self:stretch;align-self:end;width:100%;text-align:center;padding:clamp(.65rem,2.4dvh,1.15rem) clamp(.55rem,4.4vw,3rem);background:var(--watch-page);border-top:1px solid var(--watch-rule)}
+.lesson-watch-presentation .explainer-frame[data-view=art] .explainer-title h3{font-size:clamp(1.5rem,min(4.4vw,5.5dvh),3.85rem)}
+.lesson-watch-presentation .explainer-frame[data-view=art] .explainer-kicker{margin:.15rem auto .2rem}
+.lesson-watch-presentation .explainer-art{display:block;position:relative;place-self:stretch;min-height:0;width:100%;max-width:none;max-height:none;height:100%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;background:transparent}
+.lesson-watch-presentation .explainer-frame[data-view=art] .explainer-art{grid-area:1 / 1}
+.lesson-watch-presentation .explainer-art img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:contain;opacity:0;transition:opacity .24s}
+.lesson-watch-presentation .explainer-art[data-loaded=true] img{opacity:1}
+.lesson-watch-presentation .explainer-art .explainer-motif{position:absolute;inset:0;margin:auto;height:70%;width:70%;max-width:35rem;max-height:none}
+.lesson-watch-presentation .explainer-frame[data-view=both] .explainer-art{min-height:min(31dvh,280px);height:min(31dvh,280px)}
+.lesson-watch-presentation .explainer-visual{width:min(100%,95rem);min-width:0}
+.lesson-watch-presentation .explainer-visual>.explainer-art{height:min(52dvh,540px)}
+.lesson-watch-presentation .explainer-visual .diag,.lesson-watch-presentation .explainer-visual .diag-frame{margin:0;border:0;background:none;box-shadow:none;padding:0}
+.lesson-watch-presentation .explainer-visual .diag-frame svg{width:100%;max-width:none!important;max-height:52dvh}
+.lesson-watch-presentation .explainer-diagram,.lesson-watch-presentation .explainer-comparison{width:100%;margin-inline:auto;gap:clamp(.35rem,1.4vw,1.05rem)}
+.lesson-watch-presentation .explainer-diagram-unit{flex:0 1 auto}
+.lesson-watch-presentation .explainer-node,.lesson-watch-presentation .explainer-diagram-column{padding:clamp(.65rem,2dvh,1.6rem) clamp(.6rem,3vw,2.2rem);min-width:clamp(5.65rem,12vw,11rem);max-width:min(25rem,75vw);font-size:clamp(.9rem,2.6vw,1.9rem);min-height:clamp(3.75rem,14dvh,10rem);align-content:center;transition:background .2s,color .2s}
+.lesson-watch-presentation .explainer-node>span{font-size:clamp(.64rem,1.25vw,.95rem);letter-spacing:.12em}
+.lesson-watch-presentation .explainer-diagram[data-flow=true] .explainer-arrow{font-size:clamp(.95rem,2vw,1.75rem)}
+.lesson-watch-presentation .explainer-comparison{flex-wrap:nowrap}
+.lesson-watch-presentation .explainer-diagram-column{max-width:36rem;flex:1 1 0;gap:.4rem}
+.lesson-watch-presentation .explainer-diagram-column p{font-size:.72em}
+.lesson-watch-presentation .explainer-motif{max-height:60dvh;max-width:36rem}
+.lesson-watch-presentation .lesson-watch-progress,.lesson-watch-presentation .lesson-watch-controls{width:min(calc(100% - 1.25rem),1000px);margin-inline:auto}
+.lesson-watch-presentation .lesson-watch-progress{margin-top:0}
+.lesson-watch-presentation .lesson-watch-marker{min-height:20px}
+.lesson-watch-presentation .lesson-watch-controls{min-height:49px;padding:0 0 .2rem}
+.lesson-watch-presentation .lesson-watch-status:not(:empty){margin:0 .25rem .4rem}
+@media(max-width:620px){
+  .lesson-watch-presentation .explainer-frame:not([data-view=art]){padding:2rem .65rem .65rem}
+  .lesson-watch-presentation .explainer-frame[data-view=both] .explainer-art{height:24dvh;min-height:0}
+  .lesson-watch-presentation .explainer-title h3{font-size:clamp(1.65rem,8vw,2.8rem)}
+  .lesson-watch-presentation .explainer-node,.lesson-watch-presentation .explainer-diagram-column{font-size:clamp(.86rem,4vw,1.22rem);padding:.55rem .6rem;min-height:clamp(3.25rem,10dvh,6rem)}
+  .lesson-watch-presentation .explainer-diagram-unit{max-width:100%}
+  .lesson-watch-presentation .explainer-diagram[data-count="5"] .explainer-diagram-unit{flex:0 1 calc(33% - .35rem)}
+  .lesson-watch-presentation .explainer-diagram[data-count="5"] .explainer-node{width:100%;min-width:0}
+  .lesson-watch-presentation .lesson-watch-primary span{display:none}
+  .lesson-watch-presentation .explainer-chrome{padding-block:0}
+}
+@media (max-height:460px) and (orientation:landscape){
+  .lesson-watch-presentation .explainer-chrome{min-height:42px}
+  .lesson-watch-presentation .explainer-frame:not([data-view=art]){padding:1.65rem .55rem .4rem}
+  .lesson-watch-presentation .explainer-title h3{font-size:clamp(1.2rem,5.6dvh,2.3rem)}
+  .lesson-watch-presentation .explainer-node,.lesson-watch-presentation .explainer-diagram-column{min-height:48px;padding:.3rem .65rem;font-size:clamp(.78rem,3.2dvh,1.2rem)}
+  .lesson-watch-presentation .explainer-frame[data-view=both] .explainer-art{height:25dvh;min-height:0}
+}
