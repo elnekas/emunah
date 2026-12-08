@@ -1,0 +1,48 @@
+/* Editorial styling shared by every chapter figure. Keep meaning ahead of motion. */
+.figure-card--reviewed {
+  --figure-accent: hsl(var(--ig-gold));
+  --figure-line: hsl(var(--ig-gold) / .28);
+  position: relative;
+  isolation: isolate;
+  background: radial-gradient(ellipse at top right,hsl(var(--ig-gold) / .12),transparent 62%),hsl(var(--ig-bg2));
+  border-top: 3px solid var(--figure-accent);
+  border-radius: 18px;
+  padding: clamp(16px, 3vw, 28px);
+  container-type: inline-size;
+  min-width: 0;
+}
+.figure-card--reviewed .figure-kicker { display:flex; align-items:center; gap:.65rem; color:hsl(var(--ig-tx2)); line-height:1.45; }
+.figure-card--reviewed .figure-kind { color:var(--figure-accent); padding:.2rem .5rem; border:1px solid var(--figure-line); border-radius:100px; }
+.figure-card--reviewed .figure-title { font-size:clamp(1.3rem, 4cqi, 1.76rem); line-height:1.22; margin-top:.65rem; overflow-wrap:anywhere; }
+.figure-card--reviewed .figure-caption { font-size:.88rem; line-height:1.55; color:hsl(var(--ig-tx2)); }
+.figure-card--reviewed .figure-hint { font-size:.74rem; line-height:1.5; color:hsl(var(--ig-tx2)); }
+.figure-card--reviewed .figure-takeaway { font-size:.96rem; }
+.figure-card--reviewed .figure-takeaway-label { display:block; font:700 .66rem/1.45 var(--font-base, sans-serif); letter-spacing:.1em; text-transform:uppercase; margin-bottom:.24rem; color:hsl(var(--ig-tx2)); }
+.figure-card--reviewed .is-ghost { opacity:.78; }
+.figure-card--reviewed .is-current { box-shadow:inset 3px 0 var(--figure-accent); }
+.figure-card--reviewed :is(.figure-pair,.figure-node,.figure-branch,.figure-facet) { overflow-wrap:anywhere; min-width:0; min-height:44px; }
+.figure-card--reviewed .figure-pair:hover, .figure-card--reviewed .figure-node:hover, .figure-card--reviewed .figure-branch:hover, .figure-card--reviewed .figure-facet:hover { border-color:var(--figure-accent); }
+.figure-card--reviewed button:focus-visible { outline:2px solid var(--figure-accent); outline-offset:3px; }
+.figure-card--reviewed :is(.figure-node-main,.figure-cell,.figure-branch-if) { font-size:.91rem; line-height:1.45; }
+.figure-card--reviewed :is(.figure-node-sub,.figure-branch-then) { font-size:.85rem; line-height:1.45; }
+.figure-card--reviewed .figure-cell { display:block; }
+.figure-card--reviewed .figure-cell-label { display:none; color:hsl(var(--ig-tx2)); font-family:var(--font-body,sans-serif); font-size:.65rem; font-style:normal; line-height:1.5; text-transform:uppercase; letter-spacing:.07em; font-weight:800; padding-bottom:.3rem; }
+.figure-card--reviewed .figure-num { margin-right:.4rem; }
+.figure-card--reviewed .figure-nest { border-radius:12px; border:1px solid var(--figure-line); padding:8px; background:hsl(var(--ig-gold) / .045); min-width:0; }
+.figure-card--reviewed .figure-nest > .figure-nest { margin-top:8px; }
+.figure-card--reviewed .figure-nest .figure-node { margin:0; }
+.figure-card--reviewed .figure-level-stack { display:grid; gap:8px; }
+.figure-card--reviewed .figure-level-stack > button { margin-inline: min(2cqi,10px); width:auto; }
+
+@container (max-width: 350px) {
+  .figure-card--reviewed .figure-pairs-head { display:none; }
+  .figure-card--reviewed .figure-pair { grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto; gap:4px; }
+  .figure-card--reviewed .figure-glyph { display:none; }
+  .figure-card--reviewed .figure-cell-label { display:block; }
+  .figure-card--reviewed .figure-cell.is-image { font-style:normal; }
+  .figure-card--reviewed .figure-fork { grid-template-columns:minmax(0,1fr); padding-top:0; gap:8px; }
+  .figure-card--reviewed .figure-fork::before, .figure-card--reviewed .figure-fork::after, .figure-card--reviewed .figure-branch::before { display:none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .figure-card--reviewed * { transition:none !important; }
+}
