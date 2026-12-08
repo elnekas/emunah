@@ -1,21 +1,46 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { BookOpen, House, LibraryBig, Pencil } from 'lucide-react';
 import { useAuth } from '@/lib/AuthContext';
+import useStudyLink from '@/hooks/useStudyLink';
+import { activeStudyArea, studyLanguage } from '@/lib/study-navigation';
+import './site-navigation.css';
 
 export default function Topbar() {
-  const location = useLocation();
+  const { pathname, search, hash } = useLocation();
   const { user } = useAuth();
-  const isLesson = location.pathname.startsWith('/lesson/');
+  const link = useStudyLink();
+  const es = studyLanguage(search, hash) === 'es';
+  const active = activeStudyArea(pathname, search);
+  const items = [
+    { key: 'home', to: '/', title: es ? 'Inicio' : 'Home', icon: House },
+    { key: 'curriculum', to: '/curriculum', title: es ? 'Lecciones' : 'Lessons', icon: BookOpen },
+    { key: 'sources', to: '/?view=sources', title: es ? 'Biblioteca' : 'Source Library', icon: LibraryBig },
+  ];
+  const skipToContent = event => {
+    const target = document.querySelector('#study-main,main,[role="main"]');
+    if (!target) return;
+    event.preventDefault();
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start' });
+  };
 
-  return (
-    <nav className="topbar">
-      <Link to="/" className="topbar-logo">Emunah</Link>
-      <div className="topbar-nav">
-        <Link to="/" className={`topbar-link ${location.pathname === '/' ? 'text-foreground' : ''}`}>Home</Link>
-        <Link to="/curriculum" className={`topbar-link ${location.pathname === '/curriculum' ? 'text-foreground' : ''}`}>Curriculum</Link>
-      </div>
-      <div className="topbar-spacer" />
-      {user?.role === 'admin' && <Link to="/editor" className="text-xs text-muted-foreground hover:text-foreground">Editor</Link>}
-    </nav>
-  );
+  return <header className="site-navigation" lang={es ? 'es' : 'en'}>
+    <a className="site-navigation-skip" href="#study-main" onClick={skipToContent}>{es ? 'Saltar al contenido' : 'Skip to content'}</a>
+    <div className="site-navigation-inner">
+      <Link to={link('/')} className="site-navigation-brand"><span className="site-navigation-mark" aria-hidden="true" />Emunah</Link>
+      <nav className="site-navigation-links" aria-label={es ? 'Navegación principal' : 'Main navigation'}>
+        {items.map(({ key, to, title, icon: Icon }) => {
+          const current = active === key ? 'page' : key === 'curriculum' && active === 'lesson' ? 'location' : undefined;
+          return <Link key={key} to={link(to)} className="site-navigation-link" aria-current={current} data-active={!!current}>
+            <Icon size={14} aria-hidden="true" /><span>{title}</span>
+          </Link>;
+        })}
+      </nav>
+      {user?.role === 'admin' && <Link to={link('/editor')} className="site-navigation-admin" aria-current={active === 'editor' ? 'page' : undefined} data-active={active === 'editor'}>
+        <Pencil size={14} aria-hidden="true" /><span>Editor</span>
+      </Link>}
+    </div>
+  </header>;
 }
