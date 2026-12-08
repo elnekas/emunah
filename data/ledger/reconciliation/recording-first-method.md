@@ -9,3 +9,11 @@ The live ledger has 1,070 legacy chunks and 1,070 routing links. Those links do 
 6. A recording is fully reconciled only if every reviewed teaching beat has a real lesson home, adequate visual and source coordinates; no unknown instructional intervals remain. Corpus completion also requires an inventory audit and all substantive concept records to be in taught lessons. Neither a well-covered sample nor 100% runtime classified proves whole-corpus completion.
 
 Public demo data: `src/data/recording-first.js` carries sanitized, known-existing public originals only. `excerpt-evidence.json` provides verified cut coordinates and legacy chunk candidates; these bounded excerpts do not establish full coverage of their parent chunks. Lesson deep links only show when the actual excerpt heading and duration match the registered evidence.
+
+## Coverage gate and intake
+
+Run `node scripts/audit-recording-coverage.mjs --json` for the current catalogue tally and exact work queue. Selected excerpts, catalogue entries, plausible themes, and source-order draft films are deliberately separate measures. A source-order draft is not a verified canonical ledger import.
+
+For newly transcribed material: reconcile file identity by media content, distinguish fragments and non-class audio, and check transcript start/end against the original. Keep raw transcripts, sensitive audio, and attendee details out of app bundles. For actual classes, add timestamped teaching beats with provenance to the private ledger intake, map equivalent ideas against actual lesson sections, and draft only genuinely new concepts or worked examples. The published catalogue may only expose originals cleared for that audience. If identifiable nonconsenting participants or disclosures are present, retain the uncut source privately and review a public edit separately; never publish by filename or array position alone.
+
+A visual pass checks both the sharp artwork plate and the diagram at phone size and larger, verifies the correct image actually decodes, and tests a source-time deep link without resetting narration when switching between picture and diagram. When there is no relevant image, use the authored diagram rather than borrowing unrelated illustration.
