@@ -1,0 +1,18 @@
+.torah-sources{margin:1.65rem 0 .75rem;border-block:1px solid hsl(var(--ig-bdr,var(--border)));color:hsl(var(--ig-tx,var(--foreground)))}
+.torah-sources summary{cursor:pointer;width:fit-content;display:flex;gap:.53rem;align-items:center;min-height:49px;font-weight:650}
+.torah-sources summary::after{content:'+';margin-inline-start:.25rem;font-weight:500;color:hsl(var(--ig-tx3,var(--muted-foreground)))}
+.torah-sources[open] summary::after{content:'−'}.torah-sources summary::-webkit-details-marker{display:none}
+.torah-sources summary small{font-size:.72rem;font-weight:500;color:hsl(var(--ig-tx3,var(--muted-foreground)))}
+.torah-sources-body{display:grid;gap:.75rem;margin:0 0 .9rem}
+.torah-sources-note,.torah-citation-ref{font-size:.77rem;color:hsl(var(--ig-tx3,var(--muted-foreground)));margin:0}
+.torah-citation{display:grid;gap:.43rem;border:1px solid hsl(var(--ig-bdr,var(--border)));background:hsl(var(--ig-bg2,var(--background)));border-radius:.68rem;padding:.74rem .87rem;margin:0}
+.torah-citation h3{margin:0;font-size:.93rem;font-weight:650}.torah-citation h3 a{display:inline-flex;align-items:center;gap:.32rem;text-decoration:underline;text-underline-offset:.16em}.torah-citation h3 a svg{flex:none}
+.torah-citation-hebrew{margin:0;padding:.3rem .55rem;border-inline-start:2px solid hsl(var(--ig-gold,var(--accent)));font:550 clamp(1.02rem,2.5vw,1.18rem)/1.55 var(--font-heading,Georgia),serif}
+.torah-citation-translation{margin:0;font-size:.87rem;line-height:1.45}
+.torah-citation-links{list-style:none;margin:0;padding:0}.torah-citation-links a,.source-watch-cues button.torah-citation-seek{display:inline-flex;align-items:center;gap:.38rem;width:fit-content;min-height:38px;line-height:1.2;padding:.16rem .4rem;font-size:.76rem;text-decoration:underline;text-underline-offset:.18em;border-radius:.3rem}
+.torah-citation-links time,.torah-citation-seek time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.torah-sources :focus-visible,.source-watch-torah :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.source-watch-torah .torah-citation{background:transparent;border-color:var(--cinema-border);margin-top:.55rem;color:var(--reel-ink)}
+.source-watch-torah .torah-citation-ref,.source-watch-torah>p{color:var(--reel-muted)}
+.source-watch-torah .torah-citation-hebrew{border-color:var(--reel-accent)}
+.source-watch-torah .torah-citation-seek:disabled{opacity:.55;cursor:not-allowed}
