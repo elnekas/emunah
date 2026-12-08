@@ -109,3 +109,45 @@
   .figure-card--reviewed .figure-branch::before { top:1.25rem; left:-.86rem; width:.8rem; height:1px; }
 }
 @media (prefers-reduced-motion: reduce) { .figure-card--reviewed * { transition:none !important; } }
+
+.figure-editorial-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:.45rem; }
+.figure-relationship-glyph { width:clamp(35px,18cqi,64px); height:auto; margin-top:1.05rem; color:var(--atlas-accent); flex:none; }
+.figure-editorial-heading h3 { flex:1; min-width:0; }
+@container (max-width: 280px) { .figure-relationship-glyph { width:31px; } }
+
+.diag--atlas .diag-frame {
+  border:1px solid hsl(var(--ig-bdr2)); border-top:3px solid hsl(var(--ig-gold));
+  border-radius:18px; padding:clamp(8px,2vw,20px); overflow-x:auto;
+  background:radial-gradient(ellipse at 72% 4%,hsl(var(--ig-gold) / .14),transparent 63%),hsl(var(--ig-bg2));
+}
+.diag--atlas svg { min-width:240px; }
+.diag--atlas .diag-cap { color:hsl(var(--ig-tx2)); font-size:.87rem; line-height:1.55; margin-top:.65rem; }
+
+.lesson-atlas-masthead {
+  position:relative; overflow:hidden; isolation:isolate; padding:clamp(20px,3.5vw,40px);
+  border:1px solid hsl(var(--ig-bdr)); border-radius:24px;
+  background:
+    radial-gradient(ellipse at 90% 0%,hsl(var(--ig-gold) / .28),transparent 64%),
+    linear-gradient(125deg,hsl(var(--ig-bg3)),hsl(var(--ig-bg2)));
+}
+.lesson-atlas-masthead::after {
+  content:""; position:absolute; top:8%; right:-7%; width:clamp(190px,48%,460px); aspect-ratio:1; z-index:-1;
+  border-radius:50%; opacity:.52; pointer-events:none;
+  background:repeating-radial-gradient(circle,hsl(var(--ig-gold) / .16) 0 1px,transparent 1px 18px);
+}
+.lesson-atlas-masthead h2 { font-size:clamp(2.05rem,5.4vw,3.55rem); line-height:1.02; letter-spacing:-.035em; max-width:22ch; }
+.lesson-atlas-stage-copy { padding-top:1.35rem; padding-bottom:1.2rem; }
+.lesson-atlas-stage-button:focus-visible,.lesson-atlas-rail-step:focus-visible { outline:2px solid hsl(var(--ig-gold)); outline-offset:-2px; border-radius:7px; }
+.lesson-atlas-art { isolation:isolate; background:radial-gradient(circle at 80% 5%,hsl(var(--ig-gold) / .3),transparent 67%),hsl(var(--ig-bg4)); }
+.lesson-atlas-art-index { position:absolute; z-index:0; right:1rem; bottom:-2rem; color:hsl(var(--ig-gold) / .42); font:700 7rem/.88 var(--font-heading,serif); letter-spacing:-.07em; }
+.lesson-atlas-relation { border-left:3px solid hsl(var(--ig-gold)); border-radius:0 9px 9px 0; background:hsl(var(--ig-gold) / .09); padding:.65rem .8rem; }
+.lesson-atlas-rail-step { width:100%; display:grid; grid-template-columns:2.2rem minmax(0,1fr); align-items:start; gap:.5rem; margin-bottom:.5rem; border:1px solid hsl(var(--ig-bdr)); border-radius:12px; padding:.85rem .72rem; min-height:5rem; color:hsl(var(--ig-tx)); text-align:left; transition:background-color .2s,border-color .2s; overflow-wrap:anywhere; }
+.lesson-atlas-rail-step[aria-current="step"] { background:hsl(var(--ig-gold) / .11); border-color:hsl(var(--ig-gold)); }
+.lesson-atlas-rail-step:hover { background:hsl(var(--ig-gold) / .08); }
+.lesson-atlas-rail-role { display:block; margin:.1rem 0 .35rem; color:hsl(var(--ig-tx2)); font-size:.67rem; letter-spacing:.045em; text-transform:uppercase; }
+.lesson-atlas-rail-step strong { display:block; font-size:.93rem; line-height:1.28; }
+.lesson-atlas-rail-index,.lesson-atlas-mobile-kicker b { display:inline-grid; place-items:center; width:2rem; height:2rem; border-radius:10px; color:hsl(var(--ig-tx)); background:hsl(var(--ig-gold) / .14); border:1px solid hsl(var(--ig-gold) / .4); font-size:.77rem; font-variant-numeric:tabular-nums; }
+.lesson-atlas-mobile-list { display:grid; gap:.8rem; border-left:1px solid hsl(var(--ig-gold) / .5); padding-left:.65rem; margin-left:.5rem; }
+.lesson-atlas-mobile-scene { position:relative; background:linear-gradient(145deg,hsl(var(--ig-gold) / .1),transparent 13rem),hsl(var(--ig-bg2)); }
+.lesson-atlas-mobile-kicker { display:flex; gap:.65rem; align-items:center; font-size:.7rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:hsl(var(--ig-tx2)); }
+@media (prefers-reduced-motion: reduce) { .lesson-atlas-overview * { transition:none !important; } }

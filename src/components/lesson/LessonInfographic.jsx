@@ -1,4 +1,5 @@
 import React from 'react';
+import '@/styles/lesson-figure-review.css';
 import useSceneProgress from '@/components/lesson/useSceneProgress';
 import CinematicInfographicStage from '@/components/lesson/CinematicInfographicStage';
 import CinematicMobileScene from '@/components/lesson/CinematicMobileScene';
@@ -12,22 +13,22 @@ export default function LessonInfographic({ value, compact = false, language = '
 
 
   return (
-    <section ref={containerRef} className={blocks.length ? 'mb-16 mt-10 min-w-0' : 'hidden'}>
+    <section ref={containerRef} className={blocks.length ? 'lesson-atlas-overview mb-16 mt-10 min-w-0' : 'hidden'}>
       {englishFallback && blocks.length > 0 && <p className="mb-3 text-sm text-muted-foreground">La infografía está disponible en inglés; su traducción aún está pendiente.</p>}
-      <header className="mb-10 max-w-2xl">
+      <header className="lesson-atlas-masthead mb-8">
         <p className="text-[10px] font-bold uppercase tracking-[.22em] text-ig-gold">{es ? 'Un argumento visual' : 'A visual argument'}</p>
         <h2 className="mt-3 font-heading text-4xl font-semibold leading-none text-ig-tx md:text-5xl">{value?.title || (es ? 'El recorrido del argumento' : 'The flow of the argument')}</h2>
-        <p className="mt-3 text-xs text-ig-tx3">{es ? 'Desplázate o toca cada escena para avanzar.' : 'Scroll or tap each scene to move through the idea.'}</p>
+        <p className="mt-3 text-xs text-ig-tx3">{es ? (wide || compact ? 'Elige una escena para recorrer las ideas.' : 'Sigue las ideas en orden.') : (wide || compact ? 'Choose a scene to follow the argument.' : 'Follow the ideas in order.')}</p>
         {value?.subtitle && <p className="mt-4 max-w-xl text-sm leading-7 text-ig-tx2">{value.subtitle}</p>}
       </header>
       {compact ? (
         <CinematicInfographicStage value={{ ...value, blocks }} language={englishFallback ? 'en' : language} activeIndex={activeIndex} onSelect={select} />
       ) : wide ? (
-        <div className="grid grid-cols-[minmax(0,1fr)_220px] gap-8">
+        <div className="lesson-atlas-grid grid grid-cols-[minmax(0,1fr)_230px] gap-6">
           <div className="sticky top-[68px] h-fit"><CinematicInfographicStage value={{ ...value, blocks }} language={englishFallback ? 'en' : language} activeIndex={activeIndex} onSelect={select} /></div>
-          <div>{blocks.map((block, index) => <div key={block.id || index} ref={el => { steps.current[index] = el; }}><InfographicScrollStep block={block} index={index} active={index === activeIndex} onActivate={select} /></div>)}</div>
+          <div>{blocks.map((block, index) => <div key={block.id || index} ref={el => { steps.current[index] = el; }}><InfographicScrollStep block={block} index={index} active={index === activeIndex} onActivate={select} language={englishFallback ? 'en' : language} /></div>)}</div>
         </div>
-      ) : <div className="space-y-5">{blocks.map((block, index) => <CinematicMobileScene key={block.id || index} block={block} index={index} language={englishFallback ? 'en' : language} />)}</div>}
+      ) : <div className="lesson-atlas-mobile-list">{blocks.map((block, index) => <CinematicMobileScene key={block.id || index} block={block} index={index} language={englishFallback ? 'en' : language} />)}</div>}
     </section>
   );
 }

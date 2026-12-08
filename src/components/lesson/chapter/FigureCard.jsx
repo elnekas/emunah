@@ -1,6 +1,7 @@
 import React, { useId } from 'react';
 import { ArrowDown, CircleDot, GitFork, Layers3, MoveHorizontal, Repeat2, Route } from 'lucide-react';
 import '@/styles/lesson-figure-review.css';
+import FigureRelationshipGlyph from '@/components/lesson/chapter/FigureRelationshipGlyph';
 import FigurePairs from '@/components/lesson/chapter/FigurePairs';
 import FigureFlow from '@/components/lesson/chapter/FigureFlow';
 import FigureBranches from '@/components/lesson/chapter/FigureBranches';
@@ -25,7 +26,7 @@ export default function FigureCard({ figure, label, reveal, active, onPick, lang
   return (
     <figure className="figure-card figure-card--reviewed" data-kind={figure.kind} aria-labelledby={titleId} lang={language}>
       <p className="figure-kicker">{label}<span className="figure-kind"><Icon size={13} aria-hidden="true" />{STYLES[figure.kind][es ? 1 : 0]}</span></p>
-      <h3 id={titleId} className="figure-title">{figure.title}</h3>
+      <div className="figure-editorial-heading"><h3 id={titleId} className="figure-title">{figure.title}</h3><FigureRelationshipGlyph kind={figure.kind} /></div>
       {figure.caption && <p className="figure-caption">{figure.caption}</p>}
       <div className="figure-canvas"><Body figure={figure} state={state} onPick={onPick} language={language} /></div>
       {figure.takeaway && <p className={`figure-takeaway ${shown.every(Boolean) ? '' : 'is-ghost'}`}><span className="figure-takeaway-label">{es ? 'Idea clave' : 'Takeaway'}</span>{figure.takeaway}</p>}
