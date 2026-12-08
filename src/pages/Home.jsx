@@ -27,7 +27,7 @@ export default function Home() {
     let cancelled = false;
     setLoading(true); setError('');
     Promise.all([base44.entities.Course.filter({ course_key: 'emunah-main' }), base44.entities.LessonContent.filter({ course_key: 'emunah-main', ...(isAdmin ? {} : { publication_status: 'published' }) }, 'lesson_number', 200)])
-      .then(([courses, records]) => { if (!cancelled) { setCourse(courses[0]); setLessons(records.filter(l => l.lesson_number >= 1)); } })
+      .then(([courses, records]) => { if (!cancelled) { setCourse(courses[0]); setLessons(records.filter(l => l.lesson_number >= 1 || /^S\d{2}$/.test(l.lesson_key || ''))); } })
       .catch(err => { if (!cancelled) setError(err.message); })
       .finally(() => { if (!cancelled) setLoading(false); });
     return () => { cancelled = true; };

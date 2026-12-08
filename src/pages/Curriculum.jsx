@@ -29,8 +29,8 @@ export default function Curriculum() {
         ]);
         const course = allCourses[0];
         const numberedLessons = allLessons
-          .filter((lesson) => lesson.lesson_number >= 1)
-          .sort((a, b) => a.lesson_number - b.lesson_number);
+          .filter((lesson) => lesson.lesson_number >= 1 || /^S\d{2}$/.test(lesson.lesson_key || ''))
+          .sort((a, b) => (a.lesson_number || 999) - (b.lesson_number || 999) || (a.lesson_key || '').localeCompare(b.lesson_key || ''));
         setCourses(course ? [course] : []);
         setLessons(numberedLessons);
         setLoading(false);
@@ -99,7 +99,7 @@ export default function Curriculum() {
                           const content = (
                             <>
                               <div className="lesson-num-badge" style={{ background: color }}>
-                                {lesson.lesson_number || idx + 1}
+                                {lesson.lesson_key?.startsWith('S') ? lesson.lesson_key : (lesson.lesson_number || idx + 1)}
                               </div>
                               <div className="flex-1 min-w-0">
                                 <div className="lesson-row-title">
