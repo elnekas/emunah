@@ -98,3 +98,6 @@
 .source-watch-screen .explainer-screen[data-view=art] .reel-film {
   background:linear-gradient(180deg,hsl(237 32% 9% / .54),transparent 19%,transparent 70%,hsl(237 32% 9% / .78) 92%,var(--cinema-night-deep));
 }
+.source-watch-screen .explainer-brand {
+  font-size:clamp(.78rem,3.75vw,1.05rem);white-space:normal;text-align:center;text-wrap:balance;
+}

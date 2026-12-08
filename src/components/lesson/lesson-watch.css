@@ -240,3 +240,5 @@
 @media(max-height:480px) and (orientation:landscape) {
   .lesson-watch-presentation .explainer-visual :is(.leed-diagram,.explainer-diagram,.explainer-comparison) {padding:.4rem .55rem}
 }
+.lesson-watch-presentation .leed-step-controls {background:var(--leed-field)}
+.lesson-watch-presentation .leed-step-controls button:not(:disabled):hover {background:hsl(241 68% 86%)}
