@@ -137,3 +137,34 @@ export function createSourceEditTimeline(sourceDuration, keptSpans) {
 
   return Object.freeze({sourceDuration, editedDuration, spans, sourceToEdited, editedToSource, mapSourceInterval, remapSourceCues, auditSourceCues});
 }
+
+/** Prepare whole visual scenes for an approved edit without altering their original coordinates. */
+export function filterSourceScenesForEdit(rows, timeline) {
+  return rows.flatMap(row => {
+    const start = Math.max(0, row.start);
+    const end = Math.min(timeline.sourceDuration, row.end);
+    if (!Number.isFinite(start) || !Number.isFinite(end) || start >= end) return [];
+    const fragments = timeline.mapSourceInterval(start,end);
+    if (!fragments.length) return [];
+    const cues = (row.scene?.cues || []).filter(cue =>
+      finiteFromZero(cue?.at) && timeline.sourceToEdited(row.start + cue.at) !== null);
+    return [{...row, fragments, scene:{...row.scene, cues}}];
+  });
+}
+
+/** A registered derivative must have its own approved endpoint/media asset and map. */
+export function resolveSourceEditPlayback(entry) {
+  try {
+    if (!entry || typeof entry.revision !== 'string' || !entry.revision.trim() ||
+      typeof entry.mediaUrl !== 'string' || !Array.isArray(entry.keptSpans)) return null;
+    const url = new URL(entry.mediaUrl, 'https://example.invalid');
+    const sameOriginPath = entry.mediaUrl.startsWith('/') && !entry.mediaUrl.startsWith('//') &&
+      url.origin === 'https://example.invalid';
+    const httpsUrl = entry.mediaUrl.startsWith('https://');
+    if ((!sameOriginPath && !httpsUrl) || url.username || url.password || url.pathname === '/functions/publicClassAudio') return null;
+    const timeline = createSourceEditTimeline(entry.sourceDuration, entry.keptSpans);
+    return timeline.editedDuration > 0 ? {url:entry.mediaUrl,timeline} : null;
+  } catch {
+    return null;
+  }
+}

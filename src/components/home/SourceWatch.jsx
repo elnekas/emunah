@@ -6,6 +6,8 @@ import { citationsForRecording } from '@/lib/torah-citations';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { diagramProgressAt, sectionVisualAt } from '@/lib/lesson-watch';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
+import { sourceEditPlayback } from '@/data/source-edit-playback';
+import { filterSourceScenesForEdit, resolveSourceEditPlayback } from '@/lib/source-edit-timeline';
 import { originalDurations } from '@/data/source-watch-timing';
 import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, sourceLessonKeys } from '@/lib/source-watch';
 import { linkedLessons } from '@/data/source-library';
@@ -18,7 +20,7 @@ const labelTime = n => {
   return (z >= 3600 ? Math.floor(z / 3600) + ':' + p(Math.floor(z / 60) % 60) : Math.floor(z / 60)) + ':' + p(z % 60);
 };
 
-function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, close }) {
+function Screen({ sourceKey, title, language, lessons, expected, initialTime=null, close }) {
   const es = language === 'es'; const t = (en, sp) => es ? sp : en;
   const closeRef = useRef(null);
   const player = useRef(null);
@@ -26,18 +28,28 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   const film = getRecordingFilm(sourceKey);
   const filmAudit = useMemo(() => film ? validateRecordingFilm(film) : null, [film]);
   const [lessonMap, setLessonMap] = useState(() => new Map());
-  const url = '/functions/publicClassAudio?source=' + encodeURIComponent(sourceKey);
-  const [time, setTime] = useState(0);
+  const isEdited = Object.hasOwn(sourceEditPlayback, sourceKey);
+  const edit = useMemo(() => isEdited ? resolveSourceEditPlayback(sourceEditPlayback[sourceKey]) : null, [isEdited,sourceKey]);
+  const timeline = edit?.timeline;
+  const url = isEdited ? edit?.url : '/functions/publicClassAudio?source=' + encodeURIComponent(sourceKey);
+  const [mediaTime, setMediaTime] = useState(0);
+  const time = timeline ? timeline.editedToSource(Math.min(mediaTime,timeline.editedDuration)) ?? 0 : mediaTime;
   const [duration, setDuration] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [message, setMessage] = useState('');
+  const unavailableEdit = t('The edited recording is unavailable. The original will not be played here.', 'La versión editada no está disponible. Aquí no se reproducirá el original.');
+  const removedTimestamp = t('That original timestamp is not in the edited recording.', 'Ese momento de la grabación original no está en la versión editada.');
+  const editedTitle = t('Edited class', 'Clase editada');
   const [indexOpen, setIndexOpen] = useState(false);
   const [sourcesOpen, setSourcesOpen] = useState(false);
   const sourcesButton = useRef(null);
   const citations = useMemo(() => citationsForRecording(sourceKey), [sourceKey]);
   const [overviewOnly, setOverviewOnly] = useState(false);
   const [viewChoice, setViewChoice] = useState(null);
-  const intervals = useMemo(() => filmAudit?.ok ? (compileRecordingFilm(film, lessonMap) || []) : sourceIntervals(sourceKey, lessonMap), [sourceKey,lessonMap,film,filmAudit]);
+  const intervals = useMemo(() => {
+    const original = filmAudit?.ok ? (compileRecordingFilm(film, lessonMap) || []) : sourceIntervals(sourceKey, lessonMap);
+    return timeline ? filterSourceScenesForEdit(original,timeline) : original;
+  }, [sourceKey,lessonMap,film,filmAudit,timeline]);
   const resolvedFilm = !!filmAudit?.ok;
   const gaps = intervals.filter(row => row.type === 'ledger-gap' || row.type === 'unreviewed').length;
   const overview = useMemo(() => classOverviewScene(sourceKey,title,intervals,linkedLessons(sourceKey),lessonMap,language), [sourceKey,title,intervals,lessonMap,language]);
@@ -66,29 +78,44 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   const valid = duration > 0;
   const active = (valid || resolvedFilm) && !overviewOnly ? intervalAt(intervals, time) : null;
   const { previous, next } = navigationFor(intervals, time);
+  const coverage = intervals.flatMap((row,i) => (row.fragments || [{start:row.start,end:row.end}]).map(({start,end},j) =>
+    ({i,j,start,end,type:row.type})).filter(({start,end}) => valid && start < duration && Math.min(end,duration) > start));
   const scene = active ? (active.isFilm || active.scene.image?.url || !overview.image?.url ? active.scene : { ...active.scene, image: overview.image }) : overview;
   const sceneKey = active?.id ?? active?.start ?? 'overview';
   const visualOverride = viewChoice?.key === sceneKey ? viewChoice.visual : null;
   const dt = active ? time - active.start : 0;
-  const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' ? sectionVisualAt(scene, dt) : {
-    view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note,
+  const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
+    view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
   const badge = active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? t('TIMED SCENE','ESCENA SINCRONIZADA') : t('CLASS OVERVIEW','MAPA DE LA CLASE');
-  const seek = value => {
-    if (!player.current || !valid) return;
-    const here = Math.min(duration, Math.max(0,value)); player.current.currentTime = here; setTime(here); setOverviewOnly(false);
+  const seekMedia = value => {
+    if (!player.current || !valid || !Number.isFinite(value)) return false;
+    const here = Math.min(duration,Math.max(0,value));
+    player.current.currentTime = here;
+    setMediaTime(here); setOverviewOnly(false); setMessage('');
+    return true;
   };
+  const seekOriginal = value => {
+    if (!valid) return false;
+    const at = timeline ? timeline.sourceToEdited(value) : value;
+    if (at === null) { setMessage(removedTimestamp); return false; }
+    return seekMedia(at);
+  };
+  // Scene navigation intentionally seeks to the first surviving piece. Citation
+  // and external links stay exact and never snap to a different utterance.
+  const seekScene = row => seekOriginal(row.fragments?.[0].sourceStart ?? row.start);
   const toggle = () => {
+    if (!url) { setMessage(unavailableEdit); return; }
     if (!player.current) return;
     if (player.current.paused) {
       setMessage('');
-      if (player.current.error) player.current.load();
-      player.current.play().catch(() => setMessage(t('Playback did not start. Tap Play to retry.', 'No se inició el audio. Pulsa Reproducir para reintentar.')));
+      if (player.current.error || (timeline && !valid)) player.current.load();
+      player.current.play().catch(() => setMessage(isEdited ? unavailableEdit : t('Playback did not start. Tap Play to retry.', 'No se inició el audio. Pulsa Reproducir para reintentar.')));
     } else player.current.pause();
   };
   return <section id="source-watch-presentation" className="lesson-watch-entry lesson-watch-presentation source-watch-screen" role="dialog" aria-modal="true" aria-label={title} lang={language}>
     <WatchChrome closeRef={closeRef} onClose={close} closeLabel={t('Back to Source Library', 'Volver a la biblioteca')}
-      typeLabel={t('Original class', 'Clase original')}>
+      typeLabel={isEdited ? editedTitle : t('Original class', 'Clase original')}>
       {citations.length > 0 && <button ref={sourcesButton} type="button" className="watch-scenes-button" onClick={() => { setIndexOpen(false); setSourcesOpen(v => !v); }}
         aria-expanded={sourcesOpen} aria-controls={sourcesOpen ? 'source-watch-torah' : undefined}>{t('Sources', 'Fuentes')}</button>}
       <button type="button" className="watch-scenes-button" onClick={() => { setSourcesOpen(false); setIndexOpen(v => !v); }} aria-expanded={indexOpen}
@@ -102,22 +129,22 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
           diagramProgress={active && !cue.hold ? diagramProgressAt(scene, cue, dt) : null} />
       </div>
       {valid && intervals.length > 0 && <div className="source-watch-coverage" aria-hidden="true">
-        {intervals.map(({start,end},i) => <span key={i} data-current={active?.index === i} data-kind={intervals[i].type}
+        {coverage.map(({i,j,start,end,type}) => <span key={i+':'+j} data-current={active?.index === i} data-kind={type}
           style={{left:100*start/duration+'%',width:100*(Math.min(end,duration)-start)/duration+'%'}}/>)}
       </div>}
       <div className="lesson-watch-controls">
-        <WatchTransport playing={playing} playLabel={playing ? t('Pause original class', 'Pausar clase') : t('Play original class', 'Reproducir clase')}
+        <WatchTransport playing={playing} playLabel={playing ? t('Pause class', 'Pausar clase') : t('Play class', 'Reproducir clase')}
           onPlay={toggle} backLabel={t('Previous visual cue', 'Escena anterior')} nextLabel={t('Next visual cue', 'Escena siguiente')}
-          onBack={valid && previous ? () => seek(previous.start) : undefined} onNext={valid && next ? () => seek(next.start) : undefined} />
+          onBack={valid && previous ? () => seekScene(previous) : undefined} onNext={valid && next ? () => seekScene(next) : undefined} />
         <label className="lesson-watch-seek">
-          <span className="sr-only">{t('Seek in original recording', 'Posición en la grabación original')}</span>
-          <input type="range" min="0" max={duration || expected || 1} disabled={!valid} step=".1" value={time} onChange={e => seek(Number(e.target.value))}/>
-          <span className="lesson-watch-time">{labelTime(time)} / {labelTime(duration || expected)}</span>
+          <span className="sr-only">{isEdited ? t('Seek in edited recording', 'Posición en la versión editada') : t('Seek in original recording', 'Posición en la grabación original')}</span>
+          <input type="range" min="0" max={duration || timeline?.editedDuration || (!isEdited && expected) || 1} disabled={!valid} step=".1" value={mediaTime} onChange={e => seekMedia(Number(e.target.value))}/>
+          <span className="lesson-watch-time">{labelTime(mediaTime)} / {labelTime(duration || timeline?.editedDuration || (!isEdited && expected))}</span>
         </label>
-        <p className="lesson-watch-status" role="status">{message}</p>
+        <p className="lesson-watch-status" role="status">{isEdited && !edit ? unavailableEdit : message}</p>
       </div>
       {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
-        onSeek={at => { seek(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
+        onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
         <header>{resolvedFilm ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
         {resolvedFilm && gaps>0 && <p className="source-film-status">{t('New ledger ideas and passages still under review are labeled below.', 'Las ideas nuevas y los pasajes aún en revisión aparecen marcados.')}</p>}
@@ -125,25 +152,41 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
           {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
         </button>
         {!intervals.length && <p>{t('This class has a concept map but no reviewed timing yet.', 'Esta clase tiene un mapa, pero aún no tiene marcas revisadas.')}</p>}
-        <ol>{intervals.map(({start,end,key,type,scene},i) => <li key={i}>
+        <ol>{intervals.map((row,i) => { const {start,end,key,type,scene}=row; return <li key={i}>
           <button type="button" disabled={!valid} aria-current={active?.index === i ? 'step' : undefined}
-            onClick={() => { seek(start); setIndexOpen(false); }}>
+            onClick={() => { if (seekScene(row)) setIndexOpen(false); }}>
             <time>{labelTime(start)}–{labelTime(end)}</time><span>{scene.heading}</span><small>{type === 'unreviewed' ? t('Review','Revisión') : type === 'ledger-gap' ? t('New idea','Idea nueva') : type === 'noninstructional' ? t('Interlude','Pausa') : type === 'ledger' ? t('Topic','Tema') : /^([AS])\d{2}$/.test(key) ? key : t('Scene','Escena')}</small>
           </button>
-        </li>)}</ol>
+        </li>; })}</ol>
         {!valid && <p>{t('Press Play to load the recording.', 'Pulsa Reproducir para cargar la grabación.')}</p>}
       </aside>}
-      <audio ref={player} src={url} preload="metadata" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)}
-        onTimeUpdate={e => setTime(e.currentTarget.currentTime)}
+      {url && <audio ref={player} src={url} preload="metadata"
+        onPlay={e => {
+          if (timeline && (!Number.isFinite(e.currentTarget.duration) ||
+              Math.abs(e.currentTarget.duration-timeline.editedDuration) > .25)) {
+            e.currentTarget.pause(); setPlaying(false); setMessage(unavailableEdit);
+            return;
+          }
+          setPlaying(true);
+        }}
+        onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)}
+        onTimeUpdate={e => setMediaTime(Math.min(e.currentTarget.currentTime,timeline?.editedDuration ?? Infinity))}
         onLoadedMetadata={e => {
           const total=e.currentTarget.duration;
-          setDuration(Number.isFinite(total)?total:0);
-          if(initialSeek.current>0&&Number.isFinite(total)){
-            const value=Math.min(total,initialSeek.current); e.currentTarget.currentTime=value; setTime(value);
-            initialSeek.current=0;
+          if (timeline && (!Number.isFinite(total) || Math.abs(total-timeline.editedDuration) > .25)) {
+            e.currentTarget.pause(); setDuration(0); setMessage(unavailableEdit);
+            return;
+          }
+          setDuration(timeline?.editedDuration ?? (Number.isFinite(total) ? total : 0));
+          if (Number.isFinite(initialSeek.current) && Number.isFinite(total)) {
+            const original=initialSeek.current; initialSeek.current=null;
+            const value=timeline ? timeline.sourceToEdited(original) : Math.min(total,Math.max(0,original));
+            if (value === null) { setMessage(removedTimestamp); return; }
+            e.currentTarget.currentTime=Math.min(total,value);
+            setMediaTime(value);
           }
         }}
-        onError={() => { setDuration(0); setMessage(t('This recording is unavailable right now. Tap Play to retry.', 'La grabación no está disponible ahora. Pulsa Reproducir para reintentar.')); }} />
+        onError={() => { setDuration(0); setMessage(isEdited ? unavailableEdit : t('This recording is unavailable right now. Tap Play to retry.', 'La grabación no está disponible ahora. Pulsa Reproducir para reintentar.')); }} />}
     </div>
   </section>;
 }
@@ -152,14 +195,15 @@ export default function SourceWatch({ sourceKey, title, language, seconds, lesso
   const [open, setOpen] = useState(() => Number.isFinite(requestedTime));
   const close = React.useCallback(() => setOpen(false), []);
   const es = language === 'es';
+  const isEdited = Object.hasOwn(sourceEditPlayback,sourceKey);
   return <>
     <div className="lesson-watch-entry source-watch-entry">
       <WatchLaunch open={open} controls="source-watch-presentation" onClick={() => setOpen(true)}>
-        {es ? 'Ver clase original' : 'Watch original class'}
+        {isEdited ? (es ? 'Ver clase editada' : 'Watch edited class') : es ? 'Ver clase original' : 'Watch original class'}
       </WatchLaunch>
       <small>{getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : sourceHasTimedVisuals(sourceKey) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
     </div>
     {open && createPortal(<Screen sourceKey={sourceKey} title={title} language={language} lessons={lessons}
-      expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime || 0} close={close}/>,document.body)}
+      expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime} close={close}/>,document.body)}
   </>;
 }
