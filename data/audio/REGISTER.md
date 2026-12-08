@@ -1,8 +1,8 @@
 # Emunah lesson-audio register
 
-Live record snapshot: **2026-12-07** (record readback, not a playback test).
+Live record snapshot: **2026-12-08** (record readback, not a playback test).
 
-**398** section-language slots · **222** verified live records · **57** ready to import · **119** not cut yet.
+**398** section-language slots · **279** verified live records · **0** ready to import · **119** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -54,8 +54,8 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | [A04_s6@en.mp3](ready/A04_s6@en.mp3) | T33 68:48.810–69:15.430 (T33-C042, T33-C043) | 26.688 | Live — verified record |
 | A04#s7@en | Divine Will as Complete from the Outset | [A04_s7@en.mp3](ready/A04_s7@en.mp3) | T33 27:23.620–28:17.020 (T33-C018) | 53.448 | Live — verified record |
 | A04#s8@en | Preparing the Ground for Purpose and Creation | [A04_s8@en.mp3](ready/A04_s8@en.mp3) | T33 22:29.450–23:13.940 (T33-C014) | 44.544 | Live — verified record |
-| A04#s9@en | Synthesis | [A04_s9@en.mp3](ready/A04_s9@en.mp3) | T33 20:44.090–21:27.770 (T33-C013) | 43.728 | Ready to import |
-| A04#s1@es | Ángulos sobre una realidad singular | [A04_s1@es.mp3](ready/A04_s1@es.mp3) | T02 0:16.590–0:40.480 (T02-C001) | 23.952 | Ready to import |
+| A04#s9@en | Synthesis | [A04_s9@en.mp3](ready/A04_s9@en.mp3) | T33 20:44.090–21:27.770 (T33-C013) | 43.728 | Live — verified record |
+| A04#s1@es | Ángulos sobre una realidad singular | [A04_s1@es.mp3](ready/A04_s1@es.mp3) | T02 0:16.590–0:40.480 (T02-C001) | 23.952 | Live — verified record |
 | A04#s2@es | El vocabulario de la acción frente a la esencia | [A04_s2@es.mp3](ready/A04_s2@es.mp3) | T02 10:09.480–11:01.100 (T02-C008) | 51.672 | Live — verified record |
 | A04#s3@es | Shalem: El centro afirmativo | [A04_s3@es.mp3](ready/A04_s3@es.mp3) | T09 2:00.990–3:38.600 (T09-C002, T09-C003) | 97.680 | Live — verified record |
 | A04#s4@es | Las implicaciones del cambio y la limitación | [A04_s4@es.mp3](ready/A04_s4@es.mp3) | T09 12:55.190–13:34.320 (T09-C009) | 39.192 | Live — verified record |
@@ -63,11 +63,11 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | [A04_s6@es.mp3](ready/A04_s6@es.mp3) | T09 28:24.230–29:48.620 (T09-C019, T09-C020) | 84.456 | Live — verified record |
 | A04#s7@es | La voluntad divina como completa desde el principio | [A04_s7@es.mp3](ready/A04_s7@es.mp3) | T09 13:35.300–13:57.230 (T09-C009) | 21.984 | Live — verified record |
 | A04#s8@es | Preparando el terreno para el propósito y la creación | [A04_s8@es.mp3](ready/A04_s8@es.mp3) | T02 12:14.210–13:12.050 (T02-C009, T02-C010) | 57.888 | Live — verified record |
-| A04#s9@es | Síntesis | [A04_s9@es.mp3](ready/A04_s9@es.mp3) | T09 1:15.950–2:14.280 (T09-C001, T09-C002) | 58.392 | Ready to import |
+| A04#s9@es | Síntesis | [A04_s9@es.mp3](ready/A04_s9@es.mp3) | T09 1:15.950–2:14.280 (T09-C001, T09-C002) | 58.392 | Live — verified record |
 | A05#s1@en | The Necessary Reality | [A05_s1@en.mp3](ready/A05_s1@en.mp3) | T33 6:50.980–8:01.700 (T33-C004) | 70.776 | Live — verified record |
 | A05#s3@en | Beyond the Domino Effect | [A05_s3@en.mp3](ready/A05_s3@en.mp3) | T33 3:13.890–4:52.290 (T33-C001, T33-C002) | 98.448 | Live — verified record |
 | A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | [A05_s6@en.mp3](ready/A05_s6@en.mp3) | T33 5:46.910–6:34.970 (T33-C003) | 48.120 | Live — verified record |
-| A05#s8@en | The Pulse of the Present: Emunah as Constant Connection | [A05_s8@en.mp3](ready/A05_s8@en.mp3) | T30 4:23.220–5:22.510 (T30-C003) | 59.352 | Ready to import |
+| A05#s8@en | The Pulse of the Present: Emunah as Constant Connection | [A05_s8@en.mp3](ready/A05_s8@en.mp3) | T30 4:23.220–5:22.510 (T30-C003) | 59.352 | Live — verified record |
 | A05#s1@es | La Realidad Necesaria | [A05_s1@es.mp3](ready/A05_s1@es.mp3) | T02 13:22.990–13:59.260 (T02-C010) | 36.336 | Live — verified record |
 | A05#s2@es | La realidad requiere una fuente | [A05_s2@es.mp3](ready/A05_s2@es.mp3) | T09 19:08.280–20:00.140 (T09-C013) | 51.912 | Live — verified record |
 | A05#s3@es | Más allá del efecto dominó | [A05_s3@es.mp3](ready/A05_s3@es.mp3) | T02 13:59.270–14:30.390 (T02-C010, T02-C011) | 31.176 | Live — verified record |
@@ -75,14 +75,14 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A05#s5@es | El pulso ininterrumpido de la creación | [A05_s5@es.mp3](ready/A05_s5@es.mp3) | T02 9:35.810–10:09.390 (T02-C008) | 33.648 | Live — verified record |
 | A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | [A05_s6@es.mp3](ready/A05_s6@es.mp3) | T02 14:54.650–15:10.840 (T02-C011) | 16.248 | Live — verified record |
 | A05#s7@es | El regalo de la existencia | [A05_s7@es.mp3](ready/A05_s7@es.mp3) | T02 22:24.480–23:33.600 (T02-C016) | 69.168 | Live — verified record |
-| A05#s8@es | El pulso del presente: Emuná como conexión constante | [A05_s8@es.mp3](ready/A05_s8@es.mp3) | T09 20:07.000–20:40.730 (T09-C013) | 33.792 | Ready to import |
+| A05#s8@es | El pulso del presente: Emuná como conexión constante | [A05_s8@es.mp3](ready/A05_s8@es.mp3) | T09 20:07.000–20:40.730 (T09-C013) | 33.792 | Live — verified record |
 | A06#s1@en | The Immutability of the Divine Plan | [A06_s1@en.mp3](ready/A06_s1@en.mp3) | T33 74:01.700–74:24.630 (T33-C046) | 22.992 | Live — verified record |
-| A06#s2@en | The Illusion of the Divine Suggestion Box | [A06_s2@en.mp3](ready/A06_s2@en.mp3) | T30 50:11.900–50:42.050 (T30-C031) | 30.216 | Ready to import |
+| A06#s2@en | The Illusion of the Divine Suggestion Box | [A06_s2@en.mp3](ready/A06_s2@en.mp3) | T30 50:11.900–50:42.050 (T30-C031) | 30.216 | Live — verified record |
 | A06#s4@en | Aligning Requests with Our Unique Mission | [A06_s4@en.mp3](ready/A06_s4@en.mp3) | T33 71:00.240–71:19.290 (T33-C044) | 19.104 | Live — verified record |
 | A06#s5@en | A changed person occupies a different relation to the same divine plan. | [A06_s5@en.mp3](ready/A06_s5@en.mp3) | T33 72:38.380–73:09.030 (T33-C045) | 30.720 | Live — verified record |
 | A06#s6@en | Preventive Tefilah and Internal Awakening | [A06_s6@en.mp3](ready/A06_s6@en.mp3) | T33 73:10.770–73:31.930 (T33-C045) | 21.216 | Live — verified record |
 | A06#s7@en | Prayer as Real Speech and Internal Movement | [A06_s7@en.mp3](ready/A06_s7@en.mp3) | T33 70:31.010–71:00.140 (T33-C043) | 29.184 | Live — verified record |
-| A06#s8@en | Validating Experience in Prayer | [A06_s8@en.mp3](ready/A06_s8@en.mp3) | T33 76:13.740–76:40.750 (T33-C048) | 27.072 | Ready to import |
+| A06#s8@en | Validating Experience in Prayer | [A06_s8@en.mp3](ready/A06_s8@en.mp3) | T33 76:13.740–76:40.750 (T33-C048) | 27.072 | Live — verified record |
 | A06#s1@es | La inmutabilidad del Plan Divino | [A06_s1@es.mp3](ready/A06_s1@es.mp3) | T02 15:38.440–16:36.320 (T02-C012) | 57.936 | Live — verified record |
 | A06#s2@es | La ilusión del buzón de sugerencias divino | [A06_s2@es.mp3](ready/A06_s2@es.mp3) | T02 17:21.230–17:45.440 (T02-C013) | 24.264 | Live — verified record |
 | A06#s3@es | La naturaleza reflexiva de la Tefilah | [A06_s3@es.mp3](ready/A06_s3@es.mp3) | T01 29:36.340–29:54.070 (T01-C016, T01-C017) | 17.784 | Live — verified record |
@@ -94,14 +94,14 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A07#s2@en | The Intricate Architecture of Human Experience | [A07_s2@en.mp3](ready/A07_s2@en.mp3) | T33 13:30.400–14:13.740 (T33-C008) | 43.392 | Live — verified record |
 | A07#s3@en | Pshitut: Hashem’s Absolute Simplicity | [A07_s3@en.mp3](ready/A07_s3@en.mp3) | T33 15:38.730–17:15.940 (T33-C009, T33-C010) | 97.272 | Live — verified record |
 | A07#s5@en | The Necessity of Unity | [A07_s5@en.mp3](ready/A07_s5@en.mp3) | T33 17:39.530–18:47.730 (T33-C011) | 68.256 | Live — verified record |
-| A07#s8@en | Distinguishing Realms: Physical, Spiritual, and the Divine Source | [A07_s8@en.mp3](ready/A07_s8@en.mp3) | T27 30:19.440–32:11.900 (T27-C019, T27-C020) | 112.512 | Ready to import |
+| A07#s8@en | Distinguishing Realms: Physical, Spiritual, and the Divine Source | [A07_s8@en.mp3](ready/A07_s8@en.mp3) | T27 30:19.440–32:11.900 (T27-C019, T27-C020) | 112.512 | Live — verified record |
 | A07#s1@es | La complejidad de la percepción humana | [A07_s1@es.mp3](ready/A07_s1@es.mp3) | T02 28:04.090–29:02.580 (T02-C020) | 58.560 | Live — verified record |
 | A07#s2@es | La intrincada arquitectura de la experiencia humana | [A07_s2@es.mp3](ready/A07_s2@es.mp3) | T12 13:26.720–14:18.000 (T12-C009) | 51.336 | Live — verified record |
 | A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | [A07_s3@es.mp3](ready/A07_s3@es.mp3) | T02 29:02.580–30:13.540 (T02-C020, T02-C021) | 71.016 | Live — verified record |
 | A07#s4@es | La unidad del pensamiento y la creación | [A07_s4@es.mp3](ready/A07_s4@es.mp3) | T12 14:48.620–16:36.810 (T12-C010) | 108.240 | Live — verified record |
-| A07#s5@es | La Necesidad de la Unidad | [A07_s5@es.mp3](ready/A07_s5@es.mp3) | T12 19:38.750–20:10.870 (T12-C013) | 32.184 | Ready to import |
-| A07#s6@es | La Singularidad más allá de la Limitación | [A07_s6@es.mp3](ready/A07_s6@es.mp3) | T12 20:10.930–20:23.260 (T12-C014) | 12.384 | Ready to import |
-| A07#s7@es | Definiendo el reino de lo no físico | [A07_s7@es.mp3](ready/A07_s7@es.mp3) | T22 39:45.550–40:47.140 (T22-C030) | 61.656 | Ready to import |
+| A07#s5@es | La Necesidad de la Unidad | [A07_s5@es.mp3](ready/A07_s5@es.mp3) | T12 19:38.750–20:10.870 (T12-C013) | 32.184 | Live — verified record |
+| A07#s6@es | La Singularidad más allá de la Limitación | [A07_s6@es.mp3](ready/A07_s6@es.mp3) | T12 20:10.930–20:23.260 (T12-C014) | 12.384 | Live — verified record |
+| A07#s7@es | Definiendo el reino de lo no físico | [A07_s7@es.mp3](ready/A07_s7@es.mp3) | T22 39:45.550–40:47.140 (T22-C030) | 61.656 | Live — verified record |
 | A08#s1@en | The Absolute Self-Sufficiency of Hashem | [A08_s1@en.mp3](ready/A08_s1@en.mp3) | T33 25:44.480–26:53.120 (T33-C016, T33-C017) | 68.688 | Live — verified record |
 | A08#s2@en | Creation is for the recipient's good. | [A08_s2@en.mp3](ready/A08_s2@en.mp3) | T33 37:02.150–37:48.530 (T33-C024) | 46.440 | Live — verified record |
 | A08#s3@en | The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure | [A08_s3@en.mp3](ready/A08_s3@en.mp3) | T33 37:52.620–39:31.100 (T33-C024, T33-C025, T33-C026) | 98.544 | Live — verified record |
@@ -126,10 +126,10 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A09#s6@es | Instintos: Energía dirigida, no maldad | [A09_s6@es.mp3](ready/A09_s6@es.mp3) | T17 0:00.000–0:26.050 (T17-C001) | 26.112 | Live — verified record |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Live — verified record |
 | A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Live — verified record |
-| A10#s3@en | A finite world requires measured revelation. | [A10_s3@en.mp3](ready/A10_s3@en.mp3) | T33 32:23.120–33:13.650 (T33-C021) | 50.592 | Ready to import |
-| A10#s4@en | The Architecture of Divine Will | [A10_s4@en.mp3](ready/A10_s4@en.mp3) | T33 26:53.330–27:20.020 (T33-C017) | 26.760 | Ready to import |
-| A10#s5@en | Limits can give form rather than merely deprive. | [A10_s5@en.mp3](ready/A10_s5@en.mp3) | T33 28:16.770–28:30.100 (T33-C018) | 13.392 | Ready to import |
-| A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Ready to import |
+| A10#s3@en | A finite world requires measured revelation. | [A10_s3@en.mp3](ready/A10_s3@en.mp3) | T33 32:23.120–33:13.650 (T33-C021) | 50.592 | Live — verified record |
+| A10#s4@en | The Architecture of Divine Will | [A10_s4@en.mp3](ready/A10_s4@en.mp3) | T33 26:53.330–27:20.020 (T33-C017) | 26.760 | Live — verified record |
+| A10#s5@en | Limits can give form rather than merely deprive. | [A10_s5@en.mp3](ready/A10_s5@en.mp3) | T33 28:16.770–28:30.100 (T33-C018) | 13.392 | Live — verified record |
+| A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Live — verified record |
 | A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Live — verified record |
 | A10#s3@es | Un mundo finito requiere una revelación medida. | [A10_s3@es.mp3](ready/A10_s3@es.mp3) | T38 10:24.480–11:54.360 (T38-C008, T38-C009) | 89.928 | Live — verified record |
@@ -141,9 +141,9 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A11#s3@es | El Plan Maestro del Arquitecto Divino | [A11_s3@es.mp3](ready/A11_s3@es.mp3) | T23 3:10.000–3:26.950 (T23-C002, T23-C003) | 17.016 | Live — verified record |
 | A11#s4@es | La arquitectura de la existencia: La Torá como código subyacente | [A11_s4@es.mp3](ready/A11_s4@es.mp3) | T23 3:28.230–4:14.380 (T23-C003) | 46.200 | Live — verified record |
 | A11#s6@es | El Mapa Interior de la Parashá | [A11_s6@es.mp3](ready/A11_s6@es.mp3) | T23 1:19.790–2:20.750 (T23-C001, T23-C002) | 61.008 | Live — verified record |
-| A11#s8@es | Mapeando el diseño interior | [A11_s8@es.mp3](ready/A11_s8@es.mp3) | T23 7:51.150–8:34.000 (T23-C006) | 42.912 | Ready to import |
+| A11#s8@es | Mapeando el diseño interior | [A11_s8@es.mp3](ready/A11_s8@es.mp3) | T23 7:51.150–8:34.000 (T23-C006) | 42.912 | Live — verified record |
 | A12#s1@en | The Straits of the Soul: Metzar Yam | [A12_s1@en.mp3](ready/A12_s1@en.mp3) | T31 0:50.130–1:38.380 (T31-C001, T31-C002) | 48.312 | Live — verified record |
-| A12#s2@en | The Ocean: Our First Glimpse of the Infinite | [A12_s2@en.mp3](ready/A12_s2@en.mp3) | T31 0:22.160–0:43.590 (T31-C001) | 21.480 | Ready to import |
+| A12#s2@en | The Ocean: Our First Glimpse of the Infinite | [A12_s2@en.mp3](ready/A12_s2@en.mp3) | T31 0:22.160–0:43.590 (T31-C001) | 21.480 | Live — verified record |
 | A12#s4@en | The Childhood Encounter with Limitation | [A12_s4@en.mp3](ready/A12_s4@en.mp3) | T31 7:34.130–10:32.270 (T31-C005, T31-C006, T31-C007) | 178.200 | Live — verified record |
 | A12#s5@en | The Weight of Names and the Fragility of Vision | [A12_s5@en.mp3](ready/A12_s5@en.mp3) | T32 5:18.560–5:40.230 (T32-C003) | 21.720 | Live — verified record |
 | A12#s7@en | The Allure of Limitation | [A12_s7@en.mp3](ready/A12_s7@en.mp3) | T32 16:54.490–18:44.390 (T32-C009, T32-C010, T32-C011) | 109.968 | Live — verified record |
@@ -169,14 +169,14 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s2@es | El dolor de desprenderse de una piel falsa | [A13_s2@es.mp3](ready/A13_s2@es.mp3) | T23 49:53.910–51:15.100 (T23-C032, T23-C033) | 81.240 | Live — verified record |
 | A13#s3@es | El camino de la minoría: Despertar y elección | [A13_s3@es.mp3](ready/A13_s3@es.mp3) | T23 51:15.100–51:43.580 (T23-C033) | 28.536 | Live — verified record |
 | A13#s4@es | Revolución interna a través de la oración | [A13_s4@es.mp3](ready/A13_s4@es.mp3) | T23 48:27.350–48:50.550 (T23-C032) | 23.256 | Live — verified record |
-| A13#s5@es | El terror de la transformación | [A13_s5@es.mp3](ready/A13_s5@es.mp3) | T23 49:53.910–50:34.390 (T23-C033) | 40.536 | Ready to import |
+| A13#s5@es | El terror de la transformación | [A13_s5@es.mp3](ready/A13_s5@es.mp3) | T23 49:53.910–50:34.390 (T23-C033) | 40.536 | Live — verified record |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
-| A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Ready to import |
-| A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Ready to import |
-| A14#s6@es | El aliento y la quietud: El santuario interior | [A14_s6@es.mp3](ready/A14_s6@es.mp3) | T25 43:36.230–43:48.610 (T25-C028) | 12.432 | Ready to import |
+| A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Live — verified record |
+| A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Live — verified record |
+| A14#s6@es | El aliento y la quietud: El santuario interior | [A14_s6@es.mp3](ready/A14_s6@es.mp3) | T25 43:36.230–43:48.610 (T25-C028) | 12.432 | Live — verified record |
 | A14#s7@es | Coreografiando la conciencia: El teatro de la vida interior | [A14_s7@es.mp3](ready/A14_s7@es.mp3) | T29 13:20.560–14:23.500 (T29-C009) | 63.000 | Live — verified record |
-| A14#s8@es | Un santuario en movimiento | [A14_s8@es.mp3](ready/A14_s8@es.mp3) | T25 42:21.930–43:17.940 (T25-C028) | 56.064 | Ready to import |
+| A14#s8@es | Un santuario en movimiento | [A14_s8@es.mp3](ready/A14_s8@es.mp3) | T25 42:21.930–43:17.940 (T25-C028) | 56.064 | Live — verified record |
 | A15#s1@es | La paradoja de la presencia: ver y vivir | [A15_s1@es.mp3](ready/A15_s1@es.mp3) | T24 25:19.600–26:14.060 (T24-C018, T24-C019) | 54.528 | Live — verified record |
 | A15#s3@es | El momento del colapso: la impaciencia en el umbral | [A15_s3@es.mp3](ready/A15_s3@es.mp3) | T24 11:37.070–12:26.990 (T24-C009, T24-C010, T24-C011, T24-C012) | 49.968 | Live — verified record |
 | A15#s4@es | Las tablas rotas como recipiente de esperanza | [A15_s4@es.mp3](ready/A15_s4@es.mp3) | T24 15:27.000–17:03.080 (T24-C012, T24-C013) | 96.144 | Live — verified record |
@@ -197,12 +197,12 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A17#s3@es | Distinguiendo la correlación de la causalidad | [A17_s3@es.mp3](ready/A17_s3@es.mp3) | T39 9:53.880–11:31.990 (T39-C008, T39-C009) | 98.160 | Live — verified record |
 | A17#s4@es | La arquitectura de la imaginación: Aprovechando el Dimyon | [A17_s4@es.mp3](ready/A17_s4@es.mp3) | T39 14:56.160–15:22.220 (T39-C011, T39-C012) | 26.112 | Live — verified record |
 | A17#s5@es | La arquitectura de nuestro reino interior | [A17_s5@es.mp3](ready/A17_s5@es.mp3) | T39 16:46.730–18:26.840 (T39-C013) | 100.176 | Live — verified record |
-| A17#s6@es | Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales | [A17_s6@es.mp3](ready/A17_s6@es.mp3) | T39 57:51.320–58:14.110 (T39-C042) | 22.848 | Ready to import |
-| A17#s7@es | El Orden Melech: Moach, Lev, Kaved | [A17_s7@es.mp3](ready/A17_s7@es.mp3) | T39 57:36.190–57:51.290 (T39-C042) | 15.168 | Ready to import |
-| A17#s8@es | Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza | [A17_s8@es.mp3](ready/A17_s8@es.mp3) | T39 34:43.760–35:08.550 (T39-C026) | 24.840 | Ready to import |
-| A17#s9@es | La arquitectura de la justificación retrospectiva | [A17_s9@es.mp3](ready/A17_s9@es.mp3) | T39 58:14.230–58:57.520 (T39-C043) | 43.344 | Ready to import |
-| A18#s2@en | The Dual Nature of Pain: Deficiency Versus Diminishment | [A18_s2@en.mp3](ready/A18_s2@en.mp3) | T30 13:02.180–13:43.560 (T30-C007) | 41.448 | Ready to import |
-| A18#s11@en | Rediscovering Buried Strengths | [A18_s11@en.mp3](ready/A18_s11@en.mp3) | T33 23:16.980–24:16.780 (T33-C015) | 59.856 | Ready to import |
+| A17#s6@es | Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales | [A17_s6@es.mp3](ready/A17_s6@es.mp3) | T39 57:51.320–58:14.110 (T39-C042) | 22.848 | Live — verified record |
+| A17#s7@es | El Orden Melech: Moach, Lev, Kaved | [A17_s7@es.mp3](ready/A17_s7@es.mp3) | T39 57:36.190–57:51.290 (T39-C042) | 15.168 | Live — verified record |
+| A17#s8@es | Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza | [A17_s8@es.mp3](ready/A17_s8@es.mp3) | T39 34:43.760–35:08.550 (T39-C026) | 24.840 | Live — verified record |
+| A17#s9@es | La arquitectura de la justificación retrospectiva | [A17_s9@es.mp3](ready/A17_s9@es.mp3) | T39 58:14.230–58:57.520 (T39-C043) | 43.344 | Live — verified record |
+| A18#s2@en | The Dual Nature of Pain: Deficiency Versus Diminishment | [A18_s2@en.mp3](ready/A18_s2@en.mp3) | T30 13:02.180–13:43.560 (T30-C007) | 41.448 | Live — verified record |
+| A18#s11@en | Rediscovering Buried Strengths | [A18_s11@en.mp3](ready/A18_s11@en.mp3) | T33 23:16.980–24:16.780 (T33-C015) | 59.856 | Live — verified record |
 | A18#s1@es | El niño interior: semillas de estabilidad | [A18_s1@es.mp3](ready/A18_s1@es.mp3) | T39 21:37.320–23:51.580 (T39-C016, T39-C017) | 134.328 | Live — verified record |
 | A18#s2@es | La naturaleza dual del dolor: Deficiencia frente a disminución | [A18_s2@es.mp3](ready/A18_s2@es.mp3) | T36 15:40.790–17:30.770 (T36-C010, T36-C011) | 110.040 | Live — verified record |
 | A18#s3@es | Diálogo imaginativo y justicia: El juicio interno | [A18_s3@es.mp3](ready/A18_s3@es.mp3) | T39 44:08.310–45:22.990 (T39-C032, T39-C033) | 74.736 | Live — verified record |
@@ -211,9 +211,9 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A18#s6@es | Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción | [A18_s6@es.mp3](ready/A18_s6@es.mp3) | T36 17:41.480–18:18.160 (T36-C011) | 36.744 | Live — verified record |
 | A18#s7@es | El Reshimu: Aceptando su pieza de rompecabezas única | [A18_s7@es.mp3](ready/A18_s7@es.mp3) | T38 19:10.230–20:57.610 (T38-C014, T38-C015, T38-C016) | 107.448 | Live — verified record |
 | A18#s8@es | Honrando su diseño: Aceptación, responsabilidad y propósito | [A18_s8@es.mp3](ready/A18_s8@es.mp3) | T38 23:56.930–24:51.070 (T38-C018, T38-C019) | 54.192 | Live — verified record |
-| A18#s9@es | La arquitectura del esfuerzo: Más allá de las apariencias superficiales | [A18_s9@es.mp3](ready/A18_s9@es.mp3) | T38 15:47.230–16:46.470 (T38-C013, T38-C014) | 59.304 | Ready to import |
-| A18#s10@es | Reentrenando la lente: Más allá del hábito de la crítica | [A18_s10@es.mp3](ready/A18_s10@es.mp3) | T22 23:59.260–24:59.740 (T22-C018, T22-C019) | 60.528 | Ready to import |
-| A18#s11@es | Redescubriendo fortalezas ocultas | [A18_s11@es.mp3](ready/A18_s11@es.mp3) | T38 51:48.810–53:07.930 (T38-C037, T38-C038) | 79.176 | Ready to import |
+| A18#s9@es | La arquitectura del esfuerzo: Más allá de las apariencias superficiales | [A18_s9@es.mp3](ready/A18_s9@es.mp3) | T38 15:47.230–16:46.470 (T38-C013, T38-C014) | 59.304 | Live — verified record |
+| A18#s10@es | Reentrenando la lente: Más allá del hábito de la crítica | [A18_s10@es.mp3](ready/A18_s10@es.mp3) | T22 23:59.260–24:59.740 (T22-C018, T22-C019) | 60.528 | Live — verified record |
+| A18#s11@es | Redescubriendo fortalezas ocultas | [A18_s11@es.mp3](ready/A18_s11@es.mp3) | T38 51:48.810–53:07.930 (T38-C037, T38-C038) | 79.176 | Live — verified record |
 | A19#s1@es | La realidad de la justicia humana | [A19_s1@es.mp3](ready/A19_s1@es.mp3) | T38 0:23.890–0:43.270 (T38-C001) | 19.440 | Live — verified record |
 | A19#s2@es | Las ondas expansivas de la agencia humana | [A19_s2@es.mp3](ready/A19_s2@es.mp3) | T38 1:25.300–2:09.950 (T38-C002) | 44.712 | Live — verified record |
 | A19#s3@es | Los ecos heredados de la elección | [A19_s3@es.mp3](ready/A19_s3@es.mp3) | T38 2:23.600–2:55.220 (T38-C002, T38-C003) | 31.680 | Live — verified record |
@@ -221,24 +221,24 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A19#s5@es | La necesidad del ocultamiento divino | [A19_s5@es.mp3](ready/A19_s5@es.mp3) | T38 4:30.050–5:34.360 (T38-C004, T38-C005) | 64.368 | Live — verified record |
 | A19#s6@es | El despliegue del propósito divino | [A19_s6@es.mp3](ready/A19_s6@es.mp3) | T38 6:50.300–8:28.430 (T38-C006, T38-C007) | 98.184 | Live — verified record |
 | A19#s7@es | La Interacción Armoniosa de Dos Modelos de Gobierno | [A19_s7@es.mp3](ready/A19_s7@es.mp3) | T38 28:23.750–29:25.920 (T38-C022) | 62.232 | Live — verified record |
-| A19#s8@es | La naturaleza transformadora del Guehinom | [A19_s8@es.mp3](ready/A19_s8@es.mp3) | T38 6:16.490–6:43.020 (T38-C005) | 26.592 | Ready to import |
-| A19#s9@es | Alinearse con la revelación a través de la tefilah y la acción | [A19_s9@es.mp3](ready/A19_s9@es.mp3) | T21 24:25.050–25:47.220 (T21-C016) | 82.224 | Ready to import |
-| A19#s10@es | Retornando a la raíz: El ocultamiento como gobierno divino | [A19_s10@es.mp3](ready/A19_s10@es.mp3) | T21 30:11.170–30:43.920 (T21-C019) | 32.808 | Ready to import |
+| A19#s8@es | La naturaleza transformadora del Guehinom | [A19_s8@es.mp3](ready/A19_s8@es.mp3) | T38 6:16.490–6:43.020 (T38-C005) | 26.592 | Live — verified record |
+| A19#s9@es | Alinearse con la revelación a través de la tefilah y la acción | [A19_s9@es.mp3](ready/A19_s9@es.mp3) | T21 24:25.050–25:47.220 (T21-C016) | 82.224 | Live — verified record |
+| A19#s10@es | Retornando a la raíz: El ocultamiento como gobierno divino | [A19_s10@es.mp3](ready/A19_s10@es.mp3) | T21 30:11.170–30:43.920 (T21-C019) | 32.808 | Live — verified record |
 | A20#s1@es | Cinco Pilares de la Dignidad: Mapeando los Mandamientos | [A20_s1@es.mp3](ready/A20_s1@es.mp3) | T22 2:15.280–5:07.060 (T22-C002, T22-C003, T22-C004) | 171.840 | Live — verified record |
 | A20#s2@es | Del Límite a la Benevolencia: Protegiendo el Núcleo Humano | [A20_s2@es.mp3](ready/A20_s2@es.mp3) | T22 8:34.610–9:59.360 (T22-C007) | 84.816 | Live — verified record |
 | A20#s3@es | Honrar al ser como fundamento del amor | [A20_s3@es.mp3](ready/A20_s3@es.mp3) | T22 11:51.270–13:02.210 (T22-C008, T22-C009) | 70.992 | Live — verified record |
-| A20#s4@es | Más allá del principio del placer | [A20_s4@es.mp3](ready/A20_s4@es.mp3) | T16 37:18.530–38:46.420 (T16-C017, T16-C018) | 87.960 | Ready to import |
-| A20#s5@es | La alquimia de dar | [A20_s5@es.mp3](ready/A20_s5@es.mp3) | T16 38:46.720–39:13.570 (T16-C018, T16-C019) | 26.904 | Ready to import |
-| A20#s6@es | Más allá del acto de dar | [A20_s6@es.mp3](ready/A20_s6@es.mp3) | T16 39:13.620–39:33.020 (T16-C019) | 19.464 | Ready to import |
-| A20#s7@es | Tzimtzum: Hacer espacio para el otro | [A20_s7@es.mp3](ready/A20_s7@es.mp3) | T26 28:00.170–29:41.850 (T26-C019, T26-C020) | 101.736 | Ready to import |
-| A20#s8@es | Más allá del libro contable: Dar sin llevar la cuenta | [A20_s8@es.mp3](ready/A20_s8@es.mp3) | T16 43:39.020–44:16.030 (T16-C022) | 37.080 | Ready to import |
-| A20#s9@es | Compartiendo el horizonte de la realidad | [A20_s9@es.mp3](ready/A20_s9@es.mp3) | T22 4:54.330–6:44.790 (T22-C004, T22-C005) | 110.520 | Ready to import |
-| A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | [A20_s10@es.mp3](ready/A20_s10@es.mp3) | T22 41:16.770–42:41.800 (T22-C031, T22-C032) | 85.080 | Ready to import |
-| A20#s11@es | Gan Eden, Gehinom y la consciencia expandida de nuestras acciones | [A20_s11@es.mp3](ready/A20_s11@es.mp3) | T22 43:12.480–44:06.840 (T22-C032) | 54.408 | Ready to import |
-| S01#s1@es | El eco diagnóstico: De Eicha a Purim | [S01_s1@es.mp3](ready/S01_s1@es.mp3) | T21 5:06.340–7:09.220 (T21-C004, T21-C005) | 122.928 | Ready to import |
-| S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | [S01_s2@es.mp3](ready/S01_s2@es.mp3) | T21 20:47.180–21:08.950 (T21-C013) | 21.840 | Ready to import |
-| S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | [S01_s3@es.mp3](ready/S01_s3@es.mp3) | T21 26:52.400–28:10.340 (T21-C017, T21-C018) | 78.000 | Ready to import |
-| S01#s4@es | La revelación de la risa | [S01_s4@es.mp3](ready/S01_s4@es.mp3) | T21 30:44.080–31:43.170 (T21-C019) | 59.160 | Ready to import |
+| A20#s4@es | Más allá del principio del placer | [A20_s4@es.mp3](ready/A20_s4@es.mp3) | T16 37:18.530–38:46.420 (T16-C017, T16-C018) | 87.960 | Live — verified record |
+| A20#s5@es | La alquimia de dar | [A20_s5@es.mp3](ready/A20_s5@es.mp3) | T16 38:46.720–39:13.570 (T16-C018, T16-C019) | 26.904 | Live — verified record |
+| A20#s6@es | Más allá del acto de dar | [A20_s6@es.mp3](ready/A20_s6@es.mp3) | T16 39:13.620–39:33.020 (T16-C019) | 19.464 | Live — verified record |
+| A20#s7@es | Tzimtzum: Hacer espacio para el otro | [A20_s7@es.mp3](ready/A20_s7@es.mp3) | T26 28:00.170–29:41.850 (T26-C019, T26-C020) | 101.736 | Live — verified record |
+| A20#s8@es | Más allá del libro contable: Dar sin llevar la cuenta | [A20_s8@es.mp3](ready/A20_s8@es.mp3) | T16 43:39.020–44:16.030 (T16-C022) | 37.080 | Live — verified record |
+| A20#s9@es | Compartiendo el horizonte de la realidad | [A20_s9@es.mp3](ready/A20_s9@es.mp3) | T22 4:54.330–6:44.790 (T22-C004, T22-C005) | 110.520 | Live — verified record |
+| A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | [A20_s10@es.mp3](ready/A20_s10@es.mp3) | T22 41:16.770–42:41.800 (T22-C031, T22-C032) | 85.080 | Live — verified record |
+| A20#s11@es | Gan Eden, Gehinom y la consciencia expandida de nuestras acciones | [A20_s11@es.mp3](ready/A20_s11@es.mp3) | T22 43:12.480–44:06.840 (T22-C032) | 54.408 | Live — verified record |
+| S01#s1@es | El eco diagnóstico: De Eicha a Purim | [S01_s1@es.mp3](ready/S01_s1@es.mp3) | T21 5:06.340–7:09.220 (T21-C004, T21-C005) | 122.928 | Live — verified record |
+| S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | [S01_s2@es.mp3](ready/S01_s2@es.mp3) | T21 20:47.180–21:08.950 (T21-C013) | 21.840 | Live — verified record |
+| S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | [S01_s3@es.mp3](ready/S01_s3@es.mp3) | T21 26:52.400–28:10.340 (T21-C017, T21-C018) | 78.000 | Live — verified record |
+| S01#s4@es | La revelación de la risa | [S01_s4@es.mp3](ready/S01_s4@es.mp3) | T21 30:44.080–31:43.170 (T21-C019) | 59.160 | Live — verified record |
 | S02#s1@en | The Path of the Just: Foundation for Growth | [S02_s1@en.mp3](ready/S02_s1@en.mp3) | T34 0:41.600–1:33.560 (T34-C001) | 52.008 | Live — verified record |
 | S02#s2@en | The Qualities of Zirizut | [S02_s2@en.mp3](ready/S02_s2@en.mp3) | T34 7:41.730–8:25.570 (T34-C005, T34-C006) | 43.896 | Live — verified record |
 | S02#s3@en | The Trap of Bodily Comfort | [S02_s3@en.mp3](ready/S02_s3@en.mp3) | T34 13:12.360–14:03.860 (T34-C008, T34-C009) | 51.552 | Live — verified record |
@@ -246,17 +246,17 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | S02#s5@en | The Trap of Irrational Fear | [S02_s5@en.mp3](ready/S02_s5@en.mp3) | T34 24:15.840–25:19.690 (T34-C016) | 63.912 | Live — verified record |
 | S02#s6@en | Navigating the Threshold of Growth: Recklessness versus Discomfort | [S02_s6@en.mp3](ready/S02_s6@en.mp3) | T34 27:05.370–27:57.270 (T34-C017, T34-C018) | 51.960 | Live — verified record |
 | S02#s7@en | The Fruit of Choosing Challenge | [S02_s7@en.mp3](ready/S02_s7@en.mp3) | T34 40:44.310–41:18.350 (T34-C025, T34-C026) | 34.104 | Live — verified record |
-| S03#s2@es | La cuna de nuestro exilio: Babilonia y la Diáspora | [S03_s2@es.mp3](ready/S03_s2@es.mp3) | T18 5:30.330–5:56.810 (T18-C003, T18-C004) | 26.544 | Ready to import |
-| S03#s3@es | La arquitectura de nuestra realidad futura | [S03_s3@es.mp3](ready/S03_s3@es.mp3) | T18 6:34.970–8:55.850 (T18-C005, T18-C006, T18-C007) | 140.928 | Ready to import |
-| S03#s4@es | El vaso viviente: moldeando nuestra alma antes del horno | [S03_s4@es.mp3](ready/S03_s4@es.mp3) | T18 23:28.850–24:01.110 (T18-C015) | 32.328 | Ready to import |
-| S04#s1@es | La arquitectura del control total: La vida bajo el gobierno corporativo | [S04_s1@es.mp3](ready/S04_s1@es.mp3) | T19 0:13.990–2:15.000 (T19-C001, T19-C002) | 121.080 | Ready to import |
-| S04#s2@es | La presencia delegada: La IA y la ilusión de la conexión | [S04_s2@es.mp3](ready/S04_s2@es.mp3) | T19 2:56.850–3:56.620 (T19-C003) | 59.832 | Ready to import |
-| S04#s3@es | La desconexión de la realidad | [S04_s3@es.mp3](ready/S04_s3@es.mp3) | T19 10:39.390–12:39.700 (T19-C008, T19-C009) | 120.360 | Ready to import |
-| S04#s4@es | Más allá del horizonte corporativo: La realidad fracturada | [S04_s4@es.mp3](ready/S04_s4@es.mp3) | T19 14:09.680–15:49.250 (T19-C010, T19-C011) | 99.624 | Ready to import |
-| S04#s5@es | La arquitectura de los niveles ascendentes del alma | [S04_s5@es.mp3](ready/S04_s5@es.mp3) | T19 21:29.350–22:50.770 (T19-C013, T19-C014) | 81.480 | Ready to import |
-| S04#s6@es | Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores | [S04_s6@es.mp3](ready/S04_s6@es.mp3) | T19 29:23.520–30:26.820 (T19-C018, T19-C019) | 63.360 | Ready to import |
-| S04#s7@es | El puente entre mundos: El papel del intermediario | [S04_s7@es.mp3](ready/S04_s7@es.mp3) | T19 37:36.350–38:35.640 (T19-C024) | 59.352 | Ready to import |
-| S04#s8@es | El ascenso del alma: Propósito en el plano físico | [S04_s8@es.mp3](ready/S04_s8@es.mp3) | T19 45:05.900–45:46.360 (T19-C027, T19-C028) | 40.512 | Ready to import |
+| S03#s2@es | La cuna de nuestro exilio: Babilonia y la Diáspora | [S03_s2@es.mp3](ready/S03_s2@es.mp3) | T18 5:30.330–5:56.810 (T18-C003, T18-C004) | 26.544 | Live — verified record |
+| S03#s3@es | La arquitectura de nuestra realidad futura | [S03_s3@es.mp3](ready/S03_s3@es.mp3) | T18 6:34.970–8:55.850 (T18-C005, T18-C006, T18-C007) | 140.928 | Live — verified record |
+| S03#s4@es | El vaso viviente: moldeando nuestra alma antes del horno | [S03_s4@es.mp3](ready/S03_s4@es.mp3) | T18 23:28.850–24:01.110 (T18-C015) | 32.328 | Live — verified record |
+| S04#s1@es | La arquitectura del control total: La vida bajo el gobierno corporativo | [S04_s1@es.mp3](ready/S04_s1@es.mp3) | T19 0:13.990–2:15.000 (T19-C001, T19-C002) | 121.080 | Live — verified record |
+| S04#s2@es | La presencia delegada: La IA y la ilusión de la conexión | [S04_s2@es.mp3](ready/S04_s2@es.mp3) | T19 2:56.850–3:56.620 (T19-C003) | 59.832 | Live — verified record |
+| S04#s3@es | La desconexión de la realidad | [S04_s3@es.mp3](ready/S04_s3@es.mp3) | T19 10:39.390–12:39.700 (T19-C008, T19-C009) | 120.360 | Live — verified record |
+| S04#s4@es | Más allá del horizonte corporativo: La realidad fracturada | [S04_s4@es.mp3](ready/S04_s4@es.mp3) | T19 14:09.680–15:49.250 (T19-C010, T19-C011) | 99.624 | Live — verified record |
+| S04#s5@es | La arquitectura de los niveles ascendentes del alma | [S04_s5@es.mp3](ready/S04_s5@es.mp3) | T19 21:29.350–22:50.770 (T19-C013, T19-C014) | 81.480 | Live — verified record |
+| S04#s6@es | Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores | [S04_s6@es.mp3](ready/S04_s6@es.mp3) | T19 29:23.520–30:26.820 (T19-C018, T19-C019) | 63.360 | Live — verified record |
+| S04#s7@es | El puente entre mundos: El papel del intermediario | [S04_s7@es.mp3](ready/S04_s7@es.mp3) | T19 37:36.350–38:35.640 (T19-C024) | 59.352 | Live — verified record |
+| S04#s8@es | El ascenso del alma: Propósito en el plano físico | [S04_s8@es.mp3](ready/S04_s8@es.mp3) | T19 45:05.900–45:46.360 (T19-C027, T19-C028) | 40.512 | Live — verified record |
 
 ## Remaining coverage by lesson
 
@@ -270,48 +270,48 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A02 | es | 8 / 0 / 0 / 0 | — |
 | A03 | en | 7 / 0 / 0 / 0 | — |
 | A03 | es | 7 / 0 / 0 / 0 | — |
-| A04 | en | 8 / 1 / 0 / 0 | — |
-| A04 | es | 7 / 2 / 0 / 0 | — |
-| A05 | en | 6 / 1 / 1 / 0 | 7 |
-| A05 | es | 7 / 1 / 0 / 0 | — |
-| A06 | en | 6 / 2 / 0 / 0 | — |
+| A04 | en | 9 / 0 / 0 / 0 | — |
+| A04 | es | 9 / 0 / 0 / 0 | — |
+| A05 | en | 7 / 0 / 1 / 0 | 7 |
+| A05 | es | 8 / 0 / 0 / 0 | — |
+| A06 | en | 8 / 0 / 0 / 0 | — |
 | A06 | es | 8 / 0 / 0 / 0 | — |
-| A07 | en | 6 / 1 / 2 / 0 | 4, 9 |
-| A07 | es | 5 / 3 / 1 / 0 | 9 |
+| A07 | en | 7 / 0 / 2 / 0 | 4, 9 |
+| A07 | es | 8 / 0 / 1 / 0 | 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 8 / 0 / 0 / 0 | — |
 | A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
-| A10 | en | 0 / 4 / 4 / 0 | 1, 2, 6, 8 |
+| A10 | en | 4 / 0 / 4 / 0 | 1, 2, 6, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A11 | es | 6 / 1 / 1 / 0 | 7 |
-| A12 | en | 8 / 1 / 1 / 0 | 3 |
+| A11 | es | 7 / 0 / 1 / 0 | 7 |
+| A12 | en | 9 / 0 / 1 / 0 | 3 |
 | A12 | es | 10 / 0 / 0 / 0 | — |
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
-| A13 | es | 7 / 1 / 1 / 0 | 9 |
+| A13 | es | 8 / 0 / 1 / 0 | 9 |
 | A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| A14 | es | 3 / 4 / 1 / 0 | 1 |
+| A14 | es | 7 / 0 / 1 / 0 | 1 |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A15 | es | 10 / 0 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A16 | es | 8 / 0 / 0 / 0 | — |
 | A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| A17 | es | 5 / 4 / 0 / 0 | — |
-| A18 | en | 0 / 2 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
-| A18 | es | 8 / 3 / 0 / 0 | — |
+| A17 | es | 9 / 0 / 0 / 0 | — |
+| A18 | en | 2 / 0 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
+| A18 | es | 11 / 0 / 0 / 0 | — |
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| A19 | es | 7 / 3 / 0 / 0 | — |
+| A19 | es | 10 / 0 / 0 / 0 | — |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 3 / 8 / 1 / 0 | 12 |
+| A20 | es | 11 / 0 / 1 / 0 | 12 |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
-| S01 | es | 0 / 4 / 0 / 0 | — |
+| S01 | es | 4 / 0 / 0 / 0 | — |
 | S02 | en | 7 / 0 / 0 / 0 | — |
 | S02 | es | 0 / 0 / 7 / 0 | 1, 2, 3, 4, 5, 6, 7 |
 | S03 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
-| S03 | es | 0 / 3 / 1 / 0 | 1 |
+| S03 | es | 3 / 0 / 1 / 0 | 1 |
 | S04 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
-| S04 | es | 0 / 8 / 0 / 0 | — |
+| S04 | es | 8 / 0 / 0 / 0 | — |
 
 ## Live record baseline
 
@@ -371,6 +371,8 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A04#s6@en | Consequence, Not Caprice: The Mechanics of Interaction | Live — verified record |
 | A04#s7@en | Divine Will as Complete from the Outset | Live — verified record |
 | A04#s8@en | Preparing the Ground for Purpose and Creation | Live — verified record |
+| A04#s9@en | Synthesis | Live — verified record |
+| A04#s1@es | Ángulos sobre una realidad singular | Live — verified record |
 | A04#s2@es | El vocabulario de la acción frente a la esencia | Live — verified record |
 | A04#s3@es | Shalem: El centro afirmativo | Live — verified record |
 | A04#s4@es | Las implicaciones del cambio y la limitación | Live — verified record |
@@ -378,12 +380,14 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A04#s6@es | Consecuencia, no capricho: La mecánica de la interacción | Live — verified record |
 | A04#s7@es | La voluntad divina como completa desde el principio | Live — verified record |
 | A04#s8@es | Preparando el terreno para el propósito y la creación | Live — verified record |
+| A04#s9@es | Síntesis | Live — verified record |
 | A05#s1@en | The Necessary Reality | Live — verified record |
 | A05#s2@en | Reality Requires a Source | Live — verified record |
 | A05#s3@en | Beyond the Domino Effect | Live — verified record |
 | A05#s4@en | The Constant Current of Being | Live — verified record |
 | A05#s5@en | The Unbroken Pulse of Creation | Live — verified record |
 | A05#s6@en | Divine independence: everything depends on Hashem while He depends on nothing | Live — verified record |
+| A05#s8@en | The Pulse of the Present: Emunah as Constant Connection | Live — verified record |
 | A05#s1@es | La Realidad Necesaria | Live — verified record |
 | A05#s2@es | La realidad requiere una fuente | Live — verified record |
 | A05#s3@es | Más allá del efecto dominó | Live — verified record |
@@ -391,12 +395,15 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A05#s5@es | El pulso ininterrumpido de la creación | Live — verified record |
 | A05#s6@es | Independencia Divina: todo depende de Hashem mientras Él no depende de nada | Live — verified record |
 | A05#s7@es | El regalo de la existencia | Live — verified record |
+| A05#s8@es | El pulso del presente: Emuná como conexión constante | Live — verified record |
 | A06#s1@en | The Immutability of the Divine Plan | Live — verified record |
+| A06#s2@en | The Illusion of the Divine Suggestion Box | Live — verified record |
 | A06#s3@en | The Reflexive Nature of Tefilah | Live — verified record |
 | A06#s4@en | Aligning Requests with Our Unique Mission | Live — verified record |
 | A06#s5@en | A changed person occupies a different relation to the same divine plan. | Live — verified record |
 | A06#s6@en | Preventive Tefilah and Internal Awakening | Live — verified record |
 | A06#s7@en | Prayer as Real Speech and Internal Movement | Live — verified record |
+| A06#s8@en | Validating Experience in Prayer | Live — verified record |
 | A06#s1@es | La inmutabilidad del Plan Divino | Live — verified record |
 | A06#s2@es | La ilusión del buzón de sugerencias divino | Live — verified record |
 | A06#s3@es | La naturaleza reflexiva de la Tefilah | Live — verified record |
@@ -411,10 +418,14 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A07#s5@en | The Necessity of Unity | Live — verified record |
 | A07#s6@en | The Singularity Beyond Limitation | Live — verified record |
 | A07#s7@en | Defining the Realm of the Nonphysical | Live — verified record |
+| A07#s8@en | Distinguishing Realms: Physical, Spiritual, and the Divine Source | Live — verified record |
 | A07#s1@es | La complejidad de la percepción humana | Live — verified record |
 | A07#s2@es | La intrincada arquitectura de la experiencia humana | Live — verified record |
 | A07#s3@es | Pshitut: La simplicidad absoluta de Hashem | Live — verified record |
 | A07#s4@es | La unidad del pensamiento y la creación | Live — verified record |
+| A07#s5@es | La Necesidad de la Unidad | Live — verified record |
+| A07#s6@es | La Singularidad más allá de la Limitación | Live — verified record |
+| A07#s7@es | Definiendo el reino de lo no físico | Live — verified record |
 | A07#s8@es | Distinguiendo reinos: el físico, el espiritual y la Fuente Divina | Live — verified record |
 | A08#s1@en | The Absolute Self-Sufficiency of Hashem | Live — verified record |
 | A08#s2@en | Creation is for the recipient's good. | Live — verified record |
@@ -442,6 +453,10 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A09#s6@es | Instintos: Energía dirigida, no maldad | Live — verified record |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | Live — verified record |
 | A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | Live — verified record |
+| A10#s3@en | A finite world requires measured revelation. | Live — verified record |
+| A10#s4@en | The Architecture of Divine Will | Live — verified record |
+| A10#s5@en | Limits can give form rather than merely deprive. | Live — verified record |
+| A10#s7@en | Ethical Tzimtzum: Creating Space for Others | Live — verified record |
 | A10#s1@es | El patrón de la presencia | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | Live — verified record |
 | A10#s3@es | Un mundo finito requiere una revelación medida. | Live — verified record |
@@ -456,7 +471,9 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A11#s4@es | La arquitectura de la existencia: La Torá como código subyacente | Live — verified record |
 | A11#s5@es | El mapa arquitectónico de la existencia | Live — verified record |
 | A11#s6@es | El Mapa Interior de la Parashá | Live — verified record |
+| A11#s8@es | Mapeando el diseño interior | Live — verified record |
 | A12#s1@en | The Straits of the Soul: Metzar Yam | Live — verified record |
+| A12#s2@en | The Ocean: Our First Glimpse of the Infinite | Live — verified record |
 | A12#s4@en | The Childhood Encounter with Limitation | Live — verified record |
 | A12#s5@en | The Weight of Names and the Fragility of Vision | Live — verified record |
 | A12#s6@en | Yosef/Brothers: The Exile of the Dreamer | Live — verified record |
@@ -485,12 +502,17 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A13#s2@es | El dolor de desprenderse de una piel falsa | Live — verified record |
 | A13#s3@es | El camino de la minoría: Despertar y elección | Live — verified record |
 | A13#s4@es | Revolución interna a través de la oración | Live — verified record |
+| A13#s5@es | El terror de la transformación | Live — verified record |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | Live — verified record |
 | A13#s8@es | La arquitectura de la confianza: conectando Emuná y Bitajón | Live — verified record |
 | A14#s2@es | Un santuario de encuentro | Live — verified record |
+| A14#s3@es | Olam: La geografía de la presencia | Live — verified record |
 | A14#s4@es | Shabat: Santuario en el tiempo | Live — verified record |
+| A14#s5@es | Nefesh: El santuario interior | Live — verified record |
+| A14#s6@es | El aliento y la quietud: El santuario interior | Live — verified record |
 | A14#s7@es | Coreografiando la conciencia: El teatro de la vida interior | Live — verified record |
+| A14#s8@es | Un santuario en movimiento | Live — verified record |
 | A15#s1@es | La paradoja de la presencia: ver y vivir | Live — verified record |
 | A15#s2@es | La arquitectura de la espera: Del Edén al Sinaí | Live — verified record |
 | A15#s3@es | El momento del colapso: la impaciencia en el umbral | Live — verified record |
@@ -514,6 +536,12 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A17#s3@es | Distinguiendo la correlación de la causalidad | Live — verified record |
 | A17#s4@es | La arquitectura de la imaginación: Aprovechando el Dimyon | Live — verified record |
 | A17#s5@es | La arquitectura de nuestro reino interior | Live — verified record |
+| A17#s6@es | Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales | Live — verified record |
+| A17#s7@es | El Orden Melech: Moach, Lev, Kaved | Live — verified record |
+| A17#s8@es | Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza | Live — verified record |
+| A17#s9@es | La arquitectura de la justificación retrospectiva | Live — verified record |
+| A18#s2@en | The Dual Nature of Pain: Deficiency Versus Diminishment | Live — verified record |
+| A18#s11@en | Rediscovering Buried Strengths | Live — verified record |
 | A18#s1@es | El niño interior: semillas de estabilidad | Live — verified record |
 | A18#s2@es | La naturaleza dual del dolor: Deficiencia frente a disminución | Live — verified record |
 | A18#s3@es | Diálogo imaginativo y justicia: El juicio interno | Live — verified record |
@@ -522,6 +550,9 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A18#s6@es | Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción | Live — verified record |
 | A18#s7@es | El Reshimu: Aceptando su pieza de rompecabezas única | Live — verified record |
 | A18#s8@es | Honrando su diseño: Aceptación, responsabilidad y propósito | Live — verified record |
+| A18#s9@es | La arquitectura del esfuerzo: Más allá de las apariencias superficiales | Live — verified record |
+| A18#s10@es | Reentrenando la lente: Más allá del hábito de la crítica | Live — verified record |
+| A18#s11@es | Redescubriendo fortalezas ocultas | Live — verified record |
 | A19#s1@es | La realidad de la justicia humana | Live — verified record |
 | A19#s2@es | Las ondas expansivas de la agencia humana | Live — verified record |
 | A19#s3@es | Los ecos heredados de la elección | Live — verified record |
@@ -529,9 +560,24 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A19#s5@es | La necesidad del ocultamiento divino | Live — verified record |
 | A19#s6@es | El despliegue del propósito divino | Live — verified record |
 | A19#s7@es | La Interacción Armoniosa de Dos Modelos de Gobierno | Live — verified record |
+| A19#s8@es | La naturaleza transformadora del Guehinom | Live — verified record |
+| A19#s9@es | Alinearse con la revelación a través de la tefilah y la acción | Live — verified record |
+| A19#s10@es | Retornando a la raíz: El ocultamiento como gobierno divino | Live — verified record |
 | A20#s1@es | Cinco Pilares de la Dignidad: Mapeando los Mandamientos | Live — verified record |
 | A20#s2@es | Del Límite a la Benevolencia: Protegiendo el Núcleo Humano | Live — verified record |
 | A20#s3@es | Honrar al ser como fundamento del amor | Live — verified record |
+| A20#s4@es | Más allá del principio del placer | Live — verified record |
+| A20#s5@es | La alquimia de dar | Live — verified record |
+| A20#s6@es | Más allá del acto de dar | Live — verified record |
+| A20#s7@es | Tzimtzum: Hacer espacio para el otro | Live — verified record |
+| A20#s8@es | Más allá del libro contable: Dar sin llevar la cuenta | Live — verified record |
+| A20#s9@es | Compartiendo el horizonte de la realidad | Live — verified record |
+| A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | Live — verified record |
+| A20#s11@es | Gan Eden, Gehinom y la consciencia expandida de nuestras acciones | Live — verified record |
+| S01#s1@es | El eco diagnóstico: De Eicha a Purim | Live — verified record |
+| S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | Live — verified record |
+| S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | Live — verified record |
+| S01#s4@es | La revelación de la risa | Live — verified record |
 | S02#s1@en | The Path of the Just: Foundation for Growth | Live — verified record |
 | S02#s2@en | The Qualities of Zirizut | Live — verified record |
 | S02#s3@en | The Trap of Bodily Comfort | Live — verified record |
@@ -539,3 +585,14 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | S02#s5@en | The Trap of Irrational Fear | Live — verified record |
 | S02#s6@en | Navigating the Threshold of Growth: Recklessness versus Discomfort | Live — verified record |
 | S02#s7@en | The Fruit of Choosing Challenge | Live — verified record |
+| S03#s2@es | La cuna de nuestro exilio: Babilonia y la Diáspora | Live — verified record |
+| S03#s3@es | La arquitectura de nuestra realidad futura | Live — verified record |
+| S03#s4@es | El vaso viviente: moldeando nuestra alma antes del horno | Live — verified record |
+| S04#s1@es | La arquitectura del control total: La vida bajo el gobierno corporativo | Live — verified record |
+| S04#s2@es | La presencia delegada: La IA y la ilusión de la conexión | Live — verified record |
+| S04#s3@es | La desconexión de la realidad | Live — verified record |
+| S04#s4@es | Más allá del horizonte corporativo: La realidad fracturada | Live — verified record |
+| S04#s5@es | La arquitectura de los niveles ascendentes del alma | Live — verified record |
+| S04#s6@es | Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores | Live — verified record |
+| S04#s7@es | El puente entre mundos: El papel del intermediario | Live — verified record |
+| S04#s8@es | El ascenso del alma: Propósito en el plano físico | Live — verified record |
