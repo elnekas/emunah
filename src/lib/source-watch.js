@@ -1,32 +1,92 @@
 import { sourceWatchTiming } from '../data/source-watch-timing.js';
+import { legacyTopicCues, recentTopicCues } from '../data/source-extra-visuals.js';
+import { classOverviews } from '../data/source-class-overviews.js';
+import { lessonTopicMaps } from '../data/source-lesson-topic-maps.js';
 import { buildWatchScenes } from './lesson-watch.js';
 
 const normalize = s => (s || '').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
+const compact = s => String(s || '').trim();
+const figure = (kind, labels) => ({
+  kind: kind === 'hierarchy' ? 'levels' : ['chain','group','levels','facets'].includes(kind) ? kind : 'group',
+  steps: labels.filter(Boolean).slice(0,5).map(row => typeof row === 'string' ? { primary: row } :
+    ({ primary: compact(row.primary), secondary: compact(row.secondary) })),
+});
+const chapterId = row => row.type + ':' + (row.lesson || row.key) + ':' + (row.ordinal || row.heading || '');
+export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[key]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
+export function sourceLessonKeys(sourceKey) {
+  return [...new Set([
+    ...(sourceWatchTiming[sourceKey] || []).map(row => row[2]),
+    ...(recentTopicCues[sourceKey] || []).map(row => row.lesson),
+    ...(legacyTopicCues[sourceKey] || []).map(row => row[2]),
+  ].filter(Boolean))];
+}
 export function sourceIntervals(sourceKey, lessons) {
   const cache = new Map();
-  return (sourceWatchTiming[sourceKey] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
+  const scenes = (key, language) => {
     const lesson = lessons.get(key);
-    if (!lesson || !Number.isFinite(start) || end - start < 4) return [];
+    if (!lesson) return [];
     const id = key + language;
     if (!cache.has(id)) cache.set(id, buildWatchScenes(lesson, language));
-    const options = cache.get(id);
+    return cache.get(id);
+  };
+  const entry = (start, end, key, ordinal, language, heading, scene, level, type) =>
+    ({ start,end,key,lesson:key,ordinal,language,heading,level,type,scene:{...scene,heading,cues:[],clip:{duration_seconds:end-start}} });
+  const exact = (sourceWatchTiming[sourceKey] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
+    if (!Number.isFinite(start) || end - start < 4) return [];
+    const options = scenes(key, language);
     const target = normalize(heading);
-    // Exact published heading, not ordinal alone: future editorial changes must not swap the artwork.
     const same = options.filter(s => normalize(s.heading) === target);
     const scene = same.length === 1 ? same[0] : same.length > 1 && normalize(options[ordinal - 1]?.heading) === target ? options[ordinal - 1] : null;
     if (!scene || (!scene.image?.url && !scene.figure?.steps?.length && !scene.diagram)) return [];
-    return [{ start, end, key, ordinal, language, scene: { ...scene, cues: [], clip: { duration_seconds: end - start } } }];
+    return [entry(start,end,key,ordinal,language,heading,scene,3,'passage')];
   });
+  const reviewed = (recentTopicCues[sourceKey] || []).flatMap(({start,end,lesson:key,language,ordinal,heading,labels,kind,note}) => {
+    if (!Number.isFinite(start) || end-start<12) return [];
+    const selected = ordinal ? scenes(key,language)[ordinal-1] : null;
+    const generated = Array.isArray(labels)&&labels.length>=2 ? figure(kind,labels) : null;
+    const scene = generated ? { ...selected, figure:generated, note } : selected;
+    if (!scene || (!scene.image?.url && !scene.figure?.steps?.length && !scene.diagram)) return [];
+    return [entry(start,end,key || sourceKey,ordinal,language,heading || scene.heading,scene,2,'topic')];
+  });
+  const broad = (legacyTopicCues[sourceKey] || []).flatMap(([start,end,key,language,ordinal]) => {
+    const lesson = lessons.get(key);
+    if (!lesson || !Number.isFinite(start) || end-start<12) return [];
+    const selected = ordinal ? scenes(key,language)[ordinal-1] : null;
+    const theme = lessonTopicMaps[key]?.[language==='es'?1:0];
+    if (!theme?.length) return [];
+    const heading = selected?.heading || lesson['title_'+language] || lesson.title_en;
+    const scene = selected || { heading, figure:figure('group',theme) };
+    return [entry(start,end,key,ordinal,language,heading,scene,1,'ledger')];
+  });
+  // Index a non-overlapping timeline. Precise reviewed excerpts always win, then an
+  // authored topic, then ledger alignment. Tiny leftover intervals must not flash.
+  const rows = [...exact, ...reviewed, ...broad];
+  const points = [...new Set(rows.flatMap(row=>[row.start,row.end]))].sort((a,b)=>a-b);
+  const result=[];
+  for (let i=1;i<points.length;i++){
+    const start=points[i-1],end=points[i];
+    const row=rows.filter(x=>x.start<=start&&x.end>=end).sort((a,b)=>b.level-a.level||b.start-a.start||a.end-b.end)[0];
+    if(!row) continue;
+    const prev=result.at(-1), id=chapterId(row);
+    if (prev?.id===id && prev.end===start) prev.end=end;
+    else result.push({...row,start,end,id});
+  }
+  return result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
+    ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
+  }));
+}
+
+export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {
+  const [kind,...labels]=classOverviews[sourceKey] || ['group'];
+  const match=intervals.find(x=>x.scene.image?.url);
+  const thematicArt=lessonLinks.flatMap(key=>buildWatchScenes(lessons.get(key) || {},language)).find(x=>x.image?.url)?.image;
+  return {heading:title,figure:labels.length ? figure(kind,labels) : null,image:match?.scene.image || thematicArt || null};
 }
 
 export function intervalAt(intervals, time) {
   const i = intervals.findLastIndex(({ start, end }) => start <= time && time < end);
   return i < 0 ? null : { ...intervals[i], index: i };
 }
-
 export function navigationFor(intervals, time) {
-  return {
-    previous: intervals.findLast(cue => cue.start < time - 3),
-    next: intervals.find(cue => cue.start > time + .3),
-  };
+  return { previous:intervals.findLast(cue=>cue.start<time-3),next:intervals.find(cue=>cue.start>time+.3) };
 }
