@@ -19,6 +19,9 @@ function activeIndex(highlight, steps) {
 
 function Pillars({ figure, steps, active }) {
   const current = steps[active];
+  const labels = steps.some(step => /existencia/i.test(plain(step.primary)))
+    ? ['Existir', 'Vínculos', 'Lugar', 'Verdad', 'Mérito']
+    : ['Being', 'Bonds', 'Place', 'Truth', 'Merit'];
   return <div className="leed-pillars">
     <div className="leed-pediment" aria-hidden="true"><svg viewBox="0 0 336 56" preserveAspectRatio="none">
       <path d="M4 53 L168 5 L332 53 Z M25 46 L168 12 L311 46" fill="none" vectorEffect="non-scaling-stroke" />
@@ -29,8 +32,8 @@ function Pillars({ figure, steps, active }) {
         const Icon = pillarIcons[index];
         return <li key={index} data-state={active === index ? 'active' : active >= 0 ? 'quiet' : 'rest'}>
           <div className="leed-shaft"><Icon size={23} strokeWidth={1.6} aria-hidden="true" /></div>
-          <strong>{step.primary}</strong>
-          {step.secondary && <span className="sr-only">{step.secondary}</span>}
+          <strong aria-hidden="true">{labels[index]}</strong>
+          <span className="sr-only">{step.primary}{step.secondary ? ': ' + step.secondary : ''}</span>
         </li>;
       })}
     </ol>

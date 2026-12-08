@@ -20,3 +20,13 @@
 .leed-nodes li[data-state="active"] .leed-node{border-color:var(--leed-gold);background:#edb25f2f}.leed-arrow{display:flex;align-items:center;justify-content:center;gap:.2rem;color:var(--leed-gold);font:540 10px/1 system-ui,sans-serif;padding:.12rem 0}.leed-arrow span{line-height:1.12}
 .leed-diagram [data-state="quiet"]{color:#ecdec6}
 @media(prefers-reduced-motion:reduce){.leed-diagram *{transition:none!important;animation:none!important}}
+.leed-diagram[data-grammar="pillars"]{width:100%;gap:.78rem}
+.leed-diagram[data-grammar="pillars"] .leed-title{font-size:clamp(16px,4.7cqi,25px)}
+.leed-diagram[data-grammar="pillars"] .leed-pediment{height:clamp(34px,13cqi,70px)}
+.leed-diagram[data-grammar="pillars"] .leed-shaft{min-height:clamp(84px,34cqi,190px);background:repeating-linear-gradient(90deg,#ffd38912 0 1px,transparent 1px 22%),linear-gradient(90deg,#ffc16a15,transparent 47%,#ffc16a12)}
+.leed-diagram[data-grammar="pillars"] .leed-shaft svg{width:clamp(18px,6cqi,36px);height:clamp(18px,6cqi,36px)}
+.leed-diagram[data-grammar="pillars"] .leed-portico strong{font-size:clamp(10px,3.2cqi,16px);overflow-wrap:normal}
+.leed-diagram[data-grammar="pillars"] .leed-portico li[data-state="active"] .leed-shaft{background:linear-gradient(0deg,#b9762e37,#f5ad4b64);animation:leed-pillar-on .6s ease both;animation-play-state:var(--reel-motion,running)}
+.leed-diagram[data-grammar="pillars"] .leed-inscription{margin:.65rem 0 0;padding:.65rem .24rem 0;font-size:clamp(13px,4.1cqi,20px);line-height:1.22}
+@keyframes leed-pillar-on{0%{filter:brightness(.8)}60%{filter:brightness(1.25)}100%{filter:none}}
+@media(max-height:500px) and (orientation:landscape){.leed-diagram[data-grammar="pillars"] .leed-shaft{min-height:48px}.leed-diagram[data-grammar="pillars"] .leed-pediment{height:30px}}
