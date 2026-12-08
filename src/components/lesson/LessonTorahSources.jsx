@@ -17,7 +17,7 @@ export default function LessonTorahSources({ lessonKey, language }) {
     <summary><BookOpen size={17} aria-hidden="true" /><span>{es ? 'Fuentes de Torá' : 'Torah sources'}</span><small>{citations.length}</small></summary>
     <div className="torah-sources-body">
       <p className="torah-sources-note">{es ? 'Textos primarios relacionados con esta lección. Las marcas de tiempo abren la discusión grabada.' : 'Primary texts for this lesson. Where available, the timestamps open the recorded discussion.'}</p>
-      {citations.map(citation => <TorahCitationQuote key={citation.id} citation={citation} language={language}>
+      {citations.map(citation => <TorahCitationQuote key={citation.id} citation={citation} language={language} notes={citation.mentions.find(m => m.notes)?.notes}>
         {citation.mentions.length > 0 && <ul className="torah-citation-links">{citation.mentions.map(({sourceKey, at}, index) => <li key={sourceKey + ':' + at + ':' + index}>
           <Link to={nav(libraryPath({ source: sourceKey, time: at }))}>
             <Headphones size={14} aria-hidden="true" /><time>{torahTime(at)}</time><span>{sourceTitle(sourceKey, es ? 'es' : 'en')}</span>
