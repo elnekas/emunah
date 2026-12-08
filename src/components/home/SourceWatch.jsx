@@ -91,7 +91,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
       <div className="lesson-watch-stage">
         <LessonWatchScene scene={scene} cue={cue} title={title} index={active?.index ?? -1} total={intervals.length}
           badge={badge} language={active?.language || language}
-          visualOverride={visualOverride} onPickVisual={visual => setViewChoice({key:sceneKey,visual})}
+          visualOverride={visualOverride} onPickVisual={visual => setViewChoice(visual === cue.view ? null : {key:sceneKey,visual})}
           diagramProgress={active && !cue.hold ? diagramProgressAt(scene, cue, dt) : null} />
       </div>
       {valid && intervals.length > 0 && <div className="source-watch-coverage" aria-hidden="true">
