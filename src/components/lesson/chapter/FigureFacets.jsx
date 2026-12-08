@@ -9,7 +9,7 @@ export default function FigureFacets({ figure, state, onPick }) {
       <div className="figure-facets">
         {figure.steps.map((step, i) => (
           <button key={i} type="button" onClick={() => onPick(step.p)} className={`figure-facet ${stepClass(state(i))}`}>
-            <b className="figure-num">{i + 1}</b>
+            <span className="figure-geometry-dot" aria-hidden="true" />
             <span className="min-w-0">
               <span className="figure-node-main">{step.primary}</span>
               {step.secondary && <span className="figure-node-sub">{step.secondary}</span>}

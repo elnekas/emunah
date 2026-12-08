@@ -11,7 +11,7 @@ export default function FigureFlow({ figure, state, onPick }) {
       {figure.steps.map((step, i) => (
         <React.Fragment key={i}>
           <button type="button" onClick={() => onPick(step.p)} className={`figure-node ${stepClass(state(i))} ${chain && i === last ? 'is-conclusion' : ''}`}>
-            <b className="figure-num">{i + 1}</b>
+            <b className="figure-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</b>
             <span className="min-w-0">
               <span className="figure-node-main">{step.primary}</span>
               {step.secondary && <span className="figure-node-sub">{step.secondary}</span>}

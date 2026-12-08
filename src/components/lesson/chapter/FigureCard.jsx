@@ -1,4 +1,5 @@
 import React, { useId } from 'react';
+import { ArrowDown, CircleDot, GitFork, Layers3, MoveHorizontal, Repeat2, Route } from 'lucide-react';
 import '@/styles/lesson-figure-review.css';
 import FigurePairs from '@/components/lesson/chapter/FigurePairs';
 import FigureFlow from '@/components/lesson/chapter/FigureFlow';
@@ -7,12 +8,14 @@ import FigureFacets from '@/components/lesson/chapter/FigureFacets';
 import FigureLevels from '@/components/lesson/chapter/FigureLevels';
 
 const STYLES = { analogy: ['Analogy', 'Analogía'], contrast: ['Comparison', 'Comparación'], chain: ['Reasoning', 'Razonamiento'], stages: ['Sequence', 'Secuencia'], branches: ['Paths', 'Caminos'], facets: ['Perspectives', 'Perspectivas'], levels: ['Layers', 'Capas'] };
+const SYMBOL = { analogy: Repeat2, contrast: MoveHorizontal, chain: Route, stages: ArrowDown, branches: GitFork, facets: CircleDot, levels: Layers3 };
 const BODIES = { analogy: FigurePairs, contrast: FigurePairs, chain: FigureFlow, stages: FigureFlow, branches: FigureBranches, facets: FigureFacets, levels: FigureLevels };
 
 // A source-anchored figure: with `reveal`, each part appears once the reader reaches its paragraph.
 export default function FigureCard({ figure, label, reveal, active, onPick, language }) {
   const titleId = useId();
   const Body = BODIES[figure.kind];
+  const Icon = SYMBOL[figure.kind];
   if (!Body) return null;
   const shown = figure.steps.map((step) => !reveal || step.p <= active);
   const eligible = reveal ? figure.steps.filter((_, i) => shown[i]) : [];
@@ -20,11 +23,11 @@ export default function FigureCard({ figure, label, reveal, active, onPick, lang
   const state = (i) => ({ shown: shown[i], current: reveal && currentBeat >= 0 && figure.steps[i].p === currentBeat });
   const es = language === 'es';
   return (
-    <figure className="figure-card figure-card--reviewed" aria-labelledby={titleId} lang={language}>
-      <p className="figure-kicker">{label}<span className="figure-kind">{STYLES[figure.kind][es ? 1 : 0]}</span></p>
+    <figure className="figure-card figure-card--reviewed" data-kind={figure.kind} aria-labelledby={titleId} lang={language}>
+      <p className="figure-kicker">{label}<span className="figure-kind"><Icon size={13} aria-hidden="true" />{STYLES[figure.kind][es ? 1 : 0]}</span></p>
       <h3 id={titleId} className="figure-title">{figure.title}</h3>
       {figure.caption && <p className="figure-caption">{figure.caption}</p>}
-      <div className="mt-5"><Body figure={figure} state={state} onPick={onPick} /></div>
+      <div className="figure-canvas"><Body figure={figure} state={state} onPick={onPick} language={language} /></div>
       {figure.takeaway && <p className={`figure-takeaway ${shown.every(Boolean) ? '' : 'is-ghost'}`}><span className="figure-takeaway-label">{es ? 'Idea clave' : 'Takeaway'}</span>{figure.takeaway}</p>}
       <p className="figure-hint">
         {reveal
