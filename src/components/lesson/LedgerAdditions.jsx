@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { lessonLedgerAdditions } from '@/data/lesson-ledger-additions';
+import { conceptVisual } from '@/data/concept-visuals';
 import { libraryPath } from '@/data/source-library';
 import FigureCard from '@/components/lesson/chapter/FigureCard';
 
@@ -12,11 +13,14 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
     <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">{es?'Borrador del curso · desde la grabación':'Curriculum draft · from the original recording'}</p>
     {items.map(item=>{
       const [heading,body,...labels]=item[language]||item.en;
+      const visual=conceptVisual(item.concept);
+      const art=visual?.art || item.artwork;
       return <section className="mb-6 last:mb-0" key={item.concept} id={'draft-'+item.concept.toLowerCase().replace('.','-')}>
         <h3 className="mb-2 text-lg font-semibold">{heading}</h3>
-        <div className={item.artwork?'grid gap-4 sm:grid-cols-[1fr_6rem]':'grid gap-3'}>
+        {visual&&art&&<img className="mb-3 aspect-[2/1] w-full rounded-lg object-contain bg-muted" src={art} alt="" loading="lazy" />}
+        <div className={!visual&&art?'grid gap-4 sm:grid-cols-[1fr_6rem]':'grid gap-3'}>
           <p className="text-sm leading-relaxed">{body}</p>
-          {item.artwork&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={item.artwork} alt="" loading="lazy"/>}
+          {!visual&&art&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={art} alt="" loading="lazy"/>}
         </div>
         {item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
           {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}

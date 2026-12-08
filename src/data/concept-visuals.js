@@ -1,0 +1,9 @@
+// One visual identity per teaching concept; renderers can choose a suitable layout.
+export const conceptVisuals = {
+ 'DAAT.R01': { kind:'parallel', art:'/visuals/daat-three-frames.svg' },
+ 'DAAT.E01': { kind:'parallel', art:'/visuals/daat-nested-story.svg' },
+ 'DAAT.E02': { kind:'parallel', art:'/visuals/daat-message.svg' },
+ 'R43.C04': { kind:'branch', art:'/visuals/recording-43-paths.svg' },
+ 'T22.C01': { kind:'contrast', art:'/visuals/recording-22-water.svg' },
+};
+export const conceptVisual = key => Object.hasOwn(conceptVisuals,key) ? conceptVisuals[key] : null;

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 686">
+<title>Three parallel ways to describe the created frame</title>
+<defs><pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".5" fill="#b09b7d" opacity=".48"/></pattern><linearGradient id="sand" x2="1" y2=".9"><stop stop-color="#fff7df"/><stop offset="1" stop-color="#eed4ae"/></linearGradient></defs>
+<rect width="1260" height="686" rx="38" fill="url(#sand)"/><rect width="1260" height="686" rx="38" fill="url(#paper)"/>
+<g fill="#213b39" stroke="#213b39" stroke-width="3"><rect x="69" y="135" width="344" height="364" rx="24"/><rect x="458" y="135" width="344" height="364" rx="24"/><rect x="847" y="135" width="344" height="364" rx="24"/></g>
+<g fill="none" stroke="#f2d6a0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="m145 359 96-66 95 66-95 64zm0-66 96-66 95 66-95 64zm0-66 96-66 95 66-95 64z" transform="translate(0 32)"/>
+<path d="m630 220 88 52v102l-88 52-88-52V272zm-88 52 88 52 88-52m-88 52v102"/>
+<circle cx="1019" cy="323" r="94"/><path d="M1019 256v68l48 25m-48-120v14m0 160v14m-94-94h15m158 0h15"/>
+</g>
+<path d="M186 565h888" stroke="#287873" stroke-width="4" stroke-linecap="round"/><circle cx="630" cy="565" r="11" fill="#287873"/>
+</svg>

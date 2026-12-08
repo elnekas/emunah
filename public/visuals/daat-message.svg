@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 686">
+<title>A series of messages beside an empty picture frame</title>
+<rect width="1260" height="686" rx="38" fill="#f5e1bf"/>
+<path d="M100 465c219 81 438 109 657 68 133-26 261-82 403-167" fill="none" stroke="#dfc19a" stroke-width="29"/>
+<g fill="#204543"><path d="M119 159h466a29 29 0 0 1 29 29v92a29 29 0 0 1-29 29H199l-52 39v-39h-28a29 29 0 0 1-29-29v-92a29 29 0 0 1 29-29z"/>
+<rect x="96" y="373" width="425" height="121" rx="28"/></g>
+<rect x="214" y="297" width="454" height="115" rx="28" fill="#88aba0" stroke="#f5e1bf" stroke-width="8"/>
+<g stroke="#f9edce" stroke-width="12" stroke-linecap="round"><path d="M139 209h240m-240 40h320m-184 98h291m-430 67h208m-208 33h286"/></g>
+<rect x="740" y="134" width="398" height="400" rx="21" fill="#a77453"/><rect x="775" y="169" width="328" height="330" rx="9" fill="#f9e8bf"/><path d="M808 207h262v252H808z" fill="none" stroke="#cba779" stroke-width="4" stroke-dasharray="9 8"/>
+</svg>

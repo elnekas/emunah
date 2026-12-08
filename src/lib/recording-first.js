@@ -1,3 +1,4 @@
+import { conceptVisual } from '../data/concept-visuals.js';
 import { recordingFilms } from '../data/recording-first.js';
 import { buildWatchScenes } from './lesson-watch.js';
 
@@ -81,7 +82,9 @@ export function compileRecordingFilm(recording, lessons) {
     const title=missing ? localized(language,'Visual match still under review','Correspondencia visual en revisión') : b.title;
     const figure=teaching.has(type) ? custom || canonical?.figure : null;
     const diagram=teaching.has(type) ? canonical?.diagram : null;
-    const authoredArt=teaching.has(type)&&Object.hasOwn(artwork,b.artwork) ? {url:artwork[b.artwork],alt:b.artAlt || ''} : null;
+    const referencedArt=typeof b.artwork==='string' && Object.hasOwn(artwork,b.artwork) ? artwork[b.artwork] : undefined;
+    const asset=referencedArt || conceptVisual(b.concept)?.art;
+    const authoredArt=teaching.has(type)&&asset ? {url:asset,alt:b.artAlt || ''} : null;
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
     const cues=(b.visualCues||[]).map(c=>({...c}));

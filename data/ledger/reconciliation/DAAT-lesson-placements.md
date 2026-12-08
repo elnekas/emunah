@@ -8,3 +8,5 @@ The original is private. This file contains only curriculum-level paraphrases an
 | DAAT.E01 | A05 §2 EN/ES | Daat–Emuná 20:02–22:00 and 53:09–55:03 | Nested-story exercise distinguishing a maker within a layer from the source of the whole exercise. Do not show the ultimate source as another object within a frame. |
 
 The repayment example is an alternate opener, not a coverage gap. The paired thought experiments are worth preserving in the original film, not as a duplicate lesson. The 29:12.90–29:47.04 A07 §9 Spanish audio idea is a separate uncut candidate, not an addition to the written ledger. The audio remains private. Exact transcription, attribution, and audience clearance need separate review.
+
+The three draft placements use stable shared visual IDs in `src/data/concept-visuals.js`. The same identifiers serve the private chronological film timeline and the lesson draft inset. Do not copy a private source URL into this public-facing component. Illustrations are original; captions and labels are rendered separately in the lesson language.
