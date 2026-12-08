@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" fill="none">
+<defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#1d233c"/><stop offset=".47" stop-color="#604866"/><stop offset=".51" stop-color="#3b5365"/><stop offset="1" stop-color="#152934"/></linearGradient><radialGradient id="lamp"><stop stop-color="#ffd49c" stop-opacity=".85"/><stop offset="1" stop-color="#ffd49c" stop-opacity="0"/></radialGradient><linearGradient id="reflect" x2="0" y2="1"><stop stop-color="#efc58c" stop-opacity=".55"/><stop offset="1" stop-color="#efc58c" stop-opacity="0"/></linearGradient></defs>
+<rect width="540" height="960" fill="url(#night)"/><ellipse cx="269" cy="398" rx="211" ry="164" fill="url(#lamp)"/>
+<path d="M0 529q81-69 159-55 56 13 113 25 41-20 79-23 85-54 189 48v22H0Z" fill="#202d43"/>
+<circle cx="270" cy="430" r="29" fill="#e6b788"/><path d="M253 531l-30 277h94l-31-277z" fill="url(#reflect)"/>
+<g stroke="#dbac8c" stroke-opacity=".73" stroke-width="1.2"><path d="M67 544q107-26 199 2t205-2M15 577q123-25 247 4t266-5M58 623q108-35 211 0t216-2M0 688q124-35 258 2t282-4M36 772q116-40 226 1t236 0"/></g>
+<g stroke="#84aeab" stroke-opacity=".37"><path d="M0 592h171m187 21h182M0 722h190m168 2h166M20 801h171m165 19h184M0 895h198m172 13h170"/></g>
+</svg>

@@ -3,6 +3,7 @@ import { buildWatchScenes } from './lesson-watch.js';
 
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
+const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
 const localized = (lang,en,es) => lang==='es' ? es : en;
@@ -80,7 +81,7 @@ export function compileRecordingFilm(recording, lessons) {
     const title=missing ? localized(language,'Visual match still under review','Correspondencia visual en revisión') : b.title;
     const figure=teaching.has(type) ? custom || canonical?.figure : null;
     const diagram=teaching.has(type) ? canonical?.diagram : null;
-    const image=mapped ? canonical.image : null;
+    const image=mapped ? canonical.image : teaching.has(type)&&Object.hasOwn(artwork,b.artwork) ? {url:artwork[b.artwork],alt:''} : null;
     const duration=b.end-b.start;
     const cues=(b.visualCues||[]).map(c=>({...c}));
     return {id:b.id,start:b.start,end:b.end,key:b.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,
