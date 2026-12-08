@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import useStudyLink from '@/hooks/useStudyLink';
 import { base44 } from '@/api/base44Client';
 import SourceReferenceCard from '@/components/home/SourceReferenceCard';
 import { classMeta, libraryPath, linkedLessons } from '@/data/source-library';
 
 export default function HomeSources({ isAdmin = false }) {
   const [params] = useSearchParams();
+  const studyLink = useStudyLink();
   const lesson = params.get('lesson');
   const sourceKey = params.get('source');
   const seek = params.get('t');
@@ -27,9 +29,9 @@ export default function HomeSources({ isAdmin = false }) {
   const publicFull = state.lessons.filter(l => /^https?:\/\//.test(l.audio_url || ''));
   return <><h2 className="sec-heading">Source Library</h2>
     {(lesson || sourceKey) && <div className="mb-4 flex flex-wrap gap-4 text-sm">
-      <Link className="underline underline-offset-2" to={libraryPath()}>All sources</Link>
-      {lesson && <Link className="underline underline-offset-2" to={'/lesson/' + lesson}>Back to lesson</Link>}
-      {sourceKey && lesson && <Link className="underline underline-offset-2" to={libraryPath({ lesson })}>All sources for this lesson</Link>}
+      <Link className="underline underline-offset-2" to={studyLink(libraryPath())}>All sources</Link>
+      {lesson && <Link className="underline underline-offset-2" to={studyLink('/lesson/' + lesson)}>Back to lesson</Link>}
+      {sourceKey && lesson && <Link className="underline underline-offset-2" to={studyLink(libraryPath({ lesson }))}>All sources for this lesson</Link>}
     </div>}
     {state.loading ? <p role="status" className="text-muted-foreground">Loading sources…</p> : state.error ? <p role="alert" className="text-destructive">{state.error}</p> : <>
       <p className="sec-sub">{filtered.length} source {filtered.length === 1 ? 'reference' : 'references'}{lesson && !sourceKey ? ' · ' + (lessons.get(lesson)?.title_en || lesson) : ''}</p>
