@@ -1,42 +1,71 @@
 import React from 'react';
-import ReactMarkdown from 'react-markdown';
+import { Sparkles } from 'lucide-react';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
-import Diagram from '@/components/lesson/Diagram';
 
-export default function LessonWatchScene({ scene, index, total, language }) {
-  const es = language === 'es';
-  const fig = scene.figure;
-  const paired = (fig?.kind === 'analogy' || fig?.kind === 'contrast') && fig?.columns?.length === 2;
-  const steps = fig?.kind === 'levels' ? [...fig.steps].reverse() : fig?.steps;
-  return (
-    <article className="lesson-watch-scene" key={index} lang={language}>
-      <header className="lesson-watch-scenehead">
-        <p className="lesson-watch-eyebrow">{es ? 'Sección' : 'Section'} {String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</p>
-        <h3>{scene.heading}</h3>
-      </header>
-      {scene.image?.url && <figure className="lesson-watch-art">
-        <Image className="lesson-watch-image" src={scene.image.url} alt={scene.image.alt || scene.image.caption || ''} fittingType="fit" />
-        {scene.image.caption && <figcaption>{scene.image.caption}</figcaption>}
-      </figure>}
-      {fig && <figure className="lesson-watch-diagram">
-        <figcaption><strong>{fig.title}</strong>{fig.caption && <span>{fig.caption}</span>}</figcaption>
-        {fig.center && <p className="lesson-watch-diagramcenter">{fig.center}</p>}
-        {paired ? <table className="lesson-watch-table">
-          <thead><tr>{fig.columns.map((label, i) => <th key={i} scope="col">{label}</th>)}</tr></thead>
-          <tbody>{steps.map((step, i) => <tr key={i}><td>{step.primary}</td><td>{step.secondary}</td></tr>)}</tbody>
-        </table> : <ol data-kind={fig.kind} data-arrangement={fig.arrangement}>{steps.map((step, i) => <li key={i}>
-          <span className="lesson-watch-stepno" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-          <div><b>{step.primary}</b>{step.secondary && <span>{step.secondary}</span>}
-            {i < steps.length - 1 && (fig.kind === 'chain' || fig.kind === 'stages') && <small className="lesson-watch-connector">{step.connector || '↓'}</small>}</div>
-        </li>)}</ol>}
-        {fig.takeaway && <p className="lesson-watch-takeaway">{fig.takeaway}</p>}
-      </figure>}
-      {scene.diagram && !fig && <Diagram diagramJson={scene.diagram.diagram_json} diagramUrl={scene.diagram.diagram_url} caption={scene.diagram.diagram_caption} />}
-      {scene.body && <details className="lesson-watch-reading" open={!scene.clip ? true : undefined}>
-        <summary>{es ? 'Leer el texto de la sección' : 'Read section text'}</summary>
-        <p className="lesson-watch-textnote">{es ? 'Texto de la lección, no subtítulos sincronizados.' : 'Lesson text, not synchronized captions.'}</p>
-        <div className="prose-emunah"><ReactMarkdown>{scene.body}</ReactMarkdown></div>
-      </details>}
-    </article>
-  );
+const t = (language, en, es) => language === 'es' ? es : en;
+
+function SceneDiagram({ figure, highlight }) {
+  const pair = ['analogy', 'contrast'].includes(figure.kind) && figure.columns?.length === 2;
+  const steps = figure.kind === 'levels' ? [...figure.steps].reverse() : figure.steps;
+  const flow = ['chain', 'stages'].includes(figure.kind);
+  if (pair) return <div className="explainer-comparison">
+    {figure.columns.map((column, i) => <div key={i} className="explainer-diagram-column">
+      <strong>{column}</strong>
+      {steps.map((step, j) => <p key={j}>{i === 0 ? step.primary : step.secondary}</p>)}
+    </div>)}
+  </div>;
+  return <div className="explainer-diagram" data-flow={flow} data-count={steps.length}>
+    {steps.map((step, i) => <div className="explainer-diagram-unit" key={i}>
+      <div className="explainer-node" data-highlight={i === highlight} data-dim={highlight != null && i !== highlight} style={{ '--beat': i }}>
+        <span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><strong>{step.primary}</strong>
+      </div>
+      {flow && i + 1 !== steps.length && <span className="explainer-arrow" aria-hidden="true">→</span>}
+    </div>)}
+  </div>;
+}
+
+function Motif({ variant }) {
+  return <svg className="explainer-motif" data-variant={variant || 'ripple'} aria-hidden="true" viewBox="0 0 340 270" fill="none">
+    <ellipse cx="170" cy="135" rx="130" ry="65" transform="rotate(-24 170 135)" />
+    <ellipse cx="170" cy="135" rx="130" ry="65" transform="rotate(24 170 135)" />
+    <circle cx="170" cy="135" r="100" />
+    <circle cx="170" cy="135" r="71" />
+    <circle cx="170" cy="135" r="43" />
+    <circle cx="170" cy="135" r="9" className="explainer-core" />
+    <circle cx="280" cy="89" r="4" className="explainer-core" />
+    <circle cx="75" cy="193" r="5" className="explainer-core" />
+  </svg>;
+}
+
+export default function LessonWatchScene({ scene, cue, title, index, total, language }) {
+  const reduce = useReducedMotion();
+  const fig = cue?.labels
+    ? { kind: cue.flow ? 'chain' : 'group', steps: cue.labels.map(primary => ({ primary })) }
+    : scene.figure;
+  const kind = cue?.view || (scene.image?.url && fig ? 'both' : scene.image?.url ? 'art' : fig ? 'diagram' : 'idea');
+  const showFigure = (kind === 'diagram' || kind === 'both') && fig?.steps?.length;
+  const showArt = (kind === 'art' || kind === 'both') && scene.image?.url;
+  const words = cue?.text || scene.heading || title;
+  const transform = reduce ? {} : { y: 9, scale: .995 };
+  return <div className="explainer-screen" lang={language}>
+    <div className="explainer-screen-top">
+      <span><Sparkles size={13} aria-hidden="true" /> {t(language, 'EMUNAH · VISUAL LESSON', 'EMUNAH · LECCIÓN VISUAL')}</span>
+      <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>
+    </div>
+    <AnimatePresence initial={false}>
+      <motion.article key={index + ':' + (cue?.at ?? 0)} className="explainer-frame" data-view={showFigure && showArt ? 'both' : showFigure ? 'diagram' : showArt ? 'art' : 'idea'}
+        initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }}
+        transition={{ duration: reduce ? 0 : .48, ease: [.2,.7,.25,1] }}>
+        <div className="explainer-title">
+          {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
+          <h3>{words}</h3>
+        </div>
+        {showFigure && <SceneDiagram figure={fig} highlight={cue?.highlight} />}
+        {showArt && <figure className="explainer-art"><Image src={scene.image.url} alt={scene.image.alt || scene.image.caption || ''} fittingType="fit" /></figure>}
+        {!showFigure && !showArt && <Motif variant={cue?.variant} />}
+        {cue?.note && <p className="explainer-note">{cue.note}</p>}
+      </motion.article>
+    </AnimatePresence>
+  </div>;
 }

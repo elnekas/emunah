@@ -1,3 +1,4 @@
+import { explainerCues } from '../data/lesson-explainer-cues.js';
 import { splitArticle } from './article-parts.js';
 import { getStructuredHeading, getStructuredSections } from './lesson-content.js';
 import { teachingSectionClips } from './section-audio.js';
@@ -34,7 +35,11 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
     const vision = matchedVisual ? getChapterVisual(matchedVisual, language) : undefined;
     const matchingStructured = !article.sections.length ? structured[i] :
       structured.find(entry => headingKey(getStructuredHeading(entry, language)) === headingKey(part.heading));
+    const clip = clips[i] || null;
+    const authored = explainerCues[clip?.section_key];
+    const cues = authored && Math.abs(authored.duration - clip.duration_seconds) < 0.45 ? authored.beats : [];
     return {
+      cues,
       heading: part.heading,
       body: part.body || '',
       image: vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),

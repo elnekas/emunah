@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { nextWatchIndex } from '@/lib/lesson-watch';
@@ -8,11 +8,21 @@ const timeLabel = seconds => {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 };
 
-export default function LessonWatchPlayer({ scenes, language }) {
+export default function LessonWatchPlayer({ scenes, language, title }) {
   const es = language === 'es'; const t = (en, sp) => es ? sp : en;
   const element = useRef(null); const current = useRef(0); const command = useRef(0);
   const [index, setIndex] = useState(0); const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0); const [duration, setDuration] = useState(0);
+  const pending = useRef(null);
+  const cueTrack = useMemo(() => {
+    let total = 0;
+    const starts = scenes.map(item => {
+      const start = total;
+      total += item.clip?.duration_seconds || 0;
+      return start;
+    });
+    return { starts, total };
+  }, [scenes]);
   const [done, setDone] = useState(false); const [error, setError] = useState('');
 
   const scene = scenes[index];
@@ -21,11 +31,12 @@ export default function LessonWatchPlayer({ scenes, language }) {
     return () => { ++command.current; media?.pause(); };
   }, []);
   if (!scene) return null;
-  const playAt = (idx, autoplay, reset = true) => {
+  const playAt = (idx, autoplay, reset = true, startTime = 0) => {
     const next = scenes[idx]; const audio = element.current; if (!next || !audio) return;
     const epoch = ++command.current;
     if (reset) {
-      audio.pause(); setPlaying(false); setTime(0); setDuration(0);
+      audio.pause(); setPlaying(false); setTime(startTime); setDuration(0);
+      pending.current = startTime || null;
       current.current = idx; setIndex(idx);
       if (next.clip) { audio.src = next.clip.clip_url; }
       else { audio.removeAttribute('src'); audio.load(); }
@@ -54,12 +65,27 @@ export default function LessonWatchPlayer({ scenes, language }) {
     playAt(index, true, audio.ended || audio.getAttribute('src') !== scene.clip.clip_url);
   };
   const length = duration || scene.clip?.duration_seconds || 0;
+  const lessonNow = Math.min(cueTrack.total, cueTrack.starts[index] + time);
+  const cue = scene.cues?.findLast(beat => beat.at <= time + 0.04);
+  const seekLesson = value => {
+    const at = Math.min(Math.max(0, value), Math.max(0, cueTrack.total - .03));
+    const idx = scenes.findLastIndex((item, i) => item.clip && cueTrack.starts[i] <= at);
+    if (idx < 0) return;
+    const local = at - cueTrack.starts[idx];
+    if (idx === current.current && element.current.readyState >= 1 && !done) {
+      const seek = Math.min(local, element.current.duration);
+      element.current.currentTime = seek; setTime(seek);
+    } else playAt(idx, playing, true, local);
+  };
   const state = done ? t('End of lesson', 'Fin de la lección') :
-    !scene.clip ? t('No audio for this section. Read the text or continue.', 'Esta sección no tiene audio. Lee el texto o continúa.') :
+    !scene.clip ? t('No narration for this scene yet.', 'Esta escena aún no tiene narración.') :
     error;
   const playLabel = done ? t('Replay lesson', 'Repetir la lección') : playing ? t('Pause', 'Pausar') : !scene.clip ? t('Continue', 'Continuar') : t('Play', 'Reproducir');
   return (
     <div className="lesson-watch-layout">
+      <div className="lesson-watch-stage">
+        <LessonWatchScene scene={scene} cue={cue} title={title} index={index} total={scenes.length} language={language} />
+      </div>
       <div className="lesson-watch-progress" role="group" aria-label={t('Lesson sections', 'Secciones de la lección')}>
         {scenes.map((item, i) => <button key={i} type="button" className="lesson-watch-marker" data-past={i < index} data-voiced={!!item.clip}
           aria-current={i === index ? 'step' : undefined} aria-label={(i + 1) + '. ' + (item.heading || t('Section', 'Sección')) + (!item.clip ? t(' (no audio)', ' (sin audio)') : '')}
@@ -76,20 +102,24 @@ export default function LessonWatchPlayer({ scenes, language }) {
           </button>
           <button type="button" aria-label={t('Next section', 'Sección siguiente')} disabled={index >= scenes.length - 1} onClick={() => playAt(index + 1, playing)}><ChevronRight aria-hidden="true" size={21} /></button>
         </div>
-        {scene.clip && <label className="lesson-watch-seek">
-          <span className="sr-only">{t('Seek within section', 'Posición en el audio')}</span>
-          <input type="range" min="0" max={length || 1} step="0.25" disabled={!duration} value={Math.min(time, length)} onChange={e => { element.current.currentTime = Number(e.target.value); setTime(Number(e.target.value)); }} />
-          <span className="lesson-watch-time">{timeLabel(time)} / {timeLabel(length)}</span>
+        {cueTrack.total > 0 && <label className="lesson-watch-seek">
+          <span className="sr-only">{t('Seek through the lesson', 'Posición en la lección')}</span>
+          <input type="range" min="0" max={cueTrack.total} step="0.25" value={done ? cueTrack.total : lessonNow} onChange={e => seekLesson(Number(e.target.value))} />
+          <span className="lesson-watch-time">{timeLabel(done ? cueTrack.total : lessonNow)} / {timeLabel(cueTrack.total)}</span>
         </label>}
         <p className="lesson-watch-status" role="status">{state}</p>
       </div>
-      <div className="lesson-watch-stage">
-        <LessonWatchScene key={index} scene={scene} index={index} total={scenes.length} language={language} />
-      </div>
       {/* No timing-aligned caption track is available. The lesson text is labeled above. */}
       <audio ref={element} preload="metadata" onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)} onTimeUpdate={e => setTime(e.currentTarget.currentTime)}
-        onLoadedMetadata={e => setDuration(e.currentTarget.duration)}
+        onPause={() => setPlaying(false)} onTimeUpdate={e => { if (pending.current == null) setTime(e.currentTarget.currentTime); }}
+        onLoadedMetadata={e => {
+          const audio = e.currentTarget;
+          setDuration(audio.duration);
+          if (pending.current != null) {
+            audio.currentTime = Math.min(pending.current, audio.duration);
+            pending.current = null;
+          }
+        }}
         onEnded={() => { setPlaying(false); advance(true); }}
         onError={() => { if (scenes[current.current]?.clip) { setPlaying(false); setError(t('Audio could not load. You can read or move on.', 'No se pudo cargar el audio. Puedes leer o continuar.')); } }} />
     </div>
