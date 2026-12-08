@@ -31,7 +31,7 @@ export default function SourceReferenceCard({ source, lessonsByKey, isAdmin }) {
           ))}
         </ul>
       )}
-      {<SourceWatch sourceKey={source.transcript_key} title={title} language={language} seconds={meta?.seconds} lessons={lessonsByKey} />}
+      <SourceWatch sourceKey={source.transcript_key} title={title} language={language} seconds={meta?.seconds} lessons={lessonsByKey} />
       {driveId && <a className="mt-3 inline-block text-sm underline underline-offset-2" href={'https://drive.google.com/file/d/' + driveId + '/view'} target="_blank" rel="noopener noreferrer">Open private original in Drive</a>}
     </article>
   );
