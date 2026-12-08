@@ -1,4 +1,5 @@
 .site-navigation{position:fixed;inset:0 0 auto;height:52px;z-index:40;border-bottom:1px solid hsl(var(--ig-bdr,var(--border)));background:hsl(var(--ig-bg2,var(--background))/.95);color:hsl(var(--ig-tx,var(--foreground)));backdrop-filter:blur(12px)}
+#study-main{scroll-margin-top:64px}
 .site-navigation-inner{height:100%;max-width:1450px;display:flex;align-items:center;gap:clamp(.32rem,2vw,1.45rem);margin:auto;padding:0 clamp(.45rem,3vw,1.75rem)}
 .site-navigation-brand{flex:none;display:flex;align-items:center;gap:.42rem;font:650 clamp(1rem,2.8vw,1.23rem)/1 var(--font-heading,Georgia),serif;letter-spacing:-.025em;text-decoration:none;color:inherit}
 .site-navigation-mark{width:.54rem;height:.54rem;border:1px solid hsl(var(--ig-gold,var(--accent)));transform:rotate(45deg)}

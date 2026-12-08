@@ -41,10 +41,10 @@
 .study-hero h1,.study-index-header h1,.study-section-heading h2{
   font-family:var(--font-heading);font-weight:580;line-height:.99;letter-spacing:-.027em;margin:0;text-wrap:balance;
 }
-.study-hero h1{font-size:clamp(2.7rem,5.25vw,5rem);max-width:13ch}
+.study-hero h1{font-size:clamp(2.7rem,5.25vw,5rem);max-width:min(100%,9em)}
 .study-hero h1 em{font-weight:550;color:#fff0c4}
 .study-deck{
-  line-height:1.48;font-size:clamp(.96rem,1.45vw,1.16rem);max-width:31ch;
+  line-height:1.48;font-size:clamp(.96rem,1.45vw,1.16rem);max-width:min(100%,24rem);
   margin:0;padding-left:.8rem;border-left:2px solid #e8dcff;
 }
 .study-hero-actions{display:flex;flex-wrap:wrap;gap:10px}
@@ -129,7 +129,7 @@
 @media(max-width:720px){
   .study-hero{grid-template-columns:1fr;margin-top:14px;border-radius:18px}
   .study-hero-copy{padding:21px 20px 23px;gap:.65rem}
-  .study-hero h1{font-size:clamp(2.4rem,9.6vw,3.85rem);max-width:16ch}
+  .study-hero h1{font-size:clamp(2.4rem,9.6vw,3.85rem);max-width:min(100%,10em)}
   .study-hero-art{min-height:0;padding:10px 12px 9px}
   .study-hero-asset{min-height:clamp(174px,51vw,297px)}
   .study-views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}

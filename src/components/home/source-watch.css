@@ -63,3 +63,38 @@
   .source-watch-screen .reel-visual-options button{min-height:29px}
   .source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title h3{font-size:clamp(1.05rem,4.4dvh,1.45rem)}
 }
+
+/* Same parchment, ink and indigo as the lesson player, not a second theme. */
+.source-watch-launch {
+  color:hsl(var(--gold));background:hsl(var(--bg));border-color:hsl(var(--gold) / .4);
+  border-radius:.75rem;
+}
+.source-watch-launch:hover {background:hsl(var(--gold) / .09);box-shadow:none}
+.source-watch-screen .explainer-brand {
+  font-family:var(--font-display,Georgia,serif);font-size:1.05rem;
+  font-weight:650;letter-spacing:.035em;
+}
+.source-watch-index,.source-watch-cues {
+  background:var(--cinema-control);border-color:var(--cinema-border);
+}
+.source-watch-cues li+li {border-color:var(--cinema-border)}
+.source-watch-screen .source-overview-button {
+  border-color:var(--cinema-border);background:hsl(237 76% 86% / .1);
+}
+.source-watch-coverage {background:var(--reel-rail)}
+.source-watch-coverage span {background:hsl(237 76% 86% / .66)}
+.source-watch-coverage span[data-kind=unreviewed] {
+  background:repeating-linear-gradient(90deg,hsl(230 36% 88% / .5) 0 3px,transparent 3px 6px);
+}
+.source-watch-coverage span[data-kind=noninstructional] {background:hsl(230 36% 88% / .36)}
+.source-watch-coverage span[data-kind=ledger-gap] {background:hsl(163 49% 73%)}
+.source-watch-coverage span[data-current=true] {background:var(--reel-accent)}
+.source-watch-screen .explainer-screen[data-spotlight=true] .reel-image-layer img {filter:blur(19px) brightness(.64)}
+.source-watch-screen .explainer-spotlight {
+  border-color:var(--cinema-border);background:var(--cinema-night-deep);
+  box-shadow:0 8px 22px hsl(237 32% 9% / .33);
+}
+.source-watch-screen .explainer-spotlight img {filter:none}
+.source-watch-screen .explainer-screen[data-view=art] .reel-film {
+  background:linear-gradient(180deg,hsl(237 32% 9% / .54),transparent 19%,transparent 70%,hsl(237 32% 9% / .78) 92%,var(--cinema-night-deep));
+}

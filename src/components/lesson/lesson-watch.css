@@ -136,3 +136,107 @@
  .explainer-frame[data-view=diagram] .explainer-title h3{font-size:clamp(1.14rem,4.9dvh,1.58rem)}
  .explainer-frame{padding-top:calc(var(--reel-top) + 5.05rem)}
 }
+
+/* Theater is an extension of the lesson page; artwork keeps its original palette. */
+.lesson-watch-entry {
+  --watch-accent:hsl(var(--gold));
+  --watch-ui:var(--font-body,Inter,sans-serif);
+  font-family:var(--watch-ui);
+}
+.lesson-watch-launch {
+  border-radius:.75rem;
+  font-weight:650;
+  padding-inline:.36rem 1rem;
+}
+.lesson-watch-play-icon {background:var(--watch-accent);color:white}
+.lesson-watch-presentation {
+  --cinema-paper:hsl(40 37% 96%);
+  --cinema-ink:hsl(232 28% 18%);
+  --cinema-indigo:hsl(241 66% 50%);
+  --cinema-night:hsl(236 28% 14%);
+  --cinema-night-deep:hsl(237 32% 9%);
+  --cinema-control:hsl(236 28% 13% / .9);
+  --cinema-border:hsl(232 42% 89% / .32);
+  --reel-ink:hsl(40 37% 98%);
+  --reel-muted:hsl(234 33% 90%);
+  --reel-accent:hsl(237 100% 83%);
+  --reel-rail:hsl(232 44% 91% / .35);
+  background:
+    radial-gradient(ellipse at 50% 48%, color-mix(in srgb,hsl(var(--bg)),hsl(var(--gold)) 12%), hsl(var(--bg)) 71%);
+}
+.lesson-watch-layout {box-shadow:0 0 0 1px hsl(var(--ink) / .12),0 0 42px hsl(236 28% 14% / .19)}
+.lesson-watch-stage,.explainer-screen {background:radial-gradient(ellipse at 50% 28%,hsl(237 26% 24%),var(--cinema-night) 65%,var(--cinema-night-deep))}
+.explainer-exit,.lesson-watch-language,.explainer-screen-top,.reel-visual-options {
+  border-color:var(--cinema-border);background:var(--cinema-control);
+}
+.explainer-exit {border-radius:.7rem}
+.explainer-brand {
+  font-family:var(--font-display,Georgia,serif);font-size:1.16rem;font-weight:650;
+  letter-spacing:.035em;line-height:1;white-space:nowrap;text-transform:none;
+  text-shadow:0 1px 8px var(--cinema-night-deep);
+}
+.lesson-watch-language button[aria-pressed=true],.reel-visual-options button[aria-pressed=true] {
+  color:var(--cinema-ink);background:var(--cinema-paper);
+}
+.reel-film {
+  background:linear-gradient(180deg,hsl(237 32% 9% / .68),transparent 22%,transparent 49%,hsl(237 32% 9% / .22) 62%,hsl(237 32% 9% / .91) 87%,var(--cinema-night-deep));
+}
+.explainer-screen[data-view=art] .reel-film {
+  background:linear-gradient(180deg,hsl(237 32% 9% / .56),transparent 19%,transparent 69%,hsl(237 32% 9% / .78) 93%,var(--cinema-night-deep));
+}
+.explainer-screen[data-view=diagram] .reel-film {
+  background:linear-gradient(180deg,hsl(237 32% 9% / .73),hsl(237 32% 9% / .68) 39%,hsl(237 32% 9% / .79) 74%,var(--cinema-night-deep));
+}
+.explainer-screen[data-view=diagram] .reel-image-layer img {filter:blur(15px) brightness(.74)}
+.explainer-title::before {width:2.3rem;box-shadow:none}
+.explainer-title h3 {font-weight:600;letter-spacing:-.022em;text-shadow:0 2px 10px hsl(237 32% 9% / .6)}
+.explainer-kicker {letter-spacing:.105em;font-weight:650}
+.explainer-motif {color:var(--reel-accent)}
+.explainer-visual::before {background:none}
+.explainer-visual .diag-frame {background:var(--cinema-paper)}
+.lesson-watch-marker[data-past=true]::before,.lesson-watch-marker[aria-current=step]::before {
+  background:hsl(237 76% 86% / .58);
+}
+.lesson-watch-transport button:not(:disabled):hover {background:hsl(237 76% 86% / .21)}
+.lesson-watch-transport .lesson-watch-primary {background:var(--cinema-paper);color:var(--cinema-indigo)}
+.lesson-watch-transport .lesson-watch-primary:not(:disabled):hover {background:var(--reel-accent);color:var(--cinema-ink)}
+.lesson-watch-status {background:var(--cinema-control);border-color:var(--cinema-border)}
+.explainer-node,.explainer-diagram-column {background:hsl(238 55% 82% / .13);border-color:var(--cinema-border);color:var(--reel-ink)}
+.explainer-node[data-highlight=true] {background:var(--reel-accent);color:var(--cinema-ink)}
+.explainer-arrow,.explainer-node>span {color:var(--reel-accent)}
+.explainer-node[data-highlight=true]>span {color:var(--cinema-ink)}
+
+/* Diagrams stay on paper so teaching labels never compete with a photograph. */
+.lesson-watch-presentation .explainer-visual :is(.leed-diagram,.explainer-diagram,.explainer-comparison) {
+  width:100%;padding:clamp(.66rem,3.1cqw,1.1rem);
+  border:1px solid hsl(39 25% 85%);border-radius:.8rem;
+  background:var(--cinema-paper);box-shadow:0 7px 22px hsl(237 32% 9% / .24);
+}
+.lesson-watch-presentation .leed-diagram {
+  --leed-ink:var(--cinema-ink);
+  --leed-gold:var(--cinema-indigo);
+  --leed-soft:hsl(234 16% 27%);
+  --leed-line:hsl(239 30% 62% / .55);
+  --leed-field:hsl(239 36% 89% / .62);
+}
+.lesson-watch-presentation .leed-diagram :is(.leed-title,.leed-relation-head,.leed-hub) {
+  font-family:var(--watch-ui);font-weight:665;
+}
+.lesson-watch-presentation .leed-diagram [data-state=quiet] {color:var(--leed-soft)}
+.lesson-watch-presentation .leed-diagram [data-state=active] :is(.leed-node,.leed-shaft,strong) {
+  background-color:hsl(240 66% 91%);border-color:hsl(240 48% 60%);box-shadow:none;
+}
+.lesson-watch-presentation .leed-diagram :is(.leed-shaft,.leed-portico li[data-state=active] .leed-shaft) {
+  background-image:repeating-linear-gradient(90deg,hsl(241 40% 49% / .09) 0 1px,transparent 1px 23%);
+}
+.lesson-watch-presentation .leed-diagram .leed-shaft::before,
+.lesson-watch-presentation .leed-diagram .leed-shaft::after {background:var(--leed-line)}
+.lesson-watch-presentation .leed-diagram .leed-portico li[data-state=quiet] .leed-shaft {color:var(--leed-soft)}
+.lesson-watch-presentation .explainer-visual :is(.explainer-node,.explainer-diagram-column) {
+  background:hsl(240 32% 93%);border-color:hsl(239 29% 70%);color:var(--cinema-ink);
+}
+.lesson-watch-presentation .explainer-visual .explainer-node[data-highlight=true] {background:hsl(241 68% 86%);color:var(--cinema-ink)}
+.lesson-watch-presentation .explainer-visual :is(.explainer-arrow,.explainer-node>span) {color:var(--cinema-indigo)}
+@media(max-height:480px) and (orientation:landscape) {
+  .lesson-watch-presentation .explainer-visual :is(.leed-diagram,.explainer-diagram,.explainer-comparison) {padding:.4rem .55rem}
+}
