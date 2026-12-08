@@ -151,3 +151,15 @@
 .lesson-atlas-mobile-scene { position:relative; background:linear-gradient(145deg,hsl(var(--ig-gold) / .1),transparent 13rem),hsl(var(--ig-bg2)); }
 .lesson-atlas-mobile-kicker { display:flex; gap:.65rem; align-items:center; font-size:.7rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:hsl(var(--ig-tx2)); }
 @media (prefers-reduced-motion: reduce) { .lesson-atlas-overview * { transition:none !important; } }
+/* A20: align each dimension to the two commandments without repeated row headers. */
+.figure-card--reviewed .figure-pillar-map{display:grid;border:1px solid var(--atlas-border);background:var(--atlas-paper);border-radius:15px;overflow:hidden}
+.figure-card--reviewed .figure-pillar-map-head,.figure-card--reviewed .figure-pillar-row{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.4fr);text-align:start}
+.figure-card--reviewed .figure-pillar-map-head{padding:.58rem .72rem;gap:.65rem;background:var(--atlas-tint);font-size:.67rem;color:var(--atlas-ink);font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.figure-card--reviewed .figure-pillar-row{min-height:52px;align-items:stretch;width:100%;border-top:1px solid var(--atlas-border);transition:background-color .2s}
+.figure-card--reviewed .figure-pillar-row:hover{background:var(--atlas-tint)}
+.figure-card--reviewed .figure-pillar-row:focus-visible{outline-offset:-3px}
+.figure-card--reviewed .figure-pillar-axis,.figure-card--reviewed .figure-pillar-pair{display:flex;align-items:center;gap:.52rem;padding:clamp(.52rem,2.8cqi,.82rem) .63rem;min-width:0;overflow-wrap:anywhere}
+.figure-card--reviewed .figure-pillar-axis{background:var(--atlas-tint);border-inline-end:1px solid var(--atlas-border);color:var(--atlas-ink);font-size:clamp(.78rem,4.2cqi,.95rem);line-height:1.2}
+.figure-card--reviewed .figure-pillar-axis svg{flex:none;width:clamp(14px,5cqi,21px);color:var(--atlas-accent)}
+.figure-card--reviewed .figure-pillar-pair{font-size:clamp(.82rem,4.15cqi,1rem);line-height:1.34}
+@container (max-width:290px){.figure-card--reviewed .figure-pillar-axis{gap:.29rem}.figure-card--reviewed .figure-pillar-axis,.figure-card--reviewed .figure-pillar-pair{padding-inline:.41rem}}
