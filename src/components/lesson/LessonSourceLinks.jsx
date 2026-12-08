@@ -5,10 +5,10 @@ import { classMeta, libraryPath, sourcesForLesson } from '@/data/source-library'
 import { sourceTitle } from '@/data/source-titles';
 
 export default function LessonSourceLinks({ lessonKey, language }) {
+  const studyLink = useStudyLink();
   const keys = sourcesForLesson(lessonKey);
   if (!keys.length) return null;
   const es = language === 'es';
-  const studyLink = useStudyLink();
   return (
     <details className="mt-6 border-t border-border pt-3 pb-2 text-sm text-muted-foreground">
       <summary className="w-fit cursor-pointer rounded-sm font-medium focus-visible:outline focus-visible:outline-offset-4">
