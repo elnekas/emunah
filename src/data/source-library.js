@@ -525,9 +525,10 @@ export function sourcesForLesson(key) {
     ...Object.keys(legacyLessonLinks).filter(source => legacyLessonLinks[source].includes(key))
   ];
 }
-export const libraryPath = ({lesson, source} = {}) => {
+export const libraryPath = ({lesson, source, time} = {}) => {
   const query = new URLSearchParams({view: 'sources'});
   if (lesson) query.set('lesson', lesson);
   if (source) query.set('source', source);
+  if (source && Number.isFinite(time) && time>=0) query.set('t',String(Math.round(time*100)/100));
   return '/' + '?' + query;
 };

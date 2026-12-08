@@ -24,3 +24,8 @@
 .source-watch-screen .source-overview-button{display:block;width:fit-content;min-height:35px;margin:.15rem 0 .55rem;padding:.35rem .65rem;border-radius:99px;border:1px solid #fff2d54f;background:#f3d9a915;color:var(--reel-accent)}
 .source-watch-screen .explainer-screen-top{max-width:100%;letter-spacing:.10em}
 .source-watch-screen .explainer-frame[data-view=diagram] .explainer-title h3{font-size:clamp(1.28rem,6.9cqw,2.52rem)}
+.source-watch-coverage span[data-kind=unreviewed]{background:repeating-linear-gradient(90deg,#e0c4a04d 0 3px,transparent 3px 6px)}
+.source-watch-coverage span[data-kind=noninstructional]{background:#d7bf9d45}
+.source-watch-coverage span[data-kind=ledger-gap]{background:#a8c4bd}
+.source-watch-coverage span[data-current=true]{outline:1px solid var(--reel-accent);outline-offset:-1px}
+.source-film-status{margin:.35rem 0 .75rem;line-height:1.35;color:var(--reel-muted)}
