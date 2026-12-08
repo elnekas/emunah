@@ -1,6 +1,8 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { WatchChrome, WatchLaunch, WatchTransport } from '@/components/lesson/WatchChrome';
+import SourceTorahMentions from '@/components/home/SourceTorahMentions';
+import { citationsForRecording } from '@/lib/torah-citations';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
 import { diagramProgressAt, sectionVisualAt } from '@/lib/lesson-watch';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
@@ -30,6 +32,9 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   const [playing, setPlaying] = useState(false);
   const [message, setMessage] = useState('');
   const [indexOpen, setIndexOpen] = useState(false);
+  const [sourcesOpen, setSourcesOpen] = useState(false);
+  const sourcesButton = useRef(null);
+  const citations = useMemo(() => citationsForRecording(sourceKey), [sourceKey]);
   const [overviewOnly, setOverviewOnly] = useState(false);
   const [viewChoice, setViewChoice] = useState(null);
   const intervals = useMemo(() => filmAudit?.ok ? (compileRecordingFilm(film, lessonMap) || []) : sourceIntervals(sourceKey, lessonMap), [sourceKey,lessonMap,film,filmAudit]);
@@ -84,7 +89,9 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   return <section id="source-watch-presentation" className="lesson-watch-entry lesson-watch-presentation source-watch-screen" role="dialog" aria-modal="true" aria-label={title} lang={language}>
     <WatchChrome closeRef={closeRef} onClose={close} closeLabel={t('Back to Source Library', 'Volver a la biblioteca')}
       typeLabel={t('Original class', 'Clase original')}>
-      <button type="button" className="watch-scenes-button" onClick={() => setIndexOpen(v => !v)} aria-expanded={indexOpen}
+      {citations.length > 0 && <button ref={sourcesButton} type="button" className="watch-scenes-button" onClick={() => { setIndexOpen(false); setSourcesOpen(v => !v); }}
+        aria-expanded={sourcesOpen} aria-controls={sourcesOpen ? 'source-watch-torah' : undefined}>{t('Sources', 'Fuentes')}</button>}
+      <button type="button" className="watch-scenes-button" onClick={() => { setSourcesOpen(false); setIndexOpen(v => !v); }} aria-expanded={indexOpen}
         aria-controls={indexOpen ? 'source-watch-cue-list' : undefined}>{t('Scenes', 'Escenas')}</button>
     </WatchChrome>
     <div className="lesson-watch-layout" style={{'--reel-motion':playing ? 'running' : 'paused'}}>
@@ -109,6 +116,8 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
         </label>
         <p className="lesson-watch-status" role="status">{message}</p>
       </div>
+      {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
+        onSeek={at => { seek(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
         <header>{resolvedFilm ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
         {resolvedFilm && gaps>0 && <p className="source-film-status">{t('New ledger ideas and passages still under review are labeled below.', 'Las ideas nuevas y los pasajes aún en revisión aparecen marcados.')}</p>}
