@@ -4480,5 +4480,42 @@
     "file": "A07_s8@en.mp3",
     "duration_seconds": 112.512,
     "sha256": "c3c64e54016e70332def815fbc976de8a80c7c544a3adfdd2b9369a2ec0cca0f"
+  },
+  {
+    "section_key": "A14#s1@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C025"
+    ],
+    "source_language": "es",
+    "start": 2146.74,
+    "end": 2232.61,
+    "label": "Recuperar la dirección interior entrenando la libertad en decisiones pequeñas",
+    "lesson_key": "A14",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Más allá de la salida: encontrando nuestro centro",
+    "file": "A14_s1@es.mp3",
+    "duration_seconds": 85.92,
+    "sha256": "7b004bbeaa6212aaa243ad0220cc80f275d602fb9648c9586fc1e1e2a818266b"
+  },
+  {
+    "section_key": "A20#s12@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C025",
+      "T16-C026"
+    ],
+    "source_language": "es",
+    "start": 2869.59,
+    "end": 2944.53,
+    "label": "De no dañar a dar: cultivar la dignidad propia para poder amar al prójimo",
+    "lesson_key": "A20",
+    "ordinal": 12,
+    "lang": "es",
+    "heading": "La arquitectura de tu retorno",
+    "file": "A20_s12@es.mp3",
+    "duration_seconds": 75.0,
+    "sha256": "acb595f819e2c3daf5c434bfbad91ef43e5ea6f45290b04334d00b70a20629a6"
   }
 ]
