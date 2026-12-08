@@ -15,7 +15,10 @@ export default function Home() {
   const [params, setParams] = useSearchParams();
   const view = params.get('view');
   const activeTab = view === 'sources' || view === 'lessons' ? view : 'overview';
-  const setActiveTab = tab => setParams(tab === 'overview' ? {} : { view: tab });
+  const setActiveTab = tab => {
+    const lang = params.get('lang');
+    setParams({ ...(lang === 'es' || lang === 'both' ? { lang } : {}), ...(tab === 'overview' ? {} : { view: tab }) });
+  };
   const [lessons, setLessons] = useState([]);
   const [course, setCourse] = useState(null);
   const [loading, setLoading] = useState(true);
