@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowDown, BookOpen, ChevronLeft, ChevronRight, Fingerprint, Heart, House, Layers3, Scale, Sparkles } from 'lucide-react';
+import { diagramCameraPlan } from '@/lib/lesson-camera';
+import LessonDiagramCamera from '@/components/lesson/LessonDiagramCamera';
 import './lesson-explainer-diagram.css';
 
 const pillarIcons = [Sparkles, Heart, House, BookOpen, Scale];
@@ -85,10 +87,15 @@ export default function LessonExplainerDiagram({ figure, highlight, progress, la
   const es = language === 'es';
   const pair = ['analogy', 'contrast'].includes(figure.kind) && steps.every(step => plain(step.secondary));
   const pillars = isPillars({ ...figure, steps });
+  const subject = figure.kind === 'levels' ? steps.at(-1-active) : steps[active];
+  const camera = diagramCameraPlan({ kind: pillars ? 'pillars' : figure.kind, arrangement: figure.arrangement,
+    stage: active, total: steps.length, progress, manual, hasDetail: Boolean(subject?.secondary) });
   return <figure className="leed-diagram" data-shown={active+1} data-grammar={pillars ? 'pillars' : pair ? 'relation' : 'nodes'}>
     {figure.title && <figcaption className="leed-title">{figure.title}</figcaption>}
-    {pillars ? <Pillars figure={figure} steps={steps} active={active} /> :
-      pair ? <Relation figure={figure} steps={steps} active={active} /> : <Nodes figure={figure} steps={steps} active={active} />}
+    <LessonDiagramCamera plan={camera} active={active}>
+      {pillars ? <Pillars figure={figure} steps={steps} active={active} /> :
+        pair ? <Relation figure={figure} steps={steps} active={active} /> : <Nodes figure={figure} steps={steps} active={active} />}
+    </LessonDiagramCamera>
     {manual && steps.length > 1 && <div className="leed-step-controls" role="group" aria-label={es ? 'Pasos del diagrama' : 'Diagram steps'}>
       <button type="button" disabled={active === 0} aria-label={es ? 'Paso anterior' : 'Previous diagram step'}
         onClick={() => setManualStep(active - 1)}><ChevronLeft size={18} aria-hidden="true" /></button>

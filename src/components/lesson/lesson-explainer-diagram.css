@@ -46,3 +46,9 @@
 .leed-step-controls button:not(:disabled):hover{background:#f2bd6533}
 .leed-step-controls output{min-width:5rem;text-align:center;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 @keyframes leed-ink-settle{from{filter:brightness(.72);transform:translateY(3px)}to{filter:none;transform:none}}
+
+.leed-camera-stage,.leed-camera-world{position:relative;min-width:0;width:100%}
+.leed-camera-stage{isolation:isolate}
+.leed-camera-world{transform-origin:50% 50%;transition:transform .79s cubic-bezier(.22,.65,.28,1)}
+.leed-camera-stage[data-camera=deeper] .leed-camera-world{transition-duration:.9s}
+.leed-camera-stage[data-camera=wide] .leed-camera-world{transition-duration:1.04s}

@@ -110,6 +110,16 @@
 .reel-image-layer img{transition:opacity .32s,filter .54s ease}
 .explainer-screen[data-view=diagram] .reel-image-layer{opacity:1!important}
 .explainer-screen[data-view=diagram] .reel-image-layer img{filter:blur(15px) saturate(.73) brightness(.68)}
-.explainer-screen[data-view=diagram] .reel-film{background:linear-gradient(180deg,#180f18cb 0%,#1b1117a3 18%,#1e131a63 45%,#1b1118ad 76%,#130d15ed 100%),radial-gradient(ellipse at center,transparent 15%,#170b1561 100%)}
+.explainer-screen[data-view=diagram] .reel-film{background:linear-gradient(180deg,#180f18a6 0%,#1b111763 18%,#1e131a2e 45%,#1b111867 76%,#130d15dd 100%)}
 .explainer-visual{position:relative;isolation:isolate}
-.explainer-visual::before{content:"";position:absolute;inset:-2% -10% 1%;z-index:-1;background:radial-gradient(ellipse,#150f1894,transparent 72%);pointer-events:none}
+.explainer-visual::before{content:"";position:absolute;inset:-2% -10% 1%;z-index:-1;background:radial-gradient(ellipse,#150f1838,transparent 72%);pointer-events:none}
+
+/* The veil stays still. Only the artwork drifts in counterpoint to the diagram. */
+.explainer-screen[data-view=diagram] .reel-image-layer{
+  transform:translate3d(var(--reel-drift-x,0px),var(--reel-drift-y,0px),0) scale(var(--reel-drift-scale,1.075));
+  transition:transform .94s cubic-bezier(.22,.65,.28,1);
+}
+.explainer-frame[data-view=diagram]{overflow-x:hidden}
+@media(prefers-reduced-motion:reduce){
+  .explainer-screen[data-view=diagram] .reel-image-layer{transform:none}
+}
