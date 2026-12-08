@@ -289,7 +289,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A08 | es | 8 / 0 / 0 / 0 | — |
 | A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
-| A10 | en | 4 / 1 / 3 / 0 | 1, 2, 8 |
+| A10 | en | 5 / 0 / 3 / 0 | 1, 2, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 0 / 1 / 7 / 0 | 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 7 / 0 / 1 / 0 | 7 |
@@ -298,7 +298,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
 | A13 | es | 8 / 0 / 1 / 0 | 9 |
 | A14 | en | 0 / 2 / 6 / 0 | 1, 2, 3, 5, 7, 8 |
-| A14 | es | 7 / 1 / 0 / 0 | — |
+| A14 | es | 8 / 0 / 0 / 0 | — |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A15 | es | 10 / 0 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
@@ -310,7 +310,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A19 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A19 | es | 10 / 0 / 0 / 0 | — |
 | A20 | en | 0 / 0 / 12 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| A20 | es | 11 / 1 / 0 / 0 | — |
+| A20 | es | 12 / 0 / 0 / 0 | — |
 | S01 | en | 0 / 0 / 4 / 0 | 1, 2, 3, 4 |
 | S01 | es | 4 / 0 / 0 / 0 | — |
 | S02 | en | 7 / 0 / 0 / 0 | — |
