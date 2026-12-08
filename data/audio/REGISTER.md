@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-08** (record readback, not a playback test).
 
-**398** section-language slots · **279** verified live records · **7** ready to import · **112** not cut yet.
+**398** section-language slots · **282** verified live records · **4** ready to import · **112** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -129,7 +129,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A10#s3@en | A finite world requires measured revelation. | [A10_s3@en.mp3](ready/A10_s3@en.mp3) | T33 32:23.120–33:13.650 (T33-C021) | 50.592 | Live — verified record |
 | A10#s4@en | The Architecture of Divine Will | [A10_s4@en.mp3](ready/A10_s4@en.mp3) | T33 26:53.330–27:20.020 (T33-C017) | 26.760 | Live — verified record |
 | A10#s5@en | Limits can give form rather than merely deprive. | [A10_s5@en.mp3](ready/A10_s5@en.mp3) | T33 28:16.770–28:30.100 (T33-C018) | 13.392 | Live — verified record |
-| A10#s6@en | The Inner Architecture of Hospitality | [A10_s6@en.mp3](ready/A10_s6@en.mp3) | T33 65:49.240–66:44.030 (T33-C040) | 54.840 | Ready to import |
+| A10#s6@en | The Inner Architecture of Hospitality | [A10_s6@en.mp3](ready/A10_s6@en.mp3) | T33 65:49.240–66:44.030 (T33-C040) | 54.840 | Live — verified record |
 | A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Live — verified record |
 | A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Live — verified record |
@@ -175,7 +175,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
 | A14#s4@en | Shabbat: Sanctuary in Time | [A14_s4@en.mp3](ready/A14_s4@en.mp3) | EMU-L26-R054 10:47.040–11:22.100 (EMU-L26-R054-C001) | 35.060 | Ready to import |
-| A14#s1@es | Más allá de la salida: encontrando nuestro centro | [A14_s1@es.mp3](ready/A14_s1@es.mp3) | T29 35:46.740–37:12.610 (T29-C025) | 85.920 | Ready to import |
+| A14#s1@es | Más allá de la salida: encontrando nuestro centro | [A14_s1@es.mp3](ready/A14_s1@es.mp3) | T29 35:46.740–37:12.610 (T29-C025) | 85.920 | Live — verified record |
 | A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Live — verified record |
 | A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Live — verified record |
 | A14#s6@es | El aliento y la quietud: El santuario interior | [A14_s6@es.mp3](ready/A14_s6@es.mp3) | T25 43:36.230–43:48.610 (T25-C028) | 12.432 | Live — verified record |
@@ -241,7 +241,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A20#s9@es | Compartiendo el horizonte de la realidad | [A20_s9@es.mp3](ready/A20_s9@es.mp3) | T22 4:54.330–6:44.790 (T22-C004, T22-C005) | 110.520 | Live — verified record |
 | A20#s10@es | El registro viviente: Entendiendo nuestra Neshama superior | [A20_s10@es.mp3](ready/A20_s10@es.mp3) | T22 41:16.770–42:41.800 (T22-C031, T22-C032) | 85.080 | Live — verified record |
 | A20#s11@es | Gan Eden, Gehinom y la consciencia expandida de nuestras acciones | [A20_s11@es.mp3](ready/A20_s11@es.mp3) | T22 43:12.480–44:06.840 (T22-C032) | 54.408 | Live — verified record |
-| A20#s12@es | La arquitectura de tu retorno | [A20_s12@es.mp3](ready/A20_s12@es.mp3) | T16 47:49.590–49:04.530 (T16-C025, T16-C026) | 75.000 | Ready to import |
+| A20#s12@es | La arquitectura de tu retorno | [A20_s12@es.mp3](ready/A20_s12@es.mp3) | T16 47:49.590–49:04.530 (T16-C025, T16-C026) | 75.000 | Live — verified record |
 | S01#s1@es | El eco diagnóstico: De Eicha a Purim | [S01_s1@es.mp3](ready/S01_s1@es.mp3) | T21 5:06.340–7:09.220 (T21-C004, T21-C005) | 122.928 | Live — verified record |
 | S01#s2@es | La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto | [S01_s2@es.mp3](ready/S01_s2@es.mp3) | T21 20:47.180–21:08.950 (T21-C013) | 21.840 | Live — verified record |
 | S01#s3@es | La crisis del ocultamiento: Más allá del desplazamiento físico | [S01_s3@es.mp3](ready/S01_s3@es.mp3) | T21 26:52.400–28:10.340 (T21-C017, T21-C018) | 78.000 | Live — verified record |
