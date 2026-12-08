@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useLocation, useNavigationType } from "react-router-dom";
 
 const getHashId = (hash) => {
@@ -17,7 +17,11 @@ export default function ScrollToTop() {
   const studyView = pathname === '/' ? [params.get('view'), params.get('lesson'), params.get('source')].join('/') : pathname === '/curriculum' ? params.get('unit') : '';
   const navigationType = useNavigationType();
 
+  const currentTarget = useRef(null);
   useEffect(() => {
+    const target = pathname + '\n' + studyView + '\n' + hash;
+    if (currentTarget.current === target) return;
+    currentTarget.current = target;
     if (navigationType === "POP") return;
 
     if (hash) {
