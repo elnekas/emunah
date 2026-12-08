@@ -78,6 +78,7 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
 export function pacedBeats(beats = [], duration = 0) {
   return beats.filter((beat, i) => {
     const dwell = (beats[i + 1]?.at ?? duration) - beat.at;
-    return i === 0 || dwell >= (beat.highlight != null ? 2.5 : 4);
+    const readingSeconds = Math.min(7.5, Math.max(4.8, (beat.text?.length || 0) / 15 + 1.7));
+    return i === 0 || dwell >= (beat.highlight != null ? 3.2 : readingSeconds);
   });
 }
