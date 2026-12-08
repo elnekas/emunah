@@ -34,7 +34,7 @@ export default function HomeSources({ isAdmin = false }) {
       <p className="mb-5 text-sm text-muted-foreground">Original classroom recordings are private. Listen to available excerpts on the lesson pages.</p>
       {!lesson && !sourceKey && publicFull.length > 0 && <div className="source-grid mb-6">{publicFull.map(l => <a className="source-card" key={l.id} href={l.audio_url} target="_blank" rel="noopener noreferrer"><h3 className="source-card-title">{l.title_en}</h3>Listen to recording</a>)}</div>}
       {recent.length > 0 && <><h3 className="mb-3 text-sm font-semibold">{sourceKey ? 'Class reference' : 'Recent classes'}</h3>{renderGrid(recent)}</>}
-      {earlier.length > 0 && (lesson || sourceKey ? renderGrid(earlier) : <details className="mt-7 border-t border-border pt-3"><summary className="mb-4 cursor-pointer text-sm font-semibold">Earlier references ({earlier.length})</summary>{renderGrid(earlier)}</details>)}
+      {earlier.length > 0 && (lesson || sourceKey ? renderGrid(earlier) : <section className="mt-7 border-t border-border pt-3"><h3 className="mb-4 text-sm font-semibold">Earlier classes ({earlier.length})</h3>{renderGrid(earlier)}</section>)}
       {!filtered.length && <p className="text-muted-foreground">No source references found.</p>}
     </>}
   </>;
