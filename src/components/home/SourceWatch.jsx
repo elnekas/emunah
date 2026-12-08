@@ -31,6 +31,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   const [message, setMessage] = useState('');
   const [indexOpen, setIndexOpen] = useState(false);
   const [overviewOnly, setOverviewOnly] = useState(false);
+  const [viewChoice, setViewChoice] = useState(null);
   const intervals = useMemo(() => filmAudit?.ok ? (compileRecordingFilm(film, lessonMap) || []) : sourceIntervals(sourceKey, lessonMap), [sourceKey,lessonMap,film,filmAudit]);
   const resolvedFilm = !!filmAudit?.ok;
   const gaps = intervals.filter(row => row.type === 'ledger-gap' || row.type === 'unreviewed').length;
@@ -61,6 +62,8 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
   const active = (valid || resolvedFilm) && !overviewOnly ? intervalAt(intervals, time) : null;
   const { previous, next } = navigationFor(intervals, time);
   const scene = active ? (active.isFilm || active.scene.image?.url || !overview.image?.url ? active.scene : { ...active.scene, image: overview.image }) : overview;
+  const sceneKey = active?.id ?? active?.start ?? 'overview';
+  const visualOverride = viewChoice?.key === sceneKey ? viewChoice.visual : null;
   const dt = active ? time - active.start : 0;
   const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' ? sectionVisualAt(scene, dt) : {
     view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note,
@@ -87,7 +90,8 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=0, 
     <div className="lesson-watch-layout" style={{'--reel-motion':playing ? 'running' : 'paused'}}>
       <div className="lesson-watch-stage">
         <LessonWatchScene scene={scene} cue={cue} title={title} index={active?.index ?? -1} total={intervals.length}
-          badge={badge} language={active?.language || language}
+          badge={badge} language={active?.language || language} foregroundArt
+          visualOverride={visualOverride} onPickVisual={visual => setViewChoice({key:sceneKey,visual})}
           diagramProgress={active && !cue.hold ? diagramProgressAt(scene, cue, dt) : null} />
       </div>
       {valid && intervals.length > 0 && <div className="source-watch-coverage" aria-hidden="true">

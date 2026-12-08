@@ -29,3 +29,37 @@
 .source-watch-coverage span[data-kind=ledger-gap]{background:#a8c4bd}
 .source-watch-coverage span[data-current=true]{outline:1px solid var(--reel-accent);outline-offset:-1px}
 .source-film-status{margin:.35rem 0 .75rem;line-height:1.35;color:var(--reel-muted)}
+
+/* Source reels keep the original artwork in focus as a foreground plate, not just a wash. */
+.source-watch-screen .explainer-screen[data-spotlight=true] .reel-image-layer img{filter:blur(19px) saturate(.62) brightness(.54)}
+.source-watch-screen .explainer-frame[data-view=diagram]:has(.explainer-spotlight){
+  padding-inline:clamp(.75rem,4cqw,1.65rem);
+}
+.source-watch-screen .explainer-spotlight{
+  flex:none;
+  height:clamp(7rem,28dvh,20rem);
+  border-radius:.8rem;
+  background:#120e12;
+  border:1px solid #ffe5bf40;
+  box-shadow:0 8px 34px #09060b69;
+  margin:0 0 clamp(.62rem,1.55dvh,1.15rem);
+}
+.source-watch-screen .explainer-spotlight img{object-fit:contain;filter:none;animation:none}
+.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title h3{
+  font-size:clamp(1.18rem,6.1cqw,2.2rem);line-height:1.07;
+}
+.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title::before{margin-bottom:.45rem}
+.source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-visual{
+  flex:0 0 auto;padding-top:.55rem;
+}
+.source-watch-screen .explainer-screen-top{max-width:52%;text-wrap:wrap;line-height:1.15}
+.source-watch-screen .reel-visual-options{max-width:47%}
+.source-watch-screen .reel-visual-options button{min-height:38px}
+.source-watch-screen .explainer-screen[data-view=art] .reel-film{
+  background:linear-gradient(180deg,#130e1290,transparent 21%,transparent 64%,#140c12bc 82%,#110a10 100%);
+}
+@media(max-height:480px) and (orientation:landscape){
+  .source-watch-screen .explainer-spotlight{height:clamp(5.1rem,27dvh,9.2rem)}
+  .source-watch-screen .reel-visual-options button{min-height:29px}
+  .source-watch-screen .explainer-frame:has(.explainer-spotlight) .explainer-title h3{font-size:clamp(1.05rem,4.4dvh,1.45rem)}
+}
