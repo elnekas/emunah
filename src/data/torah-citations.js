@@ -307,7 +307,8 @@ export const torahMentions = [
     "notes": {
       "en": "A traditional account and classroom parallel, not independent historical confirmation of the decrees.",
       "es": "Es un relato tradicional y un paralelo para la clase, no una confirmación histórica independiente de los decretos."
-    }
+    },
+    "parallel": true
   },
   {
     "id": "sanhedrin-11b-intercalation",
