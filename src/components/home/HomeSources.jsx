@@ -1,26 +1,41 @@
 import React, { useEffect, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
+import SourceReferenceCard from '@/components/home/SourceReferenceCard';
+import { classMeta, libraryPath, linkedLessons } from '@/data/source-library';
 
-export default function HomeSources() {
-  const [sources, setSources] = useState([]);
-  const [recordings, setRecordings] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState('');
+export default function HomeSources({ isAdmin = false }) {
+  const [params] = useSearchParams();
+  const lesson = params.get('lesson');
+  const sourceKey = params.get('source');
+  const [state, setState] = useState({ loading: true, sources: [], lessons: [], error: '' });
   useEffect(() => {
     let cancelled = false;
-    Promise.all([base44.entities.SourceTranscript.list('transcript_key', 200), base44.entities.LessonContent.filter({ course_key: 'emunah-main', publication_status: 'published' }, 'lesson_number', 200)])
-      .then(([references, lessons]) => { if (!cancelled) { setSources(references); setRecordings(lessons.filter(l => /^https?:\/\//.test(l.audio_url || ''))); } })
-      .catch(err => { if (!cancelled) setError(err.message); })
-      .finally(() => { if (!cancelled) setLoading(false); });
+    Promise.all([base44.entities.SourceTranscript.list('transcript_key', 200),
+      base44.entities.LessonContent.filter({ course_key: 'emunah-main', publication_status: 'published' }, 'lesson_number', 200)])
+      .then(([sources, lessons]) => { if (!cancelled) setState({ loading: false, sources, lessons, error: '' }); })
+      .catch(err => { if (!cancelled) setState({ loading: false, sources: [], lessons: [], error: err.message || 'Could not load sources.' }); });
     return () => { cancelled = true; };
   }, []);
+  const lessons = new Map(state.lessons.map(record => [record.lesson_key, record]));
+  const filtered = state.sources.filter(s => (!sourceKey || s.transcript_key === sourceKey) && (!lesson || linkedLessons(s.transcript_key).includes(lesson)));
+  const recent = filtered.filter(s => classMeta(s.transcript_key)).sort((a, b) => classMeta(b.transcript_key).n - classMeta(a.transcript_key).n);
+  const earlier = filtered.filter(s => !classMeta(s.transcript_key));
+  const renderGrid = records => <div className="source-grid">{records.map(s => <SourceReferenceCard key={s.transcript_key} source={s} lessonsByKey={lessons} isAdmin={isAdmin} />)}</div>;
+  const publicFull = state.lessons.filter(l => /^https?:\/\//.test(l.audio_url || ''));
   return <><h2 className="sec-heading">Source Library</h2>
-    {loading ? <p role="status" className="text-muted-foreground">Loading sources…</p> : error ? <p role="alert" className="text-destructive">{error}</p> : <>
-      <p className="sec-sub">{sources.length} source references · {recordings.length} public recording links</p>
-      {!recordings.length && <p className="mb-6 text-muted-foreground">Public audio links have not been supplied yet; importing a transcript does not upload its recording.</p>}
-      <div className="source-grid">{recordings.map(l => <a className="source-card" key={l.id} href={l.audio_url} target="_blank" rel="noopener noreferrer"><h3 className="source-card-title">{l.title_en}</h3><span className="text-accent text-sm">Listen to recording</span></a>)}</div>
-      <div className="source-grid mt-6">{sources.map(source => <article className="source-card" key={source.id}><h3 className="source-card-title">{source.transcript_key}</h3><p className="text-sm text-muted-foreground">{source.date || 'Source reference'}</p></article>)}</div>
-      {!sources.length && <p className="text-muted-foreground">No source references imported yet.</p>}
+    {(lesson || sourceKey) && <div className="mb-4 flex flex-wrap gap-4 text-sm">
+      <Link className="underline underline-offset-2" to={libraryPath()}>All sources</Link>
+      {lesson && <Link className="underline underline-offset-2" to={'/lesson/' + lesson}>Back to lesson</Link>}
+      {sourceKey && lesson && <Link className="underline underline-offset-2" to={libraryPath({ lesson })}>All sources for this lesson</Link>}
+    </div>}
+    {state.loading ? <p role="status" className="text-muted-foreground">Loading sources…</p> : state.error ? <p role="alert" className="text-destructive">{state.error}</p> : <>
+      <p className="sec-sub">{filtered.length} source {filtered.length === 1 ? 'reference' : 'references'}{lesson && !sourceKey ? ' · ' + (lessons.get(lesson)?.title_en || lesson) : ''}</p>
+      <p className="mb-5 text-sm text-muted-foreground">Original classroom recordings are private. Listen to available excerpts on the lesson pages.</p>
+      {!lesson && !sourceKey && publicFull.length > 0 && <div className="source-grid mb-6">{publicFull.map(l => <a className="source-card" key={l.id} href={l.audio_url} target="_blank" rel="noopener noreferrer"><h3 className="source-card-title">{l.title_en}</h3>Listen to recording</a>)}</div>}
+      {recent.length > 0 && <><h3 className="mb-3 text-sm font-semibold">{sourceKey ? 'Class reference' : 'Recent classes'}</h3>{renderGrid(recent)}</>}
+      {earlier.length > 0 && (lesson || sourceKey ? renderGrid(earlier) : <details className="mt-7 border-t border-border pt-3"><summary className="mb-4 cursor-pointer text-sm font-semibold">Earlier references ({earlier.length})</summary>{renderGrid(earlier)}</details>)}
+      {!filtered.length && <p className="text-muted-foreground">No source references found.</p>}
     </>}
   </>;
 }
