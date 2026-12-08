@@ -1,48 +1,111 @@
-/* Editorial styling shared by every chapter figure. Keep meaning ahead of motion. */
+/* Emunah's visual atlas: a separate visual grammar for each relationship.
+   Geometry is decorative; the same meaning stays available as readable text. */
 .figure-card--reviewed {
-  --figure-accent: hsl(var(--ig-gold));
-  --figure-line: hsl(var(--ig-gold) / .28);
+  --atlas-ink: hsl(var(--ig-tx));
+  --atlas-muted: hsl(var(--ig-tx2));
+  --atlas-paper: hsl(var(--ig-bg3));
+  --atlas-accent: hsl(var(--ig-gold));
+  --atlas-tint: hsl(var(--ig-gold) / .09);
+  --atlas-border: hsl(var(--ig-bdr2));
   position: relative;
   isolation: isolate;
-  background: radial-gradient(ellipse at top right,hsl(var(--ig-gold) / .12),transparent 62%),hsl(var(--ig-bg2));
-  border-top: 3px solid var(--figure-accent);
-  border-radius: 18px;
-  padding: clamp(16px, 3vw, 28px);
-  container-type: inline-size;
   min-width: 0;
+  padding: clamp(16px, 3vw, 30px);
+  border: 1px solid var(--atlas-border);
+  border-radius: 22px;
+  background:
+    linear-gradient(155deg, var(--atlas-tint), transparent 14rem),
+    hsl(var(--ig-bg2));
+  box-shadow: inset 0 1px hsl(var(--ig-bg3)), 0 24px 60px -44px hsl(var(--ig-tx) / .4);
+  container-type: inline-size;
 }
-.figure-card--reviewed .figure-kicker { display:flex; align-items:center; gap:.65rem; color:hsl(var(--ig-tx2)); line-height:1.45; }
-.figure-card--reviewed .figure-kind { color:var(--figure-accent); padding:.2rem .5rem; border:1px solid var(--figure-line); border-radius:100px; }
-.figure-card--reviewed .figure-title { font-size:clamp(1.3rem, 4cqi, 1.76rem); line-height:1.22; margin-top:.65rem; overflow-wrap:anywhere; }
-.figure-card--reviewed .figure-caption { font-size:.88rem; line-height:1.55; color:hsl(var(--ig-tx2)); }
-.figure-card--reviewed .figure-hint { font-size:.74rem; line-height:1.5; color:hsl(var(--ig-tx2)); }
-.figure-card--reviewed .figure-takeaway { font-size:.96rem; }
-.figure-card--reviewed .figure-takeaway-label { display:block; font:700 .66rem/1.45 var(--font-base, sans-serif); letter-spacing:.1em; text-transform:uppercase; margin-bottom:.24rem; color:hsl(var(--ig-tx2)); }
-.figure-card--reviewed .is-ghost { opacity:.78; }
-.figure-card--reviewed .is-current { box-shadow:inset 3px 0 var(--figure-accent); }
-.figure-card--reviewed :is(.figure-pair,.figure-node,.figure-branch,.figure-facet) { overflow-wrap:anywhere; min-width:0; min-height:44px; }
-.figure-card--reviewed .figure-pair:hover, .figure-card--reviewed .figure-node:hover, .figure-card--reviewed .figure-branch:hover, .figure-card--reviewed .figure-facet:hover { border-color:var(--figure-accent); }
-.figure-card--reviewed button:focus-visible { outline:2px solid var(--figure-accent); outline-offset:3px; }
-.figure-card--reviewed :is(.figure-node-main,.figure-cell,.figure-branch-if) { font-size:.91rem; line-height:1.45; }
-.figure-card--reviewed :is(.figure-node-sub,.figure-branch-then) { font-size:.85rem; line-height:1.45; }
-.figure-card--reviewed .figure-cell { display:block; }
-.figure-card--reviewed .figure-cell-label { display:none; color:hsl(var(--ig-tx2)); font-family:var(--font-body,sans-serif); font-size:.65rem; font-style:normal; line-height:1.5; text-transform:uppercase; letter-spacing:.07em; font-weight:800; padding-bottom:.3rem; }
-.figure-card--reviewed .figure-num { margin-right:.4rem; }
-.figure-card--reviewed .figure-nest { border-radius:12px; border:1px solid var(--figure-line); padding:8px; background:hsl(var(--ig-gold) / .045); min-width:0; }
-.figure-card--reviewed .figure-nest > .figure-nest { margin-top:8px; }
-.figure-card--reviewed .figure-nest .figure-node { margin:0; }
-.figure-card--reviewed .figure-level-stack { display:grid; gap:8px; }
-.figure-card--reviewed .figure-level-stack > button { margin-inline: min(2cqi,10px); width:auto; }
+.figure-card--reviewed[data-kind="analogy"] { --atlas-accent:#856033; --atlas-tint:rgb(166 117 54 / .12); }
+.figure-card--reviewed[data-kind="contrast"] { --atlas-accent:#477f79; --atlas-tint:rgb(80 151 136 / .13); }
+.figure-card--reviewed:is([data-kind="chain"],[data-kind="stages"]) { --atlas-accent:#687db1; --atlas-tint:rgb(105 132 205 / .15); }
+.figure-card--reviewed:is([data-kind="branches"],[data-kind="facets"]) { --atlas-accent:#7c639d; --atlas-tint:rgb(142 112 184 / .14); }
+.figure-card--reviewed[data-kind="levels"] { --atlas-accent:#8c6452; --atlas-tint:rgb(173 123 103 / .13); }
+.dark .figure-card--reviewed[data-kind="analogy"] { --atlas-accent:#d6ac72; }
+.dark .figure-card--reviewed[data-kind="contrast"] { --atlas-accent:#83cabb; }
+.dark .figure-card--reviewed:is([data-kind="chain"],[data-kind="stages"]) { --atlas-accent:#a2b6f0; }
+.dark .figure-card--reviewed:is([data-kind="branches"],[data-kind="facets"]) { --atlas-accent:#c3a9e5; }
+.dark .figure-card--reviewed[data-kind="levels"] { --atlas-accent:#d9a68c; }
+.figure-card--reviewed .figure-kicker { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem .8rem; color:var(--atlas-muted); line-height:1.4; font-size:.66rem; }
+.figure-card--reviewed .figure-kind { display:inline-flex; align-items:center; gap:.35rem; color:var(--atlas-ink); padding:.34rem .65rem; border:1px solid var(--atlas-border); border-radius:100px; background:var(--atlas-paper); letter-spacing:.08em; }
+.figure-kind svg { color:var(--atlas-accent); flex:none; }
+.figure-card--reviewed .figure-title { font-size:clamp(1.45rem, 7cqi, 2.15rem); line-height:1.13; margin-top:1rem; overflow-wrap:anywhere; letter-spacing:-.02em; }
+.figure-card--reviewed .figure-caption { margin-top:.65rem; font-size:.92rem; line-height:1.55; color:var(--atlas-muted); }
+.figure-card--reviewed .figure-canvas { margin-top:1.2rem; }
+.figure-card--reviewed .figure-hint { font-size:.75rem; line-height:1.45; color:var(--atlas-muted); margin-top:1rem; }
+.figure-card--reviewed .figure-takeaway { padding:.85rem .95rem; border-radius:0 11px 11px 0; border-left:3px solid var(--atlas-accent); background:var(--atlas-tint); font-family:var(--font-body,sans-serif); font-size:.91rem; font-style:normal; line-height:1.5; }
+.figure-card--reviewed .figure-takeaway-label { display:block; font-size:.67rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; margin-bottom:.3rem; color:var(--atlas-muted); }
+.figure-card--reviewed .is-ghost { opacity:1; }
+.figure-card--reviewed .is-current { border-color:var(--atlas-accent) !important; background:linear-gradient(145deg,var(--atlas-tint),transparent 85%),var(--atlas-paper) !important; }
+.figure-card--reviewed :is(.figure-pair,.figure-node,.figure-branch,.figure-facet) { overflow-wrap:anywhere; min-width:0; min-height:44px; transition:background-color .2s,border-color .2s,box-shadow .2s; }
+.figure-card--reviewed :is(.figure-pair,.figure-node,.figure-branch,.figure-facet):hover { border-color:var(--atlas-accent); }
+.figure-card--reviewed button:focus-visible { outline:2px solid var(--atlas-accent); outline-offset:3px; }
+.figure-card--reviewed :is(.figure-node-main,.figure-cell,.figure-branch-if) { font-size:clamp(.98rem,4.4cqi,1.08rem); line-height:1.33; }
+.figure-card--reviewed :is(.figure-node-sub,.figure-branch-then) { font-size:.88rem; line-height:1.47; margin-top:.3rem; }
+.figure-card--reviewed .figure-num { margin:0; flex:none; width:29px; height:29px; border-radius:9px; font:700 .76rem/1 var(--font-mono,monospace); color:var(--atlas-ink); border:1px solid var(--atlas-border); background:var(--atlas-tint); }
+.figure-card--reviewed .figure-node { gap:.85rem; padding:.85rem .95rem; }
 
-@container (max-width: 350px) {
+/* Diptych / comparison: two stable columns, with a center binding not a sequence. */
+.figure-card--reviewed .figure-pairs { gap:0; border:1px solid var(--atlas-border); border-radius:15px; overflow:hidden; background:var(--atlas-paper); }
+.figure-card--reviewed .figure-pairs-head, .figure-card--reviewed .figure-pair { grid-template-columns:minmax(0,1fr) 1.55rem minmax(0,1fr); text-align:left; }
+.figure-card--reviewed .figure-pairs-head { padding:.63rem .72rem; align-items:center; background:var(--atlas-tint); }
+.figure-card--reviewed .figure-pairs-head span { font-size:.68rem; line-height:1.35; color:var(--atlas-ink); overflow-wrap:anywhere; }
+.figure-card--reviewed .figure-pair { border:0; border-radius:0; padding:0 .72rem; border-top:1px solid var(--atlas-border); }
+.figure-card--reviewed .figure-pair:focus-visible { outline-offset:-3px; }
+.figure-card--reviewed .figure-pair:hover { background:var(--atlas-tint); }
+.figure-card--reviewed .figure-cell { display:flex; align-items:center; border:0; border-radius:0; background:none; font-family:inherit; font-style:normal; padding:.8rem 0; text-align:left; }
+.figure-card--reviewed .figure-cell.is-image { font-weight:700; }
+.figure-card--reviewed .figure-cell-label { display:none; font-size:.65rem; font-style:normal; line-height:1.4; text-transform:uppercase; letter-spacing:.08em; font-weight:800; color:var(--atlas-muted); }
+.figure-card--reviewed .figure-glyph { color:var(--atlas-accent); font-weight:800; }
+.figure-card--reviewed .is-contrast .figure-glyph::before { height:100%; background:var(--atlas-border); }
+.figure-card--reviewed .figure-cell:first-child { font-weight:700; }
+
+/* Flow: directional spine, numbered stops, and room for connective words. */
+.figure-card--reviewed .figure-flow { position:relative; margin-left:0; }
+.figure-card--reviewed .figure-flow::before { content:""; position:absolute; top:1.6rem; bottom:1.6rem; left:1.78rem; width:1px; background:var(--atlas-accent); opacity:.65; pointer-events:none; }
+.figure-card--reviewed .figure-flow .figure-node { position:relative; }
+.figure-card--reviewed .figure-flow .figure-node.is-conclusion { border:1px solid var(--atlas-accent); background:var(--atlas-tint); }
+.figure-card--reviewed .figure-link { justify-content:flex-start; align-items:center; min-height:26px; padding:.24rem 0 .24rem 2.3rem; color:var(--atlas-ink); opacity:1; }
+.figure-card--reviewed .figure-link::before { display:none; }
+.figure-card--reviewed .figure-link span { padding:.12rem .4rem; margin-left:.5rem; background:var(--atlas-tint); color:var(--atlas-ink); border-radius:5px; font-size:.75rem; font-style:normal; }
+.figure-card--reviewed .figure-link svg { position:absolute; left:1.39rem; width:.8rem; height:.8rem; padding:0; background:hsl(var(--ig-bg2)); color:var(--atlas-accent); }
+
+/* Group: a single band is shared, with parallel labeled spokes (no numbers or arrows). */
+.figure-card--reviewed .figure-center { width:100%; margin:0 0 .65rem; text-align:left; padding:.76rem .85rem; border-radius:10px; border:1px solid var(--atlas-border); background:var(--atlas-tint); font-family:var(--font-body,sans-serif); font-size:1rem; line-height:1.38; font-weight:800; }
+.figure-card--reviewed .figure-facets { border-left:2px solid var(--atlas-accent); margin-left:.7rem; padding-left:.85rem; }
+.figure-card--reviewed .figure-facet { gap:.56rem; padding:.72rem .8rem; }
+.figure-card--reviewed .figure-facet::before { left:-.92rem; width:.86rem; top:1.1rem; background:var(--atlas-accent); }
+.figure-geometry-dot { flex:none; margin-top:.32rem; border:2px solid var(--atlas-accent); width:.63rem; height:.63rem; border-radius:50%; background:var(--atlas-tint); }
+
+/* Fork: neutral hub then separate outcomes, not steps in one series. */
+.figure-card--reviewed .figure-fork { margin-top:.95rem; padding-top:.75rem; }
+.figure-card--reviewed .figure-fork::before, .figure-card--reviewed .figure-fork::after, .figure-card--reviewed .figure-branch::before { background:var(--atlas-accent); }
+.figure-card--reviewed .figure-fork::after { height:.95rem; top:-.95rem; }
+.figure-card--reviewed .figure-branch { border-color:var(--atlas-border); padding:.75rem; gap:.12rem; }
+.figure-card--reviewed .figure-branch-arrow { margin:.45rem 0 .15rem; color:var(--atlas-accent); }
+
+/* Levels: nested outlines convey inclusion; centered terraces convey structure. */
+.figure-card--reviewed .figure-nest { border-radius:14px; border:1px solid var(--atlas-accent); padding:clamp(6px,2cqi,10px); background:var(--atlas-tint); min-width:0; }
+.figure-card--reviewed .figure-nest > .figure-nest { margin-top:.5rem; }
+.figure-card--reviewed .figure-nest .figure-node { margin:0; }
+.figure-card--reviewed .figure-level-stack { display:grid; gap:4px; }
+.figure-card--reviewed .figure-level-stack > button { width:100%; position:relative; justify-self:center; border-left:3px solid var(--atlas-accent); border-radius:9px; }
+.figure-card--reviewed .figure-level-stack .figure-level-inner { display:flex; align-items:flex-start; gap:.72rem; min-width:0; }
+.figure-card--reviewed .figure-level-stack > button:not(:last-child)::after { content:""; position:absolute; width:1px; height:4px; background:var(--atlas-accent); bottom:-5px; left:50%; }
+.figure-card--reviewed .figure-level-stack > button { max-width:calc(100% - min(var(--terrace,0) * 4cqi, 16%)); }
+.figure-card--reviewed .figure-nest :is(.figure-level-inner) { display:flex; align-items:flex-start; gap:.65rem; min-width:0; }
+
+@container (max-width: 340px) {
   .figure-card--reviewed .figure-pairs-head { display:none; }
-  .figure-card--reviewed .figure-pair { grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto; gap:4px; }
+  .figure-card--reviewed .figure-pair { grid-template-columns:minmax(0,1fr); gap:0; padding:.58rem .75rem; }
   .figure-card--reviewed .figure-glyph { display:none; }
-  .figure-card--reviewed .figure-cell-label { display:block; }
-  .figure-card--reviewed .figure-cell.is-image { font-style:normal; }
-  .figure-card--reviewed .figure-fork { grid-template-columns:minmax(0,1fr); padding-top:0; gap:8px; }
-  .figure-card--reviewed .figure-fork::before, .figure-card--reviewed .figure-fork::after, .figure-card--reviewed .figure-branch::before { display:none; }
+  .figure-card--reviewed .figure-cell { display:block; padding:.34rem 0; }
+  .figure-card--reviewed .figure-cell-label { display:block; margin-bottom:.2rem; }
+  .figure-card--reviewed .figure-fork { grid-template-columns:minmax(0,1fr); padding-top:0; padding-left:.8rem; margin-left:.55rem; border-left:2px solid var(--atlas-accent); gap:.48rem; }
+  .figure-card--reviewed .figure-fork::before, .figure-card--reviewed .figure-fork::after { display:none; }
+  .figure-card--reviewed .figure-branch::before { top:1.25rem; left:-.86rem; width:.8rem; height:1px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .figure-card--reviewed * { transition:none !important; }
-}
+@media (prefers-reduced-motion: reduce) { .figure-card--reviewed * { transition:none !important; } }
