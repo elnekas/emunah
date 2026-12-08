@@ -1,0 +1,109 @@
+import { recordingFilms } from '../data/recording-first.js';
+import { buildWatchScenes } from './lesson-watch.js';
+
+const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
+const teaching = new Set(['mapped','ledger-gap']);
+const statuses = new Set([...teaching,'noninstructional','unreviewed']);
+const eps = .055;
+const localized = (lang,en,es) => lang==='es' ? es : en;
+const clean = x => typeof x==='string' ? x.trim() : '';
+export const headingToken = s => clean(s).normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
+export const getRecordingFilm = key => recordingFilms[key] || null;
+export const recordingFilmLessons = key => [...new Set((getRecordingFilm(key)?.beats || []).flatMap(b=>[b.lesson,...(b.visualCues||[]).map(c=>c.lesson)].filter(Boolean)))];
+
+function checkFigure(labels) {
+  return Array.isArray(labels) && labels.length>=2 && labels.length<=5 &&
+    labels.every(x=>clean(typeof x==='string'?x:x?.primary).length>=2);
+}
+function asFigure(type, labels, columns) {
+  if (!checkFigure(labels)) return null;
+  const kind=type==='hierarchy' ? 'levels' : type==='branch' ? 'facets' : kinds.has(type) ? type : 'group';
+  return {kind,columns,steps:labels.map(x=>typeof x==='string'?{primary:clean(x)}:{primary:clean(x.primary),secondary:clean(x.secondary)})};
+}
+const canDraw = beat => checkFigure(beat.labels) || (/^[AS]\d\d$/.test(beat.lesson || '') && Number.isInteger(beat.ordinal) && beat.ordinal>=1 && !!clean(beat.canonicalHeading));
+
+export function validateRecordingFilm(recording) {
+  const errors=[];
+  if (!recording || !['en','es'].includes(recording.language) || !Number.isFinite(recording.duration) || recording.duration<=0 || !Array.isArray(recording.beats) || !recording.beats.length)
+    return { ok:false, errors:['Invalid recording shape.'], mapped:0, gaps:0, pending:0, noninstructional:0 };
+  let cursor=0;
+  const ids=new Set();
+  const counts={mapped:0,'ledger-gap':0,unreviewed:0,noninstructional:0};
+  for (const beat of recording.beats) {
+    const {start,end,id,status}=beat;
+    const where=clean(id) || String(start);
+    if (!clean(id) || ids.has(id)) errors.push(where+': each beat needs a stable unique ID.');
+    ids.add(id);
+    if (!Number.isFinite(start)||!Number.isFinite(end)||end<=start||Math.abs(start-cursor)>eps) errors.push(where+': beats must be contiguous and strictly ordered.');
+    if (!statuses.has(status)) errors.push(where+': unknown review status.');
+    if (!clean(beat.title)) errors.push(where+': missing title.');
+    if (status==='mapped' && (!/^[AS]\d\d$/.test(beat.lesson || '')||!Number.isInteger(beat.ordinal)||beat.ordinal<1||!clean(beat.canonicalHeading)||!clean(beat.concept))) errors.push(where+': a mapped beat needs an exact canonical section and concept key.');
+    if (status==='ledger-gap' && (!clean(beat.concept)||!checkFigure(beat.labels))) errors.push(where+': a new ledger candidate needs a concept key and its own visual.');
+    if (teaching.has(status)&&!canDraw(beat)) errors.push(where+': no matching artwork or authored figure.');
+    if (Array.isArray(beat.visualCues)) {
+      let last=-1;
+      for(const cue of beat.visualCues){
+        if (!Number.isFinite(cue.at)||cue.at<=last||cue.at<0||cue.at>=end-start) errors.push(where+': visual cue outside its beat or out of order.');
+        if (cue.highlight!=null && (!Number.isInteger(cue.highlight)||cue.highlight<0||(checkFigure(beat.labels)&&cue.highlight>=beat.labels.length))) errors.push(where+': invalid diagram step to highlight.');
+        if (cue.view && !['art','diagram'].includes(cue.view)) errors.push(where+': invalid visual display.');
+        last=cue.at;
+      }
+    }
+    if (statuses.has(status)) counts[status]++;
+    cursor=end;
+  }
+  if (Math.abs(cursor-recording.duration)>eps) errors.push('Last beat does not end with the original recording.');
+  return {ok:!errors.length,errors,mapped:counts.mapped,gaps:counts['ledger-gap'],pending:counts.unreviewed,noninstructional:counts.noninstructional};
+}
+
+function canonicalFor(beat, lang, lessons, cache) {
+  if (!beat.lesson || !beat.ordinal || !beat.canonicalHeading) return null;
+  const lesson=lessons.get(beat.lesson);
+  if (!lesson) return null;
+  const k=beat.lesson+'@'+lang;
+  if (!cache.has(k)) cache.set(k,buildWatchScenes(lesson,lang));
+  const options=cache.get(k);
+  const upcoming=options[beat.ordinal-1];
+  return headingToken(upcoming?.heading)===headingToken(beat.canonicalHeading) ? upcoming : null;
+}
+
+export function compileRecordingFilm(recording, lessons) {
+  if (!validateRecordingFilm(recording).ok) return null;
+  const cache=new Map();
+  return recording.beats.map(b=>{
+    const language=b.language || recording.language;
+    const canonical=canonicalFor(b,language,lessons,cache);
+    const custom=asFigure(b.kind,b.labels,b.columns);
+    const mapped=b.status==='mapped'&&canonical;
+    const missing=b.status==='mapped'&&!canonical;
+    const type=missing ? 'unreviewed' : b.status;
+    const title=missing ? localized(language,'Visual match still under review','Correspondencia visual en revisión') : b.title;
+    const figure=teaching.has(type) ? custom || canonical?.figure : null;
+    const diagram=teaching.has(type) ? canonical?.diagram : null;
+    const image=mapped ? canonical.image : null;
+    const duration=b.end-b.start;
+    const cues=(b.visualCues||[]).map(c=>({...c}));
+    return {id:b.id,start:b.start,end:b.end,key:b.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,
+      scene:{heading:title,body:'',image,figure,diagram,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};
+  });
+}
+
+// A class scene remains the canonical diagram unless the teacher's own timing says to cut to its artwork.
+// Authored highlights are within the single continuous recording, never relative to concatenated excerpts.
+export function recordingVisualAt(row, seconds) {
+  const {scene,type}=row;
+  const hasFigure=!!(scene.figure?.steps?.length||scene.diagram?.diagram_json||scene.diagram?.diagram_url);
+  const hasArt=!!scene.image?.url;
+  const authored=scene.cues?.findLast(c=>c.at<=seconds+.04);
+  const natural=hasFigure?'diagram':hasArt?'art':'idea';
+  const view=authored?.view==='art'&&!hasArt || authored?.view==='diagram'&&!hasFigure ? natural : authored?.view || natural;
+  return {...authored,view,at:authored?.at ?? 0,
+    // Keep the entire diagram visible in untimed delivery rather than revealing facts on an invented speech clock.
+    note: authored?.note || scene.note, hold:!authored || !teaching.has(type)};
+}
+
+export function filmsForLesson(key) {
+  return Object.entries(recordingFilms).flatMap(([source,film]) => film.beats
+    .filter(b=>b.status==='mapped'&&b.lesson===key)
+    .map(b=>({source,start:b.start,end:b.end,concept:b.concept,ordinal:b.ordinal,language:b.language||film.language,heading:b.canonicalHeading,title:b.title})));
+}
