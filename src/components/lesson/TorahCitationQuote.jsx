@@ -1,7 +1,7 @@
 import React, { useId } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 
-export default function TorahCitationQuote({ citation, language, children }) {
+export default function TorahCitationQuote({ citation, language, notes = citation.notes, children }) {
   const headingId = useId();
   const es = language === 'es';
   const title = citation.titles?.[es ? 'es' : 'en'] || citation.ref;
@@ -17,6 +17,8 @@ export default function TorahCitationQuote({ citation, language, children }) {
     {languages.map(lang => citation[lang] && <blockquote key={lang} className="torah-citation-translation" lang={lang}>
       {citation[lang]}
     </blockquote>)}
+    {citation.parallel && <p className="torah-citation-ref">{es ? 'Paralelo textual, no citado por nombre.' : 'Textual parallel; not cited by name.'}</p>}
+    {languages.map(lang => notes?.[lang] && <p key={lang} className="torah-citation-caution" lang={lang}>{notes[lang]}</p>)}
     {children}
   </article>;
 }
