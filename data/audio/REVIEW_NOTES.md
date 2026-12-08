@@ -56,3 +56,8 @@ The original-recording Drive folder contains the same 39 recording IDs as the re
 | S03 es §1 | T18 names the two sides in a brief interrupted exchange. The nearby discussion is not a clean standalone substitute for the full written section. |
 
 Potentially useful recordings that are not mapped to the destination lesson should be reviewed as an editorial choice, not added to the import queue automatically. Additional originals in the language of the open section are the highest-impact next input.
+
+### Additional candidates if the source routing is reviewed
+
+- **A10 English §2:** T30 about 47:21–47:57 gives a distinct explanation of *tzimtzum* as hiding revelation, with only a thin ray of light expressed. It does not duplicate A04 English §2, but T30 is not mapped to A10. Editorial candidate only.
+- **A17 English §2:** T31 about 32:48–33:39 uses a phone accessing a remote server to distinguish the brain as the physical interface from the intellect it accesses. T31 is mapped only to A12. Editorial candidate only. The T27 passage above is a better candidate for §1 so the two headings need not share an excerpt.
