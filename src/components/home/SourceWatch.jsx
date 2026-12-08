@@ -107,9 +107,14 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const toggle = () => {
     if (!url) { setMessage(unavailableEdit); return; }
     if (!player.current) return;
+    if (timeline && !valid) {
+      setMessage(t('Checking the edited recording before playback.', 'Comprobando la grabación editada antes de reproducirla.'));
+      player.current.load();
+      return;
+    }
     if (player.current.paused) {
       setMessage('');
-      if (player.current.error || (timeline && !valid)) player.current.load();
+      if (player.current.error) player.current.load();
       player.current.play().catch(() => setMessage(isEdited ? unavailableEdit : t('Playback did not start. Tap Play to retry.', 'No se inició el audio. Pulsa Reproducir para reintentar.')));
     } else player.current.pause();
   };
@@ -133,7 +138,8 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
           style={{left:100*start/duration+'%',width:100*(Math.min(end,duration)-start)/duration+'%'}}/>)}
       </div>}
       <div className="lesson-watch-controls">
-        <WatchTransport playing={playing} playLabel={playing ? t('Pause class', 'Pausar clase') : t('Play class', 'Reproducir clase')}
+        <WatchTransport playing={playing} playLabel={isEdited ? (playing ? t('Pause edited class', 'Pausar clase editada') : t('Play edited class', 'Reproducir clase editada')) :
+          (playing ? t('Pause original class', 'Pausar clase') : t('Play original class', 'Reproducir clase'))}
           onPlay={toggle} backLabel={t('Previous visual cue', 'Escena anterior')} nextLabel={t('Next visual cue', 'Escena siguiente')}
           onBack={valid && previous ? () => seekScene(previous) : undefined} onNext={valid && next ? () => seekScene(next) : undefined} />
         <label className="lesson-watch-seek">

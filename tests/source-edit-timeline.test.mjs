@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {createSourceEditTimeline} from '../src/lib/source-edit-timeline.js';
+import {createSourceEditTimeline, filterSourceScenesForEdit, resolveSourceEditPlayback} from '../src/lib/source-edit-timeline.js';
 
 const cuts = [{start:4, end:10}, {start:14, end:18}, {start:23, end:30}];
 test('validates order, overlap, shape and explicit empties without mutating inputs', () => {
@@ -93,4 +93,32 @@ test('adjacent decimal fragments share identical playback boundaries', () => {
   assert.equal(entries[1].end, entries[2].start);
   assert.equal(map.editedToSource(entries[1].end),40.0886);
   assert.equal(map.editedToSource(entries[1].end,{boundary:'previous'}),40.012);
+});
+
+
+test('partly kept scenes preserve only kept authored beats and wholly cut scene cards are omitted', () => {
+  const map = createSourceEditTimeline(30,cuts);
+  const rows = [
+    {id:'partly kept',start:7,end:16,scene:{heading:'Instruction',cues:[{at:1,view:'art'},{at:4,view:'diagram'},{at:8,view:'diagram'}]}},
+    {id:'wholly deleted',start:10,end:14,scene:{cues:[{at:2,view:'diagram'}]}},
+    {id:'slightly beyond metadata',start:28,end:31,scene:{cues:[]}},
+  ];
+  const result = filterSourceScenesForEdit(rows,map);
+  assert.deepEqual(result.map(i=>i.id), ['partly kept','slightly beyond metadata']);
+  assert.deepEqual(result[0].scene.cues.map(c=>c.at), [1,8]);
+  assert.deepEqual(result[0].fragments.map(f=>f.sourceStart), [7,14]);
+  assert.equal(result[0].start,7);
+  assert.equal(result[0].end,16);
+  assert.equal(rows[0].scene.cues.length,3);
+});
+
+test('approved edited playback never resolves to the original route or an invalid export', () => {
+  const entry = {revision:'reviewed-test',mediaUrl:'/functions/publicEditedClassAudio?source=fixture',sourceDuration:30,keptSpans:cuts};
+  assert.equal(resolveSourceEditPlayback(entry).timeline.editedDuration,17);
+  assert.equal(resolveSourceEditPlayback({...entry,mediaUrl:'https://example.com/fixture.mp3'}).url,'https://example.com/fixture.mp3');
+  for (const bad of [
+    {}, {...entry,revision:''}, {...entry,mediaUrl:'//example.com/a'}, {...entry,mediaUrl:'/\\host/a'},
+    {...entry,mediaUrl:'http://example.com/a'}, {...entry,mediaUrl:'https://secret@example.com/a'},
+    {...entry,mediaUrl:'/functions/publicClassAudio?source=fixture'}, {...entry,keptSpans:[]}, {...entry,keptSpans:null},
+  ]) assert.equal(resolveSourceEditPlayback(bad),null);
 });
