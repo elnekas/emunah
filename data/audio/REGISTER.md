@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-08** (record readback, not a playback test).
 
-**398** section-language slots · **279** verified live records · **3** ready to import · **116** not cut yet.
+**398** section-language slots · **279** verified live records · **4** ready to import · **115** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -173,6 +173,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s5@es | El terror de la transformación | [A13_s5@es.mp3](ready/A13_s5@es.mp3) | T23 49:53.910–50:34.390 (T23-C033) | 40.536 | Live — verified record |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
+| A14#s4@en | Shabbat: Sanctuary in Time | [A14_s4@en.mp3](ready/A14_s4@en.mp3) | EMU-L26-R054 10:47.040–11:22.100 (EMU-L26-R054-C001) | 35.060 | Ready to import |
 | A14#s1@es | Más allá de la salida: encontrando nuestro centro | [A14_s1@es.mp3](ready/A14_s1@es.mp3) | T29 35:46.740–37:12.610 (T29-C025) | 85.920 | Ready to import |
 | A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Live — verified record |
 | A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Live — verified record |
@@ -293,7 +294,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A12 | es | 10 / 0 / 0 / 0 | — |
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
 | A13 | es | 8 / 0 / 1 / 0 | 9 |
-| A14 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
+| A14 | en | 0 / 1 / 7 / 0 | 1, 2, 3, 5, 6, 7, 8 |
 | A14 | es | 7 / 1 / 0 / 0 | — |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A15 | es | 10 / 0 / 0 / 0 | — |
