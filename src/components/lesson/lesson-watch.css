@@ -112,7 +112,7 @@
 .explainer-screen[data-view=diagram] .reel-image-layer img{filter:blur(15px) saturate(.73) brightness(.68)}
 .explainer-screen[data-view=diagram] .reel-film{background:linear-gradient(180deg,#180f18a6 0%,#1b111763 18%,#1e131a2e 45%,#1b111867 76%,#130d15dd 100%)}
 .explainer-visual{position:relative;isolation:isolate}
-.explainer-visual::before{content:"";position:absolute;inset:-2% -10% 1%;z-index:-1;background:radial-gradient(ellipse,#150f1838,transparent 72%);pointer-events:none}
+.explainer-visual::before{content:"";position:absolute;inset:-2% 0 1%;z-index:-1;background:radial-gradient(ellipse,#150f1838,transparent 72%);pointer-events:none}
 
 /* The veil stays still. Only the artwork drifts in counterpoint to the diagram. */
 .explainer-screen[data-view=diagram] .reel-image-layer{
