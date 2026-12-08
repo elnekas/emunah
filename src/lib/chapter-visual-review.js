@@ -32,7 +32,7 @@ const corrections = {
       'We are accountable for what we choose without controlling the final outcome.', 'Divine governance'),
     'Five Pillars of Dignity: Mapping the Commandments': () => make(
       'analogy', 'Five pillars of dignity', 'The lesson reads each pair across the two tablets.', ['Pillar', 'Pair of commandments'],
-      [[1, 'Existence', 'Recognize Hashem · Do not murder'], [1, 'Relationships', 'Reject idolatry · Do not commit adultery'], [1, 'Place and name', 'Honor Hashem’s name · Do not kidnap'], [1, 'Truthful testimony', 'Keep Shabbat · Do not bear false witness'], [2, 'Merit, rank, and possessions', 'Honor parents · Do not covet']],
+      [[1, 'Existence', 'Recognize Hashem · Do not murder'], [1, 'Relationships', 'Reject idolatry · Do not commit adultery'], [1, 'Place and name', 'Do not take Hashem’s name in vain · Do not kidnap'], [1, 'Truthful testimony', 'Keep Shabbat · Do not bear false witness'], [2, 'Merit, rank, and possessions', 'Honor parents · Do not covet']],
       'Each pair names a dimension of another person’s dignity.'),
     'From Boundary to Benevolence: Protecting the Human Core': () => contrast(
       'Protect dignity, then actively care for it', 'The second step builds on the first; it does not replace it.',
@@ -64,7 +64,7 @@ const corrections = {
       'Respondemos por lo que elegimos sin controlar el desenlace.', 'Gobierno divino'),
     'Cinco Pilares de la Dignidad: Mapeando los Mandamientos': () => make(
       'analogy', 'Cinco pilares de la dignidad', 'La lección lee cada par de mandamientos en paralelo entre las dos tablas.', ['Pilar', 'Par de mandamientos'],
-      [[1, 'Existencia', 'Reconocer a Hashem · No asesinar'], [1, 'Relaciones', 'Rechazar la idolatría · No cometer adulterio'], [1, 'Lugar y nombre', 'Honrar el nombre de Hashem · No secuestrar'], [1, 'Testimonio veraz', 'Guardar Shabat · No dar falso testimonio'], [2, 'Mérito, rango y posesiones', 'Honrar a los padres · No codiciar']],
+      [[1, 'Existencia', 'Reconocer a Hashem · No asesinar'], [1, 'Relaciones', 'Rechazar la idolatría · No cometer adulterio'], [1, 'Lugar y nombre', 'No tomar en vano el nombre de Hashem · No secuestrar'], [1, 'Testimonio veraz', 'Guardar Shabat · No dar falso testimonio'], [2, 'Mérito, rango y posesiones', 'Honrar a los padres · No codiciar']],
       'Cada par señala una dimensión de la dignidad del prójimo.'),
     'Del Límite a la Benevolencia: Protegiendo el Núcleo Humano': () => contrast(
       'De no dañar a cuidar activamente', 'El segundo paso se apoya en el primero, no lo reemplaza.',
