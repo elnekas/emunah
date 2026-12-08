@@ -63,7 +63,7 @@ export default function Curriculum() {
             </h1>
           </div>
 
-          {unit && <h2 className="font-heading text-2xl mb-5">Unit {unit.num}: {unit.title}</h2>}
+          {unit && <h2 className="font-heading text-2xl mb-5">Unit {unit.num}: {(es&&unit.title_es)||unit.title}</h2>}
           {error && <p role="alert" className="text-destructive mb-5">{error}</p>}
           {loading ? (
             <div className="flex items-center gap-3" style={{ color: "hsl(var(--ink-muted))" }}>
