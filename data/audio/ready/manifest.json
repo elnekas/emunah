@@ -2916,6 +2916,26 @@
     "sha256": "83a1279448234e33d249528f666b0fe2ddfa6ae34bf4e9c60c973e41b95410d9"
   },
   {
+    "section_key": "A17#s2@en",
+    "source": "EMU-L26-R044",
+    "chunks": [
+      "EMU-L26-R044-C001"
+    ],
+    "source_language": "en",
+    "start": 2045.3,
+    "end": 2200.58,
+    "label": "How physical signals and memory become meaning",
+    "lesson_key": "A17",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Neshama, Intellect, and the Physical Interface",
+    "file": "A17_s2@en.mp3",
+    "duration_seconds": 155.28,
+    "sha256": "c8e00f038c336c97a74c2c7e6aec28fc649acad2ed1dd2d4f5dd4ede66ae7b42",
+    "source_filename": "New Recording 44.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
     "section_key": "A17#s1@es",
     "source": "T39",
     "chunks": [

@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-08** (record readback, not a playback test).
 
-**398** section-language slots · **279** verified live records · **6** ready to import · **113** not cut yet.
+**398** section-language slots · **279** verified live records · **7** ready to import · **112** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -197,6 +197,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A16#s6@es | Identificando la voz antes de la elección | [A16_s6@es.mp3](ready/A16_s6@es.mp3) | T35 11:54.640–12:35.520 (T35-C009, T35-C010) | 40.944 | Live — verified record |
 | A16#s7@es | Navegando el coro de demandas en conflicto | [A16_s7@es.mp3](ready/A16_s7@es.mp3) | T35 13:37.960–14:48.990 (T35-C010) | 71.088 | Live — verified record |
 | A16#s8@es | El santuario de la pausa | [A16_s8@es.mp3](ready/A16_s8@es.mp3) | T29 14:26.100–15:58.020 (T29-C010) | 91.968 | Live — verified record |
+| A17#s2@en | Neshama, Intellect, and the Physical Interface | [A17_s2@en.mp3](ready/A17_s2@en.mp3) | EMU-L26-R044 34:05.300–36:40.580 (EMU-L26-R044-C001) | 155.280 | Ready to import |
 | A17#s1@es | Mapeando el mundo interior: alma, conciencia y cuerpo | [A17_s1@es.mp3](ready/A17_s1@es.mp3) | T39 6:23.110–7:14.840 (T39-C004) | 51.792 | Live — verified record |
 | A17#s2@es | Neshama, intelecto y la interfaz física | [A17_s2@es.mp3](ready/A17_s2@es.mp3) | T39 7:15.060–9:31.850 (T39-C005, T39-C006) | 136.848 | Live — verified record |
 | A17#s3@es | Distinguiendo la correlación de la causalidad | [A17_s3@es.mp3](ready/A17_s3@es.mp3) | T39 9:53.880–11:31.990 (T39-C008, T39-C009) | 98.160 | Live — verified record |
@@ -302,7 +303,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A15 | es | 10 / 0 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A16 | es | 8 / 0 / 0 / 0 | — |
-| A17 | en | 0 / 0 / 9 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| A17 | en | 0 / 1 / 8 / 0 | 1, 3, 4, 5, 6, 7, 8, 9 |
 | A17 | es | 9 / 0 / 0 / 0 | — |
 | A18 | en | 2 / 0 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A18 | es | 11 / 0 / 0 / 0 | — |
