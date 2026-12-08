@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { classMeta, linkedLessons } from '@/data/source-library';
 import { sourceBlurbs } from '@/data/source-blurbs';
+import { sourceTitle } from '@/data/source-titles';
 
 export default function SourceReferenceCard({ source, lessonsByKey, isAdmin }) {
   const meta = classMeta(source.transcript_key);
@@ -10,9 +11,9 @@ export default function SourceReferenceCard({ source, lessonsByKey, isAdmin }) {
   const driveId = isAdmin && /^[A-Za-z0-9_-]{20,}$/.test(source.audio_source_id || '') ? source.audio_source_id : '';
   return (
     <article className="source-card">
-      <h3 className="source-card-title">{meta?.title || source.transcript_key}</h3>
+      <h3 className="source-card-title">{sourceTitle(source.transcript_key, meta?.lang)}</h3>
       <p className="text-sm text-muted-foreground">
-        {[source.date, meta && (meta.lang === 'es' ? 'Español' : 'English'), meta && Math.round(meta.seconds / 60) + ' min', meta && 'Recording ' + meta.n].filter(Boolean).join(' · ') || 'Source reference'}
+        {[source.date, meta && (meta.lang === 'es' ? 'Español' : 'English'), meta && Math.round(meta.seconds / 60) + ' min'].filter(Boolean).join(' · ') || 'Source reference'}
       </p>
       {blurb && <p lang={meta?.lang || 'en'} className="mt-2 text-sm leading-relaxed text-foreground">{blurb}</p>}
       {related.length > 0 && (
