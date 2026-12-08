@@ -1,0 +1,32 @@
+import { torahCitations, torahMentions } from '../data/torah-citations.js';
+
+const safeLink = value => {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && ['www.sefaria.org','www.sefaria.org.il','sefaria.org','sefaria.org.il','mechon-mamre.org','www.mechon-mamre.org'].includes(url.hostname) ? url.href : '';
+  } catch { return ''; }
+};
+
+export const torahTime = seconds => {
+  if (!Number.isFinite(seconds) || seconds < 0) return '';
+  const s = Math.floor(seconds);
+  return (s >= 3600 ? Math.floor(s / 3600) + ':' + String(Math.floor(s / 60) % 60).padStart(2, '0') : Math.floor(s / 60))
+    + ':' + String(s % 60).padStart(2, '0');
+};
+
+const mentions = torahMentions.filter(m => torahCitations[m.id] &&
+  typeof m.sourceKey === 'string' && Number.isFinite(m.at) && m.at >= 0);
+
+function entry(id) {
+  const quote = torahCitations[id];
+  return { ...quote, id, url: safeLink(quote.url) };
+}
+
+export function citationsForLesson(lessonKey) {
+  const related = mentions.filter(m => Array.isArray(m.lessonKeys) && m.lessonKeys.includes(lessonKey));
+  return [...new Set(related.map(m => m.id))].map(id => ({ ...entry(id), mentions: related.filter(m => m.id === id) }));
+}
+
+export function citationsForRecording(sourceKey) {
+  return mentions.filter(m => m.sourceKey === sourceKey).sort((a, b) => a.at - b.at).map(m => ({ ...entry(m.id), at: m.at }));
+}
