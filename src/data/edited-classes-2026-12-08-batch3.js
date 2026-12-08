@@ -648,7 +648,7 @@ export const batch3Playback = {
       },
       {
         "start": 1113.6,
-        "end": 2319.2533333333336
+        "end": 2319.21
       }
     ],
     "revision": "editorial-2026-12-08-v1",
