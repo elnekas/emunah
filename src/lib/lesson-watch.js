@@ -1,6 +1,7 @@
 import { splitArticle } from './article-parts.js';
 import { getStructuredHeading, getStructuredSections } from './lesson-content.js';
 import { teachingSectionClips } from './section-audio.js';
+import { getChapterVisual } from './chapter-visual-review.js';
 
 const headingKey = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 const localizedBody = (part, lang) => part['body_markdown_' + lang] || part['body_' + lang] || part.body_markdown || part.body || '';
