@@ -18,8 +18,10 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
           <p className="text-sm leading-relaxed">{body}</p>
           {item.artwork&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={item.artwork} alt="" loading="lazy"/>}
         </div>
-        <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>
-        <Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver el momento en la grabación original':'Watch this moment in the original recording'}</Link>
+        {item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
+          {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}
+        </ul> : <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>}
+        {item.source&&<Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver el momento en la grabación original':'Watch this moment in the original recording'}</Link>}
       </section>;
     })}
   </aside>;
