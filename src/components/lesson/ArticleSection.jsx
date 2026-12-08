@@ -6,6 +6,7 @@ import FigureCard from '@/components/lesson/chapter/FigureCard';
 import { scrollToBlock } from '@/components/lesson/chapter/figureState';
 import useWide from '@/components/lesson/immersive/useWide';
 import useParagraphFocus from '@/components/lesson/immersive/useParagraphFocus';
+import { getChapterVisual } from '@/lib/chapter-visual-review';
 import SectionAudio from '@/components/lesson/SectionAudio';
 
 export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip }) {
@@ -14,7 +15,8 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
   const wide = useWide(sectionRef);
   const focus = useParagraphFocus(textRef);
   const blocks = useMemo(() => (body || '').split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean), [body]);
-  const figure = chapter?.figure?.steps?.length ? chapter.figure : null;
+  const reviewedChapter = getChapterVisual(chapter, language);
+  const figure = reviewedChapter?.figure?.steps?.length ? reviewedChapter.figure : null;
   const image = chapter?.image?.url ? chapter.image : null;
   const side = wide && !!figure;
   const card = figure && (

@@ -18,8 +18,8 @@ export default function FigureFlow({ figure, state, onPick }) {
             </span>
           </button>
           {i < last && (
-            <div className={`figure-link ${state(i + 1).shown ? '' : 'is-ghost'}`} aria-hidden="true">
-              {chain && step.connector ? <span>{step.connector}</span> : <ArrowDown className="h-3 w-3" />}
+            <div className={`figure-link ${state(i + 1).shown ? '' : 'is-ghost'}`}>
+              {chain && step.connector ? <span>{step.connector}</span> : <ArrowDown className="h-3 w-3" aria-hidden="true" />}
             </div>
           )}
         </React.Fragment>

@@ -5,7 +5,8 @@ export const stepClass = ({ shown, current }) => `${shown ? '' : 'is-ghost'} ${c
 export function scrollToBlock(root, index) {
   const el = root?.querySelectorAll('[data-beat]')[index];
   if (!el) return;
-  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
   el.classList.add('is-flash');
   setTimeout(() => el.classList.remove('is-flash'), 1600);
 }

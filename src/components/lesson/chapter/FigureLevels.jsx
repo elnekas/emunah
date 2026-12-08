@@ -13,13 +13,12 @@ export default function FigureLevels({ figure, state, onPick }) {
       </span>
     </span>
   );
-  const pick = (p) => (e) => { e.stopPropagation(); onPick(p); };
   const nest = (list) => {
     if (!list.length) return null;
     const [outer, ...inner] = list;
     return (
-      <div role="button" tabIndex={0} onClick={pick(outer.step.p)} onKeyDown={(e) => e.key === 'Enter' && pick(outer.step.p)(e)} className={`figure-level ${stepClass(state(outer.i))}`}>
-        {label(outer)}
+      <div className="figure-nest">
+        <button type="button" onClick={() => onPick(outer.step.p)} className={`figure-node ${stepClass(state(outer.i))}`}>{label(outer)}</button>
         {nest(inner)}
       </div>
     );
@@ -28,9 +27,9 @@ export default function FigureLevels({ figure, state, onPick }) {
     <div>
       {figure.center && <div className="figure-center">{figure.center}</div>}
       {figure.arrangement === 'nest' ? nest([...items].reverse()) : (
-        <div className="flex flex-col gap-1.5">
+        <div className="figure-level-stack">
           {[...items].reverse().map((item) => (
-            <button key={item.i} type="button" onClick={() => onPick(item.step.p)} style={{ marginInline: `${item.i * 4}%` }} className={`figure-node ${stepClass(state(item.i))}`}>
+            <button key={item.i} type="button" onClick={() => onPick(item.step.p)} className={`figure-node ${stepClass(state(item.i))}`}>
               {label(item)}
             </button>
           ))}
