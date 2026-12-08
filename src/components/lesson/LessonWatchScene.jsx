@@ -56,6 +56,7 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
   const transform = reduce ? {} : { y: 13, scale: .985 };
   const fade = { duration: reduce ? 0 : .42, ease: [.21,.65,.27,1] };
   const image = scene.image?.url;
+  const canPick = hasArt && hasDiagram && !!onPickVisual;
   return <div className="explainer-screen" lang={language} data-view={visual}>
     <AnimatePresence initial={false}>
       {image && <motion.div key={image} className="reel-image-layer" initial={{opacity:0}} animate={{opacity:1}}
@@ -64,14 +65,17 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
       </motion.div>}
     </AnimatePresence>
     <div className="reel-film" aria-hidden="true" />
+    <div className="explainer-scene-toolbar">
     <div className="explainer-screen-top">
       <span>{badge || t(language, 'SCENE', 'ESCENA')}</span>
       {index >= 0 && <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>}
     </div>
-    {hasArt && hasDiagram && onPickVisual && <div className="reel-visual-options" role="group" aria-label={t(language, 'Scene visuals', 'Visuales de la escena')}>
+    {canPick && <div className="reel-visual-options" role="group" aria-label={t(language, 'Scene visuals', 'Visuales de la escena')}>
       <button type="button" aria-pressed={visual === 'art'} onClick={() => onPickVisual('art')}>{t(language, 'Artwork', 'Imagen')}</button>
       <button type="button" aria-pressed={visual === 'diagram'} onClick={() => onPickVisual('diagram')}>{t(language, 'Diagram', 'Diagrama')}</button>
     </div>}
+    </div>
+    <div className="explainer-scene-window">
     <AnimatePresence initial={false}>
       <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, visibility: 'hidden' }}
@@ -95,5 +99,6 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
         {showFigure && cue?.note && <p className="explainer-note">{cue.note}</p>}
       </motion.article>
     </AnimatePresence>
+    </div>
   </div>;
 }
