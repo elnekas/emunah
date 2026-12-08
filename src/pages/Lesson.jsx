@@ -5,6 +5,7 @@ import Topbar from '@/components/Topbar';
 import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
 import LessonBody from '@/components/lesson/LessonBody';
 import ReadingProgress from '@/components/lesson/ReadingProgress';
+import LessonWatch from '@/components/lesson/LessonWatch';
 import LessonSourceLinks from '@/components/lesson/LessonSourceLinks';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 import useSectionClipLookup from '@/hooks/useSectionClipLookup';
@@ -176,6 +177,7 @@ export default function Lesson() {
                 </div>
               </div>
               <h1 className="ig-hero-title">{title}</h1>
+              <LessonWatch key={lesson.lesson_key} lesson={lesson} language={heroLang} clipsByKey={clipsByKey} />
               {mode === 'both' && titleEs && titleEs !== title && (
                 <h2 className="ig-hero-sub">
                   {titleEs}
