@@ -12,7 +12,9 @@ const getHashId = (hash) => {
 };
 
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, search, hash } = useLocation();
+  const params = new URLSearchParams(search);
+  const studyView = pathname === '/' ? [params.get('view'), params.get('lesson'), params.get('source')].join('/') : pathname === '/curriculum' ? params.get('unit') : '';
   const navigationType = useNavigationType();
 
   useEffect(() => {
@@ -27,7 +29,7 @@ export default function ScrollToTop() {
     }
 
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [pathname, hash, navigationType]);
+  }, [pathname, hash, navigationType, studyView]);
 
   return null;
 }
