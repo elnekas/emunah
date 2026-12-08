@@ -33,13 +33,26 @@ export default async function(req: Request): Promise<Response> {
     if (typeof original !== 'string' || !driveId.test(original)) return problem(404, 'Recording not available.');
     step = 'connector';
     const { accessToken } = await base44.asServiceRole.connectors.getConnection('googledrive');
-    if (!accessToken) return problem(503, 'Audio is temporarily unavailable. (' + step + ')');
+    if (!accessToken) return problem(503, 'Audio is temporarily unavailable.');
     const headers: Record<string,string> = { Authorization: 'Bearer ' + accessToken };
     if (range || req.method === 'HEAD') headers.Range = range || 'bytes=0-0';
     step = 'media';
-    const response = await fetch('https://www.googleapis.com/drive/v3/files/' + original + '?alt=media&supportsAllDrives=true', {
-      headers, redirect: 'error',
-    });
+    let url = new URL('https://www.googleapis.com/drive/v3/files/' + original + '?alt=media&supportsAllDrives=true');
+    let response: Response | undefined;
+    for (let hop = 0; hop < 4; hop++) {
+      const withToken = ['www.googleapis.com','content.googleapis.com'].includes(url.hostname);
+      const requestHeaders = withToken ? headers : headers.Range ? { Range: headers.Range } : {};
+      response = await fetch(url, { headers: requestHeaders, redirect: 'manual' });
+      if (![301,302,303,307,308].includes(response.status)) break;
+      const where = response.headers.get('Location');
+      await response.body?.cancel();
+      if (!where) return problem(502, 'Recording could not be played.');
+      url = new URL(where, url);
+      if (url.protocol !== 'https:' || url.username || url.password || url.port || !(['www.googleapis.com','content.googleapis.com','drive.google.com','drive.usercontent.google.com','docs.google.com','googleusercontent.com'].includes(url.hostname) || url.hostname.endsWith('.googleusercontent.com'))) {
+        return problem(502, 'Recording could not be played.');
+      }
+    }
+    if (!response) return problem(502, 'Recording could not be played.');
     if (response.status === 416) return problem(416, 'Audio range is outside the recording.');
     if (!response.ok) return problem(response.status === 404 ? 404 : 502, 'Recording could not be played.');
     const rawType = (response.headers.get('Content-Type') || '').split(';')[0].trim().toLowerCase();
@@ -61,6 +74,6 @@ export default async function(req: Request): Promise<Response> {
     return new Response(response.body, { status: response.status, headers: playback });
   } catch (e) {
     console.warn('publicClassAudio', step, e instanceof Error ? e.name : 'error', (e as {status?:number})?.status ?? 'unknown');
-    return problem(503, 'Audio is temporarily unavailable. (' + step + ')');
+    return problem(503, 'Audio is temporarily unavailable.');
   }
 }
