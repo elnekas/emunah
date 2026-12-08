@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
+import useStudyLink from '@/hooks/useStudyLink';
 import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
 import { useAuth } from '@/lib/AuthContext';
@@ -14,7 +15,10 @@ export default function Curriculum() {
   const [error, setError] = useState('');
   const { user } = useAuth();
   const isAdmin = user?.role === 'admin';
-  const unit = CURRICULUM_UNITS.find(item => item.num === Number(new URLSearchParams(window.location.search).get('unit')));
+  const studyLink = useStudyLink();
+  const [params] = useSearchParams();
+  const es = params.get('lang') === 'es';
+  const unit = CURRICULUM_UNITS.find(item => item.num === Number(params.get('unit')));
 
   useEffect(() => {
     const fetchData = async () => {
@@ -54,8 +58,8 @@ export default function Curriculum() {
             <p className="text-xs uppercase mb-3" style={{ letterSpacing: "0.2em", color: "hsl(var(--gold))", fontWeight: 600 }}>
               The Curriculum
             </p>
-            <h1 className="font-display" style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
-              {courses[0]?.title_en || 'Emunah Curriculum'}
+            <h1 id="study-main" tabIndex={-1} className="font-display" style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
+              {(es ? courses[0]?.title_es : courses[0]?.title_en) || courses[0]?.title_en || (es ? 'Currículo de Emunah' : 'Emunah Curriculum')}
             </h1>
           </div>
 
@@ -99,14 +103,14 @@ export default function Curriculum() {
                               </div>
                               <div className="flex-1 min-w-0">
                                 <div className="lesson-row-title">
-                                  {lesson.title_en || lesson.title_es || `Lesson ${lesson.lesson_number}`}
+                                  {(es ? lesson.title_es : lesson.title_en) || lesson.title_en || lesson.title_es || (es ? 'Lección ' : 'Lesson ') + lesson.lesson_number}
                                 </div>
-                                {lesson.core_question_en && <div className="lesson-row-question">{lesson.core_question_en}</div>}
+                                {(es && lesson.core_question_es || lesson.core_question_en) && <div className="lesson-row-question">{es && lesson.core_question_es || lesson.core_question_en}</div>}
                               </div>
                             </>
                           );
                           return isPublished || isAdmin ? (
-                            <Link key={lesson.id} to={`/lesson/${lesson.lesson_key}`} className="lesson-row">{content}{!isPublished && <span className="text-xs text-muted-foreground">Preview</span>}</Link>
+                            <Link key={lesson.id} to={studyLink('/lesson/' + lesson.lesson_key)} className="lesson-row">{content}{!isPublished && <span className="text-xs text-muted-foreground">Preview</span>}</Link>
                           ) : (
                             <div key={lesson.id} className="lesson-row cursor-default opacity-60">{content}</div>
                           );
