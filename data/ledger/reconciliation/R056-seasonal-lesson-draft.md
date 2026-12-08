@@ -1,0 +1,37 @@
+# R056 · Janucá: aprender a notar y transmitir
+
+**Seasonal lesson draft, not halakha or a publication-ready source sheet.** The original recording plays in its taught order. The written lesson takes a shorter path through the same ideas. These distinct examples must not be treated as already covered merely because the linked lessons discuss related concepts.
+
+## I. Cómo toma forma el tiempo común
+
+Why do light and darkness feel significant? Begin with the Adam story as a received narrative rather than a claim about the origin of a historic festival. The class then turns from an individual looking at the sky to a community agreeing on time. The solar and lunar scales do not neatly align. Introduce the crescent, observers, testimony, declaration and the possibility that an individual calculation differs from the public date. The Sinai example illustrates the teacher’s reading about the burden of responsibility; verify the details before publication.
+
+## II. El regalo que no obliga a mirarlo
+
+A stable natural order leaves room for action and interpretation. The small flask puts the emphasis on noticing a sign rather than being compelled by spectacle. Distinguish “Could the service continue?” from “What does the gift let us notice?” Keep the ritual-purity premise conditional until the actual halakhic rules and application are checked.
+
+## III. Una señal no reemplaza la responsabilidad
+
+Ask what responsible transmission demands of a reader and of a teacher. Preserve the question about making an honest effort without expecting guaranteed intervention. End with the Oven narrative as a distinction between a striking sign and the procedure for arriving at a communal ruling. Check the exact rabbinic text and do not present this lesson as practical adjudication.
+
+| Concept | First teaching, seconds | Related course neighborhood | Visual treatment |
+|---|---:|---|---|
+| R56.C01 · La narración de Adam y el ciclo de luz | 0 | A05.s4 | Contracción y expansión de un arco solar sobre un horizonte sin fechas. |
+| R56.C02 · Del motivo del frasco a la transición de profecía y transmisión | 136.28 | S01, A14.s4 | Un recipiente pequeño en dos momentos, seguido por un texto y una ronda de estudio. No afirmar cronologías como hechos. |
+| R56.C03 · Escalas de tiempo y ajuste del calendario | 273.64 | A14.s4 | Un carril solar y otro lunar que se alinean mediante una pieza adicional. Mantener la explicación cualitativa. |
+| R56.C04 · Creciente, testimonio y declaración | 422.54 | A14.s4 | Creciente observado, testigos y calendario de la comunidad, en tres pasos. |
+| R56.C05 · Cálculo particular y fecha observada por la comunidad | 548.82 | A14.s4 | Dos carriles de cálculo convergen en un calendario. Contar la disputa como relato, sin objetos ni fechas inventadas. |
+| R56.C06 · Sinaí como caso en el argumento sobre responsabilidad | 646.96 | A14.s4 | Dos marcas de un mismo calendario, con una preparación extendida; explicitar que ilustra una lectura del maestro. |
+| R56.C07 · La presencia de un orden no decide por sí sola su significado | 908.04 | A06.s5, A07.s8 | Círculos de mundo observable, acción humana y relación espiritual; no caricaturizar una cultura. |
+| R56.C08 · La visibilidad de una señal puede cambiar | 1059.04 | A05.s8, S01 | Un horizonte amplio se transforma en un pequeño recipiente con luz; no representar combates. |
+| R56.C09 · Una señal apreciable aunque el maestro pregunta si era indispensable | 1293.06 | A05.s8, A14.s2 | Dos carriles: poder actuar y notar un regalo. Mantener explícita la reserva sobre la premisa halájica. |
+| R56.C10 · Transmisión e intérpretes cualificados | 1370.3 | A11.s7 | Texto, estudio y responsabilidad; distinguir credencial aparente de formación. |
+| R56.C11 · Una pregunta anónima sobre esfuerzo sin garantía | 1620.64 | A13.s9 | Un camino elegible sigue iluminado mientras el desenlace permanece abierto. |
+| R56.C12 · El horno y la distinción entre señal y procedimiento | 1754.18 | A11.s7 | Tres indicios de un lado; deliberación y decisión del otro. No recrear una voz divina ni inventar una cita. |
+| R56.C13 · La autoridad, sus límites y la revisión | 1961.42 | A11.s7 | Camino del texto al entendimiento, con un carril de revisión y sin presentar reglas prácticas nuevas. |
+
+## Editorial checks before publishing
+
+- Confirm the passages behind Adam, calendrical testimony, the Sinai date dispute, the kindling account, and the Oven of Akhnai; distinguish the teacher’s reading from the text.
+- Check the precise scope of ritual impurity in public service and whether it supports the question being posed here. The published version must not claim a settled ruling from the draft.
+- Source discussion is anonymized; review the actual audio separately before any altered or new public release.
