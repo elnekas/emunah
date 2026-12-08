@@ -306,12 +306,12 @@
 .explainer-scene-window {position:relative;min-height:0;min-width:0;overflow:clip}
 .explainer-scene-window .explainer-frame {
   inset:0;box-sizing:border-box;padding-block:.4rem .75rem;
-  pointer-events:auto;overflow:auto;overscroll-behavior:contain;
+  pointer-events:auto;overflow:auto;overflow-x:hidden;overscroll-behavior:contain;
   scrollbar-width:thin;scrollbar-color:var(--cinema-border) transparent;
 }
 .explainer-screen[data-view=art],.explainer-screen[data-view=idea]{touch-action:auto}
 .explainer-scene-window .explainer-frame[data-view=idea] {justify-content:safe end}
-.explainer-scene-window .explainer-frame[data-view=art] {grid-template-rows:minmax(clamp(7rem,29dvh,16rem),1fr) auto}
+.explainer-scene-window .explainer-frame[data-view=art] {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(clamp(7rem,29dvh,16rem),1fr) auto}
 .explainer-scene-window .explainer-caption {flex:none}
 .explainer-scene-window .explainer-caption .explainer-note {max-height:none;overflow:visible}
 .explainer-scene-window .explainer-visual {min-width:0;max-width:100%;isolation:isolate}
@@ -326,5 +326,5 @@
 @media(max-height:480px) and (orientation:landscape){
   .lesson-watch-layout {--reel-caption-bottom:calc(4.8rem + var(--reel-bottom))}
   .explainer-screen {padding-block-start:calc(var(--reel-top) + 3.25rem)}
-  .explainer-scene-window .explainer-frame[data-view=art] {grid-template-rows:minmax(7rem,1fr)}
+  .explainer-scene-window .explainer-frame[data-view=art] {grid-template-rows:minmax(7rem,1fr);grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
 }
