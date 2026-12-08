@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState, useMemo, useImperativeHandle, forwardRef } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
-import { diagramProgressAt, nextWatchIndex, sectionVisualAt } from '@/lib/lesson-watch';
+import { diagramProgressAt, nextWatchIndex, pacedBeats, sectionVisualAt } from '@/lib/lesson-watch';
 
 const timeLabel = seconds => {
   const s = Math.floor(Number.isFinite(seconds) ? seconds : 0);
@@ -27,7 +27,8 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
   const [visualOverride, setVisualOverride] = useState(null);
   const [done, setDone] = useState(false); const [error, setError] = useState('');
 
-  const scene = scenes[index];
+  const originalScene = scenes[index];
+  const scene = useMemo(() => originalScene && ({ ...originalScene, cues: pacedBeats(originalScene.cues, originalScene.clip?.duration_seconds) }), [originalScene]);
   useEffect(() => {
     const media = element.current;
     return () => { ++command.current; media?.pause(); };

@@ -40,7 +40,7 @@ function readLegacy(item) {
 }
 
 
-export default function LessonWatchScene({ scene, cue, visualOverride, diagramProgress, onPickVisual, title, index, total, language }) {
+export default function LessonWatchScene({ scene, cue, visualOverride, diagramProgress, onPickVisual, title, index, total, language, badge }) {
   const reduce = useReducedMotion();
   const keepsPairedPillars = cue?.highlight != null && scene.figure?.kind === 'analogy' && scene.figure.steps?.length === cue?.labels?.length;
   const fig = cue?.labels && !keepsPairedPillars
@@ -65,8 +65,8 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
     </AnimatePresence>
     <div className="reel-film" aria-hidden="true" />
     <div className="explainer-screen-top">
-      <span>{t(language, 'SCENE', 'ESCENA')}</span>
-      <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>
+      <span>{badge || t(language, 'SCENE', 'ESCENA')}</span>
+      {index >= 0 && <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>}
     </div>
     {hasArt && hasDiagram && onPickVisual && <div className="reel-visual-options" role="group" aria-label={t(language, 'Scene visuals', 'Visuales de la escena')}>
       <button type="button" aria-pressed={visual === 'art'} onClick={() => onPickVisual('art')}>{t(language, 'Artwork', 'Imagen')}</button>
@@ -74,11 +74,11 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
     </div>}
     <AnimatePresence initial={false}>
       <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
-        initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }}
+        initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, visibility: 'hidden' }}
         transition={fade}>
         <div className="explainer-title">
           {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
-          <motion.h3 key={words} initial={{ opacity: reduce ? 1 : .45 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : .24 }}>{words}</motion.h3>
+          <motion.h3 key={words} initial={{ opacity: reduce ? 1 : .68 }} animate={{ opacity: 1 }} transition={{ duration: reduce ? 0 : .32 }}>{words}</motion.h3>
         </div>
         {showFigure && <div className="explainer-visual">
           {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} language={language}

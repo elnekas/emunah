@@ -20,8 +20,9 @@ export function sectionVisualAt(scene, seconds) {
   if (!hasArt) return { view: hasDiagram ? 'diagram' : 'idea', at: 0 };
   const length = scene.clip?.duration_seconds || 0;
   if (!hasDiagram || !length) return { view: 'art', at: 0 };
-  const diagramAt = Math.min(5, length * .24);
-  const returnAt = Math.min(23, length * .76);
+  if (length < 14) return { view: 'art', at: 0 };
+  const diagramAt = Math.min(6, length * .28);
+  const returnAt = length >= 32 ? Math.min(length - 7, Math.max(24, length * .76)) : length;
   if (seconds < diagramAt) return { view: 'art', at: 0 };
   if (seconds < returnAt) return { view: 'diagram', at: diagramAt, until: returnAt };
   return { view: 'art', at: returnAt };
@@ -70,5 +71,13 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
       diagram: matchingStructured?.diagram_json || matchingStructured?.diagram_url ? matchingStructured : null,
       clip: clips[i] || null,
     };
+  });
+}
+
+// Leave the narration clock untouched: drop fleeting cards, not words or seek points.
+export function pacedBeats(beats = [], duration = 0) {
+  return beats.filter((beat, i) => {
+    const dwell = (beats[i + 1]?.at ?? duration) - beat.at;
+    return i === 0 || dwell >= (beat.highlight != null ? 2.5 : 4);
   });
 }
