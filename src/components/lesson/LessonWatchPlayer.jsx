@@ -89,7 +89,7 @@ export default function LessonWatchPlayer({ scenes, language }) {
       <div className="lesson-watch-stage" ref={stage}>
         <LessonWatchScene scene={scene} index={index} language={language} />
       </div>
-      {/* eslint-disable-next-line jsx-a11y/media-has-caption -- No timing-aligned caption track is available. Alternate source lesson text is labeled above. */}
+      {/* No timing-aligned caption track is available. The lesson text is labeled above. */}
       <audio ref={element} preload="metadata" onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)} onTimeUpdate={e => setTime(e.currentTarget.currentTime)}
         onLoadedMetadata={e => setDuration(e.currentTarget.duration)}
