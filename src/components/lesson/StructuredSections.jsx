@@ -4,6 +4,7 @@ import Diagram from '@/components/lesson/Diagram';
 import { Image } from '@/components/ui/image';
 import { getStructuredSections, getStructuredHeading } from '@/lib/lesson-content';
 import SectionAudio from '@/components/lesson/SectionAudio';
+import OriginalExcerptLink from '@/components/lesson/OriginalExcerptLink';
 
 export default function StructuredSections({ value, language, sectionClips }) {
   const sections = getStructuredSections(value);
@@ -21,7 +22,7 @@ export default function StructuredSections({ value, language, sectionClips }) {
           <div className="section-num">{index + 1}</div>
           <h2 className="section-title">{heading}</h2>
         </div>
-        {clip && <SectionAudio key={clip.clip_url} clip={clip} />}
+        {clip && <><SectionAudio key={clip.clip_url} clip={clip} /><OriginalExcerptLink clip={clip} heading={heading} language={language} /></>}
         <div className="section-body prose-emunah">
           {section.illustration_url && <Image className="mb-4 aspect-[4/3] w-full rounded-lg overflow-hidden" src={section.illustration_url} alt="" loading="lazy" />}
           {markdown ? <ReactMarkdown>{markdown}</ReactMarkdown> : null}

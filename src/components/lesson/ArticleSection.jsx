@@ -8,6 +8,7 @@ import useWide from '@/components/lesson/immersive/useWide';
 import useParagraphFocus from '@/components/lesson/immersive/useParagraphFocus';
 import { getChapterVisual } from '@/lib/chapter-visual-review';
 import SectionAudio from '@/components/lesson/SectionAudio';
+import OriginalExcerptLink from '@/components/lesson/OriginalExcerptLink';
 
 export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip }) {
   const sectionRef = useRef(null);
@@ -29,7 +30,7 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
         <span className="chapter-num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
         <h2 className="chapter-title">{heading}</h2>
       </motion.header>
-      {clip && <SectionAudio key={clip.clip_url} clip={clip} />}
+      {clip && <><SectionAudio key={clip.clip_url} clip={clip} /><OriginalExcerptLink clip={clip} heading={heading} language={language} /></>}
       {image && <ChapterPlate image={image} />}
       <div className={side ? 'chapter-grid' : ''}>
         <ChapterText ref={textRef} blocks={blocks} glossary={glossary} figure={figure} after={!side && card} />
