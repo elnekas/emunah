@@ -1633,6 +1633,26 @@
     "sha256": "f5d31220c5566b11b5a62f147e4224c13d97b68925d5336e408a4ae0ff1c8b62"
   },
   {
+    "section_key": "A11#s1@en",
+    "source": "EMU-L26-R054",
+    "chunks": [
+      "EMU-L26-R054-C002"
+    ],
+    "source_language": "en",
+    "start": 536.6,
+    "end": 564.44,
+    "label": "How the physical world is reflected in human character",
+    "lesson_key": "A11",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Human Microcosm: Adam as Olam Katan",
+    "file": "A11_s1@en.mp3",
+    "duration_seconds": 27.84,
+    "sha256": "9d5fa2d8ed812914312d7117602fed2299621dd2f07cb639dd629314eab00d31",
+    "source_filename": "New Recording 54.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
     "section_key": "A12#s1@en",
     "source": "T31",
     "chunks": [
@@ -2576,6 +2596,26 @@
     "duration_seconds": 35.06,
     "sha256": "b0d21afae1da6d755dc06090d072d7a034b27d7bf14759f46b14697f55036d5a",
     "source_filename": "New Recording 54.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
+    "section_key": "A14#s6@en",
+    "source": "EMU-L26-R060",
+    "chunks": [
+      "EMU-L26-R060-C001"
+    ],
+    "source_language": "en",
+    "start": 3059.48,
+    "end": 3134.24,
+    "label": "Pausing in the rush to reconnect with the inner sanctuary",
+    "lesson_key": "A14",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Breath and Stillness: The Inner Sanctuary",
+    "file": "A14_s6@en.mp3",
+    "duration_seconds": 74.76,
+    "sha256": "426c5db1597b24f406d6f3367fadbffbcfd2c946646e6f22c3a7bbee01870c91",
+    "source_filename": "New Recording 60.m4a",
     "source_collection": "Danny class recordings late 26"
   },
   {
