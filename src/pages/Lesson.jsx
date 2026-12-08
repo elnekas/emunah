@@ -1,5 +1,7 @@
 import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useLocation, useNavigate, useParams, Link } from 'react-router-dom';
+import { studyLanguage, withStudyLanguage } from '@/lib/study-navigation';
+import useStudyLink from '@/hooks/useStudyLink';
 import { base44 } from '@/api/base44Client';
 import Topbar from '@/components/Topbar';
 import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
@@ -20,11 +22,14 @@ const LESSON_COLORS = [
 
 export default function Lesson() {
   const { lessonKey } = useParams();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const studyLink = useStudyLink();
   const [lesson, setLesson] = useState(null);
   const [allLessons, setAllLessons] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [mode, setMode] = useState('en');
+  const mode = studyLanguage(location.search, location.hash);
   const readingProgress = useRef(null);
   const clipsByKey = useSectionClipLookup(lessonKey, lesson?.audio_url);
 
@@ -80,7 +85,9 @@ export default function Lesson() {
   const handleModeChange = (nextMode) => {
     const scrollable = document.documentElement.scrollHeight - window.innerHeight;
     readingProgress.current = scrollable > 0 ? window.scrollY / scrollable : 0;
-    setMode(nextMode);
+    if (nextMode === mode) { readingProgress.current = null; return; }
+    const hash = nextMode !== 'both' ? location.hash.replace(/^#(?:en|es)-(?=s\d)/, '#' + nextMode + '-') : location.hash;
+    navigate(withStudyLanguage(location.pathname + location.search + hash, nextMode), { replace: true, preventScrollReset: true });
   };
 
   useLayoutEffect(() => {
@@ -94,17 +101,20 @@ export default function Lesson() {
   }, [mode]);
 
   useEffect(() => {
-    if (loading || !lesson || !window.location.hash) return;
+    if (loading || !lesson || !location.hash) return;
     const timer = window.setTimeout(() => {
-      document.getElementById(decodeURIComponent(window.location.hash.slice(1)))?.scrollIntoView({ block: 'start' });
+      let id;
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      document.getElementById(id)?.scrollIntoView({ block: 'start' });
     }, 300);
     return () => window.clearTimeout(timer);
-  }, [loading, lesson]);
+  }, [loading, lesson, location.hash]);
 
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ background: "hsl(var(--bg))" }}>
-        <div className="w-8 h-8 border-2 rounded-full animate-spin" style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
+        <Topbar />
+        <div id="study-main" role="status" aria-label={mode === 'es' ? 'Cargando lección' : 'Loading lesson'} className="w-8 h-8 border-2 rounded-full animate-spin" style={{ borderColor: "hsl(var(--border))", borderTopColor: "hsl(var(--gold))" }} />
       </div>
     );
   }
@@ -113,15 +123,15 @@ export default function Lesson() {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center" style={{ background: "hsl(var(--bg))", paddingTop: "52px" }}>
         <Topbar />
-        <div className="text-center px-6 relative z-[1]">
+        <main id="study-main" tabIndex={-1} className="text-center px-6 relative z-[1]">
           <h1 className="font-display" style={{ fontSize: "clamp(3rem, 10vw, 6rem)", fontWeight: 300, color: "hsl(var(--ink))", letterSpacing: "-0.02em" }}>
             Emunah
           </h1>
           <p className="mt-4 text-sm" style={{ color: "hsl(var(--ink-muted))" }}>{error || 'This lesson is not available yet.'}</p>
-          <Link to="/curriculum" className="mt-6 inline-block text-sm font-medium" style={{ color: "hsl(var(--gold))" }}>
-            ← Back to Curriculum
+          <Link to={studyLink('/curriculum')} className="mt-6 inline-block text-sm font-medium" style={{ color: "hsl(var(--gold))" }}>
+            {mode === 'es' ? '← Volver a las lecciones' : '← Back to Lessons'}
           </Link>
-        </div>
+        </main>
       </div>
     );
   }
@@ -150,7 +160,7 @@ export default function Lesson() {
       {/* Back bar + breadcrumb */}
       <div className="ig-header">
         <div className="ig-back-bar">
-          <Link to="/curriculum" className="ig-back-btn">← Back to Curriculum</Link>
+          <Link to={studyLink('/curriculum')} className="ig-back-btn">{t('← Back to Lessons', '← Volver a las lecciones')}</Link>
           <div className="ig-breadcrumb">
             <span className="ig-bc-course">Emunah Curriculum</span>
             <span className="ig-bc-sep">›</span>
@@ -176,7 +186,7 @@ export default function Lesson() {
                   <div className="ig-hero-unit">{heroEyebrow || "Emunah Curriculum"}</div>
                 </div>
               </div>
-              <h1 className="ig-hero-title">{title}</h1>
+              <h1 id="study-main" tabIndex={-1} className="ig-hero-title">{title}</h1>
               {mode === 'both' && titleEs && titleEs !== title && (
                 <h2 className="ig-hero-sub">
                   {titleEs}
@@ -203,7 +213,7 @@ export default function Lesson() {
           const num = arcLesson.lesson_number;
           const state = num === n ? "current" : (num < n ? "past" : "future");
           return (
-            <Link key={arcLesson.lesson_key} to={`/lesson/${arcLesson.lesson_key}`} className="arc-step">
+            <Link key={arcLesson.lesson_key} to={studyLink('/lesson/' + arcLesson.lesson_key)} className="arc-step">
               <div className={`arc-dot ${state}`} style={state === "current" ? { background: accentColor, borderColor: accentColor } : state === "past" ? { background: `${accentColor}1a`, color: accentColor, borderColor: `${accentColor}55` } : {}}>
                 {num}
               </div>
@@ -247,14 +257,14 @@ export default function Lesson() {
         {/* Pager */}
         <div className="ig-pager">
           {prevLesson ? (
-            <Link to={`/lesson/${prevLesson.lesson_key}`} className="ig-nav-btn">
+            <Link to={studyLink('/lesson/' + prevLesson.lesson_key)} className="ig-nav-btn">
               ← Lesson {prevLesson.lesson_number}
             </Link>
           ) : (
             <span />
           )}
           {nextLesson ? (
-            <Link to={`/lesson/${nextLesson.lesson_key}`} className="ig-nav-btn">
+            <Link to={studyLink('/lesson/' + nextLesson.lesson_key)} className="ig-nav-btn">
               Lesson {nextLesson.lesson_number} →
             </Link>
           ) : (
