@@ -33,7 +33,7 @@ export default async function(req: Request): Promise<Response> {
     if (typeof original !== 'string' || !driveId.test(original)) return problem(404, 'Recording not available.');
     step = 'connector';
     const { accessToken } = await base44.asServiceRole.connectors.getConnection('googledrive');
-    if (!accessToken) return problem(503, 'Audio is temporarily unavailable.');
+    if (!accessToken) return problem(503, 'Audio is temporarily unavailable. (' + step + ')');
     const headers: Record<string,string> = { Authorization: 'Bearer ' + accessToken };
     if (range || req.method === 'HEAD') headers.Range = range || 'bytes=0-0';
     step = 'media';
@@ -61,6 +61,6 @@ export default async function(req: Request): Promise<Response> {
     return new Response(response.body, { status: response.status, headers: playback });
   } catch (e) {
     console.warn('publicClassAudio', step, e instanceof Error ? e.name : 'error', (e as {status?:number})?.status ?? 'unknown');
-    return problem(503, 'Audio is temporarily unavailable.');
+    return problem(503, 'Audio is temporarily unavailable. (' + step + ')');
   }
 }
