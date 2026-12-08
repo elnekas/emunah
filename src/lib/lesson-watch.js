@@ -21,7 +21,8 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
     byHeading.get(key).push(v);
   }
   return source.map((part, i) => {
-    const vision = byHeading.get(headingKey(part.heading))?.shift();
+    const matchedVisual = byHeading.get(headingKey(part.heading))?.shift();
+    const vision = matchedVisual ? getChapterVisual(matchedVisual, language) : undefined;
     const matchingStructured = !article.sections.length ? structured[i] :
       structured.find(entry => headingKey(getStructuredHeading(entry, language)) === headingKey(part.heading));
     return {
