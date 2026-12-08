@@ -1,7 +1,9 @@
+import { batch4Catalog, batch4Films, batch4Playback, batch4Citations, batch4Mentions } from './edited-classes-2026-12-08-batch4.js';
 import { batch3Catalog, batch3Films, batch3Playback, batch3Citations, batch3Mentions } from './edited-classes-2026-12-08-batch3.js';
 import { batch2Catalog, batch2Films, batch2Playback, batch2Citations, batch2Mentions } from './edited-classes-2026-12-08-batch2.js';
 // Editorial cuts: timelines and visual beats are on the original recording clock.
 export const editedClassCatalog = [
+  ...batch4Catalog,
   ...batch3Catalog,
   ...batch2Catalog,
   {
@@ -36,6 +38,7 @@ export const editedClassCatalog = [
   }
 ];
 export const editedClassFilms = {
+  ...batch4Films,
   ...batch3Films,
   ...batch2Films,
   "EMU-NATIVE-2026-10-14-R26": {
@@ -1199,6 +1202,7 @@ export const editedClassFilms = {
   }
 };
 export const editedClassPlayback = {
+  ...batch4Playback,
   ...batch3Playback,
   ...batch2Playback,
   "EMU-NATIVE-2026-10-14-R26": {
@@ -1245,6 +1249,7 @@ export const editedClassPlayback = {
   }
 };
 export const editedClassCitations = {
+  ...batch4Citations,
   ...batch3Citations,
   ...batch2Citations,
   "ramchal-derekh-hashem-creator-1": {
@@ -1282,6 +1287,7 @@ export const editedClassCitations = {
   }
 };
 export const editedClassMentions = [
+  ...batch4Mentions,
   ...batch3Mentions,
   ...batch2Mentions,
   {
