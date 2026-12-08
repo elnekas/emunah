@@ -1,6 +1,7 @@
 import React from 'react';
 import { Outlet, Navigate, Link, useLocation } from 'react-router-dom';
 import { useAuth } from '@/lib/AuthContext';
+import useStudyLink from '@/hooks/useStudyLink';
 import { LayoutDashboard, BookOpen, AlertCircle, GitCompare, Upload, Bot, ArrowLeft } from 'lucide-react';
 
 const navItems = [
@@ -15,6 +16,7 @@ const navItems = [
 export default function EditorLayout() {
   const { user, isLoadingAuth } = useAuth();
   const location = useLocation();
+  const studyLink = useStudyLink();
   const isChat = location.pathname.startsWith('/editor/agent');
 
   if (isLoadingAuth) {
@@ -26,7 +28,7 @@ export default function EditorLayout() {
   }
 
   if (!user || user.role !== 'admin') {
-    return <Navigate to="/" replace />;
+    return <Navigate to={studyLink('/')} replace />;
   }
 
   return (
@@ -43,7 +45,7 @@ export default function EditorLayout() {
             return (
               <Link
                 key={item.to}
-                to={item.to}
+                to={studyLink(item.to)}
                 className={`flex shrink-0 whitespace-nowrap items-center gap-3 px-3 py-2.5 rounded-sm text-sm transition-colors min-h-[44px] ${
                   isActive
                     ? 'bg-secondary text-secondary-foreground'
@@ -57,7 +59,7 @@ export default function EditorLayout() {
           })}
         </nav>
         <div className={isChat ? 'hidden md:block p-3 border-t border-border' : 'p-2 md:p-3 border-t border-border'}>
-          <Link to="/" className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:bg-secondary/50 rounded-sm min-h-[44px]">
+          <Link to={studyLink('/')} className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:bg-secondary/50 rounded-sm min-h-[44px]">
             <ArrowLeft className="w-4 h-4" />
             Back to Site
           </Link>
