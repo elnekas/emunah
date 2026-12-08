@@ -49,12 +49,12 @@ export default function Curriculum() {
   }, {});
 
   return (
-    <div className="min-h-screen" style={{ background: "hsl(var(--bg))", paddingTop: "52px" }}>
+    <div className="study-course-directory min-h-screen" style={{ background: "hsl(var(--bg))", paddingTop: "52px" }}>
       <Topbar />
 
       <div className="px-6 md:px-12 py-12 md:py-16">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-12">
+        <div className="study-directory-inner max-w-5xl mx-auto">
+          <div className="study-directory-header mb-12">
             <p className="text-xs uppercase mb-3" style={{ letterSpacing: "0.2em", color: "hsl(var(--gold))", fontWeight: 600 }}>
               The Curriculum
             </p>
