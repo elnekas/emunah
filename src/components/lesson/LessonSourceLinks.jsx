@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { classMeta, libraryPath, sourcesForLesson } from '@/data/source-library';
+import { sourceTitle } from '@/data/source-titles';
 
 export default function LessonSourceLinks({ lessonKey, language }) {
   const keys = sourcesForLesson(lessonKey);
@@ -17,7 +18,7 @@ export default function LessonSourceLinks({ lessonKey, language }) {
           return (
             <li key={key}>
               <Link className="underline underline-offset-2" to={libraryPath({ lesson: lessonKey, source: key })}>
-                {source?.title ?? (es ? 'Referencia ' : 'Source ') + key}
+                {sourceTitle(key, language)}
               </Link>
               {source && <span className="ml-2 text-xs">{source.lang === 'es' ? 'Español' : 'English'}</span>}
             </li>
