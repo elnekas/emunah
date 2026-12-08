@@ -1,0 +1,26 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { lessonLedgerAdditions } from '@/data/lesson-ledger-additions';
+import { libraryPath } from '@/data/source-library';
+import FigureCard from '@/components/lesson/chapter/FigureCard';
+
+export default function LedgerAdditions({lessonKey,ordinal,language}) {
+  const items=(lessonLedgerAdditions[lessonKey]||[]).filter(x=>x.after===ordinal);
+  if(!items.length) return null;
+  const es=language==='es';
+  return <aside className="mx-auto my-8 max-w-3xl rounded-2xl border border-border p-5 sm:p-8" aria-label={es?'Borradores vinculados de la clase':'Draft additions from the original classes'}>
+    <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">{es?'Borrador del curso · desde la grabación':'Curriculum draft · from the original recording'}</p>
+    {items.map(item=>{
+      const [heading,body,...labels]=item[language]||item.en;
+      return <section className="mb-6 last:mb-0" key={item.concept} id={'draft-'+item.concept.toLowerCase().replace('.','-')}>
+        <h3 className="mb-2 text-lg font-semibold">{heading}</h3>
+        <div className={item.artwork?'grid gap-4 sm:grid-cols-[1fr_6rem]':'grid gap-3'}>
+          <p className="text-sm leading-relaxed">{body}</p>
+          {item.artwork&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={item.artwork} alt="" loading="lazy"/>}
+        </div>
+        <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>
+        <Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver el momento en la grabación original':'Watch this moment in the original recording'}</Link>
+      </section>;
+    })}
+  </aside>;
+}

@@ -1,12 +1,13 @@
 import React, { useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import ArticleSection from '@/components/lesson/ArticleSection';
+import LedgerAdditions from '@/components/lesson/LedgerAdditions';
 import LessonGlossary from '@/components/lesson/LessonGlossary';
 import { linkGlossaryTerms } from '@/lib/article-parts';
 
 const key = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-export default function LessonArticle({ parts, language, idPrefix, chapters = [], lessonNumber, sectionClips }) {
+export default function LessonArticle({ parts, language, idPrefix, chapters = [], lessonNumber, lessonKey, sectionClips }) {
   const bodies = useMemo(() => linkGlossaryTerms(parts.sections, parts.glossary), [parts]);
   const es = language === 'es';
   const figureLabel = (i) => `${es ? 'Figura' : 'Figure'} ${lessonNumber ? `${lessonNumber}.` : ''}${i + 1}`;
@@ -17,8 +18,8 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
         <div className="lesson-sec"><div className="lesson-sec-body prose-emunah"><ReactMarkdown>{parts.intro}</ReactMarkdown></div></div>
       )}
       {parts.sections.map((section, index) => (
+        <React.Fragment key={idPrefix+'-'+index}>
         <ArticleSection
-          key={`${idPrefix}-${index}`}
           id={`${idPrefix}-s${index + 1}`}
           index={index}
           heading={section.heading}
@@ -29,6 +30,8 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
           language={language}
           clip={sectionClips[index]}
         />
+        <LedgerAdditions lessonKey={lessonKey} ordinal={index+1} language={language} />
+        </React.Fragment>
       ))}
       {parts.reflection && (
         <div className="takehome">
