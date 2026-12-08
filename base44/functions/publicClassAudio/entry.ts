@@ -23,16 +23,20 @@ export default async function(req: Request): Promise<Response> {
   if (!approved.test(key) || params.getAll('source').length !== 1) return problem(404, 'Recording not available.');
   const range = req.headers.get('Range');
   if (range && !rangeSyntax.test(range)) return problem(416, 'Unsupported audio range.');
+  let step = 'client';
   try {
     const base44 = createClientFromRequest(req);
     // The public endpoint admits only the fixed, approved catalogue above.
+    step = 'record';
     const rows = await base44.asServiceRole.entities.SourceTranscript.filter({ transcript_key: key });
     const original = rows.length === 1 ? rows[0].audio_source_id : null;
     if (typeof original !== 'string' || !driveId.test(original)) return problem(404, 'Recording not available.');
+    step = 'connector';
     const { accessToken } = await base44.asServiceRole.connectors.getConnection('googledrive');
     if (!accessToken) return problem(503, 'Audio is temporarily unavailable.');
     const headers: Record<string,string> = { Authorization: 'Bearer ' + accessToken };
     if (range || req.method === 'HEAD') headers.Range = range || 'bytes=0-0';
+    step = 'media';
     const response = await fetch('https://www.googleapis.com/drive/v3/files/' + original + '?alt=media&supportsAllDrives=true', {
       headers, redirect: 'error',
     });
@@ -55,7 +59,8 @@ export default async function(req: Request): Promise<Response> {
     }
     if (req.method === 'HEAD') { await response.body?.cancel(); return new Response(null, { status: response.status, headers: playback }); }
     return new Response(response.body, { status: response.status, headers: playback });
-  } catch {
+  } catch (e) {
+    console.warn('publicClassAudio', step, e instanceof Error ? e.name : 'error', (e as {status?:number})?.status ?? 'unknown');
     return problem(503, 'Audio is temporarily unavailable.');
   }
 }
