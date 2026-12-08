@@ -5,6 +5,7 @@ import Topbar from '@/components/Topbar';
 import LanguageModeSwitcher from '@/components/lesson/LanguageModeSwitcher';
 import LessonBody from '@/components/lesson/LessonBody';
 import ReadingProgress from '@/components/lesson/ReadingProgress';
+import LessonSourceLinks from '@/components/lesson/LessonSourceLinks';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 import useSectionClipLookup from '@/hooks/useSectionClipLookup';
 
@@ -238,6 +239,8 @@ export default function Lesson() {
             </a>
           </div>
         )}
+
+        <LessonSourceLinks lessonKey={lesson.lesson_key} language={heroLang} />
 
         {/* Pager */}
         <div className="ig-pager">
