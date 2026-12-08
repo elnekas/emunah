@@ -12,6 +12,21 @@ export function nextWatchIndex(scenes, previous, skipSilent) {
   return -1;
 }
 
+// Before editorial, phrase-level cues exist, use one clear opening illustration and
+// a short section-level diagram beat; do not imply word-level synchronization.
+export function sectionVisualAt(scene, seconds) {
+  const hasArt = Boolean(scene.image?.url);
+  const hasDiagram = Boolean(scene.figure?.steps?.length || scene.diagram?.diagram_url || scene.diagram?.diagram_json);
+  if (!hasArt) return { view: hasDiagram ? 'diagram' : 'idea', at: 0 };
+  const length = scene.clip?.duration_seconds || 0;
+  if (!hasDiagram || !length) return { view: 'art', at: 0 };
+  const diagramAt = Math.min(5, length * .24);
+  const returnAt = Math.min(23, length * .76);
+  if (seconds < diagramAt) return { view: 'art', at: 0 };
+  if (seconds < returnAt) return { view: 'diagram', at: diagramAt };
+  return { view: 'art', at: returnAt };
+}
+
 const headingKey = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 const localizedBody = (part, lang) => part['body_markdown_' + lang] || part['body_' + lang] || part.body_markdown || part.body || '';
 

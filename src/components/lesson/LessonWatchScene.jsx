@@ -40,7 +40,7 @@ function readLegacy(item) {
 }
 
 
-export default function LessonWatchScene({ scene, cue, title, index, total, language }) {
+export default function LessonWatchScene({ scene, cue, visualOverride, onPickVisual, title, index, total, language }) {
   const reduce = useReducedMotion();
   const keepsPairedPillars = cue?.highlight != null && scene.figure?.kind === 'analogy' && scene.figure.steps?.length === cue?.labels?.length;
   const fig = cue?.labels && !keepsPairedPillars
@@ -49,7 +49,7 @@ export default function LessonWatchScene({ scene, cue, title, index, total, lang
   const legacy = readLegacy(scene.diagram);
   const hasDiagram = !!fig?.steps?.length || !!legacy;
   const hasArt = !!scene.image?.url;
-  const kind = cue?.view || (hasArt && hasDiagram ? 'diagram' : hasArt ? 'art' : hasDiagram ? 'diagram' : 'idea');
+  const kind = visualOverride || cue?.view || (hasArt && hasDiagram ? 'diagram' : hasArt ? 'art' : hasDiagram ? 'diagram' : 'idea');
   const showFigure = hasDiagram && (kind === 'diagram' || !hasArt);
   const visual = showFigure ? 'diagram' : hasArt ? 'art' : 'idea';
   const words = cue?.text || scene.heading || title;
@@ -68,8 +68,12 @@ export default function LessonWatchScene({ scene, cue, title, index, total, lang
       <span>{t(language, 'SCENE', 'ESCENA')}</span>
       <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>
     </div>
+    {hasArt && hasDiagram && onPickVisual && <div className="reel-visual-options" role="group" aria-label={t(language, 'Scene visuals', 'Visuales de la escena')}>
+      <button type="button" aria-pressed={visual === 'art'} onClick={() => onPickVisual('art')}>{t(language, 'Artwork', 'Imagen')}</button>
+      <button type="button" aria-pressed={visual === 'diagram'} onClick={() => onPickVisual('diagram')}>{t(language, 'Diagram', 'Diagrama')}</button>
+    </div>}
     <AnimatePresence initial={false}>
-      <motion.article key={index + ':' + (cue?.at ?? 0)} className="explainer-frame" data-view={visual} data-cue={kind}
+      <motion.article key={index + ':' + (cue?.at ?? 0) + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }}
         transition={fade}>
         <div className="explainer-title">

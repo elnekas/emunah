@@ -102,3 +102,7 @@
  .lesson-watch-controls{min-height:42px}
 }
 @media(prefers-reduced-motion:reduce){.lesson-watch-entry *{animation:none!important;transition:none!important}}
+.reel-visual-options{position:absolute;z-index:3;top:calc(var(--reel-top) + 3.65rem);right:clamp(.65rem,4cqw,1.45rem);display:flex;gap:.1rem;border:1px solid #fff0dd40;border-radius:999px;padding:.12rem;background:#191115d9}
+.reel-visual-options button{padding:.3rem .54rem;min-height:32px;border-radius:999px;color:var(--reel-ink);font-size:.66rem;font-weight:680}
+.reel-visual-options button[aria-pressed=true]{background:var(--reel-ink);color:#221618}
+@media(max-height:480px) and (orientation:landscape){.reel-visual-options{top:calc(var(--reel-top) + 2.98rem)}.reel-visual-options button{min-height:27px;padding:.21rem .42rem}}

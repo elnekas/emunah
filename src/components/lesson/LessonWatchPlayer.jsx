@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState, useMemo, useImperativeHandle, forwardRef } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import LessonWatchScene from '@/components/lesson/LessonWatchScene';
-import { nextWatchIndex } from '@/lib/lesson-watch';
+import { nextWatchIndex, sectionVisualAt } from '@/lib/lesson-watch';
 
 const timeLabel = seconds => {
   const s = Math.floor(Number.isFinite(seconds) ? seconds : 0);
@@ -24,6 +24,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     });
     return { starts, total };
   }, [scenes]);
+  const [visualOverride, setVisualOverride] = useState(null);
   const [done, setDone] = useState(false); const [error, setError] = useState('');
 
   const scene = scenes[index];
@@ -37,6 +38,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     if (reset) {
       audio.pause(); setPlaying(false); setTime(startTime); setDuration(0);
       pending.current = startTime || null;
+      setVisualOverride(null);
       current.current = idx; setIndex(idx);
       if (next.clip) { audio.src = next.clip.clip_url; }
       else { audio.removeAttribute('src'); audio.load(); }
@@ -75,7 +77,8 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
   if (!scene) return null;
   const length = duration || scene.clip?.duration_seconds || 0;
   const lessonNow = Math.min(cueTrack.total, cueTrack.starts[index] + time);
-  const cue = scene.cues?.findLast(beat => beat.at <= time + 0.04);
+  const cue = scene.cues?.findLast(beat => beat.at <= time + 0.04) || sectionVisualAt(scene, time);
+  const setVisual = value => setVisualOverride(value === cue.view ? null : value);
   const seekLesson = value => {
     const at = Math.min(Math.max(0, value), Math.max(0, cueTrack.total - .03));
     const idx = scenes.findLastIndex((item, i) => item.clip && cueTrack.starts[i] <= at);
@@ -93,7 +96,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
   return (
     <div className="lesson-watch-layout" style={{'--reel-motion': playing ? 'running' : 'paused'}}>
       <div className="lesson-watch-stage" onPointerDown={e => {
-        if (!e.target.closest('.explainer-screen') || e.target.closest('.explainer-screen')?.dataset.view === 'diagram') return;
+        if (e.target.closest('button') || !e.target.closest('.explainer-screen') || e.target.closest('.explainer-screen')?.dataset.view === 'diagram') return;
         gesture.current = { id:e.pointerId, x:e.clientX, y:e.clientY, type:e.pointerType };
       }} onPointerCancel={() => { gesture.current = null; }} onPointerUp={e => {
         const start = gesture.current; gesture.current = null;
@@ -104,7 +107,9 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
           if (scenes[next]) playAt(next, playing);
         } else if (Math.hypot(x,y) < 8 && scene.clip) toggle();
       }}>
-        <LessonWatchScene scene={scene} cue={cue} title={title} index={index} total={scenes.length} language={language} />
+        <LessonWatchScene scene={scene} cue={cue} visualOverride={visualOverride}
+          onPickVisual={!playing || visualOverride ? setVisual : undefined}
+          title={title} index={index} total={scenes.length} language={language} />
       </div>
       <div className="lesson-watch-progress" role="group" aria-label={t('Lesson sections', 'Secciones de la lección')}>
         {scenes.map((item, i) => <button key={i} type="button" className="lesson-watch-marker" data-past={i < index} data-voiced={!!item.clip}
