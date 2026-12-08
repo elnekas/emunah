@@ -9,6 +9,7 @@ import LessonBody from '@/components/lesson/LessonBody';
 import ReadingProgress from '@/components/lesson/ReadingProgress';
 import LessonWatch from '@/components/lesson/LessonWatch';
 import LessonSourceLinks from '@/components/lesson/LessonSourceLinks';
+import LessonTorahSources from '@/components/lesson/LessonTorahSources';
 import { hydrateLessonArticles } from '@/lib/lesson-content';
 import useSectionClipLookup from '@/hooks/useSectionClipLookup';
 
@@ -252,6 +253,7 @@ export default function Lesson() {
           </div>
         )}
 
+        <LessonTorahSources lessonKey={lesson.lesson_key} language={mode} />
         <LessonSourceLinks lessonKey={lesson.lesson_key} language={heroLang} />
 
         {/* Pager */}
