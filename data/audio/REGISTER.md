@@ -2,7 +2,7 @@
 
 Live record snapshot: **2026-12-08** (record readback, not a playback test).
 
-**398** section-language slots · **279** verified live records · **2** ready to import · **117** not cut yet.
+**398** section-language slots · **279** verified live records · **3** ready to import · **116** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -129,6 +129,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A10#s3@en | A finite world requires measured revelation. | [A10_s3@en.mp3](ready/A10_s3@en.mp3) | T33 32:23.120–33:13.650 (T33-C021) | 50.592 | Live — verified record |
 | A10#s4@en | The Architecture of Divine Will | [A10_s4@en.mp3](ready/A10_s4@en.mp3) | T33 26:53.330–27:20.020 (T33-C017) | 26.760 | Live — verified record |
 | A10#s5@en | Limits can give form rather than merely deprive. | [A10_s5@en.mp3](ready/A10_s5@en.mp3) | T33 28:16.770–28:30.100 (T33-C018) | 13.392 | Live — verified record |
+| A10#s6@en | The Inner Architecture of Hospitality | [A10_s6@en.mp3](ready/A10_s6@en.mp3) | T33 65:49.240–66:44.030 (T33-C040) | 54.840 | Ready to import |
 | A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Live — verified record |
 | A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Live — verified record |
@@ -284,7 +285,7 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A08 | es | 8 / 0 / 0 / 0 | — |
 | A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
-| A10 | en | 4 / 0 / 4 / 0 | 1, 2, 6, 8 |
+| A10 | en | 4 / 1 / 3 / 0 | 1, 2, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 7 / 0 / 1 / 0 | 7 |

@@ -4517,5 +4517,23 @@
     "file": "A20_s12@es.mp3",
     "duration_seconds": 75.0,
     "sha256": "acb595f819e2c3daf5c434bfbad91ef43e5ea6f45290b04334d00b70a20629a6"
+  },
+  {
+    "section_key": "A10#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C040"
+    ],
+    "source_language": "en",
+    "start": 3949.24,
+    "end": 4004.03,
+    "label": "The same outward observance can hide opposite intentions about making room for others",
+    "lesson_key": "A10",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Inner Architecture of Hospitality",
+    "file": "A10_s6@en.mp3",
+    "duration_seconds": 54.84,
+    "sha256": "1d7f07bef50817db7133fe93a0f63300a119406a2a179da13050f62af0059fe3"
   }
 ]
