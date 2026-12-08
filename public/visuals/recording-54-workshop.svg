@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img">
+ <title>A workshop opening onto the stillness of Shabbat</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#192031"/><stop offset=".55" stop-color="#634447"/><stop offset="1" stop-color="#c38655"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#ffe3a5" stop-opacity=".86"/><stop offset="1" stop-color="#f3ac70" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#78574b"/><stop offset="1" stop-color="#171626"/></linearGradient>
+  <linearGradient id="beam"><stop stop-color="#56324b"/><stop offset=".5" stop-color="#a66e54"/><stop offset="1" stop-color="#292935"/></linearGradient>
+  <pattern id="woven" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12h24M12 0v24" stroke="#f9ce9e" stroke-opacity=".14" stroke-width="2"/></pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1440v900H0z"/><ellipse cx="956" cy="456" rx="513" ry="396" fill="url(#glow)"/>
+ <path d="M0 474 219 402 365 459 590 422 731 495 848 456 940 480 1228 413 1440 467V900H0Z" fill="#4a414c"/>
+ <path d="M0 604 1440 573V900H0z" fill="url(#ground)"/>
+ <circle cx="1036" cy="396" r="75" fill="#ffe6a8" opacity=".83"/>
+ <path d="M908 602l128-30 134 25-105 10-73 42 149 25-56 13-158-31 50-46z" fill="#ffdeb0" opacity=".33"/>
+ <path d="M170 774V302l366-126 391 112v486h-70V338L534 250l-293 101v423z" fill="url(#beam)" stroke="#271f2a" stroke-width="8"/>
+ <path d="M233 352 535 246l322 92v89q-163-38-321-111-156 63-303 107z" fill="#84485a"/>
+ <path d="M233 352 535 246l322 92v89q-163-38-321-111-156 63-303 107z" fill="url(#woven)"/>
+ <path d="M236 438q169-40 299-115 154 75 317 109" fill="none" stroke="#f4c58b" stroke-width="7" stroke-opacity=".72"/>
+ <path d="M255 650h360l41 38-401 29z M284 720h30v125h-30z M589 701h23v124h-23z" fill="#332232" stroke="#b18163" stroke-width="4"/>
+ <g fill="#ac7960" stroke="#f9d5a0" stroke-width="4"><path d="M337 642l43-73 70 14 32 60z"/><path d="M472 634q53-64 114-2l9 14H462z"/><path d="M323 646q7-56 18-52l15 52z"/></g>
+ <g fill="#ffdfaa" opacity=".55"><circle cx="885" cy="156" r="2.5"/><circle cx="683" cy="93" r="3"/><circle cx="1218" cy="162" r="3"/><circle cx="1083" cy="95" r="2"/><circle cx="1325" cy="216" r="2.5"/></g>
+ <path d="M0 873q380-57 749-21t691-24v72H0z" fill="#161422" opacity=".73"/>
+</svg>
