@@ -14,6 +14,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
   const [index, setIndex] = useState(0); const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0); const [duration, setDuration] = useState(0);
   const pending = useRef(null);
+  const gesture = useRef(null);
   const cueTrack = useMemo(() => {
     let total = 0;
     const starts = scenes.map(item => {
@@ -90,8 +91,19 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     error;
   const playLabel = done ? t('Replay lesson', 'Repetir la lección') : playing ? t('Pause', 'Pausar') : !scene.clip ? t('Continue', 'Continuar') : t('Play', 'Reproducir');
   return (
-    <div className="lesson-watch-layout">
-      <div className="lesson-watch-stage">
+    <div className="lesson-watch-layout" style={{'--reel-motion': playing ? 'running' : 'paused'}}>
+      <div className="lesson-watch-stage" onPointerDown={e => {
+        if (!e.target.closest('.explainer-screen') || e.target.closest('.explainer-screen')?.dataset.view === 'diagram') return;
+        gesture.current = { id:e.pointerId, x:e.clientX, y:e.clientY, type:e.pointerType };
+      }} onPointerCancel={() => { gesture.current = null; }} onPointerUp={e => {
+        const start = gesture.current; gesture.current = null;
+        if (!start || start.id !== e.pointerId) return;
+        const x=e.clientX-start.x, y=e.clientY-start.y;
+        if (start.type === 'touch' && Math.abs(y) > 70 && Math.abs(x) < Math.abs(y)*.6) {
+          const next = index + (y < 0 ? 1 : -1);
+          if (scenes[next]) playAt(next, playing);
+        } else if (Math.hypot(x,y) < 8 && scene.clip) toggle();
+      }}>
         <LessonWatchScene scene={scene} cue={cue} title={title} index={index} total={scenes.length} language={language} />
       </div>
       <div className="lesson-watch-progress" role="group" aria-label={t('Lesson sections', 'Secciones de la lección')}>

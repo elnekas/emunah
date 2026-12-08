@@ -1,28 +1,9 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import Diagram from '@/components/lesson/Diagram';
+import LessonExplainerDiagram from '@/components/lesson/LessonExplainerDiagram';
 
 const t = (language, en, es) => language === 'es' ? es : en;
-
-function SceneDiagram({ figure, highlight }) {
-  const pair = ['analogy', 'contrast'].includes(figure.kind) && figure.columns?.length === 2;
-  const steps = figure.kind === 'levels' ? [...figure.steps].reverse() : figure.steps;
-  const flow = ['chain', 'stages'].includes(figure.kind);
-  if (pair) return <div className="explainer-comparison">
-    {figure.columns.map((column, i) => <div key={i} className="explainer-diagram-column">
-      <strong>{column}</strong>
-      {steps.map((step, j) => <p key={j}>{i === 0 ? step.primary : step.secondary}</p>)}
-    </div>)}
-  </div>;
-  return <div className="explainer-diagram" data-flow={flow} data-count={steps.length}>
-    {steps.map((step, i) => <div className="explainer-diagram-unit" key={i}>
-      <div className="explainer-node" data-highlight={i === highlight} data-dim={highlight != null && i !== highlight} style={{ '--beat': i }}>
-        <span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><strong>{step.primary}</strong>
-      </div>
-      {flow && i + 1 !== steps.length && <span className="explainer-arrow" aria-hidden="true">→</span>}
-    </div>)}
-  </div>;
-}
 
 function Motif({ variant }) {
   return <svg className="explainer-motif" data-variant={variant || 'ripple'} aria-hidden="true" viewBox="0 0 340 270" fill="none">
@@ -58,21 +39,31 @@ function readLegacy(item) {
     item.diagram_url ? { url: item.diagram_url } : null;
 }
 
+
 export default function LessonWatchScene({ scene, cue, title, index, total, language }) {
   const reduce = useReducedMotion();
-  const fig = cue?.labels
+  const keepsPairedPillars = cue?.highlight != null && scene.figure?.kind === 'analogy' && scene.figure.steps?.length === cue?.labels?.length;
+  const fig = cue?.labels && !keepsPairedPillars
     ? { kind: cue.flow ? 'chain' : 'group', steps: cue.labels.map(primary => ({ primary })) }
     : scene.figure;
   const legacy = readLegacy(scene.diagram);
   const hasDiagram = !!fig?.steps?.length || !!legacy;
   const hasArt = !!scene.image?.url;
-  const kind = cue?.view || (hasArt && hasDiagram ? 'both' : hasArt ? 'art' : hasDiagram ? 'diagram' : 'idea');
-  const showFigure = hasDiagram && (kind === 'diagram' || kind === 'both' || !hasArt);
-  const showArt = hasArt && (!showFigure || kind === 'both');
-  const visual = showFigure && showArt ? 'both' : showFigure ? 'diagram' : showArt ? 'art' : 'idea';
+  const kind = cue?.view || (hasArt && hasDiagram ? 'diagram' : hasArt ? 'art' : hasDiagram ? 'diagram' : 'idea');
+  const showFigure = hasDiagram && (kind === 'diagram' || !hasArt);
+  const visual = showFigure ? 'diagram' : hasArt ? 'art' : 'idea';
   const words = cue?.text || scene.heading || title;
-  const transform = reduce ? {} : { y: 9, scale: .995 };
-  return <div className="explainer-screen" lang={language}>
+  const transform = reduce ? {} : { y: 13, scale: .985 };
+  const fade = { duration: reduce ? 0 : .42, ease: [.21,.65,.27,1] };
+  const image = scene.image?.url;
+  return <div className="explainer-screen" lang={language} data-view={visual}>
+    <AnimatePresence initial={false}>
+      {image && <motion.div key={image} className="reel-image-layer" initial={{opacity:0}} animate={{opacity:1}}
+        exit={{opacity:0}} transition={fade} aria-hidden={showFigure || undefined}>
+        <Artwork source={image} alt={scene.image.alt || scene.image.caption || ''} />
+      </motion.div>}
+    </AnimatePresence>
+    <div className="reel-film" aria-hidden="true" />
     <div className="explainer-screen-top">
       <span>{t(language, 'SCENE', 'ESCENA')}</span>
       <span>{String(index + 1).padStart(2, '0')} <span aria-hidden="true">/</span> {String(total).padStart(2, '0')}</span>
@@ -80,19 +71,17 @@ export default function LessonWatchScene({ scene, cue, title, index, total, lang
     <AnimatePresence initial={false}>
       <motion.article key={index + ':' + (cue?.at ?? 0)} className="explainer-frame" data-view={visual} data-cue={kind}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }}
-        transition={{ duration: reduce ? 0 : .48, ease: [.2,.7,.25,1] }}>
+        transition={fade}>
         <div className="explainer-title">
           {cue?.tag && <span className="explainer-kicker">{cue.tag}</span>}
           <h3>{words}</h3>
         </div>
-
         {showFigure && <div className="explainer-visual">
-          {fig?.steps?.length ? <SceneDiagram figure={fig} highlight={cue?.highlight} /> :
+          {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} highlight={cue?.highlight} /> :
             legacy?.diagram ? <Diagram diagramJson={legacy.diagram} caption={scene.diagram.diagram_caption} /> :
               <Artwork key={legacy.url} source={legacy.url} alt={scene.diagram.diagram_caption || words} />}
         </div>}
-        {showArt && <Artwork key={scene.image.url} source={scene.image.url} alt={scene.image.alt || scene.image.caption || words} />}
-        {!showFigure && !showArt && <Motif variant={cue?.variant} />}
+        {!showFigure && !hasArt && <Motif variant={cue?.variant} />}
         {cue?.note && <p className="explainer-note">{cue.note}</p>}
       </motion.article>
     </AnimatePresence>
