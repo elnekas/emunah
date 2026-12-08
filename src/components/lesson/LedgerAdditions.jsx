@@ -9,8 +9,9 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
   const items=(lessonLedgerAdditions[lessonKey]||[]).filter(x=>x.after===ordinal);
   if(!items.length) return null;
   const es=language==='es';
-  return <aside className="mx-auto my-8 max-w-3xl rounded-2xl border border-border p-5 sm:p-8" aria-label={es?'Borradores vinculados de la clase':'Draft additions from the original classes'}>
-    <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">{es?'Borrador del curso · desde la grabación':'Curriculum draft · from the original recording'}</p>
+  const reviewed=items.every(item=>item.reviewedApplication);
+  return <aside className="mx-auto my-8 max-w-3xl rounded-2xl border border-border p-5 sm:p-8" aria-label={reviewed?(es?'Aplicaciones de la clase':'Class applications'):(es?'Borradores vinculados de la clase':'Draft additions from the original classes')}>
+    <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-muted-foreground">{reviewed?(es?'Aplicación · desde la clase':'Application · from the class'):(es?'Borrador del curso · desde la grabación':'Curriculum draft · from the original recording')}</p>
     {items.map(item=>{
       const [heading,body,...labels]=item[language]||item.en;
       const visual=conceptVisual(item.concept);
@@ -25,7 +26,7 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
         {item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
           {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}
         </ul> : <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>}
-        {item.source&&<Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver el momento en la grabación original':'Watch this moment in the original recording'}</Link>}
+        {item.source&&<Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver este momento de la clase':'Watch this moment in the class'}</Link>}
       </section>;
     })}
   </aside>;

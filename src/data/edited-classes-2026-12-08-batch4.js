@@ -656,11 +656,7 @@ export const batch4Films = {
         "title": "La disciplina por sí sola no es bondad",
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-11-04-R38-B18",
-        "labels": [
-          "Autodominio",
-          "Objetivo",
-          "Responsabilidad"
-        ],
+        "labels": ["Autocontrol: ¿puedo elegir?", "Dirección moral: ¿qué estoy eligiendo?"],
         "concept": "Native-38.v18",
         "kind": "contrast"
       },

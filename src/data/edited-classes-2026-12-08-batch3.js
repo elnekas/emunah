@@ -238,11 +238,7 @@ export const batch3Films = {
         "title": "Cuándo dar en secreto y cuándo avisar",
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-11-03-R35-B14",
-        "labels": [
-          "Dignidad",
-          "Regalo conocido",
-          "Vínculo"
-        ],
+        "labels": ["La ayuda anónima protege la dignidad", "Un regalo conocido puede transmitir cariño"],
         "concept": "Native-35.v14",
         "kind": "contrast"
       },
