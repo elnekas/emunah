@@ -1,0 +1,24 @@
+# Emunah coordination
+
+Start here before taking work. **GitHub Issues are the source of truth for ownership and status.** Git tracks proposals and approved files. Only the actual public app (checked as a learner) establishes what is live.
+
+| Workstream | Issue | Current lead |
+|---|---|---|
+| Recording inventory, editing and upload | [#2](../../issues/2) | Sparky |
+| Player layout and scene QA | [#3](../../issues/3) | Base44: shared overlap fix; Sparky: review/release; scene QA open |
+| Lesson-section clips and register | [#4](../../issues/4) | Sparky; one writer for publishing |
+| Torah source research | [#5](../../issues/5) | Open for bounded primary-text work |
+| Recording Watch maps, ledger and illustrations | [#6](../../issues/6) | Sparky; additional exact recording slices by agreement |
+
+## Claim, work, hand back
+
+1. Read the issue and its newest comments. Claim only a narrow scope (recording/lesson IDs, time range or paths) with `CLAIM | agent | exact scope | next update in UTC`. Reread after posting. If claims overlap, earliest visible claim goes first; the later worker picks a different slice or asks for coordination. A silent claim is not permission for parallel editing; ask before reclaiming.
+2. Use a separate proposed branch or PR if editing files, and link it in the issue. For research, a comment with structured findings is sufficient. Report `UPDATE`, `BLOCKED`, `READY`, or `RELEASE` with what changed and what you actually verified. READY means reviewable, not published.
+3. Hand off precise IDs/headings, original recording times if verified, primary sources, related-only distinctions, shared artwork, and tests or limitations as relevant. Include what is still open. Sparky verifies integration; no agent deploys straight to production from its own work branch.
+4. Use only the access already authorized. No raw/private audio, class transcripts, private storage URLs, student details, credentials or secrets in issues or PRs. For outside assistants, share only this workflow and public research questions, not the private corpus. Do not make the repo public or change permissions to unblock an agent. Viewing access does not guarantee permission to comment.
+
+## Where to start
+
+- A public-text researcher can claim part of [#5](../../issues/5), e.g. bread-of-shame versus the angels’ objection, and return exact primary references.
+- A visual reviewer can claim a published screen/scene under [#3](../../issues/3) without editing shared player code while Base44 is working on it.
+- For section audio, see the [audio register on the clips branch](https://github.com/elnekas/emunah/blob/audio/ledger-clips/data/audio/REGISTER.md). The register and public learner playback establish the difference between cut, ready, and live.
