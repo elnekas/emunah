@@ -804,25 +804,25 @@ export const torahMentions = [
     "id": "bava-metzia-59b-2-omens",
     "sourceKey": "EMU-L26-R056",
     "at": 1784.76,
-    "lessonKeys": []
+    "lessonKeys": ["A11"]
   },
   {
     "id": "bava-metzia-59b-5-my-children",
     "sourceKey": "EMU-L26-R056",
     "at": 1888.32,
-    "lessonKeys": []
+    "lessonKeys": ["A11"]
   },
   {
     "id": "bava-metzia-59b-5-majority",
     "sourceKey": "EMU-L26-R056",
     "at": 1900.52,
-    "lessonKeys": []
+    "lessonKeys": ["A11"]
   },
   {
     "id": "deuteronomy-30-12-in-heaven",
     "sourceKey": "EMU-L26-R056",
     "at": 1901.92,
-    "lessonKeys": []
+    "lessonKeys": ["A11"]
   },
   {
     "id": "genesis-2-17-do-not-eat",

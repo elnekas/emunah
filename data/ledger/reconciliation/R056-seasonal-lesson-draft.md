@@ -41,3 +41,5 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 - **R56.C04**: A14 after §4, English and Spanish; recording 422.54–548.82 s, three consecutive beats. Art in both views: `recording-56-calendar.svg`. Mishnah Rosh Hashanah 2:6–7 provides the declared procedure and dispute; this is not a description of the modern fixed calendar.
 - **R56.C09**: A14 after §2, English and Spanish; recording 1293.06–1351.26 s. Art in both views: `recording-56-oil.svg`. Shabbat 21b:10, Yoma 6b:6 and Penei Yehoshua are linked. The ritual premise stays conditional; Penei Yehoshua is a written parallel, not claimed as spoken in the class.
 - These are two written applications, not a completed Chanukah lesson or an assertion that the other source occurrences are resolved.
+
+- **R56.C12–13**: A11 after §7 in both languages, recording 1754.18–2074.04 s (six beats). Shared `recording-56-oven.svg`. The lesson distinguishes the Gemara narrative (Bava Metzia 59b:2–5, with Deuteronomy 30:12) from the teacher’s application about interpretive responsibility and review.
