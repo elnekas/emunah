@@ -52,3 +52,7 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 
 - **R56.C03**: A14 after §4; original 273.64–422.54 s (three beats); shared calendar art. Keep the older intercalation discussion distinct from modern calculation.
 - **R56.C10**: A11 after §7; original 1370.30–1620.64 s (three beats); shared transmission art. Present this as the teacher’s application, not a claim about practical religious credentials.
+
+- **R56.C02**: S01 after §1; 136.28–273.64 and 2074.04–2111.10 s (four beats); shared oil illustration. Distinguish written transmission, oral teaching, and chronology from what the early texts actually say.
+- **R56.C07**: A05 after §8; 908.04–1030.04 s (two beats); shared calendar illustration. Distinguish the midrash’s image from the teacher’s reading.
+- **R56.C11**: A13 after §9; 1620.64–1672.94 s (one beat); shared forked-path illustration. Lesson application only. No audio clip or new section slot filled.

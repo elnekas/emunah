@@ -658,7 +658,7 @@ export const torahMentions = [
     "id": "chullin-91a-small-jars",
     "sourceKey": "EMU-L26-R056",
     "at": 150.14,
-    "lessonKeys": [],
+    "lessonKeys": ["S01"],
     "notes": {
       "en": "This text does not connect Jacob's small jars with the Temple oil.",
       "es": "Este texto no vincula los frascos de Yaakov con el aceite del Templo."
@@ -668,7 +668,7 @@ export const torahMentions = [
     "id": "yoma-29a-esther-inscribed",
     "sourceKey": "EMU-L26-R056",
     "at": 231.3,
-    "lessonKeys": [],
+    "lessonKeys": ["S01"],
     "notes": {
       "en": "The passage distinguishes what may be written. The broader account of prophecy and Oral Torah is the class's interpretation.",
       "es": "El pasaje distingue qué puede ponerse por escrito. La explicación más amplia sobre la profecía y la Torá oral es una interpretación de la clase."
@@ -756,7 +756,7 @@ export const torahMentions = [
     "id": "bereshit-rabbah-2-4-horn",
     "sourceKey": "EMU-L26-R056",
     "at": 945.6,
-    "lessonKeys": [],
+    "lessonKeys": ["A05"],
     "notes": {
       "en": "The midrash mentions an ox's horn; the modern analogy is the teacher's.",
       "es": "El midrash menciona un cuerno de buey; la analogía moderna es del maestro."
