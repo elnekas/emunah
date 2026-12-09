@@ -43,3 +43,6 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 - These are two written applications, not a completed Chanukah lesson or an assertion that the other source occurrences are resolved.
 
 - **R56.C12–13**: A11 after §7 in both languages, recording 1754.18–2074.04 s (six beats). Shared `recording-56-oven.svg`. The lesson distinguishes the Gemara narrative (Bava Metzia 59b:2–5, with Deuteronomy 30:12) from the teacher’s application about interpretive responsibility and review.
+
+- **R56.C05**: A14 after §4 in both languages; original 548.82–646.96 s (two beats); shared calendar art; correct the oral detail with the Mishnah’s staff and money.
+- **R56.C08**: A05 after §8 in both languages; original 1059.04–1265.50 s (three beats); shared flame art; distinguish the teacher’s interpretive comparison from quoted text.

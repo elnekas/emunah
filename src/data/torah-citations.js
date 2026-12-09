@@ -724,7 +724,7 @@ export const torahMentions = [
     "id": "mishnah-rh-2-9-shared-calendar",
     "sourceKey": "EMU-L26-R056",
     "at": 570.9,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "notes": {
       "en": "The recording mentions a horse at 9:56; the Mishnah specifies a staff and money.",
       "es": "La grabación menciona un caballo en 9:56; la Mishná dice un bastón y dinero."
