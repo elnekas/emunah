@@ -46,3 +46,6 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 
 - **R56.C05**: A14 after §4 in both languages; original 548.82–646.96 s (two beats); shared calendar art; correct the oral detail with the Mishnah’s staff and money.
 - **R56.C08**: A05 after §8 in both languages; original 1059.04–1265.50 s (three beats); shared flame art; distinguish the teacher’s interpretive comparison from quoted text.
+
+- **R56.C01**: A05 after §8 in both languages; 0–136.28 s (two beats). Shared calendar art. Avodah Zarah 8a is linked without identifying Adam’s observance with Chanukah.
+- **R56.C06**: A14 after §4 in both languages; 646.96–908.04 s (four beats). Shared calendar art. Shabbat 87a is linked; the teacher’s distinction between event and preparation is not presented as a date ruling.

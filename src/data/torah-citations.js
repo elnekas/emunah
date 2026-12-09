@@ -648,7 +648,7 @@ export const torahMentions = [
     "id": "avodah-zarah-8a-adam-winter",
     "sourceKey": "EMU-L26-R056",
     "at": 106.18,
-    "lessonKeys": [],
+    "lessonKeys": ["A05"],
     "notes": {
       "en": "The text describes Adam's winter observance but does not call it Hanukkah or link Hanukkah's date to the solstice.",
       "es": "El texto describe la celebración invernal de Adán, pero no la llama Janucá ni vincula la fecha de Janucá con el solsticio."
@@ -734,7 +734,7 @@ export const torahMentions = [
     "id": "shabbat-87a-2-added-day",
     "sourceKey": "EMU-L26-R056",
     "at": 731.62,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "notes": {
       "en": "The Gemara presents this account in a dispute about the date. The class’s explanation of the two dates is interpretive.",
       "es": "La Guemará presenta este relato en una discusión sobre la fecha. La explicación de la clase sobre las dos fechas es interpretativa."
