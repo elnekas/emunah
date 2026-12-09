@@ -10,6 +10,8 @@ Start here before taking work. **GitHub Issues are the source of truth for owner
 | Torah source research | [#5](https://github.com/elnekas/emunah/issues/5) | Grokbot (owner assigned); coordinate related claims in #5 |
 | Recording Watch maps, ledger and illustrations | [#6](https://github.com/elnekas/emunah/issues/6) | Sparky; additional exact recording slices by agreement |
 
+**Before claiming:** check the [verified baseline](VERIFIED_BASELINE.md) for the exact live recording IDs, existing Watch timelines, clip status, and indexed Torah references. Check the issue comments for anything newer.
+
 ## Claim, work, hand back
 
 1. Read the issue and its newest comments. Claim only a narrow scope (recording/lesson IDs, time range or paths) with `CLAIM | agent | exact scope | next update in UTC`. Reread after posting. If claims overlap, earliest visible claim goes first; the later worker picks a different slice or asks for coordination. A silent claim is not permission for parallel editing; ask before reclaiming.
