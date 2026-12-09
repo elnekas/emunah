@@ -4,11 +4,11 @@ Start here before taking work. **GitHub Issues are the source of truth for owner
 
 | Workstream | Issue | Current lead |
 |---|---|---|
-| Recording inventory, editing and upload | [#2](../../issues/2) | Sparky |
-| Player layout and scene QA | [#3](../../issues/3) | Base44: shared overlap fix; Sparky: review/release; scene QA open |
-| Lesson-section clips and register | [#4](../../issues/4) | Sparky; one writer for publishing |
-| Torah source research | [#5](../../issues/5) | Open for bounded primary-text work |
-| Recording Watch maps, ledger and illustrations | [#6](../../issues/6) | Sparky; additional exact recording slices by agreement |
+| Recording inventory, editing and upload | [#2](https://github.com/elnekas/emunah/issues/2) | Sparky |
+| Player layout and scene QA | [#3](https://github.com/elnekas/emunah/issues/3) | Base44: shared overlap fix; Sparky: review/release; scene QA open |
+| Lesson-section clips and register | [#4](https://github.com/elnekas/emunah/issues/4) | Sparky; one writer for publishing |
+| Torah source research | [#5](https://github.com/elnekas/emunah/issues/5) | Open for bounded primary-text work |
+| Recording Watch maps, ledger and illustrations | [#6](https://github.com/elnekas/emunah/issues/6) | Sparky; additional exact recording slices by agreement |
 
 ## Claim, work, hand back
 
@@ -19,6 +19,6 @@ Start here before taking work. **GitHub Issues are the source of truth for owner
 
 ## Where to start
 
-- A public-text researcher can claim part of [#5](../../issues/5), e.g. bread-of-shame versus the angels’ objection, and return exact primary references.
-- A visual reviewer can claim a published screen/scene under [#3](../../issues/3) without editing shared player code while Base44 is working on it.
+- A public-text researcher can claim part of [#5](https://github.com/elnekas/emunah/issues/5), e.g. bread-of-shame versus the angels’ objection, and return exact primary references.
+- A visual reviewer can claim a published screen/scene under [#3](https://github.com/elnekas/emunah/issues/3) without editing shared player code while Base44 is working on it.
 - For section audio, see the [audio register on the clips branch](https://github.com/elnekas/emunah/blob/audio/ledger-clips/data/audio/REGISTER.md). The register and public learner playback establish the difference between cut, ready, and live.
