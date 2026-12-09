@@ -708,13 +708,13 @@ export const torahMentions = [
     "id": "mishnah-rh-2-6-testimony",
     "sourceKey": "EMU-L26-R056",
     "at": 469.52,
-    "lessonKeys": []
+    "lessonKeys": ["A14"]
   },
   {
     "id": "mishnah-rh-2-7-declaration",
     "sourceKey": "EMU-L26-R056",
     "at": 484.78,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "notes": {
       "en": "The Mishnah preserves a disagreement about whether to declare the month holy when the moon was not seen at the expected time.",
       "es": "La Mishná conserva una discrepancia sobre si se santifica el mes cuando no se vio la luna en el momento esperado."
@@ -766,13 +766,13 @@ export const torahMentions = [
     "id": "shabbat-21b-10-oil",
     "sourceKey": "EMU-L26-R056",
     "at": 1176.72,
-    "lessonKeys": []
+    "lessonKeys": ["A14"]
   },
   {
     "id": "yoma-6b-6-communal-impurity",
     "sourceKey": "EMU-L26-R056",
     "at": 1305.74,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "notes": {
       "en": "This debate concerns impurity from a corpse in communal service; it is not a blanket allowance for all impure oil.",
       "es": "Esta discusión trata de la impureza por contacto con un muerto en el servicio comunitario; no autoriza en general cualquier aceite impuro."
@@ -793,7 +793,7 @@ export const torahMentions = [
     "id": "penei-yehoshua-shabbat-21b-favor",
     "sourceKey": "EMU-L26-R056",
     "at": 1332.24,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "parallel": true,
     "notes": {
       "en": "The teacher does not cite Penei Yehoshua by name. It is an earlier textual parallel to the question and the sign-of-affection reading.",

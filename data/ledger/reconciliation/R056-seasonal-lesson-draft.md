@@ -35,3 +35,9 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 - Confirm the passages behind Adam, calendrical testimony, the Sinai date dispute, the kindling account, and the Oven of Akhnai; distinguish the teacher’s reading from the text.
 - Check the precise scope of ritual impurity in public service and whether it supports the question being posed here. The published version must not claim a settled ruling from the draft.
 - Source discussion is anonymized; review the actual audio separately before any altered or new public release.
+
+## Reviewed lesson applications staged separately
+
+- **R56.C04**: A14 after §4, English and Spanish; recording 422.54–548.82 s, three consecutive beats. Art in both views: `recording-56-calendar.svg`. Mishnah Rosh Hashanah 2:6–7 provides the declared procedure and dispute; this is not a description of the modern fixed calendar.
+- **R56.C09**: A14 after §2, English and Spanish; recording 1293.06–1351.26 s. Art in both views: `recording-56-oil.svg`. Shabbat 21b:10, Yoma 6b:6 and Penei Yehoshua are linked. The ritual premise stays conditional; Penei Yehoshua is a written parallel, not claimed as spoken in the class.
+- These are two written applications, not a completed Chanukah lesson or an assertion that the other source occurrences are resolved.
