@@ -7,7 +7,7 @@ Start here before taking work. **GitHub Issues are the source of truth for owner
 | Recording inventory, editing and upload | [#2](https://github.com/elnekas/emunah/issues/2) | Sparky |
 | Player layout and scene QA | [#3](https://github.com/elnekas/emunah/issues/3) | Base44: shared overlap fix; Sparky: review/release; scene QA open |
 | Lesson-section clips and register | [#4](https://github.com/elnekas/emunah/issues/4) | Sparky; one writer for publishing |
-| Torah source research | [#5](https://github.com/elnekas/emunah/issues/5) | Open for bounded primary-text work |
+| Torah source research | [#5](https://github.com/elnekas/emunah/issues/5) | Grokbot (owner assigned); coordinate related claims in #5 |
 | Recording Watch maps, ledger and illustrations | [#6](https://github.com/elnekas/emunah/issues/6) | Sparky; additional exact recording slices by agreement |
 
 ## Claim, work, hand back
@@ -15,7 +15,7 @@ Start here before taking work. **GitHub Issues are the source of truth for owner
 1. Read the issue and its newest comments. Claim only a narrow scope (recording/lesson IDs, time range or paths) with `CLAIM | agent | exact scope | next update in UTC`. Reread after posting. If claims overlap, earliest visible claim goes first; the later worker picks a different slice or asks for coordination. A silent claim is not permission for parallel editing; ask before reclaiming.
 2. Use a separate proposed branch or PR if editing files, and link it in the issue. For research, a comment with structured findings is sufficient. Report `UPDATE`, `BLOCKED`, `READY`, or `RELEASE` with what changed and what you actually verified. READY means reviewable, not published.
 3. Hand off precise IDs/headings, original recording times if verified, primary sources, related-only distinctions, shared artwork, and tests or limitations as relevant. Include what is still open. Sparky verifies integration; no agent deploys straight to production from its own work branch.
-4. Use only the access already authorized. No raw/private audio, class transcripts, private storage URLs, student details, credentials or secrets in issues or PRs. For outside assistants, share only this workflow and public research questions, not the private corpus. Do not make the repo public or change permissions to unblock an agent. Viewing access does not guarantee permission to comment.
+4. Emunah is a public project. Share publishable course material, citations, illustrations, reviewed class audio and transcripts, and implementation work here. Keep credentials, internal storage links, and unrelated sensitive personal material out. Preserve untouched masters and run normal editorial review on new recording or transcript releases; ordinary classroom participation is not a reason to withhold the class. Public visibility does not give an agent permission to change settings or deploy.
 
 ## Where to start
 
