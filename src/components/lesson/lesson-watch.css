@@ -208,8 +208,8 @@
 
 /* Diagrams stay on paper so teaching labels never compete with a photograph. */
 .lesson-watch-presentation .explainer-visual :is(.leed-diagram,.explainer-diagram,.explainer-comparison) {
-  width:100%;padding:clamp(.66rem,3.1cqw,1.1rem);
-  border:1px solid hsl(39 25% 85%);border-radius:.8rem;
+  width:100%;padding:clamp(.85rem,3.8cqw,1.35rem);
+  border:1px solid hsl(39 25% 85%);border-radius:.85rem;
   background:var(--cinema-paper);box-shadow:0 7px 22px hsl(237 32% 9% / .24);
 }
 .lesson-watch-presentation .leed-diagram {
@@ -305,16 +305,17 @@
 .explainer-scene-toolbar .reel-visual-options {margin-inline-start:auto}
 .explainer-scene-window {position:relative;min-height:0;min-width:0;overflow:clip}
 .explainer-scene-window .explainer-frame {
-  inset:0;box-sizing:border-box;padding-block:.4rem .75rem;
+  inset:0;box-sizing:border-box;padding-block:.55rem 1rem;
   pointer-events:auto;overflow:auto;overflow-x:hidden;overscroll-behavior:contain;
   scrollbar-width:thin;scrollbar-color:var(--cinema-border) transparent;
 }
+.explainer-scene-window .explainer-frame[data-view=diagram] {gap:clamp(.75rem,2.2dvh,1.25rem)}
 .explainer-screen[data-view=art],.explainer-screen[data-view=idea]{touch-action:auto}
 .explainer-scene-window .explainer-frame[data-view=idea] {justify-content:safe end}
 .explainer-scene-window .explainer-frame[data-view=art] {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(clamp(7rem,29dvh,16rem),1fr) auto}
 .explainer-scene-window .explainer-caption {flex:none}
-.explainer-scene-window .explainer-caption .explainer-note {max-height:none;overflow:visible}
-.explainer-scene-window .explainer-visual {min-width:0;max-width:100%;isolation:isolate}
+.explainer-scene-window .explainer-caption .explainer-note,.explainer-scene-window .explainer-note {margin-top:0;max-height:none;overflow:visible;line-height:1.48}
+.explainer-scene-window .explainer-visual {min-width:0;max-width:100%;padding-top:0;isolation:isolate}
 .explainer-scene-window .leed-camera-stage {overflow:clip}
 .explainer-scene-window .leed-relation-head {grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .explainer-scene-window .leed-relation li strong {height:auto;min-height:100%}
