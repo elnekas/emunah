@@ -1,8 +1,8 @@
 # Emunah lesson-audio register
 
-Live record snapshot: **2026-12-08** (record readback, not a playback test).
+Live record snapshot: **2026-12-09** (public record readback; new Lesson 11 clip also tested in Watch).
 
-**398** section-language slots · **282** verified live records · **4** ready to import · **112** not cut yet.
+**398** section-language slots · **286** verified live records · **0** ready to import · **112** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -143,7 +143,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A11#s4@es | La arquitectura de la existencia: La Torá como código subyacente | [A11_s4@es.mp3](ready/A11_s4@es.mp3) | T23 3:28.230–4:14.380 (T23-C003) | 46.200 | Live — verified record |
 | A11#s6@es | El Mapa Interior de la Parashá | [A11_s6@es.mp3](ready/A11_s6@es.mp3) | T23 1:19.790–2:20.750 (T23-C001, T23-C002) | 61.008 | Live — verified record |
 | A11#s8@es | Mapeando el diseño interior | [A11_s8@es.mp3](ready/A11_s8@es.mp3) | T23 7:51.150–8:34.000 (T23-C006) | 42.912 | Live — verified record |
-| A11#s1@en | The Human Microcosm: Adam as Olam Katan | [A11_s1@en.mp3](ready/A11_s1@en.mp3) | EMU-L26-R054 8:56.600–9:24.440 (EMU-L26-R054-C002) | 27.840 | Ready to import |
+| A11#s1@en | The Human Microcosm: Adam as Olam Katan | [A11_s1@en.mp3](ready/A11_s1@en.mp3) | EMU-L26-R054 8:56.600–9:24.440 (EMU-L26-R054-C002) | 27.840 | Live — verified record |
 | A12#s1@en | The Straits of the Soul: Metzar Yam | [A12_s1@en.mp3](ready/A12_s1@en.mp3) | T31 0:50.130–1:38.380 (T31-C001, T31-C002) | 48.312 | Live — verified record |
 | A12#s2@en | The Ocean: Our First Glimpse of the Infinite | [A12_s2@en.mp3](ready/A12_s2@en.mp3) | T31 0:22.160–0:43.590 (T31-C001) | 21.480 | Live — verified record |
 | A12#s4@en | The Childhood Encounter with Limitation | [A12_s4@en.mp3](ready/A12_s4@en.mp3) | T31 7:34.130–10:32.270 (T31-C005, T31-C006, T31-C007) | 178.200 | Live — verified record |
@@ -174,12 +174,12 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A13#s5@es | El terror de la transformación | [A13_s5@es.mp3](ready/A13_s5@es.mp3) | T23 49:53.910–50:34.390 (T23-C033) | 40.536 | Live — verified record |
 | A13#s6@es | Adentrándose en el mar: El coraje de dejar ir | [A13_s6@es.mp3](ready/A13_s6@es.mp3) | T23 54:01.020–54:23.390 (T23-C035) | 22.440 | Live — verified record |
 | A13#s7@es | El mar como umbral de la gracia infinita | [A13_s7@es.mp3](ready/A13_s7@es.mp3) | T23 51:50.750–53:22.450 (T23-C034, T23-C035) | 91.752 | Live — verified record |
-| A14#s4@en | Shabbat: Sanctuary in Time | [A14_s4@en.mp3](ready/A14_s4@en.mp3) | EMU-L26-R054 10:47.040–11:22.100 (EMU-L26-R054-C001) | 35.060 | Ready to import |
+| A14#s4@en | Shabbat: Sanctuary in Time | [A14_s4@en.mp3](ready/A14_s4@en.mp3) | EMU-L26-R054 10:47.040–11:22.100 (EMU-L26-R054-C001) | 35.060 | Live — verified record |
 | A14#s1@es | Más allá de la salida: encontrando nuestro centro | [A14_s1@es.mp3](ready/A14_s1@es.mp3) | T29 35:46.740–37:12.610 (T29-C025) | 85.920 | Live — verified record |
 | A14#s3@es | Olam: La geografía de la presencia | [A14_s3@es.mp3](ready/A14_s3@es.mp3) | T25 40:42.800–41:05.470 (T25-C027) | 22.728 | Live — verified record |
 | A14#s5@es | Nefesh: El santuario interior | [A14_s5@es.mp3](ready/A14_s5@es.mp3) | T25 41:06.430–41:49.690 (T25-C027) | 43.320 | Live — verified record |
 | A14#s6@es | El aliento y la quietud: El santuario interior | [A14_s6@es.mp3](ready/A14_s6@es.mp3) | T25 43:36.230–43:48.610 (T25-C028) | 12.432 | Live — verified record |
-| A14#s6@en | Breath and Stillness: The Inner Sanctuary | [A14_s6@en.mp3](ready/A14_s6@en.mp3) | EMU-L26-R060 50:59.480–52:14.240 (EMU-L26-R060-C001) | 74.760 | Ready to import |
+| A14#s6@en | Breath and Stillness: The Inner Sanctuary | [A14_s6@en.mp3](ready/A14_s6@en.mp3) | EMU-L26-R060 50:59.480–52:14.240 (EMU-L26-R060-C001) | 74.760 | Live — verified record |
 | A14#s7@es | Coreografiando la conciencia: El teatro de la vida interior | [A14_s7@es.mp3](ready/A14_s7@es.mp3) | T29 13:20.560–14:23.500 (T29-C009) | 63.000 | Live — verified record |
 | A14#s8@es | Un santuario en movimiento | [A14_s8@es.mp3](ready/A14_s8@es.mp3) | T25 42:21.930–43:17.940 (T25-C028) | 56.064 | Live — verified record |
 | A15#s1@es | La paradoja de la presencia: ver y vivir | [A15_s1@es.mp3](ready/A15_s1@es.mp3) | T24 25:19.600–26:14.060 (T24-C018, T24-C019) | 54.528 | Live — verified record |
@@ -197,7 +197,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A16#s6@es | Identificando la voz antes de la elección | [A16_s6@es.mp3](ready/A16_s6@es.mp3) | T35 11:54.640–12:35.520 (T35-C009, T35-C010) | 40.944 | Live — verified record |
 | A16#s7@es | Navegando el coro de demandas en conflicto | [A16_s7@es.mp3](ready/A16_s7@es.mp3) | T35 13:37.960–14:48.990 (T35-C010) | 71.088 | Live — verified record |
 | A16#s8@es | El santuario de la pausa | [A16_s8@es.mp3](ready/A16_s8@es.mp3) | T29 14:26.100–15:58.020 (T29-C010) | 91.968 | Live — verified record |
-| A17#s2@en | Neshama, Intellect, and the Physical Interface | [A17_s2@en.mp3](ready/A17_s2@en.mp3) | EMU-L26-R044 34:05.300–36:40.580 (EMU-L26-R044-C001) | 155.280 | Ready to import |
+| A17#s2@en | Neshama, Intellect, and the Physical Interface | [A17_s2@en.mp3](ready/A17_s2@en.mp3) | EMU-L26-R044 34:05.300–36:40.580 (EMU-L26-R044-C001) | 155.280 | Live — verified record |
 | A17#s1@es | Mapeando el mundo interior: alma, conciencia y cuerpo | [A17_s1@es.mp3](ready/A17_s1@es.mp3) | T39 6:23.110–7:14.840 (T39-C004) | 51.792 | Live — verified record |
 | A17#s2@es | Neshama, intelecto y la interfaz física | [A17_s2@es.mp3](ready/A17_s2@es.mp3) | T39 7:15.060–9:31.850 (T39-C005, T39-C006) | 136.848 | Live — verified record |
 | A17#s3@es | Distinguiendo la correlación de la causalidad | [A17_s3@es.mp3](ready/A17_s3@es.mp3) | T39 9:53.880–11:31.990 (T39-C008, T39-C009) | 98.160 | Live — verified record |
