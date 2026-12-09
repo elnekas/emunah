@@ -6,6 +6,8 @@ Live record snapshot: **2026-12-09** (public record readback; new Lesson 11 clip
 
 ## Handoff for the Base44 agent
 
+**No pending imports in this snapshot.** The linked manifest records earlier cuts and is not a list of clips to import again.
+
 1. Use [the queue manifest](ready/manifest.json) as input. Match by the exact section key, not by heading text alone. Check the live lesson heading and language before writing. Do not substitute the full Drive recording.
 2. Check whether the earlier audio workflow is still active. Use one writer at a time. Skip verified rows already present, and flag duplicates, drafts, or changed headings rather than replacing them.
 3. Import one ready clip first using [the import instructions](ready/README.md). Verify the uploaded audio, the exact live row, and playback from the student lesson page in the correct language. Then finish the queue and report any exceptions.
@@ -291,19 +293,19 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
 | A10 | en | 5 / 0 / 3 / 0 | 1, 2, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
-| A11 | en | 0 / 1 / 7 / 0 | 2, 3, 4, 5, 6, 7, 8 |
+| A11 | en | 1 / 0 / 7 / 0 | 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 7 / 0 / 1 / 0 | 7 |
 | A12 | en | 9 / 0 / 1 / 0 | 3 |
 | A12 | es | 10 / 0 / 0 / 0 | — |
 | A13 | en | 7 / 0 / 2 / 0 | 3, 8 |
 | A13 | es | 8 / 0 / 1 / 0 | 9 |
-| A14 | en | 0 / 2 / 6 / 0 | 1, 2, 3, 5, 7, 8 |
+| A14 | en | 2 / 0 / 6 / 0 | 1, 2, 3, 5, 7, 8 |
 | A14 | es | 8 / 0 / 0 / 0 | — |
 | A15 | en | 0 / 0 / 10 / 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A15 | es | 10 / 0 / 0 / 0 | — |
 | A16 | en | 0 / 0 / 8 / 0 | 1, 2, 3, 4, 5, 6, 7, 8 |
 | A16 | es | 8 / 0 / 0 / 0 | — |
-| A17 | en | 0 / 1 / 8 / 0 | 1, 3, 4, 5, 6, 7, 8, 9 |
+| A17 | en | 1 / 0 / 8 / 0 | 1, 3, 4, 5, 6, 7, 8, 9 |
 | A17 | es | 9 / 0 / 0 / 0 | — |
 | A18 | en | 2 / 0 / 9 / 0 | 1, 3, 4, 5, 6, 7, 8, 9, 10 |
 | A18 | es | 11 / 0 / 0 / 0 | — |
