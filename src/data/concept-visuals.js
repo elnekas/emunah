@@ -1,5 +1,7 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "R56.C03": {kind:"chain",art:"/visuals/recording-56-calendar.svg"},
+  "R56.C10": {kind:"chain",art:"/visuals/recording-56-transmission.svg"},
   "R56.C06": {kind:"contrast",art:"/visuals/recording-56-calendar.svg"},
   "R56.C01": {kind:"chain",art:"/visuals/recording-56-calendar.svg"},
   "R56.C05": {kind:"contrast",art:"/visuals/recording-56-calendar.svg"},

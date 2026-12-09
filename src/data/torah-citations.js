@@ -691,7 +691,7 @@ export const torahMentions = [
     "id": "sanhedrin-11b-intercalation",
     "sourceKey": "EMU-L26-R056",
     "at": 363.1,
-    "lessonKeys": [],
+    "lessonKeys": ["A14"],
     "parallel": true,
     "notes": {
       "en": "The passage gives seasonal and agricultural criteria, not the procedure of the modern fixed calendar.",
@@ -702,7 +702,7 @@ export const torahMentions = [
     "id": "deuteronomy-16-1-spring-pesach",
     "sourceKey": "EMU-L26-R056",
     "at": 388.52,
-    "lessonKeys": []
+    "lessonKeys": ["A14"]
   },
   {
     "id": "mishnah-rh-2-6-testimony",

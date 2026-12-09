@@ -49,3 +49,6 @@ Ask what responsible transmission demands of a reader and of a teacher. Preserve
 
 - **R56.C01**: A05 after §8 in both languages; 0–136.28 s (two beats). Shared calendar art. Avodah Zarah 8a is linked without identifying Adam’s observance with Chanukah.
 - **R56.C06**: A14 after §4 in both languages; 646.96–908.04 s (four beats). Shared calendar art. Shabbat 87a is linked; the teacher’s distinction between event and preparation is not presented as a date ruling.
+
+- **R56.C03**: A14 after §4; original 273.64–422.54 s (three beats); shared calendar art. Keep the older intercalation discussion distinct from modern calculation.
+- **R56.C10**: A11 after §7; original 1370.30–1620.64 s (three beats); shared transmission art. Present this as the teacher’s application, not a claim about practical religious credentials.
