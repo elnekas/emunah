@@ -27,7 +27,7 @@ export function citationsForLesson(lessonKey) {
   const scoped = Object.entries(torahCitations).filter(([, quote]) => Array.isArray(quote.lessonKeys) && quote.lessonKeys.includes(lessonKey)).map(([id]) => id);
   return [...new Set([...related.map(m => m.id), ...scoped])].map(id => {
     const matches = related.filter(m => m.id === id);
-    return { ...entry(id), mentions: matches.filter(m => !m.parallel), notes: matches.find(m => m.notes)?.notes,
+    return { ...entry(id), mentions: matches.filter(m => !m.parallel), notes: matches.find(m => m.notes)?.notes ?? torahCitations[id].notes,
       parallel: matches.length > 0 && matches.every(m => m.parallel) };
   });
 }
