@@ -12,7 +12,7 @@ for (const [lesson, additions] of Object.entries(lessonLedgerAdditions)) {
   const art = conceptVisual(item.concept)?.art;
   const bilingual = ['en','es'].every(lang=>item[lang]?.length>=4 && item[lang].every(x=>typeof x==='string' && x.trim()));
   const anchor = recordingFilms[item.source]?.beats.find(b=>b.concept===item.concept && b.start<=item.time && item.time<b.end);
-  const home = {lesson,after:item.after,ready:Boolean(item.reviewedApplication && bilingual && anchor && art && art.startsWith('/visuals/') && existsSync(new URL('../public'+art,import.meta.url)))};
+  const home = {lesson,after:item.after,source:item.source,additionalOccurrences:item.additionalOccurrences??[],ready:Boolean(item.reviewedApplication && bilingual && anchor && art && art.startsWith('/visuals/') && existsSync(new URL('../public'+art,import.meta.url)))};
   homes.set(item.concept, [...(homes.get(item.concept) ?? []), home]);
  }
 }
@@ -22,7 +22,8 @@ const rows = keys.map(source=>{
  if(!film)return {source,status:'spoken-order review not started',excerpts};
  const audit=validateRecordingFilm(film);
  const placements=film.beats.filter(b=>b.status==='ledger-gap').map(beat=>{
-  const options=homes.get(beat.concept) ?? [];
+  const options=(homes.get(beat.concept) ?? []).filter(x=>!x.source||x.source===source||
+   x.additionalOccurrences.some(o=>o.source===source&&o.beat===beat.id&&beat.start<=o.time&&o.time<beat.end));
   const home=options.find(x=>x.ready);
   return {beat:beat.id,concept:beat.concept,start:beat.start,end:beat.end,status:home?'reviewed bilingual application':options.length?'draft lesson home':'no lesson home',...(home?{lesson:home.lesson,after:home.after}:{})};
  });

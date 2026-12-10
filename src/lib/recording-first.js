@@ -9,8 +9,10 @@ const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
 const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
-  items.filter(item=>item.reviewedApplication && item.source).map(item=>[
-    item.source+':'+item.concept, {lesson,ordinal:item.after},
+  items.filter(item=>item.reviewedApplication && item.source).flatMap(item=>[
+    [item.source+':'+item.concept, {lesson,ordinal:item.after}],
+    ...(item.additionalOccurrences??[]).filter(o=>recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end))
+      .map(o=>[o.beat+':'+item.concept,{lesson,ordinal:item.after}]),
   ])
 ));
 const localized = (lang,en,es) => lang==='es' ? es : en;
@@ -94,7 +96,7 @@ export function compileRecordingFilm(recording, lessons) {
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
     const cues=(b.visualCues||[]).map(c=>({...c}));
-    const application = b.status==='ledger-gap' ? reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
+    const application = b.status==='ledger-gap' ? reviewedApplications.get(b.id+':'+b.concept) || reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
     return {id:b.id,start:b.start,end:b.end,key:b.lesson || application?.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,application,
       scene:{heading:title,body:'',image,figure,diagram,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};
   });

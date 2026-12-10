@@ -108,3 +108,23 @@ test('Catalog 48 shares six concepts and eight chronological scenes with Lessons
   }
  }
 });
+
+test('Native 35 shares prior lesson illustrations and gives the retied thread an exact lesson home',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-NATIVE-2026-11-03-R35';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ for (const [suffix,concept,lesson,ordinal,at] of [
+  ['B10','Native-35.v10','A08',6,547],['B13','Catalog-48.v07','A15',1,988.08],
+  ['B17','Catalog-48.v18','A15',10,1656],['B18','Native-35.v18','A15',10,1844],
+  ['B19','Native-35.v19','A15',10,2003.78],['B20','Native-35.v19','A15',10,2131.78],
+ ]) {
+   const item=lessonLedgerAdditions[lesson].find(x=>x.concept===concept);
+   const row=rows.find(x=>x.id===source+'-'+suffix);
+   assert.equal(row.concept,concept);
+   assert.deepEqual(row.application,{lesson,ordinal});
+   assert.equal(row.scene.image.url,item.artwork);
+   assert(row.start<=at && at<row.end);
+   if(item.source!==source)assert.deepEqual(item.additionalOccurrences,[{source,beat:row.id,time:at}]);
+ }
+});

@@ -229,7 +229,7 @@ export const batch3Films = {
           "Fracaso posible",
           "Propósito"
         ],
-        "concept": "Native-35.v13",
+        "concept": "Catalog-48.v07",
         "kind": "branch"
       },
       {
@@ -277,7 +277,7 @@ export const batch3Films = {
           "Confianza",
           "Relación"
         ],
-        "concept": "Native-35.v17",
+        "concept": "Catalog-48.v18",
         "kind": "contrast"
       },
       {
@@ -318,7 +318,7 @@ export const batch3Films = {
           "Decisión propia",
           "Reparación"
         ],
-        "concept": "Native-35.v20",
+        "concept": "Native-35.v19",
         "kind": "contrast"
       },
       {
