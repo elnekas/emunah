@@ -44,3 +44,25 @@ test('reviewed class applications keep their art and timing without looking unpl
  assert.equal(compileRecordingFilm(draft,new Map())[1].application,null);
  assert.equal(compileRecordingFilm(getRecordingFilm('T22'),new Map()).find(x=>x.id==='T22-B13').type,'unreviewed');
 });
+
+test('R043 joins the same illustration and exact public jumps to Lessons 6 and 16',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-L26-R043';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map()).filter(r=>r.application);
+ assert.equal(rows.length,18);
+ for(const [lesson,concept,ordinal,at] of [
+  ['A16','R43.C01',6,274.7],['A16','R43.C02',6,620.64],
+  ['A16','R43.C03',7,1296.34],['A06','R43.C04',4,1691.16],
+ ]){
+  const item=lessonLedgerAdditions[lesson].find(x=>x.concept===concept);
+  assert.equal(item.time,at); assert.equal(item.after,ordinal);
+  assert(item.en.length>=4&&item.es.length>=4);
+  const shots=rows.filter(r=>r.concept===concept);
+  assert(shots.some(r=>r.start===at));
+  for(const r of shots){
+   assert.deepEqual(r.application,{lesson,ordinal});
+   assert.equal(r.scene.image.url,'/visuals/recording-43-paths.svg');
+  }
+ }
+});
