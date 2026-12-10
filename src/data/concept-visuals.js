@@ -15,6 +15,8 @@ export const conceptVisuals = {
   "R56.C04": {kind:"chain",art:"/visuals/recording-56-calendar.svg"},
  'Native-36.v07': {kind:'contrast',art:'/visuals/class-mechanism-and-world.svg'},
  'Native-38.v07': {kind:'contrast',art:'/visuals/class-taste-and-commitment.svg'},
+ 'Native-38.v09': {kind:'chain',art:'/visuals/class-signal-and-choice.svg'},
+ 'Native-38.v16': {kind:'contrast',art:'/visuals/class-motives-for-helping.svg'},
  'Native-38.v18': {kind:'contrast',art:'/visuals/class-choice-direction.svg'},
  'Native-35.v14': {kind:'contrast',art:'/visuals/class-giving-dignity.svg'},
  'DAAT.R01': { kind:'parallel', art:'/visuals/daat-three-frames.svg' },
