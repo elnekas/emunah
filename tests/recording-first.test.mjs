@@ -66,3 +66,27 @@ test('R043 joins the same illustration and exact public jumps to Lessons 6 and 1
   }
  }
 });
+
+test('Native #38 shares its illustrations and exact original-clock anchors with Lesson 9',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-NATIVE-2026-11-04-R38';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ for(const [suffix,ordinal,at,art] of [
+  ['v07',5,584.26,'class-taste-and-commitment.svg'],
+  ['v09',5,770.18,'class-signal-and-choice.svg'],
+  ['v16',6,1840.10,'class-motives-for-helping.svg'],
+ ]){
+  const concept='Native-38.'+suffix;
+  const item=lessonLedgerAdditions.A09.find(x=>x.concept===concept);
+  const row=rows.find(x=>x.concept===concept);
+  assert.equal(item.source,source);
+  assert.equal(item.time,at);
+  assert.equal(item.after,ordinal);
+  assert(at>=row.start && at<row.end);
+  assert.deepEqual(row.application,{lesson:'A09',ordinal});
+  assert.equal(row.scene.image.url,'/visuals/'+art);
+  assert.equal(item.artwork,row.scene.image.url);
+  assert.equal(item.en.length,item.es.length);
+ }
+});
