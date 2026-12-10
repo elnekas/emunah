@@ -17,7 +17,7 @@ export default function TorahCitationQuote({ citation, language, notes = citatio
     {languages.map(lang => citation[lang] && <blockquote key={lang} className="torah-citation-translation" lang={lang}>
       {citation[lang]}
     </blockquote>)}
-    {citation.parallel && <p className="torah-citation-ref">{es ? 'Paralelo textual, no citado por nombre.' : 'Textual parallel; not cited by name.'}</p>}
+    {citation.parallel && <p className="torah-citation-ref">{citation.relatedReading ? (es ? 'Lectura relacionada; sin cita oral verificada.' : 'Related reading; no verified spoken citation.') : (es ? 'Paralelo textual, no citado por nombre.' : 'Textual parallel; not cited by name.')}</p>}
     {languages.map(lang => notes?.[lang] && <p key={lang} className="torah-citation-caution" lang={lang}>{notes[lang]}</p>)}
     {children}
   </article>;

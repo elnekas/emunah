@@ -33,5 +33,10 @@ export function citationsForLesson(lessonKey) {
 }
 
 export function citationsForRecording(sourceKey) {
-  return mentions.filter(m => m.sourceKey === sourceKey).sort((a, b) => a.at - b.at).map(m => ({ ...entry(m.id), at: m.at, notes: m.notes, parallel: m.parallel }));
+  const timed = mentions.filter(m => m.sourceKey === sourceKey).sort((a, b) => a.at - b.at)
+    .map(m => ({ ...entry(m.id), at: m.at, notes: m.notes, parallel: m.parallel }));
+  const readings = Object.entries(torahCitations)
+    .filter(([id, quote]) => quote.relatedRecordingKeys?.includes(sourceKey) && !timed.some(m => m.id === id))
+    .map(([id]) => ({ ...entry(id), parallel: true, relatedReading: true }));
+  return [...timed, ...readings];
 }

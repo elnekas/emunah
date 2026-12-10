@@ -13,6 +13,8 @@ test('Issue 5 lesson sources keep bilingual context and do not invent recording 
   assert(citation?.url && citation.he && citation.en && citation.es);
   assert(citation.notes?.en && citation.notes?.es);
   assert.deepEqual(citation.mentions,[]);
-  assert(!citationsForRecording('EMU-DRIVE-CATALOG-48').some(x=>x.id===id));
+  const match = citationsForRecording('EMU-DRIVE-CATALOG-48').find(x=>x.id===id);
+  if (id==='yerushalmi-orlah-proverb') assert(!match);
+  else assert(match?.parallel && match?.relatedReading && match.at===undefined);
  }
 });

@@ -9,8 +9,10 @@ export default function SourceTorahMentions({ citations, language, ready, onSeek
   const spoken = citations.filter(citation => !citation.parallel);
   const related = citations.filter(citation => citation.parallel);
   return <aside id="source-watch-torah" className="source-watch-cues source-watch-torah" aria-labelledby="source-watch-torah-title" lang={language}>
-    <header id="source-watch-torah-title">{es ? 'Fuentes mencionadas' : 'Sources mentioned'}</header>
-    <p>{es ? 'Una selección de citas verificadas en esta clase.' : 'Selected references verified in this recording.'}</p>
+    <header id="source-watch-torah-title">{es ? 'Fuentes de la clase' : 'Class sources'}</header>
+    <p>{spoken.length
+      ? (es ? 'Una selección de citas verificadas en esta clase.' : 'Selected references verified in this recording.')
+      : (es ? 'Lecturas relacionadas con el tema de esta clase.' : 'Readings related to the topic of this class.')}</p>
     {spoken.length > 0 && !ready && <p>{es ? 'Los enlaces de tiempo se activan al cargar el audio.' : 'Timestamp controls become available once the audio loads.'}</p>}
     {spoken.map((citation, index) => <TorahCitationQuote key={citation.id + ':' + citation.at + ':' + index} citation={citation} language={language}>
       <button type="button" className="torah-citation-seek" onClick={() => onSeek(citation.at)} disabled={!ready}

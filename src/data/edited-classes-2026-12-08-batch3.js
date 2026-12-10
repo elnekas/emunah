@@ -425,13 +425,16 @@ export const batch3Films = {
       },
       {
         "start": 595.52,
-        "end": 654.64,
-        "title": "La dificultad de pedir un don gratuito",
-        "status": "unreviewed",
-        "id": "EMU-DRIVE-CATALOG-48-B06"
+        "end": 646.08,
+        "title": "¿Por qué pedimos un don no merecido?",
+        "status": "ledger-gap",
+        "id": "EMU-DRIVE-CATALOG-48-B06",
+        "concept": "Catalog-48.v07",
+        "kind": "chain",
+        "labels": ["Esfuerzo propio", "Ayuda no merecida", "La tensión"]
       },
       {
-        "start": 654.64,
+        "start": 646.08,
         "end": 749.86,
         "title": "La pregunta de los ángeles",
         "status": "ledger-gap",
