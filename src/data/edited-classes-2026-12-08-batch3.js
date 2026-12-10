@@ -540,8 +540,11 @@ export const batch3Films = {
         "start": 1669.66,
         "end": 1725.16,
         "title": "La imagen del tesoro de los dones",
-        "status": "unreviewed",
-        "id": "EMU-DRIVE-CATALOG-48-B14"
+        "status": "ledger-gap",
+        "id": "EMU-DRIVE-CATALOG-48-B14",
+        "concept": "Catalog-48.v07",
+        "kind": "chain",
+        "labels": ["Cercanía ganada", "Pedir misericordia", "La imagen del tesoro"]
       },
       {
         "start": 1725.16,
