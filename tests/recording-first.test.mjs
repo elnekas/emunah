@@ -90,3 +90,21 @@ test('Native #38 shares its illustrations and exact original-clock anchors with 
   assert.equal(item.en.length,item.es.length);
  }
 });
+
+test('Catalog 48 shares two concepts and three chronological scenes with Lessons 8 and 15',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-DRIVE-CATALOG-48';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ for(const [key,concept,n,anchor,total] of [['A08','Catalog-48.v05',6,442.44,1],['A15','Catalog-48.v07',1,646.08,2]]){
+  const item=lessonLedgerAdditions[key].find(x=>x.concept===concept);
+  const scenes=rows.filter(r=>r.concept===concept);
+  assert.equal(item.time,anchor); assert.equal(item.source,source);
+  assert.equal(scenes.length,total);
+  assert(scenes.some(r=>anchor>=r.start&&anchor<r.end));
+  for(const r of scenes){
+   assert.deepEqual(r.application,{lesson:key,ordinal:n});
+   assert.equal(r.scene.image.url,item.artwork);
+  }
+ }
+});
