@@ -1,5 +1,9 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "Catalog-48.v08": {kind:"contrast",art:"/visuals/class-shame-and-trust.svg"},
+  "Catalog-48.v17": {kind:"contrast",art:"/visuals/class-effort-and-mercy.svg"},
+  "Catalog-48.v18": {kind:"contrast",art:"/visuals/class-trust-and-needs.svg"},
+  "Catalog-48.v19": {kind:"contrast",art:"/visuals/class-effort-and-mercy.svg"},
   "Catalog-48.v05": {kind:"contrast",art:"/visuals/class-effort-not-price.svg"},
   "Catalog-48.v07": {kind:"chain",art:"/visuals/class-effort-and-mercy.svg"},
   "R56.C02": {kind:"contrast",art:"/visuals/recording-56-oil.svg"},
