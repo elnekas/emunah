@@ -26,3 +26,21 @@ test('a changed published heading is visibly under review, never silently wired 
  assert.equal(validateRecordingFilm(recording).ok,true);
  assert.equal(compileRecordingFilm(recording,new Map()).at(1).type,'unreviewed');
 });
+
+test('reviewed class applications keep their art and timing without looking unplaced', async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ for (const [source,concept,lesson,ordinal,count,first,asset] of [
+  ['T22','T22.C01','A18',10,2,1049.19,'recording-22-water.svg'],
+  ['T22','T22.C02','A18',10,1,1264.97,'recording-22-water.svg'],
+  ['EMU-L26-R054','R54.C01','A14',4,4,113.7,'recording-54-workshop.svg'],
+ ]){
+  const rows=compileRecordingFilm(getRecordingFilm(source),new Map()).filter(x=>x.concept===concept);
+  assert.equal(rows.length,count); assert.equal(rows[0].start,first);
+  for(const row of rows){
+   assert.deepEqual(row.application,{lesson,ordinal});
+   assert.equal(row.scene.image.url,'/visuals/'+asset);
+  }
+ }
+ assert.equal(compileRecordingFilm(draft,new Map())[1].application,null);
+ assert.equal(compileRecordingFilm(getRecordingFilm('T22'),new Map()).find(x=>x.id==='T22-B13').type,'unreviewed');
+});

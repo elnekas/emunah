@@ -33,11 +33,11 @@ export const lessonLedgerAdditions = {
   en:['Judge advice by where it leads','Before taking advice, ask what it would make possible and what commitment it would displace. An appealing offer tells you something about its terms, not whether it serves the purpose you chose. Separate the channel of help from the good you seek.','The offer','The likely result','The commitment it protects'],
  }],
  A18:[{
-  concept:'T22.C01',source:'T22',time:1049.19,after:10,artwork:'/visuals/recording-22-water.svg',
+  concept:'T22.C01',source:'T22',time:1049.19,after:10,kind:'stages',reviewedApplication:true,artwork:'/visuals/recording-22-water.svg',
   es:['Dos maneras de ver un reflejo','El juicio que me aplico puede colorear lo que espero encontrar en otros. Y lo que elijo notar puede cambiar el tono y el trato que reciben. La otra persona conserva su libertad: mi manera de acercarme abre una posibilidad, no garantiza su respuesta.','Cómo me juzgo','Lo que veo en otros','Cómo me acerco'],
   en:['Two ways to understand a reflection','The judgment I turn on myself can color what I expect to find in others. And what I choose to notice can change the tone and treatment they receive. They remain free. My approach can make another response possible, not guarantee it.','How I judge myself','What I see in others','How I approach them'],
  },{
-  concept:'T22.C02',source:'T22',time:1264.97,after:10,artwork:'/visuals/recording-22-water.svg',
+  concept:'T22.C02',source:'T22',time:1264.97,after:10,kind:'stages',reviewedApplication:true,artwork:'/visuals/recording-22-water.svg',
   es:['Lo que comunico antes de hablar','Al esperar rechazo, puedo transmitir distancia sin decir nada. Al prestar atención a una cualidad real, mi postura y mi expresión pueden comunicar otra cosa. Eso no controla a nadie ni elimina la necesidad de un límite.','Lo que espero','Lo que comunica mi gesto','La respuesta sigue siendo libre'],
   en:['What I communicate before speaking','If I expect rejection, I may communicate distance without a word. If I attend to a real quality, my posture and expression can communicate something different. That does not let me control a response or remove the need for a boundary.','What I expect','What my expression conveys','The other person is free to respond'],
  }],

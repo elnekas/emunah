@@ -20,6 +20,7 @@ export const conceptVisuals = {
  'DAAT.E02': { kind:'parallel', art:'/visuals/daat-message.svg' },
  'R43.C04': { kind:'branch', art:'/visuals/recording-43-paths.svg' },
  'T22.C01': { kind:'contrast', art:'/visuals/recording-22-water.svg' },
+ 'T22.C02': { kind:'chain', art:'/visuals/recording-22-water.svg' },
   'R54.C01': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
   'R54.C02': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
   'R54.C03': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},

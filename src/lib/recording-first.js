@@ -1,4 +1,5 @@
 import { conceptVisual } from '../data/concept-visuals.js';
+import { lessonLedgerAdditions } from '../data/lesson-ledger-additions.js';
 import { recordingFilms } from '../data/recording-first.js';
 import { buildWatchScenes } from './lesson-watch.js';
 
@@ -7,6 +8,11 @@ const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
+const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
+  items.filter(item=>item.reviewedApplication && item.source).map(item=>[
+    item.source+':'+item.concept, {lesson,ordinal:item.after},
+  ])
+));
 const localized = (lang,en,es) => lang==='es' ? es : en;
 const clean = x => typeof x==='string' ? x.trim() : '';
 export const headingToken = s => clean(s).normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
@@ -88,7 +94,8 @@ export function compileRecordingFilm(recording, lessons) {
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
     const cues=(b.visualCues||[]).map(c=>({...c}));
-    return {id:b.id,start:b.start,end:b.end,key:b.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,
+    const application = b.status==='ledger-gap' ? reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
+    return {id:b.id,start:b.start,end:b.end,key:b.lesson || application?.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,application,
       scene:{heading:title,body:'',image,figure,diagram,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};
   });
 }

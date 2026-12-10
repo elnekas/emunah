@@ -51,7 +51,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     return timeline ? filterSourceScenesForEdit(original,timeline) : original;
   }, [sourceKey,lessonMap,film,filmAudit,timeline]);
   const resolvedFilm = !!filmAudit?.ok;
-  const gaps = intervals.filter(row => row.type === 'ledger-gap' || row.type === 'unreviewed').length;
+  const gaps = intervals.filter(row => (row.type === 'ledger-gap' && !row.application) || row.type === 'unreviewed').length;
   const overview = useMemo(() => classOverviewScene(sourceKey,title,intervals,linkedLessons(sourceKey),lessonMap,language), [sourceKey,title,intervals,lessonMap,language]);
 
   useLayoutEffect(() => {
@@ -87,7 +87,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
     view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
-  const badge = active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? t('TIMED SCENE','ESCENA SINCRONIZADA') : t('CLASS OVERVIEW','MAPA DE LA CLASE');
+  const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? t('TIMED SCENE','ESCENA SINCRONIZADA') : t('CLASS OVERVIEW','MAPA DE LA CLASE');
   const seekMedia = value => {
     if (!player.current || !valid || !Number.isFinite(value)) return false;
     const here = Math.min(duration,Math.max(0,value));
@@ -153,7 +153,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
         onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
         <header>{resolvedFilm ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
-        {resolvedFilm && gaps>0 && <p className="source-film-status">{t('New ledger ideas and passages still under review are labeled below.', 'Las ideas nuevas y los pasajes aún en revisión aparecen marcados.')}</p>}
+        {resolvedFilm && gaps>0 && <p className="source-film-status">{t('Proposed additions and passages still under review are labeled below.', 'Las propuestas y los pasajes aún en revisión aparecen marcados.')}</p>}
         <button type="button" className="source-overview-button" aria-pressed={overviewOnly} onClick={() => {setOverviewOnly(v=>!v);setIndexOpen(false);}}>
           {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
         </button>
@@ -161,7 +161,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
         <ol>{intervals.map((row,i) => { const {start,end,key,type,scene}=row; return <li key={i}>
           <button type="button" disabled={!valid} aria-current={active?.index === i ? 'step' : undefined}
             onClick={() => { if (seekScene(row)) setIndexOpen(false); }}>
-            <time>{labelTime(start)}–{labelTime(end)}</time><span>{scene.heading}</span><small>{type === 'unreviewed' ? t('Review','Revisión') : type === 'ledger-gap' ? t('New idea','Idea nueva') : type === 'noninstructional' ? t('Interlude','Pausa') : type === 'ledger' ? t('Topic','Tema') : /^([AS])\d{2}$/.test(key) ? key : t('Scene','Escena')}</small>
+            <time>{labelTime(start)}–{labelTime(end)}</time><span>{scene.heading}</span><small>{type === 'unreviewed' ? t('Review','Revisión') : type === 'ledger-gap' ? row.application?.lesson || t('New idea','Idea nueva') : type === 'noninstructional' ? t('Interlude','Pausa') : type === 'ledger' ? t('Topic','Tema') : /^([AS])\d{2}$/.test(key) ? key : t('Scene','Escena')}</small>
           </button>
         </li>; })}</ol>
         {!valid && <p>{t('Press Play to load the recording.', 'Pulsa Reproducir para cargar la grabación.')}</p>}
