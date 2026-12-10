@@ -1,0 +1,4619 @@
+[
+  {
+    "section_key": "A01#s1@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C001"
+    ],
+    "source_language": "es",
+    "start": 18.28,
+    "end": 96.75,
+    "label": "Palabras que creemos entender: ¿qué es la neshamá?",
+    "lesson_key": "A01",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Palabras familiares y la búsqueda de claridad",
+    "file": "A01_s1@es.mp3",
+    "duration_seconds": 78.528,
+    "sha256": "807370806336707be2510a5f1b407a4aa3f2e4d7851ac489d4fd564fbc4e2b98"
+  },
+  {
+    "section_key": "A01#s2@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C010",
+      "T25-C011",
+      "T25-C012"
+    ],
+    "source_language": "es",
+    "start": 887.9,
+    "end": 1047.4,
+    "label": "Cómo el daat convierte información en conocimiento",
+    "lesson_key": "A01",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Cómo Daat construye un mundo lógico",
+    "file": "A01_s2@es.mp3",
+    "duration_seconds": 159.552,
+    "sha256": "126a7c6836db1253e68c620cb0b1b702bf6f71957f32820bf75a1ab3bf602583"
+  },
+  {
+    "section_key": "A01#s3@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C014",
+      "T25-C015"
+    ],
+    "source_language": "es",
+    "start": 1236,
+    "end": 1411.34,
+    "label": "Dónde falla el daat: los ladrillos de paja",
+    "lesson_key": "A01",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+    "file": "A01_s3@es.mp3",
+    "duration_seconds": 175.392,
+    "sha256": "6a2dae8c9af26457849af10890e2ee788c1e363d34de4f053f9fff2da72515f2"
+  },
+  {
+    "section_key": "A01#s7@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C005",
+      "T25-C006"
+    ],
+    "source_language": "es",
+    "start": 408.27,
+    "end": 531.7,
+    "label": "Confiar y saber: el préstamo de cien dólares",
+    "lesson_key": "A01",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La Emunah es una conciencia fundacional directa, no una prueba",
+    "file": "A01_s7@es.mp3",
+    "duration_seconds": 123.48,
+    "sha256": "60ecbd6f387cf4f635bf0112459bc1c364cbe1766b11360310e37a4ea9967046"
+  },
+  {
+    "section_key": "A01#s8@es",
+    "source": "T04",
+    "chunks": [
+      "T04-C022"
+    ],
+    "source_language": "es",
+    "start": 1988.57,
+    "end": 2078.6,
+    "label": "Hamakom: la realidad que nos sostiene",
+    "lesson_key": "A01",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Viviendo dentro del espacio infinito de Hamakom",
+    "file": "A01_s8@es.mp3",
+    "duration_seconds": 90.096,
+    "sha256": "e59d15f53e676488180b102b67bdd708f2538e153dd577a9ad32f6e5c9a73b07"
+  },
+  {
+    "section_key": "A02#s2@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C005"
+    ],
+    "source_language": "en",
+    "start": 385.5,
+    "end": 475.66,
+    "label": "Dumbo looks for his maker in the world",
+    "lesson_key": "A02",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Search for the Creator: A Fundamental Error",
+    "file": "A02_s2@en.mp3",
+    "duration_seconds": 90.216,
+    "sha256": "7b3a0639204008c9758b80973ddbaca7da47a22b22138d307126728c6bfe24c6"
+  },
+  {
+    "section_key": "A02#s3@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C006"
+    ],
+    "source_language": "en",
+    "start": 521.08,
+    "end": 591.08,
+    "label": "The creator is not a thing inside the story",
+    "lesson_key": "A02",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Defining the Infinite: The Danger of Finite Terms",
+    "file": "A02_s3@en.mp3",
+    "duration_seconds": 70.056,
+    "sha256": "6ee5e47c52e85ff0434534c839da51cfddc3d37ebfc96dc67ea2f60030638ced"
+  },
+  {
+    "section_key": "A02#s4@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C009"
+    ],
+    "source_language": "en",
+    "start": 736.56,
+    "end": 804,
+    "label": "An appearance is not the one who appears",
+    "lesson_key": "A02",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Revelation as a Filtered Expression",
+    "file": "A02_s4@en.mp3",
+    "duration_seconds": 67.488,
+    "sha256": "e5e3e6b70dee13af333e71c9cb8f8f9dd0a71d2e34ac4771cc20c887b1f5342b"
+  },
+  {
+    "section_key": "A02#s6@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C006",
+      "T27-C007"
+    ],
+    "source_language": "en",
+    "start": 591.12,
+    "end": 669.85,
+    "label": "Sham means outside the coordinates",
+    "lesson_key": "A02",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Understanding 'Sham' as Beyond the Coordinate",
+    "file": "A02_s6@en.mp3",
+    "duration_seconds": 78.792,
+    "sha256": "0cca344e424e98d3336d4db47048b385eea1777335d0e669c3f6063802b014c5"
+  },
+  {
+    "section_key": "A02#s1@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C012"
+    ],
+    "source_language": "es",
+    "start": 1058.03,
+    "end": 1095.25,
+    "label": "Cierra los ojos e inventa un mundo",
+    "routing_note": "The ledger routes the whole chunk to A04; this sentence range is the A02 thought experiment immediately before Juan’s search in A02-linked T01-C013.",
+    "lesson_key": "A02",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Creando al personaje y al mundo: El experimento mental",
+    "file": "A02_s1@es.mp3",
+    "duration_seconds": 37.272,
+    "sha256": "0e47f3c80f58e6903a485eb92e211cf3434f397bb5567461a976110b7fcf16e1"
+  },
+  {
+    "section_key": "A02#s2@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C013"
+    ],
+    "source_language": "es",
+    "start": 1139.4,
+    "end": 1212.5,
+    "label": "Juan busca a su creadora en el cielo",
+    "lesson_key": "A02",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La búsqueda del Creador: Un error fundamental",
+    "file": "A02_s2@es.mp3",
+    "duration_seconds": 73.152,
+    "sha256": "f80011282cc69a03ba655035fe70175c6e41d38f13cd56a52fe65a34555e94fd"
+  },
+  {
+    "section_key": "A02#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C002",
+      "T01-C003"
+    ],
+    "source_language": "es",
+    "start": 112.28,
+    "end": 216.55,
+    "label": "¿Qué quiere decir que Hashem está en todas partes?",
+    "lesson_key": "A02",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Poniendo a prueba la presencia de Hashem",
+    "file": "A02_s5@es.mp3",
+    "duration_seconds": 104.328,
+    "sha256": "dbab4c88e81ffe235cc70b22c40f3b8a7879e12f7881f8d52914a84992b516dd"
+  },
+  {
+    "section_key": "A02#s3@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C014",
+      "T01-C015"
+    ],
+    "source_language": "es",
+    "start": 1243.19,
+    "end": 1338.33,
+    "label": "Ni el planeta ni el universo son su creadora",
+    "routing_note": "This ledger routes the larger chunks to A04; the zoom-out example directly continues A02 T01-C013.",
+    "lesson_key": "A02",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Definiendo lo infinito: El peligro de los términos finitos",
+    "file": "A02_s3@es.mp3",
+    "duration_seconds": 95.208,
+    "sha256": "1c3c306610f79a200f920c085359b56d8ce70c00b181d07942ab399f609e57a6"
+  },
+  {
+    "section_key": "A02#s4@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C015"
+    ],
+    "source_language": "es",
+    "start": 1338.31,
+    "end": 1419.1,
+    "label": "Una aparición no es la creadora",
+    "routing_note": "The ledger routes the longer Juan discussion to A04; this specific projected appearance is the A02 revelation example.",
+    "lesson_key": "A02",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La revelación como una expresión filtrada",
+    "file": "A02_s4@es.mp3",
+    "duration_seconds": 80.856,
+    "sha256": "3727b6e00f8dafe58d39d451c282b9eb968e12424506e3e6559ebf503d560097"
+  },
+  {
+    "section_key": "A02#s6@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C002"
+    ],
+    "source_language": "es",
+    "start": 75.23,
+    "end": 116.18,
+    "label": "Sham significa más allá de nuestro marco",
+    "lesson_key": "A02",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Entendiendo 'Sham' como más allá de la coordenada",
+    "file": "A02_s6@es.mp3",
+    "duration_seconds": 41.016,
+    "sha256": "c721f1c71304342fde3ec66b15aa704a4847a02892521187a93eb0d6bff3b33e"
+  },
+  {
+    "section_key": "A02#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C002",
+      "T02-C003"
+    ],
+    "source_language": "es",
+    "start": 171.27,
+    "end": 198.78,
+    "label": "El mundo depende de Hashem sin ser Hashem",
+    "lesson_key": "A02",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Dependencia sin divinización",
+    "file": "A02_s8@es.mp3",
+    "duration_seconds": 27.576,
+    "sha256": "7c7ae730afeb6894b3374588f8370968766d534bbe45fc50561431e0bf157972"
+  },
+  {
+    "section_key": "A03#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C003"
+    ],
+    "source_language": "es",
+    "start": 198.76,
+    "end": 261.42,
+    "label": "Las preguntas que meten a Hashem dentro del tiempo",
+    "lesson_key": "A03",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El lenguaje defectuoso del conocimiento divino",
+    "file": "A03_s1@es.mp3",
+    "duration_seconds": 62.712,
+    "sha256": "ce77c88106759e4c5909da701f31d66a8646cc76b93e0e617db87f07e47e9070"
+  },
+  {
+    "section_key": "A03#s2@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C004"
+    ],
+    "source_language": "es",
+    "start": 288.72,
+    "end": 373,
+    "label": "La paradoja de la piedra presupone un antes y un después",
+    "lesson_key": "A03",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Hashem existiendo fuera del marco temporal",
+    "file": "A03_s2@es.mp3",
+    "duration_seconds": 84.336,
+    "sha256": "748e30ceb30f76e9fd71f3d33652186f1318c0651be10e5d6298c533f4dc056c"
+  },
+  {
+    "section_key": "A03#s4@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C006"
+    ],
+    "source_language": "es",
+    "start": 420.12,
+    "end": 557.13,
+    "label": "La dieta y la libertad de sostener un límite",
+    "lesson_key": "A03",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Límites y la elección de la autolimitación",
+    "file": "A03_s4@es.mp3",
+    "duration_seconds": 137.064,
+    "sha256": "9be0aae152661180f42c7e0dc9eb46ee719fc04829877e1ad1ab7665061bfd0a"
+  },
+  {
+    "section_key": "A03#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C011"
+    ],
+    "source_language": "es",
+    "start": 939.31,
+    "end": 974.05,
+    "label": "Una decisión eterna puede incluir condiciones",
+    "lesson_key": "A03",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Decisiones condicionales y una realidad unificada",
+    "file": "A03_s5@es.mp3",
+    "duration_seconds": 34.8,
+    "sha256": "8cbd2243dfae6dabfaba96acdb5ea44d1e28512cd213e930ba2f9f33e000780d"
+  },
+  {
+    "section_key": "A03#s6@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C005"
+    ],
+    "source_language": "es",
+    "start": 440.65,
+    "end": 466.2,
+    "label": "El error de decir que Hashem «ya» sabía",
+    "lesson_key": "A03",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El error temporal de saber ya",
+    "file": "A03_s6@es.mp3",
+    "duration_seconds": 25.608,
+    "sha256": "165228a8f413ea400f64fba312253cf0047d09ad3fd2eca443795d149272a88e"
+  },
+  {
+    "section_key": "A03#s7@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C006",
+      "T01-C007"
+    ],
+    "source_language": "es",
+    "start": 478.33,
+    "end": 569.42,
+    "label": "Elegir un camino en una historia ya escrita",
+    "lesson_key": "A03",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Conocimiento divino y agencia humana genuina",
+    "file": "A03_s7@es.mp3",
+    "duration_seconds": 91.152,
+    "sha256": "4f479f2b3ec70325ced8a75500cefa1a4d1096da4d729a124c6c99f734c54572"
+  },
+  {
+    "section_key": "A02#s8@en",
+    "source": "T28",
+    "chunks": [
+      "T28-C007",
+      "T28-C008"
+    ],
+    "source_language": "en",
+    "start": 585.81,
+    "end": 655.22,
+    "label": "The imagined world can tell you about its author without being the author",
+    "routing_note": "Ledger routes this part of the Dumbo example to A01; the no-identification distinction follows the A02 example in T28-C005.",
+    "lesson_key": "A02",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Dependence Without Divinization",
+    "file": "A02_s8@en.mp3",
+    "duration_seconds": 69.48,
+    "sha256": "2ec37138fd9df0b2c51a0c993f70f54639150fe858a44c6987fc1e80e9aee407"
+  },
+  {
+    "section_key": "A03#s1@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C026"
+    ],
+    "source_language": "en",
+    "start": 2477.24,
+    "end": 2495.98,
+    "label": "Why before and after are the wrong way to ask",
+    "lesson_key": "A03",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Flawed Language of Divine Knowledge",
+    "file": "A03_s1@en.mp3",
+    "duration_seconds": 18.792,
+    "sha256": "fda27db1e6d139a391bc63920f925ade33b896a6e9178c139c7a233924b7052b"
+  },
+  {
+    "section_key": "A03#s2@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C025"
+    ],
+    "source_language": "en",
+    "start": 2445.39,
+    "end": 2472.46,
+    "label": "The Creator sustains time from outside it",
+    "lesson_key": "A03",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Hashem Existing Outside the Temporal Framework",
+    "file": "A03_s2@en.mp3",
+    "duration_seconds": 27.12,
+    "sha256": "f811971405b515b31d4e927bed3d90193116b279a10972a19e93306f7768ccdf"
+  },
+  {
+    "section_key": "A03#s3@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C021",
+      "T30-C022"
+    ],
+    "source_language": "en",
+    "start": 2064.48,
+    "end": 2138.03,
+    "label": "The speck of dust and a decision that never changes",
+    "lesson_key": "A03",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Power Defined by Perfect Eternal Will",
+    "file": "A03_s3@en.mp3",
+    "duration_seconds": 73.608,
+    "sha256": "4cd80502fc20fb96f0eef1ea470ba17cc6515886a646b9664ea94a22c1874dda"
+  },
+  {
+    "section_key": "A03#s4@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C012",
+      "T30-C013",
+      "T30-C014",
+      "T30-C015"
+    ],
+    "source_language": "en",
+    "start": 1233.46,
+    "end": 1449.5,
+    "label": "Two friends, one commitment: who is freer?",
+    "routing_note": "The lesson-level burger example spans several routed chunks; it is the original committed-diet example in the A03 article.",
+    "lesson_key": "A03",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Boundaries and the Choice of Self-Limitation",
+    "file": "A03_s4@en.mp3",
+    "duration_seconds": 216.096,
+    "sha256": "f35e1fa9b97978455b574c2fb228e593516c0fd613537854eb37b4fda41fae97"
+  },
+  {
+    "section_key": "A03#s7@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C025"
+    ],
+    "source_language": "en",
+    "start": 2356.44,
+    "end": 2435.27,
+    "label": "Why our choices are genuinely ours",
+    "lesson_key": "A03",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Divine Knowledge and Genuine Human Agency",
+    "file": "A03_s7@en.mp3",
+    "duration_seconds": 78.888,
+    "sha256": "13fc51356d7792bfc73f6624268062a3c9853760dd170326009c7b9569fe6d44"
+  },
+  {
+    "section_key": "A04#s3@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C002",
+      "T09-C003"
+    ],
+    "source_language": "es",
+    "start": 120.99,
+    "end": 218.6,
+    "label": "Shalem: no le falta nada",
+    "lesson_key": "A04",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Shalem: El centro afirmativo",
+    "file": "A04_s3@es.mp3",
+    "duration_seconds": 97.68,
+    "sha256": "81cfcb08972ed119c3835179b600022923a1a90b74fa156f1da2504215eaf293"
+  },
+  {
+    "section_key": "A04#s4@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C009"
+    ],
+    "source_language": "es",
+    "start": 775.19,
+    "end": 814.32,
+    "label": "Cuándo nueva información justifica cambiar de parecer",
+    "lesson_key": "A04",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las implicaciones del cambio y la limitación",
+    "file": "A04_s4@es.mp3",
+    "duration_seconds": 39.192,
+    "sha256": "e212b841be99d62ba4048c6391dc0e279300a1169fbbeef456dc78897910ecb9"
+  },
+  {
+    "section_key": "A04#s7@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C009"
+    ],
+    "source_language": "es",
+    "start": 815.3,
+    "end": 837.23,
+    "label": "Una voluntad que abarca todo el tiempo",
+    "routing_note": "Excerpt from the sustained explanation following T09-C009, which contrasts imperfect human decisions with a complete decree.",
+    "lesson_key": "A04",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La voluntad divina como completa desde el principio",
+    "file": "A04_s7@es.mp3",
+    "duration_seconds": 21.984,
+    "sha256": "78fb69db5420eba3f4e14b15729e141db2c2552da1768978bc4442457beb5a2b"
+  },
+  {
+    "section_key": "A04#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018",
+      "T33-C019"
+    ],
+    "source_language": "en",
+    "start": 1734.72,
+    "end": 1790.45,
+    "label": "Shalem means lacking nothing",
+    "routing_note": "Adjacent chunks are routed to A18 and A02; this answer specifically explains the affirmative meaning of shalem for A04.",
+    "lesson_key": "A04",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Shalem: The Affirmative Center",
+    "file": "A04_s3@en.mp3",
+    "duration_seconds": 55.8,
+    "sha256": "02673542fcd70ff6ed80641a6c2444ba8d8c9fb7758b9b6991bdcf92258163b6"
+  },
+  {
+    "section_key": "A04#s4@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C024"
+    ],
+    "source_language": "en",
+    "start": 2283.53,
+    "end": 2337.04,
+    "label": "Why changing course reveals an earlier limit",
+    "lesson_key": "A04",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Implications of Change and Limitation",
+    "file": "A04_s4@en.mp3",
+    "duration_seconds": 53.568,
+    "sha256": "b34ef57c2f1057d907f4d9a776e8a68a95bda355ce85e72d3717c4be26984aa6"
+  },
+  {
+    "section_key": "A04#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C008",
+      "T33-C009"
+    ],
+    "source_language": "en",
+    "start": 868.42,
+    "end": 919.71,
+    "label": "Six perspectives on one complete reality",
+    "lesson_key": "A04",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "Angles on a Singular Reality",
+    "file": "A04_s1@en.mp3",
+    "duration_seconds": 51.36,
+    "sha256": "f00156aeb7e1d856aa489a4a85affa4e539eccecce4bc05c92b7d26a8c6dc927"
+  },
+  {
+    "section_key": "A04#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C015",
+      "T33-C016"
+    ],
+    "source_language": "en",
+    "start": 1449.16,
+    "end": 1539.34,
+    "label": "What expression tells us, and what it does not",
+    "routing_note": "The actualized musician illustrates the distinction between the creator’s full being and its expression; the longer source passages have mixed routing.",
+    "lesson_key": "A04",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Vocabulary of Action Versus Essence",
+    "file": "A04_s2@en.mp3",
+    "duration_seconds": 90.24,
+    "sha256": "d6a29590b331d8afee1612a37e61e5a812ac2caa4bd3a014e26537fd62832cab"
+  },
+  {
+    "section_key": "A04#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C011",
+      "T01-C012"
+    ],
+    "source_language": "es",
+    "start": 975.26,
+    "end": 1035.46,
+    "label": "La secuencia de la Torá no es un cambio en Hashem",
+    "lesson_key": "A04",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Más allá del temperamento secuencial",
+    "file": "A04_s5@es.mp3",
+    "duration_seconds": 60.264,
+    "sha256": "afce4bdf361e6be8c7a744943b59a6658aeb8b60a6a62014e700ae8578ad2d24"
+  },
+  {
+    "section_key": "A04#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018"
+    ],
+    "source_language": "en",
+    "start": 1643.62,
+    "end": 1697.02,
+    "label": "Will chooses what to reveal and what to hold back",
+    "routing_note": "That precise limitation is the A04 subsection’s theme; the longer passage is routed to A18.",
+    "lesson_key": "A04",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Divine Will as Complete from the Outset",
+    "file": "A04_s7@en.mp3",
+    "duration_seconds": 53.448,
+    "sha256": "f1559b47a6ff234dea7d41c991199a5a4b824a0f605d003b9158dd03e9900ad3"
+  },
+  {
+    "section_key": "A06#s3@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C016",
+      "T01-C017"
+    ],
+    "source_language": "es",
+    "start": 1776.34,
+    "end": 1794.07,
+    "label": "La tefilá es un verbo reflexivo",
+    "lesson_key": "A06",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La naturaleza reflexiva de la Tefilah",
+    "file": "A06_s3@es.mp3",
+    "duration_seconds": 17.784,
+    "sha256": "09c3d531c4ac4a7b2901640a7da690c76ada2623c0a42c273d2bfd3c89c4f21c"
+  },
+  {
+    "section_key": "A06#s5@es",
+    "source": "T01",
+    "chunks": [
+      "T01-C018",
+      "T01-C019"
+    ],
+    "source_language": "es",
+    "start": 1874.61,
+    "end": 1941.13,
+    "label": "Cambiar de lugar dentro del mismo decreto",
+    "lesson_key": "A06",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+    "file": "A06_s5@es.mp3",
+    "duration_seconds": 66.576,
+    "sha256": "c70a6a7729594975c25d7e345dc50be289d346cbc7c3f871346b224799d44fd7"
+  },
+  {
+    "section_key": "A04#s2@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C008"
+    ],
+    "source_language": "es",
+    "start": 609.48,
+    "end": 661.1,
+    "label": "Lo que Hashem hace no describe su esencia",
+    "lesson_key": "A04",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El vocabulario de la acción frente a la esencia",
+    "file": "A04_s2@es.mp3",
+    "duration_seconds": 51.672,
+    "sha256": "901e3d4221a57868bbf1471f0048f8b826d6b7161b8c4b726a0a4a38eac6382c"
+  },
+  {
+    "section_key": "A04#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C009",
+      "T02-C010"
+    ],
+    "source_language": "es",
+    "start": 734.21,
+    "end": 792.05,
+    "label": "El vitral: limitar la luz para formar una imagen",
+    "lesson_key": "A04",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Preparando el terreno para el propósito y la creación",
+    "file": "A04_s8@es.mp3",
+    "duration_seconds": 57.888,
+    "sha256": "a096262e5aa9bf99bf8076bdedaf73e9a1243ca1d23dbd0bf113dc09d5223ad8"
+  },
+  {
+    "section_key": "A05#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C004"
+    ],
+    "source_language": "en",
+    "start": 410.98,
+    "end": 481.7,
+    "label": "Why the source of being does not need a cause",
+    "lesson_key": "A05",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Necessary Reality",
+    "file": "A05_s1@en.mp3",
+    "duration_seconds": 70.776,
+    "sha256": "228ac949e2c9d78bb578855a4a60efd1d528c8abb13f387fae62a8304b0d07ba"
+  },
+  {
+    "section_key": "A05#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C001",
+      "T33-C002"
+    ],
+    "source_language": "en",
+    "start": 193.89,
+    "end": 292.29,
+    "label": "Creation is not a row of dominoes",
+    "lesson_key": "A05",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Beyond the Domino Effect",
+    "file": "A05_s3@en.mp3",
+    "duration_seconds": 98.448,
+    "sha256": "97518fb5f455655ae87d9cb210edeb9a98a2a8440da223b302413f8d4f70fc7b"
+  },
+  {
+    "section_key": "A05#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C003"
+    ],
+    "source_language": "en",
+    "start": 346.91,
+    "end": 394.97,
+    "label": "Everything depends on Hashem, who depends on nothing",
+    "lesson_key": "A05",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Divine independence: everything depends on Hashem while He depends on nothing",
+    "file": "A05_s6@en.mp3",
+    "duration_seconds": 48.12,
+    "sha256": "daf84a8f7f326791949c217e6687962bef7f42677f6bf20d46c9e6fa00732411"
+  },
+  {
+    "section_key": "A05#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C010"
+    ],
+    "source_language": "es",
+    "start": 802.99,
+    "end": 839.26,
+    "label": "Una realidad comprensible apunta a una fuente necesaria",
+    "routing_note": "The ledger routes the broader prior section to A04; this ending introduces the A05 necessary existence theme.",
+    "lesson_key": "A05",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La Realidad Necesaria",
+    "file": "A05_s1@es.mp3",
+    "duration_seconds": 36.336,
+    "sha256": "b54489d46322401efb14f59b1ff027e4889666d27b22f95662a18b549634803f"
+  },
+  {
+    "section_key": "A05#s3@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C010",
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 839.27,
+    "end": 870.39,
+    "label": "La creación no es una máquina que Dios encendió y dejó",
+    "routing_note": "These adjacent spans reject the picture of a creator who makes the world and walks away.",
+    "lesson_key": "A05",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Más allá del efecto dominó",
+    "file": "A05_s3@es.mp3",
+    "duration_seconds": 31.176,
+    "sha256": "05d0dc2889397999c419dfd7c1bb95eb2b82c646b6fc9a4629a0a22fc9e9df99"
+  },
+  {
+    "section_key": "A05#s4@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 870.44,
+    "end": 894.56,
+    "label": "La existencia depende de su fuente a cada instante",
+    "routing_note": "This passage is routed as context for prayer but directly explains moment-by-moment sustenance.",
+    "lesson_key": "A05",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La corriente constante del ser",
+    "file": "A05_s4@es.mp3",
+    "duration_seconds": 24.168,
+    "sha256": "dc54a13317df0dac0a82e571acbc414fe027673ce0568a0130515992d8465978"
+  },
+  {
+    "section_key": "A05#s5@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C008"
+    ],
+    "source_language": "es",
+    "start": 575.81,
+    "end": 609.39,
+    "label": "Bereshit no quedó en el pasado",
+    "routing_note": "The recording’s before/after recap directly states that creation is ongoing, the A05 section’s thesis.",
+    "lesson_key": "A05",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El pulso ininterrumpido de la creación",
+    "file": "A05_s5@es.mp3",
+    "duration_seconds": 33.648,
+    "sha256": "a6d7c6806d75b62ee9d9565fe01018a71b6806af505ab2495dbf1bf1051aad2d"
+  },
+  {
+    "section_key": "A05#s6@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C011"
+    ],
+    "source_language": "es",
+    "start": 894.65,
+    "end": 910.84,
+    "label": "Todo depende de Hashem; Él no depende de nada",
+    "routing_note": "The exact beginning of the fourth point in a longer chunk routed to A06.",
+    "lesson_key": "A05",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+    "file": "A05_s6@es.mp3",
+    "duration_seconds": 16.248,
+    "sha256": "a2113d3b6fe77f8532cb8b7a9cb8a4c54f3452f64d324c022c5e63723b839080"
+  },
+  {
+    "section_key": "A06#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C012"
+    ],
+    "source_language": "es",
+    "start": 938.44,
+    "end": 996.32,
+    "label": "¿Puede mi rezo cambiar un plan perfecto?",
+    "lesson_key": "A06",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La inmutabilidad del Plan Divino",
+    "file": "A06_s1@es.mp3",
+    "duration_seconds": 57.936,
+    "sha256": "429aa118313edc09b8660cca704f0ef099e4fd6eab185d60cade02b70356eb94"
+  },
+  {
+    "section_key": "A06#s2@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C013"
+    ],
+    "source_language": "es",
+    "start": 1041.23,
+    "end": 1065.44,
+    "label": "Pedirle las llaves del coche a papá",
+    "routing_note": "The classroom analogy is routed to A05 but answers the A06 “suggestion box” question.",
+    "lesson_key": "A06",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La ilusión del buzón de sugerencias divino",
+    "file": "A06_s2@es.mp3",
+    "duration_seconds": 24.264,
+    "sha256": "fc64f22cef12291e4cf0465fcb85b915729e3cd348fe86f749b1cb4f00cc3704"
+  },
+  {
+    "section_key": "A03#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C046",
+      "T33-C047"
+    ],
+    "source_language": "en",
+    "start": 4466.22,
+    "end": 4496.08,
+    "label": "A conditional decision is not a change of mind",
+    "lesson_key": "A03",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Conditional Decisions and a Unified Reality",
+    "file": "A03_s5@en.mp3",
+    "duration_seconds": 29.928,
+    "sha256": "f367971e0ce3883f90ca7a0a58f5a11013c1adc884a51acde649b420dbb12636"
+  },
+  {
+    "section_key": "A03#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C047"
+    ],
+    "source_language": "en",
+    "start": 4499.25,
+    "end": 4563.97,
+    "label": "Why it is not as if the choices were written earlier in time",
+    "lesson_key": "A03",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Temporal Error of Already Knowing",
+    "file": "A03_s6@en.mp3",
+    "duration_seconds": 64.776,
+    "sha256": "7fcca6506b191d6f8fd8a8a80abd2c8c09218c7c6183c7d80416a2b4a4153405"
+  },
+  {
+    "section_key": "A04#s6@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C019",
+      "T09-C020"
+    ],
+    "source_language": "es",
+    "start": 1704.23,
+    "end": 1788.62,
+    "label": "Mover una pieza sin cambiar las reglas del tablero",
+    "routing_note": "A prayer discussion provides the A04 conditional consequence example: new position, same framework.",
+    "lesson_key": "A04",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Consecuencia, no capricho: La mecánica de la interacción",
+    "file": "A04_s6@es.mp3",
+    "duration_seconds": 84.456,
+    "sha256": "a1725a6f16d9e966ce7ea83033cf26a7cd913ef0c0743bd9818d9be2c63e8f47"
+  },
+  {
+    "section_key": "A06#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C044"
+    ],
+    "source_language": "en",
+    "start": 4260.24,
+    "end": 4279.29,
+    "label": "Ask for what you need to do your work",
+    "lesson_key": "A06",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Aligning Requests with Our Unique Mission",
+    "file": "A06_s4@en.mp3",
+    "duration_seconds": 19.104,
+    "sha256": "1c3b00d8b168039ef90c25a6c505a7724c8497f7ccf71651947acfd45655ec2b"
+  },
+  {
+    "section_key": "A06#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C045"
+    ],
+    "source_language": "en",
+    "start": 4358.38,
+    "end": 4389.03,
+    "label": "Prayer moves you under a roof; it does not stop the rain",
+    "routing_note": "The ledger routes the full chunk to A03; this shorter analogy is directly about A06 prayer and changed position.",
+    "lesson_key": "A06",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "A changed person occupies a different relation to the same divine plan.",
+    "file": "A06_s5@en.mp3",
+    "duration_seconds": 30.72,
+    "sha256": "85d732980d9aceb6e1d458961b7fc7f4f956188fb4c73ee09a7707806f731d9f"
+  },
+  {
+    "section_key": "A06#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C045"
+    ],
+    "source_language": "en",
+    "start": 4390.77,
+    "end": 4411.93,
+    "label": "A wake-up call before the alarm gets louder",
+    "routing_note": "The ledger routes the larger chunk to A03; this is the A06 preventive prayer analogy.",
+    "lesson_key": "A06",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Preventive Tefilah and Internal Awakening",
+    "file": "A06_s6@en.mp3",
+    "duration_seconds": 21.216,
+    "sha256": "16a0987db464df879244ecaa4071b7732a3255623879da78340a69b7ec3e57bf"
+  },
+  {
+    "section_key": "A04#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C042",
+      "T33-C043"
+    ],
+    "source_language": "en",
+    "start": 4128.81,
+    "end": 4155.43,
+    "label": "Moving your piece, not rewriting the rules",
+    "lesson_key": "A04",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Consequence, Not Caprice: The Mechanics of Interaction",
+    "file": "A04_s6@en.mp3",
+    "duration_seconds": 26.688,
+    "sha256": "1dcc64643ada4b6c20f3f77ce6a7337ffabf4392c65f036e0bd639f52bb0913f"
+  },
+  {
+    "section_key": "A04#s8@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C014"
+    ],
+    "source_language": "en",
+    "start": 1349.45,
+    "end": 1393.94,
+    "label": "The will to reveal without needing to become complete",
+    "routing_note": "The lesson-specific explanation of actualized will lies in a larger stretch routed to A03.",
+    "lesson_key": "A04",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Preparing the Ground for Purpose and Creation",
+    "file": "A04_s8@en.mp3",
+    "duration_seconds": 44.544,
+    "sha256": "b1069dfc07d890ff67cec7b88b36d5631e16f2e7cbae4dce6c76bbc1837eb81e"
+  },
+  {
+    "section_key": "A05#s2@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C013"
+    ],
+    "source_language": "es",
+    "start": 1148.28,
+    "end": 1200.14,
+    "label": "Las leyes naturales necesitan una fuente",
+    "lesson_key": "A05",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La realidad requiere una fuente",
+    "file": "A05_s2@es.mp3",
+    "duration_seconds": 51.912,
+    "sha256": "373fa7e80130369911ba528ee49c32ff6d854e9c894f8dd54075664f3ef12b18"
+  },
+  {
+    "section_key": "A05#s7@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C016"
+    ],
+    "source_language": "es",
+    "start": 1344.48,
+    "end": 1413.6,
+    "label": "Reconocer el bien que recibimos",
+    "routing_note": "The section on freely offered gratitude is routed to A06 as prayer context; it matches this A05 gift/recognition passage.",
+    "lesson_key": "A05",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El regalo de la existencia",
+    "file": "A05_s7@es.mp3",
+    "duration_seconds": 69.168,
+    "sha256": "d1f04bc291c77b73e475c26507933f6dd3059ed0247fa9064f40f5df5bfe5f32"
+  },
+  {
+    "section_key": "A06#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C046"
+    ],
+    "source_language": "en",
+    "start": 4441.7,
+    "end": 4464.63,
+    "label": "Prayer changes what you do, not the Divine plan",
+    "lesson_key": "A06",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Immutability of the Divine Plan",
+    "file": "A06_s1@en.mp3",
+    "duration_seconds": 22.992,
+    "sha256": "ac6cfd6d5178c776e45978573acf24b392034d11c08f561b5e9de1730cf7d94e"
+  },
+  {
+    "section_key": "A06#s4@es",
+    "source": "T08",
+    "chunks": [
+      "T08-C010"
+    ],
+    "source_language": "es",
+    "start": 911.76,
+    "end": 1029.17,
+    "label": "Poner la fuerza donde está tu misión",
+    "lesson_key": "A06",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Alinear nuestras peticiones con nuestra misión única",
+    "file": "A06_s4@es.mp3",
+    "duration_seconds": 117.48,
+    "sha256": "2aa66714697a1e670fbbfabd9bd8acf9953d1c02d78ed6abbd2b20b555207fc7"
+  },
+  {
+    "section_key": "A06#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C043"
+    ],
+    "source_language": "en",
+    "start": 4231.01,
+    "end": 4260.14,
+    "label": "How speaking a prayer changes what you do",
+    "lesson_key": "A06",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Prayer as Real Speech and Internal Movement",
+    "file": "A06_s7@en.mp3",
+    "duration_seconds": 29.184,
+    "sha256": "3ed299c81e9634118f6c720ab7364b17dbea700e3cead8b1005016f9aadf0cd7"
+  },
+  {
+    "section_key": "A06#s7@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C014",
+      "T02-C015"
+    ],
+    "source_language": "es",
+    "start": 1101.89,
+    "end": 1146.16,
+    "label": "El reconocimiento que cambia a quien reza",
+    "lesson_key": "A06",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La oración como discurso real y movimiento interno",
+    "file": "A06_s7@es.mp3",
+    "duration_seconds": 44.328,
+    "sha256": "8a88c474b6c5e5693f6964a3010077681bef519784514ed3587a84e6e6c98840"
+  },
+  {
+    "section_key": "A06#s8@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C016",
+      "T02-C017"
+    ],
+    "source_language": "es",
+    "start": 1414.55,
+    "end": 1436.89,
+    "label": "Modim: la gratitud como parte de la tefilá",
+    "lesson_key": "A06",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Validating Experience in Prayer",
+    "file": "A06_s8@es.mp3",
+    "duration_seconds": 22.392,
+    "sha256": "137d8bab2fdc9315fbd88d580d8d367b9ec1ae081cb6cf9d4a9a43544dd177b2"
+  },
+  {
+    "section_key": "A07#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C007"
+    ],
+    "source_language": "en",
+    "start": 719.09,
+    "end": 808.99,
+    "label": "What has to happen for you to see",
+    "lesson_key": "A07",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Complexity of Human Perception",
+    "file": "A07_s1@en.mp3",
+    "duration_seconds": 89.952,
+    "sha256": "5f77c9f7f1ddc13b699bdd50217bf67b65c8973e8ed4f287bf755bb701c248d2"
+  },
+  {
+    "section_key": "A07#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C008"
+    ],
+    "source_language": "en",
+    "start": 810.4,
+    "end": 853.74,
+    "label": "A human being is made of parts and stages",
+    "routing_note": "The physical architecture example begins a larger ledger chunk routed to A04.",
+    "lesson_key": "A07",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Intricate Architecture of Human Experience",
+    "file": "A07_s2@en.mp3",
+    "duration_seconds": 43.392,
+    "sha256": "6446d07df3af6e0f283b41be118bc98d17baae653a361df444c9600f3407cd13"
+  },
+  {
+    "section_key": "A07#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C009",
+      "T33-C010"
+    ],
+    "source_language": "en",
+    "start": 938.73,
+    "end": 1035.94,
+    "label": "What simplicity means beyond our separate faculties",
+    "lesson_key": "A07",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "Pshitut: Hashem’s Absolute Simplicity",
+    "file": "A07_s3@en.mp3",
+    "duration_seconds": 97.272,
+    "sha256": "d6410ad10e56b27f92028ba7c7744d31141640d972d6370b3ad0968fe1644ed9"
+  },
+  {
+    "section_key": "A07#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C011"
+    ],
+    "source_language": "en",
+    "start": 1059.53,
+    "end": 1127.73,
+    "label": "Why there cannot be two complete realities",
+    "routing_note": "The ledger groups the argument for unity with another A05 source argument.",
+    "lesson_key": "A07",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Necessity of Unity",
+    "file": "A07_s5@en.mp3",
+    "duration_seconds": 68.256,
+    "sha256": "5a7632bba0d5feb66219d9ac3f78453017c952306bed409c474e9e1e3ccaef56"
+  },
+  {
+    "section_key": "A08#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C016",
+      "T33-C017"
+    ],
+    "source_language": "en",
+    "start": 1544.48,
+    "end": 1613.12,
+    "label": "Creation is not something Hashem needed",
+    "routing_note": "The excerpt continues the dependence distinction in the mapped A08 source; these nearby chunks are routed to different lessons.",
+    "lesson_key": "A08",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Absolute Self-Sufficiency of Hashem",
+    "file": "A08_s1@en.mp3",
+    "duration_seconds": 68.688,
+    "sha256": "8a7ec842c35f44dff688372b8b5717b672b96f20ed962e75cc2344b49d3fc0b9"
+  },
+  {
+    "section_key": "A08#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C024"
+    ],
+    "source_language": "en",
+    "start": 2222.15,
+    "end": 2268.53,
+    "label": "Creation makes a receiver for the greatest good",
+    "lesson_key": "A08",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Creation is for the recipient's good.",
+    "file": "A08_s2@en.mp3",
+    "duration_seconds": 46.44,
+    "sha256": "11705c425bd84db7c6c3c37df3f202263b47da39f16f891fcaa980813eea008a"
+  },
+  {
+    "section_key": "A08#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C024",
+      "T33-C025",
+      "T33-C026"
+    ],
+    "source_language": "en",
+    "start": 2272.62,
+    "end": 2371.1,
+    "label": "Spiritual closeness means resemblance",
+    "lesson_key": "A08",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+    "file": "A08_s3@en.mp3",
+    "duration_seconds": 98.544,
+    "sha256": "9ccf68ad32d17460ce6eb3bbacd50b330ae73f414cef8c28f0fb8fae117c1add"
+  },
+  {
+    "section_key": "A08#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C034"
+    ],
+    "source_language": "en",
+    "start": 3189.58,
+    "end": 3256.58,
+    "label": "Why creating us already perfect would be artificial",
+    "routing_note": "The ledger routes this longer section to A05 independence; this explicit question and answer matches A08.",
+    "lesson_key": "A08",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Why not create the person already perfected?",
+    "file": "A08_s4@en.mp3",
+    "duration_seconds": 67.056,
+    "sha256": "a2f77e967be367a220770cbf62133d2a7c78e9d3e2c258a643ecba56f6c5512e"
+  },
+  {
+    "section_key": "A08#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C034",
+      "T33-C035"
+    ],
+    "source_language": "en",
+    "start": 3331.03,
+    "end": 3440.96,
+    "label": "A newborn starts a process of becoming",
+    "routing_note": "This development argument is part of the same original class discussion and is routed to A05 as supporting context.",
+    "lesson_key": "A08",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Architecture of Human Development: A Divine Design",
+    "file": "A08_s5@en.mp3",
+    "duration_seconds": 109.992,
+    "sha256": "39bbd6b7855fef3d4909407f7fe3a42b76b5a128f9e7c8cc76558f85514a34f9"
+  },
+  {
+    "section_key": "A08#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C035"
+    ],
+    "source_language": "en",
+    "start": 3442.02,
+    "end": 3539.23,
+    "label": "What we become cannot be given from the outside",
+    "routing_note": "This part of the mapped recording explains earned development; the longer chunk is routed to A05.",
+    "lesson_key": "A08",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Earned Development Changes What the Receiver Is",
+    "file": "A08_s7@en.mp3",
+    "duration_seconds": 97.272,
+    "sha256": "98336ac37b06b7129f5c2f57870ca9ac4976c15aac0050100e80dc584adef499"
+  },
+  {
+    "section_key": "A07#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C020"
+    ],
+    "source_language": "es",
+    "start": 1684.09,
+    "end": 1742.58,
+    "label": "Cuántos pasos hacen falta para ver",
+    "lesson_key": "A07",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La complejidad de la percepción humana",
+    "file": "A07_s1@es.mp3",
+    "duration_seconds": 58.56,
+    "sha256": "d4a89960c318622bd66b4ff135e50406a6f94aa4b67ad3857df368680ba82760"
+  },
+  {
+    "section_key": "A07#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C009"
+    ],
+    "source_language": "es",
+    "start": 806.72,
+    "end": 858,
+    "label": "Del tímpano al sonido: una cadena de dependencias",
+    "lesson_key": "A07",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La intrincada arquitectura de la experiencia humana",
+    "file": "A07_s2@es.mp3",
+    "duration_seconds": 51.336,
+    "sha256": "db10e21c3f07c3b096ba236a6260534636daa444acceed43acf90b37d6841c6d"
+  },
+  {
+    "section_key": "A07#s3@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C020",
+      "T02-C021"
+    ],
+    "source_language": "es",
+    "start": 1742.58,
+    "end": 1813.54,
+    "label": "Hashem no necesita órganos ni procesos",
+    "lesson_key": "A07",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Pshitut: La simplicidad absoluta de Hashem",
+    "file": "A07_s3@es.mp3",
+    "duration_seconds": 71.016,
+    "sha256": "3871e98d6dbd3bfe5ca61f1fdb584982e80953bb05af10947400187b9664ee6c"
+  },
+  {
+    "section_key": "A07#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C010"
+    ],
+    "source_language": "es",
+    "start": 888.62,
+    "end": 996.81,
+    "label": "Para Hashem, imaginar y crear no son pasos separados",
+    "lesson_key": "A07",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La unidad del pensamiento y la creación",
+    "file": "A07_s4@es.mp3",
+    "duration_seconds": 108.24,
+    "sha256": "296ae3e6e53d0c205eca99dc8a313d19123cf3f232b8780ece5c81cfc567675a"
+  },
+  {
+    "section_key": "A08#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C032",
+      "T33-C033"
+    ],
+    "source_language": "en",
+    "start": 2994.19,
+    "end": 3054.18,
+    "label": "The bread of shame: why receiving was not enough",
+    "lesson_key": "A08",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+    "file": "A08_s6@en.mp3",
+    "duration_seconds": 60.048,
+    "sha256": "525df5634bded49542a96bd7f169c2def2e040c3059fc5e1ec55994436595d92"
+  },
+  {
+    "section_key": "A09#s1@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C029",
+      "T33-C030"
+    ],
+    "source_language": "en",
+    "start": 2703.42,
+    "end": 2785.81,
+    "label": "Independence cannot be granted from outside",
+    "routing_note": "The larger discussion is routed to A08, but the explicitly stated definition of independence is the A09 opening argument.",
+    "lesson_key": "A09",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Impossibility of a Granted Independence",
+    "file": "A09_s1@en.mp3",
+    "duration_seconds": 82.44,
+    "sha256": "5960ab1553a6ad9701e1c3ec5be3b860870ebe81eb347afacb2695ac0eed583b"
+  },
+  {
+    "section_key": "A08#s1@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C006"
+    ],
+    "source_language": "es",
+    "start": 573.55,
+    "end": 602.85,
+    "label": "La existencia de Hashem no depende de la creación",
+    "lesson_key": "A08",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La autosuficiencia absoluta de Hashem",
+    "file": "A08_s1@es.mp3",
+    "duration_seconds": 29.352,
+    "sha256": "6817ae533cf8f7ea48f6bf28fbabf308e8e77db753ed5196f2d714ee3e2db99c"
+  },
+  {
+    "section_key": "A08#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C007"
+    ],
+    "source_language": "es",
+    "start": 646.14,
+    "end": 676.19,
+    "label": "El bien de la creación es para quien lo recibe",
+    "lesson_key": "A08",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La creación es para el bien del receptor.",
+    "file": "A08_s2@es.mp3",
+    "duration_seconds": 30.12,
+    "sha256": "5ea373211b7e01837ee1dc0d00f280d15858e6940a40d871d5e529bb3da9bcf6"
+  },
+  {
+    "section_key": "A09#s2@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C051"
+    ],
+    "source_language": "en",
+    "start": 4883.53,
+    "end": 4911.78,
+    "label": "An apology under pressure is not your own act",
+    "lesson_key": "A09",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Hollow Echo of Compulsion",
+    "file": "A09_s2@en.mp3",
+    "duration_seconds": 28.32,
+    "sha256": "a7127d220567b86df80aeb0b9be879ff3743455f58e404cd3be555d01306de80"
+  },
+  {
+    "section_key": "A09#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C037",
+      "T33-C038"
+    ],
+    "source_language": "en",
+    "start": 3678.59,
+    "end": 3771.1,
+    "label": "Why genuine agency includes the risk of getting it wrong",
+    "routing_note": "The ledger routes this stretch to A02/A08, but the speaker explicitly ties the power to undo development to genuine human agency, the central claim of A09 section 4.",
+    "lesson_key": "A09",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The possibility of self-damage is not incidental to agency",
+    "file": "A09_s4@en.mp3",
+    "duration_seconds": 92.568,
+    "sha256": "c4cb22a3fd602a9f70cf8422c9ea687724f68264a88ec1569265ca0d24d7e18a"
+  },
+  {
+    "section_key": "A09#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C039"
+    ],
+    "source_language": "en",
+    "start": 3897.47,
+    "end": 3942.72,
+    "label": "Choosing what is good rather than pursuing immediate gain",
+    "routing_note": "T33-C039 routes to A03, but this passage applies constructive choice to daily discretionary decisions in the exact terms of A09 section 5.",
+    "lesson_key": "A09",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Choosing Construction When Destruction is Possible",
+    "file": "A09_s5@en.mp3",
+    "duration_seconds": 45.312,
+    "sha256": "f5d31220c5566b11b5a62f147e4224c13d97b68925d5336e408a4ae0ff1c8b62"
+  },
+  {
+    "section_key": "A11#s1@en",
+    "source": "EMU-L26-R054",
+    "chunks": [
+      "EMU-L26-R054-C002"
+    ],
+    "source_language": "en",
+    "start": 536.6,
+    "end": 564.44,
+    "label": "How the physical world is reflected in human character",
+    "lesson_key": "A11",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Human Microcosm: Adam as Olam Katan",
+    "file": "A11_s1@en.mp3",
+    "duration_seconds": 27.84,
+    "sha256": "9d5fa2d8ed812914312d7117602fed2299621dd2f07cb639dd629314eab00d31",
+    "source_filename": "New Recording 54.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
+    "section_key": "A12#s1@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C001",
+      "T31-C002"
+    ],
+    "source_language": "en",
+    "start": 50.13,
+    "end": 98.38,
+    "label": "The straits of the sea as an inner limit",
+    "lesson_key": "A12",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Straits of the Soul: Metzar Yam",
+    "file": "A12_s1@en.mp3",
+    "duration_seconds": 48.312,
+    "sha256": "e8eef939d9febfb78af598007b1220f2924ffd1796b1234e77b455e293118c89"
+  },
+  {
+    "section_key": "A12#s4@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C005",
+      "T31-C006",
+      "T31-C007"
+    ],
+    "source_language": "en",
+    "start": 454.13,
+    "end": 632.27,
+    "label": "Avraham and Sarah: when childhood meets its first limit",
+    "lesson_key": "A12",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Childhood Encounter with Limitation",
+    "file": "A12_s4@en.mp3",
+    "duration_seconds": 178.2,
+    "sha256": "6026404f4af2b25b6cdc84f966e8c1323e0fbdbd4eafa0b91858a4ba63f78529"
+  },
+  {
+    "section_key": "A12#s5@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C003"
+    ],
+    "source_language": "en",
+    "start": 318.56,
+    "end": 340.23,
+    "label": "When school labels begin to define us",
+    "lesson_key": "A12",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Weight of Names and the Fragility of Vision",
+    "file": "A12_s5@en.mp3",
+    "duration_seconds": 21.72,
+    "sha256": "f15d228231fb2a1e47f08fb5a4cfbfc095e06ff99112b6b11ba983cf52ebb0cc"
+  },
+  {
+    "section_key": "A12#s7@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C009",
+      "T32-C010",
+      "T32-C011"
+    ],
+    "source_language": "en",
+    "start": 1014.49,
+    "end": 1124.39,
+    "label": "How the security of Egypt becomes a comfort zone",
+    "lesson_key": "A12",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Allure of Limitation",
+    "file": "A12_s7@en.mp3",
+    "duration_seconds": 109.968,
+    "sha256": "7eb3b7d6d6875db9788f630f91b2fb239e3d6c6c5f6b653da1b03ecdeb4342fa"
+  },
+  {
+    "section_key": "A12#s8@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C012",
+      "T32-C013"
+    ],
+    "source_language": "en",
+    "start": 1126.5,
+    "end": 1227.28,
+    "label": "The identity we build around roles and habits",
+    "lesson_key": "A12",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "The Architecture of Self-Identification",
+    "file": "A12_s8@en.mp3",
+    "duration_seconds": 100.848,
+    "sha256": "66b566d94297c5cc170940df5ef6bba6d13a66ad810007381e1c7f6fc5c397d2"
+  },
+  {
+    "section_key": "A09#s6@es",
+    "source": "T17",
+    "chunks": [
+      "T17-C001"
+    ],
+    "source_language": "es",
+    "start": 0,
+    "end": 26.05,
+    "label": "El hambre es un instinto que se puede orientar",
+    "lesson_key": "A09",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Instintos: Energía dirigida, no maldad",
+    "file": "A09_s6@es.mp3",
+    "duration_seconds": 26.112,
+    "sha256": "41bee7cf68df7914d040b6554a173020fb482ea51c13cef496b5a2bbd349af2a"
+  },
+  {
+    "section_key": "A11#s1@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 148.04,
+    "end": 168.34,
+    "label": "El ser humano como un microcosmos",
+    "lesson_key": "A11",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El microcosmos humano: Adam como Olam Katan",
+    "file": "A11_s1@es.mp3",
+    "duration_seconds": 20.352,
+    "sha256": "8fa435102ede4b47fba6b425d15f80eb83dcdd230b868653c587b598bd9f8ab1"
+  },
+  {
+    "section_key": "A11#s2@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 169,
+    "end": 188.5,
+    "label": "El universo también refleja al ser humano",
+    "lesson_key": "A11",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Olam como Adam Gadol",
+    "file": "A11_s2@es.mp3",
+    "duration_seconds": 19.56,
+    "sha256": "0d1a09b266e2699a664b281893ec536967db3812119b15653be77856792364ee"
+  },
+  {
+    "section_key": "A11#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C002",
+      "T23-C003"
+    ],
+    "source_language": "es",
+    "start": 190,
+    "end": 206.95,
+    "label": "La Torá como el plano de la creación",
+    "lesson_key": "A11",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El Plan Maestro del Arquitecto Divino",
+    "file": "A11_s3@es.mp3",
+    "duration_seconds": 17.016,
+    "sha256": "8e50f2f7ad2e8546aac5eecc984dd44724b385e3a442416764cb9f8560660f0b"
+  },
+  {
+    "section_key": "A11#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C003"
+    ],
+    "source_language": "es",
+    "start": 208.23,
+    "end": 254.38,
+    "label": "El código de la Torá se refleja dentro de nosotros",
+    "lesson_key": "A11",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la existencia: La Torá como código subyacente",
+    "file": "A11_s4@es.mp3",
+    "duration_seconds": 46.2,
+    "sha256": "1879ec783e715483560706933bd0a35dd639993677f4b98920b388ef1668d4dd"
+  },
+  {
+    "section_key": "A12#s10@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C015"
+    ],
+    "source_language": "en",
+    "start": 1389.8,
+    "end": 1421.8,
+    "label": "Kotzer ruach: being too busy to stop and think",
+    "lesson_key": "A12",
+    "ordinal": 10,
+    "lang": "en",
+    "heading": "The Necessity of Conscious Breath",
+    "file": "A12_s10@en.mp3",
+    "duration_seconds": 32.064,
+    "sha256": "a90fbb5c590e3ae7fa7ff3b8e626baf849b81119b80a49f769c2540425eb7f8f"
+  },
+  {
+    "section_key": "A12#s9@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C016",
+      "T32-C017"
+    ],
+    "source_language": "en",
+    "start": 1557.32,
+    "end": 1604.4,
+    "label": "When the body performs mitzvot and the mind stays at work",
+    "lesson_key": "A12",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+    "file": "A12_s9@en.mp3",
+    "duration_seconds": 47.136,
+    "sha256": "0f8ec54ab4072f03f648cc826eac0e72574850598bcebbd8813946b44a45ec9c"
+  },
+  {
+    "section_key": "A08#s3@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C027",
+      "T12-C028"
+    ],
+    "source_language": "es",
+    "start": 2517.42,
+    "end": 2629.94,
+    "label": "La cercanía a Hashem no es una copia del bien",
+    "routing_note": "The adjoining transcript chunks garble parts of the spoken transition. The audible Dvekut and ocean analogy explains why the highest good is closeness to the source, rather than a separate gift.",
+    "lesson_key": "A08",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+    "file": "A08_s3@es.mp3",
+    "duration_seconds": 112.584,
+    "sha256": "7a24176e3685b46cb87d3b31aebe6871779fe1f3df31968b656dce23e165f868"
+  },
+  {
+    "section_key": "A10#s2@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C004",
+      "T12-C005"
+    ],
+    "source_language": "es",
+    "start": 345.15,
+    "end": 385.75,
+    "label": "El tzimtzum no es un encogimiento físico",
+    "lesson_key": "A10",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El arte del retiro sagrado",
+    "file": "A10_s2@es.mp3",
+    "duration_seconds": 40.656,
+    "sha256": "fc999497314cfc59e9ce0c987963501ed4928a859b14984781434c9b444bdd5a"
+  },
+  {
+    "section_key": "A09#s7@es",
+    "source": "T13",
+    "chunks": [
+      "T13-C014"
+    ],
+    "source_language": "es",
+    "start": 1581.49,
+    "end": 1617.66,
+    "label": "Caballo y jinete: el cuidado permite que el alma guíe al cuerpo",
+    "lesson_key": "A09",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+    "file": "A09_s7@es.mp3",
+    "duration_seconds": 36.24,
+    "sha256": "0503264843770955050372420d57162f33c407a83dc278464fb1c093ee806ed1"
+  },
+  {
+    "section_key": "A11#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C001",
+      "T23-C002"
+    ],
+    "source_language": "es",
+    "start": 79.79,
+    "end": 140.75,
+    "label": "Cómo la parashá se vuelve un mapa para el estudio personal",
+    "lesson_key": "A11",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El Mapa Interior de la Parashá",
+    "file": "A11_s6@es.mp3",
+    "duration_seconds": 61.008,
+    "sha256": "fb275f0839c3db7ac74c6ae5407ae376d5a286429dac7a60756965a8153bb238"
+  },
+  {
+    "section_key": "A12#s10@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C006",
+      "T23-C007"
+    ],
+    "source_language": "es",
+    "start": 556.44,
+    "end": 625.91,
+    "label": "Kotzer ruaj: el trabajo que no deja espacio para pensar",
+    "lesson_key": "A12",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "La necesidad de la respiración consciente",
+    "file": "A12_s10@es.mp3",
+    "duration_seconds": 69.528,
+    "sha256": "d28d5f24fcb4f5bb11d0cdff28bdce059ddaeab10ff06eeb2558911b259393f9"
+  },
+  {
+    "section_key": "A08#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C028"
+    ],
+    "source_language": "es",
+    "start": 2916.58,
+    "end": 3021.85,
+    "label": "Por qué la independencia no se puede entregar como un regalo",
+    "lesson_key": "A08",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "¿Por qué no crear a la persona ya perfecta?",
+    "file": "A08_s4@es.mp3",
+    "duration_seconds": 105.336,
+    "sha256": "3f4ead7d1af8ac456520ef457fef8ccd7ae77442719531f3dcaf6045270af282"
+  },
+  {
+    "section_key": "A08#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C028",
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3021.85,
+    "end": 3062.52,
+    "label": "La jirafa y el largo desarrollo del recién nacido humano",
+    "lesson_key": "A08",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura del desarrollo humano: un diseño divino",
+    "file": "A08_s5@es.mp3",
+    "duration_seconds": 40.728,
+    "sha256": "f0f36055e2b33e3252ee463b184567901403d9826a7aaac9a87e861af226e369"
+  },
+  {
+    "section_key": "A08#s6@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C025",
+      "T12-C026"
+    ],
+    "source_language": "es",
+    "start": 2048.65,
+    "end": 2089.88,
+    "label": "El pan de la vergüenza: por qué una dádiva puede incomodar",
+    "lesson_key": "A08",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+    "file": "A08_s6@es.mp3",
+    "duration_seconds": 41.28,
+    "sha256": "eb168c6659f3fc5e264e1a594632729fa56dfba108df232ab69298e5cc5d685e"
+  },
+  {
+    "section_key": "A08#s7@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3062.77,
+    "end": 3084.5,
+    "label": "Perfeccionarse transforma la independencia del receptor",
+    "lesson_key": "A08",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El desarrollo ganado cambia lo que el receptor es",
+    "file": "A08_s7@es.mp3",
+    "duration_seconds": 21.792,
+    "sha256": "0ae4e819ac3bdd367b4fa3a7923a18adb22046fca6249405c4bc3857e6a8e41c"
+  },
+  {
+    "section_key": "A09#s1@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C030"
+    ],
+    "source_language": "es",
+    "start": 3219.34,
+    "end": 3267,
+    "label": "La independencia no puede imponerse desde fuera",
+    "lesson_key": "A09",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La Imposibilidad de una Independencia Otorgada",
+    "file": "A09_s1@es.mp3",
+    "duration_seconds": 47.712,
+    "sha256": "ef2b96c25090327413b7e9a83ba57855c8445481e7bad9c69fc257ac572e0509"
+  },
+  {
+    "section_key": "A09#s4@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029"
+    ],
+    "source_language": "es",
+    "start": 3085.34,
+    "end": 3124.37,
+    "label": "La agencia incluye la posibilidad de echar a perder lo que construimos",
+    "routing_note": "The discussion of a real possibility of undoing growth in T12-C029 is routed under A08, but is the defining claim of A09 section 4.",
+    "lesson_key": "A09",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La posibilidad del auto-daño no es incidental a la agencia",
+    "file": "A09_s4@es.mp3",
+    "duration_seconds": 39.096,
+    "sha256": "ece61a73f2d936d1be2269b6dbee992dd15c8bbf52d9815c9971ab70061757e1"
+  },
+  {
+    "section_key": "A09#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C029",
+      "T12-C030"
+    ],
+    "source_language": "es",
+    "start": 3125.34,
+    "end": 3169.99,
+    "label": "Cuando el desarrollo es fruto de una decisión propia",
+    "lesson_key": "A09",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Elegir la construcción cuando la destrucción es posible",
+    "file": "A09_s5@es.mp3",
+    "duration_seconds": 44.712,
+    "sha256": "a4a98bf5b84b8c718d0b8a1df53a445afe40e2c0578afd908f54034f18850cda"
+  },
+  {
+    "section_key": "A09#s8@es",
+    "source": "T13",
+    "chunks": [
+      "T13-C020"
+    ],
+    "source_language": "es",
+    "start": 2089.48,
+    "end": 2157.79,
+    "label": "Tu mejor amigo y las herramientas para realizar tu misión",
+    "lesson_key": "A09",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Tu propio mejor amigo: El fundamento de la misión",
+    "file": "A09_s8@es.mp3",
+    "duration_seconds": 68.376,
+    "sha256": "c5cf13f05448d890ea5b237a397a4e4723f9b7667873b8978c28f4d7396fe902"
+  },
+  {
+    "section_key": "A12#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C016"
+    ],
+    "source_language": "es",
+    "start": 1437.42,
+    "end": 1500.05,
+    "label": "El Faraón: todo se limita y yo me hice a mí mismo",
+    "lesson_key": "A12",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+    "file": "A12_s3@es.mp3",
+    "duration_seconds": 62.688,
+    "sha256": "81990c0e0e634cf60947dd77540456764769c50541c32b78a50eb76775480725"
+  },
+  {
+    "section_key": "A12#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C020",
+      "T23-C021"
+    ],
+    "source_language": "es",
+    "start": 1848.32,
+    "end": 1977.83,
+    "label": "El primer choque del niño con sus límites",
+    "lesson_key": "A12",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "El encuentro infantil con la limitación",
+    "file": "A12_s4@es.mp3",
+    "duration_seconds": 129.576,
+    "sha256": "15e57894456ecca14c354e7cc2e3e8de62d1d95849549a55927bc60a143d1cfe"
+  },
+  {
+    "section_key": "A12#s5@es",
+    "source": "T17",
+    "chunks": [
+      "T17-C017"
+    ],
+    "source_language": "es",
+    "start": 1423.53,
+    "end": 1465.17,
+    "label": "Hacer una lista de los títulos que nos ponemos",
+    "lesson_key": "A12",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El peso de los nombres y la fragilidad de la visión",
+    "file": "A12_s5@es.mp3",
+    "duration_seconds": 41.688,
+    "sha256": "3dd149acc8ece15d7e75c410d79fe5c6db0eb9828920a4c97477eca9b1e078dc"
+  },
+  {
+    "section_key": "A12#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C022",
+      "T23-C023",
+      "T23-C024"
+    ],
+    "source_language": "es",
+    "start": 1993.1,
+    "end": 2198.54,
+    "label": "Yosef y los hermanos como voces internas en la adolescencia",
+    "lesson_key": "A12",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Yosef y sus hermanos: El exilio del soñador",
+    "file": "A12_s6@es.mp3",
+    "duration_seconds": 205.488,
+    "sha256": "7f429694d0db9951a50c5f5aa76a77263a1bfb5e147ca4d94dfa7323ed11c1bb"
+  },
+  {
+    "section_key": "A13#s1@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C025"
+    ],
+    "source_language": "en",
+    "start": 2179.93,
+    "end": 2250.14,
+    "label": "When the plagues dismantle the routine that held us",
+    "lesson_key": "A13",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Collapse of the Constructed Self",
+    "file": "A13_s1@en.mp3",
+    "duration_seconds": 70.272,
+    "sha256": "9ac18f3905ae62a4334ac7be88668983ab2854d806d8a9906e53073287b19737"
+  },
+  {
+    "section_key": "A13#s2@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C026"
+    ],
+    "source_language": "en",
+    "start": 2260.06,
+    "end": 2291.35,
+    "label": "Losing a shell is not losing yourself",
+    "lesson_key": "A13",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Pain of Shedding a False Skin",
+    "file": "A13_s2@en.mp3",
+    "duration_seconds": 31.344,
+    "sha256": "c0287630aa13cf4fbd4dc7275ddc854752717e0ad205bf52e8cd200e8f483cdb"
+  },
+  {
+    "section_key": "A13#s4@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C026"
+    ],
+    "source_language": "en",
+    "start": 2302.16,
+    "end": 2338.88,
+    "label": "Prayer as a deliberate awakening",
+    "lesson_key": "A13",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Internal Revolution Through Prayer",
+    "file": "A13_s4@en.mp3",
+    "duration_seconds": 36.768,
+    "sha256": "7b405a5cc868767e93079b5ab24deb292eace28b091fcfac93133c0db66b83bc"
+  },
+  {
+    "section_key": "A13#s5@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C027"
+    ],
+    "source_language": "en",
+    "start": 2392.36,
+    "end": 2429.67,
+    "label": "Why walking out of old habits feels like losing an identity",
+    "lesson_key": "A13",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Terror of Transformation",
+    "file": "A13_s5@en.mp3",
+    "duration_seconds": 37.368,
+    "sha256": "4b4f40cd31388b6507ac3bd8692ff209efbf88c367b3c74bf04cb76817b72691"
+  },
+  {
+    "section_key": "A13#s6@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C027"
+    ],
+    "source_language": "en",
+    "start": 2351.98,
+    "end": 2377.61,
+    "label": "Nachshon and the courage to enter the sea",
+    "lesson_key": "A13",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Entering the Sea: The Courage to Let Go",
+    "file": "A13_s6@en.mp3",
+    "duration_seconds": 25.68,
+    "sha256": "6997f1d35018d84e9b67b16f50885fc9cf0a736df515ee34ff3cc2f13ce6952c"
+  },
+  {
+    "section_key": "A13#s7@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C028"
+    ],
+    "source_language": "en",
+    "start": 2446.88,
+    "end": 2507.83,
+    "label": "The sea that once marked a limit becomes a passage",
+    "lesson_key": "A13",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Sea as a Threshold of Infinite Grace",
+    "file": "A13_s7@en.mp3",
+    "duration_seconds": 61.008,
+    "sha256": "f28242bda28e5093f9973ab2f7f06ae9840ae9c3968c6380c33c83a74e89d54e"
+  },
+  {
+    "section_key": "A13#s9@en",
+    "source": "T32",
+    "chunks": [
+      "T32-C033"
+    ],
+    "source_language": "en",
+    "start": 2802.89,
+    "end": 2856.08,
+    "label": "Yaakov prepares with gifts, strategy, and prayer",
+    "lesson_key": "A13",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "The Architecture of Trust: Strategy, Effort, and Prayer",
+    "file": "A13_s9@en.mp3",
+    "duration_seconds": 53.256,
+    "sha256": "7df4fe524eef1e3befb9237b631b28f99b874529d89676d3098915f78fe9d438"
+  },
+  {
+    "section_key": "A12#s7@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C026",
+      "T23-C027"
+    ],
+    "source_language": "es",
+    "start": 2453.8,
+    "end": 2492.66,
+    "label": "La zona de confort de Egipto",
+    "lesson_key": "A12",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El atractivo de la limitación",
+    "file": "A12_s7@es.mp3",
+    "duration_seconds": 38.928,
+    "sha256": "d37b2ad28b1648fa86f3ba60b412b2ed730010df84cdfcad9389deb1dba59382"
+  },
+  {
+    "section_key": "A12#s8@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C027"
+    ],
+    "source_language": "es",
+    "start": 2501.72,
+    "end": 2581.24,
+    "label": "Cuando los errores se vuelven una identidad",
+    "lesson_key": "A12",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La arquitectura de la autoidentificación",
+    "file": "A12_s8@es.mp3",
+    "duration_seconds": 79.584,
+    "sha256": "2c8000a223bd9b7f366d0a7a14934dd41ef5f290a167aaab3db36bb7c3a897e5"
+  },
+  {
+    "section_key": "A12#s9@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C028",
+      "T23-C029"
+    ],
+    "source_language": "es",
+    "start": 2638.22,
+    "end": 2749.7,
+    "label": "Las mitzvot de rutina y la inversión del propósito",
+    "lesson_key": "A12",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+    "file": "A12_s9@es.mp3",
+    "duration_seconds": 111.528,
+    "sha256": "81e52b71a6dc0826259253df2df31ffb0652238cfecabc746a57cf687e361fa2"
+  },
+  {
+    "section_key": "A13#s1@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C031"
+    ],
+    "source_language": "es",
+    "start": 2809.13,
+    "end": 2892.66,
+    "label": "Las plagas desarman el sistema de la rutina",
+    "lesson_key": "A13",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El colapso del yo construido",
+    "file": "A13_s1@es.mp3",
+    "duration_seconds": 83.592,
+    "sha256": "a146c88f21842496e471e2049ae07c95ba50444b9dd91ba5a8be3efef12fbecd"
+  },
+  {
+    "section_key": "A13#s4@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C032"
+    ],
+    "source_language": "es",
+    "start": 2907.35,
+    "end": 2930.55,
+    "label": "La tefilá como despertar y revolución interior",
+    "lesson_key": "A13",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Revolución interna a través de la oración",
+    "file": "A13_s4@es.mp3",
+    "duration_seconds": 23.256,
+    "sha256": "8d7882d06e647e651dc441c7ba2dbef1040e17fff8f6bf0a3b39d09a0618d6fc"
+  },
+  {
+    "section_key": "A10#s1@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C009"
+    ],
+    "source_language": "es",
+    "start": 727.03,
+    "end": 799.17,
+    "label": "Rabí Akiva: el patrón de un talit revela al tejedor",
+    "lesson_key": "A10",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El patrón de la presencia",
+    "file": "A10_s1@es.mp3",
+    "duration_seconds": 72.192,
+    "sha256": "8394f2fb7aa6858df251d5ce275febaa2ef4b4dd4b23c08929b8adfee54179f4"
+  },
+  {
+    "section_key": "A10#s3@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C008",
+      "T38-C009"
+    ],
+    "source_language": "es",
+    "start": 624.48,
+    "end": 714.36,
+    "label": "El espacio finito y la luz medida que le da forma",
+    "lesson_key": "A10",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Un mundo finito requiere una revelación medida.",
+    "file": "A10_s3@es.mp3",
+    "duration_seconds": 89.928,
+    "sha256": "7b54f0ec2900a77730bc8c6f2667093eb0310eee6dfd369eaa593a5768d09f8b"
+  },
+  {
+    "section_key": "A10#s4@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C010"
+    ],
+    "source_language": "es",
+    "start": 719.41,
+    "end": 790.43,
+    "label": "El molde: cómo la forma del límite organiza lo creado",
+    "lesson_key": "A10",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la voluntad divina",
+    "file": "A10_s4@es.mp3",
+    "duration_seconds": 71.088,
+    "sha256": "45da429cd686d4cb54308f72a37adab63681bba4c00058eddefdbb43d259c917"
+  },
+  {
+    "section_key": "A10#s7@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C020",
+      "T26-C021"
+    ],
+    "source_language": "es",
+    "start": 1818.93,
+    "end": 1841.23,
+    "label": "Limitar el propio ego para dar espacio a los demás",
+    "lesson_key": "A10",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Tzimtzum Ético: Creando Espacio para los Demás",
+    "file": "A10_s7@es.mp3",
+    "duration_seconds": 22.368,
+    "sha256": "36ae09d6729ee6abacfdc4ad4c76a134994a1d1114af5739c207e382c5673a76"
+  },
+  {
+    "section_key": "A10#s8@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C023"
+    ],
+    "source_language": "es",
+    "start": 2098.54,
+    "end": 2164.02,
+    "label": "Dos anfitriones, una misma acción y dos intenciones",
+    "lesson_key": "A10",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Espacio saludable: Limitación, no borrado",
+    "file": "A10_s8@es.mp3",
+    "duration_seconds": 65.544,
+    "sha256": "61644f167e64a7c1742b7462f51ddc37fd7562da12d224caf1cea15405767d4c"
+  },
+  {
+    "section_key": "A13#s2@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C032",
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 2993.91,
+    "end": 3075.1,
+    "label": "Cuando perder la zona de confort parece perderse a uno mismo",
+    "lesson_key": "A13",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "El dolor de desprenderse de una piel falsa",
+    "file": "A13_s2@es.mp3",
+    "duration_seconds": 81.24,
+    "sha256": "18e59a4e89f58fd02bde6ae2dcdfe745f85465731e7a8024622f25972977d516"
+  },
+  {
+    "section_key": "A13#s3@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 3075.1,
+    "end": 3103.58,
+    "label": "Incluso después de las plagas, elegir salir sigue siendo personal",
+    "lesson_key": "A13",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El camino de la minoría: Despertar y elección",
+    "file": "A13_s3@es.mp3",
+    "duration_seconds": 28.536,
+    "sha256": "a686d367dac6c78e80fea307906926f275faff9aa318fff39392f4de60ce1978"
+  },
+  {
+    "section_key": "A13#s6@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C035"
+    ],
+    "source_language": "es",
+    "start": 3241.02,
+    "end": 3263.39,
+    "label": "La entrega de entrar al mar cuando todo parece derrumbarse",
+    "lesson_key": "A13",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Adentrándose en el mar: El coraje de dejar ir",
+    "file": "A13_s6@es.mp3",
+    "duration_seconds": 22.44,
+    "sha256": "ed9fd57e24f7afdcd524ed2407b4c39318c77b3382362ef7e98575ccffd79dd4"
+  },
+  {
+    "section_key": "A13#s7@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C034",
+      "T23-C035"
+    ],
+    "source_language": "es",
+    "start": 3110.75,
+    "end": 3202.45,
+    "label": "El mismo mar que parecía un límite se abre para salir",
+    "lesson_key": "A13",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El mar como umbral de la gracia infinita",
+    "file": "A13_s7@es.mp3",
+    "duration_seconds": 91.752,
+    "sha256": "bfc31955a94fe0689f96893c835b224a2ce0eab562c3410609ba6a188c6a37a5"
+  },
+  {
+    "section_key": "A14#s4@en",
+    "source": "EMU-L26-R054",
+    "chunks": [
+      "EMU-L26-R054-C001"
+    ],
+    "source_language": "en",
+    "start": 647.04,
+    "end": 682.1,
+    "label": "How the work of the Mishkan makes Shabbat a sanctuary in time",
+    "lesson_key": "A14",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "Shabbat: Sanctuary in Time",
+    "file": "A14_s4@en.mp3",
+    "duration_seconds": 35.06,
+    "sha256": "b0d21afae1da6d755dc06090d072d7a034b27d7bf14759f46b14697f55036d5a",
+    "source_filename": "New Recording 54.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
+    "section_key": "A14#s6@en",
+    "source": "EMU-L26-R060",
+    "chunks": [
+      "EMU-L26-R060-C001"
+    ],
+    "source_language": "en",
+    "start": 3059.48,
+    "end": 3134.24,
+    "label": "Pausing in the rush to reconnect with the inner sanctuary",
+    "lesson_key": "A14",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Breath and Stillness: The Inner Sanctuary",
+    "file": "A14_s6@en.mp3",
+    "duration_seconds": 74.76,
+    "sha256": "426c5db1597b24f406d6f3367fadbffbcfd2c946646e6f22c3a7bbee01870c91",
+    "source_filename": "New Recording 60.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
+    "section_key": "A14#s7@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C009"
+    ],
+    "source_language": "es",
+    "start": 800.56,
+    "end": 863.5,
+    "label": "El teatro interior: dejar que cada voz tome la palabra",
+    "lesson_key": "A14",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Coreografiando la conciencia: El teatro de la vida interior",
+    "file": "A14_s7@es.mp3",
+    "duration_seconds": 63,
+    "sha256": "3713c7d255bdbdc9131621cee7f9cb3af13356f025386c462d51a4ce020cd2d7"
+  },
+  {
+    "section_key": "A15#s1@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C018",
+      "T24-C019"
+    ],
+    "source_language": "es",
+    "start": 1519.6,
+    "end": 1574.06,
+    "label": "Por qué la perspectiva del Creador no cabe en la experiencia de la criatura",
+    "lesson_key": "A15",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La paradoja de la presencia: ver y vivir",
+    "file": "A15_s1@es.mp3",
+    "duration_seconds": 54.528,
+    "sha256": "b2f143be304880b1a47cc9147dc200508bae37d1efea7695e0e5a3f53cae423d"
+  },
+  {
+    "section_key": "A15#s3@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C009",
+      "T24-C010",
+      "T24-C011",
+      "T24-C012"
+    ],
+    "source_language": "es",
+    "start": 697.07,
+    "end": 746.99,
+    "label": "Sinaí y el colapso justo antes de completar la reparación",
+    "lesson_key": "A15",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "El momento del colapso: la impaciencia en el umbral",
+    "file": "A15_s3@es.mp3",
+    "duration_seconds": 49.968,
+    "sha256": "63cb4205c78b91d18304186e46f823d63213697f479613303edeaf3d09ef93bf"
+  },
+  {
+    "section_key": "A15#s4@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C012",
+      "T24-C013"
+    ],
+    "source_language": "es",
+    "start": 927,
+    "end": 1023.08,
+    "label": "Las tablas rotas, la libertad y la posibilidad de reconstruir",
+    "lesson_key": "A15",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las tablas rotas como recipiente de esperanza",
+    "file": "A15_s4@es.mp3",
+    "duration_seconds": 96.144,
+    "sha256": "da7486ff2384deb1d3290e6c9528f2616b5e6d1f1dce77af548ddc671d9afb69"
+  },
+  {
+    "section_key": "A15#s5@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C015",
+      "T24-C016"
+    ],
+    "source_language": "es",
+    "start": 1239.9,
+    "end": 1322.14,
+    "label": "El honor interior se reconoce a través de su expresión visible",
+    "lesson_key": "A15",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Panim y Kavod: Esencia y Expresión",
+    "file": "A15_s5@es.mp3",
+    "duration_seconds": 82.296,
+    "sha256": "1133d837758458b9b3cabfa6c2be825adf02a8170fee273bbfcee41165f23696"
+  },
+  {
+    "section_key": "A15#s6@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C020"
+    ],
+    "source_language": "es",
+    "start": 1660.72,
+    "end": 1708,
+    "label": "La pregunta de Moshé: ¿hacia dónde estás llevando el mundo?",
+    "lesson_key": "A15",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "La visibilidad de la soberanía divina",
+    "file": "A15_s6@es.mp3",
+    "duration_seconds": 47.328,
+    "sha256": "ff38f3dd1d07fb7218fcc7d333b64b4ebb3fd3704083fd88870f57226719de55"
+  },
+  {
+    "section_key": "A15#s7@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C018"
+    ],
+    "source_language": "es",
+    "start": 1473,
+    "end": 1519.91,
+    "label": "Un personaje no puede salir del mundo que su autor creó",
+    "lesson_key": "A15",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Perspectiva más allá del participante",
+    "file": "A15_s7@es.mp3",
+    "duration_seconds": 46.968,
+    "sha256": "558f8e4d745e53a41e6ef0cfc6582f5cdf1687ec449c236766d396417f970f2b"
+  },
+  {
+    "section_key": "A15#s8@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C022",
+      "T24-C023"
+    ],
+    "source_language": "es",
+    "start": 1939.83,
+    "end": 2017.64,
+    "label": "Achorai: reconocer el sentido al mirar hacia atrás",
+    "lesson_key": "A15",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La sabiduría de mirar hacia atrás: Achorai",
+    "file": "A15_s8@es.mp3",
+    "duration_seconds": 77.88,
+    "sha256": "9fea1279e95ce0e720dcd03d7659d50f3d62860f0fe984f90ee7c25f7cbfec85"
+  },
+  {
+    "section_key": "A15#s9@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C021"
+    ],
+    "source_language": "es",
+    "start": 1805.4,
+    "end": 1846,
+    "label": "Las trece midot: aprender a actuar con la misma compasión",
+    "lesson_key": "A15",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La lógica viva de la compasión",
+    "file": "A15_s9@es.mp3",
+    "duration_seconds": 40.656,
+    "sha256": "3fb24097d98c4b410570d66217bd67c8de1353f4951825a06252bdfa62cff06b"
+  },
+  {
+    "section_key": "A15#s10@es",
+    "source": "T24",
+    "chunks": [
+      "T24-C020",
+      "T24-C021"
+    ],
+    "source_language": "es",
+    "start": 1754.12,
+    "end": 1805.39,
+    "label": "Rachamim sostiene a la persona incluso cuando falla",
+    "lesson_key": "A15",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Rachamim: El corazón interior del amor divino",
+    "file": "A15_s10@es.mp3",
+    "duration_seconds": 51.336,
+    "sha256": "8ffbc0effd29ce328d2f855852dd0a3252b4a832816a47780ef66802960beb75"
+  },
+  {
+    "section_key": "A16#s1@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C003"
+    ],
+    "source_language": "es",
+    "start": 241.67,
+    "end": 284.12,
+    "label": "No tenemos una sola voz: el microcosmos interior",
+    "lesson_key": "A16",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La sinfonía del ser interno",
+    "file": "A16_s1@es.mp3",
+    "duration_seconds": 42.504,
+    "sha256": "37a34c8901f6f9efa14a9d729d08dcdb0069205d26840cf9de0ab8f8bf79b6cd"
+  },
+  {
+    "section_key": "A16#s2@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C001"
+    ],
+    "source_language": "es",
+    "start": 0,
+    "end": 82.18,
+    "label": "Cada instinto tiene su propio personaje y su propio diálogo",
+    "lesson_key": "A16",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Los personajes dramáticos del alma",
+    "file": "A16_s2@es.mp3",
+    "duration_seconds": 82.248,
+    "sha256": "dcb242506a2ad15ac3f52bab5e393c25b684972f28a1a89ca88eaa8679fb4cc3"
+  },
+  {
+    "section_key": "A16#s5@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C004"
+    ],
+    "source_language": "es",
+    "start": 322.47,
+    "end": 373.7,
+    "label": "Reconocer el automatismo y examinar cómo se produjo",
+    "lesson_key": "A16",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Interrumpiendo el piloto automático",
+    "file": "A16_s5@es.mp3",
+    "duration_seconds": 51.288,
+    "sha256": "a923c2e4e6369aa877f5d53d34fdb17c6e79e63407b636dd95a1fbd39a7e83c5"
+  },
+  {
+    "section_key": "A16#s6@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C009",
+      "T35-C010"
+    ],
+    "source_language": "es",
+    "start": 714.64,
+    "end": 755.52,
+    "label": "Identificar qué voz orienta una decisión entre opciones permitidas",
+    "lesson_key": "A16",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Identificando la voz antes de la elección",
+    "file": "A16_s6@es.mp3",
+    "duration_seconds": 40.944,
+    "sha256": "2cb3e41d2994875602b5a6ee9bfa0c96d7085ab32339d311182b28ddb52bd3b0"
+  },
+  {
+    "section_key": "A16#s7@es",
+    "source": "T35",
+    "chunks": [
+      "T35-C010"
+    ],
+    "source_language": "es",
+    "start": 817.96,
+    "end": 888.99,
+    "label": "Escuchar fuerzas contrapuestas antes de decidir",
+    "lesson_key": "A16",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Navegando el coro de demandas en conflicto",
+    "file": "A16_s7@es.mp3",
+    "duration_seconds": 71.088,
+    "sha256": "51e6d295d899fdeb0be2ae0e884cd514ca461eb46a5a10e719617bbf339f556a"
+  },
+  {
+    "section_key": "A16#s8@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C010"
+    ],
+    "source_language": "es",
+    "start": 866.1,
+    "end": 958.02,
+    "label": "La pausa para escuchar el miedo sin cederle el mando",
+    "lesson_key": "A16",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El santuario de la pausa",
+    "file": "A16_s8@es.mp3",
+    "duration_seconds": 91.968,
+    "sha256": "83a1279448234e33d249528f666b0fe2ddfa6ae34bf4e9c60c973e41b95410d9"
+  },
+  {
+    "section_key": "A17#s2@en",
+    "source": "EMU-L26-R044",
+    "chunks": [
+      "EMU-L26-R044-C001"
+    ],
+    "source_language": "en",
+    "start": 2045.3,
+    "end": 2200.58,
+    "label": "How physical signals and memory become meaning",
+    "lesson_key": "A17",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "Neshama, Intellect, and the Physical Interface",
+    "file": "A17_s2@en.mp3",
+    "duration_seconds": 155.28,
+    "sha256": "c8e00f038c336c97a74c2c7e6aec28fc649acad2ed1dd2d4f5dd4ede66ae7b42",
+    "source_filename": "New Recording 44.m4a",
+    "source_collection": "Danny class recordings late 26"
+  },
+  {
+    "section_key": "A17#s1@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C004"
+    ],
+    "source_language": "es",
+    "start": 383.11,
+    "end": 434.84,
+    "label": "Distinguir alma, conciencia e intelecto antes de hablar del cuerpo",
+    "lesson_key": "A17",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+    "file": "A17_s1@es.mp3",
+    "duration_seconds": 51.792,
+    "sha256": "6e560689427908d61a96b6f5d04f24dfeef7ea1cb6125db8af506982a768651a"
+  },
+  {
+    "section_key": "A17#s2@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C005",
+      "T39-C006"
+    ],
+    "source_language": "es",
+    "start": 435.06,
+    "end": 571.85,
+    "label": "El intelecto y la memoria en la interacción entre alma y cuerpo",
+    "lesson_key": "A17",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Neshama, intelecto y la interfaz física",
+    "file": "A17_s2@es.mp3",
+    "duration_seconds": 136.848,
+    "sha256": "8817f0a1dca5694628112bcc716a7a10608f7b12061f898813be8a5c445a9811"
+  },
+  {
+    "section_key": "A17#s3@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C008",
+      "T39-C009"
+    ],
+    "source_language": "es",
+    "start": 593.88,
+    "end": 691.99,
+    "label": "Una asociación no indica por sí sola qué causa qué",
+    "lesson_key": "A17",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Distinguiendo la correlación de la causalidad",
+    "file": "A17_s3@es.mp3",
+    "duration_seconds": 98.16,
+    "sha256": "7b1d83fcddf205ce226ca58c3e9da7dab4fbc02aea6be34ac4b391ce28c2cdf5"
+  },
+  {
+    "section_key": "A17#s4@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C011",
+      "T39-C012"
+    ],
+    "source_language": "es",
+    "start": 896.16,
+    "end": 922.22,
+    "label": "El Dimyon hace que una escena imaginada se sienta como experiencia",
+    "lesson_key": "A17",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La arquitectura de la imaginación: Aprovechando el Dimyon",
+    "file": "A17_s4@es.mp3",
+    "duration_seconds": 26.112,
+    "sha256": "a3d4d028f9a6b810e5046d49c253854fb4b31cc09114ceda687298d2039a1116"
+  },
+  {
+    "section_key": "A17#s5@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C013"
+    ],
+    "source_language": "es",
+    "start": 1006.73,
+    "end": 1106.84,
+    "label": "El reino interior y las distintas voces que lo habitan",
+    "lesson_key": "A17",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura de nuestro reino interior",
+    "file": "A17_s5@es.mp3",
+    "duration_seconds": 100.176,
+    "sha256": "0ac8ffee910c3b3995d02543a5064b1e85d022ae1f7979f1b2da63b1c5383309"
+  },
+  {
+    "section_key": "A18#s2@es",
+    "source": "T36",
+    "chunks": [
+      "T36-C010",
+      "T36-C011"
+    ],
+    "source_language": "es",
+    "start": 940.79,
+    "end": 1050.77,
+    "label": "Dos capas de dolor: la falta y la herida de sentirse disminuido",
+    "lesson_key": "A18",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+    "file": "A18_s2@es.mp3",
+    "duration_seconds": 110.04,
+    "sha256": "7956cf4bed84ef3c25f974d2335ffbd268243b0ea095df1e34642ccc3e9a7013"
+  },
+  {
+    "section_key": "A18#s6@es",
+    "source": "T36",
+    "chunks": [
+      "T36-C011"
+    ],
+    "source_language": "es",
+    "start": 1061.48,
+    "end": 1098.16,
+    "label": "La diferencia entre culparse y recuperar la capacidad de actuar",
+    "lesson_key": "A18",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+    "file": "A18_s6@es.mp3",
+    "duration_seconds": 36.744,
+    "sha256": "39d241d2d45b786e796e0d6fe6e4fff78d13d70440f70a51992767fe198be087"
+  },
+  {
+    "section_key": "A18#s7@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C014",
+      "T38-C015",
+      "T38-C016"
+    ],
+    "source_language": "es",
+    "start": 1150.23,
+    "end": 1257.61,
+    "label": "Reconocer la forma propia en vez de intentar ser otra pieza",
+    "lesson_key": "A18",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+    "file": "A18_s7@es.mp3",
+    "duration_seconds": 107.448,
+    "sha256": "276e0f5e273f762e8589b7a2aa38dbb8d327329a166283ec95b7abd037ec6a2d"
+  },
+  {
+    "section_key": "A18#s8@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C018",
+      "T38-C019"
+    ],
+    "source_language": "es",
+    "start": 1436.93,
+    "end": 1491.07,
+    "label": "Elegir un entorno acorde con tu naturaleza sin dejar tus responsabilidades",
+    "lesson_key": "A18",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+    "file": "A18_s8@es.mp3",
+    "duration_seconds": 54.192,
+    "sha256": "3a9490f5f9840fbf35f563ff12e058ea573fc9c4e14dd24a794c670f2a4d09be"
+  },
+  {
+    "section_key": "A19#s1@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C001"
+    ],
+    "source_language": "es",
+    "start": 23.89,
+    "end": 43.27,
+    "label": "Hanagat mishpat: la justicia responde a nuestras acciones",
+    "lesson_key": "A19",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La realidad de la justicia humana",
+    "file": "A19_s1@es.mp3",
+    "duration_seconds": 19.44,
+    "sha256": "f7431553fff0deaed759e9bb229b1e1fa2833ab31466226ad05e5f1c2fe0dbe9"
+  },
+  {
+    "section_key": "A19#s2@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C002"
+    ],
+    "source_language": "es",
+    "start": 85.3,
+    "end": 129.95,
+    "label": "La libertad personal puede repercutir en muchas vidas",
+    "lesson_key": "A19",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Las ondas expansivas de la agencia humana",
+    "file": "A19_s2@es.mp3",
+    "duration_seconds": 44.712,
+    "sha256": "405ab90311fd66370435e5712e7656cd34a8bbb7611282d6acec303c4637f52d"
+  },
+  {
+    "section_key": "A19#s3@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C002",
+      "T38-C003"
+    ],
+    "source_language": "es",
+    "start": 143.6,
+    "end": 175.22,
+    "label": "Las decisiones del pasado se propagan a otras generaciones",
+    "lesson_key": "A19",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Los ecos heredados de la elección",
+    "file": "A19_s3@es.mp3",
+    "duration_seconds": 31.68,
+    "sha256": "dedfb3a433182ee8dcc528c71b828ccedd2276249ac4d54b2031cec4e0b8fdd6"
+  },
+  {
+    "section_key": "A19#s4@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C003"
+    ],
+    "source_language": "es",
+    "start": 175.56,
+    "end": 206.06,
+    "label": "Por qué la justicia por sí sola no da dirección al mundo",
+    "lesson_key": "A19",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Los límites de la justicia y la necesidad del propósito divino",
+    "file": "A19_s4@es.mp3",
+    "duration_seconds": 30.552,
+    "sha256": "0eebccb591dd58765272f6db145d608168f8574b1ecd6264d3e23f741288e165"
+  },
+  {
+    "section_key": "A19#s5@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C004",
+      "T38-C005"
+    ],
+    "source_language": "es",
+    "start": 270.05,
+    "end": 334.36,
+    "label": "El ocultamiento deja espacio para que las decisiones sean reales",
+    "lesson_key": "A19",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La necesidad del ocultamiento divino",
+    "file": "A19_s5@es.mp3",
+    "duration_seconds": 64.368,
+    "sha256": "8e8aceccf6f88e7177b987d6a41b61803e07ed4162e887dfbdf0fa37177f3114"
+  },
+  {
+    "section_key": "A19#s6@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C006",
+      "T38-C007"
+    ],
+    "source_language": "es",
+    "start": 410.3,
+    "end": 508.43,
+    "label": "El propósito de la creación continúa a pesar de nuestras elecciones",
+    "lesson_key": "A19",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El despliegue del propósito divino",
+    "file": "A19_s6@es.mp3",
+    "duration_seconds": 98.184,
+    "sha256": "7ff67c5199064992caa1595605104e785b8c6036d50e66d1fcccc85b1a68703b"
+  },
+  {
+    "section_key": "A19#s7@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C022"
+    ],
+    "source_language": "es",
+    "start": 1703.75,
+    "end": 1765.92,
+    "label": "La pieza, el rompecabezas y las dos formas de gobierno",
+    "routing_note": "The ledger files this analogy under A18, but the speaker explicitly names and contrasts both models of divine governance in this passage.",
+    "lesson_key": "A19",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+    "file": "A19_s7@es.mp3",
+    "duration_seconds": 62.232,
+    "sha256": "15b5aca67681b78b4b2549e3d50d3a671265f0cc02961da3ac235348c4839305"
+  },
+  {
+    "section_key": "S02#s1@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C001"
+    ],
+    "source_language": "en",
+    "start": 41.6,
+    "end": 93.56,
+    "label": "Awareness: asking whether an action moves you toward your goal",
+    "lesson_key": "S02",
+    "ordinal": 1,
+    "lang": "en",
+    "heading": "The Path of the Just: Foundation for Growth",
+    "file": "S02_s1@en.mp3",
+    "duration_seconds": 52.008,
+    "sha256": "8bbc38c5cefb4981db96c233bfa23587030d8b96af4a8c4bde0ce21900639cf1"
+  },
+  {
+    "section_key": "S02#s2@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C005",
+      "T34-C006"
+    ],
+    "source_language": "en",
+    "start": 461.73,
+    "end": 505.57,
+    "label": "Zirizut means finishing the job, not just starting it",
+    "lesson_key": "S02",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Qualities of Zirizut",
+    "file": "S02_s2@en.mp3",
+    "duration_seconds": 43.896,
+    "sha256": "ae9912672f8b87b5aee7bff32de4daabc559ed84d8f6644cfb7e2f7e04281939"
+  },
+  {
+    "section_key": "S02#s3@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C008",
+      "T34-C009"
+    ],
+    "source_language": "en",
+    "start": 792.36,
+    "end": 843.86,
+    "label": "How bodily ease can make hard work feel optional",
+    "lesson_key": "S02",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "The Trap of Bodily Comfort",
+    "file": "S02_s3@en.mp3",
+    "duration_seconds": 51.552,
+    "sha256": "31a57501398224d3eb8025e133b821c2ce758cc18edca9b8ff9b24e4d056913c"
+  },
+  {
+    "section_key": "S02#s4@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C011",
+      "T34-C012"
+    ],
+    "source_language": "en",
+    "start": 1035.71,
+    "end": 1113.94,
+    "label": "How excessive comfort makes ordinary duties feel heavy",
+    "lesson_key": "S02",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Weight of Excessive Comfort",
+    "file": "S02_s4@en.mp3",
+    "duration_seconds": 78.288,
+    "sha256": "ff948722b5f66f831950d38d4a116a4a2165a27161d312c928ee35ff65ea8152"
+  },
+  {
+    "section_key": "A20#s1@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C002",
+      "T22-C003",
+      "T22-C004"
+    ],
+    "source_language": "es",
+    "start": 135.28,
+    "end": 307.06,
+    "label": "Cinco dimensiones de la dignidad en los Diez Mandamientos",
+    "lesson_key": "A20",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Cinco Pilares de la Dignidad: Mapeando los Mandamientos",
+    "file": "A20_s1@es.mp3",
+    "duration_seconds": 171.84,
+    "sha256": "6c217fd7e4905e6504ff912fe254b0d4057b18fe9998a603a9bdcd42055ddf40"
+  },
+  {
+    "section_key": "A20#s2@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C007"
+    ],
+    "source_language": "es",
+    "start": 514.61,
+    "end": 599.36,
+    "label": "La enseñanza de Hillel protege lo necesario para que una persona florezca",
+    "lesson_key": "A20",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "Del Límite a la Benevolencia: Protegiendo el Núcleo Humano",
+    "file": "A20_s2@es.mp3",
+    "duration_seconds": 84.816,
+    "sha256": "d7d54553c8010ff35f5d13d24093d167af62207a4e4996d9125c70adbfa01d69"
+  },
+  {
+    "section_key": "A20#s3@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C008",
+      "T22-C009"
+    ],
+    "source_language": "es",
+    "start": 711.27,
+    "end": 782.21,
+    "label": "El amor empieza reconociendo el valor de quien eres",
+    "lesson_key": "A20",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Honrar al ser como fundamento del amor",
+    "file": "A20_s3@es.mp3",
+    "duration_seconds": 70.992,
+    "sha256": "3ada68559addb60c75894684bbcd3c16b8e270efda688a81293509ba7478dbd9"
+  },
+  {
+    "section_key": "S02#s5@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C016"
+    ],
+    "source_language": "en",
+    "start": 1455.84,
+    "end": 1519.69,
+    "label": "Imagined danger and the lion in the street",
+    "lesson_key": "S02",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "The Trap of Irrational Fear",
+    "file": "S02_s5@en.mp3",
+    "duration_seconds": 63.912,
+    "sha256": "3bd2151fba9ce83afb00772371558ea17175d39b8f0a9b59e3584c7411fb032e"
+  },
+  {
+    "section_key": "S02#s6@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C017",
+      "T34-C018"
+    ],
+    "source_language": "en",
+    "start": 1625.37,
+    "end": 1677.27,
+    "label": "Appropriate caution is different from fear that prevents growth",
+    "lesson_key": "S02",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "Navigating the Threshold of Growth: Recklessness versus Discomfort",
+    "file": "S02_s6@en.mp3",
+    "duration_seconds": 51.96,
+    "sha256": "ce7e2d3f4118fdcdf0e776c334f208364ef9ba464444efb765cfbdea33a621af"
+  },
+  {
+    "section_key": "A18#s1@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C016",
+      "T39-C017"
+    ],
+    "source_language": "es",
+    "start": 1297.32,
+    "end": 1431.58,
+    "label": "Lo que necesita el niño interior y cómo reaparece su sensación de amenaza",
+    "lesson_key": "A18",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El niño interior: semillas de estabilidad",
+    "file": "A18_s1@es.mp3",
+    "duration_seconds": 134.328,
+    "sha256": "50a8ec347b8dfba20d2941a5998a945223d7d1c4199f900185dfeed2caea6003"
+  },
+  {
+    "section_key": "A18#s3@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C032",
+      "T39-C033"
+    ],
+    "source_language": "es",
+    "start": 2648.31,
+    "end": 2722.99,
+    "label": "Un juicio imaginado da espacio para expresarse sin actuar contra nadie",
+    "lesson_key": "A18",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Diálogo imaginativo y justicia: El juicio interno",
+    "file": "A18_s3@es.mp3",
+    "duration_seconds": 74.736,
+    "sha256": "2182f469d134c196a531b9ea29ed4a20aea28cc2f467ddb607385ab66bee8b28"
+  },
+  {
+    "section_key": "A18#s4@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C025",
+      "T39-C026"
+    ],
+    "source_language": "es",
+    "start": 2016.36,
+    "end": 2086.45,
+    "label": "Escuchar y reconocer el miedo antes de responder como adulto",
+    "lesson_key": "A18",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Las explicaciones adultas no pueden reemplazar el reconocimiento al nivel donde se formó el dolor",
+    "file": "A18_s4@es.mp3",
+    "duration_seconds": 70.152,
+    "sha256": "ebd4ffd4194ae595cfc709430d12a467b80294376085636b873b246b4fcbfe14"
+  },
+  {
+    "section_key": "A18#s5@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C039"
+    ],
+    "source_language": "es",
+    "start": 3212.08,
+    "end": 3262.44,
+    "label": "Decidir qué entra en tu espacio interior sin renunciar a la cercanía",
+    "lesson_key": "A18",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Reclamando nuestro espacio interno",
+    "file": "A18_s5@es.mp3",
+    "duration_seconds": 50.424,
+    "sha256": "2e10972657ad3124ff329a5f1df615b628f854ffb7db4199a415e31322eee723"
+  },
+  {
+    "section_key": "S02#s7@en",
+    "source": "T34",
+    "chunks": [
+      "T34-C025",
+      "T34-C026"
+    ],
+    "source_language": "en",
+    "start": 2444.31,
+    "end": 2478.35,
+    "label": "The courage to sound imperfect when learning a language",
+    "lesson_key": "S02",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "The Fruit of Choosing Challenge",
+    "file": "S02_s7@en.mp3",
+    "duration_seconds": 34.104,
+    "sha256": "7df77655aa6705d042707ca825d1e782a0f08ca111f3717b3a51725abe5202dd"
+  },
+  {
+    "section_key": "A14#s3@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C027"
+    ],
+    "source_language": "es",
+    "start": 2442.8,
+    "end": 2465.47,
+    "label": "El Mishkán en el desierto como santuario en el espacio",
+    "lesson_key": "A14",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "Olam: La geografía de la presencia",
+    "file": "A14_s3@es.mp3",
+    "duration_seconds": 22.728,
+    "sha256": "1a17c33c27a183328a0f841b9ee7d3e204d0756784acbd3113d6d28b60e4e435"
+  },
+  {
+    "section_key": "A14#s5@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C027"
+    ],
+    "source_language": "es",
+    "start": 2466.43,
+    "end": 2509.69,
+    "label": "El trabajo de las midot construye un santuario en el nefesh",
+    "lesson_key": "A14",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "Nefesh: El santuario interior",
+    "file": "A14_s5@es.mp3",
+    "duration_seconds": 43.32,
+    "sha256": "bf60dcea455ba6fc1a7789b57ab71d90ba64029be63782434f51c8234198ca3d"
+  },
+  {
+    "section_key": "A14#s6@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C028"
+    ],
+    "source_language": "es",
+    "start": 2616.23,
+    "end": 2628.61,
+    "label": "Detenerse y respirar para volver al santuario interior",
+    "lesson_key": "A14",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "El aliento y la quietud: El santuario interior",
+    "file": "A14_s6@es.mp3",
+    "duration_seconds": 12.432,
+    "sha256": "368e2927969c9306755d5e5bf62389541a5d890183c5105e1957e67e9791e8eb"
+  },
+  {
+    "section_key": "A14#s8@es",
+    "source": "T25",
+    "chunks": [
+      "T25-C028"
+    ],
+    "source_language": "es",
+    "start": 2541.93,
+    "end": 2597.94,
+    "label": "El santuario que viaja contigo después de salir de Egipto",
+    "lesson_key": "A14",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Un santuario en movimiento",
+    "file": "A14_s8@es.mp3",
+    "duration_seconds": 56.064,
+    "sha256": "4c63d8fad934e8a14c3ed572cb60ab1c32d442ff713e722e59414bdb577aaf0a"
+  },
+  {
+    "section_key": "A20#s4@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C017",
+      "T16-C018"
+    ],
+    "source_language": "es",
+    "start": 2238.53,
+    "end": 2326.42,
+    "label": "El amor no se reduce al placer que recibimos",
+    "lesson_key": "A20",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Más allá del principio del placer",
+    "file": "A20_s4@es.mp3",
+    "duration_seconds": 87.96,
+    "sha256": "e3ccc421ed281ce86c08ca372920702bd2e24cc172122e3f8fdaf4c2a44d241f"
+  },
+  {
+    "section_key": "A20#s5@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C018",
+      "T16-C019"
+    ],
+    "source_language": "es",
+    "start": 2326.72,
+    "end": 2353.57,
+    "label": "La entrega de tiempo, esfuerzo y atención despierta el amor",
+    "lesson_key": "A20",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La alquimia de dar",
+    "file": "A20_s5@es.mp3",
+    "duration_seconds": 26.904,
+    "sha256": "1e25c071e1f7cc7915b93365b3e7802ff8ee2c318607cb1946ca22be338ffb3f"
+  },
+  {
+    "section_key": "S03#s2@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C003",
+      "T18-C004"
+    ],
+    "source_language": "es",
+    "start": 330.33,
+    "end": 356.81,
+    "label": "El exilio en Babel y quienes no regresaron a la tierra de Israel",
+    "lesson_key": "S03",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La cuna de nuestro exilio: Babilonia y la Diáspora",
+    "file": "S03_s2@es.mp3",
+    "duration_seconds": 26.544,
+    "sha256": "fac6c9ebbb6f816112990bc872053999f81d3b9fa635bea3de50989d97030168"
+  },
+  {
+    "section_key": "S03#s3@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C005",
+      "T18-C006",
+      "T18-C007"
+    ],
+    "source_language": "es",
+    "start": 394.97,
+    "end": 535.85,
+    "label": "Un sueño sobre el libre albedrío y la relación entre la intención y la materia",
+    "lesson_key": "S03",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La arquitectura de nuestra realidad futura",
+    "file": "S03_s3@es.mp3",
+    "duration_seconds": 140.928,
+    "sha256": "013e108ee0c0d2372f7b78d2b891849ca6eeef36ab677126c668951c47d727db"
+  },
+  {
+    "section_key": "S04#s1@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C001",
+      "T19-C002"
+    ],
+    "source_language": "es",
+    "start": 13.99,
+    "end": 135,
+    "label": "Vivir dentro de edificios corporativos con lentes de realidad virtual",
+    "lesson_key": "S04",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "La arquitectura del control total: La vida bajo el gobierno corporativo",
+    "file": "S04_s1@es.mp3",
+    "duration_seconds": 121.08,
+    "sha256": "c8e4929ddb21fdfa1944215cf370a6869068ebc4051c35c0fee11e26a8e263ce"
+  },
+  {
+    "section_key": "S04#s2@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C003"
+    ],
+    "source_language": "es",
+    "start": 176.85,
+    "end": 236.62,
+    "label": "El avatar digital que asiste al trabajo y devuelve un informe",
+    "lesson_key": "S04",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La presencia delegada: La IA y la ilusión de la conexión",
+    "file": "S04_s2@es.mp3",
+    "duration_seconds": 59.832,
+    "sha256": "aac78db5f60237b5fe99435352d1c48950ca79908e6a72eb91c73554d3239fc6"
+  },
+  {
+    "section_key": "S04#s3@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C008",
+      "T19-C009"
+    ],
+    "source_language": "es",
+    "start": 639.39,
+    "end": 759.7,
+    "label": "Cuando los lentes se apagan, desaparece la ciudad que conocías",
+    "lesson_key": "S04",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La desconexión de la realidad",
+    "file": "S04_s3@es.mp3",
+    "duration_seconds": 120.36,
+    "sha256": "ea9e9de4fe11c086e191bc1350e902d8dc8a4b582f8e47d3215f6c3fc53dc548"
+  },
+  {
+    "section_key": "S04#s4@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C010",
+      "T19-C011"
+    ],
+    "source_language": "es",
+    "start": 849.68,
+    "end": 949.25,
+    "label": "Quienes dejaron la ciudad corporativa y por qué salieron",
+    "lesson_key": "S04",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "Más allá del horizonte corporativo: La realidad fracturada",
+    "file": "S04_s4@es.mp3",
+    "duration_seconds": 99.624,
+    "sha256": "ac9335e3d8a8666e1596c12680ba743195f9a773ac12dfb09b87e3686fa9ba2d"
+  },
+  {
+    "section_key": "S03#s4@es",
+    "source": "T18",
+    "chunks": [
+      "T18-C015"
+    ],
+    "source_language": "es",
+    "start": 1408.85,
+    "end": 1441.11,
+    "label": "La forma de una vasija puede cambiar antes de entrar al horno",
+    "lesson_key": "S03",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "El vaso viviente: moldeando nuestra alma antes del horno",
+    "file": "S03_s4@es.mp3",
+    "duration_seconds": 32.328,
+    "sha256": "c71d785ed0b1fae1ddeef74ec49a97e9f3d926bfd64d8481defd7460648e9233"
+  },
+  {
+    "section_key": "S04#s5@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C013",
+      "T19-C014"
+    ],
+    "source_language": "es",
+    "start": 1289.35,
+    "end": 1370.77,
+    "label": "Los niveles de la ciudad y los rasgos que se vuelven visibles",
+    "lesson_key": "S04",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La arquitectura de los niveles ascendentes del alma",
+    "file": "S04_s5@es.mp3",
+    "duration_seconds": 81.48,
+    "sha256": "4a39d967768e5f3ac94eb67f282e4033b1eddc5fc710ddb1643f48e83a3f0f3d"
+  },
+  {
+    "section_key": "S04#s6@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C018",
+      "T19-C019"
+    ],
+    "source_language": "es",
+    "start": 1763.52,
+    "end": 1826.82,
+    "label": "La música, la luz y la comunicación sin palabras",
+    "lesson_key": "S04",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+    "file": "S04_s6@es.mp3",
+    "duration_seconds": 63.36,
+    "sha256": "89f9b6ec07b7a6b684a2a9b742803c4b834e3d0179650ad14a734e9e5c02e31a"
+  },
+  {
+    "section_key": "S04#s7@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C024"
+    ],
+    "source_language": "es",
+    "start": 2256.35,
+    "end": 2315.64,
+    "label": "Por qué quien ya recorrió ambos mundos puede tender un puente",
+    "lesson_key": "S04",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El puente entre mundos: El papel del intermediario",
+    "file": "S04_s7@es.mp3",
+    "duration_seconds": 59.352,
+    "sha256": "d99a1d7c47c704969e429aa72ce7068b9162d5239220520f55376d7bb043e469"
+  },
+  {
+    "section_key": "S04#s8@es",
+    "source": "T19",
+    "chunks": [
+      "T19-C027",
+      "T19-C028"
+    ],
+    "source_language": "es",
+    "start": 2705.9,
+    "end": 2746.36,
+    "label": "Torá, mitzvot y ayuda mutua como ocupación en el sueño",
+    "lesson_key": "S04",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El ascenso del alma: Propósito en el plano físico",
+    "file": "S04_s8@es.mp3",
+    "duration_seconds": 40.512,
+    "sha256": "fbff3f01e23d5c568625e9e49d06cc4330fff88da5739dc183cdb749fd1b1c02"
+  },
+  {
+    "section_key": "A20#s6@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C019"
+    ],
+    "source_language": "es",
+    "start": 2353.62,
+    "end": 2373.02,
+    "label": "Por qué un intercambio no es lo mismo que dar",
+    "lesson_key": "A20",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Más allá del acto de dar",
+    "file": "A20_s6@es.mp3",
+    "duration_seconds": 19.464,
+    "sha256": "6c09e38229f958c20cbb9a1051708c0bdd99dcaf2fe2f50f748e435cb4713c9d"
+  },
+  {
+    "section_key": "A20#s8@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C022"
+    ],
+    "source_language": "es",
+    "start": 2619.02,
+    "end": 2656.03,
+    "label": "Preparar café para alguien sin apuntarlo en una cuenta",
+    "lesson_key": "A20",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Más allá del libro contable: Dar sin llevar la cuenta",
+    "file": "A20_s8@es.mp3",
+    "duration_seconds": 37.08,
+    "sha256": "9755a918f696a46cceda5c92f6a5cfbacc0a97a38d351111f79a797e67349bb7"
+  },
+  {
+    "section_key": "A20#s9@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C004",
+      "T22-C005"
+    ],
+    "source_language": "es",
+    "start": 294.33,
+    "end": 404.79,
+    "label": "El lugar de cada persona: de honrar a los padres a no codiciar",
+    "lesson_key": "A20",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Compartiendo el horizonte de la realidad",
+    "file": "A20_s9@es.mp3",
+    "duration_seconds": 110.52,
+    "sha256": "fa5d15c94791a8bd6f9f4fe450175f66e07d18920e7c564f857f1140525cf697"
+  },
+  {
+    "section_key": "A20#s10@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C031",
+      "T22-C032"
+    ],
+    "source_language": "es",
+    "start": 2476.77,
+    "end": 2561.8,
+    "label": "La memoria divina conserva más que lo que recordamos de nosotros mismos",
+    "routing_note": "The ledger files this explanation under A07. The recording also maps to A20 and the excerpt explicitly describes the enduring record of a person’s thoughts, feelings and experiences.",
+    "lesson_key": "A20",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "El registro viviente: Entendiendo nuestra Neshama superior",
+    "file": "A20_s10@es.mp3",
+    "duration_seconds": 85.08,
+    "sha256": "8924e44c2651fde9c1b066a1047140a2cb6f7530bcae39d9dc065c993ccc1e0c"
+  },
+  {
+    "section_key": "A18#s10@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C018",
+      "T22-C019"
+    ],
+    "source_language": "es",
+    "start": 1439.26,
+    "end": 1499.74,
+    "label": "Cada crítica facilita la siguiente y cambia cómo nos vemos",
+    "lesson_key": "A18",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Reentrenando la lente: Más allá del hábito de la crítica",
+    "file": "A18_s10@es.mp3",
+    "duration_seconds": 60.528,
+    "sha256": "840e48da57155ba15eb6961542d7d09cafd784e257538d8c7ad7f684b0981cf0"
+  },
+  {
+    "section_key": "A19#s8@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C005"
+    ],
+    "source_language": "es",
+    "start": 376.49,
+    "end": 403.02,
+    "label": "Guehinom como reparación después de la vida",
+    "lesson_key": "A19",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "La naturaleza transformadora del Guehinom",
+    "file": "A19_s8@es.mp3",
+    "duration_seconds": 26.592,
+    "sha256": "18fa4b7d108ffc6d2f0332f8684de03e1847fd63010c7a911101f2757d199cc6"
+  },
+  {
+    "section_key": "S01#s1@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C004",
+      "T21-C005"
+    ],
+    "source_language": "es",
+    "start": 306.34,
+    "end": 429.22,
+    "label": "Las preguntas a Adán como clave para leer Purim y Eijá",
+    "lesson_key": "S01",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "El eco diagnóstico: De Eicha a Purim",
+    "file": "S01_s1@es.mp3",
+    "duration_seconds": 122.928,
+    "sha256": "74a0889c04153cd6c1004611f1df2859143a45f818176b1a194a4ade37060197"
+  },
+  {
+    "section_key": "S01#s2@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C013"
+    ],
+    "source_language": "es",
+    "start": 1247.18,
+    "end": 1268.95,
+    "label": "Cuando el cambio es interior pero parece que el mundo se movió",
+    "lesson_key": "S01",
+    "ordinal": 2,
+    "lang": "es",
+    "heading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+    "file": "S01_s2@es.mp3",
+    "duration_seconds": 21.84,
+    "sha256": "29ae491a7244d8b6c4a13c527e222f94703e24b0d6bbee81fa82f86a1607f279"
+  },
+  {
+    "section_key": "S01#s3@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C017",
+      "T21-C018"
+    ],
+    "source_language": "es",
+    "start": 1612.4,
+    "end": 1690.34,
+    "label": "Ester no pierde su lugar: lo que se esconde es su identidad",
+    "lesson_key": "S01",
+    "ordinal": 3,
+    "lang": "es",
+    "heading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+    "file": "S01_s3@es.mp3",
+    "duration_seconds": 78,
+    "sha256": "15d52b74165b9f074bbbea113c6bbbcd8d93c621733b5ba0b6f37c31f882de25"
+  },
+  {
+    "section_key": "S01#s4@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C019"
+    ],
+    "source_language": "es",
+    "start": 1844.08,
+    "end": 1903.17,
+    "label": "La risa de Purim cuando una sorpresa ilumina toda la situación",
+    "lesson_key": "S01",
+    "ordinal": 4,
+    "lang": "es",
+    "heading": "La revelación de la risa",
+    "file": "S01_s4@es.mp3",
+    "duration_seconds": 59.16,
+    "sha256": "043b6fbc2c856c7ca1174d2635c7b3c1d95ac149c026de7d024157c3e9f5dd4f"
+  },
+  {
+    "section_key": "A05#s8@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C003"
+    ],
+    "source_language": "en",
+    "start": 263.22,
+    "end": 322.51,
+    "label": "Emunah as awareness of our relationship with reality in the present",
+    "lesson_key": "A05",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "The Pulse of the Present: Emunah as Constant Connection",
+    "file": "A05_s8@en.mp3",
+    "duration_seconds": 59.352,
+    "sha256": "94fa707366bd6e6748aaf6b391d0260e17033ee768cae16769eea8905048a4b8"
+  },
+  {
+    "section_key": "A11#s8@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C006"
+    ],
+    "source_language": "es",
+    "start": 471.15,
+    "end": 514,
+    "label": "Cómo reconocer al Faraón y a la serpiente en el mapa interior",
+    "routing_note": "The ledger routes this applied example to A12; T23 also maps to A11, and the speaker explicitly asks what these characters represent within us.",
+    "lesson_key": "A11",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Mapeando el diseño interior",
+    "file": "A11_s8@es.mp3",
+    "duration_seconds": 42.912,
+    "sha256": "8e1f7a9e3cc611e2108119c5e37d769ebcd5019af6d25be20cfe19f624a25af5"
+  },
+  {
+    "section_key": "A12#s2@en",
+    "source": "T31",
+    "chunks": [
+      "T31-C001"
+    ],
+    "source_language": "en",
+    "start": 22.16,
+    "end": 43.59,
+    "label": "The open sea as a first experience of the infinite",
+    "lesson_key": "A12",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Ocean: Our First Glimpse of the Infinite",
+    "file": "A12_s2@en.mp3",
+    "duration_seconds": 21.48,
+    "sha256": "cf7f997a57d0a30f12a0751efa1f7b14cb805d4618fd0f95d1cd46f32f0aa89e"
+  },
+  {
+    "section_key": "A13#s5@es",
+    "source": "T23",
+    "chunks": [
+      "T23-C033"
+    ],
+    "source_language": "es",
+    "start": 2993.91,
+    "end": 3034.39,
+    "label": "Por qué salir de Egipto se siente como perder el mundo que conocías",
+    "lesson_key": "A13",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "El terror de la transformación",
+    "file": "A13_s5@es.mp3",
+    "duration_seconds": 40.536,
+    "sha256": "cf9aca77ee13190804e4f50280a4e63402b7d1f243dd4f51a576031f6b64dc14"
+  },
+  {
+    "section_key": "A17#s6@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C042"
+    ],
+    "source_language": "es",
+    "start": 3471.32,
+    "end": 3494.11,
+    "label": "Cuando la sensación corporal toma el control y la mente inventa excusas",
+    "lesson_key": "A17",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales",
+    "file": "A17_s6@es.mp3",
+    "duration_seconds": 22.848,
+    "sha256": "7fac12662bec1ca6172a79b4ed5554554034087bf43b9124a24dbc1a97017c2d"
+  },
+  {
+    "section_key": "A17#s7@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C042"
+    ],
+    "source_language": "es",
+    "start": 3456.19,
+    "end": 3471.29,
+    "label": "Moach, Lev, Kaved: de la imaginación a la emoción y a la acción",
+    "lesson_key": "A17",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "El Orden Melech: Moach, Lev, Kaved",
+    "file": "A17_s7@es.mp3",
+    "duration_seconds": 15.168,
+    "sha256": "8364f234d29cd2f37e86a08e3a6c283a0d9b9f5beed1dfbb34d0fd4b516df8ea"
+  },
+  {
+    "section_key": "A17#s8@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C026"
+    ],
+    "source_language": "es",
+    "start": 2083.76,
+    "end": 2108.55,
+    "label": "Considerar el miedo sin dejar que tome el control",
+    "routing_note": "The ledger routes the broader exchange to A18; this conclusion isolates the listening-before-governance principle described in A17.",
+    "lesson_key": "A17",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza",
+    "file": "A17_s8@es.mp3",
+    "duration_seconds": 24.84,
+    "sha256": "b834277eaf16e5420c9a1a91e60e3e1cd3c147cb67ddfcba70f10de7441b9e0f"
+  },
+  {
+    "section_key": "A17#s9@es",
+    "source": "T39",
+    "chunks": [
+      "T39-C043"
+    ],
+    "source_language": "es",
+    "start": 3494.23,
+    "end": 3537.52,
+    "label": "La explicación intelectual puede llegar después de la reacción emocional",
+    "lesson_key": "A17",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La arquitectura de la justificación retrospectiva",
+    "file": "A17_s9@es.mp3",
+    "duration_seconds": 43.344,
+    "sha256": "a254632f9ad7895470967b8417d36a86268e6abce96e1bb9dc1b46b6a527addd"
+  },
+  {
+    "section_key": "A18#s9@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C013",
+      "T38-C014"
+    ],
+    "source_language": "es",
+    "start": 947.23,
+    "end": 1006.47,
+    "label": "Los taxistas y cómo cambia el significado del esfuerzo según el punto de partida",
+    "lesson_key": "A18",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+    "file": "A18_s9@es.mp3",
+    "duration_seconds": 59.304,
+    "sha256": "e6726bc801f663301075c80659d3f7f3be6bda4c613c9f3c357f702103af8956"
+  },
+  {
+    "section_key": "A18#s11@es",
+    "source": "T38",
+    "chunks": [
+      "T38-C037",
+      "T38-C038"
+    ],
+    "source_language": "es",
+    "start": 3108.81,
+    "end": 3187.93,
+    "label": "Reconocer y cultivar los talentos que ya existen en ti",
+    "lesson_key": "A18",
+    "ordinal": 11,
+    "lang": "es",
+    "heading": "Redescubriendo fortalezas ocultas",
+    "file": "A18_s11@es.mp3",
+    "duration_seconds": 79.176,
+    "sha256": "2b435b73cd47a4b4cd50c9268dc21a3383610777842aced0acdcce7a7e1cd551"
+  },
+  {
+    "section_key": "A07#s7@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C030"
+    ],
+    "source_language": "es",
+    "start": 2385.55,
+    "end": 2447.14,
+    "label": "Los números y otras realidades que no ocupan un lugar físico",
+    "lesson_key": "A07",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Definiendo el reino de lo no físico",
+    "file": "A07_s7@es.mp3",
+    "duration_seconds": 61.656,
+    "sha256": "6cfaf28cdacc59bbf7c71b40d70a5e67241e8a102dc547cba6b3df93959e520c"
+  },
+  {
+    "section_key": "A04#s1@es",
+    "source": "T02",
+    "chunks": [
+      "T02-C001"
+    ],
+    "source_language": "es",
+    "start": 16.59,
+    "end": 40.48,
+    "label": "Seis puntos como perspectivas de una sola realidad",
+    "lesson_key": "A04",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Ángulos sobre una realidad singular",
+    "file": "A04_s1@es.mp3",
+    "duration_seconds": 23.952,
+    "sha256": "df120df6fda422912b4bd0b88a56aad5482f76ab090f5c2dffab6be628ce39e4"
+  },
+  {
+    "section_key": "A04#s9@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C001",
+      "T09-C002"
+    ],
+    "source_language": "es",
+    "start": 75.95,
+    "end": 134.28,
+    "label": "Lo que las seis afirmaciones permiten decir sobre Hashem",
+    "lesson_key": "A04",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Síntesis",
+    "file": "A04_s9@es.mp3",
+    "duration_seconds": 58.392,
+    "sha256": "239fc8385067ddad6783a14b61a20368dc9e133f8fbf65f8b09143c4d8635914"
+  },
+  {
+    "section_key": "A04#s9@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C013"
+    ],
+    "source_language": "en",
+    "start": 1244.09,
+    "end": 1287.77,
+    "label": "Six perspectives on what absolute completeness means",
+    "routing_note": "This source also maps to A04. This recap is filed under A07 but explicitly synthesizes the attributes summarized in A04.",
+    "lesson_key": "A04",
+    "ordinal": 9,
+    "lang": "en",
+    "heading": "Synthesis",
+    "file": "A04_s9@en.mp3",
+    "duration_seconds": 43.728,
+    "sha256": "668a78d01f35be8f07956b892f6342ce7e8545715c6681e6aee63863a7b9ee92"
+  },
+  {
+    "section_key": "A05#s8@es",
+    "source": "T09",
+    "chunks": [
+      "T09-C013"
+    ],
+    "source_language": "es",
+    "start": 1207,
+    "end": 1240.73,
+    "label": "La creación presente como una pantalla sostenida por la corriente",
+    "lesson_key": "A05",
+    "ordinal": 8,
+    "lang": "es",
+    "heading": "El pulso del presente: Emuná como conexión constante",
+    "file": "A05_s8@es.mp3",
+    "duration_seconds": 33.792,
+    "sha256": "c3f110ef1b5d19a6cfc87d2d3703a0460fd8ac221ab2d2d7af4a7575c61d5b31"
+  },
+  {
+    "section_key": "A06#s8@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C048"
+    ],
+    "source_language": "en",
+    "start": 4573.74,
+    "end": 4600.75,
+    "label": "Bringing a real discomfort to prayer as a starting point for reflection",
+    "routing_note": "The ledger files this passage in A03; T33 also maps to A06 and the speaker explicitly models bringing his experienced discomfort to prayer.",
+    "lesson_key": "A06",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Validating Experience in Prayer",
+    "file": "A06_s8@en.mp3",
+    "duration_seconds": 27.072,
+    "sha256": "f18acaee1973618fa28cc94a94c3ef073a63a9f1b48a4dd3e2e4421832596e3d"
+  },
+  {
+    "section_key": "A10#s7@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C040",
+      "T33-C041"
+    ],
+    "source_language": "en",
+    "start": 4018.4,
+    "end": 4056.02,
+    "label": "Making room for someone else with our time, comfort, or space",
+    "lesson_key": "A10",
+    "ordinal": 7,
+    "lang": "en",
+    "heading": "Ethical Tzimtzum: Creating Space for Others",
+    "file": "A10_s7@en.mp3",
+    "duration_seconds": 37.68,
+    "sha256": "6e2b6e0b6cf97d5ac8a65aa1fa1fd662df73b577d03a0885bcd6c068d3feacb0"
+  },
+  {
+    "section_key": "A19#s9@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C016"
+    ],
+    "source_language": "es",
+    "start": 1465.05,
+    "end": 1547.22,
+    "label": "La falta interiorizada y la respuesta de teshuvá, ayuno y tefilá",
+    "lesson_key": "A19",
+    "ordinal": 9,
+    "lang": "es",
+    "heading": "Alinearse con la revelación a través de la tefilah y la acción",
+    "file": "A19_s9@es.mp3",
+    "duration_seconds": 82.224,
+    "sha256": "fba0a3a892e141241a5a02fff742e64b4f163c7954e790379c1e38e6063a98d4"
+  },
+  {
+    "section_key": "A19#s10@es",
+    "source": "T21",
+    "chunks": [
+      "T21-C019"
+    ],
+    "source_language": "es",
+    "start": 1811.17,
+    "end": 1843.92,
+    "label": "En el momento de mayor ocultamiento se revela quién guiaba el camino",
+    "routing_note": "T21 also maps to A19. The ledger places the full Purim discussion in S01, while this specific excerpt explains hidden divine governance.",
+    "lesson_key": "A19",
+    "ordinal": 10,
+    "lang": "es",
+    "heading": "Retornando a la raíz: El ocultamiento como gobierno divino",
+    "file": "A19_s10@es.mp3",
+    "duration_seconds": 32.808,
+    "sha256": "9c968941f98b2bbabf1ee7d8724cb24eb6312a21ae34482f838638c7ac3e4cde"
+  },
+  {
+    "section_key": "A20#s7@es",
+    "source": "T26",
+    "chunks": [
+      "T26-C019",
+      "T26-C020"
+    ],
+    "source_language": "es",
+    "start": 1680.17,
+    "end": 1781.85,
+    "label": "Avraham hace lugar a otros compartiendo su agua, su comida y su espacio",
+    "routing_note": "T26 also maps to A20. The ledger places the longer discussion in A10; this excerpt is the direct example of making personal space available to others.",
+    "lesson_key": "A20",
+    "ordinal": 7,
+    "lang": "es",
+    "heading": "Tzimtzum: Hacer espacio para el otro",
+    "file": "A20_s7@es.mp3",
+    "duration_seconds": 101.736,
+    "sha256": "f820c74c330b58d73c8de2221fa6c30aa7cd21edbe647b6f48cd74efd2ba1047"
+  },
+  {
+    "section_key": "A10#s3@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C021"
+    ],
+    "source_language": "en",
+    "start": 1943.12,
+    "end": 1993.65,
+    "label": "Why a finite recipient needs a bounded space in which to exist",
+    "routing_note": "The broader discussion is filed in A05. T33 also maps to A10 and this excerpt describes the conceptual limit required for created existence.",
+    "lesson_key": "A10",
+    "ordinal": 3,
+    "lang": "en",
+    "heading": "A finite world requires measured revelation.",
+    "file": "A10_s3@en.mp3",
+    "duration_seconds": 50.592,
+    "sha256": "613f12733ceef87352fdb41b3412e418f75ad470e1edfef8a938d5459304632c"
+  },
+  {
+    "section_key": "A07#s5@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C013"
+    ],
+    "source_language": "es",
+    "start": 1178.75,
+    "end": 1210.87,
+    "label": "Por qué la plenitud y simplicidad absolutas implican unidad",
+    "routing_note": "T12 is mapped to A07. This closing paragraph of C013 synthesizes the attributes and why absolute completeness cannot occur twice.",
+    "lesson_key": "A07",
+    "ordinal": 5,
+    "lang": "es",
+    "heading": "La Necesidad de la Unidad",
+    "file": "A07_s5@es.mp3",
+    "duration_seconds": 32.184,
+    "sha256": "9e64d473d80185c1eed6c91c535b9cde7915ed1457ec9c2ae4ebbe09262ab7ba"
+  },
+  {
+    "section_key": "A07#s6@es",
+    "source": "T12",
+    "chunks": [
+      "T12-C014"
+    ],
+    "source_language": "es",
+    "start": 1210.93,
+    "end": 1223.26,
+    "label": "Dos seres ilimitados no podrían tener una frontera entre sí",
+    "routing_note": "T12 is mapped to A07. This excerpt is the precise discussion of singularity beyond boundaries, even though the ledger routes the broader chunk to A08.",
+    "lesson_key": "A07",
+    "ordinal": 6,
+    "lang": "es",
+    "heading": "La Singularidad más allá de la Limitación",
+    "file": "A07_s6@es.mp3",
+    "duration_seconds": 12.384,
+    "sha256": "aa7a29012c814eccdea5ca50ba4e22b36db85927b1c80342a22ac8d650c2b5df"
+  },
+  {
+    "section_key": "A10#s4@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C017"
+    ],
+    "source_language": "en",
+    "start": 1613.33,
+    "end": 1640.02,
+    "label": "Ratzon allows an already complete reality to express itself in a limited way",
+    "routing_note": "T33 maps to A10; the exact passage explains how will makes a limited expression possible, within a broader discussion filed under A07.",
+    "lesson_key": "A10",
+    "ordinal": 4,
+    "lang": "en",
+    "heading": "The Architecture of Divine Will",
+    "file": "A10_s4@en.mp3",
+    "duration_seconds": 26.76,
+    "sha256": "99a4fbe741b40c31ddcf52aab7bc92d0b9bf6d2ea0500c7510388f5b8632080b"
+  },
+  {
+    "section_key": "A10#s5@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C018"
+    ],
+    "source_language": "en",
+    "start": 1696.77,
+    "end": 1710.1,
+    "label": "The strength you hold back is what gives the music its form",
+    "routing_note": "T33 maps to A10. This isolated piano analogy, routed within a broader discussion to A18, is the concrete example of limits giving form.",
+    "lesson_key": "A10",
+    "ordinal": 5,
+    "lang": "en",
+    "heading": "Limits can give form rather than merely deprive.",
+    "file": "A10_s5@en.mp3",
+    "duration_seconds": 13.392,
+    "sha256": "aa9fa788040c0066fa2324280bb643f0a1478b52819914919850d9bafe8babfb"
+  },
+  {
+    "section_key": "A18#s2@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C007"
+    ],
+    "source_language": "en",
+    "start": 782.18,
+    "end": 823.56,
+    "label": "A real hurt is not the same as what we infer about someone else’s intent",
+    "routing_note": "T30 maps to A18; the dinner example distinguishes the felt hurt from what actually occurred. The ledger files this wider discussion in A05.",
+    "lesson_key": "A18",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Dual Nature of Pain: Deficiency Versus Diminishment",
+    "file": "A18_s2@en.mp3",
+    "duration_seconds": 41.448,
+    "sha256": "46781270e784b681f7c0b6a0dd043c6ef5843aa1eb93cb04b137297582c3affa"
+  },
+  {
+    "section_key": "A18#s11@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C015"
+    ],
+    "source_language": "en",
+    "start": 1396.98,
+    "end": 1456.78,
+    "label": "Learn which skills you have and which ones need developing",
+    "routing_note": "T33 maps to A18; the natural-talent example covers identifying existing abilities, within a broader discussion filed under A07.",
+    "lesson_key": "A18",
+    "ordinal": 11,
+    "lang": "en",
+    "heading": "Rediscovering Buried Strengths",
+    "file": "A18_s11@en.mp3",
+    "duration_seconds": 59.856,
+    "sha256": "adf0c60d32724d6d78ad54be477371147dd688e1498bc3a3038767004e95749e"
+  },
+  {
+    "section_key": "A06#s2@en",
+    "source": "T30",
+    "chunks": [
+      "T30-C031"
+    ],
+    "source_language": "en",
+    "start": 3011.9,
+    "end": 3042.05,
+    "label": "Prayer can change our relationship, not the Creator’s mind",
+    "lesson_key": "A06",
+    "ordinal": 2,
+    "lang": "en",
+    "heading": "The Illusion of the Divine Suggestion Box",
+    "file": "A06_s2@en.mp3",
+    "duration_seconds": 30.216,
+    "sha256": "bc463a5f41dd3f683f1bbd3a902e235ee6af4e0f8622298e9e2c2a9e5999ea93"
+  },
+  {
+    "section_key": "A20#s11@es",
+    "source": "T22",
+    "chunks": [
+      "T22-C032"
+    ],
+    "source_language": "es",
+    "start": 2592.48,
+    "end": 2646.84,
+    "label": "Gan Eden y Gehinom: experimentar las consecuencias de nuestros actos desde ambos lados",
+    "routing_note": "T22 maps to A20. The closing teaching in C032 names Gan Eden and Gehinom and explains the full lived consequences; it follows the distinct A20 section 10 excerpt. The broader chunk routes to A07.",
+    "lesson_key": "A20",
+    "ordinal": 11,
+    "lang": "es",
+    "heading": "Gan Eden, Gehinom y la consciencia expandida de nuestras acciones",
+    "file": "A20_s11@es.mp3",
+    "duration_seconds": 54.408,
+    "sha256": "e8c8fba35126065bbb402b9207c40ffe99bd6b2ef036a64565ad3a021fcf0c04"
+  },
+  {
+    "section_key": "A07#s8@en",
+    "source": "T27",
+    "chunks": [
+      "T27-C019",
+      "T27-C020"
+    ],
+    "source_language": "en",
+    "start": 1819.44,
+    "end": 1931.9,
+    "label": "Ownership as an invisible relationship with real consequences",
+    "routing_note": "T27 maps to A07. The excerpt distinguishes a physical object from possession and its nonphysical information and laws; it is a distinct treatment from the number example in section 7. The wider discussion is routed to A01.",
+    "lesson_key": "A07",
+    "ordinal": 8,
+    "lang": "en",
+    "heading": "Distinguishing Realms: Physical, Spiritual, and the Divine Source",
+    "file": "A07_s8@en.mp3",
+    "duration_seconds": 112.512,
+    "sha256": "c3c64e54016e70332def815fbc976de8a80c7c544a3adfdd2b9369a2ec0cca0f"
+  },
+  {
+    "section_key": "A14#s1@es",
+    "source": "T29",
+    "chunks": [
+      "T29-C025"
+    ],
+    "source_language": "es",
+    "start": 2146.74,
+    "end": 2232.61,
+    "label": "Recuperar la dirección interior entrenando la libertad en decisiones pequeñas",
+    "lesson_key": "A14",
+    "ordinal": 1,
+    "lang": "es",
+    "heading": "Más allá de la salida: encontrando nuestro centro",
+    "file": "A14_s1@es.mp3",
+    "duration_seconds": 85.92,
+    "sha256": "7b004bbeaa6212aaa243ad0220cc80f275d602fb9648c9586fc1e1e2a818266b"
+  },
+  {
+    "section_key": "A20#s12@es",
+    "source": "T16",
+    "chunks": [
+      "T16-C025",
+      "T16-C026"
+    ],
+    "source_language": "es",
+    "start": 2869.59,
+    "end": 2944.53,
+    "label": "De no dañar a dar: cultivar la dignidad propia para poder amar al prójimo",
+    "lesson_key": "A20",
+    "ordinal": 12,
+    "lang": "es",
+    "heading": "La arquitectura de tu retorno",
+    "file": "A20_s12@es.mp3",
+    "duration_seconds": 75,
+    "sha256": "acb595f819e2c3daf5c434bfbad91ef43e5ea6f45290b04334d00b70a20629a6"
+  },
+  {
+    "section_key": "A10#s6@en",
+    "source": "T33",
+    "chunks": [
+      "T33-C040"
+    ],
+    "source_language": "en",
+    "start": 3949.24,
+    "end": 4004.03,
+    "label": "The same outward observance can hide opposite intentions about making room for others",
+    "lesson_key": "A10",
+    "ordinal": 6,
+    "lang": "en",
+    "heading": "The Inner Architecture of Hospitality",
+    "file": "A10_s6@en.mp3",
+    "duration_seconds": 54.84,
+    "sha256": "1d7f07bef50817db7133fe93a0f63300a119406a2a179da13050f62af0059fe3"
+  }
+]
