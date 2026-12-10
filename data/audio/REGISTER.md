@@ -1,8 +1,8 @@
 # Emunah lesson-audio register
 
-Live record snapshot: **2026-12-09** (public record readback; new Lesson 11 clip also tested in Watch).
+Live record snapshot: **2026-12-10** (public record readback; both new English clips tested on the lesson pages).
 
-**398** section-language slots · **286** verified live records · **0** ready to import · **112** not cut yet.
+**398** section-language slots · **288** verified live records · **0** ready to import · **110** not cut yet.
 
 ## Handoff for the Base44 agent
 
@@ -16,6 +16,8 @@ Live record snapshot: **2026-12-09** (public record readback; new Lesson 11 clip
 See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 
 ## Cut and paired
+
+The two Dec 10 T30 clips below are already live, not part of the historical import manifest.
 
 | Section key | Lesson heading | Audio | Source and exact excerpt | Duration (s) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -125,6 +127,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A09#s1@es | La Imposibilidad de una Independencia Otorgada | [A09_s1@es.mp3](ready/A09_s1@es.mp3) | T12 53:39.340–54:27.000 (T12-C030) | 47.712 | Live — verified record |
 | A09#s4@es | La posibilidad del auto-daño no es incidental a la agencia | [A09_s4@es.mp3](ready/A09_s4@es.mp3) | T12 51:25.340–52:04.370 (T12-C029) | 39.096 | Live — verified record |
 | A09#s5@es | Elegir la construcción cuando la destrucción es posible | [A09_s5@es.mp3](ready/A09_s5@es.mp3) | T12 52:05.340–52:49.990 (T12-C029, T12-C030) | 44.712 | Live — verified record |
+| A09#s6@en | Instincts: Directed Energy, Not Evil | [Published MP3](https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/b2cd6431924357e6463f0ac3290c536a_A09_s6_en.mp3) | T30 27:13.770–27:45.200 | 31.478 | Live — verified record |
 | A09#s6@es | Instintos: Energía dirigida, no maldad | [A09_s6@es.mp3](ready/A09_s6@es.mp3) | T17 0:00.000–0:26.050 (T17-C001) | 26.112 | Live — verified record |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | [A09_s7@es.mp3](ready/A09_s7@es.mp3) | T13 26:21.490–26:57.660 (T13-C014) | 36.240 | Live — verified record |
 | A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | [A09_s8@es.mp3](ready/A09_s8@es.mp3) | T13 34:49.480–35:57.790 (T13-C020) | 68.376 | Live — verified record |
@@ -134,6 +137,7 @@ See [audio matching notes](REVIEW_NOTES.md) for known source gaps and cautions.
 | A10#s6@en | The Inner Architecture of Hospitality | [A10_s6@en.mp3](ready/A10_s6@en.mp3) | T33 65:49.240–66:44.030 (T33-C040) | 54.840 | Live — verified record |
 | A10#s7@en | Ethical Tzimtzum: Creating Space for Others | [A10_s7@en.mp3](ready/A10_s7@en.mp3) | T33 66:58.400–67:36.020 (T33-C040, T33-C041) | 37.680 | Live — verified record |
 | A10#s1@es | El patrón de la presencia | [A10_s1@es.mp3](ready/A10_s1@es.mp3) | T26 12:07.030–13:19.170 (T26-C009) | 72.192 | Live — verified record |
+| A10#s2@en | The Art of Sacred Withdrawal | [Published MP3](https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/47eaa1645f2916b08a2555cafc27ba74_A10_s2_en.mp3) | T30 47:20.900–48:36.200 | 75.337 | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | [A10_s2@es.mp3](ready/A10_s2@es.mp3) | T12 5:45.150–6:25.750 (T12-C004, T12-C005) | 40.656 | Live — verified record |
 | A10#s3@es | Un mundo finito requiere una revelación medida. | [A10_s3@es.mp3](ready/A10_s3@es.mp3) | T38 10:24.480–11:54.360 (T38-C008, T38-C009) | 89.928 | Live — verified record |
 | A10#s4@es | La arquitectura de la voluntad divina | [A10_s4@es.mp3](ready/A10_s4@es.mp3) | T38 11:59.410–13:10.430 (T38-C010) | 71.088 | Live — verified record |
@@ -289,9 +293,9 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A07 | es | 8 / 0 / 1 / 0 | 9 |
 | A08 | en | 7 / 0 / 1 / 0 | 8 |
 | A08 | es | 8 / 0 / 0 / 0 | — |
-| A09 | en | 4 / 0 / 4 / 0 | 3, 6, 7, 8 |
+| A09 | en | 5 / 0 / 3 / 0 | 3, 7, 8 |
 | A09 | es | 7 / 0 / 1 / 0 | 2 |
-| A10 | en | 5 / 0 / 3 / 0 | 1, 2, 8 |
+| A10 | en | 6 / 0 / 2 / 0 | 1, 8 |
 | A10 | es | 8 / 0 / 0 / 0 | — |
 | A11 | en | 1 / 0 / 7 / 0 | 2, 3, 4, 5, 6, 7, 8 |
 | A11 | es | 7 / 0 / 1 / 0 | 7 |
@@ -461,11 +465,13 @@ The numbers under Open are teaching-section ordinals. Not all open slots necessa
 | A09#s5@es | Elegir la construcción cuando la destrucción es posible | Live — verified record |
 | A09#s6@es | Instintos: Energía dirigida, no maldad | Live — verified record |
 | A09#s7@es | El cuerpo y la Neshama requieren una amistad protectora y guiada | Live — verified record |
+| A09#s6@en | Instincts: Directed Energy, Not Evil | Live — verified record |
 | A09#s8@es | Tu propio mejor amigo: El fundamento de la misión | Live — verified record |
 | A10#s3@en | A finite world requires measured revelation. | Live — verified record |
 | A10#s4@en | The Architecture of Divine Will | Live — verified record |
 | A10#s5@en | Limits can give form rather than merely deprive. | Live — verified record |
 | A10#s7@en | Ethical Tzimtzum: Creating Space for Others | Live — verified record |
+| A10#s2@en | The Art of Sacred Withdrawal | Live — verified record |
 | A10#s1@es | El patrón de la presencia | Live — verified record |
 | A10#s2@es | El arte del retiro sagrado | Live — verified record |
 | A10#s3@es | Un mundo finito requiere una revelación medida. | Live — verified record |
