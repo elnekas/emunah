@@ -20,5 +20,14 @@ export const conceptVisuals = {
  'DAAT.E02': { kind:'parallel', art:'/visuals/daat-message.svg' },
  'R43.C04': { kind:'branch', art:'/visuals/recording-43-paths.svg' },
  'T22.C01': { kind:'contrast', art:'/visuals/recording-22-water.svg' },
+  'R54.C01': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C02': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C03': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C04': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C05': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C06': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C07': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C08': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
+  'R54.C09': {kind:'chain',art:'/visuals/recording-54-workshop.svg'},
 };
 export const conceptVisual = key => Object.hasOwn(conceptVisuals,key) ? conceptVisuals[key] : null;
