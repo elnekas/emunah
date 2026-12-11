@@ -41,8 +41,8 @@ export const batch3Films = {
       {
         "start": 0.0,
         "end": 26.65,
-        "title": "¿Dónde dejamos la clase anterior?",
-        "status": "unreviewed",
+        "title": "La clase se ubica en el programa",
+        "status": "noninstructional",
         "id": "EMU-NATIVE-2026-11-03-R35-B01"
       },
       {
@@ -244,10 +244,46 @@ export const batch3Films = {
       },
       {
         "start": 1348.3,
+        "end": 1371.02,
+        "title": "La semejanza requiere ejercer la independencia",
+        "status": "mapped",
+        "id": "EMU-NATIVE-2026-11-03-R35-B15a",
+        "lesson": "A09",
+        "ordinal": 1,
+        "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+        "kind": "contrast",
+        "concept": "A09.s1",
+        "labels": [
+          "Recibir la capacidad",
+          "Ejercerla por uno mismo"
+        ]
+      },
+      {
+        "start": 1371.02,
+        "end": 1399.78,
+        "title": "Shabat: dar a conocer el regalo",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R35-B15b",
+        "kind": "contrast",
+        "concept": "Native-35.v15-gift",
+        "labels": [
+          "Recibir el regalo",
+          "Reconocer el cariño del Dador"
+        ]
+      },
+      {
+        "start": 1399.78,
         "end": 1469.12,
-        "title": "¿Por qué pedir un regalo inmerecido?",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R35-B15"
+        "title": "Pedir de la tesorería de regalos gratuitos",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R35-B15c",
+        "kind": "chain",
+        "concept": "Catalog-48.v07",
+        "labels": [
+          "Pedir sin alegar mérito",
+          "¿Qué debemos cultivar nosotros?",
+          "¿Qué hace posible la misericordia?"
+        ]
       },
       {
         "start": 1469.12,
@@ -324,9 +360,15 @@ export const batch3Films = {
       {
         "start": 2220.24,
         "end": 2309.64,
-        "title": "La pregunta final sobre Adam",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R35-B21"
+        "title": "Un impulso y una excusa que suena bien",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R35-B21",
+        "kind": "contrast",
+        "concept": "Native-35.v21",
+        "labels": [
+          "Tengo ganas de hacerlo",
+          "Encontré una razón para hacerlo"
+        ]
       },
       {
         "start": 2309.64,
@@ -704,6 +746,7 @@ export const batch3Citations = {
   }
 };
 export const batch3Mentions = [
+  {"id": "shabbat-10b-known-shabbat", "sourceKey": "EMU-NATIVE-2026-11-03-R35", "at": 1390.9, "lessonKeys": ["A08"], "notes": {"en": "The class retells the announcement of Shabbat as a gift. Shabbat 10b:5 distinguishes the gift from the reward people would not otherwise know.", "es": "La clase relata el anuncio de Shabat como regalo. Shabat 10b:5 distingue el regalo de la recompensa que, de otro modo, no se conocería."}},
   {
     "id": "shabbat-10b-gift",
     "sourceKey": "EMU-NATIVE-2026-11-03-R35",

@@ -18,3 +18,14 @@ test('Issue 5 lesson sources keep bilingual context and do not invent recording 
   else assert(match?.parallel && match?.relatedReading && match.at===undefined);
  }
 });
+
+test('Native 35 keeps the recognizable Shabbat citation timed and written parallels untimed',()=>{
+ const src=citationsForRecording('EMU-NATIVE-2026-11-03-R35');
+ assert.equal(src.find(c=>c.id==='shabbat-10b-known-shabbat').at,1390.9);
+ for(const id of ['tanya-retied-cord','likutei-halakhot-gifting-objection']){
+   const c=src.find(q=>q.id===id);
+   assert(c?.relatedReading && c?.parallel && c.at===undefined);
+ }
+ const foot=citationsForLesson('A15').find(c=>c.id==='tanya-retied-cord');
+ assert(foot?.he&&foot?.en&&foot?.es&&foot.mentions.length===0);
+});

@@ -125,6 +125,20 @@ test('Native 35 shares prior lesson illustrations and gives the retied thread an
    assert.deepEqual(row.application,{lesson,ordinal});
    assert.equal(row.scene.image.url,item.artwork);
    assert(row.start<=at && at<row.end);
-   if(item.source!==source)assert.deepEqual(item.additionalOccurrences,[{source,beat:row.id,time:at}]);
+   if(item.source!==source)assert(item.additionalOccurrences.some(o=>o.source===source&&o.beat===row.id&&o.time===at));
+ }
+});
+
+test('Native 35 closing pass separates the recap, Shabbat, prayer and Adam scenes',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-11-03-R35', film=getRecordingFilm(source);
+ const rows=compileRecordingFilm(film,new Map());
+ assert.equal(film.beats.filter(b=>b.status==='unreviewed').length,0);
+ assert.equal(film.beats[0].status,'noninstructional');
+ assert.equal(film.beats.find(b=>b.id.endsWith('B15a')).concept,'A09.s1');
+ for(const [slice,lesson,ordinal,art] of [['B15b','A08',6,'class-known-shabbat-gift.svg'],['B15c','A15',1,'class-effort-and-mercy.svg'],['B21','A09',6,'class-impulse-and-excuse.svg']]){
+   const row=rows.find(x=>x.id.endsWith(slice));
+   assert.deepEqual(row.application,{lesson,ordinal});
+   assert.equal(row.scene.image.url,'/visuals/'+art);
  }
 });

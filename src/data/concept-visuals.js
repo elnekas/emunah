@@ -1,5 +1,7 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "Native-35.v15-gift": {"kind": "contrast", "art": "/visuals/class-known-shabbat-gift.svg"},
+  "Native-35.v21": {"kind": "contrast", "art": "/visuals/class-impulse-and-excuse.svg"},
   "Native-35.v10": {"kind": "contrast", "art": "/visuals/class-facade-and-home.svg"},
   "Native-35.v18": {"kind": "contrast", "art": "/visuals/class-effort-and-mercy.svg"},
   "Native-35.v19": {"kind": "chain", "art": "/visuals/class-retied-thread.svg"},
