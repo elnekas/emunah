@@ -3,6 +3,7 @@ import { legacyTopicCues, recentTopicCues } from '../data/source-extra-visuals.j
 import { classOverviews } from '../data/source-class-overviews.js';
 import { lessonTopicMaps } from '../data/source-lesson-topic-maps.js';
 import { buildWatchScenes } from './lesson-watch.js';
+import { sourceApprovedImportedDiagram } from '../data/imported-lesson-assets.js';
 
 const normalize = s => (s || '').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
 const compact = s => String(s || '').trim();
@@ -30,15 +31,17 @@ export function sourceIntervals(sourceKey, lessons) {
     if (!cache.has(id)) cache.set(id, buildWatchScenes(lesson, language));
     return cache.get(id);
   };
-  const entry = (start, end, key, ordinal, language, heading, scene, level, type) =>
-    ({ start,end,key,lesson:key,ordinal,language,heading,level,type,scene:{...scene,heading,cues:[],clip:{duration_seconds:end-start}} });
+  const entry = (start, end, key, ordinal, language, heading, scene, level, type) => ({
+    start,end,key,lesson:key,ordinal,language,heading,level,type,
+    scene:{...scene,heading,explanatory:sourceApprovedImportedDiagram(scene.explanatory,sourceKey,start,end)?scene.explanatory:null,cues:[],clip:{duration_seconds:end-start}},
+  });
   const exact = (sourceWatchTiming[exactSourceKey(sourceKey)] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
     if (!Number.isFinite(start) || end - start < 4) return [];
     const options = scenes(key, language);
     const target = normalize(heading);
     const same = options.filter(s => normalize(s.heading) === target);
     const scene = same.length === 1 ? same[0] : same.length > 1 && normalize(options[ordinal - 1]?.heading) === target ? options[ordinal - 1] : null;
-    if (!scene || (!scene.image?.url && !scene.figure?.steps?.length && !scene.diagram)) return [];
+    if (!scene || (!scene.image?.url && !scene.figure?.steps?.length && !scene.diagram && !scene.explanatory)) return [];
     return [entry(start,end,key,ordinal,language,heading,scene,3,'passage')];
   });
   const reviewed = (recentTopicCues[sourceKey] || []).flatMap(({start,end,lesson:key,language,ordinal,heading,labels,kind,note}) => {

@@ -1,7 +1,9 @@
 import { batchOnePlacements,batchOneVisuals } from './explanatory-visuals-batch-one.js';
+import { importedA01Diagram } from './imported-lesson-assets.js';
 
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
+  'A01-S02-D01': importedA01Diagram,
   'NV26.B31': {
     variant:'capacity',
     en:{title:'Full is not the same as without limits',labels:['The cup is full','Water beyond the cup','Completeness without lack'],note:'The rim sets what “full” means. The ocean shows what that limit leaves out. Shalem isn’t a bigger container; the analogy stops there.'},
@@ -28,6 +30,7 @@ export const explanatoryVisual = key => Object.hasOwn(explanatoryVisuals,key) ? 
 
 const lessonVisuals = {
   ...batchOnePlacements,
+  'A01:2': {concept:'A01-S02-D01',en:'How Daat Builds a Logical World',es:'Cómo Daat construye un mundo lógico'},
   'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
 };
 const normalizedTitle = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');

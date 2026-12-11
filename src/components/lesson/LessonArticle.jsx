@@ -6,6 +6,7 @@ import LessonGlossary from '@/components/lesson/LessonGlossary';
 import { linkGlossaryTerms } from '@/lib/article-parts';
 
 import { lessonExplanatoryVisual } from '@/data/explanatory-visuals';
+import { importedLessonArt } from '@/data/imported-lesson-assets';
 
 const key = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
@@ -32,6 +33,7 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
           chapter={key(chapters[index]?.heading) === key(section.heading) ? chapters[index] : null}
           figureLabel={figureLabel(index)}
           explanatory={explanatory}
+          importedArt={importedLessonArt(lessonKey,index+1,language,section.heading)}
           language={language}
           clip={sectionClips[index]}
         />

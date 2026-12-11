@@ -1,0 +1,17 @@
+.imported-lesson-diagram{box-sizing:border-box;width:min(100%,39rem);margin:0 auto;min-width:0;padding:clamp(.48rem,1.5vw,.85rem);border-radius:1rem;background:#f8f3e8;color:#243450;border:1px solid #d8cbb2;text-align:left}
+.imported-diagram-canvas{position:relative;width:min(100%,31rem);margin:0 auto;aspect-ratio:8/5;isolation:isolate;overflow:hidden;border-radius:.62rem}
+.imported-diagram-canvas img{width:100%;height:auto;display:block}
+.imported-diagram-pin{position:absolute;transform:translate(-50%,-50%);width:clamp(17px,4vw,23px);aspect-ratio:1;display:grid;place-items:center;color:white;background:#283a5c;border:1px solid #f8f3e8;border-radius:50%;font:700 clamp(9px,2vw,11px)/1 Inter,system-ui,sans-serif;transition:background .2s,box-shadow .2s;pointer-events:none}
+.imported-diagram-pin[data-active=true]{background:#765312;box-shadow:0 0 0 5px #e1bb6c91}
+.imported-diagram-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem .4rem;margin:.45rem 0 0;padding:0;list-style:none}
+.imported-diagram-legend button{display:flex;align-items:center;width:100%;min-width:0;min-height:2.35rem;gap:.35rem;text-align:left;font:650 .76rem/1.25 Inter,system-ui,sans-serif;background:transparent;border:1px solid transparent;border-radius:.5rem;padding:.2rem;color:inherit}
+.imported-diagram-legend button[aria-pressed=true]{background:#ead7ad;border-color:#b78d46}
+.imported-diagram-legend button:focus-visible{outline:2px solid #283a5c;outline-offset:1px}
+.imported-diagram-legend b{display:grid;place-items:center;flex:0 0 1.15rem;width:1.15rem;aspect-ratio:1;background:#283a5c;color:white;border-radius:50%;font-size:.68rem}
+.imported-lesson-diagram figcaption{margin:.4rem 0 0;padding:.45rem .2rem .05rem;border-top:1px solid #dacfb7;font:500 .83rem/1.4 Inter,system-ui,sans-serif;min-height:3em}
+.explainer-visual .imported-diagram-canvas{width:min(100%,max(12rem,50dvh))}
+.explainer-visual .imported-diagram-legend button{min-height:1.95rem;font-size:clamp(.67rem,2.7vw,.78rem)}
+.explainer-visual .imported-lesson-diagram figcaption{font-size:clamp(.69rem,2.7vw,.82rem)}
+@media (prefers-reduced-motion:reduce){.imported-diagram-pin{transition:none}}
+.chapter-plate[data-portrait=true] .chapter-plate-frame{width:min(100%,26rem);aspect-ratio:4/5;max-height:none;margin-inline:auto}
+.chapter-plate[data-portrait=true] .chapter-plate-caption{width:min(100%,26rem);margin-inline:auto}

@@ -12,7 +12,7 @@ import OriginalExcerptLink from '@/components/lesson/OriginalExcerptLink';
 
 import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
 
-export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip, explanatory }) {
+export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip, explanatory, importedArt }) {
   const sectionRef = useRef(null);
   const textRef = useRef(null);
   const wide = useWide(sectionRef);
@@ -20,7 +20,7 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
   const blocks = useMemo(() => (body || '').split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean), [body]);
   const reviewedChapter = getChapterVisual(chapter, language);
   const figure = reviewedChapter?.figure?.steps?.length ? reviewedChapter.figure : null;
-  const image = chapter?.image?.url ? chapter.image : null;
+  const image = importedArt || (chapter?.image?.url ? chapter.image : null);
   const side = wide && !!(explanatory || figure);
   const card = explanatory ? <ExplanatoryVisual visual={explanatory} language={language} /> : figure && (
     <FigureCard figure={figure} label={figureLabel} reveal={side} active={focus.active} onPick={(p) => scrollToBlock(textRef.current, p)} language={language} />

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Open-to-revision return arc -->
+  <g id="open_to_revision">
+    <path d="M 1310 310 C 1310 140, 260 140, 260 310" fill="none" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="10 8" marker-end="url(#arrow-gold)"/>
+    <circle cx="785" cy="182" r="14" fill="#FBF8F1" stroke="#C99A3B" stroke-width="3"/>
+    <path d="M 778 182 A 7 7 0 1 1 785 189" fill="none" stroke="#1B2A4A" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stage 1: Sense & body inputs (familiar face) -->
+  <g id="sense_input">
+    <rect x="120" y="320" width="240" height="250" rx="22" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6"/>
+    <!-- Stylized face -->
+    <circle cx="240" cy="420" r="48" fill="#E8D29B" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="224" cy="410" r="4.5" fill="#1B2A4A"/>
+    <circle cx="256" cy="410" r="4.5" fill="#1B2A4A"/>
+    <path d="M 224 438 Q 240 450 256 438" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+    <!-- 5 sense dots + body input bars -->
+    <circle cx="164" cy="520" r="7" fill="#3A6B62"/>
+    <circle cx="202" cy="520" r="7" fill="#3A6B62"/>
+    <circle cx="240" cy="520" r="7" fill="#3A6B62"/>
+    <circle cx="278" cy="520" r="7" fill="#3A6B62"/>
+    <circle cx="316" cy="520" r="7" fill="#3A6B62"/>
+  </g>
+
+  <!-- Flow 1 -> 2 -->
+  <path d="M 360 445 L 470 445" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Side stream: Background signals discarded -->
+  <g id="background_noise">
+    <path d="M 415 445 C 430 620, 480 730, 560 760" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow-slate)"/>
+    <rect x="575" y="710" width="250" height="110" rx="16" fill="#D8DCE4" fill-opacity="0.4" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <circle cx="625" cy="765" r="8" fill="#7A8499"/>
+    <circle cx="665" cy="748" r="6" fill="#7A8499"/>
+    <circle cx="705" cy="778" r="9" fill="#7A8499"/>
+    <circle cx="755" cy="755" r="7" fill="#7A8499"/>
+    <circle cx="785" cy="775" r="5" fill="#7A8499"/>
+  </g>
+
+  <!-- Stage 2: Relevance sorting (triage sieve) -->
+  <g id="relevance_sorting">
+    <polygon points="485,330 715,375 715,515 485,560" fill="#CFE0DC" fill-opacity="0.5" stroke="#3A6B62" stroke-width="3"/>
+    <line x1="540" y1="360" x2="540" y2="530" stroke="#3A6B62" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <line x1="600" y1="370" x2="600" y2="520" stroke="#3A6B62" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <line x1="660" y1="380" x2="660" y2="510" stroke="#3A6B62" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <circle cx="600" cy="445" r="18" fill="#C99A3B"/>
+  </g>
+
+  <!-- Flow 2 -> 3 -->
+  <path d="M 715 445 L 820 445" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Stage 3: Memory & categorization -->
+  <g id="memory_categorization">
+    <rect x="835" y="320" width="250" height="250" rx="22" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6"/>
+    <rect x="865" y="355" width="85" height="75" rx="10" fill="#E8D29B" fill-opacity="0.6" stroke="#C99A3B" stroke-width="2.5"/>
+    <rect x="970" y="355" width="85" height="75" rx="10" fill="#CFE0DC" fill-opacity="0.7" stroke="#3A6B62" stroke-width="2.5"/>
+    <rect x="865" y="455" width="85" height="75" rx="10" fill="#D8DCE4" fill-opacity="0.7" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="970" y="455" width="85" height="75" rx="10" fill="#E8D29B" fill-opacity="0.6" stroke="#C99A3B" stroke-width="2.5"/>
+    <line x1="950" y1="392" x2="970" y2="392" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="907" y1="430" x2="907" y2="455" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="1012" y1="430" x2="1012" y2="455" stroke="#1B2A4A" stroke-width="2.5"/>
+  </g>
+
+  <!-- Flow 3 -> 4 -->
+  <path d="M 1085 445 L 1185 445" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Stage 4: Recombination into conclusion -->
+  <g id="recombination">
+    <polygon points="1325,310 1460,445 1325,580 1190,445" fill="#FBF8F1" stroke="#C99A3B" stroke-width="4"/>
+    <polygon points="1325,360 1410,445 1325,530 1240,445" fill="#E8D29B" fill-opacity="0.55" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="1325" cy="445" r="20" fill="#3A6B62"/>
+    <path d="M 1316 445 L 1323 452 L 1336 437" fill="none" stroke="#F7F2E7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -5,6 +5,7 @@ import { teachingSectionClips } from './section-audio.js';
 import { getChapterVisual } from './chapter-visual-review.js';
 
 import { lessonExplanatoryVisual } from '../data/explanatory-visuals.js';
+import { importedLessonArt } from '../data/imported-lesson-assets.js';
 
 // Return -1 once there is no next scene in the selected playback sequence.
 export function nextWatchIndex(scenes, previous, skipSilent) {
@@ -72,7 +73,7 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
       explanatory,
       heading: part.heading,
       body: part.body || '',
-      image: vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),
+      image: importedLessonArt(lesson.lesson_key,i+1,language,part.heading) || vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),
       figure: vision?.figure?.steps?.length ? vision.figure : null,
       diagram: matchingStructured?.diagram_json || matchingStructured?.diagram_url ? matchingStructured : null,
       clip: clips[i] || null,
