@@ -142,3 +142,19 @@ test('Native 35 closing pass separates the recap, Shabbat, prayer and Adam scene
    assert.equal(row.scene.image.url,'/visuals/'+art);
  }
 });
+
+test('Native 26 routes five English scenes to exact bilingual applications in Lessons 1, 2 and 4',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-NATIVE-2026-10-14-R26', rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ for(const [concept,lesson,ordinal,anchor] of [['NV26.B05','A01',1,304.57],['DAAT.R01','A02',7,977.48],['NV26.B27','A04',3,1774.14],['NV26.B31','A04',3,2053.71],['NV26.B33','A04',3,2194.6]]){
+  const row=rows.find(b=>b.concept===concept), item=lessonLedgerAdditions[lesson].find(i=>i.concept===concept);
+  assert.equal(item.source,source);
+  assert.equal(item.time,anchor);
+  assert(anchor>=row.start&&anchor<row.end);
+  assert.deepEqual(row.application,{lesson,ordinal});
+  assert(row.scene.image.url.startsWith('/visuals/'));
+  if(item.artwork)assert.equal(row.scene.image.url,item.artwork);
+  assert(item.en.length>=4&&item.en.length===item.es.length);
+ }
+});
