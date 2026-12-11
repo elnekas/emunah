@@ -1,0 +1,17 @@
+.reason-visual.story-choice{background:#2d2443;color:#fff4dc;border:1px solid #7b667f;padding:clamp(.65rem,2.1vw,1.2rem);border-radius:1.25rem;text-align:left;position:relative;overflow:hidden}
+.story-choice header{display:grid;gap:.15rem;padding-inline:.15rem}
+.story-choice header span{font:600 .63rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.16em;color:#f5d492}
+.story-choice header strong{font:600 clamp(.95rem,3vw,1.3rem)/1.15 Georgia,serif}
+.story-choice-map{display:block;width:100%;height:auto;max-height:min(40dvh,17rem);margin:.25rem 0}
+.story-choice-ink{fill:#3a2b48;font:600 14px Inter,system-ui,sans-serif}
+.story-choice-trace{stroke-dasharray:1;animation:story-choice-trace .62s ease-out both}
+@keyframes story-choice-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.story-choice-interaction{display:flex;align-items:center;justify-content:space-between;gap:.45rem;padding:.12rem .15rem}
+.story-choice-interaction span{font:500 .74rem/1.2 Inter,system-ui,sans-serif}
+.story-choice-interaction [role=group]{display:flex;gap:.2rem}
+.story-choice-interaction button{border:1px solid #bb9cb3;border-radius:999px;min-width:2rem;min-height:2rem;color:#fff4dc;font:700 .73rem Inter,system-ui,sans-serif}
+.story-choice-interaction button[aria-pressed=true]{background:#f5d493;color:#321f33;border-color:#f5d493}
+.story-choice-interaction button:focus-visible{outline:2px solid #fff4dc;outline-offset:2px}
+.story-choice figcaption{color:#f8e6cf;border-color:#705b80;max-width:none;text-align:left}
+@media(prefers-reduced-motion:reduce){.story-choice-trace{animation:none}}
+@media(orientation:landscape) and (max-height:500px){.story-choice-map{max-height:28dvh}.story-choice-interaction button{min-height:1.6rem}}

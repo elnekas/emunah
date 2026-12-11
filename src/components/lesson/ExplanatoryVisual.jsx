@@ -1,5 +1,6 @@
 import React, { useId } from 'react';
 import './explanatory-visual.css';
+import StoryChoiceVisual from './StoryChoiceVisual';
 
 function Person({x=0,y=0,small=false}) {
   return <g transform={`translate(${x} ${y}) scale(${small ? .7 : 1})`}>
@@ -55,6 +56,7 @@ function ConceptSchematic({paths}) {
 
 export default function ExplanatoryVisual({visual, language, highlight}) {
   const id=useId();
+  if(visual.variant==='story-choice')return <StoryChoiceVisual language={language} />;
   const {title,labels,note}=visual[language] || visual.en;
   const dim=i=>highlight!=null && i!==highlight;
   const loop=visual.variant==='projection';

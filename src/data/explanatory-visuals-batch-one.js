@@ -586,7 +586,7 @@ export const batchOneVisuals = {
     }
   },
   "A03.diagram.7": {
-    "variant": "schematic",
+    "variant": "story-choice",
     "paths": [
       [
         0,
