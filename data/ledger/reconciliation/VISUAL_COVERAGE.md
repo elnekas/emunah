@@ -1,0 +1,339 @@
+# Ledger visual coverage
+
+**Priority:** first. **Owner:** Sparky. **Workstream:** [GitHub #6](https://github.com/elnekas/emunah/issues/6). The recurring task produces and verifies visuals; it is not a status-only reminder.
+
+## What counts
+
+- A teaching point is the unit of work. Its original recording, if available, establishes what was taught and in what order. Locate the actual lesson section by heading and meaning; **beat number is not section ordinal**.
+- Choose what teaches the idea: an explanatory diagram, a concrete illustration, or both. A title, decorative artwork, a list of labels, or a timed slide alone does not count for an explanation. Reuse an existing visual only after checking that it explains this specific point.
+- Check the reading lesson, Lesson Watch, and each applicable full-class Watch occurrence. Use actual spoken anchors and the recording's edit map for highlights, never made-up equal intervals. Verify the public views and both language renderings where offered. If a display is not applicable, explain why; don't mark missing audio, missing art, missing homes or unreviewed intervals as done.
+- One conceptual visual may serve multiple points or appearances if each match is separately checked. If a recording contains a distinct teaching idea absent from the ledger, add a stable key and lesson home first, then its visual; don't merge it away. Inventory-only, interlude, dialogue gaps and repeated passages must be classified rather than quietly counted as visual coverage.
+- For each pass, check ownership on #6, pick unclaimed keys, then record here: point key, the concept explained, asset, matching lesson/section, source ID and original times, test evidence, and remaining appearances. Never include raw transcript dumps, participant information, unpublished private links, or credentials. Keep unclaimed independent points moving when another is blocked.
+
+## Verified so far (December 11)
+
+| Key | Visual and checked appearances | Still open |
+| --- | --- | --- |
+| `A04.B03` / `NV26.B31` | Full cup, water beyond the rim, and why Shalem is not a larger container. Lesson 4 §3 reading view and Lesson Watch; [Native #26 playback](https://ani-mamin.base44.app/?view=sources&source=EMU-NATIVE-2026-10-14-R26&t=2053.71) at ~33:08 edited; eight original-clock cue anchors. | Audit other occurrences before closing the point. |
+| `NV22.b16` | The spies' self-image → assumed judgment → response, with feedback loop. Lesson 12 application and [Native #22 playback](https://ani-mamin.base44.app/?view=sources&source=EMU-NATIVE-2026-07-27-R22&t=1374.42) at ~22:53 edited. | Confirm all applicable appearances and localized UI before closing. |
+| `NV22.b17` | Feeling unworthy → fending for oneself → hostility. Lesson 12 application and the following Native #22 Watch scene, verified via navigation. | Confirm all applicable appearances and localized UI before closing. |
+
+An unchecked row means the complete audit is open, **not** that the point lacks any artwork. The baseline is a ledger snapshot, not a declaration that every recording has been indexed. Add new keys without removing unresolved rows.
+
+## Ledger teaching points (176)
+
+- [ ] `A01.B01`
+- [ ] `A01.B02`
+- [ ] `A01.B03`
+- [ ] `A01.B04`
+- [ ] `A01.B05`
+- [ ] `A01.B06`
+- [ ] `A01.B07`
+- [ ] `A01.B08`
+- [ ] `A02.B01`
+- [ ] `A02.B02`
+- [ ] `A02.B03`
+- [ ] `A02.B04`
+- [ ] `A02.B05`
+- [ ] `A02.B06`
+- [ ] `A02.B07`
+- [ ] `A02.B08`
+- [ ] `A03.B01`
+- [ ] `A03.B02`
+- [ ] `A03.B03`
+- [ ] `A03.B04`
+- [ ] `A03.B05`
+- [ ] `A03.B06`
+- [ ] `A03.B07`
+- [ ] `A03.B08`
+- [ ] `A04.B01`
+- [ ] `A04.B02`
+- [ ] `A04.B03` (first placement verified)
+- [ ] `A04.B04`
+- [ ] `A04.B05`
+- [ ] `A04.B06`
+- [ ] `A04.B07`
+- [ ] `A04.B08`
+- [ ] `A05.B01`
+- [ ] `A05.B02`
+- [ ] `A05.B03`
+- [ ] `A05.B04`
+- [ ] `A05.B05`
+- [ ] `A05.B06`
+- [ ] `A05.B07`
+- [ ] `A05.B08`
+- [ ] `A06.B01`
+- [ ] `A06.B02`
+- [ ] `A06.B03`
+- [ ] `A06.B04`
+- [ ] `A06.B05`
+- [ ] `A06.B06`
+- [ ] `A06.B07`
+- [ ] `A06.B08`
+- [ ] `A07.B01`
+- [ ] `A07.B02`
+- [ ] `A07.B03`
+- [ ] `A07.B04`
+- [ ] `A07.B05`
+- [ ] `A07.B06`
+- [ ] `A07.B07`
+- [ ] `A07.B08`
+- [ ] `A07.B09`
+- [ ] `A08.B01`
+- [ ] `A08.B02`
+- [ ] `A08.B03`
+- [ ] `A08.B04`
+- [ ] `A08.B05`
+- [ ] `A08.B06`
+- [ ] `A08.B07`
+- [ ] `A08.B08`
+- [ ] `A09.B01`
+- [ ] `A09.B02`
+- [ ] `A09.B03`
+- [ ] `A09.B04`
+- [ ] `A09.B05`
+- [ ] `A09.B06`
+- [ ] `A09.B07`
+- [ ] `A09.B08`
+- [ ] `A10.B01`
+- [ ] `A10.B02`
+- [ ] `A10.B03`
+- [ ] `A10.B04`
+- [ ] `A10.B05`
+- [ ] `A10.B06`
+- [ ] `A10.B07`
+- [ ] `A10.B08`
+- [ ] `A11.B01`
+- [ ] `A11.B02`
+- [ ] `A11.B03`
+- [ ] `A11.B04`
+- [ ] `A11.B05`
+- [ ] `A11.B06`
+- [ ] `A11.B07`
+- [ ] `A11.B08`
+- [ ] `A12.B01`
+- [ ] `A12.B02`
+- [ ] `A12.B03`
+- [ ] `A12.B04`
+- [ ] `A12.B05`
+- [ ] `A12.B06`
+- [ ] `A12.B07`
+- [ ] `A12.B08`
+- [ ] `A12.B09`
+- [ ] `A12.B10`
+- [ ] `A13.B01`
+- [ ] `A13.B02`
+- [ ] `A13.B03`
+- [ ] `A13.B04`
+- [ ] `A13.B05`
+- [ ] `A13.B06`
+- [ ] `A13.B07`
+- [ ] `A13.B08`
+- [ ] `A13.B09`
+- [ ] `A14.B01`
+- [ ] `A14.B02`
+- [ ] `A14.B03`
+- [ ] `A14.B04`
+- [ ] `A14.B05`
+- [ ] `A14.B06`
+- [ ] `A14.B07`
+- [ ] `A14.B08`
+- [ ] `A15.B01`
+- [ ] `A15.B02`
+- [ ] `A15.B03`
+- [ ] `A15.B04`
+- [ ] `A15.B05`
+- [ ] `A15.B06`
+- [ ] `A15.B07`
+- [ ] `A15.B08`
+- [ ] `A15.B09`
+- [ ] `A15.B10`
+- [ ] `A16.B01`
+- [ ] `A16.B02`
+- [ ] `A16.B03`
+- [ ] `A16.B04`
+- [ ] `A16.B05`
+- [ ] `A16.B06`
+- [ ] `A16.B07`
+- [ ] `A16.B08`
+- [ ] `A17.B01`
+- [ ] `A17.B02`
+- [ ] `A17.B03`
+- [ ] `A17.B04`
+- [ ] `A17.B05`
+- [ ] `A17.B06`
+- [ ] `A17.B07`
+- [ ] `A17.B08`
+- [ ] `A17.B09`
+- [ ] `A18.B01`
+- [ ] `A18.B02`
+- [ ] `A18.B03`
+- [ ] `A18.B04`
+- [ ] `A18.B05`
+- [ ] `A18.B06`
+- [ ] `A18.B07`
+- [ ] `A18.B08`
+- [ ] `A18.B09`
+- [ ] `A18.B10`
+- [ ] `A18.B11`
+- [ ] `A19.B01`
+- [ ] `A19.B02`
+- [ ] `A19.B03`
+- [ ] `A19.B04`
+- [ ] `A19.B05`
+- [ ] `A19.B06`
+- [ ] `A19.B07`
+- [ ] `A19.B08`
+- [ ] `A19.B09`
+- [ ] `A19.B10`
+- [ ] `A20.B01`
+- [ ] `A20.B02`
+- [ ] `A20.B03`
+- [ ] `A20.B04`
+- [ ] `A20.B05`
+- [ ] `A20.B06`
+- [ ] `A20.B07`
+- [ ] `A20.B08`
+- [ ] `A20.B09`
+- [ ] `A20.B10`
+- [ ] `A20.B11`
+- [ ] `A20.B12`
+
+## Additional lesson applications (63 placements)
+
+- [ ] `NV22.b07` in A01
+- [ ] `NV22.b08` in A01
+- [ ] `NV22.b11` in A01
+- [ ] `NV26.B05` in A01
+- [ ] `DAAT.E02` in A02
+- [ ] `DAAT.R01` in A02
+- [ ] `NV26.B19` in A03
+- [ ] `NV26.B21` in A03
+- [ ] `NV26.B22` in A03
+- [ ] `NV26.B16` in A04
+- [ ] `NV26.B27` in A04
+- [ ] `NV26.B31` in A04 (first placement verified)
+- [ ] `NV26.B33` in A04
+- [ ] `NV26.B35` in A04
+- [ ] `DAAT.E01` in A05
+- [ ] `Native-36.v07` in A05
+- [ ] `R56.C01` in A05
+- [ ] `R56.C07` in A05
+- [ ] `R56.C08` in A05
+- [ ] `R43.C04` in A06
+- [ ] `Catalog-48.v05` in A08
+- [ ] `Catalog-48.v08` in A08
+- [ ] `Native-35.v10` in A08
+- [ ] `Native-35.v14` in A08
+- [ ] `Native-35.v15-gift` in A08
+- [ ] `Native-35.v21` in A09
+- [ ] `Native-38.v07` in A09
+- [ ] `Native-38.v09` in A09
+- [ ] `Native-38.v16` in A09
+- [ ] `Native-38.v18` in A09
+- [ ] `R56.C10` in A11
+- [ ] `R56.C12` in A11
+- [ ] `R56.C13` in A11
+- [ ] `NV22.b16` in A12 (first placement verified)
+- [ ] `NV22.b17` in A12 (first placement verified)
+- [ ] `R56.C11` in A13
+- [ ] `R54.C01` in A14
+- [ ] `R54.C02` in A14
+- [ ] `R54.C03` in A14
+- [ ] `R54.C04` in A14
+- [ ] `R54.C05` in A14
+- [ ] `R54.C06` in A14
+- [ ] `R54.C07` in A14
+- [ ] `R54.C08` in A14
+- [ ] `R54.C09` in A14
+- [ ] `R56.C03` in A14
+- [ ] `R56.C04` in A14
+- [ ] `R56.C05` in A14
+- [ ] `R56.C06` in A14
+- [ ] `R56.C09` in A14
+- [ ] `Catalog-48.v07` in A15
+- [ ] `Catalog-48.v17` in A15
+- [ ] `Catalog-48.v18` in A15
+- [ ] `Catalog-48.v19` in A15
+- [ ] `Native-35.v18` in A15
+- [ ] `Native-35.v19` in A15
+- [ ] `NV22.b15` in A15
+- [ ] `R43.C01` in A16
+- [ ] `R43.C02` in A16
+- [ ] `R43.C03` in A16
+- [ ] `T22.C01` in A18
+- [ ] `T22.C02` in A18
+- [ ] `R56.C02` in S01
+
+## Source Library occurrence audit (68 catalogue rows)
+
+Close a recording only when all teaching scenes are accounted for and tested. T14 shares audio with T13 and still needs a display check.
+
+- [ ] `T01` — needs full spoken-order audit
+- [ ] `T02` — needs full spoken-order audit
+- [ ] `T03` — needs full spoken-order audit
+- [ ] `T04` — needs full spoken-order audit
+- [ ] `T05` — needs full spoken-order audit
+- [ ] `T06` — needs full spoken-order audit
+- [ ] `T07` — needs full spoken-order audit
+- [ ] `T08` — needs full spoken-order audit
+- [ ] `T09` — needs full spoken-order audit
+- [ ] `T10` — needs full spoken-order audit
+- [ ] `T11` — needs full spoken-order audit
+- [ ] `T12` — needs full spoken-order audit
+- [ ] `T13` — needs full spoken-order audit
+- [ ] `T14` — needs full spoken-order audit
+- [ ] `T15` — needs full spoken-order audit
+- [ ] `T16` — needs full spoken-order audit
+- [ ] `T17` — needs full spoken-order audit
+- [ ] `T18` — needs full spoken-order audit
+- [ ] `T19` — needs full spoken-order audit
+- [ ] `T20` — needs full spoken-order audit
+- [ ] `T21` — needs full spoken-order audit
+- [ ] `T22` — spoken-order draft: 27 identified teaching scenes
+- [ ] `T23` — needs full spoken-order audit
+- [ ] `T24` — needs full spoken-order audit
+- [ ] `T25` — needs full spoken-order audit
+- [ ] `T26` — needs full spoken-order audit
+- [ ] `T27` — needs full spoken-order audit
+- [ ] `T28` — needs full spoken-order audit
+- [ ] `T29` — needs full spoken-order audit
+- [ ] `T30` — needs full spoken-order audit
+- [ ] `T31` — needs full spoken-order audit
+- [ ] `T32` — needs full spoken-order audit
+- [ ] `T33` — needs full spoken-order audit
+- [ ] `T34` — needs full spoken-order audit
+- [ ] `T35` — needs full spoken-order audit
+- [ ] `T36` — needs full spoken-order audit
+- [ ] `T37` — needs full spoken-order audit
+- [ ] `T38` — needs full spoken-order audit
+- [ ] `T39` — needs full spoken-order audit
+- [ ] `EMU-NATIVE-2026-11-03-R36` — spoken-order draft: 19 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-11-04-R38` — spoken-order draft: 19 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-11-03-R35` — spoken-order draft: 21 identified teaching scenes
+- [ ] `EMU-DRIVE-CATALOG-48` — spoken-order draft: 18 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-07-27-R22` — spoken-order draft: 20 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-10-28-R31` — spoken-order draft: 19 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-10-14-R26` — spoken-order draft: 34 identified teaching scenes
+- [ ] `EMU-NATIVE-2026-11-04-R37` — spoken-order draft: 39 identified teaching scenes
+- [ ] `EMU-L26-R040` — needs full spoken-order audit
+- [ ] `EMU-L26-R041` — needs full spoken-order audit
+- [ ] `EMU-L26-R042` — needs full spoken-order audit
+- [ ] `EMU-L26-R043` — spoken-order draft: 35 identified teaching scenes
+- [ ] `EMU-L26-R044` — needs full spoken-order audit
+- [ ] `EMU-L26-R045` — needs full spoken-order audit
+- [ ] `EMU-L26-R046` — needs full spoken-order audit
+- [ ] `EMU-L26-R047` — needs full spoken-order audit
+- [ ] `EMU-L26-R049` — needs full spoken-order audit
+- [ ] `EMU-L26-R050` — needs full spoken-order audit
+- [ ] `EMU-L26-R051` — needs full spoken-order audit
+- [ ] `EMU-L26-R052` — needs full spoken-order audit
+- [ ] `EMU-L26-R053` — needs full spoken-order audit
+- [ ] `EMU-L26-R054` — spoken-order draft: 36 identified teaching scenes
+- [ ] `EMU-L26-R055` — needs full spoken-order audit
+- [ ] `EMU-L26-R056` — spoken-order draft: 38 identified teaching scenes
+- [ ] `EMU-L26-R057` — needs full spoken-order audit
+- [ ] `EMU-L26-R058` — needs full spoken-order audit
+- [ ] `EMU-L26-R059` — needs full spoken-order audit
+- [ ] `EMU-L26-R060` — needs full spoken-order audit
+- [ ] `EMU-L26-R061` — needs full spoken-order audit
