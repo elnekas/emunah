@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <rect x="120" y="200" width="560" height="580" rx="16" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="400" y1="200" x2="400" y2="780" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.25"/>
+  <line x1="400" y1="650" x2="295" y2="490" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="400" y1="650" x2="505" y2="490" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="295" y1="490" x2="225" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="295" y1="490" x2="360" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="505" y1="490" x2="440" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="505" y1="490" x2="575" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+        
+  <polyline points="400,650 505,490 575,340" fill="none" stroke="#C99A3B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="575" cy="340" r="22" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+            
+  <circle cx="400" cy="650" r="16" fill="#1B2A4A"/>
+  <circle cx="295" cy="490" r="14" fill="#1B2A4A"/>
+  <circle cx="505" cy="490" r="14" fill="#1B2A4A"/>
+  <circle cx="225" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="360" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="440" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="575" cy="340" r="14" fill="#3A6B62"/>
+        
+  <rect x="920" y="200" width="560" height="580" rx="16" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1200" y1="200" x2="1200" y2="780" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.25"/>
+  <line x1="1200" y1="650" x2="1095" y2="490" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1200" y1="650" x2="1305" y2="490" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1095" y1="490" x2="1025" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1095" y1="490" x2="1160" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1305" y1="490" x2="1240" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1305" y1="490" x2="1375" y2="340" stroke="#1B2A4A" stroke-width="4"/>
+        
+  <polyline points="1200,650 1095,490 1025,340" fill="none" stroke="#C99A3B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1025" cy="340" r="22" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+            
+  <circle cx="1200" cy="650" r="16" fill="#1B2A4A"/>
+  <circle cx="1095" cy="490" r="14" fill="#1B2A4A"/>
+  <circle cx="1305" cy="490" r="14" fill="#1B2A4A"/>
+  <circle cx="1025" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="1160" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="1240" cy="340" r="14" fill="#3A6B62"/>
+  <circle cx="1375" cy="340" r="14" fill="#3A6B62"/>
+        
+  <path d="M 700 490 L 900 490" fill="none" stroke="#3A6B62" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#arrow-sage)"/>
+        
+</svg>

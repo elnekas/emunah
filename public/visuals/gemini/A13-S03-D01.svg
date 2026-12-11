@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A4A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#3A6B62" stop-opacity="0.72"/>
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Left Courtyard (Familiar enclosure) -->
+  <rect x="140" y="180" width="540" height="640" rx="12" fill="#7A8499" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Broken outer barrier / fallen gate bar -->
+  <line x1="680" y1="180" x2="680" y2="360" stroke="#1B2A4A" stroke-width="14" stroke-linecap="round"/>
+  <line x1="680" y1="640" x2="680" y2="820" stroke="#1B2A4A" stroke-width="14" stroke-linecap="round"/>
+  <!-- Fallen bar lying diagonally on the ground -->
+  <rect x="695" y="675" width="160" height="18" rx="4" fill="#B44C3A" fill-opacity="0.85" transform="rotate(24 695 675)"/>
+
+  <!-- Open threshold glow -->
+  <rect x="660" y="360" width="110" height="280" fill="#C99A3B" fill-opacity="0.22"/>
+  <line x1="680" y1="360" x2="680" y2="640" stroke="#C99A3B" stroke-width="4" stroke-dasharray="10 6"/>
+
+  <!-- Majority staying inside (cluster of quiet seated/anchored figures) -->
+  <g fill="#7A8499" stroke="#1B2A4A" stroke-width="2.5">
+    <circle cx="290" cy="340" r="24"/><path d="M 255 415 Q 290 385 325 415 L 330 470 L 250 470 Z"/>
+    <circle cx="385" cy="380" r="24"/><path d="M 350 455 Q 385 425 420 455 L 425 510 L 345 510 Z"/>
+    <circle cx="265" cy="545" r="24"/><path d="M 230 620 Q 265 590 300 620 L 305 675 L 225 675 Z"/>
+    <circle cx="375" cy="585" r="24"/><path d="M 340 660 Q 375 630 410 660 L 415 715 L 335 715 Z"/>
+    <circle cx="485" cy="480" r="24"/><path d="M 450 555 Q 485 525 520 555 L 525 610 L 445 610 Z"/>
+  </g>
+  <!-- Subtle anchor loop holding the staying option -->
+  <path d="M 540 500 Q 595 500 595 585 Q 595 660 510 660" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Right Open Expanse -->
+  <path d="M 770 500 L 1400 500" stroke="#C99A3B" stroke-width="5" stroke-dasharray="14 8" marker-end="url(#arrowGold)"/>
+  <ellipse cx="1160" cy="500" rx="280" ry="220" fill="url(#warmGlow)"/>
+
+  <!-- Single person's deliberate crossing -->
+  <g>
+    <circle cx="885" cy="435" r="34" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 845 480 Q 885 462 925 480 L 940 590 L 905 590 L 892 525 L 870 595 L 835 595 Z" fill="#1B2A4A"/>
+    <!-- Forward stride line -->
+    <path d="M 610 500 Q 750 500 830 500" fill="none" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrowGold)"/>
+  </g>
+
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Left: How the world works (orderly interlocking system) -->
+  <rect x="110" y="160" width="600" height="680" rx="24" fill="#FFFFFF" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="340" cy="430" r="120" fill="none" stroke="#1B2A4A" stroke-width="6" stroke-dasharray="22 14"/>
+  <circle cx="340" cy="430" r="70" fill="#7A8499" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="515" cy="575" r="85" fill="none" stroke="#3A6B62" stroke-width="6" stroke-dasharray="18 12"/>
+  <circle cx="515" cy="575" r="42" fill="#3A6B62" fill-opacity="0.2" stroke="#3A6B62" stroke-width="3"/>
+  <!-- Divider: orderly description does not close off relationship -->
+  <line x1="800" y1="220" x2="800" y2="780" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 10"/>
+  <!-- Right: What it means to have a share (open relational bridge) -->
+  <rect x="890" y="160" width="600" height="680" rx="24" fill="#C99A3B" fill-opacity="0.09" stroke="#C99A3B" stroke-width="3"/>
+  <path d="M 1010 620 C 1010 380, 1370 380, 1370 620" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  <circle cx="1190" cy="450" r="44" fill="#C99A3B" fill-opacity="0.35" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="1050" cy="620" r="28" fill="#1B2A4A"/>
+  <path d="M 1085 620 C 1150 560, 1230 560, 1295 620" fill="none" stroke="#3A6B62" stroke-width="5" marker-end="url(#arr-sage)"/>
+</svg>

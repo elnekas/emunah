@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Outlined Creation Field (physical + spiritual as two ends of one dimension) -->
+  <rect x="130" y="300" width="1340" height="580" rx="22" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+
+  <!-- Left end: Measurable objects -->
+  <g transform="translate(380, 540)">
+    <rect x="-70" y="-70" width="140" height="140" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+    <rect x="-130" y="95" width="260" height="28" rx="4" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3"/>
+  </g>
+
+  <!-- Right end: Abstract ideas -->
+  <g transform="translate(1220, 540)">
+    <polygon points="0,-85 80,65 -80,65" fill="none" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="0" cy="15" r="42" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="6,5"/>
+  </g>
+
+  <!-- Single dimension spectrum bar -->
+  <line x1="380" y1="770" x2="1220" y2="770" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="380,770 400,760 400,780" fill="#1B2A4A"/>
+  <polygon points="1220,770 1200,760 1200,780" fill="#3A6B62"/>
+
+  <!-- Shared dependence arrows pointing upward BEYOND the creation field (no 3rd rung) -->
+  <line x1="450" y1="295" x2="730" y2="165" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8,6"/>
+  <line x1="800" y1="295" x2="800" y2="165" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8,6"/>
+  <line x1="1150" y1="295" x2="870" y2="165" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8,6"/>
+
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Wider question frame (outside the simulation/world) -->
+  <rect x="140" y="110" width="1320" height="780" rx="28" fill="#C99A3B" fill-opacity="0.09" stroke="#C99A3B" stroke-width="4" stroke-dasharray="12 8"/>
+  <!-- Inner world / simulation model -->
+  <rect x="310" y="240" width="980" height="480" rx="20" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Process unfolding inside the world (curve + nodes) -->
+  <path d="M 410 590 C 560 590, 620 480, 770 460 C 920 440, 1020 350, 1170 330" fill="none" stroke="#3A6B62" stroke-width="6" marker-end="url(#arr-sage)"/>
+  <circle cx="410" cy="590" r="24" fill="#3A6B62" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="770" cy="460" r="24" fill="#3A6B62" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="1170" cy="330" r="28" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Sustaining arrows from outside the model -->
+  <line x1="800" y1="880" x2="800" y2="735" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+  <line x1="520" y1="880" x2="520" y2="735" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <line x1="1080" y1="880" x2="1080" y2="735" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+</svg>

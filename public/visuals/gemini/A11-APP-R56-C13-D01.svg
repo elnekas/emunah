@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Upper node: Human judgment (with visible imperfection notch) -->
+  <circle cx="520" cy="370" r="145" fill="#B44C3A" fill-opacity="0.1" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 605 265 L 570 320 L 620 345" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Lower-right node: Careful review & responsibility -->
+  <circle cx="1080" cy="610" r="145" fill="#3A6B62" fill-opacity="0.12" stroke="#3A6B62" stroke-width="4"/>
+  <circle cx="1065" cy="595" r="48" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1100" y1="630" x2="1145" y2="675" stroke="#1B2A4A" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Connecting continuous review loop -->
+  <path d="M 665 350 C 890 320, 1080 370, 1095 455" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <polygon points="1080,445 1096,472 1110,444" fill="#C99A3B"/>
+  <path d="M 935 630 C 710 660, 520 610, 505 525" fill="none" stroke="#1B2A4A" stroke-width="5"/>
+  <polygon points="490,535 504,508 520,534" fill="#1B2A4A"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Narrow Ravine (Left) -->
+  <polygon points="100,150 380,320 380,440 100,400" fill="#1B2A4A" fill-opacity="0.85"/>
+  <polygon points="100,850 380,680 380,560 100,600" fill="#1B2A4A" fill-opacity="0.85"/>
+  <path d="M 120 500 L 500 500" stroke="#C99A3B" stroke-width="6"/>
+
+  <!-- Compass & Held Gesture Pause (Center-Left) -->
+  <circle cx="560" cy="500" r="64" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="560" cy="500" r="46" fill="none" stroke="#C99A3B" stroke-width="2.5"/>
+  <polygon points="560,458 574,500 560,492 546,500" fill="#B44C3A"/>
+  <polygon points="560,542 574,500 560,508 546,500" fill="#1B2A4A"/>
+  <!-- Pause / held gesture bars -->
+  <rect x="478" y="476" width="10" height="48" rx="3" fill="#3A6B62"/>
+  <rect x="494" y="476" width="10" height="48" rx="3" fill="#3A6B62"/>
+
+  <!-- Wandering aimless route (Top-Right) -->
+  <path d="M 624 480 Q 740 310 860 390 T 1040 270 T 1220 360 T 1360 250" fill="none" stroke="#7A8499" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Chosen purposeful route to destination (Bottom-Right / Center-Right) -->
+  <path d="M 624 515 Q 860 560 1280 650" fill="none" stroke="#C99A3B" stroke-width="7" marker-end="url(#arrowGold)"/>
+  <circle cx="1340" cy="660" r="54" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="1340" cy="660" r="18" fill="#1B2A4A"/>
+
+</svg>

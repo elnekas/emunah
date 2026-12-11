@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <rect x="80" y="100" width="1440" height="800" rx="18" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3"/>
+
+  <!-- Left: Receiving the gift (Shabbat candles & loaf) -->
+  <g transform="translate(420, 480)">
+    <circle cx="0" cy="0" r="170" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+    <!-- Two Shabbat candles -->
+    <rect x="-45" y="-30" width="22" height="105" rx="3" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="23" y="-30" width="22" height="105" rx="3" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M -34 -35 C -44 -55, -34 -75, -34 -75 C -34 -75, -24 -55, -34 -35 Z" fill="#C99A3B"/>
+    <path d="M 34 -35 C 24 -55, 34 -75, 34 -75 C 34 -75, 44 -55, 34 -35 Z" fill="#C99A3B"/>
+  </g>
+
+  <!-- Connecting Sightline / Recognition Ribbon -->
+  <path d="M 600 480 C 740 420, 860 420, 1000 480" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <polygon points="1000,480 978,478 988,495" fill="#3A6B62"/>
+
+  <!-- Right: Recognizing the Giver's care -->
+  <g transform="translate(1180, 480)">
+    <circle cx="0" cy="0" r="170" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <!-- Open hands / heart-like geometric care emblem -->
+    <path d="M -60 15 C -60 -45, 0 -45, 0 -5 C 0 -45, 60 -45, 60 15 C 60 65, 0 95, 0 95 C 0 95, -60 65, -60 15 Z"
+          fill="#C99A3B" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="3.5"/>
+  </g>
+
+  <!-- Hidden reward box (muted corner note) -->
+  <rect x="1280" y="750" width="180" height="90" rx="8" fill="#F7F2E7" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="6,5"/>
+
+</svg>

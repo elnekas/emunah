@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="shared_horizon">
+    <path d="M 1220 120 C 1340 350, 1340 650, 1220 880 L 1480 880 L 1480 120 Z" fill="#C99A3B" fill-opacity="0.16"/>
+    <path d="M 1220 120 C 1340 350, 1340 650, 1220 880" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  </g>
+  <g id="historical_routes" fill="none" stroke-linecap="round">
+    <path d="M 180 500 C 420 260, 860 220, 1310 300" stroke="#3A6B62" stroke-width="6"/>
+    <path d="M 180 500 C 460 440, 740 540, 1020 480 C 1140 455, 1230 470, 1320 495" stroke="#1B2A4A" stroke-width="5"/>
+    <path d="M 180 500 C 320 690, 480 780, 560 660 C 620 570, 680 820, 860 790 C 1020 760, 1150 690, 1300 680" stroke="#B44C3A" stroke-width="5"/>
+  </g>
+  <g id="route_markers">
+    <circle cx="180" cy="500" r="28" fill="#1B2A4A" stroke="#C99A3B" stroke-width="4.5"/>
+    <circle cx="720" cy="255" r="14" fill="#3A6B62"/>
+    <circle cx="760" cy="500" r="14" fill="#1B2A4A"/>
+    <circle cx="560" cy="660" r="14" fill="#B44C3A"/>
+    <circle cx="860" cy="790" r="14" fill="#B44C3A"/>
+    <circle cx="1310" cy="300" r="16" fill="#C99A3B" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="1320" cy="495" r="16" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="1300" cy="680" r="16" fill="#C99A3B" stroke="#B44C3A" stroke-width="3.5"/>
+  </g>
+</svg>

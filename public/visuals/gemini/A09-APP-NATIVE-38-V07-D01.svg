@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <line x1="800" y1="140" x2="800" y2="860" stroke="#7A8499" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+  <!-- Left: Flavor preference (horizontal equal options) -->
+  <circle cx="280" cy="460" r="70" fill="#B44C3A" opacity="0.3" stroke="#B44C3A" stroke-width="4"/>
+  <circle cx="520" cy="460" r="70" fill="#C99A3B" opacity="0.3" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="250" y1="580" x2="550" y2="580" stroke="#7A8499" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="400" cy="580" r="14" fill="#1B2A4A"/>
+  <!-- Right: Weighing a commitment (vertical plumb-line & balance beam) -->
+  <line x1="1200" y1="240" x2="1200" y2="720" stroke="#1B2A4A" stroke-width="5"/>
+  <polygon points="1200,750 1180,710 1220,710" fill="#1B2A4A"/>
+  <!-- Balance beam with commitment weight -->
+  <line x1="1010" y1="420" x2="1390" y2="380" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1010" cy="470" r="42" fill="#C99A3B" opacity="0.35" stroke="#C99A3B" stroke-width="3"/>
+  <rect x="1340" y="420" width="100" height="100" rx="12" fill="#3A6B62" opacity="0.85"/>
+
+</svg>

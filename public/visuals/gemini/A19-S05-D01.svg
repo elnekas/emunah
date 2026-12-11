@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="panels">
+    <rect x="100" y="120" width="440" height="760" rx="22" fill="#EAE0CC" fill-opacity="0.55" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="620" y="120" width="880" height="760" rx="22" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+  <g id="gravity_trajectory">
+    <line x1="320" y1="210" x2="320" y2="790" stroke="#1B2A4A" stroke-width="4" stroke-dasharray="10 8"/>
+    <line x1="295" y1="330" x2="345" y2="330" stroke="#7A8499" stroke-width="2.5"/>
+    <line x1="295" y1="470" x2="345" y2="470" stroke="#7A8499" stroke-width="2.5"/>
+    <line x1="295" y1="610" x2="345" y2="610" stroke="#7A8499" stroke-width="2.5"/>
+    <polygon points="320,810 306,775 334,775" fill="#1B2A4A"/>
+    <circle cx="320" cy="210" r="28" fill="#1B2A4A"/>
+  </g>
+  <g id="concealment_room">
+    <circle cx="1060" cy="500" r="320" fill="#7A8499" fill-opacity="0.12" stroke="#7A8499" stroke-width="3" stroke-dasharray="14 10"/>
+    <circle cx="1060" cy="500" r="220" fill="#C99A3B" fill-opacity="0.06" stroke="#7A8499" stroke-width="2" stroke-dasharray="8 8"/>
+  </g>
+  <g id="real_movement_paths" fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M 1060 500 C 1020 360, 920 260, 820 220" stroke="#3A6B62"/>
+    <polygon points="810,216 838,215 827,238" fill="#3A6B62"/>
+    <path d="M 1060 500 C 1150 400, 1260 360, 1360 360" stroke="#C99A3B"/>
+    <polygon points="1374,360 1348,348 1348,372" fill="#C99A3B"/>
+    <path d="M 1060 500 C 1100 620, 1180 710, 1280 760" stroke="#B44C3A"/>
+    <polygon points="1292,766 1274,743 1263,765" fill="#B44C3A"/>
+  </g>
+  <g id="person_in_arena">
+    <circle cx="1060" cy="500" r="42" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="1060" cy="488" r="12" fill="#1B2A4A"/>
+    <path d="M 1038 522 C 1038 506, 1082 506, 1082 522" fill="#1B2A4A"/>
+  </g>
+</svg>

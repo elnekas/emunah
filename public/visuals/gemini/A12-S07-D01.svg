@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left: Welcome refuge from drought -->
+  <rect x="130" y="170" width="580" height="660" rx="18" fill="#C99A3B" fill-opacity="0.08" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Doorway & warm refuge -->
+  <path d="M 330 730 L 330 430 A 90 90 0 0 1 510 430 L 510 730" fill="#3A6B62" fill-opacity="0.15" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="420" cy="590" r="24" fill="#1B2A4A"/>
+
+  <!-- Right: Same doorway angle, walls closing inward -->
+  <rect x="890" y="170" width="580" height="660" rx="18" fill="#B44C3A" fill-opacity="0.08" stroke="#1B2A4A" stroke-width="3.5"/>
+  <path d="M 1090 730 L 1090 430 A 90 90 0 0 1 1270 430 L 1270 730" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Pressing inward walls -->
+  <polygon points="890,170 1110,270 1110,730 890,830" fill="#B44C3A" fill-opacity="0.22" stroke="#B44C3A" stroke-width="4"/>
+  <polygon points="1470,170 1250,270 1250,730 1470,830" fill="#B44C3A" fill-opacity="0.22" stroke="#B44C3A" stroke-width="4"/>
+  <circle cx="1180" cy="590" r="24" fill="#1B2A4A"/>
+</svg>

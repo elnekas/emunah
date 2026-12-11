@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Doorway 1: Crowding someone out -->
+  <rect x="170" y="260" width="300" height="480" rx="16" fill="none" stroke="#1B2A4A" stroke-width="5"/>
+  <ellipse cx="290" cy="540" rx="100" ry="170" fill="#B44C3A" opacity="0.85"/>
+  <circle cx="435" cy="580" r="24" fill="#7A8499"/>
+  <rect x="422" y="610" width="26" height="90" rx="8" fill="#7A8499"/>
+  <!-- Doorway 2: Healthy boundaries (both distinct people present) -->
+  <rect x="650" y="260" width="300" height="480" rx="16" fill="#C99A3B" opacity="0.08" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="740" cy="440" r="34" fill="#1B2A4A"/>
+  <rect x="712" y="485" width="56" height="170" rx="16" fill="#1B2A4A"/>
+  <circle cx="860" cy="440" r="34" fill="#3A6B62"/>
+  <rect x="832" y="485" width="56" height="170" rx="16" fill="#3A6B62"/>
+  <line x1="800" y1="390" x2="800" y2="680" stroke="#C99A3B" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- Doorway 3: Disappearing altogether (erasure) -->
+  <rect x="1130" y="260" width="300" height="480" rx="16" fill="none" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="1220" cy="440" r="34" fill="#1B2A4A"/>
+  <rect x="1192" y="485" width="56" height="170" rx="16" fill="#1B2A4A"/>
+  <circle cx="1340" cy="440" r="34" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+  <rect x="1312" y="485" width="56" height="170" rx="16" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Three textual doors converging on one central question -->
+  <g id="doors">
+    <!-- Door 1: Intimate speech -->
+    <path d="M 190 360 L 190 160 A 90 90 0 0 1 370 160 L 370 360 Z" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 215 360 L 215 170 A 65 65 0 0 1 345 170 L 345 360" fill="none" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="255" cy="230" r="18" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="305" cy="230" r="18" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 273 230 L 287 230" stroke="#C99A3B" stroke-width="4" stroke-dasharray="4 3"/>
+    <!-- Open drawer under Door 1 -->
+    <rect x="200" y="375" width="160" height="44" rx="6" fill="#8AB5AC" fill-opacity="0.35" stroke="#3A6B62" stroke-width="3"/>
+    <circle cx="280" cy="397" r="6" fill="#C99A3B"/>
+
+    <!-- Door 2: Unseeable Face (veiled threshold) -->
+    <path d="M 710 360 L 710 160 A 90 90 0 0 1 890 160 L 890 360 Z" fill="#1B2A4A" fill-opacity="0.08" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 740 340 L 740 180 A 60 60 0 0 1 860 180 L 860 340" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6"/>
+    <line x1="745" y1="230" x2="855" y2="230" stroke="#B44C3A" stroke-width="4"/>
+    <line x1="745" y1="255" x2="855" y2="255" stroke="#B44C3A" stroke-width="3" stroke-opacity="0.6"/>
+    <!-- Open drawer under Door 2 -->
+    <rect x="720" y="375" width="160" height="44" rx="6" fill="#D98A7C" fill-opacity="0.25" stroke="#B44C3A" stroke-width="3"/>
+    <circle cx="800" cy="397" r="6" fill="#B44C3A"/>
+
+    <!-- Door 3: Communal pilgrimage -->
+    <path d="M 1230 360 L 1230 160 A 90 90 0 0 1 1410 160 L 1410 360 Z" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 1255 360 L 1255 170 A 65 65 0 0 1 1385 170 L 1385 360" fill="none" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="1290" cy="270" r="10" fill="#1B2A4A"/>
+    <circle cx="1320" cy="255" r="12" fill="#3A6B62"/>
+    <circle cx="1350" cy="270" r="10" fill="#1B2A4A"/>
+    <path d="M 1275 315 Q 1320 290 1365 315" fill="none" stroke="#C99A3B" stroke-width="3"/>
+    <!-- Open drawer under Door 3 -->
+    <rect x="1240" y="375" width="160" height="44" rx="6" fill="#8AB5AC" fill-opacity="0.35" stroke="#3A6B62" stroke-width="3"/>
+    <circle cx="1320" cy="397" r="6" fill="#C99A3B"/>
+  </g>
+
+  <!-- Converging lines to central question lens -->
+  <path d="M 280 420 Q 520 500 755 505" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="7 5"/>
+  <line x1="800" y1="420" x2="800" y2="465" stroke="#B44C3A" stroke-width="3" stroke-dasharray="7 5"/>
+  <path d="M 1320 420 Q 1080 500 845 505" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="800" cy="510" r="46" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="800" cy="510" r="32" fill="#E6C77A" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="2.5"/>
+
+  <!-- Divider to tandem steps below -->
+  <line x1="160" y1="600" x2="1440" y2="600" stroke="#E3D8C3" stroke-width="3"/>
+
+  <!-- Step 1: Ramchal on exercised agency -->
+  <g id="ramchal-step">
+    <rect x="200" y="650" width="520" height="230" rx="16" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="310" cy="765" r="54" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <path d="M 280 785 Q 310 735 340 765 T 355 745" fill="none" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="310" cy="765" r="10" fill="#3A6B62"/>
+    <line x1="390" y1="735" x2="670" y2="735" stroke="#1B2A4A" stroke-width="3" stroke-opacity="0.35"/>
+    <line x1="390" y1="775" x2="640" y2="775" stroke="#3A6B62" stroke-width="4"/>
+    <line x1="390" y1="815" x2="590" y2="815" stroke="#C99A3B" stroke-width="3" stroke-opacity="0.7"/>
+  </g>
+
+  <!-- Tandem connector (not substitution) -->
+  <path d="M 730 765 L 870 765" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="800" cy="765" r="14" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+
+  <!-- Step 2: Rabbi Natan on angels' objection -->
+  <g id="rabbi-natan-step">
+    <rect x="880" y="650" width="520" height="230" rx="16" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Twin wing arcs + balance -->
+    <path d="M 960 790 Q 980 715 1030 735" fill="none" stroke="#7A8499" stroke-width="4"/>
+    <path d="M 1090 790 Q 1070 715 1020 735" fill="none" stroke="#7A8499" stroke-width="4"/>
+    <line x1="975" y1="805" x2="1075" y2="805" stroke="#B44C3A" stroke-width="4"/>
+    <circle cx="1025" cy="765" r="12" fill="#C99A3B"/>
+    <line x1="1130" y1="735" x2="1360" y2="735" stroke="#1B2A4A" stroke-width="3" stroke-opacity="0.35"/>
+    <line x1="1130" y1="775" x2="1330" y2="775" stroke="#B44C3A" stroke-width="4"/>
+    <line x1="1130" y1="815" x2="1290" y2="815" stroke="#C99A3B" stroke-width="3" stroke-opacity="0.7"/>
+  </g>
+</svg>

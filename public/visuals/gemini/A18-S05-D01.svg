@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Outer Boundary: Current Environment (Changeable / Practical Protections) -->
+    <rect x="180" y="130" width="1240" height="740" rx="48" fill="#3A6B62" fill-opacity="0.08" stroke="#3A6B62" stroke-width="4"/>
+    <!-- External Action Nodes on Outer Ring -->
+    <circle cx="1420" cy="360" r="38" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="1420" cy="640" r="38" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3.5"/>
+
+    <!-- Inner Boundary: Safeguarded Within -->
+    <circle cx="680" cy="500" r="260" fill="#C99A3B" fill-opacity="0.14" stroke="#C99A3B" stroke-width="4.5"/>
+    <circle cx="680" cy="500" r="190" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+    <!-- Person Attending to Both -->
+    <circle cx="680" cy="450" r="40" fill="#1B2A4A" fill-opacity="0.22" stroke="#1B2A4A" stroke-width="3.5"/>
+    <path d="M 620 600 C 620 520, 740 520, 740 600 Z" fill="#1B2A4A" fill-opacity="0.22" stroke="#1B2A4A" stroke-width="3.5"/>
+
+    <!-- Dual Attention Arrows: Outward to Environment & Inward to Sanctuary -->
+    <path d="M 750 480 L 1365 365" fill="none" stroke="#3A6B62" stroke-width="4.5" marker-end="url(#arr-sage)"/>
+    <path d="M 750 520 L 1365 635" fill="none" stroke="#3A6B62" stroke-width="4.5" marker-end="url(#arr-sage)"/>
+    <path d="M 620 500 L 440 500" fill="none" stroke="#C99A3B" stroke-width="4.5" marker-end="url(#arr-gold)"/>
+    
+</svg>

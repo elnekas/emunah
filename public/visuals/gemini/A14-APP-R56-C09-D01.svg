@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Left: 1-day oil cruse (What would let us act?) -->
+  <rect x="160" y="250" width="420" height="500" rx="18" fill="#7A8499" fill-opacity="0.10" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Small cruse -->
+  <path d="M 330 470 L 410 470 L 430 620 L 310 620 Z" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="345" y="430" width="50" height="40" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Single flame -->
+  <path d="M 370 340 Q 395 385 370 415 Q 345 385 370 340 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+
+  <!-- Arrow linking practical baseline to noticed gift -->
+  <line x1="600" y1="500" x2="720" y2="500" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrowGold)"/>
+
+  <!-- Right: 8 luminous flames (What does the gift let us notice?) -->
+  <rect x="740" y="250" width="700" height="500" rx="18" fill="#C99A3B" fill-opacity="0.14" stroke="#C99A3B" stroke-width="4"/>
+  <ellipse cx="1090" cy="460" rx="280" ry="150" fill="url(#warmGlow)"/>
+  <rect x="805" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 817 440 Q 837 480 817 515 Q 797 480 817 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="880" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 892 440 Q 912 480 892 515 Q 872 480 892 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="955" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 967 440 Q 987 480 967 515 Q 947 480 967 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="1030" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 1042 440 Q 1062 480 1042 515 Q 1022 480 1042 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="1105" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 1117 440 Q 1137 480 1117 515 Q 1097 480 1117 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="1180" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 1192 440 Q 1212 480 1192 515 Q 1172 480 1192 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="1255" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 1267 440 Q 1287 480 1267 515 Q 1247 480 1267 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/><rect x="1330" y="530" width="24" height="90" rx="4" fill="#1B2A4A"/><path d="M 1342 440 Q 1362 480 1342 515 Q 1322 480 1342 440 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/>
+
+</svg>

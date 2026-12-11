@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Top-left separate inset: Torah teaching scroll -->
+  <rect x="120" y="120" width="320" height="210" rx="14" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3"/>
+  <path d="M 175 165 L 385 165 L 385 285 L 175 285 Z" fill="#C99A3B" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="2.5"/>
+  <circle cx="175" cy="225" r="14" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2.5"/>
+  <circle cx="385" cy="225" r="14" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2.5"/>
+  <line x1="210" y1="200" x2="350" y2="200" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="210" y1="225" x2="330" y2="225" stroke="#3A6B62" stroke-width="3"/>
+  <line x1="210" y1="250" x2="345" y2="250" stroke="#B44C3A" stroke-width="3"/>
+
+  <!-- Bottom-left isometric blueprint -->
+  <polygon points="150,640 530,450 820,600 440,790" fill="#1B2A4A" stroke="#C99A3B" stroke-width="3"/>
+  <!-- Blueprint grid lines -->
+  <line x1="245" y1="592" x2="535" y2="742" stroke="#C99A3B" stroke-width="1.2" stroke-opacity="0.45"/>
+  <line x1="340" y1="545" x2="630" y2="695" stroke="#C99A3B" stroke-width="1.2" stroke-opacity="0.45"/>
+  <line x1="435" y1="497" x2="725" y2="647" stroke="#C99A3B" stroke-width="1.2" stroke-opacity="0.45"/>
+  <line x1="295" y1="715" x2="675" y2="525" stroke="#C99A3B" stroke-width="1.2" stroke-opacity="0.45"/>
+  <!-- Decision nodes on blueprint -->
+  <circle cx="480" cy="560" r="10" fill="#C99A3B"/>
+  <circle cx="620" cy="610" r="10" fill="#C99A3B"/>
+  <circle cx="430" cy="675" r="10" fill="#C99A3B"/>
+
+  <!-- Top-right isometric built structure at SAME angle -->
+  <polygon points="780,450 1160,260 1450,410 1070,600" fill="#B44C3A" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Walls & arches rising from the isometric base -->
+  <polygon points="780,450 1160,260 1160,150 780,340" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <polygon points="1160,260 1450,410 1450,300 1160,150" fill="#B44C3A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Arches in built structure -->
+  <path d="M 860 410 L 860 340 A 30 30 0 0 1 920 310 L 920 380" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+  <path d="M 990 345 L 990 275 A 30 30 0 0 1 1050 245 L 1050 315" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="890" cy="375" r="8" fill="#B44C3A"/>
+  <circle cx="1160" cy="260" r="8" fill="#B44C3A"/>
+  <circle cx="1070" cy="600" r="8" fill="#B44C3A"/>
+
+  <!-- Correspondence lines from blueprint decisions to built forms -->
+  <line x1="480" y1="560" x2="890" y2="375" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <line x1="620" y1="610" x2="1160" y2="260" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <line x1="430" y1="675" x2="1070" y2="600" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="9 6"/>
+</svg>

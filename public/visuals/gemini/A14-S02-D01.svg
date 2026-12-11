@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Open Landscape continuing beyond the tent -->
+  <path d="M 100 320 Q 500 260 900 310 T 1500 290" fill="none" stroke="#3A6B62" stroke-width="2.5" stroke-opacity="0.4"/>
+  <path d="M 100 760 Q 550 810 1050 750 T 1500 770" fill="none" stroke="#3A6B62" stroke-width="2.5" stroke-opacity="0.4"/>
+
+  <!-- Neutral Campsite perimeter -->
+  <rect x="440" y="260" width="540" height="480" rx="18" fill="#F7F2E7" stroke="#7A8499" stroke-width="3" stroke-dasharray="12 8"/>
+
+  <!-- Mishkan Tent (open-ended encounter space, NOT a closed container) -->
+  <polygon points="560,360 880,360 940,640 500,640" fill="#C99A3B" fill-opacity="0.16" stroke="#1B2A4A" stroke-width="5"/>
+  <!-- Open Doorway -->
+  <rect x="665" y="490" width="110" height="150" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="720" y1="360" x2="720" y2="220" stroke="#C99A3B" stroke-width="4" stroke-dasharray="8 6"/>
+
+  <!-- Approaching Path to Doorway -->
+  <path d="M 180 565 L 650 565" fill="none" stroke="#1B2A4A" stroke-width="6" marker-end="url(#arrowIndigo)"/>
+  <circle cx="220" cy="565" r="18" fill="#1B2A4A"/>
+
+  <!-- Separate Moshe-to-people communication path -->
+  <path d="M 720 660 Q 720 790 1120 790 L 1320 790" fill="none" stroke="#3A6B62" stroke-width="5" marker-end="url(#arrowSage)"/>
+  <circle cx="720" cy="660" r="16" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <g fill="#3A6B62">
+    <circle cx="1360" cy="765" r="16"/><circle cx="1410" cy="790" r="16"/><circle cx="1360" cy="815" r="16"/>
+  </g>
+
+</svg>

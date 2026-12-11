@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Bottom layer: Underlying pattern/code layer -->
+  <polygon points="220,660 1280,660 1380,820 320,820" fill="#1B2A4A" stroke="#C99A3B" stroke-width="3.5"/>
+  <!-- Code/pattern geometry inside bottom layer -->
+  <line x1="360" y1="740" x2="1240" y2="740" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="480" cy="740" r="18" fill="#3A6B62" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="800" cy="740" r="18" fill="#B44C3A" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="1120" cy="740" r="18" fill="#C99A3B" stroke="#F7F2E7" stroke-width="3"/>
+  <path d="M 480 740 Q 640 680, 800 740 T 1120 740" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+  <!-- Top layer: Visible text/event layer with lifted right corner -->
+  <path d="M 220 260 L 1220 260 L 1320 420 L 1160 520 L 320 520 Z" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Lifted corner fold -->
+  <polygon points="1220,260 1320,420 1160,520 1190,370" fill="#C99A3B" fill-opacity="0.25" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Class-approved instance nodes on surface (Adam HaRishon: struggle -> self-deception -> hiding) -->
+  <rect x="370" y="345" width="170" height="85" rx="12" fill="#3A6B62" fill-opacity="0.15" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="690" y="345" width="170" height="85" rx="12" fill="#B44C3A" fill-opacity="0.15" stroke="#B44C3A" stroke-width="3"/>
+  <rect x="1010" y="345" width="170" height="85" rx="12" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="540" y1="387" x2="690" y2="387" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="860" y1="387" x2="1010" y2="387" stroke="#1B2A4A" stroke-width="3"/>
+
+  <!-- Vertical tie-lines connecting surface narrative to underlying pattern -->
+  <line x1="480" y1="430" x2="480" y2="722" stroke="#3A6B62" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="800" y1="430" x2="800" y2="722" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="1120" y1="430" x2="1120" y2="722" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="8 6"/>
+</svg>

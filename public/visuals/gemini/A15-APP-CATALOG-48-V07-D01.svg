@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- 1: Our work must be ours -->
+  <rect x="170" y="340" width="330" height="320" rx="16" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="335" cy="465" r="50" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <path d="M 310 465 L 330 485 L 365 445" fill="none" stroke="#3A6B62" stroke-width="5"/>
+
+  <!-- Arrow 1->2 -->
+  <line x1="515" y1="500" x2="615" y2="500" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="615,500 595,488 595,512" fill="#1B2A4A"/>
+
+  <!-- 2: A free creature can fail -->
+  <rect x="635" y="340" width="330" height="320" rx="16" fill="#EFE7D6" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 740 430 L 860 430" stroke="#1B2A4A" stroke-width="5"/>
+  <path d="M 800 430 L 800 520" stroke="#B44C3A" stroke-width="5" stroke-dasharray="7 5"/>
+  <circle cx="800" cy="545" r="18" fill="#D98A7C" stroke="#B44C3A" stroke-width="3.5"/>
+
+  <!-- Arrow 2->3 -->
+  <line x1="980" y1="500" x2="1080" y2="500" stroke="#C99A3B" stroke-width="4"/>
+  <polygon points="1080,500 1060,488 1060,512" fill="#C99A3B"/>
+
+  <!-- 3: What can mercy make possible? -->
+  <rect x="1100" y="340" width="330" height="320" rx="16" fill="#E6C77A" fill-opacity="0.35" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 1215 560 L 1215 460 A 50 50 0 0 1 1315 460 L 1315 560" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <circle cx="1265" cy="480" r="16" fill="#C99A3B"/>
+</svg>

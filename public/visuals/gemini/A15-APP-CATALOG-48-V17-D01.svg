@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Left: Ledger / What merit can explain -->
+  <rect x="200" y="230" width="480" height="540" rx="14" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="440" y1="230" x2="440" y2="770" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="230" y1="340" x2="650" y2="340" stroke="#7A8499" stroke-width="2.5"/>
+  <line x1="230" y1="430" x2="650" y2="430" stroke="#7A8499" stroke-width="2.5"/>
+  <line x1="230" y1="520" x2="650" y2="520" stroke="#7A8499" stroke-width="2.5"/>
+  <line x1="230" y1="610" x2="650" y2="610" stroke="#B44C3A" stroke-width="4"/>
+
+  <!-- Boundary showing mercy is NOT another row in the ledger -->
+  <line x1="800" y1="180" x2="800" y2="820" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Right: What mercy reveals (open radiant gift outside ledger) -->
+  <circle cx="1160" cy="480" r="190" fill="#E6C77A" fill-opacity="0.35" stroke="#C99A3B" stroke-width="5"/>
+  <circle cx="1160" cy="480" r="110" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 1110 480 L 1160 430 L 1210 480 L 1160 530 Z" fill="#C99A3B"/>
+</svg>

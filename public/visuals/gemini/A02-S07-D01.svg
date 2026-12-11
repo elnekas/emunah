@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Unified arched stained-glass window (single scene) -->
+  <g id="unified_window">
+    <path d="M 540 840 L 540 360 A 260 260 0 0 1 1060 360 L 1060 840 Z" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="6"/>
+    <!-- Leaded mullions -->
+    <line x1="800" y1="100" x2="800" y2="840" stroke="#1B2A4A" stroke-width="3" stroke-opacity="0.45"/>
+    <line x1="540" y1="450" x2="1060" y2="450" stroke="#1B2A4A" stroke-width="3" stroke-opacity="0.45"/>
+    <circle cx="800" cy="275" r="95" fill="#E8D29B" fill-opacity="0.55" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Continuous single courtyard scene inside -->
+    <path d="M 560 820 Q 740 650 1040 820 Z" fill="#CFE0DC" fill-opacity="0.55"/>
+    <circle cx="715" cy="575" r="24" fill="#B44C3A"/>
+    <path d="M 685 695 C 685 625, 745 625, 745 695 Z" fill="#B44C3A"/>
+    <!-- Sundial -->
+    <rect x="860" y="615" width="44" height="80" rx="6" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="2.5"/>
+    <polygon points="882,580 915,615 860,615" fill="#C99A3B"/>
+  </g>
+
+  <!-- Marginal frame 1: Olam (where it occurs / space) -->
+  <g id="olam_space">
+    <rect x="145" y="290" width="240" height="190" rx="18" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="195" y="335" width="140" height="100" fill="none" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="242" y1="335" x2="242" y2="435" stroke="#7A8499" stroke-width="2"/>
+    <line x1="288" y1="335" x2="288" y2="435" stroke="#7A8499" stroke-width="2"/>
+    <line x1="195" y1="385" x2="335" y2="385" stroke="#7A8499" stroke-width="2"/>
+    <path d="M 385 385 L 520 385" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-indigo)"/>
+  </g>
+
+  <!-- Marginal frame 2: Shanah (when it unfolds / time) -->
+  <g id="shanah_time">
+    <rect x="1215" y="290" width="240" height="190" rx="18" fill="#FBF8F1" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="1335" cy="385" r="52" fill="#E8D29B" fill-opacity="0.45" stroke="#C99A3B" stroke-width="3"/>
+    <line x1="1335" y1="385" x2="1335" y2="350" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="1335" y1="385" x2="1365" y2="395" stroke="#C99A3B" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 1215 385 L 1080 385" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-gold)"/>
+  </g>
+
+  <!-- Marginal frame 3: Nefesh (lived/embodied dimension) -->
+  <g id="nefesh_lived">
+    <rect x="1215" y="575" width="240" height="190" rx="18" fill="#FBF8F1" stroke="#3A6B62" stroke-width="3"/>
+    <circle cx="1335" cy="670" r="46" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <polyline points="1295,670 1318,670 1330,645 1345,695 1358,670 1375,670" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1215 670 L 1080 670" fill="none" stroke="#3A6B62" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-sage)"/>
+  </g>
+</svg>

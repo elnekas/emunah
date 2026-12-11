@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left: Known good -->
+  <circle cx="420" cy="480" r="150" fill="url(#gold-glow)"/>
+  <circle cx="420" cy="480" r="105" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Sightline from known good to local absence -->
+  <path d="M 540 480 Q 800 380 1055 480" fill="none" stroke="#3A6B62" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#arrow-sage)"/>
+  <!-- Right: Context grid with one absent spot -->
+  <circle cx="1010" cy="340" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1180" cy="340" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1350" cy="340" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1010" cy="480" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1180" cy="480" r="55" fill="#F7F2E7" stroke="#B44C3A" stroke-width="5" stroke-dasharray="10 8"/>
+  <circle cx="1350" cy="480" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1010" cy="620" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1180" cy="620" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1350" cy="620" r="45" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+        
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Workshop Cutaway Frame -->
+  <rect x="110" y="130" width="1380" height="740" rx="18" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Supplied Foundation & Capacities (Warm Gold solid beams) -->
+  <rect x="160" y="720" width="1280" height="65" rx="6" fill="#C99A3B" fill-opacity="0.35" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="220" y1="220" x2="220" y2="720" stroke="#C99A3B" stroke-width="8"/>
+  <line x1="220" y1="220" x2="1380" y2="220" stroke="#C99A3B" stroke-width="8"/>
+
+  <!-- Learner's Repeated Attempts & Choices (Sage dashed -> solid progression) -->
+  <!-- Attempt 1 (rough) -->
+  <g transform="translate(430, 560)">
+    <polygon points="-45,90 -65,-20 15,-55 55,15 45,90" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="7,5"/>
+  </g>
+  <path d="M 520 560 C 570 520, 620 520, 670 560" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="6,4"/>
+
+  <!-- Attempt 2 (refined) -->
+  <g transform="translate(790, 540)">
+    <polygon points="-50,110 -55,-35 0,-70 55,-35 50,110" fill="#3A6B62" fill-opacity="0.15" stroke="#3A6B62" stroke-width="4"/>
+  </g>
+  <path d="M 885 540 C 935 500, 985 500, 1035 540" fill="none" stroke="#3A6B62" stroke-width="4"/>
+
+  <!-- Attempt 3 (shaped vessel) -->
+  <g transform="translate(1160, 520)">
+    <path d="M -55 130 L -65 -30 C -65 -85, 65 -85, 65 -30 L 55 130 Z" fill="#3A6B62" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="4.5"/>
+  </g>
+
+</svg>

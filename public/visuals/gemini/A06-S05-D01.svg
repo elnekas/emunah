@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Uniform rain across entire composition (unchanged weather) -->
+  <g stroke="#7A8499" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <line x1="200" y1="140" x2="170" y2="230"/><line x1="360" y1="140" x2="330" y2="230"/>
+    <line x1="520" y1="140" x2="490" y2="230"/><line x1="680" y1="140" x2="650" y2="230"/>
+    <line x1="840" y1="140" x2="810" y2="230"/><line x1="1000" y1="140" x2="970" y2="230"/>
+    <line x1="1160" y1="140" x2="1130" y2="230"/><line x1="1320" y1="140" x2="1290" y2="230"/>
+    <line x1="260" y1="290" x2="230" y2="380"/><line x1="420" y1="290" x2="390" y2="380"/>
+    <line x1="580" y1="290" x2="550" y2="380"/><line x1="740" y1="290" x2="710" y2="380"/>
+    <line x1="220" y1="450" x2="190" y2="540"/><line x1="380" y1="450" x2="350" y2="540"/>
+  </g>
+  <!-- Left: Person outdoors exposed to rain -->
+  <circle cx="340" cy="540" r="34" fill="#1B2A4A"/>
+  <path d="M 295 720 C 295 600, 385 600, 385 720 Z" fill="#1B2A4A"/>
+  <line x1="160" y1="740" x2="1440" y2="740" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Movement arrow (internal change of state) -->
+  <path d="M 460 620 C 640 500, 820 500, 990 620" fill="none" stroke="#3A6B62" stroke-width="6" marker-end="url(#arr-sage)"/>
+  <!-- Right: Shelter / house protecting the same person -->
+  <polygon points="1030,430 1230,280 1430,430" fill="#C99A3B" fill-opacity="0.28" stroke="#1B2A4A" stroke-width="5"/>
+  <rect x="1065" y="430" width="330" height="310" fill="#FFFFFF" fill-opacity="0.85" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="1230" cy="540" r="34" fill="#3A6B62"/>
+  <path d="M 1185 720 C 1185 600, 1275 600, 1275 720 Z" fill="#3A6B62"/>
+</svg>

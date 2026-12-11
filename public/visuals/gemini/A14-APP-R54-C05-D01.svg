@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 1. Read the setting (context frame) -->
+  <rect x="150" y="290" width="320" height="420" rx="16" fill="#7A8499" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="310" cy="460" r="65" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="355" y1="505" x2="415" y2="565" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  <line x1="490" y1="500" x2="600" y2="500" stroke="#1B2A4A" stroke-width="5" marker-end="url(#arrowIndigo)"/>
+
+  <!-- 2. Choose a fit (key/shape fitting slot) -->
+  <rect x="620" y="290" width="320" height="420" rx="16" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="4"/>
+  <rect x="705" y="420" width="150" height="160" rx="22" fill="#C99A3B" fill-opacity="0.35" stroke="#3A6B62" stroke-width="4"/>
+  <line x1="960" y1="500" x2="1070" y2="500" stroke="#C99A3B" stroke-width="5" marker-end="url(#arrowGold)"/>
+
+  <!-- 3. Mark the limit (clear boundary line before pressure) -->
+  <rect x="1090" y="290" width="350" height="420" rx="16" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+  <line x1="1290" y1="320" x2="1290" y2="680" stroke="#B44C3A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 1140 500 L 1265 500" stroke="#3A6B62" stroke-width="6" marker-end="url(#arrowSage)"/>
+
+</svg>

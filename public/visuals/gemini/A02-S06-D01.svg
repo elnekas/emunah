@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Coordinate grid map -->
+  <g id="coordinate_grid">
+    <rect x="115" y="170" width="940" height="660" rx="20" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4"/>
+    <g stroke="#D8DCE4" stroke-width="2">
+      <line x1="270" y1="170" x2="270" y2="830"/>
+      <line x1="425" y1="170" x2="425" y2="830"/>
+      <line x1="580" y1="170" x2="580" y2="830"/>
+      <line x1="735" y1="170" x2="735" y2="830"/>
+      <line x1="890" y1="170" x2="890" y2="830"/>
+      <line x1="115" y1="300" x2="1055" y2="300"/>
+      <line x1="115" y1="435" x2="1055" y2="435"/>
+      <line x1="115" y1="570" x2="1055" y2="570"/>
+      <line x1="115" y1="705" x2="1055" y2="705"/>
+    </g>
+  </g>
+
+  <!-- Pin "here" -->
+  <g id="pin_here">
+    <path d="M 390 480 C 355 480, 335 510, 335 538 C 335 574, 390 612, 390 612 C 390 612, 445 574, 445 538 C 445 510, 425 480, 390 480 Z" fill="#1B2A4A"/>
+    <circle cx="390" cy="534" r="14" fill="#F7F2E7"/>
+  </g>
+
+  <!-- Shift arc to Pin "there" (still inside the grid) -->
+  <path d="M 435 510 Q 585 375 765 405" fill="none" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="8 6" marker-end="url(#arrow-slate)"/>
+
+  <g id="pin_there">
+    <path d="M 815 335 C 780 335, 760 365, 760 393 C 760 429, 815 467, 815 467 C 815 467, 870 429, 870 393 C 870 365, 850 335, 815 335 Z" fill="#3A6B62"/>
+    <circle cx="815" cy="389" r="14" fill="#F7F2E7"/>
+  </g>
+
+  <!-- Category contrast ("Sham" = beyond the coordinate grid itself, NO arrow to a second location) -->
+  <g id="sham_contrast">
+    <path d="M 1110 170 L 1110 830" fill="none" stroke="#C99A3B" stroke-width="5"/>
+    <rect x="1165" y="340" width="310" height="320" rx="22" fill="#E8D29B" fill-opacity="0.35" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="10 8"/>
+    <circle cx="1320" cy="500" r="44" fill="#FBF8F1" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="1320" cy="500" r="14" fill="#C99A3B"/>
+  </g>
+</svg>

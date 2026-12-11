@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="wider_hayichud_frame">
+    <path d="M 100 840 C 300 220, 920 130, 1440 220" fill="none" stroke="#C99A3B" stroke-width="6" opacity="0.85"/>
+    <path d="M 100 840 C 420 180, 1020 100, 1440 220" fill="#C99A3B" fill-opacity="0.08"/>
+    <circle cx="1440" cy="220" r="46" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="1440" cy="220" r="18" fill="#C99A3B"/>
+  </g>
+  <g id="local_mishpat_network" fill="none" stroke-linecap="round">
+    <path d="M 160 660 L 340 560 L 540 620 L 740 480 L 940 540 L 1140 410" stroke="#1B2A4A" stroke-width="4.5"/>
+    <path d="M 340 560 L 500 430 L 720 400 L 940 340 L 1160 290" stroke="#3A6B62" stroke-width="4"/>
+    <path d="M 540 620 L 720 710 L 940 690 L 1140 590" stroke="#B44C3A" stroke-width="4"/>
+    <path d="M 740 480 L 940 340" stroke="#7A8499" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M 940 540 L 1160 290" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <path d="M 1140 410 C 1250 350, 1340 280, 1440 220" stroke="#C99A3B" stroke-width="4" stroke-dasharray="10 6"/>
+    <path d="M 1160 290 C 1270 250, 1350 230, 1440 220" stroke="#3A6B62" stroke-width="4"/>
+    <path d="M 1140 590 C 1270 480, 1360 350, 1440 220" stroke="#1B2A4A" stroke-width="3.5" stroke-dasharray="10 6"/>
+  </g>
+  <g id="local_junction_nodes">
+    <circle cx="160" cy="660" r="16" fill="#1B2A4A"/>
+    <circle cx="340" cy="560" r="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="500" cy="430" r="16" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/>
+    <circle cx="540" cy="620" r="18" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4.5"/>
+    <circle cx="720" cy="400" r="16" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/>
+    <circle cx="740" cy="480" r="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="720" cy="710" r="16" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4.5"/>
+    <circle cx="940" cy="340" r="16" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/>
+    <circle cx="940" cy="540" r="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="940" cy="690" r="16" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4.5"/>
+    <circle cx="1160" cy="290" r="16" fill="#3A6B62"/>
+    <circle cx="1140" cy="410" r="16" fill="#1B2A4A"/>
+    <circle cx="1140" cy="590" r="16" fill="#B44C3A"/>
+  </g>
+</svg>

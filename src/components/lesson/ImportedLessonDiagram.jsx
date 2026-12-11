@@ -21,6 +21,6 @@ export default function ImportedLessonDiagram({visual, language, highlight}) {
       {visual.order.map((id,i)=><li key={id}><button type="button" aria-pressed={selected===id}
         onClick={()=>setPicked(current=>current===id?null:id)}><b aria-hidden="true">{i+1}</b>{label(id)[lang]}</button></li>)}
     </ol>
-    <figcaption>{focus?.detail?.[lang] || copy.note}</figcaption>
+    {(focus?.detail?.[lang] || copy.note) && <figcaption>{focus?.detail?.[lang] || copy.note}</figcaption>}
   </figure>;
 }

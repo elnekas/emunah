@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="background_zones">
+    <rect x="80" y="100" width="740" height="800" rx="24" fill="#EAE0CC" fill-opacity="0.45"/>
+    <rect x="840" y="100" width="680" height="800" rx="24" fill="#7A8499" fill-opacity="0.10"/>
+  </g>
+  <g id="unknown_causal_history" stroke="#7A8499" stroke-width="2.5" fill="none" opacity="0.65">
+    <path d="M 820 320 C 980 280, 1120 200, 1340 220"/>
+    <path d="M 820 420 C 1020 390, 1180 350, 1410 380"/>
+    <path d="M 820 520 C 1010 530, 1180 580, 1390 610"/>
+    <path d="M 820 650 C 990 710, 1160 760, 1360 770"/>
+    <path d="M 1050 265 C 1100 380, 1120 490, 1080 680" stroke-dasharray="6 6"/>
+    <path d="M 1240 215 C 1270 360, 1250 530, 1280 755" stroke-dasharray="6 6"/>
+    <circle cx="1050" cy="265" r="14" fill="#7A8499" fill-opacity="0.35"/>
+    <circle cx="1180" cy="365" r="14" fill="#7A8499" fill-opacity="0.35"/>
+    <circle cx="1120" cy="560" r="16" fill="#7A8499" fill-opacity="0.35"/>
+    <circle cx="1340" cy="220" r="18" fill="#7A8499" fill-opacity="0.25"/>
+    <circle cx="1410" cy="380" r="18" fill="#7A8499" fill-opacity="0.25"/>
+    <circle cx="1390" cy="610" r="18" fill="#7A8499" fill-opacity="0.25"/>
+    <circle cx="1360" cy="770" r="18" fill="#7A8499" fill-opacity="0.25"/>
+  </g>
+  <g id="direct_consequences" fill="none" stroke-linecap="round">
+    <path d="M 250 500 C 370 380, 470 320, 620 280" stroke="#C99A3B" stroke-width="5"/>
+    <path d="M 250 500 C 390 450, 500 430, 660 420" stroke="#1B2A4A" stroke-width="4.5"/>
+    <path d="M 250 500 C 390 540, 510 550, 650 570" stroke="#3A6B62" stroke-width="4.5"/>
+    <path d="M 250 500 C 370 630, 470 700, 610 740" stroke="#B44C3A" stroke-width="4.5"/>
+    <path d="M 620 280 C 710 280, 760 300, 820 320" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <path d="M 660 420 C 730 420, 775 420, 820 420" stroke="#1B2A4A" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <path d="M 650 570 C 730 555, 775 535, 820 520" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <path d="M 610 740 C 700 710, 765 675, 820 650" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="8 6"/>
+  </g>
+  <g id="dotted_epistemic_boundary">
+    <line x1="820" y1="120" x2="820" y2="880" stroke="#1B2A4A" stroke-width="5" stroke-dasharray="12 12" stroke-linecap="round"/>
+  </g>
+  <g id="individuals_affected">
+    <circle cx="620" cy="280" r="30" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="620" cy="272" r="9" fill="#1B2A4A"/>
+    <path d="M 604 297 C 604 287, 636 287, 636 297" fill="#1B2A4A"/>
+    <circle cx="660" cy="420" r="30" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="660" cy="412" r="9" fill="#1B2A4A"/>
+    <path d="M 644 437 C 644 427, 676 427, 676 437" fill="#1B2A4A"/>
+    <circle cx="650" cy="570" r="30" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="650" cy="562" r="9" fill="#3A6B62"/>
+    <path d="M 634 587 C 634 577, 666 577, 666 587" fill="#3A6B62"/>
+    <circle cx="610" cy="740" r="30" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+    <circle cx="610" cy="732" r="9" fill="#B44C3A"/>
+    <path d="M 594 757 C 594 747, 626 747, 626 757" fill="#B44C3A"/>
+  </g>
+  <g id="origin_act">
+    <circle cx="250" cy="500" r="56" fill="#C99A3B" fill-opacity="0.25" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="250" cy="500" r="36" fill="#1B2A4A" stroke="#C99A3B" stroke-width="4"/>
+    <polygon points="250,476 257,493 275,500 257,507 250,524 243,507 225,500 243,493" fill="#C99A3B"/>
+  </g>
+</svg>

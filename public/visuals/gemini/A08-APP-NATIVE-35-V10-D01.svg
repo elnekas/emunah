@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: The image I present (school persona) -->
+  <rect x="110" y="150" width="580" height="700" rx="16" fill="#1B2A4A" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="4"/>
+  <g transform="translate(400, 490)">
+    <polygon points="0,-160 130,110 -130,110" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  </g>
+
+  <!-- Right: A side of me I didn't choose to share (home nickname) -->
+  <rect x="910" y="150" width="580" height="700" rx="16" fill="#C99A3B" fill-opacity="0.15" stroke="#C99A3B" stroke-width="4"/>
+  <g transform="translate(1200, 490)">
+    <circle cx="0" cy="0" r="120" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  </g>
+
+  <!-- Unchosen Collision Point in the center -->
+  <line x1="690" y1="500" x2="780" y2="500" stroke="#B44C3A" stroke-width="6"/>
+  <line x1="910" y1="500" x2="820" y2="500" stroke="#B44C3A" stroke-width="6"/>
+  <polygon points="800,445 845,500 800,555 755,500" fill="#B44C3A" stroke="#F7F2E7" stroke-width="3"/>
+
+</svg>

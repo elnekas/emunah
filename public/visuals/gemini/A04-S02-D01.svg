@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left: Spare scene of visible act of care -->
+  <rect x="130" y="180" width="560" height="520" rx="22" fill="#EDE4D0" fill-opacity="0.55" stroke="#3A6B62" stroke-width="3"/>
+  <!-- Abstract caring hands / vessel -->
+  <path d="M 270 430 Q 410 530 550 430" fill="none" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 330 370 Q 410 430 490 370 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="410" cy="340" r="24" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <!-- Leader line from action to label pill -->
+  <line x1="410" y1="485" x2="410" y2="755" stroke="#3A6B62" stroke-width="4" marker-start="url(#arrow-sage)"/>
+  <rect x="270" y="755" width="280" height="68" rx="14" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3.5"/>
+  <!-- Right: Crossed-out portrait frame -->
+  <rect x="910" y="180" width="560" height="520" rx="22" fill="#F7F2E7" stroke="#7A8499" stroke-width="2.5"/>
+  <rect x="1060" y="260" width="260" height="340" rx="8" fill="#EDE4D0" stroke="#C99A3B" stroke-width="10"/>
+  <rect x="1085" y="285" width="210" height="290" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2"/>
+  <line x1="1030" y1="630" x2="1350" y2="230" stroke="#B44C3A" stroke-width="10" stroke-linecap="round"/>
+  <rect x="1050" y="755" width="280" height="68" rx="14" fill="#ECCBC4" stroke="#B44C3A" stroke-width="3.5"/>
+        
+</svg>

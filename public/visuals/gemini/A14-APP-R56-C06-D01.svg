@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Left: Human preparation (stepped ascending blocks + added day) -->
+  <rect x="160" y="590" width="220" height="140" rx="10" fill="#3A6B62" fill-opacity="0.24" stroke="#3A6B62" stroke-width="4"/>
+  <rect x="410" y="490" width="220" height="240" rx="10" fill="#3A6B62" fill-opacity="0.34" stroke="#3A6B62" stroke-width="4"/>
+  <rect x="660" y="390" width="220" height="340" rx="10" fill="#C99A3B" fill-opacity="0.30" stroke="#C99A3B" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M 880 460 L 1030 460" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrowGold)"/>
+
+  <!-- Right: What happens (Sinai event peak) -->
+  <polygon points="1050,730 1250,240 1450,730" fill="#1B2A4A" fill-opacity="0.16" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="1250" cy="240" r="34" fill="#C99A3B"/>
+
+</svg>

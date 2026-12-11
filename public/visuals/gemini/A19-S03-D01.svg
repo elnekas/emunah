@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="inherited_condition_bands">
+    <path d="M 120 350 C 420 260, 880 220, 1480 180 L 1480 840 C 900 800, 440 730, 120 650 Z" fill="#7A8499" fill-opacity="0.12"/>
+    <path d="M 460 300 C 760 250, 1120 240, 1480 220 L 1480 780 C 1120 750, 760 720, 460 680 Z" fill="#B44C3A" fill-opacity="0.08"/>
+    <path d="M 860 260 C 1100 250, 1300 240, 1480 240 L 1480 720 C 1280 700, 1080 680, 860 660 Z" fill="#3A6B62" fill-opacity="0.08"/>
+  </g>
+  <g id="timeline_axis">
+    <line x1="140" y1="500" x2="1460" y2="500" stroke="#7A8499" stroke-width="2" stroke-dasharray="6 8"/>
+  </g>
+  <g id="branching_forks" fill="none" stroke-linecap="round">
+    <path d="M 200 500 L 420 500" stroke="#1B2A4A" stroke-width="5"/>
+    <path d="M 420 500 C 520 500, 560 360, 740 340" stroke="#3A6B62" stroke-width="4.5"/>
+    <path d="M 420 500 C 520 500, 560 640, 740 660" stroke="#B44C3A" stroke-width="4.5"/>
+    <path d="M 740 340 C 860 340, 910 250, 1080 240" stroke="#C99A3B" stroke-width="4.5"/>
+    <path d="M 740 340 C 860 340, 910 420, 1080 430" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 740 660 C 860 660, 910 560, 1080 550" stroke="#3A6B62" stroke-width="4.5"/>
+    <path d="M 740 660 C 860 660, 910 750, 1080 760" stroke="#B44C3A" stroke-width="4"/>
+    <path d="M 1080 240 C 1200 240, 1260 200, 1420 190" stroke="#C99A3B" stroke-width="4.5"/>
+    <path d="M 1080 550 C 1200 550, 1260 490, 1420 480" stroke="#3A6B62" stroke-width="4.5"/>
+    <path d="M 1080 760 C 1200 760, 1260 790, 1420 800" stroke="#B44C3A" stroke-width="4"/>
+  </g>
+  <g id="generation_decision_nodes">
+    <circle cx="200" cy="500" r="24" fill="#1B2A4A" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="420" cy="500" r="22" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="5"/>
+    <circle cx="420" cy="500" r="8" fill="#C99A3B"/>
+    <circle cx="740" cy="340" r="22" fill="#F7F2E7" stroke="#3A6B62" stroke-width="5"/>
+    <circle cx="740" cy="340" r="8" fill="#3A6B62"/>
+    <circle cx="740" cy="660" r="22" fill="#F7F2E7" stroke="#B44C3A" stroke-width="5"/>
+    <circle cx="740" cy="660" r="8" fill="#B44C3A"/>
+    <circle cx="1080" cy="240" r="20" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="1080" cy="430" r="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="1080" cy="550" r="20" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="1080" cy="760" r="18" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+  </g>
+</svg>

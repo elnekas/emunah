@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 1. Nearly complete (90% closed ring with one missing piece) -->
+  <circle cx="320" cy="500" r="120" fill="none" stroke="#1B2A4A" stroke-width="22" stroke-dasharray="670 90"/>
+  <line x1="470" y1="500" x2="585" y2="500" stroke="#1B2A4A" stroke-width="5" marker-end="url(#arrowIndigo)"/>
+
+  <!-- 2. One necessary action (final keystone / hammer tap) -->
+  <rect x="610" y="340" width="360" height="320" rx="18" fill="#C99A3B" fill-opacity="0.18" stroke="#C99A3B" stroke-width="4"/>
+  <polygon points="750,430 830,430 815,540 765,540" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+  <path d="M 790 365 L 790 415" stroke="#1B2A4A" stroke-width="6" marker-end="url(#arrowIndigo)"/>
+  <line x1="990" y1="500" x2="1105" y2="500" stroke="#3A6B62" stroke-width="5" marker-end="url(#arrowSage)"/>
+
+  <!-- 3. Ready to use (complete locked ring) -->
+  <circle cx="1280" cy="500" r="120" fill="#3A6B62" fill-opacity="0.15" stroke="#3A6B62" stroke-width="22"/>
+  <polyline points="1225,500 1265,540 1345,455" fill="none" stroke="#C99A3B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

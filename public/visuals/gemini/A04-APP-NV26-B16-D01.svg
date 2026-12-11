@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Radiant core shaped by crisp boundary facets -->
+  <circle cx="800" cy="500" r="300" fill="url(#gold-glow)"/>
+  <!-- Outer boundary brackets ("Enough") -->
+  <polygon points="800,190 1080,340 1080,660 800,810 520,660 520,340" fill="#C7DBD6" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="8"/>
+  <!-- Inner thing as encountered -->
+  <polygon points="800,250 1020,370 1020,630 800,750 580,630 580,370" fill="#E8D5A7" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Inward shaping arrows -->
+  <line x1="400" y1="500" x2="508" y2="500" stroke="#B44C3A" stroke-width="6" marker-end="url(#arrow-terra)"/>
+  <line x1="1200" y1="500" x2="1092" y2="500" stroke="#B44C3A" stroke-width="6" marker-end="url(#arrow-terra)"/>
+        
+</svg>

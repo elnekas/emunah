@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Three editorial gate pillars -->
+  <rect x="380" y="190" width="90" height="440" rx="12" fill="#1B2A4A" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="3.5"/>
+  <rect x="690" y="190" width="90" height="440" rx="12" fill="#1B2A4A" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="3.5"/>
+  <rect x="1000" y="190" width="90" height="440" rx="12" fill="#1B2A4A" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Gate openings on upper track -->
+  <rect x="380" y="290" width="90" height="80" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="690" y="290" width="90" height="80" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="1000" y="290" width="90" height="80" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+
+  <!-- Upper valid path passing cleanly through all 3 gates -->
+  <path d="M 170 330 L 1360 330" fill="none" stroke="#3A6B62" stroke-width="6"/>
+  <polygon points="1350,315 1385,330 1350,345" fill="#3A6B62"/>
+  <circle cx="170" cy="330" r="22" fill="#3A6B62"/>
+
+  <!-- Lower attractive-looking but unsupported association failing at gate 2 -->
+  <path d="M 170 530 L 685 530 C 660 620, 740 700, 860 725" fill="none" stroke="#B44C3A" stroke-width="5" stroke-dasharray="10 7"/>
+  <!-- Flashy star shape representing attractive association -->
+  <polygon points="170,492 182,518 210,518 188,535 196,562 170,545 144,562 152,535 130,518 158,518" fill="#C99A3B" stroke="#B44C3A" stroke-width="3"/>
+  <!-- Deflected question node (geometric question mark) -->
+  <circle cx="920" cy="735" r="42" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3.5"/>
+  <path d="M 906 722 C 906 706, 936 706, 936 722 C 936 734, 920 736, 920 748" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="920" cy="760" r="3.5" fill="#B44C3A"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Left: Recurring natural cycles -->
+  <circle cx="380" cy="500" r="170" fill="none" stroke="#3A6B62" stroke-width="4" stroke-dasharray="14 8"/>
+  <circle cx="380" cy="500" r="110" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="380" cy="500" r="45" fill="#C99A3B" opacity="0.3" stroke="#C99A3B" stroke-width="3"/>
+  <polygon points="550,490 538,512 562,512" fill="#3A6B62"/>
+  <!-- Zoom connector -->
+  <line x1="560" y1="420" x2="820" y2="280" stroke="#7A8499" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="560" y1="580" x2="820" y2="720" stroke="#7A8499" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Right: Unfinished woven tallit swatch -->
+  <rect x="840" y="280" width="520" height="440" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Woven warp/weft stripes -->
+  <rect x="840" y="330" width="440" height="28" fill="#1B2A4A" opacity="0.85"/>
+  <rect x="840" y="380" width="440" height="14" fill="#C99A3B"/>
+  <rect x="840" y="600" width="440" height="14" fill="#C99A3B"/>
+  <rect x="840" y="636" width="440" height="28" fill="#1B2A4A" opacity="0.85"/>
+  <!-- Vertical weave threads -->
+  <line x1="920" y1="280" x2="920" y2="720" stroke="#1B2A4A" stroke-width="2" opacity="0.3"/>
+  <line x1="1000" y1="280" x2="1000" y2="720" stroke="#1B2A4A" stroke-width="2" opacity="0.3"/>
+  <line x1="1080" y1="280" x2="1080" y2="720" stroke="#1B2A4A" stroke-width="2" opacity="0.3"/>
+  <line x1="1160" y1="280" x2="1160" y2="720" stroke="#1B2A4A" stroke-width="2" opacity="0.3"/>
+  <line x1="1240" y1="280" x2="1240" y2="720" stroke="#1B2A4A" stroke-width="2" opacity="0.3"/>
+  <!-- Unfinished loose threads on right edge -->
+  <path d="M 1280 344 Q 1340 338 1410 355" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <path d="M 1280 387 Q 1350 398 1420 385" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 1280 607 Q 1345 595 1415 612" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 1280 650 Q 1350 662 1420 645" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+
+</svg>

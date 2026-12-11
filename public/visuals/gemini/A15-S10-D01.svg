@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Stable parental floor (Rachamim) -->
+  <rect x="160" y="650" width="1280" height="170" rx="18" fill="#E6C77A" fill-opacity="0.4" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="200" y1="735" x2="1400" y2="735" stroke="#1B2A4A" stroke-width="3" stroke-opacity="0.35"/>
+
+  <!-- Upper walking route: broken and resumed -->
+  <path d="M 180 420 L 620 420" stroke="#1B2A4A" stroke-width="6"/>
+  <path d="M 620 420 L 650 470" stroke="#B44C3A" stroke-width="5"/>
+  <!-- Chasm gap -->
+  <rect x="660" y="380" width="170" height="110" fill="#D98A7C" fill-opacity="0.15" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <!-- Stepping stone bridge & resumed movement -->
+  <rect x="705" y="455" width="80" height="24" rx="6" fill="#3A6B62"/>
+  <path d="M 840 420 L 1380 420" stroke="#3A6B62" stroke-width="6"/>
+  <polygon points="1380,420 1355,405 1355,435" fill="#3A6B62"/>
+  <!-- Traveler step -->
+  <circle cx="960" cy="370" r="22" fill="#1B2A4A"/>
+  <path d="M 940 420 L 960 392 L 980 420" fill="#1B2A4A"/>
+</svg>

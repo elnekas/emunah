@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="panels">
+    <rect x="80" y="110" width="680" height="780" rx="22" fill="#EAE0CC" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="840" y="110" width="680" height="780" rx="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  </g>
+  <g id="left_boundary_wall">
+    <circle cx="240" cy="500" r="78" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="240" cy="486" r="14" fill="#1B2A4A"/>
+    <path d="M 216 526 C 216 506, 264 506, 264 526" fill="#1B2A4A"/>
+    <!-- Five pillars forming solid wall -->
+    <rect x="380" y="210" width="38" height="580" rx="6" fill="#1B2A4A"/>
+    <rect x="424" y="240" width="26" height="520" fill="#7A8499" fill-opacity="0.45"/>
+    <circle cx="399" cy="270" r="9" fill="#C99A3B"/>
+    <circle cx="399" cy="385" r="9" fill="#C99A3B"/>
+    <circle cx="399" cy="500" r="9" fill="#C99A3B"/>
+    <circle cx="399" cy="615" r="9" fill="#C99A3B"/>
+    <circle cx="399" cy="730" r="9" fill="#C99A3B"/>
+    <!-- Blocked intrusion arrows -->
+    <path d="M 690 350 L 470 350" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="470" y1="325" x2="470" y2="375" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 690 500 L 470 500" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="470" y1="475" x2="470" y2="525" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 690 650 L 470 650" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="470" y1="625" x2="470" y2="675" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="right_open_gate_benevolence">
+    <circle cx="980" cy="500" r="78" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4.5"/>
+    <circle cx="980" cy="486" r="14" fill="#1B2A4A"/>
+    <path d="M 956 526 C 956 506, 1004 506, 1004 526" fill="#1B2A4A"/>
+    <!-- Wall with open central gate -->
+    <rect x="1130" y="210" width="38" height="170" rx="6" fill="#1B2A4A"/>
+    <rect x="1130" y="620" width="38" height="170" rx="6" fill="#1B2A4A"/>
+    <path d="M 1130 380 C 1130 340, 1168 340, 1168 380" fill="#C99A3B"/>
+    <line x1="1168" y1="380" x2="1225" y2="345" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+    <!-- Active help & time flowing out -->
+    <path d="M 1065 500 C 1150 470, 1230 470, 1320 490" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="1334,493 1308,478 1305,503" fill="#C99A3B"/>
+    <path d="M 1065 520 C 1150 555, 1230 555, 1320 530" fill="none" stroke="#3A6B62" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="1334,526 1305,520 1310,545" fill="#3A6B62"/>
+    <circle cx="1400" cy="500" r="54" fill="#EAE0CC" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="1400" cy="488" r="12" fill="#3A6B62"/>
+    <path d="M 1380 524 C 1380 506, 1420 506, 1420 524" fill="#3A6B62"/>
+  </g>
+</svg>

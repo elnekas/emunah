@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Left: Trader praying outward -->
+  <circle cx="290" cy="390" r="38" fill="#1B2A4A"/>
+  <path d="M 240 550 C 240 450, 340 450, 340 550 Z" fill="#1B2A4A"/>
+  <!-- Outward speech arrow hitting mirror -->
+  <line x1="350" y1="390" x2="665" y2="390" stroke="#7A8499" stroke-width="5" marker-end="url(#arr-slate)"/>
+  <!-- Vertical Mirror (Lehitpalel reflexive turn) -->
+  <rect x="680" y="210" width="24" height="440" rx="12" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Reflected inward arrow returning to trader -->
+  <path d="M 675 430 C 560 540, 440 540, 355 460" fill="none" stroke="#3A6B62" stroke-width="6" marker-end="url(#arr-sage)"/>
+  <!-- Arrow from internal shift to concrete ethical action -->
+  <path d="M 355 585 C 550 720, 790 720, 960 610" fill="none" stroke="#3A6B62" stroke-width="5" marker-end="url(#arr-sage)"/>
+  <!-- Right: Concrete action - declining to pocket what is not theirs -->
+  <rect x="980" y="250" width="480" height="450" rx="22" fill="#FFFFFF" fill-opacity="0.8" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="1050" y="540" width="340" height="24" rx="6" fill="#1B2A4A"/>
+  <!-- Coin returned to counter instead of pocket -->
+  <circle cx="1160" cy="430" r="32" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="1290" cy="430" r="32" fill="#B44C3A" fill-opacity="0.25" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M 1290 468 L 1290 528" stroke="#3A6B62" stroke-width="5" marker-end="url(#arr-sage)"/>
+</svg>

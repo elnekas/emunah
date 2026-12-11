@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Rich full reality of the sender (left) -->
+  <g id="sender_reality">
+    <circle cx="290" cy="500" r="175" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="290" cy="440" r="48" fill="#1B2A4A"/>
+    <path d="M 215 620 C 215 515, 365 515, 365 620 Z" fill="#1B2A4A"/>
+    <!-- Inner layers -->
+    <circle cx="290" cy="500" r="135" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  </g>
+
+  <!-- Transmission beam into narrow screen -->
+  <polygon points="465,455 660,420 660,580 465,545" fill="#E8D29B" fill-opacity="0.55"/>
+
+  <!-- What the message conveys (center screen) -->
+  <g id="what_conveys">
+    <rect x="660" y="250" width="320" height="500" rx="24" fill="#FBF8F1" stroke="#3A6B62" stroke-width="4.5"/>
+    <rect x="705" y="320" width="230" height="68" rx="14" fill="#CFE0DC" stroke="#3A6B62" stroke-width="2.5"/>
+    <rect x="705" y="425" width="180" height="52" rx="14" fill="#E8D29B" stroke="#C99A3B" stroke-width="2.5"/>
+    <rect x="705" y="515" width="230" height="68" rx="14" fill="#CFE0DC" stroke="#3A6B62" stroke-width="2.5"/>
+    <circle cx="820" cy="655" r="24" fill="#3A6B62"/>
+    <path d="M 808 655 L 817 664 L 834 646" fill="none" stroke="#F7F2E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- What it cannot contain (right dashed overflow) -->
+  <g id="cannot_contain">
+    <rect x="1080" y="200" width="380" height="600" rx="24" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="12 10"/>
+    <path d="M 1140 350 A 150 150 0 0 1 1390 350" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M 1140 500 A 150 150 0 0 1 1390 500" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M 1140 650 A 150 150 0 0 1 1390 650" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+    <circle cx="1270" cy="500" r="28" fill="none" stroke="#B44C3A" stroke-width="3.5"/>
+    <line x1="1252" y1="500" x2="1288" y2="500" stroke="#B44C3A" stroke-width="3.5"/>
+  </g>
+</svg>

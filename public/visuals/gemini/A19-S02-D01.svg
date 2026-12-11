@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="concentric_ripples" fill="none">
+    <circle cx="540" cy="500" r="120" stroke="#C99A3B" stroke-width="4" opacity="0.9"/>
+    <circle cx="540" cy="500" r="220" stroke="#1B2A4A" stroke-width="3.5" opacity="0.7"/>
+    <circle cx="540" cy="500" r="330" stroke="#1B2A4A" stroke-width="3" opacity="0.5"/>
+    <circle cx="540" cy="500" r="440" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.55"/>
+  </g>
+  <g id="independent_branches" fill="none" stroke-width="4.5" stroke-linecap="round">
+    <path d="M 745 415 C 860 360, 970 250, 1180 210" stroke="#3A6B62"/>
+    <path d="M 745 415 C 890 420, 1020 390, 1240 350" stroke="#C99A3B" stroke-dasharray="8 6"/>
+    <path d="M 850 610 C 980 620, 1120 560, 1340 530" stroke="#C99A3B"/>
+    <path d="M 850 610 C 980 680, 1120 750, 1310 780" stroke="#B44C3A"/>
+    <path d="M 640 815 C 740 870, 890 890, 1080 860" stroke="#1B2A4A"/>
+    <path d="M 320 500 C 230 430, 180 340, 140 240" stroke="#3A6B62"/>
+    <path d="M 320 500 C 220 550, 170 650, 140 760" stroke="#B44C3A"/>
+  </g>
+  <g id="other_people_nodes">
+    <circle cx="745" cy="415" r="28" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="745" cy="408" r="8" fill="#1B2A4A"/>
+    <path d="M 731 430 C 731 421, 759 421, 759 430" fill="#1B2A4A"/>
+    <circle cx="850" cy="610" r="28" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="850" cy="603" r="8" fill="#1B2A4A"/>
+    <path d="M 836 625 C 836 616, 864 616, 864 625" fill="#1B2A4A"/>
+    <circle cx="640" cy="815" r="28" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="640" cy="808" r="8" fill="#1B2A4A"/>
+    <path d="M 626 830 C 626 821, 654 821, 654 830" fill="#1B2A4A"/>
+    <circle cx="320" cy="500" r="28" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="320" cy="493" r="8" fill="#3A6B62"/>
+    <path d="M 306 515 C 306 506, 334 506, 334 515" fill="#3A6B62"/>
+  </g>
+  <g id="central_deed">
+    <circle cx="540" cy="500" r="42" fill="#1B2A4A" stroke="#C99A3B" stroke-width="5"/>
+    <circle cx="540" cy="500" r="16" fill="#C99A3B"/>
+  </g>
+</svg>

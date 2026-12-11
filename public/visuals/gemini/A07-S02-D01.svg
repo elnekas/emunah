@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <rect x="60" y="60" width="1480" height="880" rx="18" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+
+  <!-- Bell (left center) -->
+  <g transform="translate(230, 500)">
+    <path d="M -55 55 C -50 10, -45 -55, 0 -65 C 45 -55, 50 10, 55 55 L 70 72 L -70 72 Z"
+          fill="#C99A3B" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="0" cy="-76" r="10" fill="#1B2A4A"/>
+    <circle cx="0" cy="78" r="14" fill="#B44C3A" stroke="#1B2A4A" stroke-width="2.5"/>
+  </g>
+
+  <!-- Upper Branch: Optical Path -->
+  <line x1="275" y1="435" x2="545" y2="275" stroke="#C99A3B" stroke-width="4"/>
+  <polygon points="545,275 524,277 533,293" fill="#C99A3B"/>
+
+  <!-- Eye Organ (top middle) -->
+  <g transform="translate(635, 250)">
+    <path d="M -75 0 C -45 -55, 45 -55, 75 0 C 45 55, -45 55, -75 0 Z" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="24" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="10" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Optical Nerve Path -->
+  <path d="M 715 250 C 830 250, 910 270, 1020 315" fill="none" stroke="#1B2A4A" stroke-width="4" stroke-dasharray="10,6"/>
+  <circle cx="870" cy="264" r="8" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/>
+
+  <!-- Lower Branch: Acoustic / Mechanical Path -->
+  <path d="M 305 535 C 335 565, 335 615, 305 645" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 340 555 C 380 595, 380 655, 340 695" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 380 580 C 430 625, 430 695, 380 740" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="420" y1="670" x2="545" y2="730" stroke="#3A6B62" stroke-width="3.5"/>
+
+  <!-- Ear / Cochlea Organ (bottom middle) -->
+  <g transform="translate(635, 740)">
+    <path d="M -45 -45 C -65 -10, -45 45, 0 50 C 35 54, 55 25, 48 -10 C 40 -45, -10 -65, -45 -45 Z"
+          fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Spiral cochlea -->
+    <path d="M 5 -5 C 20 -5, 22 15, 5 18 C -15 20, -18 -15, 5 -22 C 32 -28, 42 15, 18 32"
+          fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Acoustic Nerve Path -->
+  <path d="M 695 740 C 820 740, 910 710, 1020 665" fill="none" stroke="#3A6B62" stroke-width="4" stroke-dasharray="10,6"/>
+  <circle cx="870" cy="712" r="8" fill="#3A6B62" stroke="#1B2A4A" stroke-width="2"/>
+
+  <!-- Separate processing nodes before convergence -->
+  <rect x="1020" y="290" width="90" height="54" rx="10" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="1020" y="635" width="90" height="54" rx="10" fill="#EDE5D4" stroke="#3A6B62" stroke-width="3"/>
+
+  <!-- Convergence lines to Experienced Moment -->
+  <path d="M 1110 317 C 1190 340, 1230 430, 1280 480" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <path d="M 1110 662 C 1190 640, 1230 560, 1280 520" fill="none" stroke="#3A6B62" stroke-width="4"/>
+
+  <!-- Unified Experienced Moment (right) -->
+  <g transform="translate(1345, 500)">
+    <circle cx="0" cy="0" r="95" fill="#C99A3B" fill-opacity="0.18" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="58" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="22" fill="#1B2A4A"/>
+  </g>
+
+</svg>

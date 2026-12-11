@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Set A: Physical constraints -->
+  <circle cx="340" cy="430" r="195" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+  <g stroke="#7A8499" stroke-width="2" stroke-opacity="0.55">
+    <line x1="210" y1="360" x2="470" y2="360"/>
+    <line x1="190" y1="430" x2="490" y2="430"/>
+    <line x1="210" y1="500" x2="470" y2="500"/>
+    <line x1="270" y1="290" x2="270" y2="570"/>
+    <line x1="340" y1="270" x2="340" y2="590"/>
+    <line x1="410" y1="290" x2="410" y2="570"/>
+  </g>
+
+  <!-- Set B: Nonphysical rules -->
+  <circle cx="790" cy="430" r="195" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="4"/>
+  <polygon points="790,295 905,500 675,500" fill="none" stroke="#3A6B62" stroke-width="3.5"/>
+  <circle cx="790" cy="430" r="65" fill="none" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="6,5"/>
+
+  <!-- Shared Bracket labeled Created Reality -->
+  <path d="M 145 675 L 145 725 L 550 725 L 565 755 L 580 725 L 985 725 L 985 675"
+        fill="none" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Divider to uncontained open space -->
+  <line x1="1080" y1="150" x2="1080" y2="850" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10,8"/>
+  <circle cx="1300" cy="430" r="10" fill="#C99A3B"/>
+
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Horizontal timeline -->
+  <line x1="200" y1="560" x2="1400" y2="560" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- 1. Measured signal -->
+  <circle cx="360" cy="560" r="18" fill="#7A8499"/>
+  <path d="M 280 420 Q 320 350 360 420 T 440 420" fill="none" stroke="#7A8499" stroke-width="6"/>
+  <!-- 2. Reported intention -->
+  <circle cx="800" cy="560" r="18" fill="#C99A3B"/>
+  <rect x="730" y="340" width="140" height="90" rx="20" fill="#C99A3B" opacity="0.25" stroke="#C99A3B" stroke-width="4"/>
+  <!-- 3. Button press -->
+  <circle cx="1240" cy="560" r="18" fill="#3A6B62"/>
+  <rect x="1180" y="420" width="120" height="36" rx="10" fill="#3A6B62" opacity="0.8"/>
+  <line x1="1240" y1="330" x2="1240" y2="410" stroke="#1B2A4A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Question arc above asking who/what decided -->
+  <path d="M 360 280 Q 800 160 1240 280" fill="none" stroke="#B44C3A" stroke-width="4" stroke-dasharray="10 8"/>
+  <circle cx="800" cy="220" r="28" fill="#B44C3A" opacity="0.2" stroke="#B44C3A" stroke-width="4"/>
+
+</svg>

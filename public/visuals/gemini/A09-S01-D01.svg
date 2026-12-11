@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Divider -->
+  <line x1="760" y1="120" x2="760" y2="880" stroke="#7A8499" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+  <!-- Left: Finished vessel handed over -->
+  <path d="M 160 320 C 230 320 270 350 320 380 L 300 410 C 250 390 210 380 160 380 Z" fill="#7A8499" opacity="0.35"/>
+  <path d="M 330 410 L 420 410" stroke="#7A8499" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="435,410 415,400 415,420" fill="#7A8499"/>
+  <!-- Pre-finished static vessel -->
+  <path d="M 480 420 C 480 390 500 370 510 350 L 570 350 C 580 370 600 390 600 420 C 600 500 575 560 540 580 C 505 560 480 500 480 420 Z" fill="#7A8499" opacity="0.25" stroke="#1B2A4A" stroke-width="4"/>
+  <ellipse cx="540" cy="350" rx="30" ry="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="460" y="585" width="160" height="16" rx="8" fill="#7A8499" opacity="0.4"/>
+  <!-- Right: Potter's wheel with supplied clay, tools, and shaping hand movement -->
+  <!-- Supplied clay lump & tools -->
+  <path d="M 850 660 C 850 620 885 605 915 610 C 945 615 960 635 960 660 Z" fill="#B44C3A" opacity="0.45" stroke="#B44C3A" stroke-width="3"/>
+  <line x1="860" y1="730" x2="950" y2="700" stroke="#1B2A4A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 880 760 L 940 760 L 930 785 L 890 785 Z" fill="#3A6B62" opacity="0.5" stroke="#3A6B62" stroke-width="2"/>
+  <!-- Wheel base & spinning platter -->
+  <rect x="1155" y="680" width="50" height="110" fill="#1B2A4A" opacity="0.8"/>
+  <ellipse cx="1180" cy="680" rx="180" ry="26" fill="#1B2A4A" opacity="0.2" stroke="#1B2A4A" stroke-width="4"/>
+  <ellipse cx="1180" cy="790" rx="120" ry="18" fill="#1B2A4A" opacity="0.7"/>
+  <!-- Spin arrows -->
+  <path d="M 1030 715 C 1080 735 1280 735 1330 715" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- Actively shaped vessel -->
+  <path d="M 1110 675 C 1110 610 1085 550 1105 480 C 1120 430 1135 410 1135 390 L 1225 390 C 1225 410 1240 430 1255 480 C 1275 550 1250 610 1250 675 Z" fill="#C99A3B" opacity="0.28" stroke="#1B2A4A" stroke-width="4"/>
+  <ellipse cx="1180" cy="390" rx="45" ry="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Shaping hands + choice motion arcs -->
+  <path d="M 1020 470 C 1055 470 1085 485 1105 510" fill="none" stroke="#C99A3B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 1340 470 C 1305 470 1275 485 1255 510" fill="none" stroke="#C99A3B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 1065 440 C 1090 420 1115 420 1130 440" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="1135,445 1122,442 1130,432" fill="#B44C3A"/>
+  <path d="M 1295 440 C 1270 420 1245 420 1230 440" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="1225,445 1238,442 1230,432" fill="#B44C3A"/>
+
+</svg>

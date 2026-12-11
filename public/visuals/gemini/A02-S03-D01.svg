@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Finite measuring frame -->
+  <g id="created_frame">
+    <rect x="120" y="165" width="840" height="670" rx="22" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4.5"/>
+  </g>
+
+  <!-- Scale tool -->
+  <g id="scale_tool">
+    <rect x="200" y="250" width="260" height="220" rx="16" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="255" y1="350" x2="405" y2="350" stroke="#1B2A4A" stroke-width="4"/>
+    <polygon points="330,350 305,420 355,420" fill="#1B2A4A"/>
+    <path d="M 240 350 L 260 390 L 290 390 Z" fill="#C99A3B"/>
+    <path d="M 420 350 L 370 390 L 400 390 Z" fill="#C99A3B"/>
+  </g>
+
+  <!-- Clock tool -->
+  <g id="clock_tool">
+    <rect x="200" y="520" width="260" height="220" rx="16" fill="#CFE0DC" fill-opacity="0.55" stroke="#3A6B62" stroke-width="2.5"/>
+    <circle cx="330" cy="630" r="65" fill="#FBF8F1" stroke="#3A6B62" stroke-width="4"/>
+    <line x1="330" y1="630" x2="330" y2="585" stroke="#1B2A4A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="330" y1="630" x2="370" y2="645" stroke="#3A6B62" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Location pin tool -->
+  <g id="pin_tool">
+    <rect x="530" y="385" width="280" height="230" rx="16" fill="#ECCAC3" fill-opacity="0.45" stroke="#B44C3A" stroke-width="2.5"/>
+    <path d="M 670 430 C 630 430, 605 465, 605 498 C 605 540, 670 580, 670 580 C 670 580, 735 540, 735 498 C 735 465, 710 430, 670 430 Z" fill="#B44C3A"/>
+    <circle cx="670" cy="492" r="18" fill="#FBF8F1"/>
+  </g>
+
+  <!-- Each tool ends at its domain border -->
+  <g id="domain_limit">
+    <line x1="460" y1="360" x2="940" y2="360" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6"/>
+    <line x1="460" y1="630" x2="940" y2="630" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6"/>
+    <line x1="810" y1="500" x2="940" y2="500" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6"/>
+    <line x1="960" y1="165" x2="960" y2="835" stroke="#B44C3A" stroke-width="6"/>
+  </g>
+
+  <!-- Open unframed space: "not bounded by these terms" -->
+  <g id="not_bounded">
+    <path d="M 1055 240 L 1055 760" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 10"/>
+    <circle cx="1270" cy="500" r="18" fill="#C99A3B"/>
+    <circle cx="1270" cy="500" r="46" fill="none" stroke="#C99A3B" stroke-width="2" stroke-dasharray="6 8"/>
+  </g>
+</svg>

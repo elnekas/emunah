@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="continuous_horizon">
+    <path d="M 100 290 C 480 180, 1120 180, 1500 290" fill="none" stroke="#C99A3B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 100 320 C 480 210, 1120 210, 1500 320" fill="none" stroke="#1B2A4A" stroke-width="3.5" opacity="0.7"/>
+    <path d="M 100 290 C 480 180, 1120 180, 1500 290 L 1500 100 L 100 100 Z" fill="#C99A3B" fill-opacity="0.10"/>
+  </g>
+  <g id="vertical_connections" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="8 8">
+    <line x1="420" y1="228" x2="420" y2="480"/>
+    <line x1="1180" y1="228" x2="1180" y2="480"/>
+  </g>
+  <g id="situation_honoring_bond">
+    <rect x="140" y="480" width="560" height="360" rx="22" fill="#EAE0CC" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="330" cy="660" r="46" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="510" cy="660" r="46" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="400" cy="660" r="30" fill="none" stroke="#C99A3B" stroke-width="5"/>
+    <circle cx="440" cy="660" r="30" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  </g>
+  <g id="situation_respecting_boundary">
+    <rect x="900" y="480" width="560" height="360" rx="22" fill="#EAE0CC" fill-opacity="0.45" stroke="#3A6B62" stroke-width="3"/>
+    <!-- Outsider pausing before closed gate -->
+    <circle cx="1040" cy="660" r="40" fill="#F7F2E7" stroke="#7A8499" stroke-width="4"/>
+    <line x1="1170" y1="545" x2="1170" y2="775" stroke="#1B2A4A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 1090 660 L 1150 660" stroke="#B44C3A" stroke-width="4" stroke-dasharray="6 6"/>
+    <line x1="1150" y1="635" x2="1150" y2="685" stroke="#B44C3A" stroke-width="5"/>
+    <!-- Protected relationship inside -->
+    <circle cx="1290" cy="660" r="38" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="1370" cy="660" r="38" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  </g>
+</svg>

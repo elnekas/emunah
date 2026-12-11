@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Outer layer: What makes the whole story possible? -->
+  <rect x="120" y="90" width="1360" height="820" rx="30" fill="#C99A3B" fill-opacity="0.09" stroke="#C99A3B" stroke-width="4" stroke-dasharray="12 8"/>
+  <!-- Middle layer: The story that contains the character -->
+  <rect x="270" y="210" width="1060" height="580" rx="22" fill="#FFFFFF" fill-opacity="0.85" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Character inside the story -->
+  <circle cx="430" cy="440" r="36" fill="#1B2A4A"/>
+  <path d="M 380 575 C 380 495, 480 495, 480 575 Z" fill="#1B2A4A"/>
+  <!-- Innermost layer: The world imagined by the character -->
+  <path d="M 480 450 L 580 450" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="6 6" marker-end="url(#arr-sage)"/>
+  <rect x="600" y="310" width="620" height="360" rx="20" fill="#3A6B62" fill-opacity="0.1" stroke="#3A6B62" stroke-width="3.5"/>
+  <polygon points="750,560 880,410 1010,560" fill="#3A6B62" fill-opacity="0.25" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1050" cy="410" r="38" fill="#C99A3B" fill-opacity="0.45" stroke="#C99A3B" stroke-width="3"/>
+  <!-- Support arrow from outer source -->
+  <line x1="800" y1="895" x2="800" y2="800" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+</svg>

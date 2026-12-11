@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left: Large macrocosmic landscape frame -->
+  <rect x="130" y="160" width="580" height="680" rx="22" fill="#1B2A4A" fill-opacity="0.04" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Three macro dynamics -->
+  <path d="M 170 300 C 290 210, 420 350, 670 250" fill="none" stroke="#B44C3A" stroke-width="6"/>
+  <path d="M 170 490 C 310 430, 450 560, 670 470" fill="none" stroke="#3A6B62" stroke-width="6"/>
+  <path d="M 170 690 C 320 620, 460 760, 670 660" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  <!-- Reciprocal zoom cone -->
+  <polygon points="710,200 1040,380 1040,620 710,800" fill="#C99A3B" fill-opacity="0.09" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="12 8"/>
+  <path d="M 760 500 L 970 500 M 950 480 L 975 500 L 950 520" fill="none" stroke="#1B2A4A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right: Personal scale medallion with exact same 3 line shapes -->
+  <circle cx="1220" cy="500" r="210" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="1220" cy="500" r="192" fill="none" stroke="#C99A3B" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Person silhouette in center -->
+  <circle cx="1220" cy="390" r="26" fill="#1B2A4A"/>
+  <path d="M 1185 435 C 1185 418, 1255 418, 1255 435 L 1265 560 L 1240 650 L 1200 650 L 1175 560 Z" fill="#1B2A4A" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Matching 3 curves at personal scale -->
+  <path d="M 1070 430 C 1140 385, 1230 455, 1370 405" fill="none" stroke="#B44C3A" stroke-width="4.5"/>
+  <path d="M 1070 505 C 1150 475, 1240 535, 1370 495" fill="none" stroke="#3A6B62" stroke-width="4.5"/>
+  <path d="M 1070 585 C 1155 550, 1245 615, 1370 570" fill="none" stroke="#C99A3B" stroke-width="4.5"/>
+</svg>

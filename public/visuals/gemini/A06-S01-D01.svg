@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Top: Human decision-making (mutable plan + new fact input) -->
+  <rect x="120" y="100" width="1360" height="310" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#7A8499" stroke-width="3"/>
+  <rect x="200" y="210" width="220" height="90" rx="14" fill="#B44C3A" fill-opacity="0.16" stroke="#B44C3A" stroke-width="3"/>
+  <line x1="435" y1="255" x2="610" y2="255" stroke="#B44C3A" stroke-width="5" marker-end="url(#arr-terra)"/>
+  <rect x="630" y="185" width="300" height="140" rx="16" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6"/>
+  <line x1="945" y1="255" x2="1110" y2="255" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arr-indigo)"/>
+  <rect x="1130" y="185" width="260" height="140" rx="16" fill="#7A8499" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Bottom-left: Complete Divine Plan (no missing information input) -->
+  <rect x="120" y="470" width="760" height="420" rx="22" fill="#C99A3B" fill-opacity="0.1" stroke="#C99A3B" stroke-width="3.5"/>
+  <circle cx="500" cy="680" r="130" fill="#FFFFFF" fill-opacity="0.8" stroke="#C99A3B" stroke-width="5"/>
+  <polygon points="500,570 595,635 560,745 440,745 405,635" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="210" y1="680" x2="340" y2="680" stroke="#B44C3A" stroke-width="4" stroke-dasharray="6 6"/>
+  <line x1="325" y1="660" x2="355" y2="700" stroke="#B44C3A" stroke-width="5"/>
+  <line x1="355" y1="660" x2="325" y2="700" stroke="#B44C3A" stroke-width="5"/>
+  <!-- Bottom-right: Concrete analogy (adult withholding car keys from child) -->
+  <rect x="940" y="470" width="540" height="420" rx="22" fill="#FFFFFF" fill-opacity="0.8" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Adult silhouette -->
+  <circle cx="1100" cy="575" r="28" fill="#1B2A4A"/>
+  <path d="M 1060 740 C 1060 620, 1140 620, 1140 740 Z" fill="#1B2A4A"/>
+  <!-- Keys held high -->
+  <circle cx="1185" cy="560" r="14" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="1185" y1="574" x2="1185" y2="610" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Child silhouette reaching -->
+  <circle cx="1310" cy="665" r="20" fill="#3A6B62"/>
+  <path d="M 1280 770 C 1280 695, 1340 695, 1340 770 Z" fill="#3A6B62"/>
+  <line x1="1290" y1="705" x2="1235" y2="650" stroke="#3A6B62" stroke-width="6" stroke-linecap="round"/>
+</svg>

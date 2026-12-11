@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Steady unchanging source band across the top (analogy, not a lamp/object) -->
+  <rect x="200" y="180" width="1200" height="56" rx="12" fill="#C99A3B" opacity="0.85"/>
+  <!-- Left: Dense screen (lower visibility at receiver) -->
+  <rect x="260" y="420" width="440" height="44" rx="8" fill="#1B2A4A" opacity="0.72" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Incoming steady rays -->
+  <line x1="360" y1="245" x2="360" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="480" y1="245" x2="480" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="600" y1="245" x2="600" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <!-- Attenuated rays below -->
+  <line x1="480" y1="475" x2="480" y2="690" stroke="#C99A3B" stroke-width="3" opacity="0.4" stroke-dasharray="8 8"/>
+  <circle cx="480" cy="750" r="45" fill="#7A8499" opacity="0.25" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Right: Open translucent screen (higher visibility at receiver) -->
+  <rect x="900" y="420" width="440" height="44" rx="8" fill="#1B2A4A" opacity="0.22" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="10 6"/>
+  <!-- Incoming steady rays -->
+  <line x1="1000" y1="245" x2="1000" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="1120" y1="245" x2="1120" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="1240" y1="245" x2="1240" y2="410" stroke="#C99A3B" stroke-width="5"/>
+  <!-- Clear rays below -->
+  <line x1="1000" y1="475" x2="1000" y2="690" stroke="#C99A3B" stroke-width="5" opacity="0.85"/>
+  <line x1="1120" y1="475" x2="1120" y2="690" stroke="#C99A3B" stroke-width="5" opacity="0.85"/>
+  <line x1="1240" y1="475" x2="1240" y2="690" stroke="#C99A3B" stroke-width="5" opacity="0.85"/>
+  <circle cx="1120" cy="750" r="45" fill="#C99A3B" opacity="0.55" stroke="#1B2A4A" stroke-width="3"/>
+
+</svg>

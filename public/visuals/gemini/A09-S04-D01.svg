@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Main active track entering from left -->
+  <line x1="180" y1="500" x2="580" y2="500" stroke="#1B2A4A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Movable switch pivot -->
+  <circle cx="580" cy="500" r="24" fill="#C99A3B" stroke="#1B2A4A" stroke-width="5"/>
+  <!-- Curved motion arc showing genuine two-way movement -->
+  <path d="M 730 390 A 180 180 0 0 1 730 610" fill="none" stroke="#C99A3B" stroke-width="4" stroke-dasharray="8 8"/>
+  <polygon points="735,380 720,395 738,402" fill="#C99A3B"/>
+  <polygon points="735,620 720,605 738,598" fill="#C99A3B"/>
+  <!-- Upper constructive track -->
+  <path d="M 604 490 Q 760 350 1180 300" fill="none" stroke="#3A6B62" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="1210,296 1175,284 1179,314" fill="#3A6B62"/>
+  <rect x="1230" y="250" width="90" height="90" rx="12" fill="#3A6B62" opacity="0.25" stroke="#3A6B62" stroke-width="4"/>
+  <!-- Lower counterproductive track -->
+  <path d="M 604 510 Q 760 650 1180 700" fill="none" stroke="#B44C3A" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="1210,704 1179,686 1175,716" fill="#B44C3A"/>
+  <polygon points="1240,660 1320,660 1280,740" fill="#B44C3A" opacity="0.25" stroke="#B44C3A" stroke-width="4"/>
+  <!-- Decorative fixed switch inset (bottom left) -->
+  <rect x="160" y="680" width="260" height="150" rx="14" fill="#7A8499" opacity="0.12" stroke="#7A8499" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="200" y1="755" x2="360" y2="755" stroke="#7A8499" stroke-width="6"/>
+  <circle cx="280" cy="755" r="12" fill="#7A8499"/>
+  <line x1="280" y1="755" x2="340" y2="725" stroke="#7A8499" stroke-width="6"/>
+
+</svg>

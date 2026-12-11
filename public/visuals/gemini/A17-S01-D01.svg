@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Top Stratum: Reflection -->
+    <rect x="310" y="130" width="980" height="200" rx="28" fill="#1B2A4A" fill-opacity="0.10" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="800" cy="230" r="54" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="800" cy="230" r="28" fill="none" stroke="#C99A3B" stroke-width="3"/>
+    <path d="M 800 185 L 800 202 M 800 258 L 800 275 M 755 230 L 772 230 M 828 230 L 845 230" stroke="#1B2A4A" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Middle Stratum: Felt Emotion -->
+    <rect x="310" y="395" width="980" height="200" rx="28" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 650 495 C 700 450, 750 540, 800 495 C 850 450, 900 540, 950 495" fill="none" stroke="#3A6B62" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="800" cy="495" r="14" fill="#C99A3B"/>
+
+    <!-- Bottom Stratum: Rapid Survival Reaction -->
+    <rect x="310" y="660" width="980" height="200" rx="28" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="3"/>
+    <path d="M 680 760 L 730 760 L 755 715 L 785 805 L 815 725 L 845 785 L 870 760 L 920 760" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Left Track: Guidance Downward -->
+    <path d="M 210 220 L 210 770" fill="none" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+    <path d="M 210 230 L 295 230 M 210 495 L 295 495 M 210 760 L 295 760" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <circle cx="210" cy="220" r="10" fill="#C99A3B"/>
+
+    <!-- Right Track: Signals Upward -->
+    <path d="M 1390 770 L 1390 220" fill="none" stroke="#B44C3A" stroke-width="5" marker-end="url(#arr-terra)"/>
+    <path d="M 1305 760 L 1390 760 M 1305 495 L 1390 495 M 1305 230 L 1390 230" fill="none" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <circle cx="1390" cy="770" r="10" fill="#B44C3A"/>
+    
+</svg>

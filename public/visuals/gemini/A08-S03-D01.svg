@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: Passive vacation scene (muted slate) -->
+  <rect x="90" y="140" width="640" height="720" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="3"/>
+  <g transform="translate(410, 520)">
+    <!-- Lounger / Hammock curve -->
+    <path d="M -180 -20 C -90 85, 90 85, 180 -20" fill="none" stroke="#7A8499" stroke-width="6" stroke-linecap="round"/>
+    <!-- Passive reclined figure -->
+    <circle cx="-85" cy="0" r="22" fill="#7A8499"/>
+    <path d="M -60 12 L 95 25 L 115 5" fill="none" stroke="#7A8499" stroke-width="16" stroke-linecap="round"/>
+    <!-- Drink/umbrella icon -->
+    <line x1="150" y1="60" x2="150" y2="-110" stroke="#7A8499" stroke-width="4"/>
+    <path d="M 80 -110 C 115 -165, 185 -165, 220 -110 Z" fill="#7A8499" fill-opacity="0.25" stroke="#7A8499" stroke-width="3"/>
+  </g>
+
+  <!-- Right: Closeness through likeness of conduct -->
+  <rect x="850" y="140" width="660" height="720" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  <!-- Upper received care arc -->
+  <path d="M 1030 240 C 1080 310, 1140 330, 1170 365" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <polygon points="1170,365 1150,358 1164,344" fill="#C99A3B"/>
+
+  <!-- Person becoming a giver -->
+  <g transform="translate(1150, 480)">
+    <circle cx="0" cy="-45" r="24" fill="#1B2A4A"/>
+    <path d="M -30 40 L -18 -15 L 18 -15 L 30 40 Z" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Parallel shared conduct arc extending to neighbor -->
+  <path d="M 1185 470 C 1255 470, 1300 500, 1345 550" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <polygon points="1345,550 1326,544 1340,529" fill="#3A6B62"/>
+
+  <!-- Neighbor receiving care -->
+  <g transform="translate(1375, 620)">
+    <circle cx="0" cy="-40" r="22" fill="#3A6B62"/>
+    <path d="M -26 35 L -16 -12 L 16 -12 L 26 35 Z" fill="#3A6B62"/>
+  </g>
+
+</svg>

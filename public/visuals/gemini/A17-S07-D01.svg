@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Same 3 Station Locations as A17-S05-D01 -->
+    <!-- Top: Moach (Listens, Weighs, Leads) -->
+    <rect x="480" y="100" width="640" height="200" rx="28" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="4"/>
+    <!-- Balanced Scale inside Moach -->
+    <line x1="560" y1="205" x2="640" y2="205" stroke="#C99A3B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="600" y1="165" x2="600" y2="235" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="560" cy="218" r="14" fill="#3A6B62" fill-opacity="0.5" stroke="#3A6B62" stroke-width="2.5"/>
+    <circle cx="640" cy="218" r="14" fill="#B44C3A" fill-opacity="0.4" stroke="#B44C3A" stroke-width="2.5"/>
+
+    <!-- Middle: Lev (Active emotional data) -->
+    <rect x="480" y="400" width="640" height="200" rx="28" fill="#3A6B62" fill-opacity="0.16" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="600" cy="500" r="42" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 575 500 Q 600 470 625 500 Q 600 530 575 500 Z" fill="#3A6B62" fill-opacity="0.4"/>
+
+    <!-- Bottom: Kaved (Active bodily data, NOT silent) -->
+    <rect x="480" y="700" width="640" height="200" rx="28" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="3.5"/>
+    <circle cx="600" cy="800" r="42" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3"/>
+    <path d="M 575 810 L 590 785 L 605 815 L 625 790" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Left Track: Listening Upward (Data from Kaved & Lev to Moach) -->
+    <path d="M 460 800 C 310 800, 310 200, 460 200" fill="none" stroke="#3A6B62" stroke-width="4.5" stroke-dasharray="8 5" marker-end="url(#arr-sage)"/>
+    <path d="M 460 500 C 380 500, 380 230, 460 230" fill="none" stroke="#3A6B62" stroke-width="4" stroke-dasharray="6 5" marker-end="url(#arr-sage)"/>
+
+    <!-- Right Track: Top-Down Melech Governance (Moach leads Choice through Lev & Kaved) -->
+    <path d="M 1140 200 C 1290 200, 1290 800, 1140 800" fill="none" stroke="#C99A3B" stroke-width="6" marker-end="url(#arr-gold)"/>
+    <path d="M 800 315 L 800 385" fill="none" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+    <path d="M 800 615 L 800 685" fill="none" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+    
+</svg>

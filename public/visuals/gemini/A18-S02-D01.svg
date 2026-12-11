@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Left: Triggering Incident -->
+    <polygon points="220,420 250,475 310,485 265,525 275,585 220,555 165,585 175,525 130,485 190,475" fill="#1B2A4A" fill-opacity="0.16" stroke="#1B2A4A" stroke-width="3.5"/>
+
+    <!-- Split to Two Lenses -->
+    <path d="M 320 480 C 400 440, 440 280, 520 280" fill="none" stroke="#7A8499" stroke-width="4" marker-end="url(#arr-slate)"/>
+    <path d="M 320 520 C 400 560, 440 720, 520 720" fill="none" stroke="#B44C3A" stroke-width="4" marker-end="url(#arr-terra)"/>
+
+    <!-- Top Lens: Objective Lack / Deficiency -->
+    <ellipse cx="670" cy="280" rx="140" ry="95" fill="#7A8499" fill-opacity="0.12" stroke="#7A8499" stroke-width="3.5"/>
+    <rect x="625" y="245" width="90" height="70" rx="10" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="6 5"/>
+
+    <!-- Bottom Lens: Diminishment (Personal Worth Attack) -->
+    <ellipse cx="670" cy="720" rx="140" ry="95" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="3.5"/>
+    <circle cx="670" cy="720" r="34" fill="#B44C3A" fill-opacity="0.25" stroke="#B44C3A" stroke-width="2.5"/>
+
+    <!-- Arrows to Separate Coexisting Responses -->
+    <path d="M 820 280 L 1010 280" fill="none" stroke="#3A6B62" stroke-width="4.5" marker-end="url(#arr-sage)"/>
+    <path d="M 820 720 L 1010 720" fill="none" stroke="#C99A3B" stroke-width="4.5" marker-end="url(#arr-gold)"/>
+
+    <!-- Top Response: Practical Repair -->
+    <rect x="1030" y="185" width="440" height="190" rx="24" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="3.5"/>
+    <path d="M 1100 280 L 1160 280 M 1130 250 L 1130 310" stroke="#3A6B62" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Bottom Response: Validation & Worth Reclaimed -->
+    <rect x="1030" y="625" width="440" height="190" rx="24" fill="#C99A3B" fill-opacity="0.18" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="1130" cy="720" r="30" fill="#C99A3B" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="2.5"/>
+
+    <!-- Coexistence Bracket on Right -->
+    <path d="M 1495 280 C 1530 280, 1530 720, 1495 720" fill="none" stroke="#1B2A4A" stroke-width="3.5" stroke-dasharray="8 5"/>
+    
+</svg>

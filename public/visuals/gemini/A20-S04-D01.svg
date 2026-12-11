@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="panels">
+    <rect x="80" y="120" width="660" height="760" rx="22" fill="#EAE0CC" fill-opacity="0.5" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="860" y="120" width="660" height="760" rx="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  </g>
+  <g id="reward_loop_left">
+    <circle cx="240" cy="500" r="52" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="240" cy="488" r="12" fill="#1B2A4A"/>
+    <path d="M 220 524 C 220 506, 260 506, 260 524" fill="#1B2A4A"/>
+    <circle cx="580" cy="500" r="46" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5"/>
+    <!-- Self-centered closed loop -->
+    <path d="M 550 455 C 460 330, 320 330, 260 445" fill="none" stroke="#B44C3A" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="256,456 277,440 256,431" fill="#B44C3A"/>
+    <path d="M 275 545 C 340 650, 480 650, 550 545" fill="none" stroke="#7A8499" stroke-width="4" stroke-dasharray="8 8"/>
+  </g>
+  <g id="growth_arc_right">
+    <circle cx="1020" cy="540" r="52" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/>
+    <circle cx="1020" cy="528" r="12" fill="#1B2A4A"/>
+    <path d="M 1000 564 C 1000 546, 1040 546, 1040 564" fill="#1B2A4A"/>
+    <!-- Flourishing recipient -->
+    <circle cx="1350" cy="480" r="110" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <circle cx="1350" cy="480" r="76" fill="#C99A3B" fill-opacity="0.18"/>
+    <circle cx="1350" cy="480" r="48" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/>
+    <circle cx="1350" cy="468" r="12" fill="#3A6B62"/>
+    <path d="M 1330 504 C 1330 486, 1370 486, 1370 504" fill="#3A6B62"/>
+    <!-- Growth investment arc -->
+    <path d="M 1055 495 C 1130 330, 1240 310, 1315 415" fill="none" stroke="#C99A3B" stroke-width="6.5" stroke-linecap="round"/>
+    <polygon points="1323,427 1320,400 1300,413" fill="#C99A3B"/>
+    <!-- Maturing bond -->
+    <path d="M 1072 560 C 1170 620, 1260 600, 1320 535" fill="none" stroke="#3A6B62" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>

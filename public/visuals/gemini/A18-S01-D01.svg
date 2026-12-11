@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Left: Small Inner Room -->
+    <!-- Makom: Sheltering Arch/Roof -->
+    <path d="M 140 340 Q 480 120 820 340 L 820 380 L 140 380 Z" fill="#1B2A4A" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+    <rect x="140" y="380" width="680" height="440" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Ahavah: Warm Hearth/Nourishment Pillar (Left) -->
+    <rect x="170" y="420" width="110" height="360" rx="16" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="3"/>
+    <path d="M 225 680 C 195 620, 255 580, 225 520" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+    <!-- Kavod: Upright Recognition Pillar (Right) -->
+    <rect x="680" y="420" width="110" height="360" rx="16" fill="#3A6B62" fill-opacity="0.18" stroke="#3A6B62" stroke-width="3"/>
+    <circle cx="735" cy="510" r="24" fill="#C99A3B" fill-opacity="0.5" stroke="#3A6B62" stroke-width="2.5"/>
+    <!-- Inner Child Symbol at Center -->
+    <circle cx="480" cy="560" r="34" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 435 690 C 435 620, 525 620, 525 690 Z" fill="#1B2A4A" fill-opacity="0.18" stroke="#1B2A4A" stroke-width="3"/>
+
+    <!-- Right: Present Marketplace Disagreement + Older Memory Echo -->
+    <rect x="920" y="200" width="560" height="620" rx="24" fill="#7A8499" fill-opacity="0.07" stroke="#7A8499" stroke-width="2.5"/>
+    <!-- Present Marketplace Stall -->
+    <path d="M 980 420 L 1260 420 L 1230 350 L 1010 350 Z" fill="#B44C3A" fill-opacity="0.2" stroke="#B44C3A" stroke-width="3"/>
+    <circle cx="1040" cy="500" r="22" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="1200" cy="500" r="22" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="2.5"/>
+    <path d="M 1075 500 L 1165 500" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="5 5"/>
+    <!-- Echoing Older Memory (Translucent) -->
+    <circle cx="1360" cy="680" r="70" fill="#7A8499" fill-opacity="0.15" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <path d="M 1220 540 C 1270 590, 1290 630, 1310 650" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arr-slate)"/>
+    
+</svg>

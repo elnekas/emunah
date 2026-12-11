@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Early universe horizon on left -->
+  <path d="M 220 200 A 300 300 0 0 1 220 800" fill="none" stroke="#C99A3B" stroke-width="10"/>
+  <path d="M 280 230 A 270 270 0 0 1 280 770" fill="none" stroke="#C99A3B" stroke-width="4" stroke-opacity="0.6"/>
+  <!-- Old light wave traveling right -->
+  <path d="M 300 500 Q 370 430 440 500 T 580 500 T 720 500 T 860 500 T 1000 500 T 1140 500" fill="none" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrow-gold)"/>
+  <!-- Crossed-out photon clock / viewpoint along the ray -->
+  <circle cx="720" cy="680" r="54" fill="#EDE4D0" stroke="#B44C3A" stroke-width="4"/>
+  <circle cx="720" cy="680" r="28" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="720" y1="680" x2="720" y2="660" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="675" y1="725" x2="765" y2="635" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <line x1="720" y1="500" x2="720" y2="620" stroke="#B44C3A" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Observer / receiver at right -->
+  <circle cx="1320" cy="500" r="68" fill="#C7DBD6" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="1320" cy="500" r="22" fill="#3A6B62"/>
+        
+</svg>

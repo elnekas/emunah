@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- 1. A dramatic event (parted waves) -->
+  <rect x="100" y="180" width="420" height="620" rx="20" fill="#FFFFFF" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3"/>
+  <path d="M 150 620 C 180 380, 230 340, 260 620" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="4"/>
+  <path d="M 470 620 C 440 380, 390 340, 360 620" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="270" y1="620" x2="350" y2="620" stroke="#C99A3B" stroke-width="6"/>
+  <!-- 2. A pattern seen across events (connected ordinary nodes) -->
+  <rect x="590" y="180" width="420" height="620" rx="20" fill="#FFFFFF" fill-opacity="0.7" stroke="#3A6B62" stroke-width="3"/>
+  <path d="M 670 570 L 760 440 L 850 510 L 940 370" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <circle cx="670" cy="570" r="22" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="760" cy="440" r="22" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="850" cy="510" r="22" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="940" cy="370" r="22" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- 3. A small light you could overlook -->
+  <rect x="1080" y="180" width="420" height="620" rx="20" fill="#FFFFFF" fill-opacity="0.7" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="1290" cy="450" r="90" fill="#C99A3B" fill-opacity="0.16"/>
+  <path d="M 1290 400 C 1312 435, 1312 465, 1290 475 C 1268 465, 1268 435, 1290 400 Z" fill="#C99A3B" stroke="#B44C3A" stroke-width="2.5"/>
+  <rect x="1276" y="480" width="28" height="120" rx="4" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+</svg>

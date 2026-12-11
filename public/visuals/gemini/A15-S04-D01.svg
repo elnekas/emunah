@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Rupture node -->
+  <polygon points="220,430 330,430 360,500 330,570 220,570 190,500" fill="#D98A7C" fill-opacity="0.3" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 245 465 L 280 500 L 260 535" fill="none" stroke="#B44C3A" stroke-width="4"/>
+
+  <!-- Fork -->
+  <path d="M 365 500 Q 520 500 620 280 L 1280 280" fill="none" stroke="#B44C3A" stroke-width="4" stroke-dasharray="10 7"/>
+  <path d="M 365 500 Q 520 500 620 720 L 1280 720" fill="none" stroke="#3A6B62" stroke-width="5"/>
+
+  <!-- Upper branch: Unbroken tablets / unsustainable standard -->
+  <rect x="740" y="210" width="90" height="140" rx="18" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="840" y="210" width="90" height="140" rx="18" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="1280" y1="220" x2="1280" y2="340" stroke="#B44C3A" stroke-width="6"/>
+  <circle cx="1280" cy="280" r="18" fill="#B44C3A"/>
+
+  <!-- Lower branch: Shattered stone opening teshuvah -->
+  <polygon points="750,700 810,665 835,725 770,750" fill="#E6C77A" stroke="#C99A3B" stroke-width="3.5"/>
+  <polygon points="850,715 915,675 930,745 865,760" fill="#E6C77A" stroke="#C99A3B" stroke-width="3.5"/>
+  <polygon points="945,695 1005,670 1015,730 960,745" fill="#8AB5AC" stroke="#3A6B62" stroke-width="3.5"/>
+  <!-- Open arch at end -->
+  <path d="M 1240 770 L 1240 690 A 55 55 0 0 1 1350 690 L 1350 770" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <circle cx="1295" cy="705" r="16" fill="#C99A3B"/>
+</svg>

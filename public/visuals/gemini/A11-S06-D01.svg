@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Bottom layer: Historical narrative (visible and distinct) -->
+  <rect x="160" y="510" width="1220" height="290" rx="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="280" y1="655" x2="1260" y2="655" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="340" cy="655" r="24" fill="#1B2A4A"/>
+  <circle cx="770" cy="655" r="24" fill="#1B2A4A"/>
+  <circle cx="1200" cy="655" r="24" fill="#1B2A4A"/>
+
+  <!-- Transparent upper layer: Personal inner application with matching turning points -->
+  <rect x="220" y="190" width="1220" height="290" rx="18" fill="#3A6B62" fill-opacity="0.12" stroke="#3A6B62" stroke-width="3.5"/>
+  <path d="M 340 335 Q 555 245, 770 335 T 1200 335" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <circle cx="340" cy="335" r="24" fill="#B44C3A" stroke="#F7F2E7" stroke-width="3"/>
+  <circle cx="770" cy="335" r="24" fill="#C99A3B" stroke="#F7F2E7" stroke-width="3"/>
+  <circle cx="1200" cy="335" r="24" fill="#3A6B62" stroke="#F7F2E7" stroke-width="3"/>
+
+  <!-- Matching turning-point vertical connectors -->
+  <line x1="340" y1="359" x2="340" y2="631" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="770" y1="359" x2="770" y2="631" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="1200" y1="359" x2="1200" y2="631" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="8 6"/>
+</svg>

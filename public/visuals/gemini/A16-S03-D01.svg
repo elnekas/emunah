@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Three inherited voices on left -->
+  <rect x="150" y="210" width="280" height="110" rx="14" fill="#EFE7D6" stroke="#7A8499" stroke-width="3.5"/>
+  <rect x="150" y="445" width="280" height="110" rx="14" fill="#EFE7D6" stroke="#7A8499" stroke-width="3.5"/>
+  <rect x="150" y="680" width="280" height="110" rx="14" fill="#EFE7D6" stroke="#7A8499" stroke-width="3.5"/>
+
+  <!-- Converge into inherited script -->
+  <path d="M 430 265 Q 560 265 620 460" fill="none" stroke="#7A8499" stroke-width="4"/>
+  <path d="M 430 500 L 620 500" fill="none" stroke="#7A8499" stroke-width="4"/>
+  <path d="M 430 735 Q 560 735 620 540" fill="none" stroke="#7A8499" stroke-width="4"/>
+
+  <rect x="620" y="400" width="240" height="200" rx="16" fill="#E6C77A" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="4.5"/>
+
+  <!-- Fork to deliberate choice -->
+  <path d="M 860 470 Q 980 330 1120 330" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <path d="M 860 530 Q 980 670 1120 670" fill="none" stroke="#C99A3B" stroke-width="5"/>
+
+  <rect x="1120" y="265" width="320" height="130" rx="16" fill="#8AB5AC" fill-opacity="0.3" stroke="#3A6B62" stroke-width="4"/>
+  <rect x="1120" y="605" width="320" height="130" rx="16" fill="#E6C77A" fill-opacity="0.35" stroke="#C99A3B" stroke-width="4"/>
+</svg>

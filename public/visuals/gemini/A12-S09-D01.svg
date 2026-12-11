@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left loop: Intention directs intact outward mitzvah -->
+  <circle cx="430" cy="500" r="210" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  <polygon points="625,480 640,515 655,480" fill="#C99A3B"/>
+  <!-- Intact mitzvah vessel in center -->
+  <rect x="375" y="445" width="110" height="110" rx="16" fill="#3A6B62" fill-opacity="0.22" stroke="#1B2A4A" stroke-width="4"/>
+
+  <!-- Right loop: Survival pressure drives routine; intention sidelined -->
+  <circle cx="1130" cy="500" r="210" fill="none" stroke="#B44C3A" stroke-width="6"/>
+  <polygon points="1325,480 1340,515 1355,480" fill="#B44C3A"/>
+  <!-- Same intact mitzvah vessel -->
+  <rect x="1075" y="445" width="110" height="110" rx="16" fill="#3A6B62" fill-opacity="0.22" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Sidelined intention node outside loop -->
+  <circle cx="1400" cy="240" r="42" fill="#C99A3B" fill-opacity="0.25" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="6 5"/>
+</svg>

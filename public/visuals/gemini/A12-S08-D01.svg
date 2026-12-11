@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left view: Mask sits transparently in front of person -->
+  <circle cx="380" cy="460" r="130" fill="#1B2A4A" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="440" y="340" width="170" height="240" rx="30" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Gap arrow -->
+  <path d="M 730 460 L 860 460" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="850,446 880,460 850,474" fill="#1B2A4A"/>
+  <!-- Right view: Mask outline fuses with person; reversible seam highlighted -->
+  <circle cx="1140" cy="460" r="130" fill="#B44C3A" fill-opacity="0.16" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="1055" y="340" width="170" height="240" rx="30" fill="#B44C3A" fill-opacity="0.15" stroke="#C99A3B" stroke-width="4" stroke-dasharray="10 7"/>
+</svg>

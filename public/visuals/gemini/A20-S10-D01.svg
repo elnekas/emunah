@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="partial_first_person_view">
+    <rect x="90" y="130" width="520" height="740" rx="22" fill="#EAE0CC" fill-opacity="0.55" stroke="#7A8499" stroke-width="2.5"/>
+    <polygon points="210,500 540,340 540,660" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6"/>
+    <circle cx="210" cy="500" r="36" fill="#1B2A4A"/>
+    <path d="M 246 500 L 430 500" stroke="#1B2A4A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="450" cy="500" r="22" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  </g>
+  <g id="living_record_network">
+    <rect x="660" y="130" width="850" height="740" rx="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="770" cy="500" r="36" fill="#1B2A4A" stroke="#C99A3B" stroke-width="4.5"/>
+    <!-- Unfolding branches of impact, motive, and recipient experience -->
+    <path d="M 806 500 C 920 350, 1060 280, 1220 250" fill="none" stroke="#C99A3B" stroke-width="5"/>
+    <path d="M 806 500 C 940 430, 1090 400, 1340 380" fill="none" stroke="#3A6B62" stroke-width="5"/>
+    <path d="M 806 500 C 940 560, 1100 590, 1340 610" fill="none" stroke="#1B2A4A" stroke-width="4.5"/>
+    <path d="M 806 500 C 920 650, 1060 720, 1240 760" fill="none" stroke="#B44C3A" stroke-width="4.5"/>
+    <path d="M 1220 250 C 1310 220, 1380 215, 1440 225" fill="none" stroke="#C99A3B" stroke-width="3.5"/>
+    <path d="M 1340 380 C 1390 360, 1425 350, 1455 340" fill="none" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="1220" cy="250" r="20" fill="#C99A3B"/>
+    <circle cx="1340" cy="380" r="20" fill="#3A6B62"/>
+    <circle cx="1340" cy="610" r="20" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="1240" cy="760" r="20" fill="#B44C3A"/>
+  </g>
+</svg>

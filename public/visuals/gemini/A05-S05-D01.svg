@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Continuous unbroken golden supporting rule -->
+  <rect x="120" y="760" width="1360" height="28" rx="14" fill="#C99A3B"/>
+  <!-- Strip of ordinary created moments -->
+  <rect x="160" y="540" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="380" y="540" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="600" y="540" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="1040" y="540" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="1260" y="540" width="170" height="120" rx="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Vertical unbroken support lines -->
+  <line x1="245" y1="760" x2="245" y2="665" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="465" y1="760" x2="465" y2="665" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="685" y1="760" x2="685" y2="665" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="1125" y1="760" x2="1125" y2="665" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="1345" y1="760" x2="1345" y2="665" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Magnified present moment lens -->
+  <circle cx="905" cy="460" r="245" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="6"/>
+  <circle cx="905" cy="460" r="228" fill="#3A6B62" fill-opacity="0.06" stroke="#3A6B62" stroke-width="2"/>
+  <rect x="785" y="340" width="240" height="165" rx="18" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="700" y="595" width="410" height="24" rx="12" fill="#C99A3B"/>
+  <line x1="905" y1="595" x2="905" y2="512" stroke="#C99A3B" stroke-width="6" marker-end="url(#arr-gold)"/>
+</svg>

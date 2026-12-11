@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left hard boundary wall: created time starts here (nothing drawn left of x=180) -->
+  <line x1="180" y1="120" x2="180" y2="870" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  <rect x="180" y="120" width="1240" height="630" rx="16" fill="#EDE4D0" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Panel 1: Create stone -->
+  <rect x="230" y="170" width="520" height="530" rx="14" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="330" y="570" width="320" height="55" rx="6" fill="#D8DCE4" stroke="#1B2A4A" stroke-width="3"/>
+  <polygon points="490,260 610,330 630,490 560,570 420,570 350,490 370,330" fill="#7A8499" stroke="#1B2A4A" stroke-width="4"/>
+  <polyline points="490,260 470,410 560,570" fill="none" stroke="#F7F2E7" stroke-width="2.5" stroke-opacity="0.6"/>
+  <polyline points="370,330 470,410 630,490" fill="none" stroke="#F7F2E7" stroke-width="2.5" stroke-opacity="0.6"/>
+  <!-- Panel 2: Attempt to lift later -->
+  <rect x="850" y="170" width="520" height="530" rx="14" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3.5"/>
+  <rect x="950" y="570" width="320" height="55" rx="6" fill="#D8DCE4" stroke="#1B2A4A" stroke-width="3"/>
+  <polygon points="1110,250 1230,320 1250,480 1180,560 1040,560 970,480 990,320" fill="#7A8499" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Upward force arcs -->
+  <path d="M 940 490 Q 920 380 970 280" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+  <path d="M 1280 490 Q 1300 380 1250 280" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+  <!-- Hourglass motif in panel 2 -->
+  <polygon points="1285,205 1335,205 1310,245 1335,285 1285,285 1310,245" fill="#E8D5A7" stroke="#B44C3A" stroke-width="3"/>
+  <!-- Bounded timeline bar below -->
+  <line x1="180" y1="825" x2="1420" y2="825" stroke="#1B2A4A" stroke-width="6" marker-end="url(#arrow-indigo)"/>
+  <circle cx="490" cy="825" r="14" fill="#1B2A4A"/>
+  <circle cx="1110" cy="825" r="20" fill="#B44C3A" stroke="#C99A3B" stroke-width="4"/>
+        
+</svg>

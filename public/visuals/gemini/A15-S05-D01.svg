@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Observer eye on left -->
+  <path d="M 210 470 Q 280 420 350 470 Q 280 520 210 470 Z" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="280" cy="470" r="18" fill="#C99A3B"/>
+  <circle cx="280" cy="470" r="7" fill="#1B2A4A"/>
+
+  <!-- Sightline terminating at outer insignia -->
+  <line x1="365" y1="470" x2="915" y2="470" stroke="#C99A3B" stroke-width="4" stroke-dasharray="12 6"/>
+  <line x1="915" y1="430" x2="915" y2="510" stroke="#B44C3A" stroke-width="5"/>
+
+  <!-- Partially concealed human figure (vestment analogy only) -->
+  <!-- Outer cloak -->
+  <path d="M 960 820 L 990 360 Q 1080 310 1170 360 L 1200 820 Z" fill="#1B2A4A" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Veiled inner head/identity (undescribed) -->
+  <rect x="1025" y="185" width="110" height="145" rx="55" fill="#7A8499" fill-opacity="0.3" stroke="#7A8499" stroke-width="3" stroke-dasharray="7 5"/>
+  <!-- Legible outer insignia / breastplate -->
+  <rect x="945" y="425" width="90" height="90" rx="10" fill="#E6C77A" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="990" cy="470" r="20" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Inner core boundary -->
+  <ellipse cx="1115" cy="540" rx="55" ry="120" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

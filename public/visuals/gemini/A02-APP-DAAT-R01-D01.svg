@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Central created reality core -->
+  <g id="created_core">
+    <circle cx="800" cy="540" r="140" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="800" cy="540" r="85" fill="#EDE5D2" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="800" cy="540" r="24" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Rishon · Nefesh · order of being (top vertical axis) -->
+  <g id="rishon_nefesh">
+    <line x1="800" y1="400" x2="800" y2="215" stroke="#3A6B62" stroke-width="4" marker-end="url(#arrow-sage)"/>
+    <rect x="650" y="100" width="300" height="100" rx="50" fill="#CFE0DC" fill-opacity="0.7" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="800" cy="150" r="20" fill="#3A6B62"/>
+  </g>
+
+  <!-- Kadmon · Olam · space (bottom-left spatial frame) -->
+  <g id="kadmon_olam">
+    <line x1="675" y1="600" x2="465" y2="700" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+    <rect x="195" y="655" width="270" height="160" rx="18" fill="#D8DCE4" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3.5"/>
+    <rect x="260" y="695" width="140" height="80" fill="none" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="330" y1="695" x2="330" y2="775" stroke="#1B2A4A" stroke-width="2"/>
+    <line x1="260" y1="735" x2="400" y2="735" stroke="#1B2A4A" stroke-width="2"/>
+  </g>
+
+  <!-- Nitzchi · Shanah · time (bottom-right temporal arc) -->
+  <g id="nitzchi_shanah">
+    <line x1="925" y1="600" x2="1135" y2="700" stroke="#C99A3B" stroke-width="4" marker-end="url(#arrow-gold)"/>
+    <rect x="1135" y="655" width="270" height="160" rx="18" fill="#E8D29B" fill-opacity="0.55" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="1270" cy="735" r="46" fill="#FBF8F1" stroke="#C99A3B" stroke-width="3"/>
+    <line x1="1270" y1="735" x2="1270" y2="705" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="1270" y1="735" x2="1298" y2="745" stroke="#C99A3B" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

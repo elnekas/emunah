@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Underlying impulse driving straight to target -->
+  <path d="M 240 500 L 1120 500" stroke="#B44C3A" stroke-width="16" stroke-linecap="round"/>
+  <polygon points="1165,500 1110,470 1110,530" fill="#B44C3A"/>
+  <!-- Noble-looking excuse cloak draped over the impulse arrow -->
+  <path d="M 520 350 C 660 280 860 280 980 350 L 1010 470 L 490 470 Z" fill="#C99A3B" opacity="0.25" stroke="#C99A3B" stroke-width="5"/>
+  <!-- Backward-pointing defense arrows from excuse to impulse -->
+  <path d="M 750 360 L 750 465" stroke="#1B2A4A" stroke-width="4" stroke-dasharray="6 6"/>
+  <circle cx="1280" cy="500" r="65" fill="#B44C3A" opacity="0.2" stroke="#B44C3A" stroke-width="4"/>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Station 1 (Top): Moach -->
+    <rect x="480" y="100" width="640" height="200" rx="28" fill="#1B2A4A" fill-opacity="0.11" stroke="#1B2A4A" stroke-width="3.5"/>
+    <circle cx="600" cy="200" r="46" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+    <polygon points="600,165 628,215 572,215" fill="none" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="600" cy="200" r="8" fill="#1B2A4A"/>
+
+    <!-- Station 2 (Middle): Lev -->
+    <rect x="480" y="400" width="640" height="200" rx="28" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="600" cy="500" r="46" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 570 500 Q 600 465 630 500 Q 600 535 570 500 Z" fill="#C99A3B" fill-opacity="0.45" stroke="#3A6B62" stroke-width="2.5"/>
+
+    <!-- Station 3 (Bottom): Kaved -->
+    <rect x="480" y="700" width="640" height="200" rx="28" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="3.5"/>
+    <circle cx="600" cy="800" r="46" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3"/>
+    <path d="M 570 815 Q 585 775 600 815 Q 615 775 630 815" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Two-way signaling between Moach & Lev -->
+    <path d="M 760 315 L 760 385" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+    <path d="M 840 385 L 840 315" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arr-indigo)"/>
+
+    <!-- Two-way signaling between Lev & Kaved -->
+    <path d="M 760 615 L 760 685" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+    <path d="M 840 685 L 840 615" fill="none" stroke="#B44C3A" stroke-width="4" marker-end="url(#arr-terra)"/>
+
+    <!-- Outer two-way bypass arc -->
+    <path d="M 1140 790 C 1280 790, 1280 210, 1140 210" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr-slate)"/>
+    <path d="M 460 210 C 320 210, 320 790, 460 790" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr-gold)"/>
+    
+</svg>

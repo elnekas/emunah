@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Node 1: I assume no one will care -->
+  <circle cx="360" cy="670" r="125" fill="#7A8499" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 445 565 L 675 345" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <polygon points="658,342 690,330 678,362" fill="#B44C3A"/>
+
+  <!-- Node 2: I see the other person as a threat -->
+  <polygon points="800,175 935,340 800,430 665,340" fill="#B44C3A" fill-opacity="0.18" stroke="#B44C3A" stroke-width="4"/>
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 925 345 L 1155 565" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <polygon points="1142,562 1170,580 1158,548" fill="#B44C3A"/>
+
+  <!-- Node 3: I react before checking the assumption -->
+  <rect x="1115" y="555" width="250" height="220" rx="18" fill="#1B2A4A" fill-opacity="0.1" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Unchecked assumption dashed bridge at bottom -->
+  <line x1="500" y1="670" x2="1100" y2="670" stroke="#3A6B62" stroke-width="3" stroke-dasharray="10 8"/>
+</svg>

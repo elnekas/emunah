@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Authorship bracket (non-spatial explanation of the whole frame) -->
+  <g id="authorship">
+    <path d="M 380 145 L 380 855" fill="none" stroke="#C99A3B" stroke-width="4"/>
+    <path d="M 380 145 L 420 145 M 380 855 L 420 855" fill="none" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="380" cy="500" r="18" fill="#C99A3B"/>
+  </g>
+
+  <!-- Vivian's hands at desk (human analogy only) -->
+  <g id="vivian_hands">
+    <rect x="115" y="655" width="210" height="175" rx="18" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Stylized hand + pen -->
+    <path d="M 155 785 C 165 735, 225 715, 275 745 L 255 795 Z" fill="#E8D29B" stroke="#1B2A4A" stroke-width="3"/>
+    <line x1="230" y1="765" x2="315" y2="695" stroke="#1B2A4A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- The richly drawn page -->
+  <g id="story_page">
+    <rect x="440" y="145" width="1020" height="710" rx="16" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="5"/>
+    <rect x="465" y="170" width="970" height="660" rx="10" fill="#F7F2E7" stroke="#C99A3B" stroke-width="2.5"/>
+  </g>
+
+  <!-- Day/night cycle & terrain inside the page -->
+  <g id="day_night_terrain">
+    <!-- Sun (left sky) -->
+    <circle cx="660" cy="290" r="46" fill="#C99A3B" fill-opacity="0.85"/>
+    <!-- Night moon & stars (right sky) -->
+    <path d="M 1210 245 A 45 45 0 1 0 1265 320 A 34 34 0 1 1 1210 245 Z" fill="#1B2A4A"/>
+    <circle cx="1140" cy="255" r="5" fill="#C99A3B"/>
+    <circle cx="1310" cy="265" r="5" fill="#C99A3B"/>
+    <!-- Mountains & terrain -->
+    <polygon points="485,680 680,440 875,680" fill="#D8DCE4" stroke="#1B2A4A" stroke-width="3"/>
+    <polygon points="790,680 1010,410 1230,680" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <polygon points="1080,680 1260,480 1415,680" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+
+  <!-- Jake inside the story -->
+  <g id="jake">
+    <circle cx="715" cy="645" r="24" fill="#B44C3A"/>
+    <path d="M 685 755 C 685 690, 745 690, 745 755 Z" fill="#B44C3A"/>
+  </g>
+
+  <!-- Sightlines ending within the story page -->
+  <g id="sightlines_end">
+    <line x1="740" y1="640" x2="1050" y2="375" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-indigo)"/>
+    <line x1="745" y1="645" x2="1365" y2="565" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-indigo)"/>
+    <line x1="735" y1="625" x2="665" y2="355" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-indigo)"/>
+  </g>
+</svg>

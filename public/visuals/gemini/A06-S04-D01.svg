@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Workbench background -->
+  <rect x="120" y="140" width="1360" height="720" rx="24" fill="#FFFFFF" fill-opacity="0.65" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Left: Visible friction and obstacles -->
+  <polygon points="220,620 290,510 380,540 350,660 240,670" fill="#B44C3A" fill-opacity="0.22" stroke="#B44C3A" stroke-width="3"/>
+  <polygon points="260,350 350,310 400,390 300,430" fill="#7A8499" fill-opacity="0.25" stroke="#7A8499" stroke-width="3"/>
+  <!-- Center: Compass overlay -->
+  <circle cx="720" cy="500" r="185" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="720" cy="500" r="160" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="8 8"/>
+  <!-- Compass needle pointing toward unique strength -->
+  <polygon points="720,475 875,435 720,525 655,515" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+  <circle cx="720" cy="500" r="16" fill="#1B2A4A"/>
+  <!-- Trajectory arrow to named strength & resources -->
+  <line x1="915" y1="425" x2="1085" y2="375" stroke="#3A6B62" stroke-width="6" marker-end="url(#arr-sage)"/>
+  <!-- Right: Named strength and tools to practice it -->
+  <rect x="1100" y="250" width="320" height="320" rx="22" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="3.5"/>
+  <circle cx="1260" cy="360" r="46" fill="#3A6B62" fill-opacity="0.3" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="1170" y="445" width="180" height="24" rx="6" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2"/>
+  <rect x="1195" y="490" width="130" height="24" rx="6" fill="#1B2A4A" fill-opacity="0.7"/>
+</svg>

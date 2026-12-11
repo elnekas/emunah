@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Eden near-completion path breaking -->
+  <path d="M 170 360 L 760 360" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="460" cy="360" r="14" fill="#C99A3B"/>
+  <path d="M 760 360 L 810 330 L 835 385" fill="none" stroke="#B44C3A" stroke-width="5"/>
+
+  <!-- Sinai near-completion path breaking -->
+  <path d="M 170 640 L 760 640" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="460" cy="640" r="14" fill="#C99A3B"/>
+  <path d="M 760 640 L 810 610 L 835 665" fill="none" stroke="#B44C3A" stroke-width="5"/>
+
+  <!-- Unresolved question ring -->
+  <circle cx="1050" cy="500" r="88" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M 1025 475 A 28 28 0 1 1 1055 510 L 1055 530" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1055" cy="552" r="5" fill="#C99A3B"/>
+
+  <!-- Visible opening for return -->
+  <path d="M 1270 650 L 1270 430 A 95 95 0 0 1 1460 430 L 1460 650" fill="#8AB5AC" fill-opacity="0.2" stroke="#3A6B62" stroke-width="5"/>
+  <path d="M 1200 540 L 1365 540" stroke="#3A6B62" stroke-width="4"/>
+  <polygon points="1365,540 1345,528 1345,552" fill="#3A6B62"/>
+</svg>

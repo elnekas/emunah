@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Step 1: Bottom-Left Kaved Mobilizes -->
+    <rect x="100" y="670" width="320" height="190" rx="22" fill="#B44C3A" fill-opacity="0.16" stroke="#B44C3A" stroke-width="3.5"/>
+    <path d="M 160 765 L 200 765 L 220 720 L 250 810 L 280 730 L 305 785 L 330 765 L 360 765" fill="none" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Upward capture arrow -->
+    <path d="M 390 670 C 440 600, 470 570, 520 530" fill="none" stroke="#B44C3A" stroke-width="5" marker-end="url(#arr-terra)"/>
+
+    <!-- Step 2: Middle Lev Colors Interpretation -->
+    <rect x="520" y="405" width="330" height="190" rx="22" fill="#B44C3A" fill-opacity="0.10" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="685" cy="500" r="44" fill="#B44C3A" fill-opacity="0.25" stroke="#B44C3A" stroke-width="3"/>
+
+    <!-- Arrow to Locked Decision -->
+    <path d="M 850 500 L 960 500" fill="none" stroke="#B44C3A" stroke-width="5" marker-end="url(#arr-terra)"/>
+
+    <!-- Decision Gate (Already Made) -->
+    <polygon points="1030,415 1105,500 1030,585 955,500" fill="#1B2A4A" fill-opacity="0.15" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="1030" cy="500" r="14" fill="#B44C3A"/>
+
+    <!-- Vertical Divider showing Excuse comes AFTER decision -->
+    <line x1="1135" y1="130" x2="1135" y2="870" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 8"/>
+
+    <!-- Arrow after decision up to Moach Excuse -->
+    <path d="M 1030 415 C 1030 280, 1100 230, 1180 230" fill="none" stroke="#1B2A4A" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#arr-indigo)"/>
+
+    <!-- Step 3: Top-Right Moach Drafts Defense AFTER Decision -->
+    <rect x="1190" y="135" width="320" height="190" rx="22" fill="#1B2A4A" fill-opacity="0.10" stroke="#1B2A4A" stroke-width="3.5" stroke-dasharray="8 5"/>
+    <path d="M 1250 205 L 1450 205 M 1250 245 L 1430 245 M 1250 285 L 1390 285" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

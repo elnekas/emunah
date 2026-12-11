@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left: Unbounded childhood drawing (free arcs & aspiration) -->
+  <rect x="130" y="170" width="580" height="660" rx="18" fill="#C99A3B" fill-opacity="0.08" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 6"/>
+  <path d="M 190 620 Q 320 420, 460 540 T 650 320" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="320" cy="340" r="55" fill="#C99A3B" fill-opacity="0.35" stroke="#C99A3B" stroke-width="3"/>
+  <path d="M 480 290 Q 520 250, 560 290" fill="none" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Transition arrow -->
+  <path d="M 735 500 L 855 500" fill="none" stroke="#1B2A4A" stroke-width="4.5"/>
+  <polygon points="845,486 875,500 845,514" fill="#1B2A4A"/>
+
+  <!-- Right: First physical obstacle + vessel giving form to aspiration -->
+  <rect x="890" y="170" width="580" height="660" rx="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Obstacle wall -->
+  <rect x="940" y="250" width="60" height="500" rx="8" fill="#B44C3A" fill-opacity="0.28" stroke="#B44C3A" stroke-width="4"/>
+  <!-- Physical vessel (Guf) holding/shaping inward aspiration (Neshamah) -->
+  <path d="M 1130 380 L 1160 680 L 1340 680 L 1370 380 Z" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="4"/>
+  <path d="M 1185 480 Q 1250 400, 1315 480 Q 1250 560, 1185 480 Z" fill="#C99A3B" fill-opacity="0.45" stroke="#C99A3B" stroke-width="3"/>
+</svg>

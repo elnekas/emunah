@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Ongoing dependence line sustaining the entire story frame -->
+  <g id="ongoing_dependence">
+    <path d="M 180 280 L 420 280" fill="none" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrow-gold)"/>
+    <circle cx="155" cy="280" r="26" fill="#C99A3B"/>
+    <rect x="440" y="160" width="960" height="580" rx="22" fill="#FBF8F1" stroke="#C99A3B" stroke-width="4.5"/>
+  </g>
+
+  <!-- Distinct Jake, table, and chair inside -->
+  <g id="distinct_jake">
+    <rect x="505" y="250" width="240" height="390" rx="16" fill="#ECCAC3" fill-opacity="0.35" stroke="#B44C3A" stroke-width="2.5"/>
+    <circle cx="625" cy="390" r="34" fill="#B44C3A"/>
+    <path d="M 575 565 C 575 460, 675 460, 675 565 Z" fill="#B44C3A"/>
+  </g>
+
+  <g id="distinct_table">
+    <rect x="800" y="250" width="240" height="390" rx="16" fill="#CFE0DC" fill-opacity="0.4" stroke="#3A6B62" stroke-width="2.5"/>
+    <rect x="845" y="455" width="150" height="24" rx="6" fill="#3A6B62"/>
+    <line x1="870" y1="479" x2="870" y2="575" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+    <line x1="970" y1="479" x2="970" y2="575" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g id="distinct_chair">
+    <rect x="1095" y="250" width="240" height="390" rx="16" fill="#D8DCE4" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="1165" y1="370" x2="1165" y2="575" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1165" y1="485" x2="1265" y2="485" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1265" y1="485" x2="1265" y2="575" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Visually block invalid reverse claim (divinization) -->
+  <g id="blocked_divinization">
+    <path d="M 625 695 C 450 830, 240 760, 165 340" fill="none" stroke="#B44C3A" stroke-width="4" stroke-dasharray="10 8"/>
+    <circle cx="320" cy="735" r="36" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+    <line x1="302" y1="717" x2="338" y2="753" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="338" y1="717" x2="302" y2="753" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

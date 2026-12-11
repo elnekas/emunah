@@ -95,12 +95,18 @@ export function compileRecordingFilm(recording, lessons) {
     const referencedArt=typeof b.artwork==='string' && Object.hasOwn(artwork,b.artwork) ? artwork[b.artwork] : undefined;
     const asset=referencedArt || conceptVisual(b.concept)?.art;
     const authoredArt=teaching.has(type)&&asset ? {url:asset,alt:b.artAlt || ''} : null;
-    const image=authoredArt || (mapped ? (canonical.image?.portrait ? canonical.previousImage : canonical.image) : null);
+    const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
-    const canonicalExplainer = canonical?.explanatory?.variant === 'imported' ? null : canonical?.explanatory;
-    const explanatory = teaching.has(type) ? explanatoryVisual(b.concept) || canonicalExplainer || null : null;
-    const synced = explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
-    const cues=synced.length ? synced : (b.visualCues||[]).map(c=>({...c}));
+    const isMapped=Boolean(mapped);
+    const contextual=teaching.has(type) ? explanatoryVisual(b.concept) : null;
+    const canonicalExplainer=isMapped ? canonical?.explanatory : null;
+    const explanatory=contextual || canonicalExplainer || null;
+    const synced=explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
+    const cues=synced.length ? synced : (b.visualCues||[]).map(c=>{
+      if(explanatory?.variant!=='imported') return {...c};
+      // New SVG labels use their own anchors. Old highlight indexes do not transfer.
+      const next={...c};delete next.highlight;delete next.labels;return next;
+    });
     const application = b.status==='ledger-gap' ? reviewedApplications.get(b.id+':'+b.concept) || reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
     return {id:b.id,start:b.start,end:b.end,key:b.lesson || application?.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,application,
       scene:{heading:title,body:'',image,figure,diagram,explanatory,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};

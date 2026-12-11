@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Left motive 1: Feeling moved to help -->
+  <circle cx="280" cy="360" r="55" fill="#B44C3A" opacity="0.25" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 345 375 L 670 475" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Left motive 2: Deliberately seeking someone's good -->
+  <circle cx="280" cy="640" r="55" fill="#3A6B62" opacity="0.25" stroke="#3A6B62" stroke-width="4"/>
+  <path d="M 345 625 L 670 525" stroke="#3A6B62" stroke-width="6" stroke-linecap="round"/>
+  <!-- Central identical visible act of help -->
+  <rect x="690" y="420" width="220" height="160" rx="24" fill="#C99A3B" opacity="0.25" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="800" cy="500" r="36" fill="#C99A3B"/>
+  <!-- Outgoing gesture to recipient -->
+  <path d="M 920 500 L 1180 500" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="1210,500 1175,482 1175,518" fill="#1B2A4A"/>
+  <circle cx="1290" cy="500" r="60" fill="#3A6B62" opacity="0.2" stroke="#3A6B62" stroke-width="4"/>
+
+</svg>

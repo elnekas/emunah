@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Finite objects with clear bounding edges and terminating condition lines -->
+  <g transform="translate(260, 340)">
+    <rect x="-80" y="-80" width="160" height="160" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+    <line x1="0" y1="80" x2="0" y2="330" stroke="#7A8499" stroke-width="3" stroke-dasharray="6,6"/>
+    <line x1="-45" y1="330" x2="45" y2="330" stroke="#B44C3A" stroke-width="5"/>
+  </g>
+
+  <g transform="translate(560, 340)">
+    <circle cx="0" cy="0" r="85" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+    <line x1="0" y1="85" x2="0" y2="330" stroke="#7A8499" stroke-width="3" stroke-dasharray="6,6"/>
+    <line x1="-45" y1="330" x2="45" y2="330" stroke="#B44C3A" stroke-width="5"/>
+  </g>
+
+  <g transform="translate(860, 340)">
+    <polygon points="0,-90 85,75 -85,75" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+    <line x1="0" y1="75" x2="0" y2="330" stroke="#7A8499" stroke-width="3" stroke-dasharray="6,6"/>
+    <line x1="-45" y1="330" x2="45" y2="330" stroke="#B44C3A" stroke-width="5"/>
+  </g>
+
+  <!-- Margin divider (NOT an enclosing box around the Infinite) -->
+  <line x1="1060" y1="110" x2="1060" y2="890" stroke="#C99A3B" stroke-width="3" stroke-dasharray="12,8"/>
+
+</svg>

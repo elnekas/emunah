@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Vertical threshold bands -->
+  <rect x="210" y="130" width="220" height="740" rx="12" fill="#EFE7D6" fill-opacity="0.6"/>
+  <rect x="520" y="130" width="220" height="740" rx="12" fill="#EFE7D6" fill-opacity="0.6"/>
+  <rect x="830" y="130" width="220" height="740" rx="12" fill="#D98A7C" fill-opacity="0.15"/>
+
+  <!-- Top Track: Eden -->
+  <path d="M 140 310 L 940 310" stroke="#1B2A4A" stroke-width="5"/>
+  <!-- Tree keruvim echo -->
+  <circle cx="320" cy="310" r="48" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+  <path d="M 285 295 Q 305 265 320 290 Q 335 265 355 295" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="320" cy="320" r="10" fill="#3A6B62"/>
+  <!-- Uncertainty -->
+  <circle cx="630" cy="310" r="42" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="8 6"/>
+  <!-- Premature reach / rupture -->
+  <path d="M 910 270 L 970 350 M 970 270 L 910 350" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Eden divergence: guarded closed path -->
+  <path d="M 960 310 Q 1140 240 1380 240" fill="none" stroke="#7A8499" stroke-width="4" stroke-dasharray="10 8"/>
+  <line x1="1380" y1="205" x2="1380" y2="275" stroke="#B44C3A" stroke-width="5"/>
+
+  <!-- Bottom Track: Sinai -->
+  <path d="M 140 670 L 940 670" stroke="#1B2A4A" stroke-width="5"/>
+  <!-- Ark keruvim echo -->
+  <rect x="272" y="622" width="96" height="96" rx="12" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 285 655 Q 305 625 320 650 Q 335 625 355 655" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <rect x="304" y="672" width="32" height="24" fill="#1B2A4A"/>
+  <!-- Uncertainty -->
+  <circle cx="630" cy="670" r="42" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="8 6"/>
+  <!-- Premature reach / rupture -->
+  <path d="M 910 630 L 970 710 M 970 630 L 910 710" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sinai divergence: broken tablets opening repair -->
+  <path d="M 960 670 Q 1140 740 1380 740" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <polygon points="1380,740 1358,726 1358,754" fill="#3A6B62"/>
+
+  <!-- Vertical echo connector between Keruvim -->
+  <line x1="320" y1="365" x2="320" y2="615" stroke="#C99A3B" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

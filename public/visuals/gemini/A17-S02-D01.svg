@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Left: Interpreting Experience (Intellect / Neshama) -->
+    <rect x="110" y="290" width="320" height="420" rx="24" fill="#1B2A4A" fill-opacity="0.09" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="270" cy="430" r="65" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 225 430 Q 270 380 315 430 Q 270 480 225 430 Z" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="270" cy="430" r="14" fill="#1B2A4A"/>
+    <path d="M 190 560 L 350 560 M 210 600 L 330 600 M 230 640 L 310 640" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Center: Physical Interface (Stringed Bridge) -->
+    <path d="M 550 220 C 660 220, 740 310, 740 500 C 740 690, 660 780, 550 780" fill="none" stroke="#1B2A4A" stroke-width="5"/>
+    <path d="M 960 220 C 850 220, 770 310, 770 500 C 770 690, 850 780, 960 780" fill="none" stroke="#C99A3B" stroke-width="5"/>
+    <rect x="710" y="250" width="90" height="500" rx="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2.5"/>
+    <!-- 5 Strings: middle one broken/missing signal -->
+    <line x1="600" y1="320" x2="910" y2="320" stroke="#3A6B62" stroke-width="3.5"/>
+    <line x1="600" y1="410" x2="910" y2="410" stroke="#3A6B62" stroke-width="3.5"/>
+    <!-- Broken string -->
+    <line x1="600" y1="500" x2="725" y2="500" stroke="#B44C3A" stroke-width="4"/>
+    <circle cx="755" cy="500" r="18" fill="#B44C3A" fill-opacity="0.2" stroke="#B44C3A" stroke-width="3" stroke-dasharray="5 4"/>
+    <line x1="785" y1="500" x2="910" y2="500" stroke="#B44C3A" stroke-width="4" stroke-dasharray="6 6"/>
+    <line x1="600" y1="590" x2="910" y2="590" stroke="#3A6B62" stroke-width="3.5"/>
+    <line x1="600" y1="680" x2="910" y2="680" stroke="#3A6B62" stroke-width="3.5"/>
+
+    <!-- Connection arrows across interface -->
+    <path d="M 440 500 L 580 500" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arr-indigo)"/>
+    <path d="M 930 500 L 1060 500" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+
+    <!-- Right: Outward Performance & Multiple Plausible Explanations -->
+    <path d="M 1075 500 C 1150 500, 1170 250, 1260 250" fill="none" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="9 6" marker-end="url(#arr-slate)"/>
+    <path d="M 1075 500 L 1260 500" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+    <path d="M 1075 500 C 1150 500, 1170 750, 1260 750" fill="none" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="9 6" marker-end="url(#arr-slate)"/>
+
+    <rect x="1275" y="185" width="220" height="130" rx="18" fill="#7A8499" fill-opacity="0.14" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="1275" y="435" width="220" height="130" rx="18" fill="#C99A3B" fill-opacity="0.18" stroke="#C99A3B" stroke-width="3"/>
+    <rect x="1275" y="685" width="220" height="130" rx="18" fill="#7A8499" fill-opacity="0.14" stroke="#7A8499" stroke-width="2.5"/>
+    <circle cx="1385" cy="250" r="18" fill="none" stroke="#7A8499" stroke-width="2.5"/>
+    <circle cx="1385" cy="500" r="18" fill="#C99A3B" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="1385" cy="750" r="18" fill="none" stroke="#7A8499" stroke-width="2.5"/>
+    
+</svg>

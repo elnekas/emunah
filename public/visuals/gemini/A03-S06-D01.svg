@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Top half: Spectator watching unfolding race (temporal error) -->
+  <rect x="120" y="95" width="1360" height="360" rx="20" fill="#EDE4D0" fill-opacity="0.5" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="12 8"/>
+  <!-- Track -->
+  <line x1="420" y1="330" x2="1380" y2="330" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="620" cy="300" r="22" fill="#7A8499"/>
+  <circle cx="880" cy="300" r="22" fill="#7A8499"/>
+  <circle cx="1160" cy="300" r="22" fill="#3A6B62"/>
+  <!-- Finish flag post -->
+  <line x1="1330" y1="220" x2="1330" y2="330" stroke="#1B2A4A" stroke-width="5"/>
+  <rect x="1330" y="220" width="48" height="32" fill="#B44C3A"/>
+  <!-- Spectator -->
+  <circle cx="260" cy="285" r="26" fill="#B44C3A"/>
+  <rect x="236" y="316" width="48" height="72" rx="12" fill="#B44C3A"/>
+  <line x1="295" y1="295" x2="1130" y2="295" stroke="#B44C3A" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow-terra)"/>
+  <!-- Bottom half: Complete storyboard laid out in full -->
+  <rect x="120" y="515" width="1360" height="390" rx="20" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <!-- 5 simultaneous panels -->
+  <rect x="175" y="590" width="215" height="240" rx="10" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="430" y="590" width="215" height="240" rx="10" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="685" y="590" width="215" height="240" rx="10" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="940" y="590" width="215" height="240" rx="10" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="1195" y="590" width="215" height="240" rx="10" fill="#E8D5A7" stroke="#C99A3B" stroke-width="3.5"/>
+  <!-- Minimalist motion dots inside panels -->
+  <circle cx="240" cy="710" r="14" fill="#1B2A4A"/>
+  <circle cx="520" cy="710" r="14" fill="#1B2A4A"/>
+  <circle cx="792" cy="710" r="14" fill="#1B2A4A"/>
+  <circle cx="1070" cy="710" r="14" fill="#1B2A4A"/>
+  <circle cx="1325" cy="710" r="16" fill="#3A6B62"/>
+        
+</svg>

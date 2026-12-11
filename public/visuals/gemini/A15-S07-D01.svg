@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Textured blank margin (Author's inaccessible vantage) -->
+  <rect x="110" y="90" width="1380" height="820" rx="20" fill="#EFE7D6" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Open Book -->
+  <rect x="230" y="170" width="570" height="660" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="800" y="170" width="570" height="660" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <line x1="800" y1="170" x2="800" y2="830" stroke="#1B2A4A" stroke-width="5"/>
+
+  <!-- Story panels inside book -->
+  <rect x="280" y="220" width="220" height="260" rx="8" fill="#EFE7D6" stroke="#7A8499" stroke-width="2.5"/>
+  <rect x="530" y="220" width="220" height="260" rx="8" fill="#E6C77A" fill-opacity="0.35" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Character inside one illuminated panel -->
+  <circle cx="640" cy="315" r="20" fill="#1B2A4A"/>
+  <path d="M 615 395 L 640 340 L 665 395 Z" fill="#1B2A4A"/>
+  <rect x="280" y="510" width="470" height="260" rx="8" fill="#EFE7D6" stroke="#7A8499" stroke-width="2.5"/>
+  <rect x="850" y="220" width="470" height="260" rx="8" fill="#EFE7D6" stroke="#7A8499" stroke-width="2.5"/>
+  <rect x="850" y="510" width="470" height="260" rx="8" fill="#EFE7D6" stroke="#7A8499" stroke-width="2.5"/>
+  <!-- Narrative arcs across reader panels -->
+  <path d="M 890 380 Q 1080 260 1280 360" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="6 5"/>
+  <path d="M 890 650 Q 1080 560 1280 680" fill="none" stroke="#3A6B62" stroke-width="3.5" stroke-dasharray="6 5"/>
+</svg>

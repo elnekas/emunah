@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Ascending steps: closeness we work to build -->
+  <g id="earned-steps">
+    <rect x="220" y="540" width="120" height="60" rx="8" fill="#8AB5AC" fill-opacity="0.5" stroke="#3A6B62" stroke-width="3"/>
+    <rect x="360" y="450" width="120" height="60" rx="8" fill="#8AB5AC" fill-opacity="0.65" stroke="#3A6B62" stroke-width="3"/>
+    <rect x="500" y="360" width="120" height="60" rx="8" fill="#3A6B62" fill-opacity="0.8" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+  <!-- Real dip / falling short -->
+  <path d="M 640 390 Q 770 390 830 680 Q 870 760 950 680" fill="none" stroke="#B44C3A" stroke-width="5" stroke-dasharray="9 6"/>
+  <circle cx="870" cy="720" r="24" fill="#D98A7C" stroke="#B44C3A" stroke-width="4"/>
+  <!-- Mercy love arc discovered even after falling short -->
+  <path d="M 740 760 A 260 220 0 0 0 1320 520" fill="none" stroke="#C99A3B" stroke-width="7"/>
+  <circle cx="1220" cy="490" r="72" fill="#E6C77A" fill-opacity="0.45" stroke="#C99A3B" stroke-width="4"/>
+</svg>

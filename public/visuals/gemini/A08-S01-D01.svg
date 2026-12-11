@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Unpictured Transcendent Source Margin (top) -->
+  <line x1="140" y1="220" x2="1460" y2="220" stroke="#C99A3B" stroke-width="3" stroke-dasharray="12,8"/>
+
+  <!-- Created Space-Time Grid (bottom) -->
+  <rect x="180" y="390" width="1240" height="470" rx="14" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="4"/>
+  <g stroke="#7A8499" stroke-width="1.8" stroke-opacity="0.45">
+    <line x1="180" y1="507" x2="1420" y2="507"/>
+    <line x1="180" y1="625" x2="1420" y2="625"/>
+    <line x1="180" y1="742" x2="1420" y2="742"/>
+    <line x1="428" y1="390" x2="428" y2="860"/>
+    <line x1="676" y1="390" x2="676" y2="860"/>
+    <line x1="924" y1="390" x2="924" y2="860"/>
+    <line x1="1172" y1="390" x2="1172" y2="860"/>
+  </g>
+
+  <!-- Dependent Nodes inside Space-Time -->
+  <circle cx="428" cy="507" r="28" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+  <rect x="646" y="595" width="60" height="60" rx="6" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+  <polygon points="924,475 958,535 890,535" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3.5"/>
+  <circle cx="1172" cy="625" r="28" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+
+  <!-- Strictly One-Way Downward Causal Arrows (NO reverse path) -->
+  <g stroke="#C99A3B" stroke-width="4">
+    <line x1="428" y1="220" x2="428" y2="465"/>
+    <polygon points="428,465 418,445 438,445" fill="#C99A3B"/>
+    <line x1="676" y1="220" x2="676" y2="580"/>
+    <polygon points="676,580 666,560 686,560" fill="#C99A3B"/>
+    <line x1="924" y1="220" x2="924" y2="460"/>
+    <polygon points="924,460 914,440 934,440" fill="#C99A3B"/>
+    <line x1="1172" y1="220" x2="1172" y2="582"/>
+    <polygon points="1172,582 1162,562 1182,562" fill="#C99A3B"/>
+  </g>
+
+</svg>

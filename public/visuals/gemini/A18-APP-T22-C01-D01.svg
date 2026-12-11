@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Left: How I Judge Myself (Mirror / Lens) -->
+    <circle cx="290" cy="500" r="150" fill="#1B2A4A" fill-opacity="0.10" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="290" cy="500" r="95" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3"/>
+    <!-- Two contrasting halves inside self-lens -->
+    <path d="M 290 405 A 95 95 0 0 0 290 595 Z" fill="#B44C3A" fill-opacity="0.25"/>
+    <path d="M 290 405 A 95 95 0 0 1 290 595 Z" fill="#3A6B62" fill-opacity="0.25"/>
+
+    <!-- Center: What I See in Others (Colored Projection Prism) -->
+    <path d="M 455 460 L 635 340" fill="none" stroke="#B44C3A" stroke-width="4" marker-end="url(#arr-terra)"/>
+    <path d="M 455 540 L 635 660" fill="none" stroke="#3A6B62" stroke-width="4" marker-end="url(#arr-sage)"/>
+
+    <rect x="650" y="230" width="300" height="200" rx="22" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="3.5"/>
+    <rect x="650" y="570" width="300" height="200" rx="22" fill="#3A6B62" fill-opacity="0.14" stroke="#3A6B62" stroke-width="3.5"/>
+
+    <!-- Right: How I Approach Them (Opens possibility, does not guarantee response) -->
+    <path d="M 965 330 L 1140 330" fill="none" stroke="#B44C3A" stroke-width="4" marker-end="url(#arr-terra)"/>
+    <path d="M 965 670 L 1140 670" fill="none" stroke="#3A6B62" stroke-width="4" marker-end="url(#arr-sage)"/>
+
+    <rect x="1155" y="230" width="310" height="200" rx="22" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3"/>
+    <rect x="1155" y="570" width="310" height="200" rx="22" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3"/>
+    <!-- Free other person response arcs -->
+    <path d="M 1340 670 C 1390 620, 1420 620, 1445 620" fill="none" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="6 5" marker-end="url(#arr-gold)"/>
+    <path d="M 1340 670 C 1390 720, 1420 720, 1445 720" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arr-slate)"/>
+    <circle cx="1310" cy="670" r="24" fill="#C99A3B" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="1310" cy="330" r="24" fill="#B44C3A" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="2.5"/>
+    
+</svg>

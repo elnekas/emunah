@@ -33,7 +33,7 @@ export function sourceIntervals(sourceKey, lessons) {
   };
   const entry = (start, end, key, ordinal, language, heading, scene, level, type) => ({
     start,end,key,lesson:key,ordinal,language,heading,level,type,
-    scene:{...scene,heading,image:scene.image?.portrait ? scene.previousImage : scene.image,explanatory:sourceApprovedImportedDiagram(scene.explanatory,sourceKey,start,end)?scene.explanatory:null,cues:[],clip:{duration_seconds:end-start}},
+    scene:{...scene,heading,image:scene.image?.portrait && level!==3 ? scene.previousImage : scene.image,explanatory:level===3 || sourceApprovedImportedDiagram(scene.explanatory,sourceKey,start,end) ? scene.explanatory : null,cues:[],clip:{duration_seconds:end-start}},
   });
   const exact = (sourceWatchTiming[exactSourceKey(sourceKey)] || []).flatMap(([start, end, key, language, ordinal, heading]) => {
     if (!Number.isFinite(start) || end - start < 4) return [];

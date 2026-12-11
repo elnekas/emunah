@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="panels">
+    <rect x="70" y="120" width="700" height="760" rx="22" fill="#EAE0CC" fill-opacity="0.45" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="830" y="120" width="700" height="760" rx="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  </g>
+  <g id="left_ledger_overlay">
+    <circle cx="245" cy="520" r="88" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/><circle cx="245" cy="505" r="14" fill="#1B2A4A"/><path d="M 221 546 C 221 526, 269 526, 269 546" fill="#1B2A4A"/><circle cx="595" cy="520" r="88" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/><circle cx="595" cy="505" r="14" fill="#3A6B62"/><path d="M 571 546 C 571 526, 619 526, 619 546" fill="#3A6B62"/>
+    <!-- Ledger grid overlay -->
+    <rect x="355" y="250" width="130" height="150" rx="10" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3.5"/>
+    <line x1="355" y1="300" x2="485" y2="300" stroke="#7A8499" stroke-width="2.5"/>
+    <line x1="355" y1="350" x2="485" y2="350" stroke="#7A8499" stroke-width="2.5"/>
+    <line x1="420" y1="250" x2="420" y2="400" stroke="#B44C3A" stroke-width="2.5"/>
+    <!-- Opposing debt/return arrows -->
+    <path d="M 340 495 L 495 495" stroke="#1B2A4A" stroke-width="4.5" stroke-linecap="round"/>
+    <polygon points="505,495 485,485 485,505" fill="#1B2A4A"/>
+    <path d="M 500 545 L 345 545" stroke="#B44C3A" stroke-width="4.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+    <polygon points="335,545 355,535 355,555" fill="#B44C3A"/>
+  </g>
+  <g id="right_uncounted_gift">
+    <circle cx="1005" cy="520" r="88" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/><circle cx="1005" cy="505" r="14" fill="#1B2A4A"/><path d="M 981 546 C 981 526, 1029 526, 1029 546" fill="#1B2A4A"/><circle cx="1355" cy="520" r="88" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/><circle cx="1355" cy="505" r="14" fill="#3A6B62"/><path d="M 1331 546 C 1331 526, 1379 526, 1379 546" fill="#3A6B62"/>
+    <!-- Single directional arrow toward recipient need -->
+    <path d="M 1100 520 L 1250 520" stroke="#C99A3B" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="1268,520 1236,502 1236,538" fill="#C99A3B"/>
+    <circle cx="1180" cy="465" r="22" fill="#C99A3B" fill-opacity="0.25" stroke="#C99A3B" stroke-width="3"/>
+  </g>
+</svg>

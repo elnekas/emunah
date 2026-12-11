@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Necessary Existence side (left): open, unbounded golden field, zero incoming arrows -->
+  <circle cx="280" cy="500" r="190" fill="#C99A3B" fill-opacity="0.12" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="280" cy="500" r="120" fill="#C99A3B" fill-opacity="0.18" stroke="#C99A3B" stroke-width="2.5"/>
+  <circle cx="280" cy="500" r="46" fill="#C99A3B"/>
+  <!-- Conceptual distinction line -->
+  <line x1="560" y1="110" x2="560" y2="890" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="12 10"/>
+  <!-- Outgoing sustaining rays crossing boundary to contingent elements -->
+  <path d="M 405 440 C 560 360, 700 260, 860 250" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <path d="M 415 500 C 560 500, 700 500, 860 500" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <path d="M 405 560 C 560 640, 700 740, 860 750" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <!-- Contingent Element 1: Physical object (cup/vessel) -->
+  <rect x="880" y="170" width="520" height="160" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3"/>
+  <path d="M 940 220 L 1010 220 L 1000 285 L 950 285 Z" fill="#3A6B62" fill-opacity="0.25" stroke="#1B2A4A" stroke-width="3"/>
+  <path d="M 1010 232 C 1032 232, 1032 268, 1004 268" fill="none" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Contingent Element 2: Time / Change (hourglass) -->
+  <rect x="880" y="420" width="520" height="160" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3"/>
+  <polygon points="945,460 1005,460 975,500" fill="#7A8499" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+  <polygon points="975,500 1005,540 945,540" fill="#C99A3B" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Contingent Element 3: Human thought / inner experience -->
+  <rect x="880" y="670" width="520" height="160" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="975" cy="750" r="34" fill="#B44C3A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+  <path d="M 955 750 Q 975 725 995 750 Q 975 775 955 750 Z" fill="none" stroke="#1B2A4A" stroke-width="2.5"/>
+</svg>

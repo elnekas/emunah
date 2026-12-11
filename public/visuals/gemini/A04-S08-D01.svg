@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Stained-glass arched boundary filter -->
+  <path d="M 320 820 L 320 420 A 480 300 0 0 1 1280 420 L 1280 820 Z" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="6"/>
+  <!-- Stained-glass mosaic segments along arch -->
+  <path d="M 360 420 A 440 260 0 0 1 600 185 L 630 250 A 370 210 0 0 0 420 420 Z" fill="#1B2A4A" fill-opacity="0.8"/>
+  <path d="M 600 185 A 440 260 0 0 1 1000 185 L 970 250 A 370 210 0 0 0 630 250 Z" fill="#C99A3B" fill-opacity="0.85"/>
+  <path d="M 1000 185 A 440 260 0 0 1 1240 420 L 1180 420 A 370 210 0 0 0 970 250 Z" fill="#3A6B62" fill-opacity="0.85"/>
+  <!-- Inner bounded created space -->
+  <path d="M 420 780 L 420 430 A 380 220 0 0 1 1180 430 L 1180 780 Z" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3"/>
+  <!-- Person at fork with two genuine paths -->
+  <circle cx="800" cy="680" r="24" fill="#1B2A4A"/>
+  <path d="M 800 656 Q 740 540 580 490" fill="none" stroke="#3A6B62" stroke-width="6" marker-end="url(#arrow-sage)"/>
+  <path d="M 800 656 Q 860 540 1020 490" fill="none" stroke="#C99A3B" stroke-width="6" marker-end="url(#arrow-gold)"/>
+  <!-- Distinction badge at bottom right: not filling a lack -->
+  <rect x="1160" y="750" width="350" height="110" rx="16" fill="#ECCBC4" stroke="#B44C3A" stroke-width="3"/>
+  <line x1="1200" y1="835" x2="1470" y2="775" stroke="#B44C3A" stroke-width="5"/>
+        
+</svg>

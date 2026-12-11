@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Upper field: Human sequential chair-making -->
+  <rect x="70" y="80" width="1460" height="470" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="2"/>
+
+  <!-- Stage 1: Blueprint -->
+  <g transform="translate(230, 300)">
+    <rect x="-85" y="-100" width="170" height="200" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+    <polyline points="-45,45 -45,-35 25,-35 25,5 -45,5" fill="none" stroke="#3A6B62" stroke-width="3"/>
+    <line x1="25" y1="5" x2="25" y2="45" stroke="#3A6B62" stroke-width="3"/>
+  </g>
+  <line x1="335" y1="300" x2="465" y2="300" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="465,300 445,290 445,310" fill="#1B2A4A"/>
+
+  <!-- Stage 2: Materials (planks) -->
+  <g transform="translate(575, 300)">
+    <rect x="-90" y="-75" width="180" height="36" rx="4" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="-90" y="-18" width="180" height="36" rx="4" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="-90" y="39" width="180" height="36" rx="4" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+  <line x1="685" y1="300" x2="815" y2="300" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="815,300 795,290 795,310" fill="#1B2A4A"/>
+
+  <!-- Stage 3: Construction (joinery & clamp) -->
+  <g transform="translate(925, 300)">
+    <rect x="-70" y="-15" width="140" height="26" fill="#B44C3A" fill-opacity="0.25" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="-15" y="-85" width="26" height="170" fill="#B44C3A" fill-opacity="0.25" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6,4"/>
+  </g>
+  <line x1="1035" y1="300" x2="1165" y2="300" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="1165,300 1145,290 1145,310" fill="#1B2A4A"/>
+
+  <!-- Stage 4: Finished Chair -->
+  <g transform="translate(1310, 300)">
+    <rect x="-52" y="-95" width="18" height="190" fill="#C99A3B" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="34" y="5" width="18" height="90" fill="#C99A3B" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="-52" y="-10" width="104" height="20" fill="#C99A3B" fill-opacity="0.6" stroke="#1B2A4A" stroke-width="3"/>
+    <rect x="-52" y="-80" width="104" height="24" fill="#C99A3B" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+
+  <!-- Lower field: Undivided nonsequence notation (NO arrows, NO dividers) -->
+  <rect x="70" y="630" width="1460" height="260" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  <line x1="180" y1="760" x2="1420" y2="760" stroke="#C99A3B" stroke-width="2.5" stroke-opacity="0.55"/>
+
+</svg>

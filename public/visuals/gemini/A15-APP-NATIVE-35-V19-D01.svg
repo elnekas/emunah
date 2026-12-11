@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Stage 1: Strained/broken thread -->
+  <path d="M 160 470 L 340 470 L 370 450" fill="none" stroke="#B44C3A" stroke-width="6"/>
+  <path d="M 430 550 L 460 530 L 560 530" fill="none" stroke="#1B2A4A" stroke-width="6"/>
+  <line x1="395" y1="440" x2="405" y2="560" stroke="#B44C3A" stroke-width="3" stroke-dasharray="5 5"/>
+
+  <!-- Stage 2: Choose to return (inward arcs) -->
+  <path d="M 650 430 Q 790 430 790 500" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <path d="M 950 570 Q 810 570 810 500" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <circle cx="800" cy="500" r="44" fill="#EFE7D6" stroke="#C99A3B" stroke-width="4"/>
+
+  <!-- Stage 3: Do the work of repair (retied knot drawing ends closer) -->
+  <path d="M 1070 500 L 1220 500" stroke="#3A6B62" stroke-width="7"/>
+  <path d="M 1300 500 L 1440 500" stroke="#1B2A4A" stroke-width="7"/>
+  <ellipse cx="1260" cy="500" rx="44" ry="30" fill="#E6C77A" stroke="#3A6B62" stroke-width="5"/>
+  <circle cx="1260" cy="500" r="14" fill="#1B2A4A"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: Physical movable tile & countable objects -->
+  <rect x="100" y="130" width="640" height="740" rx="16" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3"/>
+
+  <!-- Movable printed numeral '1' drawn as vector path (no <text>) -->
+  <g transform="translate(270, 320)">
+    <rect x="-70" y="-95" width="140" height="190" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Vector path for '1' -->
+    <path d="M -20 -42 L 6 -60 L 6 58 M -24 58 L 32 58" fill="none" stroke="#1B2A4A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Movable arrows -->
+    <line x1="-115" y1="0" x2="-82" y2="0" stroke="#B44C3A" stroke-width="3.5"/>
+    <polygon points="-115,0 -100,-8 -100,8" fill="#B44C3A"/>
+    <line x1="82" y1="0" x2="115" y2="0" stroke="#B44C3A" stroke-width="3.5"/>
+    <polygon points="115,0 100,-8 100,8" fill="#B44C3A"/>
+  </g>
+
+  <!-- Countable physical stones -->
+  <g transform="translate(550, 320)">
+    <circle cx="-40" cy="25" r="32" fill="#3A6B62" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="40" cy="25" r="32" fill="#3A6B62" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="0" cy="-42" r="32" fill="#3A6B62" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+
+  <!-- Ruler / physical measurement -->
+  <g transform="translate(420, 680)">
+    <rect x="-200" y="-22" width="400" height="44" rx="4" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+    <line x1="-150" y1="-22" x2="-150" y2="0" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="-100" y1="-22" x2="-100" y2="-6" stroke="#1B2A4A" stroke-width="2"/>
+    <line x1="-50" y1="-22" x2="-50" y2="0" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="0" y1="-22" x2="0" y2="-6" stroke="#1B2A4A" stroke-width="2"/>
+    <line x1="50" y1="-22" x2="50" y2="0" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="100" y1="-22" x2="100" y2="-6" stroke="#1B2A4A" stroke-width="2"/>
+    <line x1="150" y1="-22" x2="150" y2="0" stroke="#1B2A4A" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right: Unchanged abstract relation (1:2 proportion) -->
+  <rect x="860" y="130" width="640" height="740" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10,8"/>
+  <g transform="translate(1180, 480)">
+    <!-- Balanced fulcrum -->
+    <polygon points="0,30 -32,95 32,95" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Proportional beam (1 : 2) -->
+    <line x1="-180" y1="30" x2="180" y2="30" stroke="#1B2A4A" stroke-width="4"/>
+    <line x1="-150" y1="-35" x2="-50" y2="-35" stroke="#C99A3B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-20" y1="-85" x2="180" y2="-85" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-100" cy="-35" r="8" fill="#1B2A4A"/>
+    <circle cx="80" cy="-85" r="8" fill="#1B2A4A"/>
+  </g>
+
+</svg>

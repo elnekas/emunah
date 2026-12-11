@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Non-standardized surrounding mosaic pieces -->
+    <path d="M 140 160 L 480 140 L 520 380 L 180 420 Z" fill="#7A8499" fill-opacity="0.12" stroke="#7A8499" stroke-width="3"/>
+    <path d="M 520 140 L 960 120 L 920 320 L 540 340 Z" fill="#1B2A4A" fill-opacity="0.08" stroke="#7A8499" stroke-width="3"/>
+    <path d="M 1000 130 L 1440 180 L 1400 480 L 980 420 Z" fill="#7A8499" fill-opacity="0.10" stroke="#7A8499" stroke-width="3"/>
+    <path d="M 160 460 L 490 430 L 470 840 L 140 810 Z" fill="#1B2A4A" fill-opacity="0.07" stroke="#7A8499" stroke-width="3"/>
+    <path d="M 500 720 L 990 700 L 1030 880 L 520 870 Z" fill="#7A8499" fill-opacity="0.11" stroke="#7A8499" stroke-width="3"/>
+    <path d="M 1020 460 L 1450 510 L 1430 850 L 1050 840 Z" fill="#1B2A4A" fill-opacity="0.08" stroke="#7A8499" stroke-width="3"/>
+
+    <!-- Central Distinct Reshimu Puzzle Shape -->
+    <path d="M 560 360 C 660 360, 680 280, 760 280 C 840 280, 860 360, 960 360 L 960 660 C 850 660, 830 590, 760 590 C 690 590, 670 660, 560 660 Z"
+          fill="#F7F2E7" stroke="#1B2A4A" stroke-width="6"/>
+    <path d="M 575 375 C 665 375, 685 295, 760 295 C 835 295, 855 375, 945 375 L 945 645 C 845 645, 825 575, 760 575 C 695 575, 675 645, 575 645 Z"
+          fill="none" stroke="#C99A3B" stroke-width="3"/>
+
+    <!-- Several Possible Ways of Filling Interior with Color -->
+    <circle cx="670" cy="460" r="48" fill="#3A6B62" fill-opacity="0.55" stroke="#3A6B62" stroke-width="2.5"/>
+    <circle cx="760" cy="420" r="48" fill="#C99A3B" fill-opacity="0.55" stroke="#C99A3B" stroke-width="2.5"/>
+    <circle cx="850" cy="460" r="48" fill="#B44C3A" fill-opacity="0.45" stroke="#B44C3A" stroke-width="2.5"/>
+    <circle cx="760" cy="515" r="48" fill="#1B2A4A" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="2.5"/>
+    
+</svg>

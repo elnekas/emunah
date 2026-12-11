@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Stage 1: Days shortening -->
+  <rect x="150" y="250" width="70" height="360" rx="8" fill="#C99A3B" fill-opacity="0.7" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="250" y="340" width="70" height="270" rx="8" fill="#C99A3B" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="350" y="430" width="70" height="180" rx="8" fill="#7A8499" fill-opacity="0.6" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="450" y="510" width="70" height="100" rx="8" fill="#1B2A4A" fill-opacity="0.8" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Stage 2: Question the first explanation (pivot point) -->
+  <circle cx="790" cy="540" r="95" fill="#B44C3A" fill-opacity="0.14" stroke="#B44C3A" stroke-width="4" stroke-dasharray="8 6"/>
+  <path d="M 760 515 C 760 480, 820 480, 820 515 C 820 540, 790 545, 790 570" fill="none" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="790" cy="598" r="6" fill="#B44C3A"/>
+  <!-- Stage 3: Recognize the cycle (returning light) -->
+  <rect x="1060" y="510" width="70" height="100" rx="8" fill="#3A6B62" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="1160" y="430" width="70" height="180" rx="8" fill="#C99A3B" fill-opacity="0.55" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="1260" y="340" width="70" height="270" rx="8" fill="#C99A3B" fill-opacity="0.75" stroke="#1B2A4A" stroke-width="2.5"/>
+  <rect x="1360" y="250" width="70" height="360" rx="8" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Cycle arc connecting back -->
+  <path d="M 185 210 C 520 90, 1060 90, 1395 210" fill="none" stroke="#3A6B62" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#arr-sage)"/>
+  <line x1="540" y1="540" x2="675" y2="540" stroke="#1B2A4A" stroke-width="3.5" marker-end="url(#arr-indigo)"/>
+  <line x1="905" y1="540" x2="1040" y2="540" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arr-sage)"/>
+</svg>

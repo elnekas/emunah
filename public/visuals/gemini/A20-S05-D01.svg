@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="giver_attention_source">
+    <circle cx="280" cy="500" r="110" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="280" cy="465" r="24" fill="#1B2A4A"/>
+    <path d="M 244 535 C 244 500, 316 500, 316 535" fill="#1B2A4A"/>
+  </g>
+  <g id="purposeful_act_stream">
+    <path d="M 390 480 C 560 400, 720 400, 880 460" fill="none" stroke="#C99A3B" stroke-width="7" stroke-linecap="round"/>
+    <polygon points="896,466 870,444 863,469" fill="#C99A3B"/>
+    <path d="M 390 520 C 560 580, 720 580, 880 530" fill="none" stroke="#3A6B62" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+    <circle cx="635" cy="422" r="14" fill="#C99A3B"/>
+    <circle cx="635" cy="563" r="12" fill="#3A6B62"/>
+  </g>
+  <g id="recipient_flourishing_plant">
+    <!-- Terracotta pot -->
+    <polygon points="1030,610 1230,610 1200,790 1060,790" fill="#B44C3A" stroke="#1B2A4A" stroke-width="4"/>
+    <rect x="1015" y="585" width="230" height="30" rx="6" fill="#B44C3A" stroke="#1B2A4A" stroke-width="4"/>
+    <!-- Growing stem and sage leaves -->
+    <path d="M 1130 585 C 1130 480, 1130 370, 1130 250" fill="none" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 1130 490 C 1060 470, 1020 420, 1045 385 C 1075 390, 1110 435, 1130 490 Z" fill="#3A6B62"/>
+    <path d="M 1130 440 C 1200 420, 1245 365, 1220 330 C 1190 335, 1150 385, 1130 440 Z" fill="#3A6B62"/>
+    <path d="M 1130 360 C 1075 335, 1045 280, 1070 250 C 1100 260, 1120 310, 1130 360 Z" fill="#3A6B62"/>
+    <path d="M 1130 310 C 1185 285, 1215 230, 1190 205 C 1160 215, 1140 265, 1130 310 Z" fill="#3A6B62"/>
+    <circle cx="1130" cy="230" r="22" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="1220" cy="330" r="14" fill="#C99A3B"/>
+  </g>
+</svg>

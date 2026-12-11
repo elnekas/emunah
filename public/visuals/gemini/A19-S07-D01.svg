@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="hayichud_canopy">
+    <path d="M 120 380 C 420 120, 1180 120, 1480 380 L 1480 500 C 1180 280, 420 280, 120 500 Z" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4.5"/>
+    <path d="M 220 340 C 520 170, 1080 170, 1380 340" fill="none" stroke="#3A6B62" stroke-width="3" stroke-dasharray="8 8"/>
+  </g>
+  <g id="vertical_interplay" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.75">
+    <line x1="320" y1="290" x2="320" y2="620"/>
+    <line x1="600" y1="225" x2="600" y2="560"/>
+    <line x1="880" y1="215" x2="880" y2="680"/>
+    <line x1="1160" y1="250" x2="1160" y2="580"/>
+  </g>
+  <g id="mishpat_route_map" fill="none" stroke-linecap="round">
+    <rect x="120" y="500" width="1360" height="360" rx="20" fill="#EAE0CC" fill-opacity="0.45" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 200 680 L 320 620 L 480 710 L 600 560 L 760 630 L 880 680 L 1040 550 L 1160 580 L 1380 630" stroke="#1B2A4A" stroke-width="5"/>
+    <path d="M 320 620 L 460 550 L 600 560" stroke="#3A6B62" stroke-width="4"/>
+    <path d="M 600 560 L 740 760 L 880 680" stroke="#B44C3A" stroke-width="4"/>
+    <path d="M 880 680 L 1060 760 L 1220 710 L 1380 630" stroke="#3A6B62" stroke-width="4"/>
+  </g>
+  <g id="mishpat_nodes">
+    <circle cx="200" cy="680" r="16" fill="#1B2A4A"/>
+    <circle cx="320" cy="620" r="16" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="480" cy="710" r="14" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="600" cy="560" r="18" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4.5"/>
+    <circle cx="880" cy="680" r="18" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4.5"/>
+    <circle cx="1160" cy="580" r="16" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="1380" cy="630" r="20" fill="#C99A3B" stroke="#1B2A4A" stroke-width="4"/>
+  </g>
+</svg>

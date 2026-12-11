@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="24" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+  
+    <!-- Track 1 (Top): Actual Sequence -->
+    <line x1="120" y1="300" x2="1480" y2="300" stroke="#B44C3A" stroke-opacity="0.35" stroke-width="4"/>
+    <rect x="140" y="210" width="320" height="160" rx="22" fill="#B44C3A" fill-opacity="0.16" stroke="#B44C3A" stroke-width="3.5"/>
+    <path d="M 480 290 L 620 290" fill="none" stroke="#B44C3A" stroke-width="4.5" marker-end="url(#arr-terra)"/>
+    <rect x="640" y="210" width="320" height="160" rx="22" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3.5"/>
+
+    <!-- Checkpoint Diamond before Story -->
+    <polygon points="800,470 890,545 800,620 710,545" fill="#C99A3B" fill-opacity="0.25" stroke="#C99A3B" stroke-width="4"/>
+    <line x1="800" y1="370" x2="800" y2="470" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="6 5"/>
+    <line x1="800" y1="620" x2="800" y2="710" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="6 5"/>
+
+    <!-- Track 2 (Bottom): Attractive Story Afterward -->
+    <line x1="120" y1="760" x2="1480" y2="760" stroke="#7A8499" stroke-opacity="0.35" stroke-width="4" stroke-dasharray="8 6"/>
+    <path d="M 800 370 C 900 500, 960 760, 1060 760" fill="none" stroke="#7A8499" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arr-slate)"/>
+    <rect x="1080" y="670" width="380" height="170" rx="22" fill="#7A8499" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="8 5"/>
+    <path d="M 1140 730 L 1400 730 M 1140 770 L 1360 770" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

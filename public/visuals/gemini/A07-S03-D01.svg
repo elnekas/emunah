@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: Human mechanism (clocked strip of dependent parts) -->
+  <rect x="80" y="130" width="700" height="740" rx="16" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3.5"/>
+
+  <!-- Clocked strip tracks -->
+  <line x1="140" y1="300" x2="720" y2="300" stroke="#7A8499" stroke-width="2" stroke-dasharray="6,6"/>
+  <line x1="140" y1="500" x2="720" y2="500" stroke="#7A8499" stroke-width="2" stroke-dasharray="6,6"/>
+  <line x1="140" y1="700" x2="720" y2="700" stroke="#7A8499" stroke-width="2" stroke-dasharray="6,6"/>
+
+  <!-- Interlocking gears & modules -->
+  <g transform="translate(230, 300)">
+    <circle cx="0" cy="0" r="62" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="0" cy="0" r="22" fill="#7A8499" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="2.5"/>
+    <path d="M -72 -8 L -72 8 M 72 -8 L 72 8 M -8 -72 L 8 -72 M -8 72 L 8 72" stroke="#1B2A4A" stroke-width="10"/>
+  </g>
+  <g transform="translate(410, 300)">
+    <circle cx="0" cy="0" r="48" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="0" cy="0" r="16" fill="#3A6B62" fill-opacity="0.3" stroke="#3A6B62" stroke-width="2.5"/>
+  </g>
+  <rect x="520" y="255" width="180" height="90" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+
+  <!-- Dependency pins & arrows -->
+  <circle cx="330" cy="300" r="9" fill="#B44C3A"/>
+  <circle cx="490" cy="300" r="9" fill="#B44C3A"/>
+  <line x1="410" y1="355" x2="410" y2="435" stroke="#B44C3A" stroke-width="3.5"/>
+  <polygon points="410,435 402,418 418,418" fill="#B44C3A"/>
+
+  <!-- Middle row modules -->
+  <rect x="160" y="455" width="150" height="90" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="360" y="455" width="150" height="90" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="560" y="455" width="140" height="90" rx="10" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="335" cy="500" r="9" fill="#B44C3A"/>
+  <circle cx="535" cy="500" r="9" fill="#B44C3A"/>
+
+  <!-- Bottom row spring & clockwork -->
+  <polyline points="170,700 205,665 235,735 265,665 295,735 325,665 355,700" fill="none" stroke="#1B2A4A" stroke-width="3.5"/>
+  <rect x="400" y="655" width="290" height="90" rx="10" fill="#F7F2E7" stroke="#7A8499" stroke-width="3"/>
+  <circle cx="378" cy="700" r="9" fill="#B44C3A"/>
+
+  <!-- Center divider -->
+  <line x1="835" y1="130" x2="835" y2="870" stroke="#7A8499" stroke-width="2" stroke-dasharray="8,8"/>
+
+  <!-- Right: Deliberately unpictured comparison field (NO icon, NO orb, NO parts) -->
+  <rect x="890" y="130" width="630" height="740" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="10,10"/>
+
+</svg>

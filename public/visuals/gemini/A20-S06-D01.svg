@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="panels">
+    <rect x="70" y="120" width="700" height="760" rx="22" fill="#EAE0CC" fill-opacity="0.48" stroke="#7A8499" stroke-width="2.5"/>
+    <rect x="830" y="120" width="700" height="760" rx="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  </g>
+  <g id="invisible_approval_tokens">
+    <!-- Left viewpoint: approval tokens tallied behind host -->
+    <circle cx="170" cy="250" r="24" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="6 5"/>
+    <circle cx="245" cy="250" r="24" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="6 5"/>
+    <circle cx="320" cy="250" r="24" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="6 5"/>
+    <path d="M 205 390 C 205 330, 225 305, 245 280" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="6 6"/>
+    <rect x="250" y="530" width="340" height="26" rx="8" fill="#1B2A4A"/><line x1="280" y1="556" x2="280" y2="730" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><line x1="560" y1="556" x2="560" y2="730" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><path d="M 365 495 L 475 495 C 465 530, 375 530, 365 495 Z" fill="#B44C3A" stroke="#1B2A4A" stroke-width="3.5"/><rect x="495" y="492" width="32" height="38" rx="5" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><circle cx="205" cy="430" r="36" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/><circle cx="205" cy="418" r="10" fill="#1B2A4A"/><path d="M 187 452 C 187 436, 223 436, 223 452" fill="#1B2A4A"/><circle cx="635" cy="430" r="36" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/><circle cx="635" cy="418" r="10" fill="#3A6B62"/><path d="M 617 452 C 617 436, 653 436, 653 452" fill="#3A6B62"/>
+  </g>
+  <g id="guest_need_attention">
+    <!-- Right viewpoint: identical table, golden attention toward guest's actual need -->
+    <rect x="1010" y="530" width="340" height="26" rx="8" fill="#1B2A4A"/><line x1="1040" y1="556" x2="1040" y2="730" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><line x1="1320" y1="556" x2="1320" y2="730" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><path d="M 1125 495 L 1235 495 C 1225 530, 1135 530, 1125 495 Z" fill="#B44C3A" stroke="#1B2A4A" stroke-width="3.5"/><rect x="1255" y="492" width="32" height="38" rx="5" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><circle cx="965" cy="430" r="36" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/><circle cx="965" cy="418" r="10" fill="#1B2A4A"/><path d="M 947 452 C 947 436, 983 436, 983 452" fill="#1B2A4A"/><circle cx="1395" cy="430" r="36" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/><circle cx="1395" cy="418" r="10" fill="#3A6B62"/><path d="M 1377 452 C 1377 436, 1413 436, 1413 452" fill="#3A6B62"/>
+    <path d="M 1005 425 C 1110 355, 1250 355, 1355 420" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="1366,427 1347,406 1337,428" fill="#C99A3B"/>
+    <circle cx="1395" cy="340" r="26" fill="#C99A3B" fill-opacity="0.25" stroke="#C99A3B" stroke-width="3"/>
+  </g>
+</svg>

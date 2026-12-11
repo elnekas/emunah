@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Separate, non-spatial annotation above -->
+  <g id="authorship_explanation">
+    <rect x="330" y="105" width="940" height="120" rx="18" fill="#E8D29B" fill-opacity="0.45" stroke="#C99A3B" stroke-width="3.5"/>
+    <line x1="400" y1="165" x2="1200" y2="165" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 8"/>
+    <circle cx="800" cy="165" r="18" fill="#C99A3B"/>
+  </g>
+
+  <!-- Story layer frame -->
+  <g id="story_layer">
+    <rect x="115" y="310" width="1370" height="570" rx="20" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4"/>
+    <line x1="150" y1="730" x2="1450" y2="730" stroke="#7A8499" stroke-width="3"/>
+  </g>
+
+  <!-- Jake searching -->
+  <g id="jake_searcher">
+    <circle cx="240" cy="610" r="28" fill="#B44C3A"/>
+    <path d="M 205 730 C 205 660, 275 660, 275 730 Z" fill="#B44C3A"/>
+  </g>
+
+  <!-- Mountain -->
+  <g id="mountain">
+    <polygon points="430,730 560,470 690,730" fill="#D8DCE4" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 275 615 Q 400 470 530 510" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-indigo)"/>
+  </g>
+
+  <!-- Ocean -->
+  <g id="ocean">
+    <path d="M 740 675 Q 785 635 830 675 T 920 675 T 1010 675 L 1010 730 L 740 730 Z" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 280 625 Q 580 540 855 645" fill="none" stroke="#3A6B62" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-sage)"/>
+  </g>
+
+  <!-- Star -->
+  <g id="star">
+    <polygon points="1240,390 1258,442 1312,442 1268,474 1284,526 1240,494 1196,526 1212,474 1168,442 1222,442" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+    <path d="M 275 595 Q 720 340 1165 445" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow-gold)"/>
+  </g>
+
+  <!-- Loops back to the same story layer -->
+  <g id="loops_back">
+    <path d="M 560 730 C 560 830, 340 830, 260 750" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrow-terracotta)"/>
+    <path d="M 875 730 C 875 840, 420 850, 280 755" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrow-terracotta)"/>
+    <path d="M 1240 545 C 1240 855, 500 865, 295 760" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrow-terracotta)"/>
+  </g>
+</svg>

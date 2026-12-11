@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left: Parchment scroll with 4 abstract geometric script bars -->
+  <rect x="170" y="240" width="460" height="520" rx="18" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="240" y="455" width="60" height="90" rx="6" fill="#1B2A4A"/>
+  <rect x="330" y="435" width="60" height="110" rx="6" fill="#C99A3B"/>
+  <rect x="420" y="455" width="60" height="90" rx="6" fill="#1B2A4A"/>
+  <rect x="510" y="435" width="60" height="110" rx="6" fill="#C99A3B"/>
+  <!-- Center boundary: reverence / not in vain -->
+  <line x1="800" y1="180" x2="800" y2="820" stroke="#B44C3A" stroke-width="5" stroke-dasharray="12 10"/>
+  <circle cx="800" cy="500" r="32" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+  <!-- Right: Acoustic waves for respectful spoken reference -->
+  <rect x="970" y="240" width="460" height="520" rx="18" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+  <circle cx="1090" cy="500" r="28" fill="#3A6B62"/>
+  <path d="M 1150 420 A 110 110 0 0 1 1150 580" fill="none" stroke="#3A6B62" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 1205 365 A 175 175 0 0 1 1205 635" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 1260 310 A 240 240 0 0 1 1260 690" fill="none" stroke="#1B2A4A" stroke-width="5" stroke-linecap="round" stroke-opacity="0.7"/>
+        
+</svg>

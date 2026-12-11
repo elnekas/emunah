@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 1. Cool the flare -->
+  <rect x="140" y="270" width="380" height="460" rx="18" fill="#B44C3A" fill-opacity="0.10" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 330 400 Q 390 480 330 560 Q 270 480 330 400 Z" fill="#B44C3A" fill-opacity="0.7"/>
+  <!-- Cooling arcs -->
+  <path d="M 240 440 Q 330 350 420 440" fill="none" stroke="#3A6B62" stroke-width="6" stroke-dasharray="8 6"/>
+  <line x1="540" y1="500" x2="620" y2="500" stroke="#3A6B62" stroke-width="5" marker-end="url(#arrowSage)"/>
+
+  <!-- 2. Keep the signal -->
+  <rect x="640" y="270" width="320" height="460" rx="18" fill="#3A6B62" fill-opacity="0.12" stroke="#3A6B62" stroke-width="4"/>
+  <circle cx="800" cy="500" r="64" fill="none" stroke="#3A6B62" stroke-width="4"/>
+  <circle cx="800" cy="500" r="24" fill="#C99A3B"/>
+  <line x1="980" y1="500" x2="1060" y2="500" stroke="#C99A3B" stroke-width="5" marker-end="url(#arrowGold)"/>
+
+  <!-- 3. Choose what to kindle -->
+  <rect x="1080" y="270" width="380" height="460" rx="18" fill="#C99A3B" fill-opacity="0.16" stroke="#C99A3B" stroke-width="4"/>
+  <path d="M 1270 390 Q 1320 470 1270 550 Q 1220 470 1270 390 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3.5"/>
+  <rect x="1220" y="555" width="100" height="40" rx="6" fill="#1B2A4A"/>
+
+</svg>

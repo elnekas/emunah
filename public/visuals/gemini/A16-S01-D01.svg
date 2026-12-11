@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Unified vessel ("I") hosting competing currents -->
+  <rect x="140" y="150" width="840" height="700" rx="36" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4.5"/>
+  <!-- Overlapping instrumental staves -->
+  <path d="M 200 310 Q 340 240 480 310 T 760 310 T 920 310" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <path d="M 200 500 Q 320 430 460 500 T 740 500 T 920 500" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  <path d="M 200 690 Q 360 630 520 690 T 780 690 T 920 690" fill="none" stroke="#3A6B62" stroke-width="5"/>
+
+  <!-- Conductor selection gate -->
+  <circle cx="1050" cy="500" r="64" fill="#F7F2E7" stroke="#C99A3B" stroke-width="5"/>
+  <path d="M 1020 500 L 1080 500" stroke="#1B2A4A" stroke-width="5"/>
+  <!-- Selected guiding part -->
+  <path d="M 1120 500 L 1420 500" stroke="#C99A3B" stroke-width="7"/>
+  <polygon points="1420,500 1395,485 1395,515" fill="#C99A3B"/>
+</svg>

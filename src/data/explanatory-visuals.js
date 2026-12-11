@@ -1,6 +1,7 @@
 import { batchOnePlacements,batchOneVisuals } from './explanatory-visuals-batch-one.js';
 import { importedVisualByKey } from './imported-lesson-assets.js';
 import { reviewedA01Placements } from './a01-reviewed-assets.js';
+import { geminiCoursePlacements } from './gemini-course-assets.js';
 
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
@@ -30,9 +31,10 @@ export const explanatoryVisual = key => importedVisualByKey(key) || (Object.hasO
 
 const lessonVisuals = {
   ...batchOnePlacements,
+  'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
+  ...geminiCoursePlacements,
   ...reviewedA01Placements,
   'A01:2': {concept:'A01-S02-D01',en:'How Daat Builds a Logical World',es:'Cómo Daat construye un mundo lógico'},
-  'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
 };
 const normalizedTitle = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 export function lessonExplanatoryVisual(lessonKey,ordinal,language,heading){

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Panel 1: Impulse -->
+  <rect x="140" y="320" width="340" height="360" rx="20" fill="#B44C3A" opacity="0.1" stroke="#B44C3A" stroke-width="3"/>
+  <path d="M 190 500 L 400 500" stroke="#B44C3A" stroke-width="12" stroke-linecap="round"/>
+  <polygon points="435,500 395,478 395,522" fill="#B44C3A"/>
+  <!-- Panel 2: Pivotal intentional pause -->
+  <rect x="630" y="320" width="340" height="360" rx="20" fill="#C99A3B" opacity="0.14" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="765" y1="390" x2="765" y2="610" stroke="#1B2A4A" stroke-width="18" stroke-linecap="round"/>
+  <line x1="835" y1="390" x2="835" y2="610" stroke="#1B2A4A" stroke-width="18" stroke-linecap="round"/>
+  <!-- Panel 3: Second line of conversation opened from the other person -->
+  <rect x="1120" y="320" width="340" height="360" rx="20" fill="#3A6B62" opacity="0.12" stroke="#3A6B62" stroke-width="3"/>
+  <path d="M 1160 440 L 1380 440" stroke="#1B2A4A" stroke-width="6" stroke-dasharray="8 6"/>
+  <path d="M 1420 560 L 1200 560" stroke="#3A6B62" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="1165,560 1205,540 1205,580" fill="#3A6B62"/>
+
+</svg>

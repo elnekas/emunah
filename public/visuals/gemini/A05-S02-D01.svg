@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Open negative space with faint excluded forms -->
+  <path d="M 260 360 L 380 360 L 395 540 L 245 540 Z" fill="none" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <ellipse cx="320" cy="360" rx="60" ry="16" fill="none" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <circle cx="1220" cy="410" r="95" fill="none" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <rect x="1120" y="600" width="170" height="170" fill="none" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <!-- Central finite form: carefully formed ceramic cup -->
+  <ellipse cx="780" cy="670" rx="190" ry="34" fill="#7A8499" fill-opacity="0.18"/>
+  <path d="M 610 420 C 610 610, 675 670, 780 670 C 885 670, 950 610, 950 420 Z" fill="#1B2A4A" fill-opacity="0.92" stroke="#1B2A4A" stroke-width="4"/>
+  <ellipse cx="780" cy="420" rx="170" ry="38" fill="#F7F2E7" stroke="#C99A3B" stroke-width="6"/>
+  <path d="M 950 465 C 1025 465, 1025 575, 932 585" fill="none" stroke="#1B2A4A" stroke-width="14" stroke-linecap="round"/>
+  <!-- Boundary & dependence indicators -->
+  <circle cx="780" cy="530" r="245" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="6 10"/>
+  <line x1="780" y1="210" x2="780" y2="275" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <line x1="780" y1="845" x2="780" y2="780" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <line x1="465" y1="530" x2="530" y2="530" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+  <line x1="1095" y1="530" x2="1030" y2="530" stroke="#C99A3B" stroke-width="4" marker-end="url(#arr-gold)"/>
+</svg>

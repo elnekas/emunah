@@ -23,9 +23,15 @@ An unchecked row means the complete audit is open, **not** that the point lacks 
 
 ## Current handoff (December 11)
 
-- The published first-pass figures below are **not design-approved**. Replacement art for the 20 core lessons (A01–A20) is being prepared by the course author. Do not generate or publish competing core figures. Scheduled work continues on matching assets to exact sections and recording cues, preparing imports, and testing returned art.
+- The historical first pass below was not design-approved. The course author supplied 215 Gemini diagrams and 102 illustrations for A01–A20. The bulk import uses the returned art and editable EN/ES labels. Scheduled follow-up focuses on missing live placement or recording cues, not regenerating the art.
 - Track a returned asset by its brief ID (such as `A01-S02-D01`). Keep **received**, **quality checked**, and **verified live** separate. A match to a lesson section is not a claim that it fits a full-class recording; verify each relevant spoken example on its own.
 - Start with Lesson 1. Review the exact bilingual meaning, check that the visual teaches the relationship without its heading, and test phone layout in the reading page and applicable Watch views. Maintain separate timing for lesson excerpts and full classes.
+
+## Bulk return
+
+- 153 canonical diagrams, 102 canonical illustrations, and 62 diagrams for existing class applications. All files are keyed by the public visual brief IDs.
+- Canonical lessons reuse the art in reading and Lesson Watch by exact bilingual heading. Source Watch reuses the art on exact timed passages and mapped scenes, not broad topic-only title cards. Application diagrams go to their matching concept keys.
+- Original media timelines are unchanged. Existing highlight IDs are not reused on different diagrams. The owner's bulk rollout did not require editorial reapproval of each drawing; matching and file checks are distinct from a full occurrence audit.
 
 ## Returned artwork: verified trial
 

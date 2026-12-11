@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Behind-the-stage purpose: Bestowal vs Rejected Payback Transaction -->
+  <rect x="140" y="95" width="1320" height="220" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="2"/>
+  <!-- Unconditional bestowal arc -->
+  <path d="M 380 245 C 380 155, 580 155, 580 245" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <polygon points="580,245 568,225 588,228" fill="#C99A3B"/>
+  <!-- Rejected payback loop -->
+  <path d="M 980 230 L 1160 230" stroke="#7A8499" stroke-width="3.5"/>
+  <path d="M 1160 260 L 980 260" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="6,5"/>
+  <line x1="1045" y1="205" x2="1095" y2="285" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1095" y1="205" x2="1045" y2="285" stroke="#B44C3A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Center Stage: Textured Life (ease and hardship) -->
+  <path d="M 180 780 L 1420 780 L 1340 860 L 260 860 Z" fill="#1B2A4A" fill-opacity="0.12" stroke="#1B2A4A" stroke-width="3.5"/>
+  <!-- Textured path: smooth ease (sage/gold) -> jagged hardship (terracotta) -> smooth ease -->
+  <path d="M 240 660 C 350 580, 480 580, 580 650" fill="none" stroke="#3A6B62" stroke-width="7" stroke-linecap="round"/>
+  <polyline points="580,650 650,530 720,670 790,515 860,665 930,545 1000,650" fill="none" stroke="#B44C3A" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 1000 650 C 1110 580, 1240 580, 1360 650" fill="none" stroke="#3A6B62" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Recipient figure on stage -->
+  <g transform="translate(790, 460)">
+    <circle cx="0" cy="-38" r="20" fill="#1B2A4A"/>
+    <path d="M -22 35 L -12 -12 L 12 -12 L 22 35 Z" fill="#1B2A4A"/>
+  </g>
+
+</svg>

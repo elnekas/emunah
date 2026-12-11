@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Top Left: Unearned Loaf -->
+  <rect x="90" y="90" width="660" height="440" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="3"/>
+  <g transform="translate(420, 310)">
+    <ellipse cx="0" cy="60" rx="150" ry="30" fill="#7A8499" fill-opacity="0.2" stroke="#7A8499" stroke-width="3"/>
+    <path d="M -105 55 C -105 -40, 105 -40, 105 55 Z" fill="#F7F2E7" stroke="#7A8499" stroke-width="4"/>
+  </g>
+
+  <!-- Top Right: Worked-for Loaf -->
+  <rect x="850" y="90" width="660" height="440" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  <g transform="translate(1180, 310)">
+    <rect x="-150" y="45" width="300" height="24" rx="6" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M -105 45 C -105 -45, 105 -45, 105 45 Z" fill="#C99A3B" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="4"/>
+    <!-- Participation hinge lines -->
+    <line x1="-40" y1="-10" x2="-20" y2="25" stroke="#3A6B62" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="-15" x2="20" y2="25" stroke="#3A6B62" stroke-width="4" stroke-linecap="round"/>
+    <line x1="40" y1="-10" x2="60" y2="25" stroke="#3A6B62" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Emotional Hinge Pivot -->
+  <circle cx="800" cy="310" r="24" fill="#B44C3A" stroke="#F7F2E7" stroke-width="3"/>
+
+  <!-- Companion Inset: Ramchal vs Rabbi Natan -->
+  <rect x="90" y="590" width="1420" height="310" rx="16" fill="#EDE5D4" stroke="#1B2A4A" stroke-width="3.5"/>
+  <line x1="800" y1="620" x2="800" y2="870" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="8,6"/>
+  <!-- Ramchal path (left) -->
+  <line x1="200" y1="760" x2="680" y2="760" stroke="#3A6B62" stroke-width="5"/>
+  <circle cx="680" cy="760" r="14" fill="#3A6B62"/>
+  <!-- Rabbi Natan mercy reopening path after failure (right) -->
+  <path d="M 920 760 L 1060 760 L 1110 815" fill="none" stroke="#B44C3A" stroke-width="4.5"/>
+  <path d="M 1110 815 C 1170 720, 1260 720, 1380 760" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <polygon points="1380,760 1360,748 1365,768" fill="#C99A3B"/>
+
+</svg>

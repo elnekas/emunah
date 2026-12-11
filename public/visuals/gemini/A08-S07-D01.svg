@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: Recipient at workbench under received overhead light -->
+  <rect x="90" y="140" width="620" height="720" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="3"/>
+  <!-- Soft received overhead light cone -->
+  <polygon points="400,180 230,540 570,540" fill="#C99A3B" fill-opacity="0.16"/>
+  <!-- Recipient figure (outline) -->
+  <g transform="translate(400, 480)">
+    <circle cx="0" cy="-40" r="22" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M -26 40 L -15 -10 L 15 -10 L 26 40 Z" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  </g>
+  <!-- Workbench -->
+  <rect x="240" y="540" width="320" height="24" fill="#1B2A4A" fill-opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+
+  <!-- Chosen Action Pivot -->
+  <line x1="725" y1="500" x2="855" y2="500" stroke="#3A6B62" stroke-width="5"/>
+  <polygon points="855,500 835,490 835,510" fill="#3A6B62"/>
+
+  <!-- Right: Transformed Contributor illuminating someone else's work -->
+  <rect x="870" y="140" width="640" height="720" rx="16" fill="#F7F2E7" stroke="#C99A3B" stroke-width="3.5"/>
+  <!-- Contributor figure (filled warm gold/indigo) -->
+  <g transform="translate(1030, 480)">
+    <circle cx="0" cy="-40" r="24" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3.5"/>
+    <path d="M -28 40 L -16 -10 L 16 -10 L 28 40 Z" fill="#1B2A4A"/>
+  </g>
+  <!-- Distinct second light beam illuminating another's bench -->
+  <polygon points="1080,455 1380,380 1380,620" fill="#C99A3B" fill-opacity="0.28"/>
+  <line x1="1080" y1="455" x2="1360" y2="420" stroke="#C99A3B" stroke-width="3"/>
+  <line x1="1080" y1="455" x2="1360" y2="540" stroke="#C99A3B" stroke-width="3"/>
+  <!-- Second workbench -->
+  <rect x="1220" y="540" width="240" height="24" fill="#3A6B62" fill-opacity="0.35" stroke="#3A6B62" stroke-width="3"/>
+
+</svg>

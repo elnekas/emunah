@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Shared underlying support foundation across both -->
+  <rect x="180" y="740" width="1240" height="36" rx="8" fill="#1B2A4A" opacity="0.85"/>
+  <!-- Left: Overexposed frame (washed out) -->
+  <rect x="200" y="220" width="520" height="480" rx="20" fill="#C99A3B" opacity="0.18" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="460" cy="460" r="150" fill="#F7F2E7" opacity="0.85"/>
+  <circle cx="380" cy="500" r="45" fill="none" stroke="#C99A3B" stroke-width="2" opacity="0.25"/>
+  <rect x="460" y="420" width="80" height="120" fill="none" stroke="#C99A3B" stroke-width="2" opacity="0.25"/>
+  <!-- Right: Measured exposure revealing multiple distinct forms -->
+  <rect x="880" y="220" width="520" height="480" rx="20" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="1010" cy="520" r="65" fill="#3A6B62" opacity="0.85"/>
+  <rect x="1115" y="400" width="90" height="185" rx="10" fill="#1B2A4A" opacity="0.85"/>
+  <polygon points="1300,370 1370,585 1230,585" fill="#B44C3A" opacity="0.85"/>
+
+</svg>

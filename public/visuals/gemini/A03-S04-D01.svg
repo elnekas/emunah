@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Commitment arc across top -->
+  <path d="M 430 210 Q 800 130 1170 210" fill="none" stroke="#3A6B62" stroke-width="6" marker-end="url(#arrow-sage)"/>
+  <!-- Moment 1 Tabletop -->
+  <rect x="130" y="230" width="600" height="580" rx="24" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="430" cy="440" r="130" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="430" cy="440" r="195" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <!-- Fry sticks on plate 1 -->
+  <rect x="370" y="400" width="110" height="16" rx="6" fill="#C99A3B" transform="rotate(-18 425 408)"/>
+  <rect x="380" y="430" width="115" height="16" rx="6" fill="#C99A3B" transform="rotate(12 435 438)"/>
+  <rect x="365" y="455" width="105" height="16" rx="6" fill="#B44C3A" fill-opacity="0.7" transform="rotate(-6 415 463)"/>
+  <!-- Hand marker calmly outside plate 1 -->
+  <rect x="355" y="685" width="150" height="52" rx="26" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Moment 2 Tabletop (+25 years) -->
+  <rect x="870" y="230" width="600" height="580" rx="24" fill="#EDE4D0" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="1170" cy="440" r="130" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="1170" cy="440" r="195" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <!-- Fry sticks on plate 2 -->
+  <rect x="1110" y="400" width="110" height="16" rx="6" fill="#C99A3B" transform="rotate(-18 1165 408)"/>
+  <rect x="1120" y="430" width="115" height="16" rx="6" fill="#C99A3B" transform="rotate(12 1175 438)"/>
+  <rect x="1105" y="455" width="105" height="16" rx="6" fill="#B44C3A" fill-opacity="0.7" transform="rotate(-6 1155 463)"/>
+  <!-- Hand marker calmly outside plate 2 -->
+  <rect x="1095" y="685" width="150" height="52" rx="26" fill="#3A6B62" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Unbroken boundary line at bottom -->
+  <line x1="430" y1="765" x2="1170" y2="765" stroke="#3A6B62" stroke-width="5" stroke-dasharray="12 6"/>
+        
+</svg>

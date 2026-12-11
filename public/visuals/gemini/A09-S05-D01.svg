@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Shared central supply & capacity -->
+  <circle cx="800" cy="500" r="150" fill="#C99A3B" opacity="0.14" stroke="#C99A3B" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Brick stack in center -->
+  <rect x="740" y="480" width="55" height="28" rx="3" fill="#B44C3A" opacity="0.8"/>
+  <rect x="805" y="480" width="55" height="28" rx="3" fill="#B44C3A" opacity="0.8"/>
+  <rect x="772" y="446" width="55" height="28" rx="3" fill="#B44C3A"/>
+  <!-- Trowel -->
+  <polygon points="800,535 775,585 825,585" fill="#1B2A4A" opacity="0.8"/>
+  <line x1="800" y1="585" x2="800" y2="620" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+  <!-- Left arrow: dismantling -->
+  <path d="M 630 500 L 500 500" stroke="#B44C3A" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="480,500 505,488 505,512" fill="#B44C3A"/>
+  <!-- Dismantled wall -->
+  <rect x="200" y="540" width="70" height="32" rx="3" fill="#B44C3A" opacity="0.7"/>
+  <rect x="280" y="540" width="70" height="32" rx="3" fill="#B44C3A" opacity="0.7"/>
+  <rect x="220" y="500" width="70" height="32" rx="3" fill="#B44C3A" opacity="0.6"/>
+  <rect x="360" y="575" width="70" height="32" rx="3" fill="#B44C3A" opacity="0.5" transform="rotate(18 395 591)"/>
+  <rect x="170" y="590" width="70" height="32" rx="3" fill="#B44C3A" opacity="0.45" transform="rotate(-14 205 606)"/>
+  <!-- Right arrow: building -->
+  <path d="M 970 500 L 1100 500" stroke="#3A6B62" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="1120,500 1095,488 1095,512" fill="#3A6B62"/>
+  <!-- Stable rising wall -->
+  <rect x="1160" y="540" width="70" height="32" rx="3" fill="#3A6B62"/>
+  <rect x="1240" y="540" width="70" height="32" rx="3" fill="#3A6B62"/>
+  <rect x="1320" y="540" width="70" height="32" rx="3" fill="#3A6B62"/>
+  <rect x="1200" y="500" width="70" height="32" rx="3" fill="#3A6B62" opacity="0.9"/>
+  <rect x="1280" y="500" width="70" height="32" rx="3" fill="#3A6B62" opacity="0.9"/>
+  <rect x="1240" y="460" width="70" height="32" rx="3" fill="#C99A3B"/>
+
+</svg>

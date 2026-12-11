@@ -3,6 +3,7 @@ import test from 'node:test';
 import fs from 'node:fs';
 import { batchOnePlacements, batchOneVisuals } from '../src/data/explanatory-visuals-batch-one.js';
 import { buildWatchScenes, sectionVisualAt } from '../src/lib/lesson-watch.js';
+import { geminiCoursePlacements } from '../src/data/gemini-course-assets.js';
 
 test('batch diagrams are distinct and resolve against actual bilingual lesson headings',()=>{
  const shapes=new Set();
@@ -20,7 +21,8 @@ test('batch diagrams are distinct and resolve against actual bilingual lesson he
    for(const [k,v] of Object.entries(batchOnePlacements).filter(([k])=>k.startsWith(l+':'))){
     const s=scenes[Number(k.split(':')[1])-1];
     assert.ok(s,k+' '+lang);
-    assert.equal(s.explanatory,batchOneVisuals[v.concept],k+' '+lang);
+    if (geminiCoursePlacements[k]) assert.equal(s.explanatory?.id,geminiCoursePlacements[k].concept,k+' '+lang);
+    else assert.equal(s.explanatory,batchOneVisuals[v.concept],k+' '+lang);
     assert.equal(sectionVisualAt(s,0).view,'diagram');
     assert.deepEqual(s.cues,[]);
    }

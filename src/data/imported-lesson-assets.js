@@ -1,4 +1,5 @@
 import { reviewedA01Art,reviewedA01Diagrams,reviewedA01Applications } from './a01-reviewed-assets.js';
+import { geminiCourseArt,geminiCourseDiagrams,geminiCourseApplications } from './gemini-course-assets.js';
 export const importedA01Diagram = {
   "variant": "imported",
   "id": "A01-S02-D01",
@@ -93,12 +94,12 @@ export const importedA01Diagram = {
 const artHeading = {en:'Familiar Words and the Search for Clarity',es:'Palabras familiares y la búsqueda de claridad'};
 const normalize = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 export function importedLessonArt(key,ordinal,language,heading) {
-  if (key!=='A01' || !['en','es'].includes(language)) return null;
-  const imported=reviewedA01Art[ordinal];
+  if (!['en','es'].includes(language)) return null;
+  const imported=(key==='A01' && reviewedA01Art[ordinal]) || geminiCourseArt[key+':'+ordinal];
   if (imported && normalize(heading)===normalize(imported[language])) {
     return {url:imported.url,portrait:true,alt:imported['alt_'+language],caption:imported['alt_'+language]};
   }
-  if (ordinal!==1 || normalize(heading)!==normalize(artHeading[language])) return null;
+  if (key!=='A01' || ordinal!==1 || normalize(heading)!==normalize(artHeading[language])) return null;
   const caption = language==='es'?'Una lupa junto a dos etiquetas en la mesa de Shabat.':'A magnifying glass beside two tags on the Shabbat table.';
   return {url:'/visuals/gemini/A01-S01-I01.webp',portrait:true,caption,alt:caption};
 }
@@ -108,6 +109,8 @@ export function sourceApprovedImportedDiagram(visual,source,start,end) {
 
 export function importedVisualByKey(key) {
   if (key===importedA01Diagram.id) return importedA01Diagram;
-  const id=Object.hasOwn(reviewedA01Applications,key) ? reviewedA01Applications[key] : key;
-  return Object.hasOwn(reviewedA01Diagrams,id) ? reviewedA01Diagrams[id] : null;
+  const ids={...geminiCourseApplications,...reviewedA01Applications};
+  const id=Object.hasOwn(ids,key) ? ids[key] : key;
+  if (Object.hasOwn(reviewedA01Diagrams,id)) return reviewedA01Diagrams[id];
+  return Object.hasOwn(geminiCourseDiagrams,id) ? geminiCourseDiagrams[id] : null;
 }

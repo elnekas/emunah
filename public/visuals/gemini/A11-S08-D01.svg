@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Journal/map frame -->
+  <rect x="140" y="150" width="1320" height="700" rx="20" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Winding interior path -->
+  <path d="M 240 620 C 380 620, 380 420, 560 420 C 740 420, 740 560, 920 520 C 1080 485, 1140 360, 1340 360" fill="none" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+  <!-- Station 1: Pattern named (knot circled) -->
+  <circle cx="380" cy="520" r="85" fill="#1B2A4A" fill-opacity="0.08" stroke="#1B2A4A" stroke-width="3.5" stroke-dasharray="8 6"/>
+  <path d="M 350 520 C 350 490, 410 490, 410 520 C 410 550, 350 550, 350 520 Z" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Station 2: Block recognized (terracotta gate/wall) -->
+  <rect x="760" y="420" width="50" height="170" rx="8" fill="#B44C3A" fill-opacity="0.25" stroke="#B44C3A" stroke-width="4"/>
+  <circle cx="785" cy="505" r="78" fill="none" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <!-- Station 3: Small step located (gold stepping stone) -->
+  <rect x="1155" y="345" width="90" height="55" rx="12" fill="#C99A3B" fill-opacity="0.35" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="1200" cy="372" r="85" fill="none" stroke="#C99A3B" stroke-width="2.5"/>
+</svg>

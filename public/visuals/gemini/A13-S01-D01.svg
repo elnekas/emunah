@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A4A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#3A6B62" stop-opacity="0.72"/>
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Subtle background grid representing habitual routine -->
+  <g stroke="#7A8499" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8">
+    <line x1="220" y1="160" x2="220" y2="840"/>
+    <line x1="360" y1="160" x2="360" y2="840"/>
+    <line x1="500" y1="160" x2="500" y2="840"/>
+    <line x1="160" y1="300" x2="620" y2="300"/>
+    <line x1="160" y1="480" x2="620" y2="480"/>
+    <line x1="160" y1="660" x2="620" y2="660"/>
+  </g>
+  <!-- Left/Center: Underlying golden identity silhouette -->
+  <ellipse cx="760" cy="490" rx="210" ry="300" fill="url(#warmGlow)"/>
+  <g fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4">
+    <circle cx="760" cy="240" r="56"/>
+    <path d="M 670 330 Q 760 300 850 330 L 875 560 L 835 810 L 780 810 L 760 610 L 740 810 L 685 810 L 645 560 Z"/>
+  </g>
+  <!-- Intact inner core line -->
+  <circle cx="760" cy="240" r="36" fill="#C99A3B" fill-opacity="0.45"/>
+  <path d="M 760 296 L 760 580" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Outer habitual role-shaped tiles clinging to left side (structure) -->
+  <g fill="#1B2A4A" fill-opacity="0.86" stroke="#F7F2E7" stroke-width="3">
+    <polygon points="695,180 755,175 755,245 690,250"/>
+    <polygon points="645,295 755,295 755,375 635,375"/>
+    <polygon points="620,382 755,382 755,470 612,470"/>
+    <polygon points="615,478 755,478 755,565 628,565"/>
+    <polygon points="635,575 745,575 735,685 655,685"/>
+    <polygon points="658,695 732,695 725,815 668,815"/>
+  </g>
+
+  <!-- Gap / separation indicator between outer scaffold and underlying person -->
+  <path d="M 885 260 Q 940 480 885 740" fill="none" stroke="#3A6B62" stroke-width="4" stroke-dasharray="10 8"/>
+  <line x1="870" y1="490" x2="975" y2="490" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrowSage)" marker-start="url(#arrowSage)"/>
+
+  <!-- Right side: Falling/detaching outer scaffold tiles -->
+  <g stroke="#1B2A4A" stroke-width="2.5">
+    <polygon points="990,230 1070,215 1085,285 1005,300" fill="#7A8499" fill-opacity="0.55" transform="rotate(14 1035 258)"/>
+    <polygon points="1060,345 1155,330 1165,410 1070,425" fill="#B44C3A" fill-opacity="0.65" transform="rotate(24 1110 375)"/>
+    <polygon points="1130,485 1235,475 1240,560 1135,570" fill="#7A8499" fill-opacity="0.45" transform="rotate(35 1185 520)"/>
+    <polygon points="1030,585 1120,580 1125,655 1035,660" fill="#1B2A4A" fill-opacity="0.45" transform="rotate(-18 1075 620)"/>
+    <polygon points="1180,690 1280,685 1285,755 1185,760" fill="#7A8499" fill-opacity="0.35" transform="rotate(42 1230 722)"/>
+    <!-- Grounded fallen shards -->
+    <polygon points="1010,825 1110,810 1120,850 1015,855" fill="#7A8499" fill-opacity="0.5"/>
+    <polygon points="1165,830 1275,820 1280,858 1170,860" fill="#B44C3A" fill-opacity="0.45"/>
+  </g>
+  <!-- Motion arcs showing tiles peeling away -->
+  <g fill="none" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="6 6" stroke-opacity="0.7">
+    <path d="M 865 320 Q 980 280 1035 340"/>
+    <path d="M 875 450 Q 1030 430 1130 510"/>
+    <path d="M 860 620 Q 990 660 1060 800"/>
+  </g>
+
+</svg>

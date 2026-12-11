@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Step 1: Observe the crescent -->
+  <circle cx="300" cy="440" r="130" fill="#1B2A4A" fill-opacity="0.9"/>
+  <path d="M 325 355 A 85 85 0 1 0 325 525 A 68 85 0 1 1 325 355 Z" fill="#C99A3B"/>
+  <line x1="450" y1="440" x2="600" y2="440" stroke="#1B2A4A" stroke-width="5" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Step 2: Examine the testimony (two witnesses before court) -->
+  <rect x="620" y="290" width="360" height="300" rx="18" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="725" cy="400" r="28" fill="#3A6B62"/>
+  <circle cx="875" cy="400" r="28" fill="#3A6B62"/>
+  <path d="M 690 500 L 910 500" stroke="#C99A3B" stroke-width="5"/>
+  <line x1="1000" y1="440" x2="1150" y2="440" stroke="#C99A3B" stroke-width="5" marker-end="url(#arrowGold)"/>
+
+  <!-- Step 3: Declare the month (shared public calendar) -->
+  <rect x="1170" y="290" width="290" height="300" rx="18" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="5"/>
+  <rect x="1215" y="345" width="200" height="45" rx="6" fill="#1B2A4A"/>
+  <g fill="#F7F2E7" stroke="#1B2A4A" stroke-width="2">
+    <rect x="1215" y="410" width="56" height="48"/><rect x="1287" y="410" width="56" height="48"/><rect x="1359" y="410" width="56" height="48"/>
+    <rect x="1215" y="472" width="56" height="48" fill="#C99A3B"/><rect x="1287" y="472" width="56" height="48"/><rect x="1359" y="472" width="56" height="48"/>
+  </g>
+
+</svg>

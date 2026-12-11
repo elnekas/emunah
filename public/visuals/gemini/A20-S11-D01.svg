@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <g id="horizon_divider">
+    <line x1="120" y1="500" x2="1480" y2="500" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 8"/>
+  </g>
+  <g id="gan_eden_warm_panorama">
+    <path d="M 280 500 L 1440 110 L 1440 500 Z" fill="#C99A3B" fill-opacity="0.10"/>
+    <path d="M 320 500 C 520 360, 760 360, 960 230" fill="none" stroke="#C99A3B" stroke-width="5.5"/><path d="M 320 500 C 560 410, 820 230, 1180 230" fill="none" stroke="#3A6B62" stroke-width="4.5"/><path d="M 960 230 C 1100 230, 1220 160, 1380 160" fill="none" stroke="#C99A3B" stroke-width="4"/><path d="M 960 230 C 1100 360, 1240 360, 1380 360" fill="none" stroke="#3A6B62" stroke-width="4"/><circle cx="960" cy="230" r="22" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4.5"/><circle cx="1180" cy="230" r="18" fill="#3A6B62"/><circle cx="1380" cy="160" r="20" fill="#C99A3B"/><circle cx="1380" cy="360" r="18" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+  </g>
+  <g id="gehinom_cool_panorama">
+    <path d="M 280 500 L 1440 890 L 1440 500 Z" fill="#7A8499" fill-opacity="0.12"/>
+    <path d="M 320 500 C 520 640, 760 640, 960 770" fill="none" stroke="#1B2A4A" stroke-width="5.5"/><path d="M 320 500 C 560 590, 820 770, 1180 770" fill="none" stroke="#B44C3A" stroke-width="4.5"/><path d="M 960 770 C 1100 770, 1220 840, 1380 840" fill="none" stroke="#1B2A4A" stroke-width="4"/><path d="M 960 770 C 1100 640, 1240 640, 1380 640" fill="none" stroke="#B44C3A" stroke-width="4"/><circle cx="960" cy="770" r="22" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4.5"/><circle cx="1180" cy="770" r="18" fill="#B44C3A"/><circle cx="1380" cy="840" r="20" fill="#1B2A4A"/><circle cx="1380" cy="640" r="18" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+  </g>
+  <g id="remembered_action">
+    <circle cx="280" cy="500" r="46" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="5"/>
+    <circle cx="280" cy="500" r="18" fill="#C99A3B"/>
+  </g>
+</svg>

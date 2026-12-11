@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left container: Human revision -->
+  <rect x="100" y="130" width="660" height="740" rx="20" fill="#EDE4D0" fill-opacity="0.5" stroke="#7A8499" stroke-width="2.5"/>
+  <!-- Three stepped nodes -->
+  <rect x="160" y="340" width="160" height="110" rx="14" fill="#D8DCE4" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="240" cy="395" r="24" fill="#7A8499"/>
+  <rect x="350" y="560" width="160" height="110" rx="14" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3"/>
+  <polygon points="430,585 458,640 402,640" fill="#3A6B62"/>
+  <rect x="540" y="340" width="160" height="110" rx="14" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/>
+  <circle cx="620" cy="395" r="24" fill="#1B2A4A"/>
+  <!-- Revision arrows -->
+  <path d="M 240 450 Q 240 615 344 615" fill="none" stroke="#3A6B62" stroke-width="4" marker-end="url(#arrow-sage)"/>
+  <path d="M 510 615 Q 620 615 620 456" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+  <!-- Divider -->
+  <line x1="800" y1="150" x2="800" y2="850" stroke="#1B2A4A" stroke-width="2" stroke-dasharray="8 8" stroke-opacity="0.35"/>
+  <!-- Right container: Eternal Will (unsegmented line, no update node) -->
+  <rect x="840" y="130" width="660" height="740" rx="20" fill="url(#gold-glow)" stroke="#C99A3B" stroke-width="3"/>
+  <line x1="920" y1="500" x2="1420" y2="500" stroke="#C99A3B" stroke-width="14" stroke-linecap="round"/>
+  <line x1="920" y1="500" x2="1420" y2="500" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+        
+</svg>

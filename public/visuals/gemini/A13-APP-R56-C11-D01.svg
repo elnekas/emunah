@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A4A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#3A6B62" stop-opacity="0.72"/>
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Left Side: Concrete Next Step I Can Take -->
+  <rect x="140" y="230" width="540" height="540" rx="20" fill="#C99A3B" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Stepping stone and solid path -->
+  <ellipse cx="410" cy="540" rx="150" ry="70" fill="#C99A3B" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="410" cy="390" r="34" fill="#1B2A4A"/>
+  <path d="M 370 435 Q 410 415 450 435 L 465 535 L 355 535 Z" fill="#3A6B62"/>
+  <line x1="560" y1="500" x2="765" y2="500" stroke="#1B2A4A" stroke-width="6" marker-end="url(#arrowIndigo)"/>
+
+  <!-- Vertical Boundary Line: Honest limit of control -->
+  <line x1="800" y1="160" x2="800" y2="840" stroke="#B44C3A" stroke-width="5" stroke-dasharray="12 10"/>
+
+  <!-- Right Side: Outcome I Cannot Guarantee (open branching possibilities) -->
+  <rect x="920" y="230" width="540" height="540" rx="20" fill="#7A8499" fill-opacity="0.10" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 8"/>
+  <g fill="none" stroke="#7A8499" stroke-width="4" stroke-dasharray="8 8">
+    <path d="M 835 500 Q 1020 350 1320 330"/>
+    <path d="M 835 500 L 1340 500"/>
+    <path d="M 835 500 Q 1020 650 1320 670"/>
+  </g>
+  <circle cx="1340" cy="330" r="24" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="5 4"/>
+  <circle cx="1360" cy="500" r="24" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="5 4"/>
+  <circle cx="1340" cy="670" r="24" fill="#F7F2E7" stroke="#7A8499" stroke-width="3.5" stroke-dasharray="5 4"/>
+
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F7F2E7" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowIndigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrowTerra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 10 6 L 1 10 z" fill="#B44C3A"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Interior Theater Cutaway -->
+  <path d="M 160 200 L 800 120 L 1440 200 L 1440 840 L 160 840 Z" fill="#1B2A4A" fill-opacity="0.06" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Stage Platform (Center) -->
+  <rect x="420" y="240" width="760" height="300" rx="10" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Open Curtains pulled aside by a simple changed routine -->
+  <path d="M 420 240 Q 520 340 460 540 L 420 540 Z" fill="#1B2A4A" fill-opacity="0.85"/>
+  <path d="M 1180 240 Q 1080 340 1140 540 L 1180 540 Z" fill="#1B2A4A" fill-opacity="0.85"/>
+  <!-- Available Center Stage Glow -->
+  <ellipse cx="800" cy="390" rx="180" ry="110" fill="url(#warmGlow)"/>
+  <circle cx="800" cy="390" r="38" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+
+  <!-- Audience Seats: Competing impulses seated peacefully, NOT at controls -->
+  <g>
+    <rect x="300" y="620" width="1000" height="170" rx="14" fill="#7A8499" fill-opacity="0.14" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="440" cy="690" r="24" fill="#B44C3A"/>
+    <circle cx="620" cy="690" r="24" fill="#7A8499"/>
+    <circle cx="800" cy="690" r="24" fill="#3A6B62"/>
+    <circle cx="980" cy="690" r="24" fill="#1B2A4A"/>
+    <circle cx="1160" cy="690" r="24" fill="#C99A3B" stroke="#1B2A4A" stroke-width="2.5"/>
+  </g>
+  <!-- Changed routine lever/cord opening curtain -->
+  <path d="M 280 420 L 445 360" stroke="#3A6B62" stroke-width="5" marker-end="url(#arrowSage)"/>
+  <circle cx="260" cy="430" r="22" fill="#3A6B62"/>
+
+</svg>

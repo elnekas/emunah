@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Left: Self-control (rudder/steering wheel skill: Can I choose?) -->
+  <circle cx="460" cy="500" r="140" fill="none" stroke="#1B2A4A" stroke-width="10"/>
+  <circle cx="460" cy="500" r="28" fill="#1B2A4A"/>
+  <line x1="460" y1="320" x2="460" y2="680" stroke="#1B2A4A" stroke-width="8"/>
+  <line x1="280" y1="500" x2="640" y2="500" stroke="#1B2A4A" stroke-width="8"/>
+  <!-- Connection line -->
+  <path d="M 630 500 L 920 500" stroke="#7A8499" stroke-width="5" stroke-dasharray="10 8"/>
+  <polygon points="945,500 915,486 915,514" fill="#7A8499"/>
+  <!-- Right: Moral compass (Moral direction: what am I choosing?) -->
+  <circle cx="1140" cy="500" r="140" fill="#C99A3B" opacity="0.14" stroke="#C99A3B" stroke-width="6"/>
+  <polygon points="1140,375 1168,500 1140,520 1112,500" fill="#3A6B62"/>
+  <polygon points="1140,625 1168,500 1140,480 1112,500" fill="#B44C3A" opacity="0.6"/>
+  <circle cx="1140" cy="500" r="14" fill="#1B2A4A"/>
+
+</svg>

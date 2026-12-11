@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Left: Powered laptop -->
+  <rect x="120" y="130" width="620" height="540" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#3A6B62" stroke-width="3"/>
+  <rect x="230" y="210" width="400" height="250" rx="12" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="255" y="235" width="350" height="200" rx="6" fill="#C99A3B" fill-opacity="0.65"/>
+  <polygon points="210,470 650,470 690,545 170,545" fill="#7A8499" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Plugged-in cord -->
+  <path d="M 210 505 C 145 505, 145 595, 230 595 L 310 595" fill="none" stroke="#C99A3B" stroke-width="6"/>
+  <circle cx="325" cy="595" r="18" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Right: Unplugged laptop (screen dark, physical chassis intact) -->
+  <rect x="860" y="130" width="620" height="540" rx="22" fill="#FFFFFF" fill-opacity="0.7" stroke="#7A8499" stroke-width="3"/>
+  <rect x="970" y="210" width="400" height="250" rx="12" fill="#1B2A4A" fill-opacity="0.85" stroke="#1B2A4A" stroke-width="4"/>
+  <polygon points="950,470 1390,470 1430,545 910,545" fill="#7A8499" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Disconnected cord -->
+  <path d="M 950 505 C 890 505, 890 595, 975 595 L 1030 595" fill="none" stroke="#7A8499" stroke-width="5" stroke-dasharray="8 6"/>
+  <rect x="1040" y="582" width="24" height="26" rx="4" fill="#7A8499" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Bottom distinction bar: Analogy limit vs Ontological teaching -->
+  <rect x="120" y="730" width="1360" height="170" rx="18" fill="#1B2A4A" fill-opacity="0.06" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="800" y1="750" x2="800" y2="880" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <circle cx="200" cy="815" r="24" fill="#7A8499" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="2.5"/>
+  <circle cx="880" cy="815" r="24" fill="#C99A3B" fill-opacity="0.5" stroke="#C99A3B" stroke-width="3"/>
+</svg>

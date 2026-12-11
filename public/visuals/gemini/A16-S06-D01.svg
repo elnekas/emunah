@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Choice node -->
+  <circle cx="220" cy="500" r="55" fill="#EFE7D6" stroke="#1B2A4A" stroke-width="4.5"/>
+  <line x1="275" y1="500" x2="460" y2="500" stroke="#1B2A4A" stroke-width="5"/>
+
+  <!-- Evidence Lens -->
+  <ellipse cx="530" cy="500" rx="70" ry="150" fill="#E6C77A" fill-opacity="0.3" stroke="#C99A3B" stroke-width="5"/>
+
+  <!-- Ray 1: Fantasy (drifts past constraint) -->
+  <path d="M 600 420 Q 900 220 1320 220" fill="none" stroke="#B44C3A" stroke-width="4" stroke-dasharray="8 7"/>
+  <circle cx="1340" cy="220" r="24" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="4 4"/>
+
+  <!-- Ray 2: Avoidance (loops back) -->
+  <path d="M 600 500 L 1060 500 A 60 60 0 1 1 1060 400" fill="none" stroke="#7A8499" stroke-width="4.5"/>
+
+  <!-- Ray 3: Grounded aspiration (engages constraint & grows) -->
+  <path d="M 600 580 Q 860 760 1320 760" fill="none" stroke="#3A6B62" stroke-width="6"/>
+  <line x1="980" y1="680" x2="980" y2="830" stroke="#1B2A4A" stroke-width="6"/>
+  <polygon points="1340,760 1315,745 1315,775" fill="#3A6B62"/>
+</svg>

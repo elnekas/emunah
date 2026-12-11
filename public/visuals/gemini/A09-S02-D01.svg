@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <line x1="800" y1="120" x2="800" y2="880" stroke="#7A8499" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+  <!-- Left: External pressure -->
+  <path d="M 140 460 L 250 460" stroke="#B44C3A" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="275,460 245,442 245,478" fill="#B44C3A"/>
+  <!-- Silhouette left -->
+  <circle cx="340" cy="400" r="46" fill="#1B2A4A" opacity="0.85"/>
+  <path d="M 285 570 C 285 490 315 460 340 460 C 365 460 395 490 395 570 Z" fill="#1B2A4A" opacity="0.85"/>
+  <!-- Equal outgoing speech waves (hollow/slate) -->
+  <path d="M 430 370 Q 460 400 430 430" fill="none" stroke="#7A8499" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 465 345 Q 505 400 465 455" fill="none" stroke="#7A8499" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 500 320 Q 550 400 500 480" fill="none" stroke="#7A8499" stroke-width="5" stroke-linecap="round"/>
+  <!-- Right: Self-reflection -->
+  <!-- Silhouette right -->
+  <circle cx="1040" cy="400" r="46" fill="#1B2A4A"/>
+  <path d="M 985 570 C 985 490 1015 460 1040 460 C 1065 460 1095 490 1095 570 Z" fill="#1B2A4A"/>
+  <!-- Inner reflective core -->
+  <circle cx="1040" cy="510" r="22" fill="#C99A3B"/>
+  <circle cx="1040" cy="510" r="34" fill="none" stroke="#C99A3B" stroke-width="3" opacity="0.7"/>
+  <path d="M 1040 475 L 1040 420" stroke="#C99A3B" stroke-width="4" stroke-dasharray="4 4"/>
+  <!-- Equal outgoing speech waves (warm gold) -->
+  <path d="M 1130 370 Q 1160 400 1130 430" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 1165 345 Q 1205 400 1165 455" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 1200 320 Q 1250 400 1200 480" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

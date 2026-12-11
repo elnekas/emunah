@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left: Keyboard cross-section -->
+  <rect x="120" y="210" width="610" height="580" rx="20" fill="#EDE4D0" fill-opacity="0.5" stroke="#1B2A4A" stroke-width="3"/>
+  <rect x="170" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="244" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="318" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="392" y="420" width="66" height="250" rx="8" fill="#E8D5A7" stroke="#C99A3B" stroke-width="4.5"/><rect x="466" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="540" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="614" y="400" width="66" height="250" rx="8" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="3.5"/><rect x="218" y="400" width="38" height="145" rx="6" fill="#1B2A4A"/><rect x="292" y="400" width="38" height="145" rx="6" fill="#1B2A4A"/><rect x="440" y="400" width="38" height="145" rx="6" fill="#1B2A4A"/><rect x="514" y="400" width="38" height="145" rx="6" fill="#1B2A4A"/><rect x="588" y="400" width="38" height="145" rx="6" fill="#1B2A4A"/>
+  <!-- Resonance arcs above the one sounding key -->
+  <path d="M 390 360 Q 425 320 460 360" fill="none" stroke="#C99A3B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 365 330 Q 425 270 485 330" fill="none" stroke="#C99A3B" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Zoom-out connector -->
+  <line x1="730" y1="500" x2="850" y2="500" stroke="#C99A3B" stroke-width="5" marker-end="url(#arrow-gold)"/>
+  <!-- Right: Whole score -->
+  <rect x="860" y="210" width="620" height="580" rx="20" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <line x1="890" y1="380" x2="1430" y2="380" stroke="#1B2A4A" stroke-width="2.5"/>
+<line x1="890" y1="425" x2="1430" y2="425" stroke="#1B2A4A" stroke-width="2.5"/>
+<line x1="890" y1="470" x2="1430" y2="470" stroke="#1B2A4A" stroke-width="2.5"/>
+<line x1="890" y1="515" x2="1430" y2="515" stroke="#1B2A4A" stroke-width="2.5"/>
+<line x1="890" y1="560" x2="1430" y2="560" stroke="#1B2A4A" stroke-width="2.5"/>
+  <!-- Notes in score -->
+  <ellipse cx="960" cy="470" rx="18" ry="13" fill="#1B2A4A"/>
+  <ellipse cx="1060" cy="425" rx="18" ry="13" fill="#1B2A4A"/>
+  <circle cx="1160" cy="515" r="34" fill="url(#gold-glow)"/>
+  <ellipse cx="1160" cy="515" rx="20" ry="14" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+  <ellipse cx="1260" cy="470" rx="18" ry="13" fill="#1B2A4A"/>
+  <ellipse cx="1360" cy="380" rx="18" ry="13" fill="#1B2A4A"/>
+        
+</svg>

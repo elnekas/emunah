@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#7A8499"/>
+    </marker>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C99A3B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C99A3B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#1B2A4A" stroke-width="2" stroke-opacity="0.16"/>
+
+  <!-- Left: Human revision with missing gap -->
+  <rect x="110" y="180" width="840" height="640" rx="22" fill="#EDE4D0" fill-opacity="0.45" stroke="#7A8499" stroke-width="3"/>
+  <!-- Before box with missing corner/gap -->
+  <rect x="170" y="340" width="240" height="240" rx="16" fill="#F7F2E7" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="290" y="460" width="120" height="120" rx="10" fill="#ECCBC4" stroke="#B44C3A" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- New fact arrow -->
+  <line x1="435" y1="460" x2="605" y2="460" stroke="#3A6B62" stroke-width="6" marker-end="url(#arrow-sage)"/>
+  <circle cx="520" cy="390" r="32" fill="#C7DBD6" stroke="#3A6B62" stroke-width="3.5"/>
+  <!-- After box (complete) -->
+  <rect x="630" y="340" width="240" height="240" rx="16" fill="#C7DBD6" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Right: Timeless Shalem (no Before box, no gap) -->
+  <rect x="1030" y="180" width="460" height="640" rx="22" fill="url(#gold-glow)" stroke="#C99A3B" stroke-width="4"/>
+  <polygon points="1260,330 1390,405 1390,555 1260,630 1130,555 1130,405" fill="#E8D5A7" stroke="#1B2A4A" stroke-width="5"/>
+  <circle cx="1260" cy="480" r="46" fill="#C99A3B"/>
+        
+</svg>

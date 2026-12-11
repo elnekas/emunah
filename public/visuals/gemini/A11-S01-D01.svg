@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Outer framing -->
+  <rect x="70" y="70" width="1460" height="860" rx="24" fill="none" stroke="#7A8499" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Left: Human silhouette containing 3-fold knot -->
+  <path d="M 360 220 C 360 155, 450 155, 450 220 C 450 260, 425 285, 425 305 L 495 340 C 525 355, 535 395, 530 470 L 515 620 L 495 810 L 425 810 L 415 620 L 395 620 L 385 810 L 315 810 L 295 620 L 280 470 C 275 395, 285 355, 315 340 L 385 305 C 385 285, 360 260, 360 220 Z" fill="#1B2A4A" fill-opacity="0.08" stroke="#1B2A4A" stroke-width="4"/>
+  <!-- Three-fold knot inside person: bodily (terracotta), social (sage), inward (gold) -->
+  <path d="M 355 415 C 355 360, 455 360, 455 415 C 455 460, 355 460, 355 415 Z" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <path d="M 335 465 C 335 410, 435 410, 435 465 C 435 520, 335 520, 335 465 Z" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <path d="M 375 465 C 375 410, 475 410, 475 465 C 475 520, 375 520, 375 465 Z" fill="none" stroke="#C99A3B" stroke-width="5"/>
+  <circle cx="405" cy="448" r="10" fill="#1B2A4A"/>
+
+  <!-- Correspondence lines from knot to landscape -->
+  <path d="M 455 405 C 660 350, 820 310, 990 310" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M 435 485 C 650 490, 820 500, 990 500" fill="none" stroke="#3A6B62" stroke-width="3" stroke-dasharray="10 8"/>
+  <path d="M 465 510 C 660 600, 820 680, 990 690" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Right: Matching silhouettes in landscape -->
+  <rect x="960" y="180" width="470" height="640" rx="20" fill="#1B2A4A" fill-opacity="0.04" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Hill ridge (terracotta echo) -->
+  <path d="M 990 340 Q 1110 240, 1210 310 T 1400 290" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <path d="M 1010 340 Q 1120 270, 1220 330 T 1390 315" fill="none" stroke="#B44C3A" stroke-width="2" stroke-opacity="0.5"/>
+  <!-- Branching social grove / tree silhouettes (sage echo) -->
+  <path d="M 1195 560 L 1195 450 M 1195 495 L 1140 445 M 1195 485 L 1250 440" fill="none" stroke="#3A6B62" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1140" cy="430" r="28" fill="#3A6B62" fill-opacity="0.18" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1195" cy="415" r="34" fill="#3A6B62" fill-opacity="0.18" stroke="#3A6B62" stroke-width="3"/>
+  <circle cx="1250" cy="428" r="26" fill="#3A6B62" fill-opacity="0.18" stroke="#3A6B62" stroke-width="3"/>
+  <!-- Winding stream (gold echo) -->
+  <path d="M 990 690 C 1090 640, 1180 740, 1270 680 C 1330 640, 1370 690, 1400 670" fill="none" stroke="#C99A3B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 1000 720 C 1100 675, 1185 770, 1280 710 C 1340 670, 1375 720, 1400 705" fill="none" stroke="#C99A3B" stroke-width="2.5" stroke-opacity="0.6"/>
+</svg>

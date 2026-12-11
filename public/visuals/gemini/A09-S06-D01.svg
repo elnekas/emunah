@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect x="0" y="0" width="1600" height="1000" fill="#F7F2E7"/>
+  
+  <!-- Incoming hunger signal wave -->
+  <path d="M 140 500 Q 190 450 240 500 T 340 500 T 440 500" fill="none" stroke="#B44C3A" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="470,500 440,485 440,515" fill="#B44C3A"/>
+  <!-- Central junction: Recognize -> Evaluate -> Choose -->
+  <rect x="490" y="370" width="460" height="260" rx="28" fill="#1B2A4A" opacity="0.08" stroke="#1B2A4A" stroke-width="4"/>
+  <circle cx="575" cy="500" r="36" fill="#C99A3B" opacity="0.3" stroke="#C99A3B" stroke-width="3"/>
+  <circle cx="720" cy="500" r="36" fill="#1B2A4A" opacity="0.2" stroke="#1B2A4A" stroke-width="3"/>
+  <circle cx="865" cy="500" r="36" fill="#3A6B62" opacity="0.3" stroke="#3A6B62" stroke-width="3"/>
+  <line x1="615" y1="500" x2="680" y2="500" stroke="#1B2A4A" stroke-width="3"/>
+  <line x1="760" y1="500" x2="825" y2="500" stroke="#1B2A4A" stroke-width="3"/>
+  <!-- Outgoing preserved signal directed into fitting response -->
+  <path d="M 960 480 Q 1040 430 1120 430 T 1280 430" fill="none" stroke="#3A6B62" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="1310,430 1280,415 1280,445" fill="#3A6B62"/>
+  <!-- Preserved wave echo showing signal is not erased -->
+  <path d="M 960 520 Q 1040 570 1120 570 T 1280 570" fill="none" stroke="#C99A3B" stroke-width="5" stroke-dasharray="8 6"/>
+
+</svg>

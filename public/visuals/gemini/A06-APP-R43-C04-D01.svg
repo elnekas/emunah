@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <!-- Origin: Person / need -->
+  <circle cx="220" cy="500" r="40" fill="#1B2A4A"/>
+  <path d="M 165 650 C 165 555, 275 555, 275 650 Z" fill="#1B2A4A"/>
+  <!-- Upper route: The route I imagined (approved mortgage) -->
+  <path d="M 285 455 C 480 230, 820 230, 1070 390" fill="none" stroke="#B44C3A" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#arr-terra)"/>
+  <rect x="530" y="210" width="260" height="80" rx="14" fill="#FFFFFF" stroke="#B44C3A" stroke-width="3"/>
+  <!-- Open alternative routes remaining open -->
+  <path d="M 295 500 L 1060 500" fill="none" stroke="#3A6B62" stroke-width="5" marker-end="url(#arr-sage)"/>
+  <path d="M 285 545 C 480 760, 820 760, 1070 600" fill="none" stroke="#C99A3B" stroke-width="5" marker-end="url(#arr-gold)"/>
+  <!-- Destination: The home I actually need -->
+  <polygon points="1080,440 1240,310 1400,440" fill="#C99A3B" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="1115" y="440" width="250" height="220" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="4"/>
+  <rect x="1205" y="540" width="70" height="120" fill="#3A6B62" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="3"/>
+</svg>

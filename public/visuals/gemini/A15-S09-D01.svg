@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Upper unreadable horizon -->
+  <rect x="140" y="100" width="1320" height="280" rx="16" fill="#B8C0CF" fill-opacity="0.25" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 7"/>
+  <path d="M 200 290 Q 450 200 720 270 T 1220 240 T 1420 280" fill="none" stroke="#7A8499" stroke-width="4" stroke-opacity="0.6"/>
+  <path d="M 240 230 Q 520 180 860 220 T 1360 200" fill="none" stroke="#7A8499" stroke-width="3" stroke-opacity="0.4"/>
+
+  <!-- Lower clearly lit workbench -->
+  <rect x="140" y="440" width="1320" height="440" rx="18" fill="#EFE7D6" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Station 1: Recognize failure -->
+  <circle cx="380" cy="650" r="105" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+  <path d="M 340 615 L 385 655 L 365 695" fill="none" stroke="#B44C3A" stroke-width="5"/>
+  <!-- Arrow 1->2 -->
+  <line x1="505" y1="650" x2="665" y2="650" stroke="#C99A3B" stroke-width="4"/>
+  <polygon points="665,650 645,638 645,662" fill="#C99A3B"/>
+  <!-- Station 2: Practice mercy toward another -->
+  <circle cx="800" cy="650" r="105" fill="#F7F2E7" stroke="#C99A3B" stroke-width="4"/>
+  <circle cx="775" cy="650" r="38" fill="none" stroke="#3A6B62" stroke-width="4"/>
+  <circle cx="825" cy="650" r="38" fill="none" stroke="#C99A3B" stroke-width="4"/>
+  <!-- Arrow 2->3 -->
+  <line x1="925" y1="650" x2="1085" y2="650" stroke="#3A6B62" stroke-width="4"/>
+  <polygon points="1085,650 1065,638 1065,662" fill="#3A6B62"/>
+  <!-- Station 3: Reopen route of repair -->
+  <circle cx="1220" cy="650" r="105" fill="#F7F2E7" stroke="#3A6B62" stroke-width="4"/>
+  <path d="M 1185 705 L 1185 625 A 35 35 0 0 1 1255 625 L 1255 705" fill="none" stroke="#3A6B62" stroke-width="5"/>
+  <circle cx="1220" cy="645" r="10" fill="#C99A3B"/>
+</svg>

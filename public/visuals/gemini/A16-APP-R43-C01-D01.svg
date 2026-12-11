@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="28" y="28" width="1544" height="944" rx="18" fill="none" stroke="#E3D8C3" stroke-width="2"/>
+
+  <!-- Outer fence: Precaution -->
+  <circle cx="800" cy="500" r="320" fill="none" stroke="#7A8499" stroke-width="6" stroke-dasharray="18 10"/>
+  <!-- Clear separation ring -->
+  <circle cx="800" cy="500" r="225" fill="none" stroke="#B44C3A" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- Inner core: Instruction -->
+  <circle cx="800" cy="500" r="130" fill="#E6C77A" fill-opacity="0.4" stroke="#1B2A4A" stroke-width="6"/>
+  <circle cx="800" cy="500" r="45" fill="#1B2A4A"/>
+</svg>

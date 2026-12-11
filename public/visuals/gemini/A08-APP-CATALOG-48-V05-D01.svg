@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+
+  <!-- Left: Mismatched price scale (shoelace vs car) -->
+  <rect x="90" y="140" width="640" height="720" rx="16" fill="#EDE5D4" stroke="#7A8499" stroke-width="3"/>
+  <g transform="translate(410, 520)">
+    <polygon points="0,40 -35,120 35,120" fill="#1B2A4A"/>
+    <!-- Tilted balance beam -->
+    <line x1="-220" y1="-25" x2="220" y2="95" stroke="#1B2A4A" stroke-width="6"/>
+    <!-- Left pan: tiny shoelace knot -->
+    <path d="M -210 -65 C -235 -95, -185 -95, -210 -65 C -185 -45, -235 -45, -210 -65" fill="none" stroke="#7A8499" stroke-width="4"/>
+    <!-- Right pan: heavy luxury car silhouette -->
+    <path d="M 110 55 L 145 20 L 235 20 L 270 55 L 285 75 L 95 75 Z" fill="#1B2A4A" fill-opacity="0.3" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Crossed out '=' -->
+    <line x1="-35" y1="-160" x2="35" y2="-100" stroke="#B44C3A" stroke-width="5"/>
+  </g>
+
+  <!-- Right: Effort makes the good ours (Ramchal lens) -->
+  <rect x="870" y="140" width="640" height="720" rx="16" fill="#F7F2E7" stroke="#3A6B62" stroke-width="3.5"/>
+  <g transform="translate(1190, 480)">
+    <circle cx="0" cy="0" r="145" fill="#C99A3B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="4"/>
+    <!-- Effort strands weaving into ownership -->
+    <path d="M -180 60 C -90 60, -70 0, 0 0" fill="none" stroke="#3A6B62" stroke-width="6"/>
+    <path d="M -180 -60 C -90 -60, -70 0, 0 0" fill="none" stroke="#3A6B62" stroke-width="6"/>
+    <circle cx="0" cy="0" r="24" fill="#3A6B62"/>
+  </g>
+
+</svg>
