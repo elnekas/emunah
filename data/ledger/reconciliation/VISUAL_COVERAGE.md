@@ -27,6 +27,8 @@ An unchecked row means the complete audit is open, **not** that the point lacks 
 - A03.B01–B08 (8 points). A03.B07 and B08 are taught with the same tree in Lesson 3 §7: the author’s complete branching map vs. the reader genuinely taking one branch. Confirm both ideas and all appearances rather than counting that drawing twice.
 - Existing A04.B03 cup/ocean is not counted again. First pass prepares 14 distinct bilingual diagrams for 15 points. Matching full-class scenes can inherit these only if their exact canonical heading is verified. No new within-scene highlights are claimed until the narration is checked; not marked complete here.
 
+**Live first pass (Dec 11):** All 14 new figures rendered on the public English reading pages. English Lesson Watch and Native #26 B30 were spot-checked; [B30 audio playback](https://ani-mamin.base44.app/?view=sources&source=EMU-NATIVE-2026-10-14-R26&t=1990) played at 32:05 edited with the action/essence diagram. Bilingual heading linkage passed tests; remaining localized/browser and recording-occurrence checks and phrase timing remain open.
+
 ## Ledger teaching points (176)
 
 - [ ] `A01.B01`
