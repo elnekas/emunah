@@ -33,6 +33,14 @@ An unchecked row means the complete audit is open, **not** that the point lacks 
 - Canonical lessons reuse the art in reading and Lesson Watch by exact bilingual heading. Source Watch reuses the art on exact timed passages and mapped scenes, not broad topic-only title cards. Application diagrams go to their matching concept keys.
 - Original media timelines are unchanged. Existing highlight IDs are not reused on different diagrams. The owner's bulk rollout did not require editorial reapproval of each drawing; matching and file checks are distinct from a full occurrence audit.
 
+### Production-data wiring audit (December 11)
+
+The audit loaded the current English and Spanish published articles and resolved **306/306** localized diagram placements, **204/204** localized illustration placements, and **62/62** application diagrams. There were zero heading or asset mismatches. Run `node scripts/audit-returned-art-wiring.mjs public-lessons.json` to repeat.
+
+- **292 of 325** identified teaching scenes in the 12 drafted source-order timelines resolve to one of the imported diagrams.
+- **209 of 261** exact timed passages in the other source timelines resolve to one of the imported diagrams. These are display occurrences, not unique assets or independently reviewed phrase cues.
+- Next reconciliation priorities: Native #37 has 13 known teaching placements without lesson homes; Native #22 has four, plus two unreviewed windows. Some correctly mapped passages use existing illustrations or other visual forms, so not having a returned diagram does not itself mean a missing lesson home.
+
 ## Returned artwork: verified trial
 
 All 215 diagram IDs and 102 illustration IDs match the course manifest. The counts include 62 class-application diagrams. Matching a filename is not a completed review.
