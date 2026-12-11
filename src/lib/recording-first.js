@@ -3,6 +3,8 @@ import { lessonLedgerAdditions } from '../data/lesson-ledger-additions.js';
 import { recordingFilms } from '../data/recording-first.js';
 import { buildWatchScenes } from './lesson-watch.js';
 
+import { explanatoryVisual, explanatoryCues } from '../data/explanatory-visuals.js';
+
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
@@ -95,10 +97,12 @@ export function compileRecordingFilm(recording, lessons) {
     const authoredArt=teaching.has(type)&&asset ? {url:asset,alt:b.artAlt || ''} : null;
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
-    const cues=(b.visualCues||[]).map(c=>({...c}));
+    const explanatory = teaching.has(type) ? explanatoryVisual(b.concept) : null;
+    const synced = explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
+    const cues=synced.length ? synced : (b.visualCues||[]).map(c=>({...c}));
     const application = b.status==='ledger-gap' ? reviewedApplications.get(b.id+':'+b.concept) || reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
     return {id:b.id,start:b.start,end:b.end,key:b.lesson || application?.lesson || recording.sourceKey,language,type,isFilm:true,concept:b.concept,application,
-      scene:{heading:title,body:'',image,figure,diagram,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};
+      scene:{heading:title,body:'',image,figure,diagram,explanatory,note:missing?undefined:b.note,cues,clip:{duration_seconds:duration}}};
   });
 }
 
@@ -106,7 +110,7 @@ export function compileRecordingFilm(recording, lessons) {
 // Authored highlights are within the single continuous recording, never relative to concatenated excerpts.
 export function recordingVisualAt(row, seconds) {
   const {scene,type}=row;
-  const hasFigure=!!(scene.figure?.steps?.length||scene.diagram?.diagram_json||scene.diagram?.diagram_url);
+  const hasFigure=!!(scene.explanatory||scene.figure?.steps?.length||scene.diagram?.diagram_json||scene.diagram?.diagram_url);
   const hasArt=!!scene.image?.url;
   const authored=scene.cues?.findLast(c=>c.at<=seconds+.04);
   const natural=hasFigure?'diagram':hasArt?'art':'idea';

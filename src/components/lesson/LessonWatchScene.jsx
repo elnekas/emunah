@@ -3,6 +3,8 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import Diagram from '@/components/lesson/Diagram';
 import LessonExplainerDiagram from '@/components/lesson/LessonExplainerDiagram';
 
+import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
+
 const t = (language, en, es) => language === 'es' ? es : en;
 
 function Motif({ variant }) {
@@ -47,12 +49,13 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
     ? { kind: cue.flow ? 'chain' : 'group', steps: cue.labels.map(primary => ({ primary })) }
     : scene.figure;
   const legacy = readLegacy(scene.diagram);
-  const hasDiagram = !!fig?.steps?.length || !!legacy;
+  const hasDiagram = !!scene.explanatory || !!fig?.steps?.length || !!legacy;
   const hasArt = !!scene.image?.url;
   const kind = visualOverride || cue?.view || (hasArt && hasDiagram ? 'diagram' : hasArt ? 'art' : hasDiagram ? 'diagram' : 'idea');
   const showFigure = hasDiagram && (kind === 'diagram' || !hasArt);
   const visual = showFigure ? 'diagram' : hasArt ? 'art' : 'idea';
-  const words = cue?.text || scene.heading || title;
+  const visualText = scene.explanatory?.[language] || scene.explanatory?.en;
+  const words = showFigure && visualText ? visualText.title : cue?.text || scene.heading || title;
   const transform = reduce ? {} : { y: 13, scale: .985 };
   const fade = { duration: reduce ? 0 : .42, ease: [.21,.65,.27,1] };
   const image = scene.image?.url;
@@ -77,7 +80,7 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
     </div>
     <div className="explainer-scene-window">
     <AnimatePresence initial={false}>
-      <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind}
+      <motion.article key={index + ':' + visual} className="explainer-frame" data-view={visual} data-cue={kind} data-authored-visual={showFigure && !!scene.explanatory}
         initial={{ opacity: 0, ...transform }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, visibility: 'hidden' }}
         transition={fade}>
         {visual === 'art' && <Artwork key={image} className="explainer-gallery" source={image} alt={scene.image.alt || scene.image.caption || ''} />}
@@ -89,7 +92,8 @@ export default function LessonWatchScene({ scene, cue, visualOverride, diagramPr
           {!showFigure && cue?.note && <p className="explainer-note">{cue.note}</p>}
         </div>
         {showFigure && <div className="explainer-visual">
-          {fig?.steps?.length ? <LessonExplainerDiagram figure={fig} language={language}
+          {scene.explanatory ? <ExplanatoryVisual visual={scene.explanatory} language={language} highlight={visualOverride ? null : cue?.highlight} /> :
+          fig?.steps?.length ? <LessonExplainerDiagram figure={fig} language={language}
             progress={visualOverride ? null : diagramProgress}
             highlight={visualOverride ? undefined : cue?.highlight} /> :
             legacy?.diagram ? <Diagram diagramJson={legacy.diagram} caption={scene.diagram.diagram_caption} /> :

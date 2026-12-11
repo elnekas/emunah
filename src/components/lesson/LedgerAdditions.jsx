@@ -5,6 +5,9 @@ import { conceptVisual } from '@/data/concept-visuals';
 import { libraryPath } from '@/data/source-library';
 import FigureCard from '@/components/lesson/chapter/FigureCard';
 
+import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
+import { explanatoryVisual } from '@/data/explanatory-visuals';
+
 export default function LedgerAdditions({lessonKey,ordinal,language}) {
   const items=(lessonLedgerAdditions[lessonKey]||[]).filter(x=>x.after===ordinal);
   if(!items.length) return null;
@@ -23,7 +26,7 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
           <p className="text-sm leading-relaxed">{body}</p>
           {!visual&&art&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={art} alt="" loading="lazy"/>}
         </div>
-        {item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
+        {explanatoryVisual(item.concept) ? <div className="mt-3"><ExplanatoryVisual visual={explanatoryVisual(item.concept)} language={language} /></div> : item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
           {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}
         </ul> : <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>}
         {item.references?.length>0&&<ul className="mt-2 flex flex-wrap gap-x-3 text-xs text-muted-foreground" aria-label={es?"Lecturas complementarias":"Further reading"}>
