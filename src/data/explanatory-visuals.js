@@ -1,3 +1,5 @@
+import { batchOnePlacements,batchOneVisuals } from './explanatory-visuals-batch-one.js';
+
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
   'NV26.B31': {
@@ -22,9 +24,10 @@ export const explanatoryVisuals = {
     cues:[[1429.48,0],[1446.48,1],[1452.48,2],[1466.96,0],[1488.97,2]],
   },
 };
-export const explanatoryVisual = key => Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : null;
+export const explanatoryVisual = key => Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null;
 
 const lessonVisuals = {
+  ...batchOnePlacements,
   'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
 };
 const normalizedTitle = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');

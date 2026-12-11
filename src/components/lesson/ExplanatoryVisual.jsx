@@ -43,13 +43,23 @@ function Capacity({highlight}) {
   </svg>;
 }
 
+function ConceptSchematic({paths}) {
+  const colors=['#46387c','#396d95','#984e48'];
+  return <svg className="reason-visual-image" viewBox="0 0 360 148" aria-hidden="true">
+    {paths.map(([tone,path,style],i)=><path key={i} d={path} stroke={colors[tone]}
+      fill={style==='p'?'#ded7f7':style==='s'?'#f0ebff':'none'}
+      strokeWidth={tone===2?2.7:2.15} strokeDasharray={style==='d'?'5 5':undefined}
+      strokeLinecap="round" strokeLinejoin="round"/>)}
+  </svg>;
+}
+
 export default function ExplanatoryVisual({visual, language, highlight}) {
   const id=useId();
   const {title,labels,note}=visual[language] || visual.en;
   const dim=i=>highlight!=null && i!==highlight;
   const loop=visual.variant==='projection';
   return <figure className="reason-visual" aria-label={title}>
-    {visual.variant==='capacity' ? <Capacity highlight={highlight} /> : <svg className="reason-visual-image" viewBox="0 0 360 148" aria-hidden="true">
+    {visual.variant==='schematic' ? <ConceptSchematic paths={visual.paths} /> : visual.variant==='capacity' ? <Capacity highlight={highlight} /> : <svg className="reason-visual-image" viewBox="0 0 360 148" aria-hidden="true">
       <defs><marker id={id} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10 2 5Z" fill="currentColor"/></marker></defs>
       <g className="reason-connectors" fill="none" stroke="currentColor" strokeWidth="2.5" markerEnd={`url(#${id})`}>
         <path d="M102 74h33"/><path d="M222 74h33"/>
