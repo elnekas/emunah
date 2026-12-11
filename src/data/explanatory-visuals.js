@@ -3,7 +3,6 @@ import { importedA01Diagram } from './imported-lesson-assets.js';
 
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
-  'A01-S02-D01': importedA01Diagram,
   'NV26.B31': {
     variant:'capacity',
     en:{title:'Full is not the same as without limits',labels:['The cup is full','Water beyond the cup','Completeness without lack'],note:'The rim sets what “full” means. The ocean shows what that limit leaves out. Shalem isn’t a bigger container; the analogy stops there.'},
@@ -26,7 +25,7 @@ export const explanatoryVisuals = {
     cues:[[1429.48,0],[1446.48,1],[1452.48,2],[1466.96,0],[1488.97,2]],
   },
 };
-export const explanatoryVisual = key => Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null;
+export const explanatoryVisual = key => key===importedA01Diagram.id ? importedA01Diagram : Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null;
 
 const lessonVisuals = {
   ...batchOnePlacements,
