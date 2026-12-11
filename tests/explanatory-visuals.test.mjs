@@ -25,3 +25,17 @@ test('authored explanations have a bilingual lesson home and verified cues that 
   });
  }
 });
+
+test('the cup diagram follows the canonical bilingual lesson and does not inherit the source clock',async()=>{
+ const {buildWatchScenes,sectionVisualAt}=await import('../src/lib/lesson-watch.js');
+ const lesson={lesson_key:'A04',ordered_sections_en:[{heading:'One'},{heading:'Two'},{heading:'Shalem: The Affirmative Center'}],ordered_sections_es:[{heading:'Uno'},{heading:'Dos'},{heading:'Shalem: El centro afirmativo'}]};
+ for(const language of ['en','es']){
+  const watch=buildWatchScenes(lesson,language);
+  assert.equal(watch[2].explanatory,explanatoryVisuals['NV26.B31']);
+  assert.deepEqual(watch[2].cues,[]);
+  assert.equal(sectionVisualAt(watch[2],0).view,'diagram');
+  assert.equal(watch[1].explanatory,null);
+  const wrong={...lesson,['ordered_sections_'+language]:[{heading:'Other'},{heading:'Other'},{heading:'Incorrect'}]};
+  assert.equal(buildWatchScenes(wrong,language)[2].explanatory,null);
+ }
+});

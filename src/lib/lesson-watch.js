@@ -4,6 +4,8 @@ import { getStructuredHeading, getStructuredSections } from './lesson-content.js
 import { teachingSectionClips } from './section-audio.js';
 import { getChapterVisual } from './chapter-visual-review.js';
 
+import { lessonExplanatoryVisual } from '../data/explanatory-visuals.js';
+
 // Return -1 once there is no next scene in the selected playback sequence.
 export function nextWatchIndex(scenes, previous, skipSilent) {
   for (let index = previous + 1; index < scenes.length; index++) {
@@ -15,6 +17,7 @@ export function nextWatchIndex(scenes, previous, skipSilent) {
 // Before editorial, phrase-level cues exist, use one clear opening illustration and
 // a short section-level diagram beat; do not imply word-level synchronization.
 export function sectionVisualAt(scene, seconds) {
+  if (scene.explanatory) return { view:'diagram', at:0 };
   const hasArt = Boolean(scene.image?.url);
   const hasDiagram = Boolean(scene.figure?.steps?.length || scene.diagram?.diagram_url || scene.diagram?.diagram_json);
   if (!hasArt) return { view: hasDiagram ? 'diagram' : 'idea', at: 0 };
@@ -60,10 +63,13 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
     const matchingStructured = !article.sections.length ? structured[i] :
       structured.find(entry => headingKey(getStructuredHeading(entry, language)) === headingKey(part.heading));
     const clip = clips[i] || null;
-    const authored = explainerCues[clip?.section_key];
+    const explanatory = lessonExplanatoryVisual(lesson.lesson_key,i+1,language,part.heading);
+    // A source recording's highlight clock is never applied to a different lesson clip.
+    const authored = explanatory ? null : explainerCues[clip?.section_key];
     const cues = authored && Math.abs(authored.duration - clip.duration_seconds) < 0.45 ? authored.beats : [];
     return {
       cues,
+      explanatory,
       heading: part.heading,
       body: part.body || '',
       image: vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),

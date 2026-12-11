@@ -10,7 +10,9 @@ import { getChapterVisual } from '@/lib/chapter-visual-review';
 import SectionAudio from '@/components/lesson/SectionAudio';
 import OriginalExcerptLink from '@/components/lesson/OriginalExcerptLink';
 
-export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip }) {
+import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
+
+export default function ArticleSection({ id, index, heading, body, glossary = [], chapter, figureLabel, language, clip, explanatory }) {
   const sectionRef = useRef(null);
   const textRef = useRef(null);
   const wide = useWide(sectionRef);
@@ -19,8 +21,8 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
   const reviewedChapter = getChapterVisual(chapter, language);
   const figure = reviewedChapter?.figure?.steps?.length ? reviewedChapter.figure : null;
   const image = chapter?.image?.url ? chapter.image : null;
-  const side = wide && !!figure;
-  const card = figure && (
+  const side = wide && !!(explanatory || figure);
+  const card = explanatory ? <ExplanatoryVisual visual={explanatory} language={language} /> : figure && (
     <FigureCard figure={figure} label={figureLabel} reveal={side} active={focus.active} onPick={(p) => scrollToBlock(textRef.current, p)} language={language} />
   );
 
@@ -33,7 +35,7 @@ export default function ArticleSection({ id, index, heading, body, glossary = []
       {clip && <><SectionAudio key={clip.clip_url} clip={clip} /><OriginalExcerptLink clip={clip} heading={heading} language={language} /></>}
       {image && <ChapterPlate image={image} />}
       <div className={side ? 'chapter-grid' : ''}>
-        <ChapterText ref={textRef} blocks={blocks} glossary={glossary} figure={figure} after={!side && card} />
+        <ChapterText ref={textRef} blocks={blocks} glossary={glossary} figure={explanatory ? null : figure} after={!side && card} />
         {side && <div><div className="chapter-sticky">{card}</div></div>}
       </div>
     </section>

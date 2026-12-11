@@ -85,7 +85,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const visualOverride = viewChoice?.key === sceneKey ? viewChoice.visual : null;
   const dt = active ? time - active.start : 0;
   const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
-    view:scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
+    view:scene.explanatory || scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
   const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? t('TIMED SCENE','ESCENA SINCRONIZADA') : t('CLASS OVERVIEW','MAPA DE LA CLASE');
   const seekMedia = value => {

@@ -1,5 +1,12 @@
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
+  'NV26.B31': {
+    variant:'capacity',
+    en:{title:'Full is not the same as without limits',labels:['The cup is full','Water beyond the cup','Completeness without lack'],note:'The rim sets what “full” means. The ocean shows what that limit leaves out. Shalem isn’t a bigger container; the analogy stops there.'},
+    es:{title:'Estar lleno no es lo mismo que no tener límites',labels:['La taza está llena','Agua fuera de la taza','Plenitud sin carencia'],note:'El borde define qué significa «llena». El océano muestra lo que queda fuera. Shalem no es un recipiente más grande: ahí termina la analogía.'},
+    source:'EMU-NATIVE-2026-10-14-R26', beat:'EMU-NATIVE-2026-10-14-R26-B31',
+    cues:[[2043.59,2],[2053.71,0],[2066.51,2],[2073.87,0],[2079.71,2],[2094.19,1],[2104.23,0],[2122.15,2]],
+  },
   'NV22.b16': {
     variant:'projection',
     en:{title:'How a self-image becomes a prediction', labels:['I see myself as small','I assume that’s what they see','I act on that assumption'], note:'The class describes a feedback loop: how I act can change how others respond.'},
@@ -16,6 +23,16 @@ export const explanatoryVisuals = {
   },
 };
 export const explanatoryVisual = key => Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : null;
+
+const lessonVisuals = {
+  'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
+};
+const normalizedTitle = value => String(value || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+export function lessonExplanatoryVisual(lessonKey,ordinal,language,heading){
+  const match=lessonVisuals[lessonKey+':'+ordinal];
+  return match && normalizedTitle(match[language])===normalizedTitle(heading) ? explanatoryVisual(match.concept) : null;
+}
+
 export function explanatoryCues(visual,source,beat,start,end){
   if (visual?.source !== source || visual?.beat !== beat) return [];
   return visual.cues.filter(([at])=>at>=start && at<end).map(([at,highlight])=>({at:at-start,highlight,view:'diagram'}));

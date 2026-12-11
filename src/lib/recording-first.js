@@ -97,7 +97,7 @@ export function compileRecordingFilm(recording, lessons) {
     const authoredArt=teaching.has(type)&&asset ? {url:asset,alt:b.artAlt || ''} : null;
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
-    const explanatory = teaching.has(type) ? explanatoryVisual(b.concept) : null;
+    const explanatory = teaching.has(type) ? explanatoryVisual(b.concept) || canonical?.explanatory || null : null;
     const synced = explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
     const cues=synced.length ? synced : (b.visualCues||[]).map(c=>({...c}));
     const application = b.status==='ledger-gap' ? reviewedApplications.get(b.id+':'+b.concept) || reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
