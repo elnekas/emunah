@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Fixed stage across two views -->
+  <g id="fixed_stage">
+    <!-- Left stage view -->
+    <rect x="110" y="170" width="620" height="450" rx="16" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 110 230 L 730 230" stroke="#C99A3B" stroke-width="3"/>
+    <polygon points="150,550 690,550 725,620 115,620" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Right stage view -->
+    <rect x="870" y="170" width="620" height="450" rx="16" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="4"/>
+    <path d="M 870 230 L 1490 230" stroke="#C99A3B" stroke-width="3"/>
+    <polygon points="910,550 1450,550 1485,620 875,620" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+
+  <!-- Props in View 1 -->
+  <g id="prop_memory">
+    <rect x="180" y="395" width="75" height="115" rx="10" fill="#E8D29B" stroke="#C99A3B" stroke-width="3"/>
+    <line x1="196" y1="430" x2="239" y2="430" stroke="#1B2A4A" stroke-width="2.5"/>
+    <line x1="196" y1="455" x2="239" y2="455" stroke="#1B2A4A" stroke-width="2.5"/>
+  </g>
+  <g id="prop_name">
+    <polygon points="340,350 385,400 340,450 295,400" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+  </g>
+  <g id="prop_worries">
+    <path d="M 435 470 Q 450 420 480 445 Q 505 405 535 445 Q 560 430 555 475 Z" fill="#ECCAC3" stroke="#B44C3A" stroke-width="3"/>
+  </g>
+  <g id="prop_opinions">
+    <circle cx="625" cy="405" r="40" fill="#D8DCE4" stroke="#7A8499" stroke-width="3"/>
+    <polygon points="625,380 645,425 605,425" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Props in View 2 (changed, rotated, faded, disappeared) -->
+  <g id="props_changed">
+    <!-- Memory rotated -->
+    <rect x="975" y="405" width="75" height="115" rx="10" transform="rotate(24 1012 462)" fill="#E8D29B" stroke="#C99A3B" stroke-width="3"/>
+    <!-- Name shifted & smaller -->
+    <polygon points="1165,310 1195,342 1165,374 1135,342" fill="#CFE0DC" stroke="#3A6B62" stroke-width="2.5"/>
+    <!-- Worries disappeared (dashed ghost) -->
+    <path d="M 1225 475 Q 1240 425 1270 450 Q 1295 410 1325 450 Q 1350 435 1345 480 Z" fill="none" stroke="#B44C3A" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <!-- Opinions turned/inverted -->
+    <circle cx="1395" cy="425" r="32" fill="#D8DCE4" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- Seated viewpoint & direct sightlines -->
+  <g id="observer_viewpoint">
+    <path d="M 745 895 L 745 810 Q 745 785 770 785 L 830 785 Q 855 785 855 810 L 855 895" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+    <circle cx="800" cy="740" r="24" fill="#1B2A4A"/>
+    <!-- Direct sightlines into both fixed stages -->
+    <line x1="785" y1="735" x2="420" y2="555" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrow-gold)"/>
+    <line x1="815" y1="735" x2="1180" y2="555" stroke="#C99A3B" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrow-gold)"/>
+  </g>
+</svg>

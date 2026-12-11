@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Report input (top) -->
+  <g id="report_input">
+    <rect x="130" y="210" width="220" height="150" rx="18" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3"/>
+    <line x1="165" y1="260" x2="315" y2="260" stroke="#1B2A4A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="165" y1="290" x2="290" y2="290" stroke="#7A8499" stroke-width="4" stroke-linecap="round"/>
+    <line x1="165" y1="320" x2="260" y2="320" stroke="#7A8499" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <path d="M 350 285 L 545 285" fill="none" stroke="#1B2A4A" stroke-width="4" marker-end="url(#arrow-indigo)"/>
+
+  <g id="what_reported">
+    <rect x="560" y="210" width="260" height="150" rx="18" fill="#E8D29B" fill-opacity="0.5" stroke="#C99A3B" stroke-width="3"/>
+    <circle cx="690" cy="285" r="32" fill="#C99A3B"/>
+  </g>
+
+  <!-- Evidence input (bottom) -->
+  <g id="evidence_input">
+    <rect x="130" y="610" width="220" height="150" rx="18" fill="#FBF8F1" stroke="#3A6B62" stroke-width="3"/>
+    <polygon points="240,645 285,725 195,725" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+  </g>
+
+  <path d="M 350 685 L 545 685" fill="none" stroke="#3A6B62" stroke-width="4" marker-end="url(#arrow-sage)"/>
+
+  <g id="evidence_check">
+    <rect x="560" y="610" width="260" height="150" rx="18" fill="#CFE0DC" fill-opacity="0.6" stroke="#3A6B62" stroke-width="3"/>
+    <!-- Balance beam -->
+    <line x1="630" y1="695" x2="750" y2="675" stroke="#1B2A4A" stroke-width="4"/>
+    <polygon points="690,688 675,725 705,725" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Diverging conclusions -->
+  <path d="M 820 285 L 1090 360" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+  <path d="M 820 655 L 1090 400" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+
+  <g id="corroborated">
+    <rect x="1110" y="260" width="330" height="170" rx="20" fill="#CFE0DC" fill-opacity="0.7" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="1275" cy="345" r="42" fill="#3A6B62"/>
+    <path d="M 1255 345 L 1270 360 L 1298 330" fill="none" stroke="#F7F2E7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <path d="M 820 310 C 940 420, 960 640, 1090 685" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="9 7" marker-end="url(#arrow-terracotta)"/>
+
+  <g id="uncorroborated">
+    <rect x="1110" y="595" width="330" height="170" rx="20" fill="#ECCAC3" fill-opacity="0.5" stroke="#B44C3A" stroke-width="3" stroke-dasharray="8 6"/>
+    <circle cx="1275" cy="680" r="42" fill="none" stroke="#B44C3A" stroke-width="4" stroke-dasharray="6 5"/>
+    <line x1="1257" y1="680" x2="1293" y2="680" stroke="#B44C3A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

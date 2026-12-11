@@ -68,12 +68,14 @@ export function buildWatchScenes(lesson, language, clipsByKey = new Map()) {
     // A source recording's highlight clock is never applied to a different lesson clip.
     const authored = explanatory ? null : explainerCues[clip?.section_key];
     const cues = authored && Math.abs(authored.duration - clip.duration_seconds) < 0.45 ? authored.beats : [];
+    const previousImage = vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null);
     return {
+      previousImage,
       cues,
       explanatory,
       heading: part.heading,
       body: part.body || '',
-      image: importedLessonArt(lesson.lesson_key,i+1,language,part.heading) || vision?.image || (matchingStructured?.illustration_url ? { url: matchingStructured.illustration_url } : null),
+      image: importedLessonArt(lesson.lesson_key,i+1,language,part.heading) || previousImage,
       figure: vision?.figure?.steps?.length ? vision.figure : null,
       diagram: matchingStructured?.diagram_json || matchingStructured?.diagram_url ? matchingStructured : null,
       clip: clips[i] || null,

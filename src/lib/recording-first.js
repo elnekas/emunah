@@ -95,7 +95,7 @@ export function compileRecordingFilm(recording, lessons) {
     const referencedArt=typeof b.artwork==='string' && Object.hasOwn(artwork,b.artwork) ? artwork[b.artwork] : undefined;
     const asset=referencedArt || conceptVisual(b.concept)?.art;
     const authoredArt=teaching.has(type)&&asset ? {url:asset,alt:b.artAlt || ''} : null;
-    const image=authoredArt || (mapped ? canonical.image : null);
+    const image=authoredArt || (mapped ? (canonical.image?.portrait ? canonical.previousImage : canonical.image) : null);
     const duration=b.end-b.start;
     const canonicalExplainer = canonical?.explanatory?.variant === 'imported' ? null : canonical?.explanatory;
     const explanatory = teaching.has(type) ? explanatoryVisual(b.concept) || canonicalExplainer || null : null;

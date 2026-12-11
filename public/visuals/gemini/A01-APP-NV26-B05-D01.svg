@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Top: Unchanging trustworthiness -->
+  <g id="trustworthiness">
+    <rect x="460" y="135" width="680" height="120" rx="60" fill="#CFE0DC" fill-opacity="0.6" stroke="#3A6B62" stroke-width="3.5"/>
+    <line x1="530" y1="195" x2="1070" y2="195" stroke="#3A6B62" stroke-width="5"/>
+    <circle cx="800" cy="195" r="24" fill="#3A6B62"/>
+    <path d="M 788 195 L 797 204 L 814 185" fill="none" stroke="#F7F2E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Left: Before (outstanding promise) -->
+  <g id="before_promise">
+    <rect x="140" y="340" width="520" height="460" rx="22" fill="#FBF8F1" stroke="#C99A3B" stroke-width="3.5" stroke-dasharray="10 8"/>
+    <circle cx="280" cy="520" r="38" fill="#1B2A4A"/>
+    <circle cx="520" cy="520" r="38" fill="#7A8499"/>
+    <!-- Dashed promissory arc -->
+    <path d="M 325 500 Q 400 430 475 500" fill="none" stroke="#C99A3B" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrow-gold)"/>
+    <rect x="355" y="590" width="90" height="60" rx="10" fill="none" stroke="#C99A3B" stroke-width="3" stroke-dasharray="6 5"/>
+  </g>
+
+  <!-- Transition arrow -->
+  <path d="M 695 570 L 905 570" fill="none" stroke="#1B2A4A" stroke-width="5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Right: After (actual repayment) -->
+  <g id="after_repayment">
+    <rect x="940" y="340" width="520" height="460" rx="22" fill="#FBF8F1" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="1080" cy="520" r="38" fill="#1B2A4A"/>
+    <circle cx="1320" cy="520" r="38" fill="#3A6B62"/>
+    <!-- Solid completed handover -->
+    <path d="M 1125 520 L 1270 520" fill="none" stroke="#3A6B62" stroke-width="5" marker-end="url(#arrow-sage)"/>
+    <circle cx="1200" cy="620" r="32" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="1235" cy="620" r="32" fill="#E8D29B" stroke="#1B2A4A" stroke-width="3"/>
+  </g>
+</svg>

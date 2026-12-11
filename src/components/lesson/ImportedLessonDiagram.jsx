@@ -5,7 +5,7 @@ export default function ImportedLessonDiagram({visual, language, highlight}) {
   const [picked,setPicked]=useState(null);
   const lang=language==='es'?'es':'en';
   const copy=visual[lang];
-  const selected=highlight==null ? picked : visual.labels[highlight]?.id;
+  const selected=picked || (highlight==null ? null : visual.labels[highlight]?.id);
   const label=(id)=>visual.labels.find(item=>item.id===id);
   const focus=label(selected);
   return <figure className="imported-lesson-diagram" data-asset={visual.id} aria-label={copy.title}>

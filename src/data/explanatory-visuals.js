@@ -1,5 +1,6 @@
 import { batchOnePlacements,batchOneVisuals } from './explanatory-visuals-batch-one.js';
-import { importedA01Diagram } from './imported-lesson-assets.js';
+import { importedVisualByKey } from './imported-lesson-assets.js';
+import { reviewedA01Placements } from './a01-reviewed-assets.js';
 
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
@@ -25,10 +26,11 @@ export const explanatoryVisuals = {
     cues:[[1429.48,0],[1446.48,1],[1452.48,2],[1466.96,0],[1488.97,2]],
   },
 };
-export const explanatoryVisual = key => key===importedA01Diagram.id ? importedA01Diagram : Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null;
+export const explanatoryVisual = key => importedVisualByKey(key) || (Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null);
 
 const lessonVisuals = {
   ...batchOnePlacements,
+  ...reviewedA01Placements,
   'A01:2': {concept:'A01-S02-D01',en:'How Daat Builds a Logical World',es:'Cómo Daat construye un mundo lógico'},
   'A04:3': {concept:'NV26.B31',en:'Shalem: The Affirmative Center',es:'Shalem: El centro afirmativo'},
 };

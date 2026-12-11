@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Shared original scene (left) -->
+  <g id="shared_scene">
+    <rect x="110" y="340" width="230" height="320" rx="20" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Doorway & ambiguous figure -->
+    <path d="M 165 620 L 165 405 A 60 60 0 0 1 285 405 L 285 620 Z" fill="#1B2A4A" fill-opacity="0.16" stroke="#1B2A4A" stroke-width="2.5"/>
+    <circle cx="225" cy="455" r="24" fill="#1B2A4A"/>
+    <path d="M 192 560 C 192 505, 258 505, 258 560 L 258 620 L 192 620 Z" fill="#1B2A4A"/>
+  </g>
+
+  <!-- Upper route: Dim observation -> Mistaken ID -> Coherent but wrong story -->
+  <path d="M 340 420 C 400 320, 440 270, 495 270" fill="none" stroke="#B44C3A" stroke-width="3.5" marker-end="url(#arrow-terracotta)"/>
+  <g id="dim_observation">
+    <rect x="510" y="170" width="210" height="200" rx="18" fill="#1B2A4A" fill-opacity="0.88" stroke="#7A8499" stroke-width="3"/>
+    <!-- Dim fog / occluded silhouette -->
+    <circle cx="615" cy="245" r="22" fill="#7A8499" fill-opacity="0.5"/>
+    <path d="M 565 295 Q 615 275 665 295" fill="none" stroke="#EDE5D2" stroke-width="4" stroke-opacity="0.45" stroke-linecap="round"/>
+    <path d="M 555 320 Q 615 305 675 320" fill="none" stroke="#EDE5D2" stroke-width="4" stroke-opacity="0.35" stroke-linecap="round"/>
+  </g>
+
+  <path d="M 720 270 L 820 270" fill="none" stroke="#B44C3A" stroke-width="3.5" marker-end="url(#arrow-terracotta)"/>
+  <g id="mistaken_id">
+    <rect x="835" y="170" width="210" height="200" rx="18" fill="#ECCAC3" fill-opacity="0.55" stroke="#B44C3A" stroke-width="3"/>
+    <!-- Skewed silhouette / wrong label tag -->
+    <polygon points="940,210 985,320 895,320" fill="#B44C3A" fill-opacity="0.7"/>
+    <circle cx="940" cy="235" r="18" fill="#B44C3A"/>
+  </g>
+
+  <path d="M 1045 270 L 1145 270" fill="none" stroke="#B44C3A" stroke-width="3.5" marker-end="url(#arrow-terracotta)"/>
+  <g id="wrong_story">
+    <rect x="1160" y="150" width="290" height="240" rx="18" fill="#FBF8F1" stroke="#B44C3A" stroke-width="3"/>
+    <!-- Coherent-looking stacked bricks with a fracture -->
+    <rect x="1215" y="305" width="85" height="40" rx="6" fill="#ECCAC3" stroke="#B44C3A" stroke-width="2.5"/>
+    <rect x="1310" y="305" width="85" height="40" rx="6" fill="#ECCAC3" stroke="#B44C3A" stroke-width="2.5"/>
+    <rect x="1240" y="255" width="130" height="40" rx="6" fill="#ECCAC3" stroke="#B44C3A" stroke-width="2.5"/>
+    <rect x="1265" y="205" width="80" height="40" rx="6" fill="#B44C3A" fill-opacity="0.3" stroke="#B44C3A" stroke-width="2.5"/>
+    <!-- Crack line -->
+    <polyline points="1305,190 1295,235 1315,275 1300,355" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="5 4"/>
+  </g>
+
+  <!-- Lower route: Better lighting -> Accurate observation -> Corrected conclusion -->
+  <path d="M 340 580 C 400 680, 440 730, 495 730" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+  <g id="clear_lighting">
+    <rect x="510" y="630" width="210" height="200" rx="18" fill="#FBF8F1" stroke="#C99A3B" stroke-width="3.5"/>
+    <!-- Radiant lamp/sun beam -->
+    <circle cx="565" cy="680" r="20" fill="#C99A3B"/>
+    <polygon points="565,680 690,745 620,810" fill="#E8D29B" fill-opacity="0.55"/>
+    <circle cx="635" cy="740" r="18" fill="#1B2A4A"/>
+  </g>
+
+  <path d="M 720 730 L 820 730" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+  <g id="accurate_obs">
+    <rect x="835" y="630" width="210" height="200" rx="18" fill="#CFE0DC" fill-opacity="0.55" stroke="#3A6B62" stroke-width="3"/>
+    <circle cx="940" cy="695" r="24" fill="#3A6B62"/>
+    <path d="M 905 785 C 905 735, 975 735, 975 785 Z" fill="#3A6B62"/>
+  </g>
+
+  <path d="M 1045 730 L 1145 730" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+  <g id="corrected_conclusion">
+    <rect x="1160" y="610" width="290" height="240" rx="18" fill="#FBF8F1" stroke="#3A6B62" stroke-width="3.5"/>
+    <circle cx="1305" cy="730" r="56" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 1280 730 L 1298 748 L 1334 710" fill="none" stroke="#3A6B62" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Timeline spine -->
+  <line x1="170" y1="500" x2="1430" y2="500" stroke="#1B2A4A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Node 1: Recorded place -->
+  <g id="recorded_place">
+    <circle cx="340" cy="500" r="16" fill="#1B2A4A"/>
+    <rect x="215" y="220" width="250" height="220" rx="18" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3.5"/>
+    <!-- Landmark pin -->
+    <path d="M 340 270 C 305 270, 285 300, 285 330 C 285 368, 340 405, 340 405 C 340 405, 395 368, 395 330 C 395 300, 375 270, 340 270 Z" fill="#C99A3B" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="340" cy="325" r="16" fill="#FBF8F1"/>
+  </g>
+
+  <!-- Node 2: Repeated memory -->
+  <g id="repeated_memory">
+    <circle cx="800" cy="500" r="16" fill="#3A6B62"/>
+    <rect x="675" y="220" width="250" height="220" rx="18" fill="#CFE0DC" fill-opacity="0.55" stroke="#3A6B62" stroke-width="3.5"/>
+    <!-- Interlocking rings -->
+    <circle cx="775" cy="330" r="40" fill="none" stroke="#3A6B62" stroke-width="4"/>
+    <circle cx="825" cy="330" r="40" fill="none" stroke="#1B2A4A" stroke-width="4"/>
+  </g>
+
+  <!-- Node 3: Blank unknown entry -->
+  <g id="unknown_entry">
+    <circle cx="1260" cy="500" r="16" fill="#F7F2E7" stroke="#B44C3A" stroke-width="4"/>
+    <rect x="1135" y="220" width="250" height="220" rx="18" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="10 8"/>
+    <!-- Distinct unknown diamond/gap mark -->
+    <polygon points="1260,280 1310,330 1260,380 1210,330" fill="none" stroke="#B44C3A" stroke-width="3.5" stroke-dasharray="6 5"/>
+    <circle cx="1260" cy="330" r="8" fill="#B44C3A"/>
+  </g>
+
+  <!-- Who passed it on (relay bracket underneath) -->
+  <g id="who_passed_on">
+    <path d="M 340 560 L 340 660 L 800 660 L 800 560" fill="none" stroke="#C99A3B" stroke-width="3.5"/>
+    <circle cx="570" cy="660" r="22" fill="#E8D29B" stroke="#C99A3B" stroke-width="3"/>
+    <path d="M 800 660 L 1260 660 L 1260 560" fill="none" stroke="#7A8499" stroke-width="3" stroke-dasharray="8 8"/>
+  </g>
+</svg>

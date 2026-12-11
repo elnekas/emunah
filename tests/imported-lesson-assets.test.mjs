@@ -26,3 +26,23 @@ test('the T25 clip reuses the diagram only at the reviewed section-level interva
   assert.equal(hit?.scene.explanatory,diagram);
   assert.deepEqual(hit.scene.cues,[]);
 });
+
+test('A01 reviewed batch uses exact headings and real matching file paths',async()=>{
+  const {reviewedA01Diagrams,reviewedA01Placements,reviewedA01Art,reviewedA01Applications}=await import('../src/data/a01-reviewed-assets.js');
+  const {explanatoryVisual}=await import('../src/data/explanatory-visuals.js');
+  assert.equal(Object.keys(reviewedA01Diagrams).length,9);
+  for(const [key,match] of Object.entries(reviewedA01Placements)){
+    const ord=Number(key.split(':')[1]);
+    for(const lang of ['en','es']){
+      const v=lessonExplanatoryVisual('A01',ord,lang,match[lang]);
+      assert.equal(v?.id,match.concept);
+      assert.ok(existsSync('public'+v.url));
+    }
+  }
+  for(const [ord,match] of Object.entries(reviewedA01Art)){
+    assert.ok(existsSync('public'+importedLessonArt('A01',Number(ord),'es',match.es).url));
+  }
+  for(const [concept,id] of Object.entries(reviewedA01Applications)){
+    assert.equal(explanatoryVisual(concept).id,id);
+  }
+});

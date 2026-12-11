@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Several witnesses converging -->
+  <g id="witnesses">
+    <circle cx="220" cy="240" r="24" fill="#1B2A4A"/>
+    <circle cx="220" cy="370" r="24" fill="#1B2A4A"/>
+    <circle cx="220" cy="500" r="24" fill="#1B2A4A"/>
+    <circle cx="220" cy="630" r="24" fill="#1B2A4A"/>
+    <circle cx="220" cy="760" r="24" fill="#1B2A4A"/>
+    <path d="M 250 240 L 540 460" stroke="#3A6B62" stroke-width="3" marker-end="url(#arrow-sage)"/>
+    <path d="M 250 370 L 530 480" stroke="#3A6B62" stroke-width="3" marker-end="url(#arrow-sage)"/>
+    <path d="M 250 500 L 525 500" stroke="#3A6B62" stroke-width="3" marker-end="url(#arrow-sage)"/>
+    <path d="M 250 630 L 530 520" stroke="#3A6B62" stroke-width="3" marker-end="url(#arrow-sage)"/>
+    <path d="M 250 760 L 540 540" stroke="#3A6B62" stroke-width="3" marker-end="url(#arrow-sage)"/>
+  </g>
+
+  <!-- Communal memory -->
+  <g id="communal_memory">
+    <circle cx="670" cy="500" r="125" fill="#E8D29B" fill-opacity="0.55" stroke="#C99A3B" stroke-width="4"/>
+    <circle cx="670" cy="500" r="78" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3"/>
+    <circle cx="670" cy="500" r="24" fill="#3A6B62"/>
+  </g>
+
+  <!-- Break between witnessing and receiving -->
+  <g id="transmission_break">
+    <line x1="920" y1="160" x2="920" y2="840" stroke="#B44C3A" stroke-width="4" stroke-dasharray="12 10"/>
+    <rect x="904" y="484" width="32" height="32" rx="6" fill="#F7F2E7" stroke="#B44C3A" stroke-width="3"/>
+  </g>
+
+  <!-- Relay into later generations -->
+  <g id="later_generations">
+    <path d="M 795 500 L 1030 500" fill="none" stroke="#1B2A4A" stroke-width="3.5" marker-end="url(#arrow-indigo)"/>
+    <rect x="1045" y="445" width="95" height="110" rx="14" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 1140 500 L 1205 500" fill="none" stroke="#1B2A4A" stroke-width="3.5" marker-end="url(#arrow-indigo)"/>
+    <rect x="1220" y="445" width="95" height="110" rx="14" fill="#CFE0DC" stroke="#3A6B62" stroke-width="3"/>
+    <path d="M 1315 500 L 1380 500" fill="none" stroke="#1B2A4A" stroke-width="3.5" marker-end="url(#arrow-indigo)"/>
+    <rect x="1395" y="445" width="95" height="110" rx="14" fill="#EDE5D2" stroke="#7A8499" stroke-width="3"/>
+  </g>
+</svg>

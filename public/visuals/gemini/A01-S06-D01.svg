@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Left edge: Optional Descartes-style inference -->
+  <g id="optional_inference">
+    <rect x="95" y="345" width="245" height="310" rx="18" fill="#FBF8F1" stroke="#7A8499" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <rect x="130" y="395" width="175" height="65" rx="12" fill="#D8DCE4" stroke="#7A8499" stroke-width="2"/>
+    <path d="M 217 465 L 217 525" fill="none" stroke="#7A8499" stroke-width="3" marker-end="url(#arrow-slate)"/>
+    <rect x="130" y="540" width="175" height="65" rx="12" fill="#D8DCE4" stroke="#7A8499" stroke-width="2"/>
+  </g>
+
+  <!-- Open foreground: Immediate awareness ("I am here") -->
+  <g id="immediate_awareness">
+    <circle cx="980" cy="500" r="360" fill="#E8D29B" fill-opacity="0.22" stroke="#C99A3B" stroke-width="3" stroke-dasharray="12 8"/>
+    <circle cx="980" cy="500" r="250" fill="#FBF8F1" fill-opacity="0.7" stroke="#C99A3B" stroke-width="2"/>
+  </g>
+
+  <!-- Central figure in immediate awareness -->
+  <g id="ani_bmetziut">
+    <circle cx="845" cy="445" r="40" fill="#1B2A4A"/>
+    <path d="M 780 650 C 780 545, 910 545, 910 650 Z" fill="#1B2A4A"/>
+    <!-- Inner awareness pulse (chest/core) -->
+    <circle cx="845" cy="575" r="22" fill="#C99A3B"/>
+    <circle cx="845" cy="575" r="38" fill="none" stroke="#C99A3B" stroke-width="2.5"/>
+  </g>
+
+  <!-- Thoughts and labels arising inside awareness -->
+  <g id="arising_thoughts">
+    <circle cx="1115" cy="340" r="46" fill="#CFE0DC" fill-opacity="0.8" stroke="#3A6B62" stroke-width="2.5"/>
+    <rect x="1080" y="445" width="135" height="62" rx="31" fill="#EDE5D2" stroke="#7A8499" stroke-width="2.5"/>
+    <circle cx="1140" cy="590" r="34" fill="#ECCAC3" fill-opacity="0.7" stroke="#B44C3A" stroke-width="2.5"/>
+  </g>
+</svg>

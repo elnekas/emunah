@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B2A4A"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C99A3B"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3A6B62"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B44C3A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7A8499"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#F7F2E7"/>
+  <rect x="36" y="36" width="1528" height="928" rx="18" fill="none" stroke="#EDE5D2" stroke-width="2"/>
+
+  <!-- Left: Two indistinguishable heaps of rice -->
+  <g id="heaps">
+    <!-- Heap 1 -->
+    <path d="M 120 620 Q 250 320 380 620 Z" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 155 620 Q 250 380 345 620" fill="none" stroke="#7A8499" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <!-- Heap 2 -->
+    <path d="M 390 620 Q 520 320 650 620 Z" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <path d="M 425 620 Q 520 380 615 620" fill="none" stroke="#7A8499" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <!-- Rice grain speckles -->
+    <ellipse cx="220" cy="520" rx="6" ry="3" transform="rotate(-25 220 520)" fill="#1B2A4A" fill-opacity="0.35"/>
+    <ellipse cx="275" cy="495" rx="6" ry="3" transform="rotate(20 275 495)" fill="#1B2A4A" fill-opacity="0.35"/>
+    <ellipse cx="250" cy="560" rx="6" ry="3" transform="rotate(5 250 560)" fill="#1B2A4A" fill-opacity="0.35"/>
+    <ellipse cx="490" cy="520" rx="6" ry="3" transform="rotate(-20 490 520)" fill="#1B2A4A" fill-opacity="0.35"/>
+    <ellipse cx="545" cy="495" rx="6" ry="3" transform="rotate(25 545 495)" fill="#1B2A4A" fill-opacity="0.35"/>
+    <ellipse cx="520" cy="560" rx="6" ry="3" transform="rotate(-5 520 560)" fill="#1B2A4A" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Boundary where senses stop discriminating -->
+  <g id="sensory_limit">
+    <line x1="740" y1="140" x2="740" y2="860" stroke="#7A8499" stroke-width="3" stroke-dasharray="10 10"/>
+    <circle cx="740" cy="140" r="10" fill="#7A8499"/>
+    <circle cx="740" cy="860" r="10" fill="#7A8499"/>
+  </g>
+
+  <!-- Magnified two individual grains -->
+  <g id="magnified_grains">
+    <circle cx="965" cy="430" r="145" fill="#FBF8F1" stroke="#C99A3B" stroke-width="5"/>
+    <circle cx="965" cy="430" r="130" fill="none" stroke="#E8D29B" stroke-width="2"/>
+    <!-- Grain 1 -->
+    <ellipse cx="910" cy="430" rx="34" ry="18" transform="rotate(-20 910 430)" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Grain 2 -->
+    <ellipse cx="1020" cy="430" rx="34" ry="18" transform="rotate(20 1020 430)" fill="#EDE5D2" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Plus connector -->
+    <line x1="955" y1="430" x2="975" y2="430" stroke="#C99A3B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="965" y1="420" x2="965" y2="440" stroke="#C99A3B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bridge to stable axiom relation -->
+  <path d="M 1110 430 L 1205 430" fill="none" stroke="#C99A3B" stroke-width="4" marker-end="url(#arrow-gold)"/>
+
+  <!-- Axiom relation 1 + 1 = 2 -->
+  <g id="axiom_relation">
+    <rect x="1220" y="295" width="260" height="200" rx="18" fill="#FBF8F1" stroke="#1B2A4A" stroke-width="3"/>
+    <!-- Visual 1 + 1 = 2 blocks -->
+    <rect x="1255" y="365" width="44" height="60" rx="8" fill="#3A6B62"/>
+    <rect x="1315" y="365" width="44" height="60" rx="8" fill="#3A6B62"/>
+    <rect x="1390" y="340" width="56" height="110" rx="8" fill="#C99A3B"/>
+  </g>
+
+  <!-- Deductive count built upon the axiom -->
+  <g id="deductive_count">
+    <path d="M 1350 510 L 1350 595" fill="none" stroke="#3A6B62" stroke-width="3.5" marker-end="url(#arrow-sage)"/>
+    <rect x="1220" y="610" width="260" height="180" rx="18" fill="#CFE0DC" fill-opacity="0.55" stroke="#3A6B62" stroke-width="3"/>
+    <!-- Stacked certainty bars -->
+    <rect x="1255" y="720" width="190" height="32" rx="6" fill="#3A6B62"/>
+    <rect x="1275" y="676" width="150" height="32" rx="6" fill="#1B2A4A" fill-opacity="0.8"/>
+    <rect x="1295" y="632" width="110" height="32" rx="6" fill="#C99A3B"/>
+  </g>
+</svg>
