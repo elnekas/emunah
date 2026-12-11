@@ -38,4 +38,3 @@ export default function ExplanatoryVisual({visual, language, highlight}) {
     <figcaption>{note}</figcaption>
   </figure>;
 }
-

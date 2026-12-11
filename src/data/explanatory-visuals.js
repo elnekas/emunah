@@ -20,4 +20,3 @@ export function explanatoryCues(visual,source,beat,start,end){
   if (visual?.source !== source || visual?.beat !== beat) return [];
   return visual.cues.filter(([at])=>at>=start && at<end).map(([at,highlight])=>({at:at-start,highlight,view:'diagram'}));
 }
-

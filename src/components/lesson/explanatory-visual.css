@@ -17,4 +17,3 @@
   .reason-visual figcaption{padding-top:.22rem;margin-top:.23rem}
 }
 @media (prefers-reduced-motion:reduce){.reason-node,.reason-labels li{transition:none}}
-
