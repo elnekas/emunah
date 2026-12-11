@@ -21,7 +21,13 @@
 An unchecked row means the complete audit is open, **not** that the point lacks any artwork. The baseline is a ledger snapshot, not a declaration that every recording has been indexed. Add new keys without removing unresolved rows.
 
 
-## Active batch 1: 15 teaching points
+## Current handoff (December 11)
+
+- The published first-pass figures below are **not design-approved**. Replacement art for the 20 core lessons (A01–A20) is being prepared by the course author. Do not generate or publish competing core figures. Scheduled work continues on matching assets to exact sections and recording cues, preparing imports, and testing returned art.
+- Track a returned asset by its brief ID (such as `A01-S02-D01`). Keep **received**, **quality checked**, and **verified live** separate. A match to a lesson section is not a claim that it fits a full-class recording; verify each relevant spoken example on its own.
+- Start with Lesson 1. Review the exact bilingual meaning, check that the visual teaches the relationship without its heading, and test phone layout in the reading page and applicable Watch views. Maintain separate timing for lesson excerpts and full classes.
+
+## Historical first pass: 15 teaching points
 
 - A04.B01–B02, B04–B08 (7 points).
 - A03.B01–B08 (8 points). A03.B07 and B08 are taught with the same tree in Lesson 3 §7: the author’s complete branching map vs. the reader genuinely taking one branch. Confirm both ideas and all appearances rather than counting that drawing twice.
