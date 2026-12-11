@@ -19,7 +19,9 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
       {parts.intro && (
         <div className="lesson-sec"><div className="lesson-sec-body prose-emunah"><ReactMarkdown>{parts.intro}</ReactMarkdown></div></div>
       )}
-      {parts.sections.map((section, index) => (
+      {parts.sections.map((section, index) => {
+        const explanatory = lessonExplanatoryVisual(lessonKey,index+1,language,section.heading);
+        return (
         <React.Fragment key={idPrefix+'-'+index}>
         <ArticleSection
           id={`${idPrefix}-s${index + 1}`}
@@ -29,13 +31,14 @@ export default function LessonArticle({ parts, language, idPrefix, chapters = []
           glossary={parts.glossary}
           chapter={key(chapters[index]?.heading) === key(section.heading) ? chapters[index] : null}
           figureLabel={figureLabel(index)}
-          explanatory={lessonExplanatoryVisual(lessonKey,index+1,language,section.heading)}
+          explanatory={explanatory}
           language={language}
           clip={sectionClips[index]}
         />
-        <LedgerAdditions lessonKey={lessonKey} ordinal={index+1} language={language} />
+        <LedgerAdditions lessonKey={lessonKey} ordinal={index+1} language={language} shownExplanation={explanatory} />
         </React.Fragment>
-      ))}
+        );
+      })}
       {parts.reflection && (
         <div className="takehome">
           <div className="th-label">{es ? 'Reflexión' : 'Reflection'}</div>

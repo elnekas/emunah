@@ -8,7 +8,7 @@ import FigureCard from '@/components/lesson/chapter/FigureCard';
 import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
 import { explanatoryVisual } from '@/data/explanatory-visuals';
 
-export default function LedgerAdditions({lessonKey,ordinal,language}) {
+export default function LedgerAdditions({lessonKey,ordinal,language,shownExplanation}) {
   const items=(lessonLedgerAdditions[lessonKey]||[]).filter(x=>x.after===ordinal);
   if(!items.length) return null;
   const es=language==='es';
@@ -19,6 +19,7 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
       const [heading,body,...labels]=item[language]||item.en;
       const visual=conceptVisual(item.concept);
       const art=visual?.art || item.artwork;
+      const explanation=explanatoryVisual(item.concept);
       return <section className="mb-6 last:mb-0" key={item.concept} id={'draft-'+item.concept.toLowerCase().replace('.','-')}>
         <h3 className="mb-2 text-lg font-semibold">{heading}</h3>
         {visual&&art&&<img className="mb-3 aspect-[2/1] w-full rounded-lg object-contain bg-muted" src={art} alt="" loading="lazy" />}
@@ -26,7 +27,7 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
           <p className="text-sm leading-relaxed">{body}</p>
           {!visual&&art&&<img className="hidden h-24 w-full rounded-md object-cover sm:block" src={art} alt="" loading="lazy"/>}
         </div>
-        {explanatoryVisual(item.concept) ? <div className="mt-3"><ExplanatoryVisual visual={explanatoryVisual(item.concept)} language={language} /></div> : item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
+        {explanation && explanation===shownExplanation ? null : explanation ? <div className="mt-3"><ExplanatoryVisual visual={explanation} language={language} /></div> : item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
           {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}
         </ul> : <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>}
         {item.references?.length>0&&<ul className="mt-2 flex flex-wrap gap-x-3 text-xs text-muted-foreground" aria-label={es?"Lecturas complementarias":"Further reading"}>
