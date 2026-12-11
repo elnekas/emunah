@@ -1,5 +1,11 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "NV22.b07": {"kind": "chain", "art": "/visuals/class-testimony-and-memory.svg"},
+  "NV22.b08": {"kind": "contrast", "art": "/visuals/class-testimony-and-memory.svg"},
+  "NV22.b11": {"kind": "chain", "art": "/visuals/class-inherited-story.svg"},
+  "NV22.b15": {"kind": "contrast", "art": "/visuals/class-leader-and-connection.svg"},
+  "NV22.b16": {"kind": "chain", "art": "/visuals/class-spies-and-self-image.svg"},
+  "NV22.b17": {"kind": "chain", "art": "/visuals/class-spies-and-self-image.svg"},
   "NV26.B19": {"kind": "contrast", "art": "/visuals/class-early-light.svg"},
   "NV26.B21": {"kind": "contrast", "art": "/visuals/daat-three-frames.svg"},
   "NV26.B22": {"kind": "contrast", "art": "/visuals/class-name-and-speech.svg"},

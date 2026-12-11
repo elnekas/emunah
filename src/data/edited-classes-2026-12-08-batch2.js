@@ -160,8 +160,11 @@ export const batch2Films = {
         "start": 586.06,
         "end": 648.78,
         "title": "How much trust does a report deserve?",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-07-27-R22-B08"
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-07-27-R22-B08",
+        "concept": "NV22.b08",
+        "kind": "contrast",
+        "labels": ["What was reported","What the evidence supports"]
       },
       {
         "start": 648.78,
@@ -949,7 +952,8 @@ export const batch2Mentions = [
     "id": "yoma-9b-baseless-hatred",
     "sourceKey": "EMU-NATIVE-2026-07-27-R22",
     "at": 1426.62,
-    "lessonKeys": []
+    "lessonKeys": ["A12"],
+    "notes": {"en":"Yoma names baseless hatred; the connection to felt unworthiness is the teacher’s interpretation.","es":"Yomá nombra el odio gratuito; la relación con sentirse indigno es una interpretación del maestro."}
   },
   {
     "id": "bava-kamma-82a-water-torah",

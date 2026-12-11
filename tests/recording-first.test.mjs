@@ -178,3 +178,18 @@ test('Native 26 closes five reviewed scenes without endorsing the photon analogy
  assert.equal(physics.references.length,2);
  assert(physics.en[1].includes('no photon rest frame'));
 });
+
+test('Native 22 maps six scenes of testimony, responsibility and self-image to shared study examples',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const src='EMU-NATIVE-2026-07-27-R22', rows=compileRecordingFilm(getRecordingFilm(src),new Map());
+ for(const [id,k,ord,at] of [['07','A01',2,536],['08','A01',2,601.4],['11','A01',2,687.56],['15','A15',3,1303.88],['16','A12',1,1374.42],['17','A12',1,1426.62]]){
+  const row=rows.find(r=>r.id===src+'-B'+id);
+  const item=lessonLedgerAdditions[k].find(i=>i.concept===row.concept);
+  assert.deepEqual(row.application,{lesson:k,ordinal:ord});
+  assert.equal(item.time,at);
+  assert(at>=row.start&&at<row.end);
+  assert.equal(item.artwork,row.scene.image.url);
+  assert.equal(item.en.length,item.es.length);
+ }
+});
