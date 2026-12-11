@@ -27,6 +27,15 @@ An unchecked row means the complete audit is open, **not** that the point lacks 
 - Track a returned asset by its brief ID (such as `A01-S02-D01`). Keep **received**, **quality checked**, and **verified live** separate. A match to a lesson section is not a claim that it fits a full-class recording; verify each relevant spoken example on its own.
 - Start with Lesson 1. Review the exact bilingual meaning, check that the visual teaches the relationship without its heading, and test phone layout in the reading page and applicable Watch views. Maintain separate timing for lesson excerpts and full classes.
 
+## Returned artwork: verified trial
+
+All 215 diagram IDs and 102 illustration IDs match the course manifest. The counts include 62 class-application diagrams. Matching a filename is not a completed review.
+
+| Asset | Verified public views | More to check |
+| --- | --- | --- |
+| `A01-S01-I01` | Lesson 1 §1 reading page: portrait illustration decoded. | Original class use is not independently verified. |
+| `A01-S02-D01` | Lesson 1 §2 English and Spanish reading, English Lesson Watch, and [T25 Spanish class](https://ani-mamin.base44.app/?view=sources&source=T25&t=887.9), where the audio advanced from 887.90 seconds and the figure decoded. | No phrase-level synchronization claimed; other original recordings remain open. |
+
 ## Historical first pass: 15 teaching points
 
 - A04.B01–B02, B04–B08 (7 points).
