@@ -158,3 +158,23 @@ test('Native 26 routes five English scenes to exact bilingual applications in Le
   assert(item.en.length>=4&&item.en.length===item.es.length);
  }
 });
+
+test('Native 26 closes five reviewed scenes without endorsing the photon analogy as physics',async()=>{
+ const source='EMU-NATIVE-2026-10-14-R26';
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const film=getRecordingFilm(source);
+ assert.equal(film.beats.filter(b=>b.status==='unreviewed').length,0);
+ const rows=compileRecordingFilm(film,new Map());
+ for(const [concept,lesson,ordinal] of [['NV26.B19','A03',2],['NV26.B21','A03',2],['NV26.B22','A03',2],['NV26.B16','A04',3],['NV26.B35','A04',3]]){
+  const row=rows.find(x=>x.concept===concept);
+  const item=lessonLedgerAdditions[lesson].find(x=>x.concept===concept);
+  assert.deepEqual(row.application,{lesson,ordinal});
+  assert(item.time>=row.start&&item.time<row.end);
+  assert.equal(row.scene.image.url,item.artwork);
+  assert.equal(item.en.length,item.es.length);
+ }
+ const physics=lessonLedgerAdditions.A03.find(x=>x.concept==='NV26.B19');
+ assert.equal(physics.references.length,2);
+ assert(physics.en[1].includes('no photon rest frame'));
+});

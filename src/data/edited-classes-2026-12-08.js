@@ -281,9 +281,13 @@ export const editedClassFilms = {
       {
         "start": 1143.48,
         "end": 1195.48,
-        "title": "Visual match under review",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-14-R26-B16"
+        "title": "El Shaddai and the world’s limits",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-14-R26-B16",
+        "concept": "NV26.B16",
+        "kind": "contrast",
+        "labels": ["A thing as we encounter it", "The limits that shape it"],
+        "note": "Chagigah offers a rabbinic interpretation of the name. It is not a claim about its linguistic origin."
       },
       {
         "start": 1195.48,
@@ -320,9 +324,13 @@ export const editedClassFilms = {
       {
         "start": 1313.48,
         "end": 1374.48,
-        "title": "Visual match under review",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-14-R26-B19"
+        "title": "Early light and the limits of the analogy",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-14-R26-B19",
+        "concept": "NV26.B19",
+        "kind": "contrast",
+        "labels": ["Early light meets today’s observer", "There is no photon viewpoint"],
+        "note": "Science note: the microwave background was released about 380,000 years after the Big Bang, and relativity has no photon rest frame. See the linked Lesson 3 example."
       },
       {
         "start": 1374.48,
@@ -343,16 +351,24 @@ export const editedClassFilms = {
       {
         "start": 1411.48,
         "end": 1493.48,
-        "title": "Visual match under review",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-14-R26-B21"
+        "title": "Tense and the traditional reading of the Name",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-14-R26-B21",
+        "concept": "NV26.B21",
+        "kind": "contrast",
+        "labels": ["What tenses do", "What the reading points to"],
+        "note": "A traditional interpretation, not a grammatical derivation."
       },
       {
         "start": 1493.48,
         "end": 1572.48,
-        "title": "Visual match under review",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-14-R26-B22"
+        "title": "The Name in writing and speech",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-14-R26-B22",
+        "concept": "NV26.B22",
+        "kind": "contrast",
+        "labels": ["The Name as written", "How we refer to it"],
+        "note": "The classroom exchange is not a practical ruling on pronunciation."
       },
       {
         "start": 1572.48,
@@ -542,9 +558,13 @@ export const editedClassFilms = {
       {
         "start": 2344.48,
         "end": 2395.48,
-        "title": "Visual match under review",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-14-R26-B35"
+        "title": "Recognizing a lack by contrast",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-14-R26-B35",
+        "concept": "NV26.B35",
+        "kind": "contrast",
+        "labels": ["A good we know", "Its absence here"],
+        "note": "The contrast does not discount suffering or explain why it occurs."
       },
       {
         "start": 2395.48,

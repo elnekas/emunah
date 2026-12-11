@@ -2,6 +2,9 @@ import { editedClassCitations, editedClassMentions } from './edited-classes-2026
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
   ...editedClassCitations,
+  "exodus-20-7-name-in-vain": {"ref": "Exodus 20:7", "url": "https://www.sefaria.org/Exodus.20.7", "he": "לא תשא את שם יהוה אלהיך לשוא", "en": "Do not take up the name of Hashem your God in vain.", "es": "No invoques en vano el nombre de Hashem, tu Dios.", "titles": {"en": "Not using the Name in vain", "es": "No usar el Nombre en vano"}},
+  "shulchan-arukh-oc-5-1-name": {"ref": "Shulchan Arukh, Orach Chayim 5:1", "url": "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.5.1", "he": "ויכוין בכתיבתו ביו״ד ה״א שהיה והוה ויהיה", "en": "When considering its written form, have in mind that He was, is and will be.", "es": "Al tener presente su forma escrita, piensa que Él era, es y será.", "titles": {"en": "A traditional reading of the written Name", "es": "Una lectura tradicional del Nombre escrito"}, "notes": {"en": "Related reading, not attributed by name in the class. The passage concerns intention during blessings.", "es": "Lectura relacionada, no atribuida por nombre en la clase. El pasaje trata de la intención en las bendiciones."}, "lessonKeys": ["A03"], "relatedRecordingKeys": ["EMU-NATIVE-2026-10-14-R26"]},
+
   "shabbat-10b-known-shabbat": {"ref": "Shabbat 10b:4", "url": "https://www.sefaria.org/Shabbat.10b.4", "he": "מתנה טובה יש לי בבית גנזי ושבת שמה", "en": "I have a good gift in My treasury, and its name is Shabbat.", "es": "Tengo un buen regalo en Mi tesorería y su nombre es Shabat.", "titles": {"en": "Shabbat, the gift made known", "es": "Shabat, el regalo que se da a conocer"}},
   "tanya-retied-cord": {"ref": "Iggeret HaTeshuvah 9:9", "url": "https://www.sefaria.org/Tanya,_Part_III;_Iggeret_HaTeshuvah.9.9", "he": "כמשל החבל הנפסק וחוזר וקושרו, שבמקום הקשר הוא כפול ומכופל", "en": "Like a cord that breaks and is tied again: at the knot it is doubled and redoubled.", "es": "Como una cuerda que se rompe y vuelve a atarse: en el nudo queda doble y redoblada.", "titles": {"en": "The retied cord in Tanya", "es": "La cuerda vuelta a atar en el Tania"}, "notes": {"en": "A written parallel, not a verified attribution in this recording. Tanya emphasizes the thickness at the knot; the class’s shorter-thread image makes a different point about closeness.", "es": "Paralelo escrito, no atribución verificada en esta grabación. El Tania destaca el grosor en el nudo; la imagen de la clase se fija en cómo se acorta el hilo para hablar de cercanía."}, "lessonKeys": ["A15"], "relatedRecordingKeys": ["EMU-NATIVE-2026-11-03-R35"]},
 
@@ -652,6 +655,9 @@ export const torahCitations = {
 
 export const torahMentions = [
   ...editedClassMentions,
+  {"id": "chagigah-12a-15-enough", "sourceKey": "EMU-NATIVE-2026-10-14-R26", "at": 1159.48, "lessonKeys": ["A04"], "notes": {"en": "Reish Lakish interprets the Name by linking it to the created world’s boundaries. The verse addressed to Avram is Genesis 17:1.", "es": "Reish Lakish interpreta el Nombre al vincularlo con los límites del mundo creado. El versículo dirigido a Avram es Bereshit 17:1."}},
+  {"id": "exodus-20-7-name-in-vain", "sourceKey": "EMU-NATIVE-2026-10-14-R26", "at": 1517.12, "lessonKeys": ["A03"], "notes": {"en": "The class refers to this commandment. The verse is not by itself a ruling on pronunciation in particular circumstances.", "es": "La clase alude a este mandamiento. El versículo por sí solo no establece cuándo se puede pronunciar en circunstancias concretas."}},
+
   {
     "id": "avodah-zarah-8a-adam-winter",
     "sourceKey": "EMU-L26-R056",

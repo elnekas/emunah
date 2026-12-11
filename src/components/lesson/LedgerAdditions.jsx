@@ -26,6 +26,9 @@ export default function LedgerAdditions({lessonKey,ordinal,language}) {
         {item.kind==='parallel' ? <ul className="mt-3 grid gap-2 sm:grid-cols-3" aria-label={es?'Comparación':'Comparison'}>
           {labels.map((label,i)=><li className="rounded-lg border border-border p-3 text-sm leading-snug" key={i}>{label}</li>)}
         </ul> : <div className="mt-3"><FigureCard figure={{kind:'stages',steps:labels.map((primary,p)=>({primary,p}))}} reveal={false} language={language} /></div>}
+        {item.references?.length>0&&<ul className="mt-2 flex flex-wrap gap-x-3 text-xs text-muted-foreground" aria-label={es?"Lecturas complementarias":"Further reading"}>
+          {item.references.map(ref=><li key={ref.url}><a href={ref.url} rel="noreferrer" target="_blank" className="underline underline-offset-4">{es?ref.es:ref.en}</a></li>)}
+        </ul>}
         {item.source&&<Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver este momento de la clase':'Watch this moment in the class'}</Link>}
       </section>;
     })}

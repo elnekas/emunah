@@ -29,3 +29,11 @@ test('Native 35 keeps the recognizable Shabbat citation timed and written parall
  const foot=citationsForLesson('A15').find(c=>c.id==='tanya-retied-cord');
  assert(foot?.he&&foot?.en&&foot?.es&&foot.mentions.length===0);
 });
+
+test('Native 26 has two sourced mentions and one clearly untimed reading on the Name',()=>{
+ const x=citationsForRecording('EMU-NATIVE-2026-10-14-R26');
+ assert.equal(x.find(c=>c.id==='chagigah-12a-15-enough').at,1159.48);
+ assert.equal(x.find(c=>c.id==='exodus-20-7-name-in-vain').at,1517.12);
+ const related=x.find(c=>c.id==='shulchan-arukh-oc-5-1-name');
+ assert(related.relatedReading&&related.at===undefined);
+});
