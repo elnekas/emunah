@@ -384,4 +384,3 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
   - EN: “This [promise] has stood for our ancestors and for us … and the Holy One, blessed be He, rescues us from their hand.”
   - ES: «Esta [promesa] ha sostenido a nuestros antepasados y a nosotros … y el Santo, bendito sea, nos rescata de sus manos».
 - No change to published lesson prose, diagrams, cue times, or remaining counts. Do not attach the recording itself to this editorial note.
-
