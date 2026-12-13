@@ -382,10 +382,30 @@ export const batch4Films = {
       },
       {
         "start": 2799,
-        "end": 2889.8,
-        "title": "Pregunta y diálogo sobre el yo cuando cambia el escenario",
+        "end": 2809.56,
+        "title": "Diálogo y pregunta sobre qué permanece",
         "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R36-B21b"
+        "id": "EMU-NATIVE-2026-11-03-R36-B21b0"
+      },
+      {
+        "start": 2809.56,
+        "end": 2825.4,
+        "title": "El decorado cae; el sostén no",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B21b",
+        "concept": "NV36.stage-ground",
+        "labels": [
+          "Un decorado que puede cambiar",
+          "Un vínculo que no es parte del decorado"
+        ],
+        "kind": "contrast"
+      },
+      {
+        "start": 2825.4,
+        "end": 2889.8,
+        "title": "Diálogo sobre la conciencia y el Olam HaBá",
+        "status": "unreviewed",
+        "id": "EMU-NATIVE-2026-11-03-R36-B21e"
       },
       {
         "start": 2889.8,
@@ -432,10 +452,23 @@ export const batch4Films = {
       },
       {
         "start": 3189.28,
+        "end": 3218.3,
+        "title": "Una situación nueva puede poner a prueba la confianza",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B23b",
+        "concept": "NV36.trust-tested",
+        "labels": [
+          "El fundamento",
+          "El paso que das sin certeza"
+        ],
+        "kind": "contrast"
+      },
+      {
+        "start": 3218.3,
         "end": 3237.94,
-        "title": "Intercambio sobre bitajón y el trabajo de la emuná",
+        "title": "Intercambio sobre la emuná y el lenguaje",
         "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R36-B23b"
+        "id": "EMU-NATIVE-2026-11-03-R36-B23e"
       },
       {
         "start": 3237.94,

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <radialGradient id="paper"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#e8d7b8"/></radialGradient>
+  <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#4d4268"/><stop offset="1" stop-color="#27213d"/></linearGradient>
+  <linearGradient id="light" x2="0" y2="1"><stop stop-color="#f7d887" stop-opacity=".8"/><stop offset="1" stop-color="#f7d887" stop-opacity=".18"/></linearGradient>
+  <g id="theater">
+   <rect width="440" height="355" rx="110" fill="url(#stage)" stroke="#aa8954" stroke-width="5"/>
+   <path d="M20 298h400M32 322h376" stroke="#b8955b" stroke-width="3" opacity=".65"/>
+   <path d="M23 292v-161q0-105 106-110h184q103 5 104 110v161" fill="none" stroke="#e5bc70" stroke-width="6"/>
+   <path d="M194 26h52l65 263H129Z" fill="url(#light)"/>
+   <circle cx="221" cy="224" r="13" fill="#f7d483"/>
+   <path d="M220 240v35m0-17-15 13m15-13 16 12m-16 4-11 19m11-19 11 19" fill="none" stroke="#f7d483" stroke-width="6" stroke-linecap="round"/>
+  </g>
+ </defs>
+ <rect x="18" y="18" width="1164" height="684" rx="34" fill="url(#paper)" stroke="#b19668" stroke-width="2"/>
+ <use href="#theater" x="87" y="172"/>
+ <use href="#theater" x="673" y="172"/>
+ <path d="M127 435l66-126 67 126Zm270-121 87 0v121h-87Z" fill="#a1859a" stroke="#d2b3b7" stroke-width="3"/>
+ <path d="M419 435v-69h33v69M170 351l23-42 25 46" fill="none" stroke="#e4c2b1" stroke-width="3"/>
+ <path d="m729 469 126-30 10 20-126 23Zm288-23 74 11-5 20-75-13Z" fill="#a1859a" opacity=".67"/>
+ <path d="M550 350h92m-19-13 19 13-19 13" fill="none" stroke="#9a7440" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
