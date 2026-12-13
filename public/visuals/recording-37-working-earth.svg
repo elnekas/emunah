@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff6dd"/><stop offset="1" stop-color="#e4d6e9"/></linearGradient>
+ <linearGradient id="clay" x2="1" y2="1"><stop stop-color="#e6ae7e"/><stop offset="1" stop-color="#a55e4a"/></linearGradient>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#987082"/></marker>
+</defs>
+<rect x="16" y="16" width="1168" height="688" rx="36" fill="url(#bg)"/>
+<path d="M365 327h84m303 0h84" stroke="#987082" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="237" cy="314" r="104" fill="#fbefd7" stroke="#d8bdaf" stroke-width="3"/>
+<g stroke="#8b6381" stroke-width="6" stroke-dasharray="3 11" stroke-linecap="round" fill="none">
+ <ellipse cx="237" cy="288" rx="63" ry="19"/><path d="M174 287q11 73 63 73t63-73"/>
+</g>
+<ellipse cx="600" cy="399" rx="110" ry="19" fill="#a5838a" opacity=".28"/>
+<path d="M540 360q-12-44 27-53 24-16 38 4 29-10 52 11 26 22 0 50-83 31-117-12Z" fill="url(#clay)" stroke="#885958" stroke-width="4"/>
+<g fill="#f2c2a3" stroke="#805a61" stroke-width="4" stroke-linejoin="round">
+ <path d="M453 190q49 21 68 74l29 32q12 16 2 31-7 9-18 1l-18-17 10 52q3 16-8 19-11 2-17-10l-26-61-52-43Z"/>
+ <path d="M745 190q-49 21-68 74l-29 32q-12 16-2 31 7 9 18 1l18-17-10 52q-3 16 8 19 11 2 17-10l26-61 52-43Z"/>
+</g>
+<path d="M864 404h192" stroke="#896476" stroke-width="8" stroke-linecap="round"/>
+<path d="M870 287q18 101 91 101t91-101" fill="url(#clay)" stroke="#805a61" stroke-width="5"/>
+<ellipse cx="961" cy="287" rx="91" ry="23" fill="#c18063" stroke="#805a61" stroke-width="5"/>
+<ellipse cx="961" cy="285" rx="72" ry="11" fill="#965745" opacity=".62"/>
+<path d="M912 344q46 22 97-1" fill="none" stroke="#f2bd95" stroke-width="4" opacity=".84"/>
+</svg>

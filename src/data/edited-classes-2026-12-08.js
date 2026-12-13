@@ -919,7 +919,7 @@ export const editedClassFilms = {
           "Acción corporal",
           "Transformación del entorno"
         ],
-        "concept": "NV37.adama",
+        "concept": "NV37.working-earth",
         "kind": "chain"
       },
       {

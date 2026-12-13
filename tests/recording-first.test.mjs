@@ -328,5 +328,7 @@ test('R37 links the concluding interpretation without moving the blessing quotat
  assert.equal(mention.at,2392.34);
  assert(mention.at<by('B40').start);
  assert.equal(by('B19').application,null);
- assert.equal(by('B21').application,null);
+ assert.deepEqual(by('B21').application,{lesson:'A09',ordinal:6});
+ assert.equal(by('B21').scene.explanatory.id,'NV37-B21-working-earth');
+ assert.equal(by('B21').scene.cues.length,0);
 });
