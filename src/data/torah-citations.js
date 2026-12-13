@@ -2,6 +2,7 @@ import { editedClassCitations, editedClassMentions } from './edited-classes-2026
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
   ...editedClassCitations,
+  "avot-4-21-three-pulls": {"ref": "Pirkei Avot 4:21", "url": "https://www.sefaria.org/Pirkei_Avot.4.21", "he": "הקנאה והתאוה והכבוד מוציאין את האדם מן העולם", "en": "Envy, desire, and honor take a person out of the world.", "es": "La envidia, el deseo y el honor sacan a la persona del mundo.", "titles": {"en": "Three things that take a person out of the world", "es": "Tres cosas que sacan a la persona del mundo"}, "notes": {"en": "The class reads honor here as the pursuit of honor. Its later psychological model is not part of the Mishnah’s wording.", "es": "La clase entiende aquí el honor como la búsqueda de honor. El modelo psicológico que desarrolla después no forma parte de las palabras de la Mishná."}},
   "exodus-20-7-name-in-vain": {"ref": "Exodus 20:7", "url": "https://www.sefaria.org/Exodus.20.7", "he": "לא תשא את שם יהוה אלהיך לשוא", "en": "Do not take up the name of Hashem your God in vain.", "es": "No invoques en vano el nombre de Hashem, tu Dios.", "titles": {"en": "Not using the Name in vain", "es": "No usar el Nombre en vano"}},
   "shulchan-arukh-oc-5-1-name": {"ref": "Shulchan Arukh, Orach Chayim 5:1", "url": "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.5.1", "he": "ויכוין בכתיבתו ביו״ד ה״א שהיה והוה ויהיה", "en": "When considering its written form, have in mind that He was, is and will be.", "es": "Al tener presente su forma escrita, piensa que Él era, es y será.", "titles": {"en": "A traditional reading of the written Name", "es": "Una lectura tradicional del Nombre escrito"}, "notes": {"en": "Related reading, not attributed by name in the class. The passage concerns intention during blessings.", "es": "Lectura relacionada, no atribuida por nombre en la clase. El pasaje trata de la intención en las bendiciones."}, "lessonKeys": ["A03"], "relatedRecordingKeys": ["EMU-NATIVE-2026-10-14-R26"]},
 
@@ -655,6 +656,7 @@ export const torahCitations = {
 
 export const torahMentions = [
   ...editedClassMentions,
+  {"id": "avot-4-21-three-pulls", "sourceKey": "T29", "at": 67.05, "lessonKeys": ["A17"]},
   {"id": "chagigah-12a-15-enough", "sourceKey": "EMU-NATIVE-2026-10-14-R26", "at": 1159.48, "lessonKeys": ["A04"], "notes": {"en": "Reish Lakish interprets the Name by linking it to the created world’s boundaries. The verse addressed to Avram is Genesis 17:1.", "es": "Reish Lakish interpreta el Nombre al vincularlo con los límites del mundo creado. El versículo dirigido a Avram es Bereshit 17:1."}},
   {"id": "exodus-20-7-name-in-vain", "sourceKey": "EMU-NATIVE-2026-10-14-R26", "at": 1517.12, "lessonKeys": ["A03"], "notes": {"en": "The class refers to this commandment. The verse is not by itself a ruling on pronunciation in particular circumstances.", "es": "La clase alude a este mandamiento. El versículo por sí solo no establece cuándo se puede pronunciar en circunstancias concretas."}},
 

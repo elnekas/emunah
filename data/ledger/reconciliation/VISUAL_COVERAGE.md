@@ -335,7 +335,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T26` — needs full spoken-order audit
 - [ ] `T27` — needs full spoken-order audit
 - [ ] `T28` — needs full spoken-order audit
-- [ ] `T29` — needs full spoken-order audit
+- [ ] `T29` — original-order visuals reviewed through 15:54; later excerpt cues retained
 - [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
 - [ ] `T31` — needs full spoken-order audit
 - [ ] `T32` — needs full spoken-order audit
@@ -417,3 +417,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - Extended the detailed map through original 1950.10 s (32:30): 25 linked teaching scenes so far, including 4 application occurrences. The two friends’ pact (A16 §7, jump 1253.10) and bowling impact versus precisely timed piano keys (A10 §5, jump 1824.20) have shared recording/lesson diagrams. The flavor versus commitment (A09 §5 at 1455.86) and skill versus direction (A09 §7 at 1657.00) reuses link back to A09. The opening question about cruelty is not treated as answered at 1122.77; the later portion still uses earlier excerpt cues.
 
 - Mapped the final 19 minutes on the original audio clock. The boulder-to-dust substitution is in A03 §2 at 2074.13 and returns at 2343.42; the single selected piano key uses A04 §7 and the later distinction between cruelty and absent compassion reuses A04 §3 at 2554.70. A10 shows the ray and the enabling boundary separately. Final Q&A uses A04 §6 from 2999.02 to distinguish change within the relationship from revision of the source. Three windows, including the initial question, are marked explicitly (1122.77–1173.94; 2678.71–2728.99; 2934.14–2999.02); no speculative attribution or verse reference was added.
+
+### T29: inner theater and how to hear a fear
+- Reviewed the original clock through 953.78 seconds (15:54): 15 mapped teaching scenes, one classroom exchange awaiting further review, and one opening interlude. The three pulls (A17 §5, at 67.05) use the verified Pirkei Avot 4:21 excerpt, without treating the later psychological model as the wording of the Mishnah. One alarm in two settings (A16 §8, at 629.83 and 918.38) uses the same bilingual visual in both places; no treatment advice or statistical claim is reproduced. The latter portion keeps its prior cue map.

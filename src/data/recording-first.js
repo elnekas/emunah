@@ -1,8 +1,10 @@
+import { t29Film } from './recording-t29.js';
 import { t30Film } from './recording-t30.js';
 import { editedClassFilms } from './edited-classes-2026-12-08.js';
 // Derived, sanitized teaching scenes in original spoken order; no recordings or transcript text.
 export const recordingFilms = {
   ...editedClassFilms,
+  T29: t29Film,
   T30: t30Film,
   "EMU-L26-R043": {sourceKey:"EMU-L26-R043",language:"es",duration:2611.456,beats:[
     {"start":0,"end":68.88,"title":"¿Cómo ponerle un límite al impulso?","status":"mapped","lesson":"A09","ordinal":7,"kind":"group","labels":["Deseo legítimo","Miedo a quedarse fuera","Elegir con calma"],"note":"La pregunta de la clase distingue una necesidad del modo inmediato de satisfacerla.","id":"EMU-L26-R043-B01","canonicalHeading":"El cuerpo y la Neshama requieren una amistad protectora y guiada","concept":"A09.s7"},
