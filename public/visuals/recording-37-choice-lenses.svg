@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff7e4"/><stop offset="1" stop-color="#e6d8ec"/></linearGradient>
+  <radialGradient id="lens"><stop stop-color="#fff9eb"/><stop offset="1" stop-color="#f5e9e6"/></radialGradient>
+  <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#ad6943"/></marker>
+ </defs>
+ <rect x="16" y="16" width="1168" height="688" rx="36" fill="url(#paper)"/>
+ <path d="M437 349H763" stroke="#c2a6ae" stroke-width="5" stroke-dasharray="5 12"/>
+ <g fill="url(#lens)" stroke="#876581" stroke-width="6">
+  <circle cx="304" cy="324" r="171"/><circle cx="897" cy="324" r="171"/>
+ </g>
+ <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M180 334h116c41 0 79 0 128 34" stroke="#8b7693" stroke-width="16" opacity=".7"/>
+  <path d="M180 334h116c52 0 57-41 99-76" stroke="#ad6943" stroke-width="12" marker-end="url(#tip)"/>
+  <path d="M191 352c19 0 44 0 62 0" stroke="#b092ad" stroke-width="3"/>
+  <path d="M897 261v154m-42 0h83m-130-102 172-26m-173 27-28 66h57Zm173-27-28 66h57Z" stroke="#6d526e" stroke-width="6" fill="none"/>
+  <path d="M798 350l9-13 9 13-9 10Z" fill="#a36747" stroke="#a36747" stroke-width="2"/>
+  <circle cx="982" cy="320" r="7" fill="#a36747"/>
+  <path d="M971 343q11-23 22 0" stroke="#a36747" stroke-width="5"/>
+ </g>
+ <circle cx="600" cy="349" r="22" fill="#fff1d7" stroke="#a97b64" stroke-width="4"/>
+</svg>

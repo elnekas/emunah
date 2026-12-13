@@ -236,7 +236,9 @@ test('Native #37 separates the moving-frontier example from the remaining free-c
  assert.deepEqual(example.application,{lesson:'A16',ordinal:5});
  assert.deepEqual([example.start,example.end,recap.start,recap.end],[586.88,607,607,628.64]);
  assert.equal(example.scene.explanatory.id,'NV37-B12-frontier');
- assert.equal(recap.application,null);
+ assert.deepEqual(recap.application,{lesson:'A16',ordinal:5});
+ assert.equal(recap.scene.explanatory.id,'NV37-B12b-choice-lenses');
+ assert.equal(recap.scene.cues.length,0);
 });
 
 test('Native #37 symptom and need resolve to Lesson 9, without conflating pressure or adjacent scenes',async()=>{
