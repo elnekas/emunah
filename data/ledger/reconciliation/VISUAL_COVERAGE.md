@@ -405,3 +405,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### Native #31: spatial distance is not the question
 - Independent listening of the public edit (15.55 s removed before this interval) puts the recap through original 1446.39 and the start of the answer at 1492.47. Between them, B13 asks what closeness could mean if Hashem has no location. A08 §3 anchors the bilingual two-rulers visual at original 1455.70, without assigning Hashem a place or preempting the answer in B14.
+
+### Native #36: the two verbs and the sustaining stage
+- Checked the three pending windows on the approved edit, with 32.30 seconds removed at the opening. B03 reuses A01 §7 around the teacher’s question about Ramchal’s paired verbs; the existing Hebrew citation stays at its original cue. B21 reuses A05 §5 for awareness of continuous support, B21c uses A02 §7 for the three dimensions in a next stage, and B23 uses A05 §8 for pausing the scene to notice present dependence. Two intervals of student exchange remain open, including the final gestation analogy; they are not counted as reconciled.

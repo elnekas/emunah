@@ -48,7 +48,7 @@ export const batch4Films = {
       },
       {
         "start": 32.3,
-        "end": 68.94,
+        "end": 66.04,
         "title": "¿Qué entendemos por emuná?",
         "status": "mapped",
         "id": "EMU-NATIVE-2026-11-03-R36-B02",
@@ -63,14 +63,27 @@ export const batch4Films = {
         "kind": "group"
       },
       {
-        "start": 68.94,
-        "end": 156.9,
-        "title": "Las dos tareas que plantea el Ramjal",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R36-B03"
+        "start": 66.04,
+        "end": 117.3,
+        "title": "Introducción a Derekh Hashem",
+        "status": "noninstructional",
+        "id": "EMU-NATIVE-2026-11-03-R36-B03a"
       },
       {
-        "start": 156.9,
+        "start": 117.3,
+        "end": 158.36,
+        "title": "Un mismo asunto, dos maneras de relacionarse",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B03",
+        "labels": [
+          "Emuná",
+          "Saber"
+        ],
+        "concept": "NV36.two-ways",
+        "kind": "contrast"
+      },
+      {
+        "start": 158.36,
         "end": 306.64,
         "title": "La fe ante una información incompleta",
         "status": "mapped",
@@ -339,7 +352,7 @@ export const batch4Films = {
       },
       {
         "start": 2600.12,
-        "end": 2780.3,
+        "end": 2778,
         "title": "¿Puede cambiar una historia sin borrar al yo?",
         "status": "mapped",
         "id": "EMU-NATIVE-2026-11-03-R36-B20",
@@ -355,15 +368,41 @@ export const batch4Films = {
         "kind": "contrast"
       },
       {
-        "start": 2780.3,
-        "end": 2939.82,
-        "title": "Qué significa seguir existiendo",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R36-B21"
+        "start": 2778,
+        "end": 2799,
+        "title": "Saber más puede hacer visible lo que nos sostiene",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B21",
+        "labels": [
+          "Lo que cambia en escena",
+          "El sostén que continúa"
+        ],
+        "concept": "NV36.support-awareness",
+        "kind": "contrast"
       },
       {
-        "start": 2939.82,
-        "end": 3119.86,
+        "start": 2799,
+        "end": 2889.8,
+        "title": "Pregunta y diálogo sobre el yo cuando cambia el escenario",
+        "status": "unreviewed",
+        "id": "EMU-NATIVE-2026-11-03-R36-B21b"
+      },
+      {
+        "start": 2889.8,
+        "end": 2919.3,
+        "title": "Otra etapa no implica perder todas las dimensiones",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B21c",
+        "labels": [
+          "Un marco creado",
+          "Espacio, tiempo y dimensión vivida"
+        ],
+        "concept": "NV36.next-stage",
+        "kind": "contrast"
+      },
+      {
+        "start": 2919.3,
+        "end": 3117.44,
         "title": "De la conciencia presente a la confianza",
         "status": "mapped",
         "id": "EMU-NATIVE-2026-11-03-R36-B22",
@@ -379,11 +418,31 @@ export const batch4Films = {
         "kind": "chain"
       },
       {
-        "start": 3119.86,
-        "end": 3265.557333333333,
-        "title": "Preguntas finales sobre el lenguaje de la emuná",
+        "start": 3117.44,
+        "end": 3189.28,
+        "title": "Pausar la escena para notar el sostén",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B23",
+        "labels": [
+          "Atención a la escena",
+          "Atención a lo que la sostiene ahora"
+        ],
+        "concept": "NV36.pause-stage",
+        "kind": "contrast"
+      },
+      {
+        "start": 3189.28,
+        "end": 3256.22,
+        "title": "Preguntas finales y la imagen de la gestación",
         "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-03-R36-B23"
+        "id": "EMU-NATIVE-2026-11-03-R36-B23b"
+      },
+      {
+        "start": 3256.22,
+        "end": 3265.557333333333,
+        "title": "Despedida",
+        "status": "noninstructional",
+        "id": "EMU-NATIVE-2026-11-03-R36-B23c"
       }
     ]
   },
