@@ -336,7 +336,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T27` — needs full spoken-order audit
 - [ ] `T28` — needs full spoken-order audit
 - [ ] `T29` — needs full spoken-order audit
-- [ ] `T30` — needs full spoken-order audit
+- [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
 - [ ] `T31` — needs full spoken-order audit
 - [ ] `T32` — needs full spoken-order audit
 - [ ] `T33` — needs full spoken-order audit
@@ -411,7 +411,9 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - B23d draws the closing gestation comparison separately (original 3237.94–3256.22, lesson A05 §8 jump 3241.50). The artwork distinguishes support from recognizing support; it does not endorse an etymology. B23b now ends before the explicit metaphor and remains open for its dialogue.
 - In the two dialogue windows, B21b now shows the two views of the theater (original 2809.56–2825.40, A05 §5, jump 2816.32), and B23b shows trust tested by a new situation (3189.28–3218.30, A13 §8, jump 3213.9). The student prompts and adjacent, less clear exchanges play without forced links. Three residual dialogue intervals are flagged; they are not counted as completed teaching placements.
 
-### T30: spoken-order review started
+### T30: chronological timeline with explicit review holds
 - The opening through original 937.27 s has 14 teaching scenes and one interlude. Existing excerpt and approximate topic timings remain after this cutoff until reviewed; unlike the opening, that tail is not counted as reviewed scene by scene.
 
 - Extended the detailed map through original 1950.10 s (32:30): 25 linked teaching scenes so far, including 4 application occurrences. The two friends’ pact (A16 §7, jump 1253.10) and bowling impact versus precisely timed piano keys (A10 §5, jump 1824.20) have shared recording/lesson diagrams. The flavor versus commitment (A09 §5 at 1455.86) and skill versus direction (A09 §7 at 1657.00) reuses link back to A09. The opening question about cruelty is not treated as answered at 1122.77; the later portion still uses earlier excerpt cues.
+
+- Mapped the final 19 minutes on the original audio clock. The boulder-to-dust substitution is in A03 §2 at 2074.13 and returns at 2343.42; the single selected piano key uses A04 §7 and the later distinction between cruelty and absent compassion reuses A04 §3 at 2554.70. A10 shows the ray and the enabling boundary separately. Final Q&A uses A04 §6 from 2999.02 to distinguish change within the relationship from revision of the source. Three windows, including the initial question, are marked explicitly (1122.77–1173.94; 2678.71–2728.99; 2934.14–2999.02); no speculative attribution or verse reference was added.

@@ -383,10 +383,12 @@ test('T30 applications share artwork and exact original-clock backlinks', async(
  const {getRecordingFilm,verifiedApplicationOccurrences}=await import('../src/lib/recording-first.js');
  const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
  const source='T30', film=getRecordingFilm(source), rows=compileRecordingFilm(film,new Map());
- assert.equal(film.reviewedThrough,1950.1);
+ assert.equal(film.reviewedThrough,undefined);
+ assert.equal(film.beats.at(-1).end,film.duration);
  for (const [beat,lesson,ordinal,at,reuse] of [
    ['21','A16',7,1253.1,false],['22','A09',5,1455.86,true],
    ['24','A09',7,1657,true],['28','A10',5,1824.2,false],
+   ['34','A03',2,2074.13,false],['38','A03',2,2343.42,true],['41','A04',3,2554.70,true],
  ]){
    const row=rows.find(r=>r.id===source+'-B'+beat);
    assert.deepEqual(row.application,{lesson,ordinal});
