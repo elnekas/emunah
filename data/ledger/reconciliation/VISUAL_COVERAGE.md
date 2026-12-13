@@ -399,3 +399,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### Audit counting rule
 - The recording audit uses the same occurrence-binding rules as Watch and accepts either a shipped explanatory figure or its associated class artwork. A draft home, an unresolved span and missing canonical-scene verification stay separate. This is not a production playback check.
+
+### Native #38: recap of choice through a book and a chessboard
+- Split the former B06 at 454.00, 476.90 and 506.72 original-clock seconds after checking the edited audio transcript against its 191.40 s opening cut. The branching book (A03 §7) and conditional consequences (A03 §5) reuse their matching Gemini diagrams. The short opening recap and invitation to the students stay in the audio without a newly assigned visual. Added A03 to the recording catalogue.

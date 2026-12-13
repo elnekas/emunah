@@ -26,7 +26,8 @@ export const batch4Catalog = [
     "lessons": [
       "A08",
       "A09",
-      "A16"
+      "A16",
+      "A03"
     ],
     "exact": [],
     "description": "¿Dónde empieza la elección si un impulso ya está en marcha? La clase examina el momento de detenerse, los motivos que pueden acompañar una acción y la relación de cooperación entre el cuerpo y la neshamá."
@@ -467,10 +468,44 @@ export const batch4Films = {
       },
       {
         "start": 449.48,
+        "end": 454,
+        "title": "Recapitulación: tefilá y desarrollo personal",
+        "status": "noninstructional",
+        "id": "EMU-NATIVE-2026-11-04-R38-B06a"
+      },
+      {
+        "start": 454,
+        "end": 476.9,
+        "title": "El libro está escrito; el lector elige el camino",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-04-R38-B06",
+        "concept": "NV38.story-recap",
+        "labels": [
+          "El libro ya contiene más de un camino",
+          "El lector decide por cuál ir"
+        ],
+        "kind": "branch"
+      },
+      {
+        "start": 476.9,
+        "end": 506.72,
+        "title": "La jugada cambia qué regla se aplica",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-04-R38-B06b",
+        "concept": "NV38.board-recap",
+        "labels": [
+          "Las reglas siguen siendo las mismas",
+          "La jugada cambia la posición",
+          "Se aplica la consecuencia de esa posición"
+        ],
+        "kind": "branch"
+      },
+      {
+        "start": 506.72,
         "end": 525.72,
-        "title": "¿Qué cambia cuando elegimos?",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-11-04-R38-B06"
+        "title": "Invitación a que el grupo defina el libre albedrío",
+        "status": "noninstructional",
+        "id": "EMU-NATIVE-2026-11-04-R38-B06c"
       },
       {
         "start": 525.72,

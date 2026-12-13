@@ -361,3 +361,20 @@ test('R37 separates the effort contrast from the historical transition and other
  assert.equal(by('B33').scene.cues.length,0);
  assert.notEqual(by('B33').scene.explanatory.id,by('B25').scene.explanatory.id);
 });
+
+test('R38 separates the book and board recap and reuses the corresponding A03 diagrams',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {sourcesForLesson}=await import('../src/data/source-library.js');
+ const source='EMU-NATIVE-2026-11-04-R38';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.equal(by('B06a').type,'noninstructional');
+ assert.equal(by('B06c').type,'noninstructional');
+ assert.deepEqual(by('B06').application,{lesson:'A03',ordinal:7});
+ assert.deepEqual(by('B06b').application,{lesson:'A03',ordinal:5});
+ assert.equal(by('B06').scene.explanatory.id,'A03-S07-D01');
+ assert.equal(by('B06b').scene.explanatory.id,'A03-S05-D01');
+ assert.equal(by('B06').end,by('B06b').start);
+ assert.equal(by('B06c').end,by('B07').start);
+ assert.ok(sourcesForLesson('A03').includes(source));
+});
