@@ -289,10 +289,32 @@ export const batch2Films = {
       },
       {
         "start": 1522.26,
+        "end": 1554.1,
+        "title": "Consolation rebuilds awareness",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-07-27-R22-B18",
+        "labels": ["Foundational awareness", "A renewed basis for hope"],
+        "concept": "NV22.b18-awareness",
+        "kind": "chain"
+      },
+      {
+        "start": 1554.1,
+        "end": 1574.0,
+        "title": "Why “faith” does not capture the experience",
+        "status": "mapped",
+        "id": "EMU-NATIVE-2026-07-27-R22-B18b",
+        "lesson": "A01",
+        "ordinal": 7,
+        "canonicalHeading": "Emunah Is Direct Foundational Awareness Not Proof",
+        "concept": "A01.s7",
+        "kind": "contrast"
+      },
+      {
+        "start": 1574.0,
         "end": 1581.62,
-        "title": "The weeks of consolation",
+        "title": "Transition after the question",
         "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-07-27-R22-B18"
+        "id": "EMU-NATIVE-2026-07-27-R22-B18c"
       },
       {
         "start": 1581.62,

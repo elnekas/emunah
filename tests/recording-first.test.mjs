@@ -264,3 +264,18 @@ test('the Three Weeks closing shows the continuing relationship and exposes the 
  assert.equal(q.at,2326);
  assert(batch2Citations[q.id].he.includes('שֶׁעָמְדָה'));
 });
+
+test('R22 keeps the consolation teaching and the translation question separate',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-07-27-R22';
+ const film=getRecordingFilm(source);
+ const rows=compileRecordingFilm(film,new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.deepEqual(by('B18').application,{lesson:'A12',ordinal:10});
+ assert.equal(by('B18').scene.explanatory.id,'A01-S07-D01');
+ const q=film.beats.find(b=>b.id===source+'-B18b');
+ assert.deepEqual([q.lesson,q.ordinal],['A01',7]);
+ assert.equal(by('B18').end,q.start);
+ assert.equal(by('B18c').start,q.end);
+ assert.equal(by('B18c').type,'unreviewed');
+});
