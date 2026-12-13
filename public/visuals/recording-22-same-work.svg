@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff8e7"/><stop offset="1" stop-color="#ede0ef"/></linearGradient>
+  <g id="work"><path d="M-55 15h110l-10 38h-90z" fill="#d8bed5" stroke="#735875" stroke-width="5"/><g fill="#9897bd" stroke="#735875" stroke-width="4"><circle cx="-33" cy="0" r="14"/><circle cy="-9" r="14"/><circle cx="33" cy="0" r="14"/></g></g>
+  <g id="cucumber"><path d="M-51 7Q-44-8-17-12l50-7c29-4 38 21 12 31l-60 13C-41 31-63 24-51 7Z" fill="#7b936d" stroke="#455944" stroke-width="5"/><path d="M-32 16Q-2 13 34 2" fill="none" stroke="#bdc8ac" stroke-width="3" stroke-linecap="round"/></g>
+  <g id="mango"><path d="M-47 12c-5-17 9-45 33-56 22-10 49-6 60 16 9 18-7 37-31 50S-38 41-47 12Z" fill="#db9b44" stroke="#9b5535" stroke-width="5"/><path d="M11-42q15-21 42-17Q39-39 11-42Z" fill="#7b936d" stroke="#455944" stroke-width="3"/></g>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#826480"/></marker>
+ </defs>
+ <rect x="16" y="16" width="1168" height="688" rx="35" fill="url(#paper)"/>
+ <path d="M201 221v176M632 105v501" fill="none" stroke="#ac92a9" stroke-width="3" stroke-dasharray="5 10"/>
+ <g fill="none" stroke="#826480" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)">
+  <path d="M266 205h120"/><path d="M266 432h120"/><path d="M549 205h236"/><path d="M549 432h236"/>
+ </g>
+ <use href="#work" x="200" y="190"/><use href="#work" x="200" y="417"/>
+ <g fill="#fff8e5" stroke="#ba9aab" stroke-width="3">
+  <rect x="400" y="144" width="136" height="124" rx="31"/><rect x="400" y="371" width="136" height="124" rx="31"/>
+  <rect x="800" y="144" width="136" height="124" rx="31"/><rect x="800" y="371" width="136" height="124" rx="31" stroke="#b98049" stroke-width="5"/>
+ </g>
+ <use href="#cucumber" x="467" y="204"/><use href="#cucumber" x="467" y="431"/><use href="#cucumber" x="867" y="204"/><use href="#mango" x="867" y="439"/>
+ <path d="M448 310h42m-42 14h42M846 310h42m-42 14h42m-34 11 23-36" fill="none" stroke="#735875" stroke-width="5" stroke-linecap="round"/>
+ <path d="M955 150h26v338h-26" fill="none" stroke="#a76b53" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M570 555h242q56 0 56-50" fill="none" stroke="#b98049" stroke-width="3" stroke-dasharray="5 8"/>
+</svg>

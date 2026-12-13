@@ -298,3 +298,15 @@ test('R22 mourning reorients rather than repeating the adjacent consolation visu
  assert.equal(by('B20').application,null);
  assert.notEqual(by('B21').scene.explanatory.id,by('B23').scene.explanatory.id);
 });
+
+test('R22 separates unequal treatment from the following resignation passage',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-07-27-R22';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.deepEqual(by('B19').application,{lesson:'A18',ordinal:2});
+ assert.deepEqual([by('B19').start,by('B19').end],[1581.62,1901.12]);
+ assert.equal(by('B19').scene.explanatory.id,'NV22-B19-fairness');
+ assert.equal(by('B19').scene.cues.length,0);
+ assert.equal(by('B19').end,by('B20').start);
+});
