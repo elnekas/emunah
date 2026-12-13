@@ -238,3 +238,15 @@ test('Native #37 separates the moving-frontier example from the remaining free-c
  assert.equal(example.scene.explanatory.id,'NV37-B12-frontier');
  assert.equal(recap.application,null);
 });
+
+test('Native #37 symptom and need resolve to Lesson 9, without conflating pressure or adjacent scenes',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const e=rows.find(x=>x.id===source+'-B38');
+ assert.deepEqual(e.application,{lesson:'A09',ordinal:7});
+ assert.deepEqual([e.start,e.end],[2221.54,2296.94]);
+ assert.equal(e.scene.explanatory.id,'NV37-B38-need');
+ assert.equal(e.scene.cues.length,0);
+ assert.equal(rows.find(x=>x.id===source+'-B36').application,null);
+});

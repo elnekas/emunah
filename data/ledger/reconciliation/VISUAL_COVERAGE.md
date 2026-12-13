@@ -39,7 +39,7 @@ The audit loaded the current English and Spanish published articles and resolved
 
 - **292 of 325** identified teaching scenes in the 12 drafted source-order timelines resolve to one of the imported diagrams.
 - **209 of 261** exact timed passages in the other source timelines resolve to one of the imported diagrams. These are display occurrences, not unique assets or independently reviewed phrase cues.
-- Next reconciliation priorities: Native #37 has 10 known teaching placements without lesson homes; Native #22 has four, plus two unreviewed windows. Some correctly mapped passages use existing illustrations or other visual forms, so not having a returned diagram does not itself mean a missing lesson home.
+- Next reconciliation priorities: Native #37 has nine known teaching placements without lesson homes; Native #22 has four, plus two unreviewed windows. Some correctly mapped passages use existing illustrations or other visual forms, so not having a returned diagram does not itself mean a missing lesson home.
 
 ## Returned artwork: verified trial
 
