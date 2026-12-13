@@ -377,10 +377,10 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `EMU-L26-R061` — needs full spoken-order audit
 
 ### Native #22: consolation sequence
+- Native #22 B21 (original 1989.20–2136.70 s, edited 1988.16–2135.66 s) has a bilingual A12 §10 application. Its illustrated detour, pause and recalculation reuse the teacher’s actual GPS metaphor without claiming phrase-level timing.
 - Native #22 B18 (original 1522.26–1554.10 s) has a Lesson 12 §10 application reusing A01 §7’s validated direct-awareness figure. The student’s translation question is retained in B18b (1554.10–1574.00 s) and mapped to A01 §7. B18c (1574.00–1581.62 s) remains unreviewed; the split does not change the known placement backlog.
 - `NV22.b23`, original 37:58.10–39:19.94 (edited 37:57.06–39:18.90), is assigned to a bilingual Lesson 12 §10 application and shared diagram. It separates wrong turns from the continuing relationship that makes returning possible.
 - [Vehi She’amda](https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5) has a source cue at 38:46.00 original / 38:44.96 edited. It starts at the English lead-in, not at the exact beginning of the Hebrew. The panel contains a checked Hebrew excerpt and independent translations, not a transcript of the class.
 
 ### Native #37: quieting a signal versus listening
 - B36 (original 2089.76–2116.74 s) has a bilingual Lesson 9 §7 application and a shared branching diagram. It distinguishes three ways of shutting down a signal from the listening in B37 and the distinction between relief and care in B38.
-- Native #22 B21 (original 1989.20–2136.70 s, edited 1988.16–2135.66 s) has a bilingual A12 §10 application. Its illustrated detour, pause and recalculation reuse the teacher’s actual GPS metaphor without claiming phrase-level timing.
