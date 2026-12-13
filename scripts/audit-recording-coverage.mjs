@@ -3,16 +3,15 @@ import { lessonLedgerAdditions } from '../src/data/lesson-ledger-additions.js';
 import { conceptVisual } from '../src/data/concept-visuals.js';
 import { recordingFilms } from '../src/data/recording-first.js';
 import { recentClasses } from '../src/data/source-library.js';
-import { validateRecordingFilm } from '../src/lib/recording-first.js';
+import { compileRecordingFilm, validateRecordingFilm } from '../src/lib/recording-first.js';
 import { sourceWatchTiming } from '../src/data/source-watch-timing.js';
 const keys = [...Array.from({length:39}, (_,i)=>'T'+String(i+1).padStart(2,'0')), ...recentClasses.map(r=>r.key)];
 const homes = new Map();
 for (const [lesson, additions] of Object.entries(lessonLedgerAdditions)) {
  for (const item of additions) {
-  const art = conceptVisual(item.concept)?.art;
   const bilingual = ['en','es'].every(lang=>item[lang]?.length>=4 && item[lang].every(x=>typeof x==='string' && x.trim()));
   const anchor = recordingFilms[item.source]?.beats.find(b=>b.concept===item.concept && b.start<=item.time && item.time<b.end);
-  const home = {lesson,after:item.after,source:item.source,additionalOccurrences:item.additionalOccurrences??[],ready:Boolean(item.reviewedApplication && bilingual && anchor && art && art.startsWith('/visuals/') && existsSync(new URL('../public'+art,import.meta.url)))};
+  const home = {lesson,after:item.after,source:item.source,additionalOccurrences:item.additionalOccurrences??[],ready:Boolean(item.reviewedApplication && bilingual && anchor)};
   homes.set(item.concept, [...(homes.get(item.concept) ?? []), home]);
  }
 }
@@ -21,10 +20,14 @@ const rows = keys.map(source=>{
  const excerpts=sourceWatchTiming[source]?.length ?? 0;
  if(!film)return {source,status:'spoken-order review not started',excerpts};
  const audit=validateRecordingFilm(film);
+ const compiled=new Map((audit.ok ? compileRecordingFilm(film,new Map()) : []).map(row=>[row.id,row]));
  const placements=film.beats.filter(b=>b.status==='ledger-gap').map(beat=>{
   const options=(homes.get(beat.concept) ?? []).filter(x=>!x.source||x.source===source||
    x.additionalOccurrences.some(o=>o.source===source&&o.beat===beat.id&&beat.start<=o.time&&o.time<beat.end));
-  const home=options.find(x=>x.ready);
+  const row=compiled.get(beat.id);
+  const art=[row?.scene.explanatory?.url,row?.scene.image?.url,conceptVisual(beat.concept)?.art];
+  const exists=art.some(path=>path?.startsWith('/visuals/') && existsSync(new URL('../public'+path,import.meta.url)));
+  const home=exists && row?.application ? options.find(x=>x.ready && x.lesson===row.application.lesson && x.after===row.application.ordinal) : null;
   return {beat:beat.id,concept:beat.concept,start:beat.start,end:beat.end,status:home?'reviewed bilingual application':options.length?'draft lesson home':'no lesson home',...(home?{lesson:home.lesson,after:home.after}:{})};
  });
  return {source,status:!audit.ok?'invalid film':'draft film; canonical and visual checks still required',excerpts,

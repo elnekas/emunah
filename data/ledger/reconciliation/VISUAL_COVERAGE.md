@@ -396,3 +396,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### Source Library discovery
 - Native #37 is listed under A16 for the two free-choice applications in §5. Native #22 is listed under A18 for the unfairness example in §2. These catalogue associations supplement the specific timestamp links; neither changes audio or scene timing.
+
+### Audit counting rule
+- The recording audit uses the same occurrence-binding rules as Watch and accepts either a shipped explanatory figure or its associated class artwork. A draft home, an unresolved span and missing canonical-scene verification stay separate. This is not a production playback check.
