@@ -9,7 +9,7 @@ import { hydrateLessonArticles } from '@/lib/lesson-content';
 import { sourceEditPlayback } from '@/data/source-edit-playback';
 import { filterSourceScenesForEdit, resolveSourceEditPlayback } from '@/lib/source-edit-timeline';
 import { originalDurations } from '@/data/source-watch-timing';
-import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, sourceLessonKeys } from '@/lib/source-watch';
+import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys } from '@/lib/source-watch';
 import { linkedLessons } from '@/data/source-library';
 import { compileRecordingFilm, getRecordingFilm, recordingFilmLessons, recordingVisualAt, validateRecordingFilm } from '@/lib/recording-first';
 import '@/components/lesson/lesson-watch.css';
@@ -47,7 +47,10 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const [overviewOnly, setOverviewOnly] = useState(false);
   const [viewChoice, setViewChoice] = useState(null);
   const intervals = useMemo(() => {
-    const original = filmAudit?.ok ? (compileRecordingFilm(film, lessonMap) || []) : sourceIntervals(sourceKey, lessonMap);
+    const earlier = () => sourceIntervals(sourceKey, lessonMap);
+    const original = filmAudit?.ok
+      ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough)
+      : earlier();
     return timeline ? filterSourceScenesForEdit(original,timeline) : original;
   }, [sourceKey,lessonMap,film,filmAudit,timeline]);
   const resolvedFilm = !!filmAudit?.ok;
@@ -207,7 +210,7 @@ export default function SourceWatch({ sourceKey, title, language, seconds, lesso
       <WatchLaunch open={open} controls="source-watch-presentation" onClick={() => setOpen(true)}>
         {isEdited ? (es ? 'Ver clase editada' : 'Watch edited class') : es ? 'Ver clase original' : 'Watch original class'}
       </WatchLaunch>
-      <small>{getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : sourceHasTimedVisuals(sourceKey) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
+      <small>{Number.isFinite(getRecordingFilm(sourceKey)?.reviewedThrough) ? (es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter') : getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : sourceHasTimedVisuals(sourceKey) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
     </div>
     {open && createPortal(<Screen sourceKey={sourceKey} title={title} language={language} lessons={lessons}
       expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime} close={close}/>,document.body)}

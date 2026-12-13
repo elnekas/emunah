@@ -31,7 +31,7 @@ const rows = keys.map(source=>{
   return {beat:beat.id,concept:beat.concept,start:beat.start,end:beat.end,status:home?'reviewed bilingual application':options.length?'draft lesson home':'no lesson home',...(home?{lesson:home.lesson,after:home.after}:{})};
  });
  return {source,status:!audit.ok?'invalid film':'draft film; canonical and visual checks still required',excerpts,
-  duration:film.duration,mapped:audit.mapped,unreviewed:audit.pending,noninstructional:audit.noninstructional,
+  duration:film.duration,...(Number.isFinite(film.reviewedThrough)?{reviewedThrough:film.reviewedThrough}:{}),mapped:audit.mapped,unreviewed:audit.pending,noninstructional:audit.noninstructional,
   gapOccurrences:audit.gaps,
   reviewedApplicationOccurrences:placements.filter(x=>x.status==='reviewed bilingual application').length,
   draftHomeOccurrences:placements.filter(x=>x.status==='draft lesson home').length,
@@ -51,6 +51,6 @@ const result={catalogueRows:keys.length,legacyDuplicateAlias:'T14 is an alternat
 if(process.argv.includes('--json'))console.log(JSON.stringify(result,null,2));
 else{
  console.log(`${result.draftTimelines}/${result.catalogueRows} catalogue rows have a source-order timeline draft; ${result.partialExcerptSources} have selected exact excerpt evidence.`);
- for(const row of rows.filter(r=>r.duration!==undefined))console.log(row.source,`${row.mapped} mapped, ${row.reviewedApplicationOccurrences} in reviewed applications, ${row.draftHomeOccurrences} draft homes, ${row.noHomeOccurrences} without lesson home, ${row.unreviewed} unreviewed, ${row.noninstructional} interludes`);
+ for(const row of rows.filter(r=>r.duration!==undefined))console.log(row.source,row.reviewedThrough?`reviewed through ${row.reviewedThrough}s;`:'',`${row.mapped} mapped, ${row.reviewedApplicationOccurrences} in reviewed applications, ${row.draftHomeOccurrences} draft homes, ${row.noHomeOccurrences} without lesson home, ${row.unreviewed} unreviewed, ${row.noninstructional} interludes`);
  console.log(result.canonicalCompleteness);
 }

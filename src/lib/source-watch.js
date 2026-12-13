@@ -94,3 +94,17 @@ export function intervalAt(intervals, time) {
 export function navigationFor(intervals, time) {
   return { previous:intervals.findLast(cue=>cue.start<time-3),next:intervals.find(cue=>cue.start>time+.3) };
 }
+
+
+// An in-progress film supersedes the old timings only on its reviewed prefix.
+// The earlier excerpt/overview timings still play on the unreviewed tail.
+export function combineReviewedPrefix(prefix, previous, cutoff) {
+  if (!Number.isFinite(cutoff)) return prefix;
+  const before = prefix.filter(row => row.end <= cutoff);
+  const after = previous.flatMap(row => {
+    const start = Math.max(cutoff, row.start);
+    if (start >= row.end || row.end-start < (row.type==='passage' ? 4 : 10)) return [];
+    return [{...row,start,scene:{...row.scene,clip:{...row.scene.clip,duration_seconds:row.end-start}}}];
+  });
+  return [...before,...after];
+}
