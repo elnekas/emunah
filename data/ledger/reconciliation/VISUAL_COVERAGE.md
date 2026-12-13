@@ -377,6 +377,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `EMU-L26-R061` — needs full spoken-order audit
 
 ### Native #22: consolation sequence
+- Native #22 B20 (original 1901.12–1989.20 s) has a bilingual A12 §10 application. The repeated step stays the same height even when the viewer stops noticing it; setting a reference line makes the mismatch visible again.
 - Native #22 B19 (original 1581.62–1901.12 s) has a bilingual A18 §2 application. The diagram keeps one reward fixed while changing the other, illustrating unequal treatment without presenting the class example as laboratory evidence.
 - Native #22 B21 (original 1989.20–2136.70 s, edited 1988.16–2135.66 s) has a bilingual A12 §10 application. Its illustrated detour, pause and recalculation reuse the teacher’s actual GPS metaphor without claiming phrase-level timing.
 - Native #22 B18 (original 1522.26–1554.10 s) has a Lesson 12 §10 application reusing A01 §7’s validated direct-awareness figure. The student’s translation question is retained in B18b (1554.10–1574.00 s) and mapped to A01 §7. B18c (1574.00–1581.62 s) remains unreviewed; the split does not change the known placement backlog.

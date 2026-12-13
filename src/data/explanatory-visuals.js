@@ -1,3 +1,4 @@
+import { normalizeVisual } from './recording-22-normalize-visual.js';
 import { fairnessVisual } from './recording-22-fairness-visual.js';
 import { reorientVisual } from './recording-22-reorient-visual.js';
 import { consolationVisual } from './recording-22-consolation-visual.js';
@@ -33,7 +34,7 @@ export const explanatoryVisuals = {
     cues:[[1429.48,0],[1446.48,1],[1452.48,2],[1466.96,0],[1488.97,2]],
   },
 };
-export const explanatoryVisual = key => (key==='NV37.frontier' ? frontierVisual : key==='NV37.need' ? pressureVisual : key==='NV37.diagnosis' ? needVisual : key==='NV22.b19' ? fairnessVisual : key==='NV22.b21' ? reorientVisual : key==='NV22.b23' ? consolationVisual : importedVisualByKey(key==='NV22.b18-awareness' ? 'A01-S07-D01' : key)) || (Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null);
+export const explanatoryVisual = key => (key==='NV37.frontier' ? frontierVisual : key==='NV37.need' ? pressureVisual : key==='NV37.diagnosis' ? needVisual : key==='NV22.b19' ? fairnessVisual : key==='NV22.b20' ? normalizeVisual : key==='NV22.b21' ? reorientVisual : key==='NV22.b23' ? consolationVisual : importedVisualByKey(key==='NV22.b18-awareness' ? 'A01-S07-D01' : key)) || (Object.hasOwn(explanatoryVisuals,key) ? explanatoryVisuals[key] : Object.hasOwn(batchOneVisuals,key) ? batchOneVisuals[key] : null);
 
 const lessonVisuals = {
   ...batchOnePlacements,

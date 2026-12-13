@@ -1,6 +1,10 @@
 // Draft lesson homes surfaced in the editor preview. Do not mark the corpus reconciled until reviewed.
 export const lessonLedgerAdditions = {
  A12:[{
+  concept:'NV22.b20',source:'EMU-NATIVE-2026-07-27-R22',time:1901.40,after:10,kind:'stages',reviewedApplication:true,
+  en:['When unfairness starts to look normal','The class asks how repeated disappointment changes what we notice. The unequal treatment can stay exactly the same while we get used to it, stop objecting, and sometimes pass it on ourselves. Mourning can start by recovering the ability to say that the familiar is not necessarily fair.','The gap still stands out','It starts to look ordinary','Notice the gap again'],
+  es:['Cuando una injusticia empieza a parecer normal','La clase pregunta cómo las decepciones repetidas cambian lo que notamos. El trato desigual puede seguir igual mientras nos acostumbramos a él, dejamos de objetar y a veces lo repetimos nosotros mismos. El duelo puede empezar por recuperar la capacidad de reconocer que lo habitual no siempre es justo.','La diferencia todavía salta a la vista','Empieza a parecer normal','Volver a ver la diferencia'],
+ },{
   concept:'NV22.b21',source:'EMU-NATIVE-2026-07-27-R22',time:1989.46,after:10,kind:'stages',reviewedApplication:true,
   en:['Mourning as a chance to change course','In the Three Weeks class, crying brings into view that we have lost our way. The teacher compares it to a navigation system recalculating: before moving faster, stop and see where the present route is taking you. The point of mourning is not to stay stranded. It can give us room to reorient toward Hashem and Torah.','Notice you are off course','Pause and recalculate','Choose a direction again'],
   es:['El duelo como oportunidad para cambiar de rumbo','En la clase de las Tres Semanas, el llanto nos permite reconocer que nos hemos perdido. El maestro lo compara con un navegador que vuelve a calcular la ruta: antes de avanzar más rápido, detente y mira adónde te lleva el camino actual. El propósito del duelo no es quedarse estancado. Puede darnos espacio para volver a orientarnos hacia Hashem y la Torá.','Reconoce que perdiste el rumbo','Detente y vuelve a calcular','Vuelve a elegir un rumbo'],
@@ -80,7 +84,7 @@ export const lessonLedgerAdditions = {
   en:['Judge advice by where it leads','Before taking advice, ask what it would make possible and what commitment it would displace. An appealing offer tells you something about its terms, not whether it serves the purpose you chose. Separate the channel of help from the good you seek.','The offer','The likely result','The commitment it protects'],
  }],
  A18:[{
-  concept:'NV22.b19',source:'EMU-NATIVE-2026-07-27-R22',time:1581.88,after:2,kind:'parallel',reviewedApplication:true,
+  concept:'NV22.b19',source:'EMU-NATIVE-2026-07-27-R22',time:1711.80,after:2,kind:'parallel',reviewedApplication:true,
   en:['Why the same reward can feel different','The Three Weeks class asks what changes when two parties do the same work but only one receives the better reward. The other party is still getting exactly what they were content with before. What now hurts is the unequal treatment, not a new lack. Read this as the class’s thought experiment about our sense of fairness, not as a report of a scientific experiment.','Same work','My reward stays the same','The treatment is unequal'],
   es:['Por qué la misma recompensa puede sentirse distinta','La clase de las Tres Semanas pregunta qué cambia cuando dos partes hacen el mismo trabajo, pero solo una recibe la mejor recompensa. La otra sigue recibiendo lo mismo que antes le bastaba. Lo que ahora duele es el trato desigual, no una carencia nueva. Es un ejemplo de la clase para pensar la justicia, no un informe sobre un experimento científico.','El mismo trabajo','Sigo recibiendo lo mismo','El trato es desigual'],
  },{

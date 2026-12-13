@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <linearGradient id="p" x2="1" y2="1"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#e9d8ea"/></linearGradient>
+  <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 14 14 0" stroke="#9f6c62" stroke-width="1.8" opacity=".44"/></pattern>
+  <g id="step"><path d="M-132 319h129v-85h135v194h-264Z" fill="currentColor" opacity=".26"/><path d="M-132 319h129v-85h135" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-132 428h264" stroke="currentColor" opacity=".52" stroke-width="2"/></g>
+ </defs>
+ <rect x="16" y="16" width="1168" height="688" rx="34" fill="url(#p)"/>
+ <path d="M421 154v322m358-322v322" stroke="#9f7e98" stroke-width="2" opacity=".38" stroke-dasharray="4 12"/>
+ <use href="#step" x="241" color="#7c5979"/><use href="#step" x="601" color="#826883"/><use href="#step" x="959" color="#7c5979"/>
+ <path d="M205 234h29v85h-29z" fill="url(#hatch)" stroke="#965846" stroke-width="3"/>
+ <g fill="none" stroke="#8d677e" stroke-width="2" opacity=".52">
+  <path d="M468 356h129v-85h135M468 390h129v-85h135M468 423h129v-85h135M468 288h129v-85h135"/>
+ </g>
+ <path d="M844 234h250" stroke="#ae7741" stroke-width="5" stroke-dasharray="5 11"/>
+ <path d="M892 239v74m-7-67 7-10 7 10m-14 60 7 10 7-10" stroke="#965846" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <g fill="none" stroke="#a47886" stroke-width="3">
+  <path d="M405 331h33l-10-7m10 7-10 7M765 331h33l-10-7m10 7-10 7"/>
+ </g>
+</svg>

@@ -295,7 +295,9 @@ test('R22 mourning reorients rather than repeating the adjacent consolation visu
  assert.deepEqual([by('B21').start,by('B21').end],[1989.2,2136.7]);
  assert.equal(by('B21').scene.explanatory.id,'NV22-B21-reorient');
  assert.equal(by('B21').scene.cues.length,0);
- assert.equal(by('B20').application,null);
+ assert.deepEqual(by('B20').application,{lesson:'A12',ordinal:10});
+ assert.equal(by('B20').scene.explanatory.id,'NV22-B20-normalize');
+ assert.equal(by('B20').scene.cues.length,0);
  assert.notEqual(by('B21').scene.explanatory.id,by('B23').scene.explanatory.id);
 });
 
