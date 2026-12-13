@@ -2,7 +2,7 @@
 <defs>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2" fill="#463c65" opacity=".32"/></pattern>
 <pattern id="hatch" width="19" height="19" patternTransform="rotate(39)" patternUnits="userSpaceOnUse"><path d="M0 0v19" stroke="#4b4764" stroke-width="2" opacity=".30"/></pattern>
-<linearGradient id="paper" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbf5e9"/><stop offset="1" stop-color="#eddfc4"/></linearGradient>
+<linearGradient id="paper" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fbf5e9"/><stop offset="1" stop-color="#eddfc4"/></linearGradient>
 <marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5z" fill="#423552"/></marker>
 </defs>
 <rect width="1200" height="670" fill="url(#paper)"/>
