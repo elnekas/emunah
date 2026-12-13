@@ -432,10 +432,20 @@ export const batch4Films = {
       },
       {
         "start": 3189.28,
-        "end": 3256.22,
-        "title": "Preguntas finales y la imagen de la gestación",
+        "end": 3237.94,
+        "title": "Intercambio sobre bitajón y el trabajo de la emuná",
         "status": "unreviewed",
         "id": "EMU-NATIVE-2026-11-03-R36-B23b"
+      },
+      {
+        "start": 3237.94,
+        "end": 3256.22,
+        "title": "El sostén puede preceder a la conciencia",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-03-R36-B23d",
+        "concept": "NV36.sustained-before-noticing",
+        "labels": ["Recibir sostén", "Reconocerlo"],
+        "kind": "contrast"
       },
       {
         "start": 3256.22,

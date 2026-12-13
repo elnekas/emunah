@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <radialGradient id="paper"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#e8d7b8"/></radialGradient>
+  <radialGradient id="well"><stop stop-color="#f0d7ad"/><stop offset="1" stop-color="#b48783"/></radialGradient>
+  <radialGradient id="halo"><stop stop-color="#ecd29a" stop-opacity=".65"/><stop offset="1" stop-color="#e3c284" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#5e4b70"/><stop offset="1" stop-color="#342644"/></linearGradient>
+  <marker id="tip" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#947140" stroke-width="1.6"/></marker>
+ </defs>
+ <rect x="18" y="18" width="1164" height="684" rx="34" fill="url(#paper)" stroke="#b19668" stroke-width="2"/>
+ <ellipse cx="316" cy="349" rx="244" ry="236" fill="url(#halo)"/>
+ <ellipse cx="884" cy="349" rx="244" ry="236" fill="url(#halo)"/>
+ <path d="M535 339q65-39 130 0" fill="none" stroke="#947140" stroke-width="3" stroke-dasharray="5 10" stroke-linecap="round" marker-end="url(#tip)"/>
+ <path d="M280 148c-61 12-132 80-137 178s68 177 161 185c94 8 185-58 201-147 15-85-32-172-108-204-37-16-81-20-117-12Z" fill="url(#well)" stroke="#7d5363" stroke-width="4"/>
+ <path d="M278 173c-80 22-127 86-115 171 13 81 69 137 139 144 83 9 160-50 176-122" fill="none" stroke="#f4dfb8" stroke-width="3" opacity=".72"/>
+ <path d="M186 272c45-35 103-12 112 31s-39 56-28 89 51 41 70 15" fill="none" stroke="#76533e" stroke-width="10" stroke-linecap="round"/>
+ <path d="M186 272c45-35 103-12 112 31s-39 56-28 89 51 41 70 15" fill="none" stroke="#f3cc77" stroke-width="5" stroke-linecap="round"/>
+ <path d="M406 315c-41-8-80 14-89 60-8 36 8 57 32 67 32 12 62-2 73-24 8-17 3-26-19-22l-24 4 7-16 18-8c25-3 39-14 34-33-4-18-13-24-32-28Z" fill="url(#ink)" stroke="#44334f" stroke-width="4"/>
+ <path d="M396 336q10 7 21 4m-51 25q16 14 20 28" stroke="#eccfa2" fill="none" stroke-width="3.2" stroke-linecap="round"/>
+ <path d="M816 449q67-22 139 0m-157 20q88-30 174 0" fill="none" stroke="#957242" stroke-width="5" stroke-linecap="round"/>
+ <path d="M742 357c29-58 75-94 143-94 64 0 117 42 146 94-32 45-80 72-146 72s-111-27-143-72Z" fill="none" stroke="#4f4062" stroke-width="5"/>
+ <circle cx="885" cy="350" r="49" fill="#625076" opacity=".96"/>
+ <circle cx="885" cy="350" r="23" fill="#e5bd6b"/>
+ <circle cx="899" cy="336" r="7" fill="#fff4d6"/>
+ <path d="M885 165v56m-71-38 24 43m119-43-24 43" fill="none" stroke="#9b7849" stroke-width="3" stroke-linecap="round"/>
+</svg>
