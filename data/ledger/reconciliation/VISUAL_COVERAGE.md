@@ -335,7 +335,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T26` — needs full spoken-order audit
 - [ ] `T27` — needs full spoken-order audit
 - [ ] `T28` — needs full spoken-order audit
-- [ ] `T29` — original-order visuals reviewed through 15:54; later excerpt cues retained
+- [ ] `T29` — chronological diagram map published; three discussion windows remain flagged
 - [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
 - [ ] `T31` — needs full spoken-order audit
 - [ ] `T32` — needs full spoken-order audit
@@ -420,3 +420,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T29: inner theater and how to hear a fear
 - Reviewed the original clock through 953.78 seconds (15:54): 15 mapped teaching scenes, one classroom exchange awaiting further review, and one opening interlude. The three pulls (A17 §5, at 67.05) use the verified Pirkei Avot 4:21 excerpt, without treating the later psychological model as the wording of the Mishnah. One alarm in two settings (A16 §8, at 629.83 and 918.38) uses the same bilingual visual in both places; no treatment advice or statistical claim is reproduced. The latter portion keeps its prior cue map.
+
+- Extended to the end of T29 with 15 more linked teaching scenes, for 30 total. B19/B26 (belonging and envy), B20/B25 (recognition versus monopolizing the stage), B23 (the teacher’s three axes), and B30 (varying the same coffee routine) have new shared lesson/recording graphics. The two Torah phrases cue at original 1392.85 and 1410.73; their class interpretation is marked separately from the verse text. Kept three discussion windows visible as unreviewed rather than turning clinical asides or a halachic discussion into advice or a ruling.
