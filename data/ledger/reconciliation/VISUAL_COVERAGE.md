@@ -385,6 +385,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [Vehi She’amda](https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5) has a source cue at 38:46.00 original / 38:44.96 edited. It starts at the English lead-in, not at the exact beginning of the Hebrew. The panel contains a checked Hebrew excerpt and independent translations, not a transcript of the class.
 
 ### Native #37: quieting a signal versus listening
+- B33 (original 1909.54–1973.04 s) has a bilingual A09 §7 piano application: skill can be visible while fear is not. It covers the class’s practice example, not a second instance of B25’s comparison or advice on physical training.
 - B25 (original 1397.44–1475.24 s) has a bilingual A09 §7 application. Identical climbs show the difference between forcing compliance and supporting effort. B25b (1475.24–1497.22 s) is a separately held transition into a historical digression; no audio is removed and no timing of figure highlights is inferred.
 - B21 (original 1099.50–1183.22 s) has a bilingual A09 §6 application on embodiment and changing the material world. Its clay image is an editorial metaphor, not a claimed class quote. The earlier B19 passage is still independent.
 - B12b (original 607.00–628.64 s) now has a separate A16 §5 figure: capacity to act against an impulse and the moral stakes of the choice are two lenses, not successive stages. B12 still covers the moving frontier.

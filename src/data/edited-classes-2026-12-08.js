@@ -1117,7 +1117,7 @@ export const editedClassFilms = {
           "Un método impuesto",
           "Cuidado frente a agotamiento"
         ],
-        "concept": "NV37.coercion",
+        "concept": "NV37.practice-under-threat",
         "kind": "contrast"
       },
       {
