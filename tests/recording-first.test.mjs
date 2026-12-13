@@ -398,3 +398,17 @@ test('T30 applications share artwork and exact original-clock backlinks', async(
    else {assert.equal(item.time,at);assert.equal(item.artwork,row.scene.image.url);}
  }
 });
+
+test('T29 uses the same visual in class and bilingual lesson applications and verifies repeated jumps', async()=>{
+ const {getRecordingFilm,verifiedApplicationOccurrences}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='T29', film=getRecordingFilm(source), rows=compileRecordingFilm(film,new Map());
+ assert.equal(film.reviewedThrough,undefined);
+ for(const [key,concept,repeat] of [['A20','T29.place',1492.14],['A20','T29.honor',1454.27],['A16','T29.alarm',918.38],['A16','T29.practice',null]]){
+   const item=lessonLedgerAdditions[key].find(x=>x.concept===concept);
+   const matches=rows.filter(r=>r.concept===concept);
+   assert.ok(matches.length>=1);
+   assert.ok(matches.every(r=>r.scene.image.url===item.artwork && r.application.lesson===key));
+   if(repeat)assert.equal(verifiedApplicationOccurrences(item).find(o=>o.source===source)?.time,repeat);
+ }
+});
