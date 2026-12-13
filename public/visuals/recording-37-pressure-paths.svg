@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+ <defs>
+  <linearGradient id="paper" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#e4daf0"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#faf1d8"/><stop offset="1" stop-color="#f2e4ed"/></radialGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7e6178"/></marker>
+ </defs>
+ <rect x="16" y="16" width="1168" height="688" rx="34" fill="url(#paper)" stroke="#fff" stroke-width="2"/>
+ <g fill="none" stroke="#7e6178" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)">
+  <path d="M270 350C350 350 364 108 505 108"/><path d="M270 350H505"/><path d="M270 350C350 350 364 554 505 554"/>
+  <path d="M662 108C803 108 807 324 900 350"/><path d="M662 350H900"/><path d="M662 554C803 554 807 376 900 350"/>
+ </g>
+ <g fill="url(#halo)" stroke="#c4a59e" stroke-width="3">
+  <circle cx="180" cy="350" r="83"/><circle cx="588" cy="108" r="60"/><circle cx="588" cy="350" r="60"/><circle cx="588" cy="554" r="60"/><circle cx="1006" cy="350" r="92"/>
+ </g>
+ <g fill="none" stroke="#61465e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M119 350h24l14-22 17 44 15-65 17 43h32" stroke="#975a3f"/>
+  <path d="M552 77h71v44h-40l-19 18v-18h-12z M566 104l10-10 10 10 12-10 10 9"/>
+  <path d="M548 350h17l9-14 11 28 10-14h7 M608 320v60 M622 338l13 12-13 12" />
+  <path d="M579 572c0 17 16 18 20 4 2-8 13-12 13-25 0-20-25-29-37-13m13 21c3-11 13-12 13-20 M553 526l66 57"/>
+  <path d="M951 334h110"/>
+  <path d="M951 372h17l10-12 13 27 12-38 15 23h43" stroke="#a37166" stroke-dasharray="1 12" stroke-width="5"/>
+ </g>
+</svg>

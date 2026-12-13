@@ -248,7 +248,13 @@ test('Native #37 symptom and need resolve to Lesson 9, without conflating pressu
  assert.deepEqual([e.start,e.end],[2221.54,2296.94]);
  assert.equal(e.scene.explanatory.id,'NV37-B38-need');
  assert.equal(e.scene.cues.length,0);
- assert.equal(rows.find(x=>x.id===source+'-B36').application,null);
+ const pressure=rows.find(x=>x.id===source+'-B36');
+ assert.deepEqual(pressure.application,{lesson:'A09',ordinal:7});
+ assert.deepEqual([pressure.start,pressure.end],[2089.76,2116.74]);
+ assert.equal(pressure.scene.explanatory.id,'NV37-B36-pressure');
+ assert.equal(pressure.scene.cues.length,0);
+ assert.notEqual(pressure.scene.explanatory.id,e.scene.explanatory.id);
+ assert.equal(pressure.end,rows.find(x=>x.id===source+'-B37').start);
 });
 
 test('the Three Weeks closing shows the continuing relationship and exposes the Haggadah entry',async()=>{
