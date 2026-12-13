@@ -605,6 +605,7 @@ export const batch2Films = {
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-10-28-R31-B13",
         "concept": "NV31.beyond-distance",
+        "labels": ["Two locations", "Distance", "Closeness is not spatial"],
         "kind": "contrast"
       },
       {
