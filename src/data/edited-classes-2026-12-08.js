@@ -1218,7 +1218,7 @@ export const editedClassFilms = {
           "Neshama recibida",
           "Una persona entera"
         ],
-        "concept": "NV37.adama",
+        "concept": "NV37.blessing-partnership",
         "kind": "chain"
       },
       {

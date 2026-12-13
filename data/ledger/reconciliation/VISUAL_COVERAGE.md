@@ -385,4 +385,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [Vehi She’amda](https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5) has a source cue at 38:46.00 original / 38:44.96 edited. It starts at the English lead-in, not at the exact beginning of the Hebrew. The panel contains a checked Hebrew excerpt and independent translations, not a transcript of the class.
 
 ### Native #37: quieting a signal versus listening
+- B40 (original 2399.58–2436.12 s) has a bilingual A09 §7 application using the existing horse/rider partnership diagram. This is the teacher’s reading of the morning blessing; the actual quotation remains earlier at 2392.34 s. The earlier Adam/adama passages remain independent.
 - B36 (original 2089.76–2116.74 s) has a bilingual Lesson 9 §7 application and a shared branching diagram. It distinguishes three ways of shutting down a signal from the listening in B37 and the distinction between relief and care in B38.

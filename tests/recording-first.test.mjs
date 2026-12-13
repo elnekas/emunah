@@ -312,3 +312,19 @@ test('R22 separates unequal treatment from the following resignation passage',as
  assert.equal(by('B19').scene.cues.length,0);
  assert.equal(by('B19').end,by('B20').start);
 });
+
+test('R37 links the concluding interpretation without moving the blessing quotation',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {editedClassMentions}=await import('../src/data/edited-classes-2026-12-08.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.deepEqual(by('B40').application,{lesson:'A09',ordinal:7});
+ assert.equal(by('B40').scene.explanatory.id,'A09-S07-D01');
+ assert.equal(by('B40').scene.cues.length,0);
+ const mention=editedClassMentions.find(x=>x.sourceKey===source&&x.id==='berakhot-60b-elokai-neshamah');
+ assert.equal(mention.at,2392.34);
+ assert(mention.at<by('B40').start);
+ assert.equal(by('B19').application,null);
+ assert.equal(by('B21').application,null);
+});
