@@ -39,7 +39,7 @@ The audit loaded the current English and Spanish published articles and resolved
 
 - **292 of 325** identified teaching scenes in the 12 drafted source-order timelines resolve to one of the imported diagrams.
 - **209 of 261** exact timed passages in the other source timelines resolve to one of the imported diagrams. These are display occurrences, not unique assets or independently reviewed phrase cues.
-- Next reconciliation priorities: Native #37 has nine known teaching placements without lesson homes; Native #22 has four, plus two unreviewed windows. Some correctly mapped passages use existing illustrations or other visual forms, so not having a returned diagram does not itself mean a missing lesson home.
+- Next reconciliation priorities: Native #37 has nine known teaching placements without lesson homes; Native #22 has three, plus two unreviewed windows. Some correctly mapped passages use existing illustrations or other visual forms, so not having a returned diagram does not itself mean a missing lesson home.
 
 ## Returned artwork: verified trial
 
@@ -376,11 +376,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `EMU-L26-R060` — needs full spoken-order audit
 - [ ] `EMU-L26-R061` — needs full spoken-order audit
 
-### Native #22: consolation sequence (editorial handoff; not live)
+### Native #22: consolation sequence
 - `NV22.b18`, original 25:22.26–26:21.62 (edited 25:21.22–26:20.58): The calendar names the weeks of consolation, but it does not by itself explain the inner change discussed in class. Keep this window unreviewed until the student question and the transition into the next teaching point have been separated.
-- `NV22.b23`, original 37:58.10–39:19.94 (edited 37:57.06–39:18.90): Candidate for a seasonal Lesson 12 application. Study the difference between the threats that recur and the continuing relationship that gives the class's closing account of consolation its force. If the audio confirms the distinction, use a single visual: separate threats above a continuous thread of promise. Do not turn the teaching into a claim that suffering did not happen or that danger will stop.
-- The primary text for the passage heard in the closing window is [Pesach Haggadah, Magid, “Vehi She’amda”](https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5). Reference and Hebrew checked against the primary text; approximate earlier listening marker 38:48.10 original / 38:47.06 edited is for editorial navigation only. Confirm the spoken line and the start of the reference before adding any public timed link.
-  - Hebrew excerpt: וְהִיא שֶׁעָמְדָה לַאֲבוֹתֵינוּ וְלָנוּ … וְהַקָּדוֹשׁ בָּרוּךְ הוּא מַצִּילֵנוּ מִיָּדָם.
-  - EN: “This [promise] has stood for our ancestors and for us … and the Holy One, blessed be He, rescues us from their hand.”
-  - ES: «Esta [promesa] ha sostenido a nuestros antepasados y a nosotros … y el Santo, bendito sea, nos rescata de sus manos».
-- No change to published lesson prose, diagrams, cue times, or remaining counts. Do not attach the recording itself to this editorial note.
+- `NV22.b23`, original 37:58.10–39:19.94 (edited 37:57.06–39:18.90), is assigned to a bilingual Lesson 12 §10 application and shared diagram. It separates wrong turns from the continuing relationship that makes returning possible.
+- [Vehi She’amda](https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5) has a source cue at 38:46.00 original / 38:44.96 edited. It starts at the English lead-in, not at the exact beginning of the Hebrew. The panel contains a checked Hebrew excerpt and independent translations, not a transcript of the class.

@@ -765,6 +765,7 @@ export const batch2Playback = {
   }
 };
 export const batch2Citations = {
+  "haggadah-vehi-sheamda": {"ref":"Pesach Haggadah, Magid, Vehi She’amda","url":"https://www.sefaria.org/Pesach_Haggadah,_Magid,_In_the_Beginning_Our_Fathers_Were_Idol_Worshipers.5","he":"וְהִיא שֶׁעָמְדָה לַאֲבוֹתֵינוּ וְלָנוּ … וְהַקָּדוֹשׁ בָּרוּךְ הוּא מַצִּילֵנוּ מִיָּדָם.","en":"This [promise] has stood for our ancestors and for us … and the Holy One, blessed be He, rescues us from their hand.","es":"Esta [promesa] ha sostenido a nuestros antepasados y a nosotros … y el Santo, bendito sea, nos rescata de sus manos.","titles":{"en":"Vehi She’amda: the promise across generations","es":"Vehi She’amda: la promesa a través de las generaciones"}},
   "lamentations-1-3-straits": {
     "ref": "Lamentations 1:3",
     "url": "https://www.sefaria.org/Lamentations.1.3",
@@ -899,6 +900,7 @@ export const batch2Citations = {
   }
 };
 export const batch2Mentions = [
+  {"id":"haggadah-vehi-sheamda","sourceKey":"EMU-NATIVE-2026-07-27-R22","at":2326,"lessonKeys":["A12"],"notes":{"en":"The cue starts with the teacher’s English lead-in to the Haggadah; the box gives an excerpt from the written text.","es":"El enlace comienza con la introducción del maestro en inglés; el recuadro muestra un extracto de la Hagadá escrita."}},
   {
     "id": "lamentations-1-3-straits",
     "sourceKey": "EMU-NATIVE-2026-07-27-R22",

@@ -250,3 +250,17 @@ test('Native #37 symptom and need resolve to Lesson 9, without conflating pressu
  assert.equal(e.scene.cues.length,0);
  assert.equal(rows.find(x=>x.id===source+'-B36').application,null);
 });
+
+test('the Three Weeks closing shows the continuing relationship and exposes the Haggadah entry',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const {batch2Mentions,batch2Citations}=await import('../src/data/edited-classes-2026-12-08-batch2.js');
+ const key='EMU-NATIVE-2026-07-27-R22';
+ const row=compileRecordingFilm(getRecordingFilm(key),new Map()).find(x=>x.id===key+'-B23');
+ assert.deepEqual(row.application,{lesson:'A12',ordinal:10});
+ assert.equal(row.scene.explanatory.id,'NV22-B23-consolation');
+ const q=batch2Mentions.find(x=>x.id==='haggadah-vehi-sheamda');
+ assert.equal(q.sourceKey,key);
+ assert(q.at>=row.start&&q.at<row.end);
+ assert.equal(q.at,2326);
+ assert(batch2Citations[q.id].he.includes('שֶׁעָמְדָה'));
+});
