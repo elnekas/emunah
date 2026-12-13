@@ -10,10 +10,11 @@ const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
+export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
 const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
   items.filter(item=>item.reviewedApplication && item.source).flatMap(item=>[
     [item.source+':'+item.concept, {lesson,ordinal:item.after}],
-    ...(item.additionalOccurrences??[]).filter(o=>recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end))
+    ...verifiedApplicationOccurrences(item)
       .map(o=>[o.beat+':'+item.concept,{lesson,ordinal:item.after}]),
   ])
 ));

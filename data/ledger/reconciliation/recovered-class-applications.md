@@ -10,3 +10,7 @@ Times are on the original recording clock. The public player resolves them throu
 Shabbat 10b:4–5 is the gift discussion, with its qualification. Mishneh Torah, Gifts to the Poor 10:8 is a separately marked written parallel. The second application is a teaching distinction, not a claim that the science or the classroom examples independently establish a Torah doctrine. Neither addition implies that all other recording-only beats have been reconciled.
 
 Native #36 public edited audio independently transcribed in Spanish for this passage. The lesson jump goes to the distinction between mechanisms within a world and the existence of a world where those mechanisms operate. The simulation is an analogy, not an empirical proof or a rejection of a scientific mechanism. Unverified attributions in the spoken story are not repeated in the written application.
+
+### Native #37: another Lesson 9 example of self-direction
+- B30, original 1773.20–1813.34 s (edited 1663.33–1703.47 s), belongs to the existing A09 §7 application `Native-38.v18`, using the same steering wheel and compass diagram. The class distinguishes cooperation and trust from evaluating whether the objective is good. The excerpt evidence comes from the published audio; no phrase-level visual cues were added.
+- B26 remains open: its opening distinction fits, but its full span contains a historical digression. Do not add the whole span as a second example without establishing a clean narrower anchor.

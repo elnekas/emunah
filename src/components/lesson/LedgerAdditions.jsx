@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { lessonLedgerAdditions } from '@/data/lesson-ledger-additions';
 import { conceptVisual } from '@/data/concept-visuals';
 import { libraryPath } from '@/data/source-library';
+import { verifiedApplicationOccurrences } from '@/lib/recording-first';
 import FigureCard from '@/components/lesson/chapter/FigureCard';
 
 import ExplanatoryVisual from '@/components/lesson/ExplanatoryVisual';
@@ -34,6 +35,9 @@ export default function LedgerAdditions({lessonKey,ordinal,language,shownExplana
           {item.references.map(ref=><li key={ref.url}><a href={ref.url} rel="noreferrer" target="_blank" className="underline underline-offset-4">{es?ref.es:ref.en}</a></li>)}
         </ul>}
         {item.source&&<Link className="mt-3 inline-block text-xs underline underline-offset-4" to={libraryPath({source:item.source,time:item.time})}>{es?'Ver este momento de la clase':'Watch this moment in the class'}</Link>}
+        {verifiedApplicationOccurrences(item).filter(moment=>moment[language] || moment.en).map(moment=><div key={moment.beat}>
+          <Link className="mt-2 inline-block text-xs underline underline-offset-4" to={libraryPath({source:moment.source,time:moment.time})}>{moment[language] || moment.en}</Link>
+        </div>)}
       </section>;
     })}
   </aside>;

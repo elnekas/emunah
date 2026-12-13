@@ -193,3 +193,19 @@ test('Native 22 maps six scenes of testimony, responsibility and self-image to s
   assert.equal(item.en.length,item.es.length);
  }
 });
+
+test('Spanish Native #37 B30 reuses the Lesson 9 compass and an exact back-link',async()=>{
+ const {getRecordingFilm,verifiedApplicationOccurrences}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const item=lessonLedgerAdditions.A09.find(x=>x.concept==='Native-38.v18');
+ const [occurrence]=verifiedApplicationOccurrences(item);
+ assert.equal(occurrence.time,1773.20);
+ assert.equal(occurrence.source,source);
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const row=rows.find(r=>r.id===occurrence.beat);
+ assert.deepEqual(row.application,{lesson:'A09',ordinal:7});
+ assert.equal(row.scene.explanatory.variant,'imported');
+ assert.equal(row.scene.cues.length,0);
+ assert.equal(rows.find(r=>r.id===source+'-B26').application,null);
+});
