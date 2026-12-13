@@ -14,3 +14,5 @@ Native #36 public edited audio independently transcribed in Spanish for this pas
 ### Native #37: another Lesson 9 example of self-direction
 - B30, original 1773.20–1813.34 s (edited 1663.33–1703.47 s), belongs to the existing A09 §7 application `Native-38.v18`, using the same steering wheel and compass diagram. The class distinguishes cooperation and trust from evaluating whether the objective is good. The excerpt evidence comes from the published audio; no phrase-level visual cues were added.
 - B26 remains open: its opening distinction fits, but its full span contains a historical digression. Do not add the whole span as a second example without establishing a clean narrower anchor.
+- B07, original 323.72–377.70 s, reuses A15 §10’s `Native-35.v18` explaining why the possibility of failure matters for mercy. This placement does not add a new oral attribution or alter the existing related sources.
+- B09, original 415.90–465.24 s, reuses A08 §6’s `Native-35.v10`: the same childhood nickname feels different at home and in front of friends. Both scenes use the existing application art and link back from the bilingual lesson.

@@ -683,7 +683,7 @@ export const editedClassFilms = {
           "Perdón",
           "Misericordia"
         ],
-        "concept": "NV37.mercy",
+        "concept": "Native-35.v18",
         "kind": "branch"
       },
       {
@@ -714,7 +714,7 @@ export const editedClassFilms = {
           "Público ajeno",
           "Fachada expuesta"
         ],
-        "concept": "NV37.shame",
+        "concept": "Native-35.v10",
         "kind": "contrast"
       },
       {

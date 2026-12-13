@@ -209,3 +209,20 @@ test('Spanish Native #37 B30 reuses the Lesson 9 compass and an exact back-link'
  assert.equal(row.scene.cues.length,0);
  assert.equal(rows.find(r=>r.id===source+'-B26').application,null);
 });
+
+test('the Native #37 mercy and nickname scenes resolve only to their exact lesson examples',async()=>{
+ const {getRecordingFilm,verifiedApplicationOccurrences}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ for(const [lesson,ordinal,concept,beat,at] of [['A15',10,'Native-35.v18','B07',323.72],['A08',6,'Native-35.v10','B09',415.90]]){
+  const item=lessonLedgerAdditions[lesson].find(x=>x.concept===concept);
+  const [o]=verifiedApplicationOccurrences(item);
+  assert.deepEqual([o.source,o.beat,o.time],[source,source+'-'+beat,at]);
+  assert.equal(verifiedApplicationOccurrences({...item,additionalOccurrences:[{...o,time:at-1}]}).length,0);
+  const row=rows.find(x=>x.id===o.beat);
+  assert.deepEqual(row.application,{lesson,ordinal});
+  assert.equal(row.scene.explanatory.variant,'imported');
+  assert.equal(row.scene.cues.length,0);
+ }
+});
