@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+ <defs>
+  <radialGradient id="paper"><stop stop-color="#fffae9"/><stop offset="1" stop-color="#ecdec0"/></radialGradient>
+  <pattern id="grid" width="42" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H42" fill="none" stroke="#5c587b" opacity=".24" stroke-width="1.6"/></pattern>
+  <pattern id="ticks" width="24" height="18" patternUnits="userSpaceOnUse"><path d="M1 0v12m12-12v7" stroke="#755835" stroke-width="2"/></pattern>
+  <g id="pin"><path d="M0 27S-22 4-22-7a22 22 0 0 1 44 0C22 4 0 27 0 27Z" fill="#44375e"/><circle cy="-6" r="6" fill="#fff4d6"/></g>
+ </defs>
+ <rect x="20" y="20" width="1160" height="680" rx="36" fill="url(#paper)" stroke="#b0935d" stroke-width="2"/>
+ <path d="M600 129v442" stroke="#ae9161" opacity=".7" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+ <rect x="101" y="185" width="415" height="345" rx="18" fill="url(#grid)" stroke="#524963" stroke-opacity=".32" stroke-width="2"/>
+ <rect x="684" y="185" width="415" height="345" rx="18" fill="url(#grid)" stroke="#524963" stroke-opacity=".32" stroke-width="2"/>
+ <ellipse cx="181" cy="337" rx="21" ry="6" fill="#4b3d68" opacity=".25"/><ellipse cx="438" cy="337" rx="21" ry="6" fill="#4b3d68" opacity=".25"/><ellipse cx="763" cy="337" rx="21" ry="6" fill="#4b3d68" opacity=".25"/>
+ <path d="M181 340v63m257-63v63m325-63v63" fill="none" stroke="#6f5a3c" stroke-width="3" stroke-dasharray="5 7"/>
+ <use href="#pin" x="181" y="310"/><use href="#pin" x="438" y="310"/><use href="#pin" x="763" y="310"/>
+ <rect x="164" y="403" width="290" height="40" rx="6" fill="#e2bc73" stroke="#8c653c" stroke-width="2"/>
+ <rect x="164" y="403" width="290" height="18" fill="url(#ticks)"/>
+ <path d="M181 390v64m257-64v64" stroke="#493c5a" stroke-width="3"/>
+ <path d="M748 403h169l17 19-17 21H748a6 6 0 0 1-6-6v-28a6 6 0 0 1 6-6Z" fill="#e2bc73" stroke="#8c653c" stroke-width="2"/>
+ <rect x="744" y="403" width="169" height="18" fill="url(#ticks)"/>
+ <path d="M763 390v64" stroke="#493c5a" stroke-width="3"/>
+ <path d="M950 424h49" stroke="#8c653c" stroke-width="3" stroke-dasharray="4 9" stroke-linecap="round"/>
+ <path d="M1009 401q3-20 22-20c30 0 30 27 13 35-12 6-13 10-13 15" fill="none" stroke="#795779" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="1031" cy="446" r="3.5" fill="#795779"/>
+</svg>

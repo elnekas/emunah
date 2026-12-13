@@ -583,7 +583,7 @@ export const batch2Films = {
       },
       {
         "start": 1178.16,
-        "end": 1430.6,
+        "end": 1446.39,
         "title": "A finite gift or continuing access?",
         "status": "mapped",
         "id": "EMU-NATIVE-2026-10-28-R31-B12",
@@ -599,14 +599,16 @@ export const batch2Films = {
         "kind": "contrast"
       },
       {
-        "start": 1430.6,
-        "end": 1499.0,
+        "start": 1446.39,
+        "end": 1492.47,
         "title": "What can closeness to Hashem mean?",
-        "status": "unreviewed",
-        "id": "EMU-NATIVE-2026-10-28-R31-B13"
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-10-28-R31-B13",
+        "concept": "NV31.beyond-distance",
+        "kind": "contrast"
       },
       {
-        "start": 1499.0,
+        "start": 1492.47,
         "end": 1695.48,
         "title": "What does a divine hand describe?",
         "status": "mapped",
