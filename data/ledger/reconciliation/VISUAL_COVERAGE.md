@@ -413,3 +413,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T30: spoken-order review started
 - The opening through original 937.27 s has 14 teaching scenes and one interlude. Existing excerpt and approximate topic timings remain after this cutoff until reviewed; unlike the opening, that tail is not counted as reviewed scene by scene.
+
+- Extended the detailed map through original 1950.10 s (32:30): 25 linked teaching scenes so far, including 4 application occurrences. The two friends’ pact (A16 §7, jump 1253.10) and bowling impact versus precisely timed piano keys (A10 §5, jump 1824.20) have shared recording/lesson diagrams. The flavor versus commitment (A09 §5 at 1455.86) and skill versus direction (A09 §7 at 1657.00) reuses link back to A09. The opening question about cruelty is not treated as answered at 1122.77; the later portion still uses earlier excerpt cues.

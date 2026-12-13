@@ -378,3 +378,21 @@ test('R38 separates the book and board recap and reuses the corresponding A03 di
  assert.equal(by('B06c').end,by('B07').start);
  assert.ok(sourcesForLesson('A03').includes(source));
 });
+
+test('T30 applications share artwork and exact original-clock backlinks', async()=>{
+ const {getRecordingFilm,verifiedApplicationOccurrences}=await import('../src/lib/recording-first.js');
+ const {lessonLedgerAdditions}=await import('../src/data/lesson-ledger-additions.js');
+ const source='T30', film=getRecordingFilm(source), rows=compileRecordingFilm(film,new Map());
+ assert.equal(film.reviewedThrough,1950.1);
+ for (const [beat,lesson,ordinal,at,reuse] of [
+   ['21','A16',7,1253.1,false],['22','A09',5,1455.86,true],
+   ['24','A09',7,1657,true],['28','A10',5,1824.2,false],
+ ]){
+   const row=rows.find(r=>r.id===source+'-B'+beat);
+   assert.deepEqual(row.application,{lesson,ordinal});
+   assert.ok(at>=row.start&&at<row.end);
+   const item=lessonLedgerAdditions[lesson].find(x=>x.concept===row.concept);
+   if(reuse) assert.ok(verifiedApplicationOccurrences(item).some(o=>o.beat===row.id&&o.time===at));
+   else {assert.equal(item.time,at);assert.equal(item.artwork,row.scene.image.url);}
+ }
+});
