@@ -346,7 +346,15 @@ test('R37 separates the effort contrast from the historical transition and other
  assert.equal(by('B25').end,by('B25b').start);
  assert.equal(by('B25b').end,by('B26').start);
  assert.equal(by('B25b').type,'unreviewed');
- assert.equal(by('B23').application,null);
+ assert.deepEqual(by('B23').application,{lesson:'A09',ordinal:7});
+ assert.equal(by('B23').scene.explanatory.id,'NV37-B23-reins');
+ assert.deepEqual([by('B23').start,by('B23').end],[1221.94,1235.18]);
+ assert.equal(by('B23').end,by('B23b').start);
+ assert.equal(by('B23b').end,by('B24').start);
+ assert.equal(by('B23b').type,'unreviewed');
+ assert.equal(by('B26').type,'unreviewed');
+ assert.equal(by('B26').application,null);
+ assert.deepEqual(by('B30').application,{lesson:'A09',ordinal:7});
  assert.deepEqual(by('B33').application,{lesson:'A09',ordinal:7});
  assert.deepEqual([by('B33').start,by('B33').end],[1909.54,1973.04]);
  assert.equal(by('B33').scene.explanatory.id,'NV37-B33-pressure-piano');

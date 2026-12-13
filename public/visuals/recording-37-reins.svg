@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><radialGradient id="p"><stop stop-color="#fff7e3"/><stop offset="1" stop-color="#e6d6b2"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cba778"/><stop offset="1" stop-color="#87645e"/></linearGradient>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9 2.5 4.5Z" fill="#923f45"/></marker></defs>
+<rect width="1200" height="720" rx="32" fill="url(#p)"/><rect x="25" y="25" width="1150" height="670" rx="22" fill="none" stroke="#aa8c58" opacity=".55"/>
+<path d="M108 498q179 53 419 16t557 6M104 530q161 52 429 15t542 4" fill="none" stroke="#ab8d5b" opacity=".37" stroke-width="2"/>
+<!-- One body moves along the trail. The taut diagonal is deliberately at odds with the curve of the trail. -->
+<path d="M284 389q-32-31-87 0 35-5 56 27 26 16 51 0" fill="#513b50"/>
+<path d="M377 426q4 54-27 98m-27 4h29m59-104q11 61 47 94m-22 8h29m209-103q3 66-19 94m-26 8h30m46-99q29 36 56 56l-18 39m-24 5h24" fill="none" stroke="#634959" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M271 401q20-57 88-58 73 4 127 16 103 22 182-14 35-23 48-76l17-39 4-37 25 25 26-20 3 43 43 31 27 47q4 13-12 17l-38 4-35-19q-26 71-93 115-42 24-119 20l-116-20q-61-15-102 8-26 10-51-4-25-14-24-39Z" fill="url(#body)" stroke="#584250" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 238q-48 25-64 78-11 20-22 33 39-5 62-44 12-36 24-67Z" fill="#50394f" opacity=".87"/><circle cx="799" cy="274" r="5" fill="#392846"/>
+<path d="M441 355q30-20 120 2l-15 45-97-10Z" fill="#574966" stroke="#443651" stroke-width="4"/>
+<circle cx="524" cy="210" r="18" fill="#c99b70" stroke="#47364f" stroke-width="5"/>
+<path d="M508 230q32 2 42 46l12 68-43 18-41-24 13-72Z" fill="#514261"/><path d="m532 253 60 43 34-1m-99 57 44 12-22 65-21 6" fill="none" stroke="#47364f" stroke-width="12" stroke-linecap="round"/>
+<path d="M624 294 840 322" stroke="#923f45" stroke-width="6" stroke-linecap="round"/><path d="M801 299 651 279" stroke="#923f45" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M740 575q88-7 176-1 26 1 50-12" fill="none" stroke="#9e7d3f" stroke-width="3.5" stroke-dasharray="4 10" stroke-linecap="round"/>
+<path d="m956 553 18 6-14 11" fill="none" stroke="#9e7d3f" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -942,17 +942,25 @@ export const editedClassFilms = {
       },
       {
         "start": 1221.94,
-        "end": 1372.1,
+        "end": 1235.18,
         "title": "Someter no es lo mismo que enseñar",
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-11-04-R37-B23",
         "labels": [
-          "Obediencia por temor",
-          "Conducta sin vigilancia",
-          "Aprendizaje interior"
+          "Presión del jinete",
+          "El caballo cede",
+          "Obediencia sin confianza"
         ],
-        "concept": "NV37.coercion",
+        "concept": "NV37.yield-not-trust",
         "kind": "contrast"
+      },
+      {
+        "start": 1235.18,
+        "end": 1372.1,
+        "title": "Comparación histórica sin visual didáctico",
+        "status": "unreviewed",
+        "id": "EMU-NATIVE-2026-11-04-R37-B23b",
+        "labels": []
       },
       {
         "start": 1372.1,
@@ -996,16 +1004,10 @@ export const editedClassFilms = {
       {
         "start": 1497.22,
         "end": 1568.06,
-        "title": "Coordinación y bondad no son la misma escala",
-        "status": "ledger-gap",
+        "title": "Continuación de la comparación histórica",
+        "status": "unreviewed",
         "id": "EMU-NATIVE-2026-11-04-R37-B26",
-        "labels": [
-          "Disciplina",
-          "Identificación con un fin",
-          "Valor moral del fin"
-        ],
-        "concept": "NV37.alignment",
-        "kind": "group"
+        "labels": []
       },
       {
         "start": 1568.06,
