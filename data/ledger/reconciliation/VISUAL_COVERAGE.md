@@ -383,3 +383,4 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### Native #37: quieting a signal versus listening
 - B36 (original 2089.76–2116.74 s) has a bilingual Lesson 9 §7 application and a shared branching diagram. It distinguishes three ways of shutting down a signal from the listening in B37 and the distinction between relief and care in B38.
+- Native #22 B21 (original 1989.20–2136.70 s, edited 1988.16–2135.66 s) has a bilingual A12 §10 application. Its illustrated detour, pause and recalculation reuse the teacher’s actual GPS metaphor without claiming phrase-level timing.

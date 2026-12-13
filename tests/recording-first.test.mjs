@@ -285,3 +285,16 @@ test('R22 keeps the consolation teaching and the translation question separate',
  assert.equal(by('B18c').start,q.end);
  assert.equal(by('B18c').type,'unreviewed');
 });
+
+test('R22 mourning reorients rather than repeating the adjacent consolation visual',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-07-27-R22';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.deepEqual(by('B21').application,{lesson:'A12',ordinal:10});
+ assert.deepEqual([by('B21').start,by('B21').end],[1989.2,2136.7]);
+ assert.equal(by('B21').scene.explanatory.id,'NV22-B21-reorient');
+ assert.equal(by('B21').scene.cues.length,0);
+ assert.equal(by('B20').application,null);
+ assert.notEqual(by('B21').scene.explanatory.id,by('B23').scene.explanatory.id);
+});
