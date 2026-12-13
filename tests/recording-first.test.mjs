@@ -226,3 +226,15 @@ test('the Native #37 mercy and nickname scenes resolve only to their exact lesso
   assert.equal(row.scene.cues.length,0);
  }
 });
+
+test('Native #37 separates the moving-frontier example from the remaining free-choice recap',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const example=rows.find(x=>x.id===source+'-B12');
+ const recap=rows.find(x=>x.id===source+'-B12b');
+ assert.deepEqual(example.application,{lesson:'A16',ordinal:5});
+ assert.deepEqual([example.start,example.end,recap.start,recap.end],[586.88,607,607,628.64]);
+ assert.equal(example.scene.explanatory.id,'NV37-B12-frontier');
+ assert.equal(recap.application,null);
+});

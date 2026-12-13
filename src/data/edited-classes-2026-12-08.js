@@ -753,7 +753,7 @@ export const editedClassFilms = {
       },
       {
         "start": 586.88,
-        "end": 628.64,
+        "end": 607.00,
         "title": "La elección activa tiene un frente móvil",
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-11-04-R37-B12",
@@ -764,6 +764,16 @@ export const editedClassFilms = {
         ],
         "concept": "NV37.frontier",
         "kind": "levels"
+      },
+      {
+        "start": 607.00,
+        "end": 628.64,
+        "title": "Otras formas de identificar una elección libre",
+        "status": "ledger-gap",
+        "id": "EMU-NATIVE-2026-11-04-R37-B12b",
+        "labels": ["Poder actuar contra el impulso", "Una decisión con peso moral"],
+        "concept": "NV37.frontier-recap",
+        "kind": "contrast"
       },
       {
         "start": 628.64,

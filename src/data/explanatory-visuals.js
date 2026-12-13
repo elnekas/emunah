@@ -1,3 +1,4 @@
+import { frontierVisual } from './recording-37-choice-visual.js';
 import { batchOnePlacements,batchOneVisuals } from './explanatory-visuals-batch-one.js';
 import { importedVisualByKey } from './imported-lesson-assets.js';
 import { reviewedA01Placements } from './a01-reviewed-assets.js';
@@ -5,6 +6,7 @@ import { geminiCoursePlacements } from './gemini-course-assets.js';
 
 // An explanatory visual is indexed separately from artwork, topic cards, and lesson placement.
 export const explanatoryVisuals = {
+  'NV37.frontier': frontierVisual,
   'NV26.B31': {
     variant:'capacity',
     en:{title:'Full is not the same as without limits',labels:['The cup is full','Water beyond the cup','Completeness without lack'],note:'The rim sets what “full” means. The ocean shows what that limit leaves out. Shalem isn’t a bigger container; the analogy stops there.'},

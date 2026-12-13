@@ -16,3 +16,5 @@ Native #36 public edited audio independently transcribed in Spanish for this pas
 - B26 remains open: its opening distinction fits, but its full span contains a historical digression. Do not add the whole span as a second example without establishing a clean narrower anchor.
 - B07, original 323.72–377.70 s, reuses A15 §10’s `Native-35.v18` explaining why the possibility of failure matters for mercy. This placement does not add a new oral attribution or alter the existing related sources.
 - B09, original 415.90–465.24 s, reuses A08 §6’s `Native-35.v10`: the same childhood nickname feels different at home and in front of friends. Both scenes use the existing application art and link back from the bilingual lesson.
+
+- Native #37 B12, original 586.88–607.00 s (edited 477.01–497.13), is now assigned to an A16 §5 application, with a diagram that contrasts settled ground, the active frontier, and what is not yet within reach. The subsequent two definitions were separated as B12b (607.00–628.64), still open. No author citation or phrase-level visual cue was added. The split adds one known teaching row, so the total open count does not decrease in this batch.
