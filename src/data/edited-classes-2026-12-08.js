@@ -31,7 +31,8 @@ export const editedClassCatalog = [
     "title": "Libertad y cooperación entre el cuerpo y la neshamá",
     "lessons": [
       "A09",
-      "A08"
+      "A08",
+      "A16"
     ],
     "exact": [],
     "description": "Esta clase distingue entre actuar por imposición y elegir por convicción. La imagen del jinete y el caballo muestra cómo el cuerpo y la neshamá pueden aprender a colaborar. La clase termina con una lectura de la bendición matutina Elokai Neshamá."

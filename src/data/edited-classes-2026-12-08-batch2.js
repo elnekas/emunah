@@ -11,7 +11,8 @@ export const batch2Catalog = [
       "A12",
       "A15",
       "A01",
-      "A05"
+      "A05",
+      "A18"
     ],
     "exact": [],
     "description": "Beginning with the narrow straits of the Three Weeks, this class asks how the generation at Sinai could turn to the golden calf. It follows the distinction between testimony and direct awareness through the spies, the experience of unfairness, and the work of consolation."

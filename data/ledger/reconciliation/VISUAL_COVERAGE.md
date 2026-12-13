@@ -389,3 +389,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - B12b (original 607.00–628.64 s) now has a separate A16 §5 figure: capacity to act against an impulse and the moral stakes of the choice are two lenses, not successive stages. B12 still covers the moving frontier.
 - B40 (original 2399.58–2436.12 s) has a bilingual A09 §7 application using the existing horse/rider partnership diagram. This is the teacher’s reading of the morning blessing; the actual quotation remains earlier at 2392.34 s. The earlier Adam/adama passages remain independent.
 - B36 (original 2089.76–2116.74 s) has a bilingual Lesson 9 §7 application and a shared branching diagram. It distinguishes three ways of shutting down a signal from the listening in B37 and the distinction between relief and care in B38.
+
+### Source Library discovery
+- Native #37 is listed under A16 for the two free-choice applications in §5. Native #22 is listed under A18 for the unfairness example in §2. These catalogue associations supplement the specific timestamp links; neither changes audio or scene timing.
