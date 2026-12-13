@@ -327,7 +327,9 @@ test('R37 links the concluding interpretation without moving the blessing quotat
  const mention=editedClassMentions.find(x=>x.sourceKey===source&&x.id==='berakhot-60b-elokai-neshamah');
  assert.equal(mention.at,2392.34);
  assert(mention.at<by('B40').start);
- assert.equal(by('B19').application,null);
+ assert.deepEqual(by('B19').application,{lesson:'A09',ordinal:6});
+ assert.equal(by('B19').scene.explanatory.id,'NV37-B19-climb-aims');
+ assert.deepEqual([by('B19').start,by('B19').end],[927.64,999.38]);
  assert.deepEqual(by('B21').application,{lesson:'A09',ordinal:6});
  assert.equal(by('B21').scene.explanatory.id,'NV37-B21-working-earth');
  assert.equal(by('B21').scene.cues.length,0);
