@@ -973,7 +973,7 @@ export const editedClassFilms = {
       },
       {
         "start": 1397.44,
-        "end": 1497.22,
+        "end": 1475.24,
         "title": "Un mismo esfuerzo puede surgir de un trato distinto",
         "status": "ledger-gap",
         "id": "EMU-NATIVE-2026-11-04-R37-B25",
@@ -982,8 +982,16 @@ export const editedClassFilms = {
           "Cuidar una necesidad",
           "Construir una práctica"
         ],
-        "concept": "NV37.coercion",
+        "concept": "NV37.same-effort",
         "kind": "contrast"
+      },
+      {
+        "start": 1475.24,
+        "end": 1497.22,
+        "title": "Transición hacia una comparación histórica",
+        "status": "unreviewed",
+        "id": "EMU-NATIVE-2026-11-04-R37-B25b",
+        "labels": []
       },
       {
         "start": 1497.22,

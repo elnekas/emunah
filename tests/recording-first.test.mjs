@@ -332,3 +332,18 @@ test('R37 links the concluding interpretation without moving the blessing quotat
  assert.equal(by('B21').scene.explanatory.id,'NV37-B21-working-earth');
  assert.equal(by('B21').scene.cues.length,0);
 });
+
+test('R37 separates the effort contrast from the historical transition and other coercion passages',async()=>{
+ const {getRecordingFilm}=await import('../src/lib/recording-first.js');
+ const source='EMU-NATIVE-2026-11-04-R37';
+ const rows=compileRecordingFilm(getRecordingFilm(source),new Map());
+ const by=id=>rows.find(x=>x.id===source+'-'+id);
+ assert.deepEqual(by('B25').application,{lesson:'A09',ordinal:7});
+ assert.deepEqual([by('B25').start,by('B25').end],[1397.44,1475.24]);
+ assert.equal(by('B25').scene.explanatory.id,'NV37-B25-same-effort');
+ assert.equal(by('B25').end,by('B25b').start);
+ assert.equal(by('B25b').end,by('B26').start);
+ assert.equal(by('B25b').type,'unreviewed');
+ assert.equal(by('B23').application,null);
+ assert.equal(by('B33').application,null);
+});
