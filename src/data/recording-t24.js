@@ -2,7 +2,6 @@ export const t24Film = {
   "sourceKey": "T24",
   "language": "es",
   "duration": 2708.84,
-  "reviewedThrough": 2165,
   "beats": [
     {
       "id": "T24-B01",
@@ -933,9 +932,256 @@ export const t24Film = {
     {
       "id": "T24-B67",
       "start": 2165,
+      "end": 2182.02,
+      "title": "Dos enseñanzas plantean una sola pregunta",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "A08.s6",
+      "labels": [
+        "Recibir sin participar",
+        "Poder responder por uno mismo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B68",
+      "start": 2182.02,
+      "end": 2217.59,
+      "title": "La objeción de los ángeles: ¿por qué crear a quien puede pecar?",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Una criatura que puede elegir",
+        "La posibilidad de que se equivoque"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T24-B69",
+      "start": 2217.59,
+      "end": 2248.81,
+      "title": "Sin posibilidad de desobedecer, el mundo no puede desviarse",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura del desarrollo humano: un diseño divino",
+      "concept": "A08.s5",
+      "labels": [
+        "Reciben sin elegir",
+        "Nada se aparta de lo dispuesto"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T24-B70",
+      "start": 2248.81,
+      "end": 2273.48,
+      "title": "Las almas piden un mundo donde puedan ganarse lo que reciben",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "A08.s6",
+      "labels": [
+        "Bien recibido sin participación",
+        "Pedir un trabajo propio"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B71",
+      "start": 2273.48,
+      "end": 2299.04,
+      "title": "Para los ángeles, sostener a quien ya falló agrava el problema",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Recibir antes de fallar",
+        "Seguir recibiendo después de fallar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B72",
+      "start": 2299.04,
+      "end": 2340.76,
+      "title": "Si al final habrá que perdonar, ¿qué cambió al darles la opción de elegir?",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Salir a ganarse el bien",
+        "Tropezar y necesitar perdón"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T24-B73",
+      "start": 2340.76,
+      "end": 2375.56,
+      "title": "El perdón revela un amor que la obediencia sin tropiezos no muestra",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Nunca necesitar perdón",
+        "Descubrir que el amor no se retira"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B74",
+      "start": 2375.56,
+      "end": 2415.95,
+      "title": "Recibir de alguien que nos ama no se siente como recibir de un extraño",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Un regalo sin vínculo",
+        "Un hijo que sabe que puede pedir"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B75",
+      "start": 2415.95,
+      "end": 2445.86,
+      "title": "Intercambio sobre cómo traducir «misericordia»",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T24-B76",
+      "start": 2445.86,
+      "end": 2497.93,
+      "title": "En la comparación del padre y el hijo, el vínculo sobrevive al tropiezo",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "El error no desaparece",
+        "El hijo no deja de ser querido"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T24-B77",
+      "start": 2497.93,
+      "end": 2514.82,
+      "title": "Moshé aprende cómo es el vínculo, no cómo acabará la historia",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "No se anticipa el desenlace",
+        "Se revela lo que sostiene la relación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B78",
+      "start": 2514.82,
+      "end": 2556.57,
+      "title": "Dar más allá del mérito revela algo que una recompensa no puede mostrar",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Dar en respuesta al acierto",
+        "Seguir dando cuando hubo un fallo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B79",
+      "start": 2556.57,
+      "end": 2583.47,
+      "title": "Mirar la intención de quien da, en vez de tratar de predecir lo que vendrá",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Secuencia de los hechos",
+        "Rajamim como el fondo de la relación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B80",
+      "start": 2583.47,
+      "end": 2616.58,
+      "title": "La misericordia no se reduce a un intercambio de méritos",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Una cuenta que saldar",
+        "Un vínculo que mueve a dar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B81",
+      "start": 2616.58,
+      "end": 2654.47,
+      "title": "En la dificultad, la enseñanza no pretende explicar qué causó cada hecho",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "No conocemos la causa particular",
+        "La clase propone mirar al vínculo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B82",
+      "start": 2654.47,
+      "end": 2681.13,
+      "title": "El cierre retoma la pregunta de qué se puede «ver» al acercarse",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 1,
+      "canonicalHeading": "La paradoja de la presencia: ver y vivir",
+      "concept": "A15.s1",
+      "labels": [
+        "No es ver físicamente",
+        "Es reconocer la dimensión interior"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B83",
+      "start": 2681.13,
       "end": 2708.84,
-      "title": "La parte siguiente conserva las escenas anteriores",
-      "status": "unreviewed"
+      "title": "Cierre de la grabación: pasaje final sin correspondencia verificada",
+      "status": "unmapped"
     }
   ]
 };
