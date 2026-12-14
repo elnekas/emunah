@@ -2,7 +2,7 @@ export const t21Film = {
   "sourceKey": "T21",
   "language": "es",
   "duration": 2211.56,
-  "reviewedThrough": 1049.45,
+  "reviewedThrough": 1694.68,
   "beats": [
     {
       "id": "T21-B01",
@@ -402,8 +402,358 @@ export const t21Film = {
     {
       "id": "T21-B29",
       "start": 1049.45,
+      "end": 1064.91,
+      "title": "El llanto indica que algo dejó de orientarnos",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "Una vista familiar",
+        "La señal de que ya no sabemos cómo seguir"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B30",
+      "start": 1064.91,
+      "end": 1097.38,
+      "title": "Juego verbal sobre la lágrima sin atribución etimológica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T21-B31",
+      "start": 1097.38,
+      "end": 1123.46,
+      "title": "Volver a la fuente que orienta",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "S01.s2",
+      "labels": [
+        "Todo parece mezclado",
+        "Recuperar una referencia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B32",
+      "start": 1123.46,
+      "end": 1151.02,
+      "title": "«¿Dónde estás?» llama a salir del escondite",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.eden",
+      "labels": [
+        "Quedarse oculto",
+        "Reconocer desde dónde se responde"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B33",
+      "start": 1151.02,
+      "end": 1176.7,
+      "title": "El escondite se experimenta como reciprocidad",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.eden",
+      "labels": [
+        "Actuar como si no me vieran",
+        "Sentirse como si no me vieran"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B34",
+      "start": 1176.7,
+      "end": 1204.91,
+      "title": "Tomar distancia de lo que sostiene",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "S01.s2",
+      "labels": [
+        "Apartarse de la fuente",
+        "Vivir esa distancia como pérdida de orientación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B35",
+      "start": 1204.91,
+      "end": 1247.36,
+      "title": "¿Qué se movió primero?",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "La persona cambia de lugar",
+        "El entorno empieza a parecer extraño"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B36",
+      "start": 1247.36,
+      "end": 1269.69,
+      "title": "El cambio es interno; la extrañeza se siente afuera",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "El punto de referencia se desplazó",
+        "Desde ahí el mismo lugar se ve distinto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B37",
+      "start": 1269.69,
+      "end": 1288.36,
+      "title": "No reconocer lo que rodea no prueba que todo cambió",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "Perder la orientación",
+        "Atribuirle el cambio al entorno"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B38",
+      "start": 1288.36,
+      "end": 1301.5,
+      "title": "La pregunta devuelve la atención a la propia ubicación",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.eden",
+      "labels": [
+        "¿Qué cambió fuera de mí?",
+        "¿Dónde me puse yo?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B39",
+      "start": 1301.5,
+      "end": 1319.49,
+      "title": "Mirar de nuevo antes de intentar corregir todo",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "Reconocer una percepción alterada",
+        "Reorientarse desde dentro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B40",
+      "start": 1319.49,
+      "end": 1338.91,
+      "title": "Salir del arbusto es una respuesta",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.eden",
+      "labels": [
+        "Esconderse",
+        "Salir y decir «aquí estoy»"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B41",
+      "start": 1338.91,
+      "end": 1369.74,
+      "title": "El relato de los espías muestra el mismo desplazamiento",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "S01.s2",
+      "labels": [
+        "La tierra parece intrínsecamente inviable",
+        "El informe no agota lo que encontraron"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B42",
+      "start": 1369.74,
+      "end": 1405.36,
+      "title": "Del llanto a la introspección",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "La sensación de que todo está mal",
+        "Preguntarse cómo se llegó ahí"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B43",
+      "start": 1405.36,
+      "end": 1438.84,
+      "title": "Dos crisis que exigen preguntas distintas",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Tisha B’Av: pérdida del lugar",
+        "Purim: ocultamiento de la identidad"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B44",
+      "start": 1438.84,
+      "end": 1465.24,
+      "title": "El relato del Edén gira de «¿dónde?» a «¿qué hiciste?»",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.eden",
+      "labels": [
+        "¿Dónde estás?",
+        "¿Comiste del árbol?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B45",
+      "start": 1465.24,
+      "end": 1494.25,
+      "title": "Cambiar de sitio no revierte lo que ya hiciste",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Ubicación modificable",
+        "Un acto que ya se hizo parte de la historia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B46",
+      "start": 1494.25,
+      "end": 1525.13,
+      "title": "Un acto no tiene que convertirse en un nombre",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Lo que hice",
+        "Con quién empiezo a identificarme"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B47",
+      "start": 1525.13,
+      "end": 1554.06,
+      "title": "La distinción no elimina la teshuvá ni la oración",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Reconocer lo que pasó",
+        "La respuesta no es sólo mudar el entorno"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B48",
+      "start": 1554.06,
+      "end": 1596.01,
+      "title": "Puente al banquete; la comparación no establece un hecho histórico",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T21-B49",
+      "start": 1596.01,
+      "end": 1633.25,
+      "title": "El silencio del nombre en la Meguilá",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Los sucesos están a la vista",
+        "La presencia no se nombra"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B50",
+      "start": 1633.25,
+      "end": 1673.61,
+      "title": "Ester no es invisible: lo oculto es quién es",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "El lugar de la reina es público",
+        "Su identidad sigue en reserva"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B51",
+      "start": 1673.61,
+      "end": 1694.68,
+      "title": "Lo que se pierde de vista es la identidad",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "«¿Dónde estás?»",
+        "«¿Quién eres?»"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B52",
+      "start": 1694.68,
       "end": 2211.56,
-      "title": "La segunda parte conserva las escenas anteriores",
+      "title": "La última parte conserva las escenas anteriores",
       "status": "unreviewed"
     }
   ]

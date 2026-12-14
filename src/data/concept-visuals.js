@@ -15,6 +15,7 @@ export const conceptVisuals = {
   "NV22.b08": {"kind": "contrast", "art": "/visuals/class-testimony-and-memory.svg"},
   "NV22.b11": {"kind": "chain", "art": "/visuals/class-inherited-story.svg"},
   "NV22.b15": {"kind": "contrast", "art": "/visuals/class-leader-and-connection.svg"},
+  "T21.identity": {kind:"contrast", art:"/visuals/t21-identity.svg"},
   "T21.eden": {kind:"contrast", art:"/visuals/t21-eden.svg"},
   "T21.calendar": {kind:"contrast", art:"/visuals/t21-calendar.svg"},
   "T21.letters": {kind:"contrast", art:"/visuals/t21-letters.svg"},

@@ -472,3 +472,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T21: Purim and the Hidden Direction of History
 - Reviewed the Spanish opening through 1049.45 s (17:29). The calendar contrast, two Eden questions, inverted letter order, spies’ self-image, and the familiar mall are illustrated in spoken order. A11 covers the architectural analogy, A15 the encounter with a limit, and S01 the two scriptural echoes and loss of orientation. A historical aside, leaders’ motives, and an uncertain etymological claim are held. Prior cues remain after the cutoff. No audio changes.
+
+- Extended T21 through 1694.68 s (28:15), adding 21 timed teaching scenes, 43 total. S01 §§2–3 distinguish a shifted frame of reference from a change in identity. The visible crown and veiled arch illustrate Ester's public position and undisclosed identity. The differentiation does not dismiss actual external harm or imply that teshuvá and prayer are irrelevant. Prior cues remain after the cutoff. No audio changes.
