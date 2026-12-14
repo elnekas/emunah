@@ -657,6 +657,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"ramchal-derekh-hashem-creator-1","sourceKey":"T27","at":327.64,"lessonKeys":["A02"],"notes":{"en":"The class reads the opening phrase and then discusses the word sham. The spatial distinction is the class’s interpretation.","es":"La clase lee la frase inicial y comenta la palabra sham. La distinción espacial es la interpretación de la clase."}},
   {"id":"ramchal-derekh-hashem-creator-1","sourceKey":"T28","at":1154.19,"lessonKeys":["A01"],"notes":{"en":"The reading begins again and leads into the class’s distinction between emunah and daat.","es":"La lectura se retoma y da paso a la distinción entre emuná y daat que desarrolla la clase."}},
   ...editedClassMentions,
   {"id": "lev-19-18-love-neighbor", "sourceKey": "T29", "at": 1410.73, "lessonKeys": ["A20"]},
