@@ -657,6 +657,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"ramchal-derekh-hashem-creator-1","sourceKey":"T28","at":1154.19,"lessonKeys":["A01"],"notes":{"en":"The reading begins again and leads into the class’s distinction between emunah and daat.","es":"La lectura se retoma y da paso a la distinción entre emuná y daat que desarrolla la clase."}},
   ...editedClassMentions,
   {"id": "lev-19-18-love-neighbor", "sourceKey": "T29", "at": 1410.73, "lessonKeys": ["A20"]},
   {"id": "deut-6-5-love-hashem", "sourceKey": "T29", "at": 1392.85, "lessonKeys": ["A20"]},
