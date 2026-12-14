@@ -2,7 +2,6 @@ export const t32Film = {
   "sourceKey": "T32",
   "language": "en",
   "duration": 2889.962667,
-  "reviewedThrough": 2043.77,
   "beats": [
     {
       "id": "T32-B01",
@@ -601,8 +600,247 @@ export const t32Film = {
     {
       "id": "T32-B42",
       "start": 2043.77,
+      "end": 2075.08,
+      "title": "Student exchange on obligations and modern life",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T32-B43",
+      "start": 2075.08,
+      "end": 2136.56,
+      "title": "The same obligation can be understood as part of a purpose",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "The obligation remains",
+        "The reason for doing it changes"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B44",
+      "start": 2136.56,
+      "end": 2163.39,
+      "title": "Egypt is part of the inner map, not something wholly outside it",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "The Architecture of Self-Identification",
+      "concept": "A12.s8",
+      "labels": [
+        "The self that wants freedom",
+        "The parts attached to the old limits"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B45",
+      "start": 2163.39,
+      "end": 2180.07,
+      "title": "The plagues introduce a break in a system that seems permanent",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "The Collapse of the Constructed Self",
+      "concept": "A13.s1",
+      "labels": [
+        "An apparently fixed structure",
+        "The first break in its walls"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B46",
+      "start": 2180.07,
+      "end": 2228.68,
+      "title": "When a routine falls apart, the old role can stop feeling inevitable",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "The Collapse of the Constructed Self",
+      "concept": "A13.s1",
+      "labels": [
+        "The old routine holds the role in place",
+        "A rupture reveals it was not the whole person"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B47",
+      "start": 2228.68,
+      "end": 2250.23,
+      "title": "The plagues dismantle the material supports of familiar life",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "The Collapse of the Constructed Self",
+      "concept": "A13.s1",
+      "labels": [
+        "Water, crops and animals sustain the old order",
+        "The supports fail"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B48",
+      "start": 2250.23,
+      "end": 2260.17,
+      "title": "Brief return from a digression",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T32-B49",
+      "start": 2260.17,
+      "end": 2291.33,
+      "title": "Losing the structure can feel like losing yourself",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 2,
+      "canonicalHeading": "The Pain of Shedding a False Skin",
+      "concept": "A13.s2",
+      "labels": [
+        "The familiar structure falls away",
+        "The person is more than that structure"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B50",
+      "start": 2291.33,
+      "end": 2323.02,
+      "title": "Prayer is offered as a way to wake up without waiting for a crisis",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 4,
+      "canonicalHeading": "Internal Revolution Through Prayer",
+      "concept": "A13.s4",
+      "labels": [
+        "External shock is not required",
+        "Prayer can begin the reflection now"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B51",
+      "start": 2323.02,
+      "end": 2352.09,
+      "title": "Personal change can begin deliberately while the old routine remains",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 3,
+      "canonicalHeading": "The Minority Path: Awakening and Choice",
+      "concept": "A13.s3",
+      "labels": [
+        "Notice the shell",
+        "Choose to walk out"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B52",
+      "start": 2352.09,
+      "end": 2383.08,
+      "title": "Nachshon enters the sea before it opens",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 6,
+      "canonicalHeading": "Entering the Sea: The Courage to Let Go",
+      "concept": "A13.s6",
+      "labels": [
+        "The shore",
+        "A first step before the passage is visible"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B53",
+      "start": 2383.08,
+      "end": 2415.14,
+      "title": "Changing a familiar habit can feel like losing home",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 5,
+      "canonicalHeading": "The Terror of Transformation",
+      "concept": "A13.s5",
+      "labels": [
+        "Familiar habits and relationships",
+        "The fear of changing them"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B54",
+      "start": 2415.14,
+      "end": 2447,
+      "title": "Letting go of an old identity can hurt even when the choice is right",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 5,
+      "canonicalHeading": "The Terror of Transformation",
+      "concept": "A13.s5",
+      "labels": [
+        "The role feels like the self",
+        "Walking out of the role"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B55",
+      "start": 2447,
+      "end": 2486.33,
+      "title": "The sea that looked like a boundary becomes a passage",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 7,
+      "canonicalHeading": "The Sea as a Threshold of Infinite Grace",
+      "concept": "A13.s7",
+      "labels": [
+        "The same sea looks impassable",
+        "The water opens a way through"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B56",
+      "start": 2486.33,
+      "end": 2509.28,
+      "title": "The limit first encountered in childhood is not the final shape of the self",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 7,
+      "canonicalHeading": "The Sea as a Threshold of Infinite Grace",
+      "concept": "A13.s7",
+      "labels": [
+        "The remembered boundary",
+        "The path through it"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B57",
+      "start": 2509.28,
+      "end": 2535.23,
+      "title": "An old pattern can return even after a real change",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 2,
+      "canonicalHeading": "The Pain of Shedding a False Skin",
+      "concept": "A13.s2",
+      "labels": [
+        "Break a pattern",
+        "Notice it returning",
+        "Choose again"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B58",
+      "start": 2535.23,
       "end": 2889.962667,
-      "title": "Later teaching awaits exact alignment",
+      "title": "Closing questions about Avraham, Sarah, and commentaries; no exact textual attribution assigned",
       "status": "unreviewed"
     }
   ]
