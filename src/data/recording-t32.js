@@ -2,7 +2,7 @@ export const t32Film = {
   "sourceKey": "T32",
   "language": "en",
   "duration": 2889.962667,
-  "reviewedThrough": 1123.23,
+  "reviewedThrough": 2043.77,
   "beats": [
     {
       "id": "T32-B01",
@@ -324,6 +324,283 @@ export const t32Film = {
     {
       "id": "T32-B23",
       "start": 1123.23,
+      "end": 1151.15,
+      "title": "The comfort zone can feel like a complete identity",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "The Allure of Limitation",
+      "concept": "A12.s7",
+      "labels": [
+        "A group that feels like home",
+        "The routines that come with it"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B24",
+      "start": 1151.15,
+      "end": 1175.34,
+      "title": "A decision can suit you without ever having been deliberately made",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "The Architecture of Self-Identification",
+      "concept": "A12.s8",
+      "labels": [
+        "A choice inherited through association",
+        "A choice examined on its merits"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B25",
+      "start": 1175.34,
+      "end": 1228.03,
+      "title": "A role can become a mold even when the role is admired",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "The Architecture of Self-Identification",
+      "concept": "A12.s8",
+      "labels": [
+        "What my category expects",
+        "What I have chosen to be"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B26",
+      "start": 1228.03,
+      "end": 1276.34,
+      "title": "Traditional account of forced task reversal; source attribution not yet checked",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T32-B27",
+      "start": 1276.34,
+      "end": 1325.73,
+      "title": "A reversal of roles becomes a picture of lost direction",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "Practical work serves a purpose",
+        "Survival takes over the question of purpose"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B28",
+      "start": 1325.73,
+      "end": 1380.7,
+      "title": "Adult responsibilities are real; they can still crowd out reflection",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "Responsibilities",
+        "No room to ask what they serve"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B29",
+      "start": 1380.7,
+      "end": 1423.52,
+      "title": "A schedule can be so full that its limits go unnoticed",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "The Necessity of Conscious Breath",
+      "concept": "A12.s10",
+      "labels": [
+        "Tasks filling the day",
+        "No unclaimed space to notice"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B30",
+      "start": 1423.52,
+      "end": 1480.85,
+      "title": "Busyness fills even the gaps between obligations",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "The Necessity of Conscious Breath",
+      "concept": "A12.s10",
+      "labels": [
+        "Obligation",
+        "A gap filled with distraction"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B31",
+      "start": 1480.85,
+      "end": 1544.88,
+      "title": "Rote observance and a historical analogy; attribution not yet checked",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T32-B32",
+      "start": 1544.88,
+      "end": 1593.75,
+      "title": "Careful religious practice can still happen by rote",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "The outward act",
+        "Its purpose not considered"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B33",
+      "start": 1593.75,
+      "end": 1648.54,
+      "title": "Financial pressure can keep the focus on getting through the day",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "Real survival demands",
+        "The wider purpose is crowded out"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B34",
+      "start": 1648.54,
+      "end": 1704.61,
+      "title": "The class describes a life lived as a checklist",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "One task after another",
+        "No direction connecting them"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B35",
+      "start": 1704.61,
+      "end": 1770.06,
+      "title": "The answer is not abandoning necessary tasks but relating them to a goal",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "Keep doing what is needed",
+        "Know the end it serves"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B36",
+      "start": 1770.06,
+      "end": 1817.16,
+      "title": "A routine obligation may support people and things one values",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "An obligation I have to meet",
+        "The people it helps support"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B37",
+      "start": 1817.16,
+      "end": 1885.49,
+      "title": "A goal beyond the next requirement gives the chores a direction",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "The Inversion of Purpose: When Mitzvot Become Mere Routine",
+      "concept": "A12.s9",
+      "labels": [
+        "The next requirement",
+        "The goal that gives it meaning"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B38",
+      "start": 1885.49,
+      "end": 1940.36,
+      "title": "A list of tasks cannot tell you where you are going",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "The Necessity of Conscious Breath",
+      "concept": "A12.s10",
+      "labels": [
+        "Check the boxes",
+        "Stop and check the direction"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B39",
+      "start": 1940.36,
+      "end": 1986.2,
+      "title": "A few minutes of conscious attention can interrupt the rush",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "The Necessity of Conscious Breath",
+      "concept": "A12.s10",
+      "labels": [
+        "A short protected pause",
+        "Notice why I am doing this"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B40",
+      "start": 1986.2,
+      "end": 2024.78,
+      "title": "The words of prayer can be said automatically or used to reorient",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 4,
+      "canonicalHeading": "Internal Revolution Through Prayer",
+      "concept": "A13.s4",
+      "labels": [
+        "Reciting by habit",
+        "Stopping to ask where I am going"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T32-B41",
+      "start": 2024.78,
+      "end": 2043.77,
+      "title": "Brief transition back to the social example",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T32-B42",
+      "start": 2043.77,
       "end": 2889.962667,
       "title": "Later teaching awaits exact alignment",
       "status": "unreviewed"

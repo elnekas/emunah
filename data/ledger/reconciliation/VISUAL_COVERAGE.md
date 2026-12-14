@@ -441,3 +441,4 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T32: from Avraham and Sarah to Yosef and his brothers
 - The opening 1123.23 seconds have 18 original-clock teaching scenes linked to A12 §1 and §§4–8. The course imagery follows the class from the narrowed horizon to the pit, then from the reluctant descent to a place where belonging can feel like comfort. The wide framing and extended discussion aren't treated as verified lesson placements. Retain previously published cues beyond the reviewed prefix; no audio changes.
+- Extended T32 through original 2043.77 s (34:04): 16 more scenes use A12 §7–10 and A13 §4. The class moves from fitting a role to losing the purpose behind practical obligations, then to the pause that lets someone reflect. The traditional and historical examples requiring attribution stay open. Previously published cues after the cutoff are preserved.
