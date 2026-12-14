@@ -2,7 +2,6 @@ export const t23Film = {
   "sourceKey": "T23",
   "language": "es",
   "duration": 3316.05,
-  "reviewedThrough": 2608.57,
   "beats": [
     {
       "id": "T23-B01",
@@ -1020,9 +1019,453 @@ export const t23Film = {
     {
       "id": "T23-B71",
       "start": 2608.57,
-      "end": 3316.05,
-      "title": "El tramo final conserva las escenas anteriores",
+      "end": 2622.95,
+      "title": "Marco simbólico previo; no se presenta como norma sobre los roles de género",
       "status": "unreviewed"
+    },
+    {
+      "id": "T23-B72",
+      "start": 2622.95,
+      "end": 2661.35,
+      "title": "La misma práctica, otro mapa interior",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "Por fuera, la práctica se ve igual",
+        "Por dentro, importa qué la mueve"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B73",
+      "start": 2661.35,
+      "end": 2700.91,
+      "title": "Cuando la costumbre sostiene la forma",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "La rutina organiza lo que hacemos",
+        "No sustituye entender por qué"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B74",
+      "start": 2700.91,
+      "end": 2714.2,
+      "title": "Estar demasiado ocupado para ver a la gente",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "La agenda ocupa toda la atención",
+        "La persona queda fuera de cuadro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B75",
+      "start": 2714.2,
+      "end": 2751.16,
+      "title": "La atención al servicio de la supervivencia",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "La mente sólo calcula cómo sostenerse",
+        "El cuerpo cumple, pero sin reflexión"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B76",
+      "start": 2751.16,
+      "end": 2763.8,
+      "title": "Hasta una obligación valiosa puede volverse automática",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "Muchas acciones visibles",
+        "Poca conexión con lo que significan"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B77",
+      "start": 2763.8,
+      "end": 2782.66,
+      "title": "Formulación dudosa; no se presenta como una instrucción de abandonar la práctica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B78",
+      "start": 2782.66,
+      "end": 2809.22,
+      "title": "No dejar de hacer: aprender a entender",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 9,
+      "canonicalHeading": "La inversión del propósito: cuando las mitzvot se convierten en simple rutina",
+      "concept": "A12.s9",
+      "labels": [
+        "Mantener la práctica",
+        "Recuperar su intención"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B79",
+      "start": 2809.22,
+      "end": 2823.2,
+      "title": "Las plagas como interrupción de un sistema cerrado",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "La rutina parece invulnerable",
+        "Un acontecimiento abre una grieta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B80",
+      "start": 2823.2,
+      "end": 2834.76,
+      "title": "Transición sobre la revelación a Moshé; referencia aún sin verificar",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B81",
+      "start": 2834.76,
+      "end": 2867.98,
+      "title": "Una rutina que acaba pareciendo una identidad",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la autoidentificación",
+      "concept": "A12.s8",
+      "labels": [
+        "El día se repite",
+        "«Así soy» parece inamovible"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B82",
+      "start": 2867.98,
+      "end": 2876.98,
+      "title": "Funcionar no equivale a estar conectado",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "Todo sigue en marcha por fuera",
+        "Los vínculos quedan desatendidos"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B83",
+      "start": 2876.98,
+      "end": 2892.14,
+      "title": "El despertar que viene de afuera",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "La vida se organiza alrededor de un hábito",
+        "La crisis vuelve visible el hábito"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B84",
+      "start": 2892.14,
+      "end": 2902.21,
+      "title": "Tefilá: moverse antes de que la crisis obligue",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 4,
+      "canonicalHeading": "Revolución interna a través de la oración",
+      "concept": "A13.s4",
+      "labels": [
+        "Esperar a un sacudón",
+        "Hacer espacio para mirar hacia dentro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B85",
+      "start": 2902.21,
+      "end": 2930.04,
+      "title": "Reconectar una acción con su raíz",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 4,
+      "canonicalHeading": "Revolución interna a través de la oración",
+      "concept": "A13.s4",
+      "labels": [
+        "Preguntar de dónde viene lo que hago",
+        "Elegir con intención cómo hacerlo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B86",
+      "start": 2930.04,
+      "end": 2968.54,
+      "title": "Los ladrillos no dejan oír a Moshé",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "La necesidad de la respiración consciente",
+      "concept": "A12.s10",
+      "labels": [
+        "Trabajo redoblado",
+        "Sin aliento para escuchar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B87",
+      "start": 2968.54,
+      "end": 2994.02,
+      "title": "Siempre hay algo más que hacer",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "La necesidad de la respiración consciente",
+      "concept": "A12.s10",
+      "labels": [
+        "La próxima tarea desplaza la atención",
+        "Sin una pausa no queda espacio para pensar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B88",
+      "start": 2994.02,
+      "end": 3014.68,
+      "title": "Cuando se cae lo que yo confundía conmigo",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 2,
+      "canonicalHeading": "El dolor de desprenderse de una piel falsa",
+      "concept": "A13.s2",
+      "labels": [
+        "El sistema se tambalea",
+        "La identidad parece tambalearse con él"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B89",
+      "start": 3014.68,
+      "end": 3033.67,
+      "title": "Salir de Egipto sin dejar de extrañarlo",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "El atractivo de la limitación",
+      "concept": "A12.s7",
+      "labels": [
+        "Ya cambiaron de lugar",
+        "Todavía echan de menos la comida conocida"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B90",
+      "start": 3033.67,
+      "end": 3053.24,
+      "title": "«No puedo cambiar» convierte un límite en identidad",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la autoidentificación",
+      "concept": "A12.s8",
+      "labels": [
+        "Una frontera aprendida",
+        "Una definición de mí mismo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B91",
+      "start": 3053.24,
+      "end": 3075.18,
+      "title": "Una etiqueta ajena puede terminar siendo propia",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 5,
+      "canonicalHeading": "El peso de los nombres y la fragilidad de la visión",
+      "concept": "A12.s5",
+      "labels": [
+        "El nombre viene de afuera",
+        "La persona lo lleva como frontera"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B92",
+      "start": 3075.18,
+      "end": 3089.78,
+      "title": "El derrumbe también puede abrir una pregunta",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "Una estructura que ya no sostiene",
+        "Una oportunidad de despertar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B93",
+      "start": 3089.78,
+      "end": 3104.97,
+      "title": "La proporción tradicional requiere su propia nota de fuente",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B94",
+      "start": 3104.97,
+      "end": 3127.46,
+      "title": "El mar que parecía cerrar el camino",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 7,
+      "canonicalHeading": "El mar como umbral de la gracia infinita",
+      "concept": "A13.s7",
+      "labels": [
+        "El agua como última barrera",
+        "El umbral de la salida"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B95",
+      "start": 3127.46,
+      "end": 3144.01,
+      "title": "Una frontera no agota lo que hay más allá",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 1,
+      "canonicalHeading": "Los estrechos del alma: Metzar Yam",
+      "concept": "A12.s1",
+      "labels": [
+        "El mar parece encerrar",
+        "Quien formó el mar también puso sus límites"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B96",
+      "start": 3144.01,
+      "end": 3167.99,
+      "title": "Un límite puede abrir paso, no sólo cerrarlo",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 7,
+      "canonicalHeading": "El mar como umbral de la gracia infinita",
+      "concept": "A13.s7",
+      "labels": [
+        "La frontera parece definitiva",
+        "Un límite puesto al servicio de la salida"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B97",
+      "start": 3167.99,
+      "end": 3204.55,
+      "title": "El agua enmarca el recorrido de salida",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 7,
+      "canonicalHeading": "El mar como umbral de la gracia infinita",
+      "concept": "A13.s7",
+      "labels": [
+        "El río cambia al comienzo",
+        "El mar se abre al final"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B98",
+      "start": 3204.55,
+      "end": 3228.91,
+      "title": "Hacer silencio para volver a notar lo que recibimos",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 10,
+      "canonicalHeading": "La necesidad de la respiración consciente",
+      "concept": "A12.s10",
+      "labels": [
+        "El ruido absorbe la atención",
+        "La pausa deja ver el sustento"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B99",
+      "start": 3228.91,
+      "end": 3261.93,
+      "title": "De mirar la barrera a entrar en el pasadizo",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 6,
+      "canonicalHeading": "Adentrándose en el mar: El coraje de dejar ir",
+      "concept": "A13.s6",
+      "labels": [
+        "El mar bloquea en apariencia",
+        "Cruzar exige dar un paso"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B100",
+      "start": 3261.93,
+      "end": 3284.41,
+      "title": "De la emuná al bitajón",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la confianza: conectando Emuná y Bitajón",
+      "concept": "A13.s8",
+      "labels": [
+        "Reconocer que se recibe sustento",
+        "Actuar con la confianza que se reconoce"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B101",
+      "start": 3284.41,
+      "end": 3316.05,
+      "title": "Cierre y despedida",
+      "status": "noninstructional"
     }
   ]
 };
