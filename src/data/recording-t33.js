@@ -2,7 +2,7 @@ export const t33Film = {
   "sourceKey": "T33",
   "language": "en",
   "duration": 4923.882667,
-  "reviewedThrough": 2434.33,
+  "reviewedThrough": 3434.33,
   "beats": [
     {
       "id": "T33-B01",
@@ -750,6 +750,368 @@ export const t33Film = {
     {
       "id": "T33-B51",
       "start": 2434.33,
+      "end": 2446.79,
+      "title": "If creation is for the recipient’s good, why isn’t that good obvious?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "Creation is for the recipient's good.",
+      "concept": "A08.s2",
+      "labels": [
+        "Purpose proposed",
+        "The world as experienced"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B52",
+      "start": 2446.79,
+      "end": 2485.09,
+      "title": "Personal and classroom context",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B53",
+      "start": 2485.09,
+      "end": 2509.25,
+      "title": "Pain makes the question of a finished world urgent",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "Why not create the person already perfected?",
+      "concept": "A08.s4",
+      "labels": [
+        "An imperfect world",
+        "Why not begin already perfected?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B54",
+      "start": 2509.25,
+      "end": 2535.67,
+      "title": "A world of ready-made likeness is the thought experiment",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "Why not create the person already perfected?",
+      "concept": "A08.s4",
+      "labels": [
+        "Already made similar",
+        "What has not yet been explained"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B55",
+      "start": 2535.67,
+      "end": 2564.46,
+      "title": "Classroom exchange",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B56",
+      "start": 2564.46,
+      "end": 2597.22,
+      "title": "An endless vacation is not what closeness means",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "Passive enjoyment",
+        "Receiving through closeness"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B57",
+      "start": 2597.22,
+      "end": 2627.18,
+      "title": "Break in the flow of the class",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B58",
+      "start": 2627.18,
+      "end": 2663.74,
+      "title": "Why would the recipient need to earn what creation is for?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "Why not create the person already perfected?",
+      "concept": "A08.s4",
+      "labels": [
+        "The end: closeness",
+        "Why not give the end at once?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B59",
+      "start": 2663.74,
+      "end": 2702.03,
+      "title": "Classroom exchange before the distinction",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B60",
+      "start": 2702.03,
+      "end": 2735.68,
+      "title": "Independence cannot be conferred from outside",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "What another can give",
+        "What cannot be given as dependence"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B61",
+      "start": 2735.68,
+      "end": 2781.24,
+      "title": "A declaration alone does not create the capacity to stand on your own",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "Outside permission",
+        "Capacity developed from within"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B62",
+      "start": 2781.24,
+      "end": 2826.95,
+      "title": "Discussion about how far the analogy can go",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B63",
+      "start": 2826.95,
+      "end": 2857.7,
+      "title": "The source and the created being differ in the very act of creating",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Divine independence: everything depends on Hashem while He depends on nothing",
+      "concept": "A05.s6",
+      "labels": [
+        "Source does not derive being",
+        "Created existence depends"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B64",
+      "start": 2857.7,
+      "end": 2901.24,
+      "title": "Creating someone in order to resemble the source brings out the paradox",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "Goal: likeness",
+        "The act of giving establishes dependence"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B65",
+      "start": 2901.24,
+      "end": 2932.68,
+      "title": "Difference is distance in the sense being discussed",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "Likeness is closeness",
+        "Difference is distance"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B66",
+      "start": 2932.68,
+      "end": 2975.55,
+      "title": "A perfected copy would still have received its beginning",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "Why not create the person already perfected?",
+      "concept": "A08.s4",
+      "labels": [
+        "Likeness in many qualities",
+        "A beginning the being did not give itself"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B67",
+      "start": 2975.55,
+      "end": 3049.56,
+      "title": "The story of the bread dramatizes receiving without earning",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+      "concept": "A08.s6",
+      "labels": [
+        "Sustenance received",
+        "The desire to participate"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B68",
+      "start": 3049.56,
+      "end": 3058.56,
+      "title": "A world to act in changes the role of the receiver",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "Earned Development Changes What the Receiver Is",
+      "concept": "A08.s7",
+      "labels": [
+        "Receiving a finished state",
+        "Having a role in development"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B69",
+      "start": 3058.56,
+      "end": 3088.54,
+      "title": "Why not remove the shame if the gift is the whole point?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+      "concept": "A08.s6",
+      "labels": [
+        "Remove the feeling?",
+        "Or address the lack of participation?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B70",
+      "start": 3088.54,
+      "end": 3094.18,
+      "title": "Classroom transition",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B71",
+      "start": 3094.18,
+      "end": 3189.88,
+      "title": "Shame exposes a limit we did not expect to be exposed",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+      "concept": "A08.s6",
+      "labels": [
+        "Expectation",
+        "An inconvenient truth revealed"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B72",
+      "start": 3189.88,
+      "end": 3272.33,
+      "title": "Hiding dependence would not make it vanish",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "Why not create the person already perfected?",
+      "concept": "A08.s4",
+      "labels": [
+        "Appearing to be already complete",
+        "A beginning still received"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B73",
+      "start": 3272.33,
+      "end": 3340.62,
+      "title": "The parable makes the hidden difference visible",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+      "concept": "A08.s6",
+      "labels": [
+        "The story as a teaching device",
+        "What it reveals about the receiver"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B74",
+      "start": 3340.62,
+      "end": 3361.8,
+      "title": "Begin unfinished rather than conceal the difference",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 5,
+      "canonicalHeading": "The Architecture of Human Development: A Divine Design",
+      "concept": "A08.s5",
+      "labels": [
+        "A finished likeness imposed",
+        "An unfinished life with room to develop"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B75",
+      "start": 3361.8,
+      "end": 3412.62,
+      "title": "The newborn illustrates how much is still to develop",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 5,
+      "canonicalHeading": "The Architecture of Human Development: A Divine Design",
+      "concept": "A08.s5",
+      "labels": [
+        "Early dependence",
+        "Capacity acquired over time"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B76",
+      "start": 3412.62,
+      "end": 3434.33,
+      "title": "Growing up means gaining a role in your own development",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "Earned Development Changes What the Receiver Is",
+      "concept": "A08.s7",
+      "labels": [
+        "Care received",
+        "Agency over development"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B77",
+      "start": 3434.33,
       "end": 4923.882667,
       "title": "Later recording retains previously published cues",
       "status": "unreviewed"
