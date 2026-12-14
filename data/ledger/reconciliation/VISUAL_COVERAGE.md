@@ -329,7 +329,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T20` — needs full spoken-order audit
 - [ ] `T21` — needs full spoken-order audit
 - [ ] `T22` — spoken-order draft: 27 identified teaching scenes
-- [ ] `T23` — needs full spoken-order audit
+- [ ] `T23` — 19 linked scenes through 16:56; remainder open
 - [ ] `T24` — 66 linked scenes through the full runtime; exact citations and flagged passages still open
 - [ ] `T25` — needs full spoken-order audit
 - [ ] `T26` — needs full spoken-order audit
@@ -460,3 +460,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - T24: 26 additional teaching scenes (51 total) through original 2165 s (36:05). The garment points to a role without exhausting the person (A15 §5); the imagined character cannot find its author by searching its world (A15 §7); the canceled flight demonstrates recognizing effects in retrospect (A15 §8). A15 §§9–10 show sustaining another and leaving room to return. This pass does not assign causes to hardship, promise liturgical outcomes, or assert exact textual attributions. The following section retains earlier cues.
 
 - T24: reviewed the final nine minutes and linked 15 more teaching scenes (66 total). A08 §§5–6 illustrate participation and the bread of shame; A15 §§9–10 illustrate the angels’ objection, mercy beyond a transaction, and the distinction between understanding a relationship and predicting an outcome. A15 §1 recalls the opening question about seeing. No exact oral attribution was inferred from paraphrase. The translation aside and indistinct closing stay unmapped. No audio changes.
+
+### T23: The Torah as a blueprint and the inner meaning of Egypt
+- The first 19 teaching scenes follow the original through 1016.2 s (16:56). A11 maps person, cosmos and Torah; the plumbing example illustrates how the blueprint helps diagnose what cannot be seen. A12 shows a strait against the open horizon and the way harder work crowds out reflection. A16 and A09 illustrate the teacher’s symbolic and ethical readings without turning the aside into a general rule. Three passages are held; prior cues remain after the cutoff. No audio changes or new exact oral attributions.
