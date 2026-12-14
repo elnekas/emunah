@@ -433,3 +433,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T26 (Spanish): Avraham, the palace and making room
 - Mapped the full class timeline without changing its audio. A20 §7 shares the new two-reading palace illustration; the verified Bereshit Rabbah 39:1 text jumps to original 1108.50. Its Hebrew term and the teacher's response to the fire are kept distinct. The scientific discussion, unverified simulation and parable attribution, and two classroom exchanges are held without on-screen claims.
+
+### T31: the sea, the strait and a child's first limits
+- Reviewed the opening to original 1002.46 s (16:42). Sixteen teaching windows use the existing A12 §1, §2, §4 and §5 assets; the English labels distinguish the literal journey from the teacher’s inner reading. Six intervals are flagged or marked as opening/transition, including the speculative timeline and a longer classroom exchange. The original audio is unchanged; no coverage credit for the unreviewed tail.
