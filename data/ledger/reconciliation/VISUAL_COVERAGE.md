@@ -330,7 +330,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T21` — needs full spoken-order audit
 - [ ] `T22` — spoken-order draft: 27 identified teaching scenes
 - [ ] `T23` — needs full spoken-order audit
-- [ ] `T24` — needs full spoken-order audit
+- [ ] `T24` — 25 linked scenes through 20:17; remainder open
 - [ ] `T25` — needs full spoken-order audit
 - [ ] `T26` — needs full spoken-order audit
 - [ ] `T27` — needs full spoken-order audit
@@ -453,3 +453,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - Extended T33 to original 3434.33 s (57:14): 20 additional scenes, 63 total. The sequence distinguishes dependent creation from the impossibility of granting independence, then uses the bread-of-shame story as a teaching parable, not an exact oral source citation. Keep the last part's prior cues available. No audio changes.
 
 - Reviewed the final stretch of T33: 21 additional scenes, 84 total. A03 §7 illustrates the branching book at original 4496.33 s; A06 separates changed position from changed plan. Health, hardship, the Exodus attribution, and later reincarnation discussion remain open. No audio changes.
+
+### T24: Panim, the portable sanctuary, and the two sets of tablets
+- First 25 teaching scenes through original 1216.62 s (20:17). Same-language A14 §2 and A15 §§1–5 show the difference between direct encounter and seeing an essence, the threshold of waiting, the keruvim parallel, and the broken and second tablets. Traditional chronology, disputed interpretive details, and noisy student exchanges are held without claiming attribution. Existing timing remains after the cutoff. No audio changes.
