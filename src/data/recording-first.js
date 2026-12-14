@@ -1,3 +1,4 @@
+import { t25Film } from "./recording-t25.js";
 import { t21Film } from "./recording-t21.js";
 import { t23Film } from "./recording-t23.js";
 import { t24Film } from "./recording-t24.js";
@@ -16,6 +17,7 @@ export const recordingFilms = {
   T21: t21Film,
   T23: t23Film,
   T24: t24Film,
+  T25: t25Film,
   T26: t26Film,
   T27: t27Film,
   T28: t28Film,
