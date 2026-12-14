@@ -1,9 +1,11 @@
+import { t28Film } from "./recording-t28.js";
 import { t29Film } from './recording-t29.js';
 import { t30Film } from './recording-t30.js';
 import { editedClassFilms } from './edited-classes-2026-12-08.js';
 // Derived, sanitized teaching scenes in original spoken order; no recordings or transcript text.
 export const recordingFilms = {
   ...editedClassFilms,
+  T28: t28Film,
   T29: t29Film,
   T30: t30Film,
   "EMU-L26-R043": {sourceKey:"EMU-L26-R043",language:"es",duration:2611.456,beats:[
