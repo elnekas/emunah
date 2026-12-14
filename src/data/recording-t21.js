@@ -2,7 +2,6 @@ export const t21Film = {
   "sourceKey": "T21",
   "language": "es",
   "duration": 2211.56,
-  "reviewedThrough": 1694.68,
   "beats": [
     {
       "id": "T21-B01",
@@ -752,9 +751,327 @@ export const t21Film = {
     {
       "id": "T21-B52",
       "start": 1694.68,
-      "end": 2211.56,
-      "title": "La última parte conserva las escenas anteriores",
+      "end": 1728.52,
+      "title": "Dos pérdidas: el hogar y la identidad",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "El lugar se pierde",
+        "La identidad queda oculta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B53",
+      "start": 1728.52,
+      "end": 1742.9,
+      "title": "La reina es localizable; su identidad no es pública",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "El palacio está a la vista",
+        "Su pertenencia no se revela"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B54",
+      "start": 1742.9,
+      "end": 1778.59,
+      "title": "Confundir pertenencia con volverse indistinguible",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Parecer uno más",
+        "Perder de vista quién se es"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B55",
+      "start": 1778.59,
+      "end": 1793.79,
+      "title": "La teshuvá sigue siendo parte de la respuesta",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "Reconocer el daño",
+        "No controlar el desenlace"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B56",
+      "start": 1793.79,
+      "end": 1811.43,
+      "title": "Un camino de regreso puede empezar con duelo",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 2,
+      "canonicalHeading": "La anatomía del desplazamiento: Eijá y la ilusión de un mundo roto",
+      "concept": "T21.orientation",
+      "labels": [
+        "Reconocer la pérdida",
+        "Volver a orientarse"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B57",
+      "start": 1811.43,
+      "end": 1844.4,
+      "title": "La escena más oscura adquiere otro sentido",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "No se distingue la salida",
+        "Después se reconoce cómo se preparaba"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B58",
+      "start": 1844.4,
+      "end": 1856.92,
+      "title": "El llanto marca un camino que ya no vemos",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.orientation",
+      "labels": [
+        "La situación parece cerrada",
+        "Las lágrimas expresan desorientación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B59",
+      "start": 1856.92,
+      "end": 1868.56,
+      "title": "La risa como cambio súbito de perspectiva",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Primero no encajan las piezas",
+        "El giro deja ver su relación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B60",
+      "start": 1868.56,
+      "end": 1893.28,
+      "title": "El remate reorganiza lo que ya habías oído",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Los detalles no cambian",
+        "Cambia lo que significan juntos"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B61",
+      "start": 1893.28,
+      "end": 1907.02,
+      "title": "El punto más bajo no tiene por qué ser el final",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Un callejón a primera vista",
+        "Otra lectura al ver el conjunto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B62",
+      "start": 1907.02,
+      "end": 1933.66,
+      "title": "Comparación litúrgica sin instrucción práctica",
       "status": "unreviewed"
+    },
+    {
+      "id": "T21-B63",
+      "start": 1933.66,
+      "end": 1952.7,
+      "title": "Reconocer un error no equivale a dominar el resultado",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Lo que sí puedo reconocer",
+        "Lo que escapa a mi control"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B64",
+      "start": 1952.7,
+      "end": 1974.38,
+      "title": "El duelo y la alegría no se anulan",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Mirar lo que se perdió",
+        "No suponer que conocemos el desenlace"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B65",
+      "start": 1974.38,
+      "end": 2021.29,
+      "title": "Detalles del banquete pendientes de cotejo textual",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T21-B66",
+      "start": 2021.29,
+      "end": 2037.16,
+      "title": "De perder la casa a perder el sentido de pertenencia",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 3,
+      "canonicalHeading": "La crisis del ocultamiento: Más allá del desplazamiento físico",
+      "concept": "T21.identity",
+      "labels": [
+        "El hogar destruido",
+        "La identidad se oculta en el banquete"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B67",
+      "start": 2037.16,
+      "end": 2067.38,
+      "title": "El escenario temido puede contener el giro",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "El banquete parece cerrar la historia",
+        "La clase lo vuelve a leer desde el desenlace"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B68",
+      "start": 2067.38,
+      "end": 2090.79,
+      "title": "Responsabilidad sin adueñarse de la salida",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Hacer teshuvá por la propia parte",
+        "La salida no depende sólo de uno"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B69",
+      "start": 2090.79,
+      "end": 2125.94,
+      "title": "Volver a leer la historia desde el final",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "La sensación de abandono",
+        "Una guía antes oculta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B70",
+      "start": 2125.94,
+      "end": 2165.2,
+      "title": "Alegrarse cuando no se controla todo",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Querer corregir cada pieza",
+        "Ver sin dirigir cada giro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B71",
+      "start": 2165.2,
+      "end": 2182.23,
+      "title": "En Ester, el peligro y la posibilidad coexisten",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.identity",
+      "labels": [
+        "Su pueblo corre peligro",
+        "Su posición permite otro desenlace"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B72",
+      "start": 2182.23,
+      "end": 2196.83,
+      "title": "No rendirse antes de conocer el desenlace",
+      "status": "mapped",
+      "lesson": "S01",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación de la risa",
+      "concept": "T21.reveal",
+      "labels": [
+        "Seguir haciendo la propia parte",
+        "No confundir lo oscuro con el final"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T21-B73",
+      "start": 2196.83,
+      "end": 2211.56,
+      "title": "Cierre de la clase",
+      "status": "noninstructional"
     }
   ]
 };
