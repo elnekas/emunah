@@ -2,7 +2,6 @@ export const t33Film = {
   "sourceKey": "T33",
   "language": "en",
   "duration": 4923.882667,
-  "reviewedThrough": 3434.33,
   "beats": [
     {
       "id": "T33-B01",
@@ -1112,8 +1111,421 @@ export const t33Film = {
     {
       "id": "T33-B77",
       "start": 3434.33,
+      "end": 3485.01,
+      "title": "What we receive and what we develop",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "Earned Development Changes What the Receiver Is",
+      "concept": "A08.s7",
+      "labels": [
+        "Starting materials",
+        "Development"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B78",
+      "start": 3485.01,
+      "end": 3554.38,
+      "title": "Receiving a beginning does not decide the direction",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "A given beginning",
+        "A chosen direction"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B79",
+      "start": 3554.38,
+      "end": 3672.02,
+      "title": "Discussion of personal identity and the limits of the analogy",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B80",
+      "start": 3672.02,
+      "end": 3701.02,
+      "title": "An unfinished beginning allows real participation",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "Earned Development Changes What the Receiver Is",
+      "concept": "A08.s7",
+      "labels": [
+        "Not yet formed",
+        "Growth by choice"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B81",
+      "start": 3701.02,
+      "end": 3776.88,
+      "title": "A capacity can be used to build or undo",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 4,
+      "canonicalHeading": "The possibility of self-damage is not incidental to agency",
+      "concept": "A09.s4",
+      "labels": [
+        "Build",
+        "Undo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B82",
+      "start": 3776.88,
+      "end": 3921.86,
+      "title": "Questions about truth and the scope of the metaphor",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B83",
+      "start": 3921.86,
+      "end": 3981.93,
+      "title": "A difficult choice can serve more than immediate gain",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 5,
+      "canonicalHeading": "Choosing Construction When Destruction is Possible",
+      "concept": "A09.s5",
+      "labels": [
+        "Immediate gain",
+        "What serves the larger good"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B84",
+      "start": 3981.93,
+      "end": 4018.56,
+      "title": "What room is left for others?",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 7,
+      "canonicalHeading": "Ethical Tzimtzum: Creating Space for Others",
+      "concept": "A10.s7",
+      "labels": [
+        "Use the whole resource",
+        "Leave room for another"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B85",
+      "start": 4018.56,
+      "end": 4050.46,
+      "title": "Choosing to give time or space models making room",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 7,
+      "canonicalHeading": "Tzimtzum: Making Room for the Other",
+      "concept": "A20.s7",
+      "labels": [
+        "My time or space",
+        "Room someone else can use"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B86",
+      "start": 4050.46,
+      "end": 4082.92,
+      "title": "The minimum is not the limit of what I can offer",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 7,
+      "canonicalHeading": "Ethical Tzimtzum: Creating Space for Others",
+      "concept": "A10.s7",
+      "labels": [
+        "A minimum met",
+        "Giving room by choice"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B87",
+      "start": 4082.92,
+      "end": 4103.98,
+      "title": "Making space starts with the people nearby",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 7,
+      "canonicalHeading": "Tzimtzum: Making Room for the Other",
+      "concept": "A20.s7",
+      "labels": [
+        "Intention",
+        "Another person’s real place"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B88",
+      "start": 4103.98,
+      "end": 4131,
+      "title": "The class turns to prayer",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B89",
+      "start": 4131,
+      "end": 4149.38,
+      "title": "A different chess position changes the next move",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "A changed person occupies a different relation to the same divine plan.",
+      "concept": "A06.s5",
+      "labels": [
+        "Same rules",
+        "Different place on the board"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B90",
+      "start": 4149.38,
+      "end": 4215.18,
+      "title": "Illustrative interpretation of hardship, not a causal diagnosis",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B91",
+      "start": 4215.18,
+      "end": 4265.31,
+      "title": "Prayer can turn reflection into changed conduct",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "The Reflexive Nature of Tefilah",
+      "concept": "A06.s3",
+      "labels": [
+        "Reconsider",
+        "Change what I do"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B92",
+      "start": 4265.31,
+      "end": 4284.99,
+      "title": "Ask for what serves the work",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Aligning Requests with Our Unique Mission",
+      "concept": "A06.s4",
+      "labels": [
+        "Purpose",
+        "Resources that support it"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B93",
+      "start": 4284.99,
+      "end": 4355.16,
+      "title": "Health and hardship discussion without medical inference",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B94",
+      "start": 4355.16,
+      "end": 4372.54,
+      "title": "Check is not checkmate",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "A changed person occupies a different relation to the same divine plan.",
+      "concept": "A06.s5",
+      "labels": [
+        "Position under pressure",
+        "Another available move"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B95",
+      "start": 4372.54,
+      "end": 4402.76,
+      "title": "Move under a roof rather than change the rain",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Preventive Tefilah and Internal Awakening",
+      "concept": "A06.s6",
+      "labels": [
+        "Same rain",
+        "Different position"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B96",
+      "start": 4402.76,
+      "end": 4437.68,
+      "title": "Sensitive illustration about recurring hardships",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B97",
+      "start": 4437.68,
+      "end": 4463.27,
+      "title": "Prayer is not a proposal to replace the plan",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "The Illusion of the Divine Suggestion Box",
+      "concept": "A06.s2",
+      "labels": [
+        "Rewrite the plan",
+        "Reassess my course"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B98",
+      "start": 4463.27,
+      "end": 4496.33,
+      "title": "Unverified textual question about the Exodus",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B99",
+      "start": 4496.33,
+      "end": 4529.74,
+      "title": "One author’s map, one reader’s chosen route",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Divine Knowledge and Genuine Human Agency",
+      "concept": "A03.s7",
+      "labels": [
+        "All routes in the book",
+        "The one I follow"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B100",
+      "start": 4529.74,
+      "end": 4566.06,
+      "title": "A mixing board models coordinated responses",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Conditional Decisions and a Unified Reality",
+      "concept": "A03.s5",
+      "labels": [
+        "One setting changes",
+        "Other settings respond"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B101",
+      "start": 4566.06,
+      "end": 4598.69,
+      "title": "Health and prayer discussion, without medical inference",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B102",
+      "start": 4598.69,
+      "end": 4653.89,
+      "title": "Distinguish an ultimate purpose from the route toward it",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 7,
+      "canonicalHeading": "The Harmonious Interplay of Two Governance Models",
+      "concept": "A19.s7",
+      "labels": [
+        "Ultimate direction",
+        "Choices along the way"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B103",
+      "start": 4653.89,
+      "end": 4801.89,
+      "title": "Reincarnation discussion and classroom questions; no exact match",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B104",
+      "start": 4801.89,
+      "end": 4819.13,
+      "title": "The recap returns to likeness through agency",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "Likeness",
+        "Independence developed"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B105",
+      "start": 4819.13,
+      "end": 4835.4,
+      "title": "Classroom question",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T33-B106",
+      "start": 4835.4,
+      "end": 4878.08,
+      "title": "The capacity for choice is received, the choice is yours",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "Earned Development Changes What the Receiver Is",
+      "concept": "A08.s7",
+      "labels": [
+        "Capacity received",
+        "Development chosen"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B107",
+      "start": 4878.08,
+      "end": 4883.66,
+      "title": "Classroom dismissal",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B108",
+      "start": 4883.66,
+      "end": 4912,
+      "title": "Words demanded from us are not the same as owning them",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "The Impossibility of a Granted Independence",
+      "concept": "A09.s1",
+      "labels": [
+        "Compelled words",
+        "An act I own"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B109",
+      "start": 4912,
       "end": 4923.882667,
-      "title": "Later recording retains previously published cues",
+      "title": "Closing seconds without reliable transcript",
       "status": "unreviewed"
     }
   ]

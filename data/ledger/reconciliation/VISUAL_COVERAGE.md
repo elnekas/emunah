@@ -339,7 +339,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
 - [ ] `T31` — 31 linked scenes across the runtime; 9 windows still open
 - [ ] `T32` — 48 linked scenes across the runtime; 6 windows still open
-- [ ] `T33` — 63 linked scenes through 57:14; remainder open
+- [ ] `T33` — 84 linked scenes across the runtime; uncertain discussion held
 - [ ] `T34` — needs full spoken-order audit
 - [ ] `T35` — needs full spoken-order audit
 - [ ] `T36` — needs full spoken-order audit
@@ -451,3 +451,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - Extended T33 to original 2434.33 s (40:34): 21 more scenes, 43 total. The bowling/piano contrast reuses the A10 limit figure. The sea-in-a-bottle comparison uses A08 §6 for the souvenir and §3 for connection to its source. Distinguish closeness by likeness from travel to a place. No new audio, no new attributed quotations; the later cues remain available.
 
 - Extended T33 to original 3434.33 s (57:14): 20 additional scenes, 63 total. The sequence distinguishes dependent creation from the impossibility of granting independence, then uses the bread-of-shame story as a teaching parable, not an exact oral source citation. Keep the last part's prior cues available. No audio changes.
+
+- Reviewed the final stretch of T33: 21 additional scenes, 84 total. A03 §7 illustrates the branching book at original 4496.33 s; A06 separates changed position from changed plan. Health, hardship, the Exodus attribution, and later reincarnation discussion remain open. No audio changes.
