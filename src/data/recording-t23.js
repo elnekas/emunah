@@ -2,7 +2,7 @@ export const t23Film = {
   "sourceKey": "T23",
   "language": "es",
   "duration": 3316.05,
-  "reviewedThrough": 1016.2,
+  "reviewedThrough": 1799.19,
   "beats": [
     {
       "id": "T23-B01",
@@ -340,8 +340,331 @@ export const t23Film = {
     {
       "id": "T23-B24",
       "start": 1016.2,
+      "end": 1045.54,
+      "title": "El mar vuelve a aparecer como una primera imagen de amplitud",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "Lo físico que sí vemos",
+        "La amplitud que nos cuesta imaginar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B25",
+      "start": 1045.54,
+      "end": 1063.9,
+      "title": "La comparación de la Torá con el agua que baja: falta una ilustración propia",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B26",
+      "start": 1063.9,
+      "end": 1094.11,
+      "title": "La mesa se reconoce por sus bordes; el agua no conserva la misma forma",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "Mesa y árbol: forma reconocible",
+        "Agua: forma del recipiente"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B27",
+      "start": 1094.11,
+      "end": 1133.34,
+      "title": "Un vaso no es sólo su material: importa qué forma le permite contener",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "El material del vaso",
+        "La forma que permite usarlo"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T23-B28",
+      "start": 1133.34,
+      "end": 1170.28,
+      "title": "El agua toma la forma del recipiente, a diferencia del vaso",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "Un mismo líquido",
+        "Un contorno que cambia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B29",
+      "start": 1170.28,
+      "end": 1203.75,
+      "title": "La pregunta de por qué el agua sirve para dos imágenes tan distintas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B30",
+      "start": 1203.75,
+      "end": 1273.35,
+      "title": "El mar es el primer peldaño, no el último",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "Un horizonte sin orilla visible",
+        "Una primera manera de pensar lo ilimitado"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T23-B31",
+      "start": 1273.35,
+      "end": 1289.11,
+      "title": "Breve comentario sobre el tinte del tejelet",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B32",
+      "start": 1289.11,
+      "end": 1314.42,
+      "title": "Tejelet, mar, cielo y Trono: fuente identificada; falta su diagrama",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B33",
+      "start": 1314.42,
+      "end": 1339.24,
+      "title": "La escalera cambia aquello a lo que prestamos atención",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 8,
+      "canonicalHeading": "Distinguiendo reinos: el físico, el espiritual y la Fuente Divina",
+      "concept": "A07.s8",
+      "labels": [
+        "Una imagen sensible como punto de partida",
+        "La Fuente no es otro objeto físico"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B34",
+      "start": 1339.24,
+      "end": 1373.52,
+      "title": "No es lo mismo tener agua que estar frente al mar",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 2,
+      "canonicalHeading": "El océano: Nuestro primer vistazo a lo infinito",
+      "concept": "A12.s2",
+      "labels": [
+        "Agua a escala de un objeto",
+        "El agua del mar como horizonte"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B35",
+      "start": 1373.52,
+      "end": 1406.34,
+      "title": "Una botella de agua salada no reproduce la experiencia del mar",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "A08.s6",
+      "labels": [
+        "Un recuerdo que se puede llevar",
+        "La inmensidad que no cabe en la botella"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B36",
+      "start": 1406.34,
+      "end": 1437.55,
+      "title": "Mitzrayim interrumpe la subida al mostrar una orilla donde parecía no haberla",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 1,
+      "canonicalHeading": "Los estrechos del alma: Metzar Yam",
+      "concept": "A12.s1",
+      "labels": [
+        "Empezar a imaginar apertura",
+        "Ver sólo el límite que aparece"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B37",
+      "start": 1437.55,
+      "end": 1456.74,
+      "title": "El Faraón convierte los límites en una explicación de todo",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 3,
+      "canonicalHeading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+      "concept": "A12.s3",
+      "labels": [
+        "Algunas cosas tienen límites",
+        "Suponer que eso es todo lo que existe"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B38",
+      "start": 1456.74,
+      "end": 1484.28,
+      "title": "«Mi río es mío y yo me hice»: la pretensión de autosuficiencia",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 3,
+      "canonicalHeading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+      "concept": "A12.s3",
+      "labels": [
+        "Apropiarse de lo que sostiene",
+        "Borrar la dependencia de quien recibe"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T23-B39",
+      "start": 1484.28,
+      "end": 1522.17,
+      "title": "La emuná permite notar que recibimos a cada momento",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "A05.s8",
+      "labels": [
+        "Cada aliento parece un hecho aislado",
+        "La vida se recibe de forma continua"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B40",
+      "start": 1522.17,
+      "end": 1552.07,
+      "title": "La comparación entre toda una fortuna y un poco más de vida",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 7,
+      "canonicalHeading": "El regalo de la existencia",
+      "concept": "A05.s7",
+      "labels": [
+        "Dinero que se puede contar",
+        "Tiempo de vida que no se puede reemplazar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B41",
+      "start": 1552.07,
+      "end": 1620.07,
+      "title": "Una interrupción vuelve visibles capacidades que dábamos por hechas",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 7,
+      "canonicalHeading": "El regalo de la existencia",
+      "concept": "A05.s7",
+      "labels": [
+        "Un acto que parece automático",
+        "Notarlo cuando deja de estar disponible"
+      ],
+      "kind": "relationship"
+    },
+    {
+      "id": "T23-B42",
+      "start": 1620.07,
+      "end": 1668.91,
+      "title": "La atención se estrecha cuando todo se mide desde lo que falta",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 3,
+      "canonicalHeading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+      "concept": "A12.s3",
+      "labels": [
+        "Lo que sostiene la vida",
+        "Lo único que ocupa la mirada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B43",
+      "start": 1668.91,
+      "end": 1738.99,
+      "title": "El Egipto interior puede volver invisible un bien que sigue presente",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 1,
+      "canonicalHeading": "Los estrechos del alma: Metzar Yam",
+      "concept": "A12.s1",
+      "labels": [
+        "El bien no se ha ido",
+        "El campo de visión se ha estrechado"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B44",
+      "start": 1738.99,
+      "end": 1746.18,
+      "title": "Alusión breve a la estatura del Faraón, sin verificar",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B45",
+      "start": 1746.18,
+      "end": 1761.14,
+      "title": "Dos ilusiones juntas: todo tiene límite, pero yo no dependo de nadie",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 3,
+      "canonicalHeading": "La doble ilusión del Faraón: La arquitectura de la limitación",
+      "concept": "A12.s3",
+      "labels": [
+        "Reducir el mundo a sus límites",
+        "Afirmar que el yo no necesita a nadie"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B46",
+      "start": 1761.14,
+      "end": 1799.19,
+      "title": "El chiste del estacionamiento: pedir ayuda y luego atribuirse el resultado",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "A05.s8",
+      "labels": [
+        "Antes: no encuentro salida",
+        "Después: «yo me arreglé»"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B47",
+      "start": 1799.19,
       "end": 3316.05,
-      "title": "El resto de la clase conserva las escenas anteriores",
+      "title": "La segunda parte conserva las escenas anteriores",
       "status": "unreviewed"
     }
   ]

@@ -329,7 +329,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T20` — needs full spoken-order audit
 - [ ] `T21` — needs full spoken-order audit
 - [ ] `T22` — spoken-order draft: 27 identified teaching scenes
-- [ ] `T23` — 19 linked scenes through 16:56; remainder open
+- [ ] `T23` — 37 linked scenes through 29:59; remainder open
 - [ ] `T24` — 66 linked scenes through the full runtime; exact citations and flagged passages still open
 - [ ] `T25` — needs full spoken-order audit
 - [ ] `T26` — needs full spoken-order audit
@@ -463,3 +463,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T23: The Torah as a blueprint and the inner meaning of Egypt
 - The first 19 teaching scenes follow the original through 1016.2 s (16:56). A11 maps person, cosmos and Torah; the plumbing example illustrates how the blueprint helps diagnose what cannot be seen. A12 shows a strait against the open horizon and the way harder work crowds out reflection. A16 and A09 illustrate the teacher’s symbolic and ethical readings without turning the aside into a general rule. Three passages are held; prior cues remain after the cutoff. No audio changes or new exact oral attributions.
+
+- Extended T23 to 1799.19 s (29:59), adding 18 scenes (37 total). The outline of a vessel gives fluid a local shape; looking across the sea suggests, rather than proves, boundlessness. The bottled-water comparison, far shore, Pharaoh’s posture of self-sufficiency, and parking parable follow the recording. Menachot 43b:13 (paraphrase of tekhelet → sea → sky → Throne) and Ezekiel 29:3 (Pharaoh’s phrase) have timed references; the water/Torah contrast and tekhelet sequence need their own visuals. No audio changes. The remainder keeps older cues.
