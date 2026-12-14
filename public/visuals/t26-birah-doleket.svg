@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" role="img" aria-label="The same palace with illuminated windows and with fire above the roof">
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#18283b"/><stop offset="1" stop-color="#48566b"/></linearGradient><linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fbd486"/><stop offset=".64" stop-color="#d66a50"/><stop offset="1" stop-color="#913c42"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffdb88" stop-opacity=".75"/><stop offset="1" stop-color="#ffdb88" stop-opacity="0"/></radialGradient><g id="palace"><path fill="#d1a985" stroke="#252c3a" stroke-width="4" d="M0 140V37h32V7h18v20h16V7h18v20h18V7h18v60h87V35h36V7h20v20h16V7h20v20h16V7h18v133z"/><path fill="#b48a6e" d="M113 80h104v60H113z"/><path fill="#324052" d="M149 140v-33a16 16 0 0 1 32 0v33z"/><path fill="#443d48" d="M48 52h15v43H48zm30 0h15v43H78zm173 0h15v43h-15zm30 0h15v43h-15z"/><path fill="none" stroke="#8f705d" stroke-width="2" d="M2 110h129m64 0h135M0 125h137m56 0h140M8 75h25m269 0h26"/></g></defs>
+<rect width="800" height="690" rx="38" fill="#f2e6d3"/>
+<rect x="30" y="30" width="740" height="298" rx="24" fill="url(#sky)"/>
+<rect x="30" y="362" width="740" height="298" rx="24" fill="url(#sky)"/>
+<g fill="#e5cba6" opacity=".7"><circle cx="100" cy="78" r="2"/><circle cx="170" cy="103" r="3"/><circle cx="686" cy="105" r="2"/><circle cx="611" cy="73" r="4"/><circle cx="704" cy="142" r="3"/></g>
+<path d="M31 265q155-48 373 19 197-71 365-19v42a20 20 0 0 1-20 20H53a22 22 0 0 1-22-22z" fill="#5a5460"/>
+<path d="M31 598q155-48 373 19 197-71 365-19v42a20 20 0 0 1-20 20H53a22 22 0 0 1-22-22z" fill="#5a5460"/>
+<use href="#palace" x="235" y="117"/><use href="#palace" x="235" y="449"/>
+<g fill="url(#glow)"><circle cx="296" cy="190" r="70"/><circle cx="520" cy="190" r="80"/><circle cx="400" cy="228" r="60"/></g>
+<path fill="#fbd992" d="M283 173h15v38h-15zm30 0h15v38h-15zm173 0h15v38h-15zm30 0h15v38h-15z"/>
+<path fill="url(#fire)" d="M350 529c-20-19 11-36-1-55 20 10 23 8 25-17 2-21 25-26 21-62 22 15 23 52 15 68 16-9 20-23 19-38 20 22 5 41 17 49 8-8 13-23 12-31 27 43 6 80-7 85z"/>
+<g fill="#f4b075"><circle cx="352" cy="447" r="4"/><circle cx="424" cy="412" r="5"/><circle cx="467" cy="429" r="3"/><circle cx="407" cy="386" r="3"/></g><path stroke="#bc9d85" stroke-width="3" d="M360 345h80"/>
+</svg>
