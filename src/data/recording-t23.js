@@ -2,7 +2,7 @@ export const t23Film = {
   "sourceKey": "T23",
   "language": "es",
   "duration": 3316.05,
-  "reviewedThrough": 1799.19,
+  "reviewedThrough": 2608.57,
   "beats": [
     {
       "id": "T23-B01",
@@ -663,8 +663,365 @@ export const t23Film = {
     {
       "id": "T23-B47",
       "start": 1799.19,
+      "end": 1837.47,
+      "title": "El primer encuentro con el límite",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 4,
+      "canonicalHeading": "El encuentro infantil con la limitación",
+      "concept": "A12.s4",
+      "labels": [
+        "Un mundo que parece abierto",
+        "Una frontera imprevista"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B48",
+      "start": 1837.47,
+      "end": 1859.32,
+      "title": "El sueño de ser astronauta",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 4,
+      "canonicalHeading": "El encuentro infantil con la limitación",
+      "concept": "A12.s4",
+      "labels": [
+        "Un sueño todavía sin mapa",
+        "El mundo parece abierto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B49",
+      "start": 1859.32,
+      "end": 1899.3,
+      "title": "De una dificultad a un veredicto",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 5,
+      "canonicalHeading": "El peso de los nombres y la fragilidad de la visión",
+      "concept": "A12.s5",
+      "labels": [
+        "Aprender matemáticas cuesta",
+        "Una dificultad no define el futuro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B50",
+      "start": 1899.3,
+      "end": 1938.53,
+      "title": "La esperanza encuentra una frontera",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 4,
+      "canonicalHeading": "El encuentro infantil con la limitación",
+      "concept": "A12.s4",
+      "labels": [
+        "Lo que imaginaba posible",
+        "Lo que el mundo le exige"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B51",
+      "start": 1938.53,
+      "end": 1982.71,
+      "title": "Cuando el miedo toma el mando",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 4,
+      "canonicalHeading": "El encuentro infantil con la limitación",
+      "concept": "A12.s4",
+      "labels": [
+        "Cuidar y orientar el cuerpo",
+        "Cederle el mando al límite"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B52",
+      "start": 1982.71,
+      "end": 2034.9,
+      "title": "Yosef: el soñador dentro de la familia",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Un ideal que abre posibilidades",
+        "Los hermanos lo ven como amenaza"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B53",
+      "start": 2034.9,
+      "end": 2058.35,
+      "title": "Ejemplo escolar no ilustrado",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B54",
+      "start": 2058.35,
+      "end": 2103.63,
+      "title": "El pozo y lo que tratamos de enterrar",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "El pozo del relato",
+        "En la lectura interior, esconder el ideal"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B55",
+      "start": 2103.63,
+      "end": 2145.79,
+      "title": "Encajar a cambio de pasar desapercibido",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "El atractivo de la limitación",
+      "concept": "A12.s7",
+      "labels": [
+        "El temor a llamar la atención",
+        "La seguridad de hacer lo esperado"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B56",
+      "start": 2145.79,
+      "end": 2177.48,
+      "title": "De representar un papel a creérselo",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la autoidentificación",
+      "concept": "A12.s8",
+      "labels": [
+        "«Ya soy grande»",
+        "El papel empieza a sentirse como el yo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B57",
+      "start": 2177.48,
+      "end": 2204.69,
+      "title": "El que fue arrojado al pozo llega a gobernar",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Los hermanos lo apartan",
+        "Yosef termina al frente de Egipto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B58",
+      "start": 2204.69,
+      "end": 2260.05,
+      "title": "Ejemplos de reactividad sin ilustrar",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B59",
+      "start": 2260.05,
+      "end": 2283.46,
+      "title": "Gobernar Egipto sin hacer de Egipto la propia identidad",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Gobernar un lugar",
+        "No pertenecerle por dentro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B60",
+      "start": 2283.46,
+      "end": 2318.72,
+      "title": "La hambruna cambia el camino de los hermanos",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Ya no hay sustento en casa",
+        "Buscan grano en Egipto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B61",
+      "start": 2318.72,
+      "end": 2360.88,
+      "title": "Reflexión sin explicación clínica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T23-B62",
+      "start": 2360.88,
+      "end": 2381.04,
+      "title": "Cuando una salida difícil parece una derrota",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "La crisis estrecha las opciones",
+        "Confundir el momento con lo que uno es"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B63",
+      "start": 2381.04,
+      "end": 2412.16,
+      "title": "El hermano rechazado termina sosteniéndolos",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Lo que temían encontrar",
+        "Quien les da sustento"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B64",
+      "start": 2412.16,
+      "end": 2428.59,
+      "title": "La crisis desarma la certeza de los hermanos",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 6,
+      "canonicalHeading": "Yosef y sus hermanos: El exilio del soñador",
+      "concept": "A12.s6",
+      "labels": [
+        "Creían haber neutralizado el peligro",
+        "Ahora deben pedir ayuda allí"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B65",
+      "start": 2428.59,
+      "end": 2468.55,
+      "title": "Un revés cotidiano no es lo mismo que un derrumbe",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 1,
+      "canonicalHeading": "El colapso del yo construido",
+      "concept": "A13.s1",
+      "labels": [
+        "Un contratiempo tiene una salida conocida",
+        "Una crisis exige volver a orientarse"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B66",
+      "start": 2468.55,
+      "end": 2497.39,
+      "title": "La comodidad le da atractivo al límite",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "El atractivo de la limitación",
+      "concept": "A12.s7",
+      "labels": [
+        "Un refugio ofrecido en la crisis",
+        "Quedarse por la seguridad de lo conocido"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B67",
+      "start": 2497.39,
+      "end": 2520.39,
+      "title": "Por qué cuesta salir de lo que al principio protegió",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "El atractivo de la limitación",
+      "concept": "A12.s7",
+      "labels": [
+        "Acogida y lugar propio",
+        "Lo cómodo puede acabar por retenerte"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B68",
+      "start": 2520.39,
+      "end": 2550.65,
+      "title": "De «me equivoqué» a «así soy»",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la autoidentificación",
+      "concept": "A12.s8",
+      "labels": [
+        "Reconocer una conducta",
+        "Convertirla en una identidad"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B69",
+      "start": 2550.65,
+      "end": 2582.18,
+      "title": "La voz del impulso se confunde con el yo",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 8,
+      "canonicalHeading": "La arquitectura de la autoidentificación",
+      "concept": "A12.s8",
+      "labels": [
+        "Primero se oye como algo externo",
+        "Luego se confunde con la propia voz"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B70",
+      "start": 2582.18,
+      "end": 2608.57,
+      "title": "La trampa cambia de forma",
+      "status": "mapped",
+      "lesson": "A12",
+      "ordinal": 7,
+      "canonicalHeading": "El atractivo de la limitación",
+      "concept": "A12.s7",
+      "labels": [
+        "Primero ofrece comodidad",
+        "Después no deja tiempo para advertirla"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T23-B71",
+      "start": 2608.57,
       "end": 3316.05,
-      "title": "La segunda parte conserva las escenas anteriores",
+      "title": "El tramo final conserva las escenas anteriores",
       "status": "unreviewed"
     }
   ]
