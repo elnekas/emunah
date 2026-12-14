@@ -337,9 +337,9 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T28` — needs full spoken-order audit
 - [ ] `T29` — chronological diagram map published; three discussion windows remain flagged
 - [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
-- [ ] `T31` — needs full spoken-order audit
-- [ ] `T32` — needs full spoken-order audit
-- [ ] `T33` — opening reviewed through 24:29; remainder open
+- [ ] `T31` — 31 linked scenes across the runtime; 9 windows still open
+- [ ] `T32` — 48 linked scenes across the runtime; 6 windows still open
+- [ ] `T33` — 43 linked scenes through 40:34; remainder open
 - [ ] `T34` — needs full spoken-order audit
 - [ ] `T35` — needs full spoken-order audit
 - [ ] `T36` — needs full spoken-order audit
@@ -447,3 +447,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 ### T33: The Gift of Existence and the Work of Choosing
 - Reviewed the opening through original 1469.06 s (24:29). 22 scene intervals link A02 §4, A04 §§1/3/7, A05 §§1/3/5/6 and A07 §§2/3/5/6. The progression follows the domino example, the independence of the sustaining source, the parts and stages involved in seeing, and the difference between a copyable landmark and absolute unity.
 - Hold the naming discussion, brute-fact distinction and closing questions for further review. The tail retains previously published timings and is not counted as reviewed. No audio edit or new timed Torah attribution.
+
+- Extended T33 to original 2434.33 s (40:34): 21 more scenes, 43 total. The bowling/piano contrast reuses the A10 limit figure. The sea-in-a-bottle comparison uses A08 §6 for the souvenir and §3 for connection to its source. Distinguish closeness by likeness from travel to a place. No new audio, no new attributed quotations; the later cues remain available.

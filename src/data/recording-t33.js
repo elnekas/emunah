@@ -2,7 +2,7 @@ export const t33Film = {
   "sourceKey": "T33",
   "language": "en",
   "duration": 4923.882667,
-  "reviewedThrough": 1469.06,
+  "reviewedThrough": 2434.33,
   "beats": [
     {
       "id": "T33-B01",
@@ -406,6 +406,350 @@ export const t33Film = {
     {
       "id": "T33-B29",
       "start": 1469.06,
+      "end": 1480.6,
+      "title": "A mastered skill is not potential just because it is quiet",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 7,
+      "canonicalHeading": "Divine Will as Complete from the Outset",
+      "concept": "A04.s7",
+      "labels": [
+        "Mastered musician",
+        "No note being played"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B30",
+      "start": 1480.6,
+      "end": 1510.3,
+      "title": "Creating is not a way for the Creator to develop a capacity",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 1,
+      "canonicalHeading": "The Absolute Self-Sufficiency of Hashem",
+      "concept": "A08.s1",
+      "labels": [
+        "Potential developing",
+        "Completeness not acquired"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B31",
+      "start": 1510.3,
+      "end": 1539.44,
+      "title": "What appears is a limited expression of what is already complete",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "Revelation as a Filtered Expression",
+      "concept": "A02.s4",
+      "labels": [
+        "Fully formed wisdom",
+        "An expression that can be received"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B32",
+      "start": 1539.44,
+      "end": 1570.63,
+      "title": "An expression does not fill a lack in the source",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 1,
+      "canonicalHeading": "The Absolute Self-Sufficiency of Hashem",
+      "concept": "A08.s1",
+      "labels": [
+        "No need to become complete",
+        "Creation is not a remedy"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B33",
+      "start": 1570.63,
+      "end": 1613.49,
+      "title": "Being outside time is not spending an endless time waiting",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Beyond Sequential Temperament",
+      "concept": "A04.s5",
+      "labels": [
+        "A long succession",
+        "No succession in the source"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B34",
+      "start": 1613.49,
+      "end": 1655.94,
+      "title": "Will determines what portion is expressed",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "The Architecture of Divine Will",
+      "concept": "A10.s4",
+      "labels": [
+        "Capacity",
+        "Will",
+        "Measured expression"
+      ],
+      "kind": "chain"
+    },
+    {
+      "id": "T33-B35",
+      "start": 1655.94,
+      "end": 1711.49,
+      "title": "A bowling ball releases force; a pianist restrains it into music",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Limits can give form rather than merely deprive.",
+      "concept": "A10.s5",
+      "labels": [
+        "Force dispersed on impact",
+        "Selected pressure and timing"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B36",
+      "start": 1711.49,
+      "end": 1787.42,
+      "title": "Removing a limit does not tell us what the unlimited looks like",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 3,
+      "canonicalHeading": "Defining the Infinite: The Danger of Finite Terms",
+      "concept": "A02.s3",
+      "labels": [
+        "A known limit",
+        "Reject the limit, not invent an image"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B37",
+      "start": 1787.42,
+      "end": 1811.99,
+      "title": "A character cannot search its scene for the author",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "The Search for the Creator: A Fundamental Error",
+      "concept": "A02.s2",
+      "labels": [
+        "Within the story",
+        "The one making the story possible"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B38",
+      "start": 1811.99,
+      "end": 1829.05,
+      "title": "Classroom pause before the next argument",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T33-B39",
+      "start": 1829.05,
+      "end": 1851.29,
+      "title": "Creating is described from the receiver’s good, not the Giver’s need",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "Creation is for the recipient's good.",
+      "concept": "A08.s2",
+      "labels": [
+        "No lack in the Giver",
+        "A recipient able to benefit"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B40",
+      "start": 1851.29,
+      "end": 1889.19,
+      "title": "Can an unlimited good be received as a separate portion?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "The good at its source",
+        "The capacity of a receiver"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B41",
+      "start": 1889.19,
+      "end": 1943.37,
+      "title": "Souvenir water is not the sea",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "The Bread of Shame: Why Free Gifts Can Feel Empty",
+      "concept": "A08.s6",
+      "labels": [
+        "Tinted water in a bottle",
+        "Encounter with the actual sea"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B42",
+      "start": 1943.37,
+      "end": 1979.46,
+      "title": "A receiver has a beginning and depends on its source",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependence Without Divinization",
+      "concept": "A02.s8",
+      "labels": [
+        "A creature given a beginning",
+        "A bounded existence that depends"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B43",
+      "start": 1979.46,
+      "end": 1998.84,
+      "title": "Making room lets a bounded being exist",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 3,
+      "canonicalHeading": "A finite world requires measured revelation.",
+      "concept": "A10.s3",
+      "labels": [
+        "A setting prepared for life",
+        "A being with its own limits"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B44",
+      "start": 1998.84,
+      "end": 2074.57,
+      "title": "A finite allotment and access to its source are different",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "One allotment received",
+        "Connection to the source"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B45",
+      "start": 2074.57,
+      "end": 2097.45,
+      "title": "An open bottle in the sea is in contact with more than its contents",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "The sea cannot fit inside",
+        "The container can open to the sea"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B46",
+      "start": 2097.45,
+      "end": 2171.85,
+      "title": "Devikut means connection, not carrying off a copy",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "A bounded copy",
+        "Ongoing connection"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B47",
+      "start": 2171.85,
+      "end": 2272.86,
+      "title": "Closeness is not a trip to the place that makes places possible",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Living Within the Infinite Space of Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Distances within a place",
+        "Not a distance to the source of place"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B48",
+      "start": 2272.86,
+      "end": 2326.95,
+      "title": "We encounter what the source does, not the source as an object",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "The Vocabulary of Action Versus Essence",
+      "concept": "A04.s2",
+      "labels": [
+        "Actions we can encounter",
+        "Essence not grasped directly"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B49",
+      "start": 2326.95,
+      "end": 2389.12,
+      "title": "Friends show what it means to come closer without moving",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "Shared outlook and practice",
+        "Likeness rather than geographic distance"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B50",
+      "start": 2389.12,
+      "end": 2434.33,
+      "title": "Difference can attract; common ground gives a relationship somewhere to grow",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "The Highest Good is Closeness and Likeness to the Giver, Not Endless Passive Pleasure",
+      "concept": "A08.s3",
+      "labels": [
+        "Attraction is not yet closeness",
+        "The common ground that supports a bond"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T33-B51",
+      "start": 2434.33,
       "end": 4923.882667,
       "title": "Later recording retains previously published cues",
       "status": "unreviewed"
