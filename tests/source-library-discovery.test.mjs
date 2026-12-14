@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {libraryPath, linkedLessons, sourcesForLesson} from '../src/data/source-library.js';
 
-test('classes with substantial A16 and A18 applications appear in both catalogue directions', () => {
+test('classes with substantial lesson material appear in both catalogue directions', () => {
   for (const [lesson, source] of [
+    ['A08', 'T24'],
     ['A16', 'EMU-NATIVE-2026-11-04-R37'],
     ['A18', 'EMU-NATIVE-2026-07-27-R22'],
   ]) {
