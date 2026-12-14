@@ -330,7 +330,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T21` — needs full spoken-order audit
 - [ ] `T22` — spoken-order draft: 27 identified teaching scenes
 - [ ] `T23` — needs full spoken-order audit
-- [ ] `T24` — 25 linked scenes through 20:17; remainder open
+- [ ] `T24` — 51 linked scenes through 36:05; remainder open
 - [ ] `T25` — needs full spoken-order audit
 - [ ] `T26` — needs full spoken-order audit
 - [ ] `T27` — needs full spoken-order audit
@@ -456,3 +456,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T24: Panim, the portable sanctuary, and the two sets of tablets
 - First 25 teaching scenes through original 1216.62 s (20:17). Same-language A14 §2 and A15 §§1–5 show the difference between direct encounter and seeing an essence, the threshold of waiting, the keruvim parallel, and the broken and second tablets. Traditional chronology, disputed interpretive details, and noisy student exchanges are held without claiming attribution. Existing timing remains after the cutoff. No audio changes.
+
+- T24: 26 additional teaching scenes (51 total) through original 2165 s (36:05). The garment points to a role without exhausting the person (A15 §5); the imagined character cannot find its author by searching its world (A15 §7); the canceled flight demonstrates recognizing effects in retrospect (A15 §8). A15 §§9–10 show sustaining another and leaving room to return. This pass does not assign causes to hardship, promise liturgical outcomes, or assert exact textual attributions. The following section retains earlier cues.

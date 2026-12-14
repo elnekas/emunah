@@ -2,7 +2,7 @@ export const t24Film = {
   "sourceKey": "T24",
   "language": "es",
   "duration": 2708.84,
-  "reviewedThrough": 1216.62,
+  "reviewedThrough": 2165,
   "beats": [
     {
       "id": "T24-B01",
@@ -467,6 +467,472 @@ export const t24Film = {
     {
       "id": "T24-B34",
       "start": 1216.62,
+      "end": 1242.75,
+      "title": "El honor se expresa en cómo tratamos a una persona",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 5,
+      "canonicalHeading": "Panim y Kavod: Esencia y Expresión",
+      "concept": "A15.s5",
+      "labels": [
+        "Una cualidad interna",
+        "Un trato visible"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B35",
+      "start": 1242.75,
+      "end": 1295.6,
+      "title": "Una vestimenta puede mostrar el cargo, no agotar a la persona",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 5,
+      "canonicalHeading": "Panim y Kavod: Esencia y Expresión",
+      "concept": "A15.s5",
+      "labels": [
+        "Lo que se ve",
+        "Lo que no se ve"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B36",
+      "start": 1295.6,
+      "end": 1316.92,
+      "title": "Una señal permite reconocer antes de conocer a fondo",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 5,
+      "canonicalHeading": "Panim y Kavod: Esencia y Expresión",
+      "concept": "A15.s5",
+      "labels": [
+        "Insignia reconocible",
+        "Cargo que indica"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B37",
+      "start": 1316.92,
+      "end": 1336.9,
+      "title": "Moshe pide ver hacia dónde va el relato, no un dato aislado",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 6,
+      "canonicalHeading": "La visibilidad de la soberanía divina",
+      "concept": "A15.s6",
+      "labels": [
+        "Reconocer un hecho",
+        "Entender lo que lo guía"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B38",
+      "start": 1336.9,
+      "end": 1364.85,
+      "title": "Tradición sobre la visión de Adam; referencia exacta sin verificar",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B39",
+      "start": 1364.85,
+      "end": 1378.45,
+      "title": "Ver el propósito no es sumar más predicciones",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 6,
+      "canonicalHeading": "La visibilidad de la soberanía divina",
+      "concept": "A15.s6",
+      "labels": [
+        "Hechos futuros",
+        "Una dirección que los ordena"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B40",
+      "start": 1378.45,
+      "end": 1413.65,
+      "title": "El rango es una señal de capacidad, no la capacidad misma",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 5,
+      "canonicalHeading": "Panim y Kavod: Esencia y Expresión",
+      "concept": "A15.s5",
+      "labels": [
+        "Señal externa",
+        "Facultad que señala"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B41",
+      "start": 1413.65,
+      "end": 1427.66,
+      "title": "La petición pregunta qué revela el destino del mundo",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 6,
+      "canonicalHeading": "La visibilidad de la soberanía divina",
+      "concept": "A15.s6",
+      "labels": [
+        "Acontecimientos separados",
+        "Su sentido en conjunto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B42",
+      "start": 1427.66,
+      "end": 1451.88,
+      "title": "El relato no puede contener completo a quien lo imagina",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 7,
+      "canonicalHeading": "Perspectiva más allá del participante",
+      "concept": "A15.s7",
+      "labels": [
+        "Personaje dentro del mundo",
+        "El punto de vista que lo sostiene"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B43",
+      "start": 1451.88,
+      "end": 1473.03,
+      "title": "Breve intercambio antes del ejemplo",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B44",
+      "start": 1473.03,
+      "end": 1491.17,
+      "title": "El personaje recibe un mundo entero en el que actuar",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 7,
+      "canonicalHeading": "Perspectiva más allá del participante",
+      "concept": "A15.s7",
+      "labels": [
+        "El espacio imaginado",
+        "Quien le da existencia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B45",
+      "start": 1491.17,
+      "end": 1510.15,
+      "title": "Buscar en un mapa más grande no cambia el nivel de la búsqueda",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 7,
+      "canonicalHeading": "Perspectiva más allá del participante",
+      "concept": "A15.s7",
+      "labels": [
+        "Piedra, árbol y universo",
+        "El autor no está en el mapa"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B46",
+      "start": 1510.15,
+      "end": 1534.82,
+      "title": "Ver desde fuera exigiría salir de la condición del personaje",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 7,
+      "canonicalHeading": "Perspectiva más allá del participante",
+      "concept": "A15.s7",
+      "labels": [
+        "Mirada del participante",
+        "Perspectiva que no puede ocupar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B47",
+      "start": 1534.82,
+      "end": 1574.84,
+      "title": "Las señales pueden comunicar sin revelar toda la perspectiva",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 5,
+      "canonicalHeading": "Panim y Kavod: Esencia y Expresión",
+      "concept": "A15.s5",
+      "labels": [
+        "Indicios accesibles",
+        "Una mirada íntegra no disponible"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B48",
+      "start": 1574.84,
+      "end": 1621.5,
+      "title": "La respuesta cambia la pregunta hacia los atributos de compasión",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Ver todo el desenlace",
+        "Aprender cómo se sostiene la relación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B49",
+      "start": 1621.5,
+      "end": 1660.84,
+      "title": "Interpretación amplia del sufrimiento; no se asignan causas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B50",
+      "start": 1660.84,
+      "end": 1706.02,
+      "title": "Después de un derrumbe, Moshe pregunta adónde conduce la historia",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 6,
+      "canonicalHeading": "La visibilidad de la soberanía divina",
+      "concept": "A15.s6",
+      "labels": [
+        "La meta parecía cerca",
+        "La pregunta por el rumbo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B51",
+      "start": 1706.02,
+      "end": 1754.24,
+      "title": "La clase contrasta control visible con una manera de responder",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Mostrar dominio",
+        "Sostener y responder"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B52",
+      "start": 1754.24,
+      "end": 1782.74,
+      "title": "Dar fuerza no implica aprobar cómo la usa quien la recibe",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "La fuerza sigue llegando",
+        "El uso puede contrariar al dador"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B53",
+      "start": 1782.74,
+      "end": 1802.88,
+      "title": "La misericordia deja abierto el regreso",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 10,
+      "canonicalHeading": "Rachamim: El corazón interior del amor divino",
+      "concept": "A15.s10",
+      "labels": [
+        "Sostener a la persona",
+        "Dar tiempo para volver"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B54",
+      "start": 1802.88,
+      "end": 1845.82,
+      "title": "Imitar la compasión es practicarla, no sólo nombrarla",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "Conocer un atributo",
+        "Actuar con él"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B55",
+      "start": 1845.82,
+      "end": 1881.39,
+      "title": "Discusión de liturgia y perdón; no se resume como una garantía",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B56",
+      "start": 1881.39,
+      "end": 1902.75,
+      "title": "Pausa breve antes de retomar el relato",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T24-B57",
+      "start": 1902.75,
+      "end": 1921.16,
+      "title": "La clase distingue reconocer al Dador de saber lo que viene",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 6,
+      "canonicalHeading": "La visibilidad de la soberanía divina",
+      "concept": "A15.s6",
+      "labels": [
+        "Qué se revela",
+        "Un desenlace que no se adelanta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B58",
+      "start": 1921.16,
+      "end": 1939.94,
+      "title": "Alusión al nudo de los tefilín para comprobar en fuentes",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B59",
+      "start": 1939.94,
+      "end": 1957,
+      "title": "Mirar atrás permite leer la huella de un acontecimiento",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 8,
+      "canonicalHeading": "La sabiduría de mirar hacia atrás: Achorai",
+      "concept": "A15.s8",
+      "labels": [
+        "Mientras ocurre",
+        "Después, sus efectos"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B60",
+      "start": 1957,
+      "end": 1978.62,
+      "title": "Un vuelo cancelado sólo cambia de sentido al mirar lo que siguió",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 8,
+      "canonicalHeading": "La sabiduría de mirar hacia atrás: Achorai",
+      "concept": "A15.s8",
+      "labels": [
+        "Imprevisto",
+        "Consecuencia que no podía verse antes"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B61",
+      "start": 1978.62,
+      "end": 2023.19,
+      "title": "Reconocer una huella no permite predecir lo siguiente",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 8,
+      "canonicalHeading": "La sabiduría de mirar hacia atrás: Achorai",
+      "concept": "A15.s8",
+      "labels": [
+        "Atrás: indicios",
+        "Adelante: lo que aún no se sabe"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B62",
+      "start": 2023.19,
+      "end": 2037.21,
+      "title": "La compasión se presenta como una orientación interior",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "No conocer el final",
+        "Conocer cómo responder ahora"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B63",
+      "start": 2037.21,
+      "end": 2080.44,
+      "title": "Ejemplo personal de crisis; no se afirma causa ni desenlace",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T24-B64",
+      "start": 2080.44,
+      "end": 2112.8,
+      "title": "El participante no puede saltar al último capítulo",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 7,
+      "canonicalHeading": "Perspectiva más allá del participante",
+      "concept": "A15.s7",
+      "labels": [
+        "La escena actual",
+        "El desenlace fuera de vista"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B65",
+      "start": 2112.8,
+      "end": 2149.2,
+      "title": "Las tablas rotas plantean qué queda después de caer",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 4,
+      "canonicalHeading": "Las tablas rotas como recipiente de esperanza",
+      "concept": "A15.s4",
+      "labels": [
+        "Un momento elevado",
+        "Una ruptura real",
+        "La pregunta por seguir"
+      ],
+      "kind": "chain"
+    },
+    {
+      "id": "T24-B66",
+      "start": 2149.2,
+      "end": 2165,
+      "title": "En vez de anticipar el final, atender a la compasión en el presente",
+      "status": "mapped",
+      "lesson": "A15",
+      "ordinal": 9,
+      "canonicalHeading": "La lógica viva de la compasión",
+      "concept": "A15.s9",
+      "labels": [
+        "El final no revelado",
+        "La relación que sigue abierta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T24-B67",
+      "start": 2165,
       "end": 2708.84,
       "title": "La parte siguiente conserva las escenas anteriores",
       "status": "unreviewed"
