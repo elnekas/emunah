@@ -1,3 +1,4 @@
+import { t32Film } from "./recording-t32.js";
 import { t31Film } from "./recording-t31.js";
 import { t26Film } from "./recording-t26.js";
 import { t27Film } from "./recording-t27.js";
@@ -14,6 +15,7 @@ export const recordingFilms = {
   T29: t29Film,
   T30: t30Film,
   T31: t31Film,
+  T32: t32Film,
   "EMU-L26-R043": {sourceKey:"EMU-L26-R043",language:"es",duration:2611.456,beats:[
     {"start":0,"end":68.88,"title":"¿Cómo ponerle un límite al impulso?","status":"mapped","lesson":"A09","ordinal":7,"kind":"group","labels":["Deseo legítimo","Miedo a quedarse fuera","Elegir con calma"],"note":"La pregunta de la clase distingue una necesidad del modo inmediato de satisfacerla.","id":"EMU-L26-R043-B01","canonicalHeading":"El cuerpo y la Neshama requieren una amistad protectora y guiada","concept":"A09.s7"},
     {"start":68.88,"end":111.86,"title":"Prohibir, explicar o sustituir","status":"mapped","lesson":"A09","ordinal":7,"kind":"group","labels":["Un límite","Un motivo","Una alternativa"],"note":"Conversación de clase sobre cómo poner un límite sin convertir al cuerpo en enemigo.","id":"EMU-L26-R043-B02","canonicalHeading":"El cuerpo y la Neshama requieren una amistad protectora y guiada","concept":"A09.s7"},
