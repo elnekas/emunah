@@ -370,11 +370,8 @@ export const t31Film = {
       "start": 1220.08,
       "end": 1231.52,
       "title": "An imagined chair needs tools and material to become a real chair",
-      "status": "mapped",
-      "lesson": "A17",
-      "ordinal": 4,
-      "canonicalHeading": "The Architecture of Imagination: Harnessing Dimyon",
-      "concept": "A17.s4",
+      "status": "ledger-gap",
+      "concept": "T31.chair",
       "labels": [
         "Imagine the chair",
         "Tools and materials",

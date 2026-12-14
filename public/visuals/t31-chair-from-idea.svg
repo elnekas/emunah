@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">The imagined chair and the chair you can sit on</title><desc id="desc">A dashed chair floats on a drafting grid. Its lines lead across a workbench with boards and clamps into a finished, solid walnut chair.</desc>
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#cbc9e0" stroke-width="1"/></pattern><linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f8f5ff"/><stop offset=".48" stop-color="#faf5e9"/><stop offset="1" stop-color="#ead8b6"/></linearGradient><linearGradient id="wood" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e3ac63"/><stop offset="1" stop-color="#a05831"/></linearGradient>
+<g id="chair"><path d="M25 173l-2-150 18-9 90 31 5 111M25 45l109 35m-108 4 106 35M25 173l109-18 70 40-115 29zM25 175l-2 97m66-48-3 103m115-131-4 97m-63-136 3 90" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></defs>
+<rect x="12" y="12" width="976" height="596" rx="32" fill="url(#paper)" stroke="#d5c3a0" stroke-width="2"/>
+<path d="M28 55q0-26 26-26h410v561H54q-26 0-26-26z" fill="url(#grid)" opacity=".65"/>
+<path d="M75 393h198M101 152v233M65 175h182" fill="none" stroke="#9a96b7" opacity=".56" stroke-width="1.5"/>
+<use href="#chair" transform="translate(93 117) scale(1.03)" stroke="#564d82" stroke-width="5" stroke-dasharray="9 7"/>
+<path d="M282 338C330 338 332 309 373 309" fill="none" stroke="#62577f" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M367 301l13 8-13 8" fill="none" stroke="#62577f" stroke-width="3"/>
+<ellipse cx="478" cy="475" rx="157" ry="19" fill="#955d34" opacity=".12"/>
+<path d="M375 391l-2 78m186-79 2 76m-139-75-2 55m92-72 1 64" stroke="#76523c" stroke-width="10" stroke-linecap="round"/>
+<path d="M355 377l105-37 128 30-105 37z" fill="#dba472" stroke="#825835" stroke-width="3"/><path d="M355 377v13l128 30 105-38v-12l-105 37z" fill="#ac7246" stroke="#825835" stroke-width="3"/>
+<path d="M397 365l83-29 82 20-85 29z" fill="#f4cf92" stroke="#93613c" stroke-width="3"/>
+<path d="M403 371l74 17 85-29m-146 7 65-22m-45 25 65-22" fill="none" stroke="#996940" stroke-width="2"/>
+<path d="M425 348l31-40 14 11-32 39z" fill="#725143"/><path d="M443 307l17-18 27 22-14 16z" fill="#554e64" stroke="#38334d" stroke-width="3"/>
+<path d="M528 350v-39l-29 9m29 22-12 4" fill="none" stroke="#534665" stroke-width="7" stroke-linecap="round"/>
+<path d="M604 345c35 0 40-35 77-35" fill="none" stroke="#9b603c" stroke-width="3"/><path d="M674 302l13 8-13 8" fill="none" stroke="#9b603c" stroke-width="3"/>
+<ellipse cx="791" cy="491" rx="130" ry="27" fill="#955d34" opacity=".17"/>
+<g transform="translate(690 108) scale(1.1)">
+<use href="#chair" stroke="#774526" stroke-width="13"/><path d="M25 173l109-18 70 40-115 29z" fill="url(#wood)" stroke="#774526" stroke-width="5"/><path d="M37 174l98-16 62 37-105 25z" fill="#d99c56"/>
+<path d="M34 42l98 34v18L34 60zM34 84l99 31v18L34 102z" fill="url(#wood)" stroke="#774526" stroke-width="4"/><path d="M58 188l91-16m-68 30 91-18" stroke="#a15b33" stroke-width="2" opacity=".7"/>
+</g>
+<circle cx="192" cy="527" r="15" fill="#71648e"/><circle cx="478" cy="527" r="15" fill="#a37765"/><circle cx="806" cy="527" r="15" fill="#a05e38"/><path d="M213 527h244m42 0h285" stroke="#a89487" stroke-width="2" stroke-dasharray="5 6"/>
+</svg>
