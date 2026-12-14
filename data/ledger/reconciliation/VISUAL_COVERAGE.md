@@ -339,7 +339,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - [ ] `T30` — spoken-order visual map published; three discussion windows remain flagged
 - [ ] `T31` — needs full spoken-order audit
 - [ ] `T32` — needs full spoken-order audit
-- [ ] `T33` — needs full spoken-order audit
+- [ ] `T33` — opening reviewed through 24:29; remainder open
 - [ ] `T34` — needs full spoken-order audit
 - [ ] `T35` — needs full spoken-order audit
 - [ ] `T36` — needs full spoken-order audit
@@ -443,3 +443,7 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - The opening 1123.23 seconds have 18 original-clock teaching scenes linked to A12 §1 and §§4–8. The course imagery follows the class from the narrowed horizon to the pit, then from the reluctant descent to a place where belonging can feel like comfort. The wide framing and extended discussion aren't treated as verified lesson placements. Retain previously published cues beyond the reviewed prefix; no audio changes.
 - Extended T32 through original 2043.77 s (34:04): 16 more scenes use A12 §7–10 and A13 §4. The class moves from fitting a role to losing the purpose behind practical obligations, then to the pause that lets someone reflect. The traditional and historical examples requiring attribution stay open. Previously published cues after the cutoff are preserved.
 - Reviewed the final stretch through the closing discussion. Fourteen further scenes link to A12 §8–9 and A13 §1–7. Two original-clock source jumps pair the teacher’s paraphrases with Sotah 11b:3 (1241.69) and 37a:3 (2369.16). The forced-work account and the sea account are distinguished from the teacher’s interpretation; the closing exchange about Avraham is not counted as a resolved match.
+
+### T33: The Gift of Existence and the Work of Choosing
+- Reviewed the opening through original 1469.06 s (24:29). 22 scene intervals link A02 §4, A04 §§1/3/7, A05 §§1/3/5/6 and A07 §§2/3/5/6. The progression follows the domino example, the independence of the sustaining source, the parts and stages involved in seeing, and the difference between a copyable landmark and absolute unity.
+- Hold the naming discussion, brute-fact distinction and closing questions for further review. The tail retains previously published timings and is not counted as reviewed. No audio edit or new timed Torah attribution.
