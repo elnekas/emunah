@@ -2,7 +2,6 @@ export const t12Film = {
   "sourceKey": "T12",
   "language": "es",
   "duration": 3294.36,
-  "reviewedThrough": 2502.94,
   "beats": [
     {
       "id": "T12-B01",
@@ -1373,9 +1372,368 @@ export const t12Film = {
     {
       "id": "T12-B99",
       "start": 2502.94,
-      "end": 3294.36,
-      "title": "El desarrollo sobre devekut y el cierre quedan pendientes",
+      "end": 2524.82,
+      "title": "Devekut: la cercanía como camino hacia el mayor bien",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "Devekut: la cercanía como camino hacia el mayor bien"
+      ]
+    },
+    {
+      "id": "T12-B100",
+      "start": 2524.82,
+      "end": 2544.64,
+      "title": "Para la clase, un regalo separado no equivale a estar cerca del Dador",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "Para la clase, un regalo separado no equivale a estar cerca del Dador"
+      ]
+    },
+    {
+      "id": "T12-B101",
+      "start": 2544.64,
+      "end": 2568,
+      "title": "Una muestra de arena y agua no es el mar",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "Una muestra de arena y agua no es el mar"
+      ]
+    },
+    {
+      "id": "T12-B102",
+      "start": 2568,
+      "end": 2584.31,
+      "title": "Una copia del beneficio no sustituye al contacto con su fuente",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "Una copia del beneficio no sustituye al contacto con su fuente"
+      ]
+    },
+    {
+      "id": "T12-B103",
+      "start": 2584.31,
+      "end": 2628.3,
+      "title": "La botella abierta en el mar participa en el agua sin volverse el océano",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "La botella abierta en el mar participa en el agua sin volverse el océano"
+      ]
+    },
+    {
+      "id": "T12-B104",
+      "start": 2628.3,
+      "end": 2646.64,
+      "title": "Si Hashem no ocupa un lugar, acercarse no puede significar recorrer una distancia",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 6,
+      "canonicalHeading": "Entendiendo 'Sham' como más allá de la coordenada",
+      "concept": "T12.frame",
+      "kind": "contrast",
+      "labels": [
+        "Si Hashem no ocupa un lugar, acercarse no puede significar recorrer una distancia"
+      ]
+    },
+    {
+      "id": "T12-B105",
+      "start": 2646.64,
+      "end": 2777.56,
+      "title": "Intercambio sobre qué significa apego: varias voces no se distinguen con claridad",
       "status": "unreviewed"
+    },
+    {
+      "id": "T12-B106",
+      "start": 2777.56,
+      "end": 2793.56,
+      "title": "La respuesta: cercanía espiritual significa semejanza, no proximidad física",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.resemble",
+      "kind": "contrast",
+      "labels": [
+        "La respuesta: cercanía espiritual significa semejanza, no proximidad física"
+      ]
+    },
+    {
+      "id": "T12-B107",
+      "start": 2793.56,
+      "end": 2811.92,
+      "title": "La amistad como imagen: estar en el mismo grupo no garantiza el mismo vínculo",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.resemble",
+      "kind": "contrast",
+      "labels": [
+        "La amistad como imagen: estar en el mismo grupo no garantiza el mismo vínculo"
+      ]
+    },
+    {
+      "id": "T12-B108",
+      "start": 2811.92,
+      "end": 2838.18,
+      "title": "La semejanza convierte la cercanía en algo que se practica",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.resemble",
+      "kind": "contrast",
+      "labels": [
+        "La semejanza convierte la cercanía en algo que se practica"
+      ]
+    },
+    {
+      "id": "T12-B109",
+      "start": 2838.18,
+      "end": 2872.65,
+      "title": "Volver al mar: la conexión es el bien, no un objeto que se entrega aparte",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.sea",
+      "kind": "contrast",
+      "labels": [
+        "Volver al mar: la conexión es el bien, no un objeto que se entrega aparte"
+      ]
+    },
+    {
+      "id": "T12-B110",
+      "start": 2872.65,
+      "end": 2899.07,
+      "title": "Un cheque en blanco da acceso una vez; la otra imagen es un vínculo que sigue abierto",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.access",
+      "kind": "contrast",
+      "labels": [
+        "Un cheque en blanco da acceso una vez; la otra imagen es un vínculo que sigue abierto"
+      ]
+    },
+    {
+      "id": "T12-B111",
+      "start": 2899.07,
+      "end": 2916.69,
+      "title": "La analogía separa una entrega única de un acceso continuo a la fuente",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.access",
+      "kind": "contrast",
+      "labels": [
+        "La analogía separa una entrega única de un acceso continuo a la fuente"
+      ]
+    },
+    {
+      "id": "T12-B112",
+      "start": 2916.69,
+      "end": 2940.46,
+      "title": "La dificultad: ¿cómo parecerse a quien no depende de nada?",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "La dificultad: ¿cómo parecerse a quien no depende de nada?"
+      ]
+    },
+    {
+      "id": "T12-B113",
+      "start": 2940.46,
+      "end": 2978.48,
+      "title": "Ser creado y existir por sí mismo no son lo mismo",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+      "concept": "T12.connections",
+      "kind": "contrast",
+      "labels": [
+        "Ser creado y existir por sí mismo no son lo mismo"
+      ]
+    },
+    {
+      "id": "T12-B114",
+      "start": 2978.48,
+      "end": 3009.79,
+      "title": "La similitud posible se juega en lo que la persona elige cultivar",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "La similitud posible se juega en lo que la persona elige cultivar"
+      ]
+    },
+    {
+      "id": "T12-B115",
+      "start": 3009.79,
+      "end": 3024.43,
+      "title": "La clase contrasta un ser acabado con una persona que empieza dependiendo de otros",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "La clase contrasta un ser acabado con una persona que empieza dependiendo de otros"
+      ]
+    },
+    {
+      "id": "T12-B116",
+      "start": 3024.43,
+      "end": 3053.78,
+      "title": "Comparación improvisada sobre animales y edades: no se presenta como dato",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B117",
+      "start": 3053.78,
+      "end": 3085.46,
+      "title": "El proceso elegido cambia quién llega a ser la persona",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "El proceso elegido cambia quién llega a ser la persona"
+      ]
+    },
+    {
+      "id": "T12-B118",
+      "start": 3085.46,
+      "end": 3125.47,
+      "title": "Elección real también significa poder tomar decisiones dañinas",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 4,
+      "canonicalHeading": "La posibilidad del auto-daño no es incidental a la agencia",
+      "concept": "T12.fork",
+      "kind": "contrast",
+      "labels": [
+        "Elección real también significa poder tomar decisiones dañinas"
+      ]
+    },
+    {
+      "id": "T12-B119",
+      "start": 3125.47,
+      "end": 3156.27,
+      "title": "Elegir cuidarse y crecer tiene peso cuando el rumbo no está impuesto",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 5,
+      "canonicalHeading": "Elegir la construcción cuando la destrucción es posible",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "Elegir cuidarse y crecer tiene peso cuando el rumbo no está impuesto"
+      ]
+    },
+    {
+      "id": "T12-B120",
+      "start": 3156.27,
+      "end": 3198.1,
+      "title": "Recibir la vida y decidir qué hacer con ella son dos afirmaciones compatibles",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "Recibir la vida y decidir qué hacer con ella son dos afirmaciones compatibles"
+      ]
+    },
+    {
+      "id": "T12-B121",
+      "start": 3198.1,
+      "end": 3218.71,
+      "title": "Lo que una persona construye por elección no es una cualidad puesta desde fuera",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "Lo que una persona construye por elección no es una cualidad puesta desde fuera"
+      ]
+    },
+    {
+      "id": "T12-B122",
+      "start": 3218.71,
+      "end": 3245.38,
+      "title": "Respuesta a la pregunta de partida: una independencia prefabricada sería contradictoria",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "Respuesta a la pregunta de partida: una independencia prefabricada sería contradictoria"
+      ]
+    },
+    {
+      "id": "T12-B123",
+      "start": 3245.38,
+      "end": 3265.84,
+      "title": "Cierre de la idea: crear a alguien capaz de crecer no es entregarle el resultado",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.growth",
+      "kind": "contrast",
+      "labels": [
+        "Cierre de la idea: crear a alguien capaz de crecer no es entregarle el resultado"
+      ]
+    },
+    {
+      "id": "T12-B124",
+      "start": 3265.84,
+      "end": 3294.36,
+      "title": "Cierre de la clase y anuncio del próximo repaso",
+      "status": "noninstructional"
     }
   ]
 };
