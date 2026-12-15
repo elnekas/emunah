@@ -2,7 +2,6 @@ export const t25Film = {
   "sourceKey": "T25",
   "language": "es",
   "duration": 2642.24,
-  "reviewedThrough": 1955.11,
   "beats": [
     {
       "id": "T25-B01",
@@ -786,9 +785,447 @@ export const t25Film = {
     {
       "id": "T25-B53",
       "start": 1955.11,
-      "end": 2642.24,
-      "title": "El tramo restante conserva sus escenas anteriores",
+      "end": 2007.16,
+      "title": "Digresión de ejemplos especulativos sin figura",
       "status": "unreviewed"
+    },
+    {
+      "id": "T25-B54",
+      "start": 2007.16,
+      "end": 2013.6,
+      "title": "Una convicción puede cambiar si llega mejor evidencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Lo que antes parecía seguro",
+        "Lo que ahora exige revisión"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B55",
+      "start": 2013.6,
+      "end": 2022.9,
+      "title": "Dudar de una descripción no borra la experiencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "A01.s6",
+      "labels": [
+        "El relato puede cambiar",
+        "Sigue habiendo alguien que experimenta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B56",
+      "start": 2022.9,
+      "end": 2034.48,
+      "title": "Ejemplo clínico no representado",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T25-B57",
+      "start": 2034.48,
+      "end": 2056.37,
+      "title": "El experimento de la simulación distingue dos preguntas",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "A01.s6",
+      "labels": [
+        "¿Qué es lo que aparece?",
+        "¿Está ocurriendo una experiencia?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B58",
+      "start": 2056.37,
+      "end": 2082.09,
+      "title": "El yo y el ámbito dentro del cual aparece lo demás",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Quien recibe la experiencia",
+        "El ámbito en que la recibe"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B59",
+      "start": 2082.09,
+      "end": 2101.9,
+      "title": "Hamakom no es un objeto entre los objetos del escenario",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Lo que se presenta",
+        "El lugar que permite la presentación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B60",
+      "start": 2101.9,
+      "end": 2137.4,
+      "title": "El teatro no es el decorado de esa noche",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Recuerdos y sensaciones en escena",
+        "Lo que sostiene la escena"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B61",
+      "start": 2137.4,
+      "end": 2168.75,
+      "title": "Confiar normalmente en los sentidos sin cerrar la revisión",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Tomar en serio lo que se ve",
+        "Revisarlo cuando hay razones nuevas"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B62",
+      "start": 2168.75,
+      "end": 2190.88,
+      "title": "Lo que aparece en el escenario puede orientarte hacia su fuente",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 7,
+      "canonicalHeading": "Coreografiando la conciencia: El teatro de la vida interior",
+      "concept": "A14.s7",
+      "labels": [
+        "Lo que estás viendo",
+        "El ámbito que hace posible verlo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B63",
+      "start": 2190.88,
+      "end": 2214.64,
+      "title": "El cuidado se reconoce en momentos concretos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "El alimento y el abrigo",
+        "La continuidad del sustento"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B64",
+      "start": 2214.64,
+      "end": 2231.78,
+      "title": "Las escenas cambian sin agotar lo que las sostiene",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Aprender a caminar",
+        "Crecer dentro de una realidad recibida"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B65",
+      "start": 2231.78,
+      "end": 2279.4,
+      "title": "Reflexión sobre el duelo: no se reduce a una figura",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T25-B66",
+      "start": 2279.4,
+      "end": 2319.6,
+      "title": "El cuidado llega por medio de personas reales",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Personas que cuidan y enseñan",
+        "La fuente del cuidado en la lectura de la clase"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B67",
+      "start": 2319.6,
+      "end": 2349.63,
+      "title": "Un rostro cambia; la pregunta por lo que sostiene permanece",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Etapas y relaciones distintas",
+        "La continuidad que enseña el ejemplo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B68",
+      "start": 2349.63,
+      "end": 2382.99,
+      "title": "Salir de Egipto comienza una orientación nueva",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 1,
+      "canonicalHeading": "Más allá de la salida: encontrando nuestro centro",
+      "concept": "A14.s1",
+      "labels": [
+        "Dejar atrás una limitación",
+        "Aprender dónde está el centro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B69",
+      "start": 2382.99,
+      "end": 2406.45,
+      "title": "La pausa antes de la tefilá",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 6,
+      "canonicalHeading": "El aliento y la quietud: El santuario interior",
+      "concept": "A14.s6",
+      "labels": [
+        "Frenar un momento",
+        "Reconocer ante quién se está"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B70",
+      "start": 2406.45,
+      "end": 2426.84,
+      "title": "Hacer un lugar para el encuentro",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 2,
+      "canonicalHeading": "Un santuario de encuentro",
+      "concept": "A14.s2",
+      "labels": [
+        "Interrumpir el apuro",
+        "Abrir espacio a la atención"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B71",
+      "start": 2426.84,
+      "end": 2442.96,
+      "title": "Tres formas de construir un santuario",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 2,
+      "canonicalHeading": "Un santuario de encuentro",
+      "concept": "A14.s2",
+      "labels": [
+        "Espacio: olam",
+        "Tiempo: shaná",
+        "Persona: nefesh"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "T25-B72",
+      "start": 2442.96,
+      "end": 2451.84,
+      "title": "El Mishkán: un lugar concreto para el encuentro",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "A14.s3",
+      "labels": [
+        "Un espacio en el desierto",
+        "Una práctica orientada al encuentro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B73",
+      "start": 2451.84,
+      "end": 2466.6,
+      "title": "Shabat: un santuario que regresa en el tiempo",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 4,
+      "canonicalHeading": "Shabat: Santuario en el tiempo",
+      "concept": "A14.s4",
+      "labels": [
+        "El mundo del trabajo",
+        "Una pausa semanal delimitada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B74",
+      "start": 2466.6,
+      "end": 2494.82,
+      "title": "El trabajo de las midot edifica dentro de la persona",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 5,
+      "canonicalHeading": "Nefesh: El santuario interior",
+      "concept": "A14.s5",
+      "labels": [
+        "Sembrar y coser como metáforas",
+        "Una disposición que se cultiva"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B75",
+      "start": 2494.82,
+      "end": 2514.85,
+      "title": "El santuario interior no sustituye al del tiempo ni al del lugar",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 5,
+      "canonicalHeading": "Nefesh: El santuario interior",
+      "concept": "A14.s5",
+      "labels": [
+        "Lugar y tiempo",
+        "Persona"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B76",
+      "start": 2514.85,
+      "end": 2542.07,
+      "title": "Dar un paso atrás de la escena diaria",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 7,
+      "canonicalHeading": "Coreografiando la conciencia: El teatro de la vida interior",
+      "concept": "A14.s7",
+      "labels": [
+        "El ruido de la rutina",
+        "La atención al ámbito que la sostiene"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B77",
+      "start": 2542.07,
+      "end": 2568.21,
+      "title": "Después de la salida, todavía puede haber una caída",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 1,
+      "canonicalHeading": "Más allá de la salida: encontrando nuestro centro",
+      "concept": "A14.s1",
+      "labels": [
+        "Salir de la estrechez",
+        "Volver a orientarse después de caer"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B78",
+      "start": 2568.21,
+      "end": 2580.86,
+      "title": "Un santuario que viaja contigo",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 8,
+      "canonicalHeading": "Un santuario en movimiento",
+      "concept": "A14.s8",
+      "labels": [
+        "Cambian el sitio y las circunstancias",
+        "El lugar de encuentro no queda atrás"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B79",
+      "start": 2580.86,
+      "end": 2598.18,
+      "title": "La pausa devuelve una posibilidad que el apuro oculta",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 6,
+      "canonicalHeading": "El aliento y la quietud: El santuario interior",
+      "concept": "A14.s6",
+      "labels": [
+        "Respirar y hacer silencio",
+        "Volver a prestar atención"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B80",
+      "start": 2598.18,
+      "end": 2619.18,
+      "title": "El trabajo pesado deja sin aliento para escuchar",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 6,
+      "canonicalHeading": "El aliento y la quietud: El santuario interior",
+      "concept": "A14.s6",
+      "labels": [
+        "El ritmo de Egipto",
+        "El espacio que abre una pausa"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B81",
+      "start": 2619.18,
+      "end": 2626.87,
+      "title": "El regreso cabe en el próximo momento",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 8,
+      "canonicalHeading": "Un santuario en movimiento",
+      "concept": "A14.s8",
+      "labels": [
+        "Frenar ahora",
+        "Entrar de nuevo en el encuentro"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B82",
+      "start": 2626.87,
+      "end": 2642.24,
+      "title": "Despedida y logística",
+      "status": "noninstructional"
     }
   ]
 };
