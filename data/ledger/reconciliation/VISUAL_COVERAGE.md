@@ -496,3 +496,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T17: Seeing more than what we criticize
 - Reviewed through 24:45.55; 37 mapped in A09, A12 and S03. Three new diagrams cover responding within limits, giving and receiving care, and testing labels. This retelling reuses T18 dream diagrams at independently timed points. Leviticus 19:18 is timed; exact Ramchal and anger references remain unconfirmed. No audio changes.
+
+### T16: How Giving Becomes Love
+- Opening through 1116.81 s; 26 scenes in A20 §§1–2. Six diagrams distinguish restraint from action and show the first four tablet pairings as the teacher’s framework. Shabbat 31a:6 and Lev. 19:18 timed to the spoken renderings. Abarbanel and later sensitive asides are held; older cues remain past the cutoff. No audio change.
