@@ -2,7 +2,7 @@ export const t12Film = {
   "sourceKey": "T12",
   "language": "es",
   "duration": 3294.36,
-  "reviewedThrough": 1914.29,
+  "reviewedThrough": 2502.94,
   "beats": [
     {
       "id": "T12-B01",
@@ -1069,8 +1069,312 @@ export const t12Film = {
     {
       "id": "T12-B75",
       "start": 1914.29,
+      "end": 1933.03,
+      "title": "Intercambio sobre el sufrimiento: no se oye con suficiente claridad para resumirlo",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B76",
+      "start": 1933.03,
+      "end": 1952.61,
+      "title": "La objeción: ¿se podría llegar al mismo bien sin pasar por el dolor?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.paths",
+      "kind": "contrast",
+      "labels": [
+        "La objeción: ¿se podría llegar al mismo bien sin pasar por el dolor?"
+      ]
+    },
+    {
+      "id": "T12-B77",
+      "start": 1952.61,
+      "end": 1998.73,
+      "title": "Respuestas superpuestas y conversación de clase",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B78",
+      "start": 1998.73,
+      "end": 2007.19,
+      "title": "La meta enunciada es dar el bien, no acumular pruebas",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T12.purpose",
+      "kind": "contrast",
+      "labels": [
+        "La meta enunciada es dar el bien, no acumular pruebas"
+      ]
+    },
+    {
+      "id": "T12-B79",
+      "start": 2007.19,
+      "end": 2048.79,
+      "title": "Intercambio y repeticiones de transcripción pendientes de revisión",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B80",
+      "start": 2048.79,
+      "end": 2066.41,
+      "title": "La explicación inicial: un regalo puede sentirse como algo no ganado",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.gift",
+      "kind": "contrast",
+      "labels": [
+        "La explicación inicial: un regalo puede sentirse como algo no ganado"
+      ]
+    },
+    {
+      "id": "T12-B81",
+      "start": 2066.41,
+      "end": 2084.52,
+      "title": "La réplica: si la vergüenza es parte del diseño, ¿por qué diseñarla así?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.gift",
+      "kind": "contrast",
+      "labels": [
+        "La réplica: si la vergüenza es parte del diseño, ¿por qué diseñarla así?"
+      ]
+    },
+    {
+      "id": "T12-B82",
+      "start": 2084.52,
+      "end": 2096.06,
+      "title": "No basta con llamar inevitable a la incomodidad de recibir",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.gift",
+      "kind": "contrast",
+      "labels": [
+        "No basta con llamar inevitable a la incomodidad de recibir"
+      ]
+    },
+    {
+      "id": "T12-B83",
+      "start": 2096.06,
+      "end": 2125.33,
+      "title": "El bebé que recibe de su madre pone a prueba la explicación",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.care",
+      "kind": "contrast",
+      "labels": [
+        "El bebé que recibe de su madre pone a prueba la explicación"
+      ]
+    },
+    {
+      "id": "T12-B84",
+      "start": 2125.33,
+      "end": 2142.07,
+      "title": "La confianza permite recibir sin convertir el don en una deuda",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.care",
+      "kind": "contrast",
+      "labels": [
+        "La confianza permite recibir sin convertir el don en una deuda"
+      ]
+    },
+    {
+      "id": "T12-B85",
+      "start": 2142.07,
+      "end": 2161.63,
+      "title": "¿Por qué no empezar con esa confianza y disfrutar del bien desde el principio?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.paths",
+      "kind": "contrast",
+      "labels": [
+        "¿Por qué no empezar con esa confianza y disfrutar del bien desde el principio?"
+      ]
+    },
+    {
+      "id": "T12-B86",
+      "start": 2161.63,
+      "end": 2174.39,
+      "title": "Intercambio sobre lo que significa depender de otro",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B87",
+      "start": 2174.39,
+      "end": 2190.69,
+      "title": "También una persona mayor puede pedir con confianza: no depende solo de la edad",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.care",
+      "kind": "contrast",
+      "labels": [
+        "También una persona mayor puede pedir con confianza: no depende solo de la edad"
+      ]
+    },
+    {
+      "id": "T12-B88",
+      "start": 2190.69,
+      "end": 2271.09,
+      "title": "Conversación superpuesta y ejemplos insuficientemente claros",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B89",
+      "start": 2271.09,
+      "end": 2293.71,
+      "title": "La clase rechaza la imagen del bien como un favor que luego se cobra",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 6,
+      "canonicalHeading": "El pan de la vergüenza: Por qué los regalos gratuitos pueden sentirse vacíos",
+      "concept": "T12.gift",
+      "kind": "contrast",
+      "labels": [
+        "La clase rechaza la imagen del bien como un favor que luego se cobra"
+      ]
+    },
+    {
+      "id": "T12-B90",
+      "start": 2293.71,
+      "end": 2315.43,
+      "title": "La pregunta afinada: ¿por qué no crearnos ya agradecidos, sin vergüenza?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.paths",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta afinada: ¿por qué no crearnos ya agradecidos, sin vergüenza?"
+      ]
+    },
+    {
+      "id": "T12-B91",
+      "start": 2315.43,
+      "end": 2344.12,
+      "title": "Respuestas de los alumnos pendientes de revisión",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B92",
+      "start": 2344.12,
+      "end": 2376.04,
+      "title": "Distinguir lo que se hace para nuestro bien de algo que Hashem necesite",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 1,
+      "canonicalHeading": "La autosuficiencia absoluta de Hashem",
+      "concept": "T12.purpose",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir lo que se hace para nuestro bien de algo que Hashem necesite"
+      ]
+    },
+    {
+      "id": "T12-B93",
+      "start": 2376.04,
+      "end": 2386.68,
+      "title": "Si el resultado final se pudiera entregar hecho, ¿qué aportaría mi esfuerzo?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.paths",
+      "kind": "contrast",
+      "labels": [
+        "Si el resultado final se pudiera entregar hecho, ¿qué aportaría mi esfuerzo?"
+      ]
+    },
+    {
+      "id": "T12-B94",
+      "start": 2386.68,
+      "end": 2441.13,
+      "title": "Pausa y respuestas dispersas antes de la pista",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B95",
+      "start": 2441.13,
+      "end": 2457.49,
+      "title": "La pista: autodeterminarse es actuar desde uno mismo",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "La pista: autodeterminarse es actuar desde uno mismo"
+      ]
+    },
+    {
+      "id": "T12-B96",
+      "start": 2457.49,
+      "end": 2471.93,
+      "title": "Dar opciones no equivale a imponer desde fuera una independencia",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "Dar opciones no equivale a imponer desde fuera una independencia"
+      ]
+    },
+    {
+      "id": "T12-B97",
+      "start": 2471.93,
+      "end": 2486,
+      "title": "Si otro determina por mí esa independencia, no es autodeterminación",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T12.self",
+      "kind": "contrast",
+      "labels": [
+        "Si otro determina por mí esa independencia, no es autodeterminación"
+      ]
+    },
+    {
+      "id": "T12-B98",
+      "start": 2486,
+      "end": 2502.94,
+      "title": "Volver al máximo bien: el camino tiene que hacer sitio a la elección",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T12.paths",
+      "kind": "contrast",
+      "labels": [
+        "Volver al máximo bien: el camino tiene que hacer sitio a la elección"
+      ]
+    },
+    {
+      "id": "T12-B99",
+      "start": 2502.94,
       "end": 3294.36,
-      "title": "Intercambio y desarrollo del propósito de la creación pendientes de revisión",
+      "title": "El desarrollo sobre devekut y el cierre quedan pendientes",
       "status": "unreviewed"
     }
   ]
