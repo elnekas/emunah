@@ -1,3 +1,4 @@
+import { t12Film } from "./recording-t12.js";
 import { t11Film } from "./recording-t11.js";
 import { t15Film } from "./recording-t15.js";
 import { t16Film } from "./recording-t16.js";
@@ -21,6 +22,7 @@ import { editedClassFilms } from './edited-classes-2026-12-08.js';
 export const recordingFilms = {
   ...editedClassFilms,
   T11: t11Film,
+  T12: t12Film,
   T15: t15Film,
   T16: t16Film,
   T17: t17Film,
