@@ -2,7 +2,7 @@ export const t10Film = {
   "sourceKey": "T10",
   "language": "es",
   "duration": 2992.01,
-  "reviewedThrough": 1848.84,
+  "reviewedThrough": 2462.73,
   "beats": [
     {
       "id": "T10-B01",
@@ -969,8 +969,382 @@ export const t10Film = {
     {
       "id": "T10-B71",
       "start": 1848.84,
+      "end": 1868.2,
+      "title": "Una regularidad repetida cambia lo que inferimos sobre las piedras",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "Una regularidad repetida cambia lo que inferimos sobre las piedras"
+      ]
+    },
+    {
+      "id": "T10-B72",
+      "start": 1868.2,
+      "end": 1909.05,
+      "title": "Un patrón medido puede ser un indicio de que alguien escogió una disposición",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "Un patrón medido puede ser un indicio de que alguien escogió una disposición"
+      ]
+    },
+    {
+      "id": "T10-B73",
+      "start": 1909.05,
+      "end": 1931.2,
+      "title": "El reloj en el bosque: una forma organizada invita a preguntar cómo se hizo",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "El reloj en el bosque: una forma organizada invita a preguntar cómo se hizo"
+      ]
+    },
+    {
+      "id": "T10-B74",
+      "start": 1931.2,
+      "end": 1957.85,
+      "title": "Vidrio y botella: poseer el material no explica por sí solo su forma",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.bottle",
+      "kind": "contrast",
+      "labels": [
+        "Vidrio y botella: poseer el material no explica por sí solo su forma"
+      ]
+    },
+    {
+      "id": "T10-B75",
+      "start": 1957.85,
+      "end": 1988.26,
+      "title": "Una persona puede expresar una idea sin decir todo lo que piensa",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Una persona puede expresar una idea sin decir todo lo que piensa"
+      ]
+    },
+    {
+      "id": "T10-B76",
+      "start": 1988.26,
+      "end": 2021.55,
+      "title": "Querer hacer algo implica tanto elegirlo como descartar alternativas",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Querer hacer algo implica tanto elegirlo como descartar alternativas"
+      ]
+    },
+    {
+      "id": "T10-B77",
+      "start": 2021.55,
+      "end": 2031.15,
+      "title": "Golpear todas las teclas con fuerza no produce una melodía",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "Golpear todas las teclas con fuerza no produce una melodía"
+      ]
+    },
+    {
+      "id": "T10-B78",
+      "start": 2031.15,
+      "end": 2057.75,
+      "title": "El pianista elige qué tecla, con cuánta fuerza y en qué orden",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "El pianista elige qué tecla, con cuánta fuerza y en qué orden"
+      ]
+    },
+    {
+      "id": "T10-B79",
+      "start": 2057.75,
+      "end": 2074.65,
+      "title": "Medir una acción le da una forma reconocible",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "Medir una acción le da una forma reconocible"
+      ]
+    },
+    {
+      "id": "T10-B80",
+      "start": 2074.65,
+      "end": 2103.59,
+      "title": "Intercambio sobre patrones naturales, sin convertirlo en afirmación científica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B81",
+      "start": 2103.59,
+      "end": 2117.04,
+      "title": "Breve aclaración del vocabulario del ejemplo",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T10-B82",
+      "start": 2117.04,
+      "end": 2146.67,
+      "title": "La bola de boliche no elige cómo repartir su energía al chocar",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "La bola de boliche no elige cómo repartir su energía al chocar"
+      ]
+    },
+    {
+      "id": "T10-B83",
+      "start": 2146.67,
+      "end": 2175.37,
+      "title": "La comparación distingue un impacto de una acción modulada intencionalmente",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "La comparación distingue un impacto de una acción modulada intencionalmente"
+      ]
+    },
+    {
+      "id": "T10-B84",
+      "start": 2175.37,
+      "end": 2213.27,
+      "title": "Una ola no delibera; la comparación no niega que la naturaleza tenga límites",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "Una ola no delibera; la comparación no niega que la naturaleza tenga límites"
+      ]
+    },
+    {
+      "id": "T10-B85",
+      "start": 2213.27,
+      "end": 2253.66,
+      "title": "Tener una capacidad no obliga a expresarla toda ni todo el tiempo",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 3,
+      "canonicalHeading": "Un mundo finito requiere una revelación medida.",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Tener una capacidad no obliga a expresarla toda ni todo el tiempo"
+      ]
+    },
+    {
+      "id": "T10-B86",
+      "start": 2253.66,
+      "end": 2278.81,
+      "title": "El filtro del café deja pasar el líquido y retiene el residuo",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T10.coffee",
+      "kind": "contrast",
+      "labels": [
+        "El filtro del café deja pasar el líquido y retiene el residuo"
+      ]
+    },
+    {
+      "id": "T10-B87",
+      "start": 2278.81,
+      "end": 2300.59,
+      "title": "La analogía vuelve a la revelación: qué, cuándo y en qué medida",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "La analogía vuelve a la revelación: qué, cuándo y en qué medida"
+      ]
+    },
+    {
+      "id": "T10-B88",
+      "start": 2300.59,
+      "end": 2322.55,
+      "title": "La nota que se oye incluye la decisión de no tocar las demás",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.piano",
+      "kind": "contrast",
+      "labels": [
+        "La nota que se oye incluye la decisión de no tocar las demás"
+      ]
+    },
+    {
+      "id": "T10-B89",
+      "start": 2322.55,
+      "end": 2341.58,
+      "title": "Elegir una de varias universidades no borra que había otras opciones",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Elegir una de varias universidades no borra que había otras opciones"
+      ]
+    },
+    {
+      "id": "T10-B90",
+      "start": 2341.58,
+      "end": 2355.27,
+      "title": "Nombramos lo que elegimos; lo que dejamos de hacer también le da forma",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Nombramos lo que elegimos; lo que dejamos de hacer también le da forma"
+      ]
+    },
+    {
+      "id": "T10-B91",
+      "start": 2355.27,
+      "end": 2372.77,
+      "title": "El plan completo no se presenta como una improvisación dentro del tiempo",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Decisiones condicionales y una realidad unificada",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "El plan completo no se presenta como una improvisación dentro del tiempo"
+      ]
+    },
+    {
+      "id": "T10-B92",
+      "start": 2372.77,
+      "end": 2393.74,
+      "title": "El libro ofrece dos páginas distintas según la decisión del lector",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Decisiones condicionales y una realidad unificada",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "El libro ofrece dos páginas distintas según la decisión del lector"
+      ]
+    },
+    {
+      "id": "T10-B93",
+      "start": 2393.74,
+      "end": 2411.55,
+      "title": "Un solo libro contiene rutas distintas; el lector decide cuál recorre",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Conocimiento divino y agencia humana genuina",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "Un solo libro contiene rutas distintas; el lector decide cuál recorre"
+      ]
+    },
+    {
+      "id": "T10-B94",
+      "start": 2411.55,
+      "end": 2432.58,
+      "title": "La clase toma la situación presente como punto de partida, sin explicar cada dolor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "La clase toma la situación presente como punto de partida, sin explicar cada dolor"
+      ]
+    },
+    {
+      "id": "T10-B95",
+      "start": 2432.58,
+      "end": 2447.35,
+      "title": "La oración puede cambiar nuestra posición sin reescribir al Autor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "La oración puede cambiar nuestra posición sin reescribir al Autor"
+      ]
+    },
+    {
+      "id": "T10-B96",
+      "start": 2447.35,
+      "end": 2462.73,
+      "title": "La respuesta vuelve a lo que cambia en la persona que pide",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "La respuesta vuelve a lo que cambia en la persona que pide"
+      ]
+    },
+    {
+      "id": "T10-B97",
+      "start": 2462.73,
       "end": 2992.01,
-      "title": "La explicación de la voluntad y el cierre quedan por revisar",
+      "title": "El desarrollo final sobre la oración queda por revisar",
       "status": "unreviewed"
     }
   ]
