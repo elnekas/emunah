@@ -2,7 +2,6 @@ export const t19Film = {
   "sourceKey": "T19",
   "language": "es",
   "duration": 3126.45,
-  "reviewedThrough": 1920.75,
   "beats": [
     {
       "id": "T19-B01",
@@ -766,10 +765,447 @@ export const t19Film = {
       "kind": "contrast"
     },
     {
-      "id": "T19-tail",
+      "id": "T19-B52",
       "start": 1920.75,
+      "end": 1957.95,
+      "title": "El relato cambia del plano de la ciudad a la experiencia del narrador",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.city",
+      "labels": [
+        "Mapa de la ciudad",
+        "Punto de partida intermedio"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B53",
+      "start": 1957.95,
+      "end": 1993.53,
+      "title": "La llamada cantada abre el paso por la luz",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.gate",
+      "labels": [
+        "Llamada",
+        "Pasadizo",
+        "Umbral abierto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B54",
+      "start": 1993.53,
+      "end": 2010.37,
+      "title": "El ascenso termina en un encargo de volver abajo",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Asciende para escuchar",
+        "Desciende para ayudar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B55",
+      "start": 2010.37,
+      "end": 2045.14,
+      "title": "Acompañar es ayudar a resolver un problema que impide avanzar",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Problema pendiente",
+        "Acompañamiento",
+        "Siguiente paso"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B56",
+      "start": 2045.14,
+      "end": 2093,
+      "title": "Lo que se modera al cruzar es el exceso, no la identidad de la persona",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.balance",
+      "labels": [
+        "Misma persona",
+        "Rasgo menos extremo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B57",
+      "start": 2093,
+      "end": 2137.08,
+      "title": "La diferencia entre ambientes obstaculiza el trato directo",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Ambiente intenso",
+        "Adaptación",
+        "Ambiente más sutil"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B58",
+      "start": 2137.08,
+      "end": 2197.11,
+      "title": "Al cruzar, el narrador puede comunicarse de otra manera sin dejar de ser él",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.balance",
+      "labels": [
+        "Misma persona",
+        "Otro modo de contacto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B59",
+      "start": 2197.11,
+      "end": 2234.71,
+      "title": "El intermediario lleva un encargo allí donde la conversación no llega",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Mensaje arriba",
+        "Intermediario",
+        "Destinatario abajo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B60",
+      "start": 2234.71,
+      "end": 2256.57,
+      "title": "Rabí Abahu: el lugar donde están quienes hicieron teshuvá",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Dicho de la Guemará",
+        "Lectura del sueño"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B61",
+      "start": 2256.57,
+      "end": 2294.34,
+      "title": "La experiencia de ambos ambientes permite cruzar en las dos direcciones",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Conoce el nivel inferior",
+        "Puede hablar en el superior"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B62",
+      "start": 2294.34,
+      "end": 2317.72,
+      "title": "Conocer la dificultad desde dentro permite volver para ayudar",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Experiencia previa",
+        "Capacidad de acompañar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B63",
+      "start": 2317.72,
+      "end": 2329.86,
+      "title": "Intercambio fragmentario",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B64",
+      "start": 2329.86,
+      "end": 2348.72,
+      "title": "El intermediario no baja como espectador sino con un propósito",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 7,
+      "canonicalHeading": "El puente entre mundos: El papel del intermediario",
+      "concept": "T19.bridge",
+      "labels": [
+        "Encargo",
+        "Ayuda concreta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B65",
+      "start": 2348.72,
+      "end": 2378.82,
+      "title": "El desarrollo sigue en el sueño, aunque la elección no opera igual",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.spiral",
+      "labels": [
+        "Lo que ya se formó",
+        "Nuevas situaciones",
+        "Desarrollo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B66",
+      "start": 2378.82,
+      "end": 2418.71,
+      "title": "Al final cruzan juntos el primer umbral",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.bridge",
+      "labels": [
+        "Situación pendiente",
+        "Ayuda",
+        "Cruce acompañado"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B67",
+      "start": 2418.71,
+      "end": 2445.26,
+      "title": "Preguntas sobre cómo interpretar el relato",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B68",
+      "start": 2445.26,
+      "end": 2473.08,
+      "title": "Lo físico vuelve visible un desequilibrio que antes podía pasar inadvertido",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.balance",
+      "labels": [
+        "Inclinación",
+        "Exageración visible",
+        "Posibilidad de ajuste"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B69",
+      "start": 2473.08,
+      "end": 2513.09,
+      "title": "Preguntas sobre la vividez del sueño y su interpretación",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B70",
+      "start": 2513.09,
+      "end": 2525.73,
+      "title": "El relato conserva un mundo físico donde aún hay trabajo que hacer",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.city",
+      "labels": [
+        "Entorno físico",
+        "Tareas pendientes"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B71",
+      "start": 2525.73,
+      "end": 2569.56,
+      "title": "Cronologías y especulación; sin atribución confirmada",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B72",
+      "start": 2569.56,
+      "end": 2600.42,
+      "title": "Más conciencia y serenidad no eliminan la experiencia del tiempo",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.levels",
+      "labels": [
+        "Entornos distintos",
+        "Conciencia del tiempo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B73",
+      "start": 2600.42,
+      "end": 2706.08,
+      "title": "Preguntas sobre detalles y requisitos; no se fija una regla",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B74",
+      "start": 2706.08,
+      "end": 2735.95,
+      "title": "Estudio y ayuda son actividades del relato, no puestos asalariados",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.bridge",
+      "labels": [
+        "Estudio",
+        "Servicio",
+        "Sin salario"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B75",
+      "start": 2735.95,
+      "end": 2811.99,
+      "title": "Detalles secundarios y preguntas; no se infiere una enseñanza nueva",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B76",
+      "start": 2811.99,
+      "end": 2871.99,
+      "title": "Conectar no es solo oír: también es comprender lo que el otro vive",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.sound",
+      "labels": [
+        "Pensamiento",
+        "Sentimiento",
+        "Comprensión"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B77",
+      "start": 2871.99,
+      "end": 2910.18,
+      "title": "Conversación personal fuera del hilo de enseñanza",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T19-B78",
+      "start": 2910.18,
+      "end": 2939.1,
+      "title": "Un encargo sencillo reconecta a dos personas",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.parcel",
+      "labels": [
+        "Persona con el paquete",
+        "Acompañante",
+        "Destinatario"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B79",
+      "start": 2939.1,
+      "end": 2967.22,
+      "title": "El placer y la incomodidad pueden coexistir en las mismas condiciones",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.balance",
+      "labels": [
+        "Disfrute",
+        "Incomodidad",
+        "Sin contradicción"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B80",
+      "start": 2967.22,
+      "end": 2999.7,
+      "title": "La ciudad en espiral vuelve visible la subida y sus umbrales",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.spiral",
+      "labels": [
+        "Recorrido continuo",
+        "Fronteras",
+        "Ascenso"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B81",
+      "start": 2999.7,
+      "end": 3058.82,
+      "title": "Preguntas sobre el alcance del ejemplo; no se extrapola",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B82",
+      "start": 3058.82,
+      "end": 3073.78,
+      "title": "El cierre vuelve a conciencia, propósito y misión",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 8,
+      "canonicalHeading": "El ascenso del alma: Propósito en el plano físico",
+      "concept": "T19.spiral",
+      "labels": [
+        "Conciencia",
+        "Propósito",
+        "Acción"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B83",
+      "start": 3073.78,
       "end": 3126.45,
-      "title": "Tramo pendiente de revisión detallada",
+      "title": "Especulación no atribuida y despedida",
       "status": "unreviewed"
     }
   ]

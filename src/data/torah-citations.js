@@ -1,6 +1,7 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "berakhot-34b-22-teshuvah": {"ref":"Berakhot 34b:22","url":"https://www.sefaria.org/Berakhot.34b.22","he":"מקום שבעלי תשובה עומדין — צדיקים גמורים אינם עומדין","en":"Where those who have returned in teshuvah stand, the wholly righteous do not stand.","es":"Donde están quienes hicieron teshuvá, no están los justos íntegros.","titles":{"en":"The place of those who return","es":"El lugar de quienes hacen teshuvá"}},
   "menachot-43b-13-tekhelet": {"ref":"Menachot 43b:13","url":"https://www.sefaria.org/Menachot.43b.13","he":"התכלת דומה לים וים דומה לרקיע ורקיע לכסא הכבוד","en":"Tekhelet resembles the sea, the sea resembles the sky, and the sky resembles the Throne of Glory.","es":"El tejelet se parece al mar, el mar se parece al cielo, y el cielo se parece al Trono de Gloria.","titles":{"en":"From the blue thread to the sky","es":"Del hilo azul al cielo"}},
   "ezekiel-29-3-nile": {"ref":"Ezekiel 29:3","url":"https://www.sefaria.org/Ezekiel.29.3","he":"לי יארי ואני עשיתני","en":"My Nile is mine, and I made myself.","es":"Mi Nilo es mío, y yo me hice.","titles":{"en":"Pharaoh claims the Nile","es":"El Faraón reclama el Nilo"}},
 
@@ -663,6 +664,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"berakhot-34b-22-teshuvah","sourceKey":"T19","at":2248.57,"lessonKeys":["S04"],"notes":{"en":"The teacher paraphrases Rabbi Abbahu’s saying in Spanish. The bridge between levels is the teacher’s interpretation in the dream, not the Gemara’s explanation.","es":"El maestro parafrasea en español la frase de Rabí Abahu. El puente entre niveles es su interpretación en el sueño, no la explicación de la Guemará."}},
   {"id":"menachot-43b-13-tekhelet","sourceKey":"T23","at":1297.37,"lessonKeys":["A12"],"notes":{"en":"The teacher points to the Gemara and paraphrases its sequence. The passage does not settle the class’s aside about contemporary dye.","es":"El maestro señala la Guemará y parafrasea su secuencia. El pasaje no resuelve el comentario de la clase sobre el tinte en la actualidad."}},
   {"id":"ezekiel-29-3-nile","sourceKey":"T23","at":1465.23,"lessonKeys":["A12"],"notes":{"en":"The teacher reads Pharaoh’s claim as a statement of self-sufficiency. The translation here follows the reading used in class.","es":"El maestro lee la afirmación del Faraón como una pretensión de autosuficiencia. La traducción sigue la lectura empleada en clase."}},
 
