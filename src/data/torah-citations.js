@@ -667,6 +667,10 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"shabbat-31a-6-hillel","sourceKey":"T15","at":8.52,"lessonKeys":["A20"]},
+  {"id":"lev-19-18-love-neighbor","sourceKey":"T15","at":22.38,"lessonKeys":["A20"]},
+  {"id":"exodus-20-7-name-in-vain","sourceKey":"T15","at":667.30,"lessonKeys":["A20"],"notes":{"en":"This is the command; the parallel to taking a person out of place is the teacher’s reading.","es":"Este es el mandamiento; el paralelo con sacar a alguien de su lugar es una lectura del maestro."}},
+  {"id":"kiddushin-31a-11-obligation","sourceKey":"T15","at":1623.56,"lessonKeys":["A20"]},
   {"id":"kiddushin-31a-11-obligation","sourceKey":"T16","at":1289.49,"lessonKeys":["A20"],"notes":{"en":"The saying is quoted. The examples about the friction of a request illustrate the teacher’s explanation, not the text of the Gemara.","es":"Se cita la máxima. Los ejemplos sobre la resistencia que produce una petición ilustran la explicación del maestro, no el texto de la Guemará."}},
   {"id":"shabbat-31a-6-hillel","sourceKey":"T16","at":97.81,"lessonKeys":["A20"],"notes":{"en":"The teacher contrasts Hillel’s phrasing with the positive command to love one’s fellow.","es":"El maestro contrasta la formulación de Hilel con el mandato positivo de amar al prójimo."}},
   {"id":"lev-19-18-love-neighbor","sourceKey":"T16","at":178.28,"lessonKeys":["A20"]},

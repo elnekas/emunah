@@ -503,3 +503,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 - Extended T16 through 38:45.86, 55 mapped total. A20 §§1–2, 4–5: fifth pairing, same cup before and after the request, envy versus wanting something similar, five protected aspects of dignity, and giving rather than receiving as the route to love in this class. Six new diagrams and verified Kiddushin 31a:11 at the Hebrew quotation. Family/legal specifics, etymology, and older audio remain untouched; legacy cues continue after the cutoff.
 
 - T16 reviewed through 51:55.43 (82 mapped total). A20 §§2–8 and 12 distinguish exchange from a freely offered gift; reciprocity belongs to the ongoing relationship, not a debt entered for each coffee. The conclusion separates doing something to produce a result from knowing it may have a result. Five diagrams; unresolved story attribution withheld. No new source attributions or audio changes.
+
+### T15: Ten Commandments, Five Kinds of Dignity
+- Reviewed through 34:37.61 (40 mapped in A20 §§1–2). Reuses the related class’s five-pair framework with independently matched timestamps, plus three drawings for the Creation symbols, the car example, and actively protecting a neighbor. Four verified primary sources are timed to their spoken cues. Specific rulings and contemporary discussion remain held. No audio change.
