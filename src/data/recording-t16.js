@@ -2,7 +2,6 @@ export const t16Film = {
   "sourceKey": "T16",
   "language": "es",
   "duration": 3115.43,
-  "reviewedThrough": 2325.86,
   "beats": [
     {
       "id": "T16-B01",
@@ -921,11 +920,437 @@ export const t16Film = {
       ]
     },
     {
-      "id": "T16-tail",
+      "id": "T16-B69",
       "start": 2325.86,
-      "end": 3115.43,
-      "title": "Tramo pendiente de revisión detallada",
+      "end": 2352.92,
+      "title": "Dar puede ser compartir tiempo, esfuerzo, ideas o dinero",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 5,
+      "canonicalHeading": "La alquimia de dar",
+      "concept": "T16.love",
+      "kind": "contrast",
+      "labels": [
+        "Dar puede ser compartir tiempo, esfuerzo, ideas o dinero"
+      ]
+    },
+    {
+      "id": "T16-B70",
+      "start": 2352.92,
+      "end": 2373.6,
+      "title": "Pagar por un refresco no es lo mismo que dar un regalo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá del acto de dar",
+      "concept": "T16.exchange",
+      "kind": "contrast",
+      "labels": [
+        "Pagar por un refresco no es lo mismo que dar un regalo"
+      ]
+    },
+    {
+      "id": "T16-B71",
+      "start": 2373.6,
+      "end": 2400.66,
+      "title": "El grupo pregunta por una relación desigual",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T16-B72",
+      "start": 2400.66,
+      "end": 2451.34,
+      "title": "Se cuenta una anécdota cuya atribución no está confirmada",
       "status": "unreviewed"
+    },
+    {
+      "id": "T16-B73",
+      "start": 2451.34,
+      "end": 2475.31,
+      "title": "Pedir consejo deja a la otra persona aportar algo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 7,
+      "canonicalHeading": "Tzimtzum: Hacer espacio para el otro",
+      "concept": "T16.room",
+      "kind": "contrast",
+      "labels": [
+        "Pedir consejo deja a la otra persona aportar algo"
+      ]
+    },
+    {
+      "id": "T16-B74",
+      "start": 2475.31,
+      "end": 2494.04,
+      "title": "Dar para cobrar un retorno convierte el gesto en intercambio",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá del acto de dar",
+      "concept": "T16.exchange",
+      "kind": "contrast",
+      "labels": [
+        "Dar para cobrar un retorno convierte el gesto en intercambio"
+      ]
+    },
+    {
+      "id": "T16-B75",
+      "start": 2494.04,
+      "end": 2543.0,
+      "title": "Recibir placer puede crear atracción; no es todo lo que la clase llama amor",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 4,
+      "canonicalHeading": "Más allá del principio del placer",
+      "concept": "T16.love",
+      "kind": "contrast",
+      "labels": [
+        "Recibir placer puede crear atracción; no es todo lo que la clase llama amor"
+      ]
+    },
+    {
+      "id": "T16-B76",
+      "start": 2543.0,
+      "end": 2550.27,
+      "title": "¿Y si el esfuerzo de dar va en un solo sentido?",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "¿Y si el esfuerzo de dar va en un solo sentido?"
+      ]
+    },
+    {
+      "id": "T16-B77",
+      "start": 2550.27,
+      "end": 2576.87,
+      "title": "El gesto se orienta a lo que el otro necesita, no a una devolución",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá del acto de dar",
+      "concept": "T16.exchange",
+      "kind": "contrast",
+      "labels": [
+        "El gesto se orienta a lo que el otro necesita, no a una devolución"
+      ]
+    },
+    {
+      "id": "T16-B78",
+      "start": 2576.87,
+      "end": 2591.97,
+      "title": "No exigir un retorno por cada gesto no elimina la reciprocidad",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "No exigir un retorno por cada gesto no elimina la reciprocidad"
+      ]
+    },
+    {
+      "id": "T16-B79",
+      "start": 2591.97,
+      "end": 2617.65,
+      "title": "Dar sin llevar cuenta no obliga a permanecer en una relación abusiva",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "Dar sin llevar cuenta no obliga a permanecer en una relación abusiva"
+      ]
+    },
+    {
+      "id": "T16-B80",
+      "start": 2617.65,
+      "end": 2635.98,
+      "title": "El café de la mañana no deja al otro debiendo un desayuno",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.coffee",
+      "kind": "contrast",
+      "labels": [
+        "El café de la mañana no deja al otro debiendo un desayuno"
+      ]
+    },
+    {
+      "id": "T16-B81",
+      "start": 2635.98,
+      "end": 2657.0,
+      "title": "Puede haber otro gesto mañana sin que sea el pago de hoy",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.coffee",
+      "kind": "contrast",
+      "labels": [
+        "Puede haber otro gesto mañana sin que sea el pago de hoy"
+      ]
+    },
+    {
+      "id": "T16-B82",
+      "start": 2657.0,
+      "end": 2679.66,
+      "title": "Si no hay respuesta, conviene distinguir rechazo de una necesidad mal entendida",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "Si no hay respuesta, conviene distinguir rechazo de una necesidad mal entendida"
+      ]
+    },
+    {
+      "id": "T16-B83",
+      "start": 2679.66,
+      "end": 2697.38,
+      "title": "Transición a la pregunta inicial",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T16-B84",
+      "start": 2697.38,
+      "end": 2740.14,
+      "title": "«Como a ti mismo» plantea qué trato ya se sabe ofrecer a uno mismo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T16.care",
+      "kind": "contrast",
+      "labels": [
+        "«Como a ti mismo» plantea qué trato ya se sabe ofrecer a uno mismo"
+      ]
+    },
+    {
+      "id": "T16-B85",
+      "start": 2740.14,
+      "end": 2783.49,
+      "title": "Cuidarse solo para rendir no es lo mismo que cuidarse por el propio bien",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T16.care",
+      "kind": "contrast",
+      "labels": [
+        "Cuidarse solo para rendir no es lo mismo que cuidarse por el propio bien"
+      ]
+    },
+    {
+      "id": "T16-B86",
+      "start": 2783.49,
+      "end": 2826.74,
+      "title": "La clase no da por sentado que el amor propio ya esté formado",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T16.care",
+      "kind": "contrast",
+      "labels": [
+        "La clase no da por sentado que el amor propio ya esté formado"
+      ]
+    },
+    {
+      "id": "T16-B87",
+      "start": 2826.74,
+      "end": 2849.68,
+      "title": "No hacer daño es un punto de partida, no toda la meta",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 2,
+      "canonicalHeading": "Del Límite a la Benevolencia: Protegiendo el Núcleo Humano",
+      "concept": "T16.boundary",
+      "kind": "contrast",
+      "labels": [
+        "No hacer daño es un punto de partida, no toda la meta"
+      ]
+    },
+    {
+      "id": "T16-B88",
+      "start": 2849.68,
+      "end": 2869.85,
+      "title": "Reconocer lo que a uno le duele permite no repetirlo con otros",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 2,
+      "canonicalHeading": "Del Límite a la Benevolencia: Protegiendo el Núcleo Humano",
+      "concept": "T16.boundary",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer lo que a uno le duele permite no repetirlo con otros"
+      ]
+    },
+    {
+      "id": "T16-B89",
+      "start": 2869.85,
+      "end": 2891.01,
+      "title": "El siguiente paso es dar a uno mismo sin exigir rendimiento",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 12,
+      "canonicalHeading": "La arquitectura de tu retorno",
+      "concept": "T16.care",
+      "kind": "contrast",
+      "labels": [
+        "El siguiente paso es dar a uno mismo sin exigir rendimiento"
+      ]
+    },
+    {
+      "id": "T16-B90",
+      "start": 2891.01,
+      "end": 2908.31,
+      "title": "Aplica a ti mismo los cinco reconocimientos que la clase trazó en las tablas",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 12,
+      "canonicalHeading": "La arquitectura de tu retorno",
+      "concept": "T16.pillars",
+      "kind": "contrast",
+      "labels": [
+        "Aplica a ti mismo los cinco reconocimientos que la clase trazó en las tablas"
+      ]
+    },
+    {
+      "id": "T16-B91",
+      "start": 2908.31,
+      "end": 2922.47,
+      "title": "Anotar cualidades propias ayuda a practicar el reconocimiento",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 12,
+      "canonicalHeading": "La arquitectura de tu retorno",
+      "concept": "T16.pillars",
+      "kind": "contrast",
+      "labels": [
+        "Anotar cualidades propias ayuda a practicar el reconocimiento"
+      ]
+    },
+    {
+      "id": "T16-B92",
+      "start": 2922.47,
+      "end": 2946.44,
+      "title": "Desde el cuidado propio se aprende a ofrecer cuidado al prójimo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 12,
+      "canonicalHeading": "La arquitectura de tu retorno",
+      "concept": "T16.boundary",
+      "kind": "contrast",
+      "labels": [
+        "Desde el cuidado propio se aprende a ofrecer cuidado al prójimo"
+      ]
+    },
+    {
+      "id": "T16-B93",
+      "start": 2946.44,
+      "end": 2970.74,
+      "title": "Cierre y pregunta sobre las consecuencias del cuidado",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T16-B94",
+      "start": 2970.74,
+      "end": 2995.82,
+      "title": "Prever una consecuencia no equivale a dar para conseguirla",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá del acto de dar",
+      "concept": "T16.exchange",
+      "kind": "contrast",
+      "labels": [
+        "Prever una consecuencia no equivale a dar para conseguirla"
+      ]
+    },
+    {
+      "id": "T16-B95",
+      "start": 2995.82,
+      "end": 3025.52,
+      "title": "El cuidado puede ayudar a cumplir una misión sin reducirse a un medio",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T16.care",
+      "kind": "contrast",
+      "labels": [
+        "El cuidado puede ayudar a cumplir una misión sin reducirse a un medio"
+      ]
+    },
+    {
+      "id": "T16-B96",
+      "start": 3025.52,
+      "end": 3042.84,
+      "title": "Que una acción tenga un beneficio posterior no la vuelve transacción",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá del acto de dar",
+      "concept": "T16.exchange",
+      "kind": "contrast",
+      "labels": [
+        "Que una acción tenga un beneficio posterior no la vuelve transacción"
+      ]
+    },
+    {
+      "id": "T16-B97",
+      "start": 3042.84,
+      "end": 3077.43,
+      "title": "Preparar café puede seguir siendo un regalo aunque se espere un vínculo mutuo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.coffee",
+      "kind": "contrast",
+      "labels": [
+        "Preparar café puede seguir siendo un regalo aunque se espere un vínculo mutuo"
+      ]
+    },
+    {
+      "id": "T16-B98",
+      "start": 3077.43,
+      "end": 3094.35,
+      "title": "Actuar por miedo a represalias no es el modelo de entrega de la clase",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "Actuar por miedo a represalias no es el modelo de entrega de la clase"
+      ]
+    },
+    {
+      "id": "T16-B99",
+      "start": 3094.35,
+      "end": 3115.43,
+      "title": "Reciprocidad en el vínculo, libertad en cada gesto",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 8,
+      "canonicalHeading": "Más allá del libro contable: Dar sin llevar la cuenta",
+      "concept": "T16.mutual",
+      "kind": "contrast",
+      "labels": [
+        "Reciprocidad en el vínculo, libertad en cada gesto"
+      ]
     }
   ]
 };
