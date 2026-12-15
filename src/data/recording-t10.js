@@ -2,7 +2,7 @@ export const t10Film = {
   "sourceKey": "T10",
   "language": "es",
   "duration": 2992.01,
-  "reviewedThrough": 1094.88,
+  "reviewedThrough": 1848.84,
   "beats": [
     {
       "id": "T10-B01",
@@ -590,8 +590,387 @@ export const t10Film = {
     {
       "id": "T10-B42",
       "start": 1094.88,
+      "end": 1126.11,
+      "title": "La clase rechaza imaginar al Dador reteniendo ayuda solo para que se la pidan",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "La clase rechaza imaginar al Dador reteniendo ayuda solo para que se la pidan"
+      ]
+    },
+    {
+      "id": "T10-B43",
+      "start": 1126.11,
+      "end": 1139.83,
+      "title": "Respuestas de alumnos que no se distinguen con claridad",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B44",
+      "start": 1139.83,
+      "end": 1168.78,
+      "title": "Provocar daño para arrancar una petición no construye confianza",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "Provocar daño para arrancar una petición no construye confianza"
+      ]
+    },
+    {
+      "id": "T10-B45",
+      "start": 1168.78,
+      "end": 1208.58,
+      "title": "Intercambio con varias voces sobre el ejemplo",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B46",
+      "start": 1208.58,
+      "end": 1243.38,
+      "title": "El ejemplo del cuidado: pedir algo no vuelve mejor cualquier resultado deseado",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo del cuidado: pedir algo no vuelve mejor cualquier resultado deseado"
+      ]
+    },
+    {
+      "id": "T10-B47",
+      "start": 1243.38,
+      "end": 1264.48,
+      "title": "La pregunta sigue abierta: ¿para qué pedir?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta sigue abierta: ¿para qué pedir?"
+      ]
+    },
+    {
+      "id": "T10-B48",
+      "start": 1264.48,
+      "end": 1283.54,
+      "title": "Una primera respuesta: la oración puede formar una relación",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "Una primera respuesta: la oración puede formar una relación"
+      ]
+    },
+    {
+      "id": "T10-B49",
+      "start": 1283.54,
+      "end": 1292.18,
+      "title": "Breve intercambio poco claro",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B50",
+      "start": 1292.18,
+      "end": 1303.49,
+      "title": "Cambiar al que reza y cambiar lo que ocurre no son la misma pregunta",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "Cambiar al que reza y cambiar lo que ocurre no son la misma pregunta"
+      ]
+    },
+    {
+      "id": "T10-B51",
+      "start": 1303.49,
+      "end": 1342.5,
+      "title": "La objeción: ¿cómo mejoraría mi preferencia un plan ya completo?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "La objeción: ¿cómo mejoraría mi preferencia un plan ya completo?"
+      ]
+    },
+    {
+      "id": "T10-B52",
+      "start": 1342.5,
+      "end": 1363.52,
+      "title": "El autobús: un deseo comprensible bajo circunstancias incompletas",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.bus",
+      "kind": "contrast",
+      "labels": [
+        "El autobús: un deseo comprensible bajo circunstancias incompletas"
+      ]
+    },
+    {
+      "id": "T10-B53",
+      "start": 1363.52,
+      "end": 1382.37,
+      "title": "Que llegue a tiempo no demuestra que mi preferencia mejoró el plan",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.bus",
+      "kind": "contrast",
+      "labels": [
+        "Que llegue a tiempo no demuestra que mi preferencia mejoró el plan"
+      ]
+    },
+    {
+      "id": "T10-B54",
+      "start": 1382.37,
+      "end": 1423.21,
+      "title": "Discusión antes de volver al problema",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B55",
+      "start": 1423.21,
+      "end": 1452.24,
+      "title": "Tramo con cambio de idioma o transcripción incierta",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B56",
+      "start": 1452.24,
+      "end": 1491.28,
+      "title": "Si rezar importa, ¿qué implica eso para el escenario en que no rezo?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T10.bus",
+      "kind": "contrast",
+      "labels": [
+        "Si rezar importa, ¿qué implica eso para el escenario en que no rezo?"
+      ]
+    },
+    {
+      "id": "T10-B57",
+      "start": 1491.28,
+      "end": 1518.04,
+      "title": "La misma dificultad reaparece como pregunta por el libre albedrío",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Conocimiento divino y agencia humana genuina",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "La misma dificultad reaparece como pregunta por el libre albedrío"
+      ]
+    },
+    {
+      "id": "T10-B58",
+      "start": 1518.04,
+      "end": 1537.84,
+      "title": "Una decisión dañina conserva su responsabilidad aunque se discuta el plan",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Conocimiento divino y agencia humana genuina",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "Una decisión dañina conserva su responsabilidad aunque se discuta el plan"
+      ]
+    },
+    {
+      "id": "T10-B59",
+      "start": 1537.84,
+      "end": 1566.96,
+      "title": "Tramo de conversación no resuelto",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T10-B60",
+      "start": 1566.96,
+      "end": 1595.34,
+      "title": "El maestro no niega que la oración importe; pregunta cómo importa",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "El maestro no niega que la oración importe; pregunta cómo importa"
+      ]
+    },
+    {
+      "id": "T10-B61",
+      "start": 1595.34,
+      "end": 1610.68,
+      "title": "Querer que alguien pida no explica todavía lo que cambia",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "Querer que alguien pida no explica todavía lo que cambia"
+      ]
+    },
+    {
+      "id": "T10-B62",
+      "start": 1610.68,
+      "end": 1633.24,
+      "title": "Pausa para retomar la explicación",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T10-B63",
+      "start": 1633.24,
+      "end": 1659.92,
+      "title": "Para responder, distinguir la voluntad de un cambio de parecer",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.storyboard",
+      "kind": "contrast",
+      "labels": [
+        "Para responder, distinguir la voluntad de un cambio de parecer"
+      ]
+    },
+    {
+      "id": "T10-B64",
+      "start": 1659.92,
+      "end": 1687.9,
+      "title": "Hambre y comida: un deseo humano puede empezar con una falta",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 7,
+      "canonicalHeading": "La voluntad divina como completa desde el principio",
+      "concept": "T10.lack",
+      "kind": "contrast",
+      "labels": [
+        "Hambre y comida: un deseo humano puede empezar con una falta"
+      ]
+    },
+    {
+      "id": "T10-B65",
+      "start": 1687.9,
+      "end": 1710.08,
+      "title": "Buscar trabajo ejemplifica una voluntad que responde a una necesidad",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 7,
+      "canonicalHeading": "La voluntad divina como completa desde el principio",
+      "concept": "T10.lack",
+      "kind": "contrast",
+      "labels": [
+        "Buscar trabajo ejemplifica una voluntad que responde a una necesidad"
+      ]
+    },
+    {
+      "id": "T10-B66",
+      "start": 1710.08,
+      "end": 1757.93,
+      "title": "Hasta elegir un color puede expresar un deseo; no todas las necesidades son iguales",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 7,
+      "canonicalHeading": "La voluntad divina como completa desde el principio",
+      "concept": "T10.lack",
+      "kind": "contrast",
+      "labels": [
+        "Hasta elegir un color puede expresar un deseo; no todas las necesidades son iguales"
+      ]
+    },
+    {
+      "id": "T10-B67",
+      "start": 1757.93,
+      "end": 1778.53,
+      "title": "Lo observable es la acción, no el motivo interior por sí solo",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "El vocabulario de la acción frente a la esencia",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "Lo observable es la acción, no el motivo interior por sí solo"
+      ]
+    },
+    {
+      "id": "T10-B68",
+      "start": 1778.53,
+      "end": 1806.15,
+      "title": "De sentir un deseo a reconocer una acción intencional",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "De sentir un deseo a reconocer una acción intencional"
+      ]
+    },
+    {
+      "id": "T10-B69",
+      "start": 1806.15,
+      "end": 1825.41,
+      "title": "Una sola piedra en el suelo puede no bastar para distinguir intención y azar",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "Una sola piedra en el suelo puede no bastar para distinguir intención y azar"
+      ]
+    },
+    {
+      "id": "T10-B70",
+      "start": 1825.41,
+      "end": 1848.84,
+      "title": "Una serie de piedras a intervalos regulares sugiere disposición, no certeza automática",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "Una serie de piedras a intervalos regulares sugiere disposición, no certeza automática"
+      ]
+    },
+    {
+      "id": "T10-B71",
+      "start": 1848.84,
       "end": 2992.01,
-      "title": "La discusión sobre la oración se retoma en el siguiente tramo",
+      "title": "La explicación de la voluntad y el cierre quedan por revisar",
       "status": "unreviewed"
     }
   ]
