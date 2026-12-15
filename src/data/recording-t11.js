@@ -2,7 +2,6 @@ export const t11Film = {
   "sourceKey": "T11",
   "language": "es",
   "duration": 1677.55,
-  "reviewedThrough": 879.14,
   "beats": [
     {
       "id": "T11-B01",
@@ -318,10 +317,406 @@ export const t11Film = {
       ]
     },
     {
-      "id": "T11-tail",
+      "id": "T11-B24",
       "start": 879.14,
+      "end": 900.76,
+      "title": "Intercambio sobre el límite visible",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T11-B25",
+      "start": 900.76,
+      "end": 919.84,
+      "title": "Un borde visible nos tentaría a poner al Creador justo del otro lado",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "La búsqueda del Creador: Un error fundamental",
+      "concept": "T11.frame",
+      "kind": "contrast",
+      "labels": [
+        "Un borde visible nos tentaría a poner al Creador justo del otro lado"
+      ]
+    },
+    {
+      "id": "T11-B26",
+      "start": 919.84,
+      "end": 942.96,
+      "title": "La inmensidad desborda nuestro marco: no mide al Creador",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 3,
+      "canonicalHeading": "Definiendo lo infinito: El peligro de los términos finitos",
+      "concept": "T11.cosmos",
+      "kind": "contrast",
+      "labels": [
+        "La inmensidad desborda nuestro marco: no mide al Creador"
+      ]
+    },
+    {
+      "id": "T11-B27",
+      "start": 942.96,
+      "end": 974.03,
+      "title": "La distancia no elimina la atención a cada persona",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.mission",
+      "kind": "contrast",
+      "labels": [
+        "La distancia no elimina la atención a cada persona"
+      ]
+    },
+    {
+      "id": "T11-B28",
+      "start": 974.03,
+      "end": 991.37,
+      "title": "Cada persona ve desde su propio punto; no es un centro astronómico",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.center",
+      "kind": "contrast",
+      "labels": [
+        "Cada persona ve desde su propio punto; no es un centro astronómico"
+      ]
+    },
+    {
+      "id": "T11-B29",
+      "start": 991.37,
+      "end": 1010.09,
+      "title": "Cada acción y cada momento cuentan",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.mission",
+      "kind": "contrast",
+      "labels": [
+        "Cada acción y cada momento cuentan"
+      ]
+    },
+    {
+      "id": "T11-B30",
+      "start": 1010.09,
+      "end": 1032.91,
+      "title": "¿Por qué apenas notamos un bien que recibimos cada día?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "¿Por qué apenas notamos un bien que recibimos cada día?"
+      ]
+    },
+    {
+      "id": "T11-B31",
+      "start": 1032.91,
+      "end": 1085.22,
+      "title": "La amenaza de perder la vista cambia el valor que le damos al dinero",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "La amenaza de perder la vista cambia el valor que le damos al dinero"
+      ]
+    },
+    {
+      "id": "T11-B32",
+      "start": 1085.22,
+      "end": 1109.8,
+      "title": "Respirar o caminar no se vuelven más valiosos al perderlos; se vuelven más visibles",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "Respirar o caminar no se vuelven más valiosos al perderlos; se vuelven más visibles"
+      ]
+    },
+    {
+      "id": "T11-B33",
+      "start": 1109.8,
+      "end": 1137.16,
+      "title": "Lo habitual oculta el valor de ver, oír y hablar",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "Lo habitual oculta el valor de ver, oír y hablar"
+      ]
+    },
+    {
+      "id": "T11-B34",
+      "start": 1137.16,
+      "end": 1153.32,
+      "title": "El ejemplo de la libertad: un precio no agota el valor",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo de la libertad: un precio no agota el valor"
+      ]
+    },
+    {
+      "id": "T11-B35",
+      "start": 1153.32,
+      "end": 1173.74,
+      "title": "La diferencia entre estar vivo y notar el bien de estar vivo",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T11.benefit",
+      "kind": "contrast",
+      "labels": [
+        "La diferencia entre estar vivo y notar el bien de estar vivo"
+      ]
+    },
+    {
+      "id": "T11-B36",
+      "start": 1173.74,
+      "end": 1212.68,
+      "title": "Del cielo nocturno a la pregunta por mi misión",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.mission",
+      "kind": "contrast",
+      "labels": [
+        "Del cielo nocturno a la pregunta por mi misión"
+      ]
+    },
+    {
+      "id": "T11-B37",
+      "start": 1212.68,
+      "end": 1239.85,
+      "title": "¿Qué define una vida? La luz servirá de comparación",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T11.light-paths",
+      "kind": "contrast",
+      "labels": [
+        "¿Qué define una vida? La luz servirá de comparación"
+      ]
+    },
+    {
+      "id": "T11-B38",
+      "start": 1239.85,
+      "end": 1269.2,
+      "title": "Luz como metáfora de revelación, no como materia divina",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T11.light-paths",
+      "kind": "contrast",
+      "labels": [
+        "Luz como metáfora de revelación, no como materia divina"
+      ]
+    },
+    {
+      "id": "T11-B39",
+      "start": 1269.2,
+      "end": 1314.26,
+      "title": "¿Qué hace que el coche se vea rojo?",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T11.red-car",
+      "kind": "contrast",
+      "labels": [
+        "¿Qué hace que el coche se vea rojo?"
+      ]
+    },
+    {
+      "id": "T11-B40",
+      "start": 1314.26,
+      "end": 1352.81,
+      "title": "La pintura refleja preferentemente la luz roja hacia el ojo",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T11.red-car",
+      "kind": "contrast",
+      "labels": [
+        "La pintura refleja preferentemente la luz roja hacia el ojo"
+      ]
+    },
+    {
+      "id": "T11-B41",
+      "start": 1352.81,
+      "end": 1369.51,
+      "title": "Repetición poco clara en la transcripción",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T11-B42",
+      "start": 1369.51,
+      "end": 1388.11,
+      "title": "El espejo y la pintura devuelven la luz de maneras distintas",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T11.red-car",
+      "kind": "contrast",
+      "labels": [
+        "El espejo y la pintura devuelven la luz de maneras distintas"
+      ]
+    },
+    {
+      "id": "T11-B43",
+      "start": 1388.11,
+      "end": 1414.91,
+      "title": "Absorber más luz no es lo mismo que devolver más luz",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T11.red-car",
+      "kind": "contrast",
+      "labels": [
+        "Absorber más luz no es lo mismo que devolver más luz"
+      ]
+    },
+    {
+      "id": "T11-B44",
+      "start": 1414.91,
+      "end": 1452.81,
+      "title": "La clase distingue los dones que reconocemos de la esencia que no vemos",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 7,
+      "canonicalHeading": "El regalo de la existencia",
+      "concept": "T11.giving",
+      "kind": "contrast",
+      "labels": [
+        "La clase distingue los dones que reconocemos de la esencia que no vemos"
+      ]
+    },
+    {
+      "id": "T11-B45",
+      "start": 1452.81,
+      "end": 1498.02,
+      "title": "Lo que queda en otros no es lo mismo que lo que acumulamos",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T11.giving",
+      "kind": "contrast",
+      "labels": [
+        "Lo que queda en otros no es lo mismo que lo que acumulamos"
+      ]
+    },
+    {
+      "id": "T11-B46",
+      "start": 1498.02,
+      "end": 1521.35,
+      "title": "Una llama emite luz; la pintura depende de la luz que le llega",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T11.light-paths",
+      "kind": "contrast",
+      "labels": [
+        "Una llama emite luz; la pintura depende de la luz que le llega"
+      ]
+    },
+    {
+      "id": "T11-B47",
+      "start": 1521.35,
+      "end": 1552.86,
+      "title": "Dos maneras de contribuir: devolver algo recibido o aportar algo nuevo",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T11.light-paths",
+      "kind": "contrast",
+      "labels": [
+        "Dos maneras de contribuir: devolver algo recibido o aportar algo nuevo"
+      ]
+    },
+    {
+      "id": "T11-B48",
+      "start": 1552.86,
+      "end": 1570.42,
+      "title": "En la analogía, al dar nos parecemos al Dador",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T11.giving",
+      "kind": "contrast",
+      "labels": [
+        "En la analogía, al dar nos parecemos al Dador"
+      ]
+    },
+    {
+      "id": "T11-B49",
+      "start": 1570.42,
+      "end": 1582.12,
+      "title": "Una misión importa aunque una sola persona la realice",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.mission",
+      "kind": "contrast",
+      "labels": [
+        "Una misión importa aunque una sola persona la realice"
+      ]
+    },
+    {
+      "id": "T11-B50",
+      "start": 1582.12,
+      "end": 1591.84,
+      "title": "Pausa antes del cierre",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T11-B51",
+      "start": 1591.84,
+      "end": 1625.93,
+      "title": "La diferencia de escala no reduce la responsabilidad de una persona",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T11.mission",
+      "kind": "contrast",
+      "labels": [
+        "La diferencia de escala no reduce la responsabilidad de una persona"
+      ]
+    },
+    {
+      "id": "T11-B52",
+      "start": 1625.93,
       "end": 1677.55,
-      "title": "Tramo pendiente de revisión detallada",
+      "title": "Conversación después del cierre",
       "status": "unreviewed"
     }
   ]
