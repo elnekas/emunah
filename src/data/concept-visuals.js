@@ -1,5 +1,10 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "T12.lift": {kind:"contrast", art:"/visuals/t12-lift.svg"},
+  "T12.fork": {kind:"contrast", art:"/visuals/t12-fork.svg"},
+  "T12.shutter": {kind:"contrast", art:"/visuals/t12-shutter.svg"},
+  "T12.peek": {kind:"contrast", art:"/visuals/t12-peek.svg"},
+  "T12.purpose": {kind:"contrast", art:"/visuals/t12-purpose.svg"},
   "T12.sight": {kind:"contrast", art:"/visuals/t12-sight.svg"},
   "T12.hearing": {kind:"contrast", art:"/visuals/t12-hearing.svg"},
   "T12.senses": {kind:"contrast", art:"/visuals/t12-senses.svg"},

@@ -2,7 +2,7 @@ export const t12Film = {
   "sourceKey": "T12",
   "language": "es",
   "duration": 3294.36,
-  "reviewedThrough": 1420.29,
+  "reviewedThrough": 1914.29,
   "beats": [
     {
       "id": "T12-B01",
@@ -733,8 +733,344 @@ export const t12Film = {
     {
       "id": "T12-B51",
       "start": 1420.29,
+      "end": 1440.29,
+      "title": "La pregunta del alumno: si todo depende de Hashem, ¿dónde queda mi elección?",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T12.fork",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta del alumno: si todo depende de Hashem, ¿dónde queda mi elección?"
+      ]
+    },
+    {
+      "id": "T12-B52",
+      "start": 1440.29,
+      "end": 1458.21,
+      "title": "La respuesta distingue recibir una capacidad de elegir cómo expresarla",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T12.fork",
+      "kind": "contrast",
+      "labels": [
+        "La respuesta distingue recibir una capacidad de elegir cómo expresarla"
+      ]
+    },
+    {
+      "id": "T12-B53",
+      "start": 1458.21,
+      "end": 1481.25,
+      "title": "Levantar un peso muestra dónde termina una capacidad concreta",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T12.lift",
+      "kind": "contrast",
+      "labels": [
+        "Levantar un peso muestra dónde termina una capacidad concreta"
+      ]
+    },
+    {
+      "id": "T12-B54",
+      "start": 1481.25,
+      "end": 1500.47,
+      "title": "La fuerza recibida y su medida se distinguen de lo que elegimos hacer con ella",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 3,
+      "canonicalHeading": "Un mundo finito requiere una revelación medida.",
+      "concept": "T12.lift",
+      "kind": "contrast",
+      "labels": [
+        "La fuerza recibida y su medida se distinguen de lo que elegimos hacer con ella"
+      ]
+    },
+    {
+      "id": "T12-B55",
+      "start": 1500.47,
+      "end": 1516.91,
+      "title": "La elección no consiste en crear la fuerza, sino en dirigirla",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 5,
+      "canonicalHeading": "Elegir la construcción cuando la destrucción es posible",
+      "concept": "T12.fork",
+      "kind": "contrast",
+      "labels": [
+        "La elección no consiste en crear la fuerza, sino en dirigirla"
+      ]
+    },
+    {
+      "id": "T12-B56",
+      "start": 1516.91,
+      "end": 1539.93,
+      "title": "Ocultamiento y ausencia: en la analogía, la debilidad marca un límite de la fuerza",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 3,
+      "canonicalHeading": "Un mundo finito requiere una revelación medida.",
+      "concept": "T12.lift",
+      "kind": "contrast",
+      "labels": [
+        "Ocultamiento y ausencia: en la analogía, la debilidad marca un límite de la fuerza"
+      ]
+    },
+    {
+      "id": "T12-B57",
+      "start": 1539.93,
+      "end": 1554.26,
+      "title": "El ejemplo moral: retener cuando se podría compartir",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 5,
+      "canonicalHeading": "Elegir la construcción cuando la destrucción es posible",
+      "concept": "T12.shutter",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo moral: retener cuando se podría compartir"
+      ]
+    },
+    {
+      "id": "T12-B58",
+      "start": 1554.26,
+      "end": 1573.22,
+      "title": "Un límite da forma a lo que vemos; elegir sigue siendo una cuestión distinta",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T12.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Un límite da forma a lo que vemos; elegir sigue siendo una cuestión distinta"
+      ]
+    },
+    {
+      "id": "T12-B59",
+      "start": 1573.22,
+      "end": 1592.36,
+      "title": "Pared o ventana: lo que dejo pasar con mis actos",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T12.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Pared o ventana: lo que dejo pasar con mis actos"
+      ]
+    },
+    {
+      "id": "T12-B60",
+      "start": 1592.36,
+      "end": 1610.85,
+      "title": "En el juego de taparse la cara, dejar de ver no hace desaparecer al otro",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 2,
+      "canonicalHeading": "El arte del retiro sagrado",
+      "concept": "T12.peek",
+      "kind": "contrast",
+      "labels": [
+        "En el juego de taparse la cara, dejar de ver no hace desaparecer al otro"
+      ]
+    },
+    {
+      "id": "T12-B61",
+      "start": 1610.85,
+      "end": 1628.35,
+      "title": "Mirar el límite no borra la responsabilidad de quien elige",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T12.fork",
+      "kind": "contrast",
+      "labels": [
+        "Mirar el límite no borra la responsabilidad de quien elige"
+      ]
+    },
+    {
+      "id": "T12-B62",
+      "start": 1628.35,
+      "end": 1641.3,
+      "title": "Pausa antes del repaso",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T12-B63",
+      "start": 1641.3,
+      "end": 1666.68,
+      "title": "Repaso 1: la creación incluye el tiempo y no acaba en el primer instante",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 5,
+      "canonicalHeading": "El pulso ininterrumpido de la creación",
+      "concept": "T12.clock",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 1: la creación incluye el tiempo y no acaba en el primer instante"
+      ]
+    },
+    {
+      "id": "T12-B64",
+      "start": 1666.68,
+      "end": 1672.76,
+      "title": "Repaso 2: la completitud no consiste en adquirir lo que falta",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 3,
+      "canonicalHeading": "Shalem: El centro afirmativo",
+      "concept": "T12.cup",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 2: la completitud no consiste en adquirir lo que falta"
+      ]
+    },
+    {
+      "id": "T12-B65",
+      "start": 1672.76,
+      "end": 1682.24,
+      "title": "Repaso 3: la existencia necesaria no pasa de ser a no ser",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 1,
+      "canonicalHeading": "La Realidad Necesaria",
+      "concept": "T12.clock",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 3: la existencia necesaria no pasa de ser a no ser"
+      ]
+    },
+    {
+      "id": "T12-B66",
+      "start": 1682.24,
+      "end": 1699.72,
+      "title": "Repaso 4: la fuente no depende de lo que sostiene",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+      "concept": "T12.connections",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 4: la fuente no depende de lo que sostiene"
+      ]
+    },
+    {
+      "id": "T12-B67",
+      "start": 1699.72,
+      "end": 1724.08,
+      "title": "Repaso 5: visión, oído y acción requieren partes distintas en nosotros",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 5: visión, oído y acción requieren partes distintas en nosotros"
+      ]
+    },
+    {
+      "id": "T12-B68",
+      "start": 1724.08,
+      "end": 1754.7,
+      "title": "Simplicidad: no trasladar a la Fuente las divisiones de nuestras facultades",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "Simplicidad: no trasladar a la Fuente las divisiones de nuestras facultades"
+      ]
+    },
+    {
+      "id": "T12-B69",
+      "start": 1754.7,
+      "end": 1772.22,
+      "title": "Repaso 6: por qué el argumento no deja sitio para dos fuentes ilimitadas",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 6,
+      "canonicalHeading": "La Singularidad más allá de la Limitación",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "Repaso 6: por qué el argumento no deja sitio para dos fuentes ilimitadas"
+      ]
+    },
+    {
+      "id": "T12-B70",
+      "start": 1772.22,
+      "end": 1800.31,
+      "title": "Intercambio antes de cambiar de tema",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T12-B71",
+      "start": 1800.31,
+      "end": 1815.51,
+      "title": "El nuevo capítulo: no cómo se sostiene la creación, sino para qué",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T12.purpose",
+      "kind": "contrast",
+      "labels": [
+        "El nuevo capítulo: no cómo se sostiene la creación, sino para qué"
+      ]
+    },
+    {
+      "id": "T12-B72",
+      "start": 1815.51,
+      "end": 1830.27,
+      "title": "Dar el mayor bien exige preguntar qué cuenta como bien",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T12.purpose",
+      "kind": "contrast",
+      "labels": [
+        "Dar el mayor bien exige preguntar qué cuenta como bien"
+      ]
+    },
+    {
+      "id": "T12-B73",
+      "start": 1830.27,
+      "end": 1884.05,
+      "title": "Pausa de organización de las clases",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T12-B74",
+      "start": 1884.05,
+      "end": 1914.29,
+      "title": "La pregunta no resuelta: ¿por qué cabe el sufrimiento si se busca el mayor bien?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 4,
+      "canonicalHeading": "¿Por qué no crear a la persona ya perfecta?",
+      "concept": "T12.purpose",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta no resuelta: ¿por qué cabe el sufrimiento si se busca el mayor bien?"
+      ]
+    },
+    {
+      "id": "T12-B75",
+      "start": 1914.29,
       "end": 3294.36,
-      "title": "La pregunta sobre el libre albedrío abre el siguiente tramo",
+      "title": "Intercambio y desarrollo del propósito de la creación pendientes de revisión",
       "status": "unreviewed"
     }
   ]
