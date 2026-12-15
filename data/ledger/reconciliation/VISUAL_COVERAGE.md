@@ -493,3 +493,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T18: Exile, practiced responses and the clay vessel
 - Reviewed to 26:41.46; 27 timed scenes in S03 §§2–4. Seven diagrams cover diaspora as two paths, growth directed by intention, coordinated construction, repetitions turning into habit, asking forgiveness, clay fixed by firing, and the capacity of different vessels. Mishnah Yoma 8:9 is timed to the oral paraphrase at 1116.48 s; exact sources for the anger remarks remain held. Opening historical and geopolitical claims are not presented as verified; the future setting is explicitly a dream. No audio changes.
+
+### T17: Seeing more than what we criticize
+- Reviewed through 24:45.55; 37 mapped in A09, A12 and S03. Three new diagrams cover responding within limits, giving and receiving care, and testing labels. This retelling reuses T18 dream diagrams at independently timed points. Leviticus 19:18 is timed; exact Ramchal and anger references remain unconfirmed. No audio changes.

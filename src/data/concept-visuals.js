@@ -1,5 +1,8 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "T17.options": {kind:"contrast", art:"/visuals/t17-options.svg"},
+  "T17.give": {kind:"contrast", art:"/visuals/t17-give.svg"},
+  "T17.label": {kind:"contrast", art:"/visuals/t17-label.svg"},
   "T18.fork": {kind:"contrast", art:"/visuals/t18-fork.svg"},
   "T18.grow": {kind:"contrast", art:"/visuals/t18-grow.svg"},
   "T18.teams": {kind:"contrast", art:"/visuals/t18-teams.svg"},

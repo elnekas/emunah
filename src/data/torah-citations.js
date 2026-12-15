@@ -665,6 +665,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"lev-19-18-love-neighbor","sourceKey":"T17","at":291.04,"lessonKeys":["A09"],"notes":{"en":"The verse is quoted. The application to practicing care for oneself is the teacher’s reading.","es":"Se cita el versículo. La aplicación a la práctica del cuidado propio es una lectura del maestro."}},
   {"id":"mishnah-yoma-8-9-repair","sourceKey":"T18","at":1116.48,"lessonKeys":["S03"],"notes":{"en":"The class echoes this Mishnah’s distinction. The dream’s intensified feelings illustrate the teacher’s point; they are not part of the source.","es":"La clase recoge la distinción de esta Mishná. Las emociones intensificadas del sueño son una ilustración del maestro, no parte de la fuente."}},
   {"id":"berakhot-34b-22-teshuvah","sourceKey":"T19","at":2248.57,"lessonKeys":["S04"],"notes":{"en":"The teacher paraphrases Rabbi Abbahu’s saying in Spanish. The bridge between levels is the teacher’s interpretation in the dream, not the Gemara’s explanation.","es":"El maestro parafrasea en español la frase de Rabí Abahu. El puente entre niveles es su interpretación en el sueño, no la explicación de la Guemará."}},
   {"id":"menachot-43b-13-tekhelet","sourceKey":"T23","at":1297.37,"lessonKeys":["A12"],"notes":{"en":"The teacher points to the Gemara and paraphrases its sequence. The passage does not settle the class’s aside about contemporary dye.","es":"El maestro señala la Guemará y parafrasea su secuencia. El pasaje no resuelve el comentario de la clase sobre el tinte en la actualidad."}},
