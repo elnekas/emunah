@@ -1,3 +1,4 @@
+import { t10Film } from "./recording-t10.js";
 import { t12Film } from "./recording-t12.js";
 import { t11Film } from "./recording-t11.js";
 import { t15Film } from "./recording-t15.js";
@@ -21,6 +22,7 @@ import { editedClassFilms } from './edited-classes-2026-12-08.js';
 // Derived, sanitized teaching scenes in original spoken order; no recordings or transcript text.
 export const recordingFilms = {
   ...editedClassFilms,
+  T10: t10Film,
   T11: t11Film,
   T12: t12Film,
   T15: t15Film,
