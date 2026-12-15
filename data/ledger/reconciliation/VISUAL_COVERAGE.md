@@ -506,3 +506,6 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T15: Ten Commandments, Five Kinds of Dignity
 - Reviewed through 34:37.61 (40 mapped in A20 §§1–2). Reuses the related class’s five-pair framework with independently matched timestamps, plus three drawings for the Creation symbols, the car example, and actively protecting a neighbor. Four verified primary sources are timed to their spoken cues. Specific rulings and contemporary discussion remain held. No audio change.
+
+### T11: A Vast Universe and a Personal Mission
+- Opening to 14:39.14 (19 mapped in A08 §8 and A02 §§2–3). Six diagrams separate functional importance from size, distinguish scarcity from use, and frame apparent vastness without asserting scientific quantities. The unfinished tail retains older cues. No new Torah attribution or audio changes.
