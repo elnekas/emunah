@@ -2,7 +2,7 @@ export const t25Film = {
   "sourceKey": "T25",
   "language": "es",
   "duration": 2642.24,
-  "reviewedThrough": 1131.89,
+  "reviewedThrough": 1955.11,
   "beats": [
     {
       "id": "T25-B01",
@@ -396,8 +396,398 @@ export const t25Film = {
     {
       "id": "T25-B27",
       "start": 1131.89,
+      "end": 1160.68,
+      "title": "De los datos a lo que no puedes observar por ti mismo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 2,
+      "canonicalHeading": "Cómo Daat construye un mundo lógico",
+      "concept": "A01.s2",
+      "labels": [
+        "Reunir evidencia",
+        "Construir una explicación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B28",
+      "start": 1160.68,
+      "end": 1199,
+      "title": "El agua no muestra a simple vista todo lo que sabes sobre ella",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 4,
+      "canonicalHeading": "Axiomas: Los cimientos de nuestro mundo mental",
+      "concept": "A01.s4",
+      "labels": [
+        "Lo que ofrece la vista",
+        "Lo que permite explicar la química"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B29",
+      "start": 1199,
+      "end": 1221.32,
+      "title": "Digresión que no requiere figura",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T25-B30",
+      "start": 1221.32,
+      "end": 1244.47,
+      "title": "Los principios se combinan para explicar algo nuevo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 2,
+      "canonicalHeading": "Cómo Daat construye un mundo lógico",
+      "concept": "A01.s2",
+      "labels": [
+        "Ideas de base",
+        "Una conclusión que no estaba en una sola observación"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B31",
+      "start": 1244.47,
+      "end": 1277.89,
+      "title": "Tres lugares donde puede entrar un error",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Percepción",
+        "Evaluación",
+        "Combinación"
+      ],
+      "kind": "chain"
+    },
+    {
+      "id": "T25-B32",
+      "start": 1277.89,
+      "end": 1307.59,
+      "title": "Ver una cara sin los lentes no basta para reconocerla",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Una silueta a distancia",
+        "Una identificación que puede fallar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B33",
+      "start": 1307.59,
+      "end": 1322.91,
+      "title": "La primera etapa depende de la calidad de la señal",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Lo que el ojo alcanza",
+        "Lo que crees haber visto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B34",
+      "start": 1322.91,
+      "end": 1344.97,
+      "title": "El filtro puede descartar lo importante o guardar lo irrelevante",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Dato valioso ignorado",
+        "Dato dudoso sobredimensionado"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B35",
+      "start": 1344.97,
+      "end": 1376.15,
+      "title": "Una estructura sólida en apariencia puede tener una base débil",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Un ladrillo defectuoso",
+        "Un edificio que parece firme"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B36",
+      "start": 1376.15,
+      "end": 1390.77,
+      "title": "Sentir certeza no convierte una inferencia en hecho",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Coherencia por dentro",
+        "Evidencia para sostenerla"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B37",
+      "start": 1390.77,
+      "end": 1421.74,
+      "title": "Una conclusión debe dejar entrar mejores datos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Modelo anterior",
+        "Revisión ante evidencia nueva"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B38",
+      "start": 1421.74,
+      "end": 1587.48,
+      "title": "Ejemplos personales y clínicos no incluidos en la figura",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T25-B39",
+      "start": 1587.48,
+      "end": 1600.08,
+      "title": "Dejar abierta la puerta a una revisión",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "A01.s3",
+      "labels": [
+        "Incorporar el dato nuevo",
+        "Comprobar qué debe cambiar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B40",
+      "start": 1600.08,
+      "end": 1638.25,
+      "title": "Una pregunta que no empieza con los sentidos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "A01.s7",
+      "labels": [
+        "Conocimiento construido",
+        "Conciencia directa en la lectura de la clase"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B41",
+      "start": 1638.25,
+      "end": 1662.79,
+      "title": "La pregunta más pequeña: ¿qué queda si retiro mis explicaciones?",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "A01.s6",
+      "labels": [
+        "Lo que aprendí de mí",
+        "El hecho presente de existir"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B42",
+      "start": 1662.79,
+      "end": 1704.17,
+      "title": "Colocar recuerdos y experiencias sobre el escenario",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "A01.s5",
+      "labels": [
+        "Recuerdos y pensamientos como contenido",
+        "La posición desde la que se observan"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B43",
+      "start": 1704.17,
+      "end": 1730.23,
+      "title": "Mirar qué queda cuando el escenario se vacía",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "A01.s6",
+      "labels": [
+        "Dejar de lado los contenidos",
+        "Notar que hay experiencia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B44",
+      "start": 1730.23,
+      "end": 1763.97,
+      "title": "«Yo existo ahora» no es contar mi historia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "A01.s6",
+      "labels": [
+        "Nombre y biografía",
+        "Presencia en este instante"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B45",
+      "start": 1763.97,
+      "end": 1791.44,
+      "title": "Una moneda, dos caras",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "A01.s7",
+      "labels": [
+        "Estoy aquí",
+        "Estoy dentro de una realidad"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B46",
+      "start": 1791.44,
+      "end": 1814.44,
+      "title": "Estar dentro de algo que presenta la experiencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Quien observa",
+        "El ámbito que le presenta lo que aparece"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B47",
+      "start": 1814.44,
+      "end": 1840.94,
+      "title": "Que haya experiencia no garantiza cada interpretación",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "A01.s5",
+      "labels": [
+        "Hay escenario",
+        "Sus contenidos todavía pueden revisarse"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B48",
+      "start": 1840.94,
+      "end": 1865.14,
+      "title": "La sensación corporal se menciona como experiencia, no como anatomía",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T25-B49",
+      "start": 1865.14,
+      "end": 1896.84,
+      "title": "La emuná distingue poco, pero pregunta por lo de fondo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "A01.s7",
+      "labels": [
+        "Los sentidos dan detalle",
+        "La conciencia de estar presente no describe cada cosa"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B50",
+      "start": 1896.84,
+      "end": 1911.34,
+      "title": "El escenario no revela por sí solo cómo es toda la realidad",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Estoy dentro",
+        "No por eso conozco el conjunto"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B51",
+      "start": 1911.34,
+      "end": 1930.44,
+      "title": "El contenido llega; el observador lo recibe",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "A01.s8",
+      "labels": [
+        "Recuerdos, sensaciones y diálogo",
+        "La posición de quien recibe"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B52",
+      "start": 1930.44,
+      "end": 1955.11,
+      "title": "Lo que la clase llama emuná no es añadir otro dato",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "A01.s7",
+      "labels": [
+        "El contenido del escenario cambia",
+        "La experiencia se reconoce como presente"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T25-B53",
+      "start": 1955.11,
       "end": 2642.24,
-      "title": "El resto conserva las escenas anteriores",
+      "title": "El tramo restante conserva sus escenas anteriores",
       "status": "unreviewed"
     }
   ]

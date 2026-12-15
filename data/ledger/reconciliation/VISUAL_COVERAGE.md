@@ -479,3 +479,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T25: The Inner Stage and the Sanctuary in Time
 - The first 23 mapped teaching scenes extend through 1131.89 s (18:52). A01 distinguishes an object from what sustains it, conditional trust from verified repayment, the outer scene from its voice-over, and sensations from processed knowledge. The final rice example distinguishes judging by sight from calculating with quantities already known. No authorship claim is made from the language aside, no exact Torah excerpt is newly attributed, and no audio changes were made. Prior cues remain beyond the cutoff.
+
+- Extended T25 through 1955.11 s (32:35), adding 23 A01 teaching scenes. The class moves from limits of the senses to three ways a conclusion can go wrong, then clears the inner stage to distinguish its changing contents from awareness of being present. Earlier artwork is reused. Sensitive examples and claims about bodily location are held. No audio changes or new attributed quotations.
