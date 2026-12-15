@@ -1,6 +1,7 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "kiddushin-31a-11-obligation": {"ref":"Kiddushin 31a:11","url":"https://www.sefaria.org/Kiddushin.31a.11","he":"גדול מצווה ועושה ממי שאינו מצווה ועושה","en":"Greater is one who is commanded and acts than one who is not commanded and acts.","es":"Es mayor quien cumple estando obligado que quien cumple sin estar obligado."},
   "shabbat-31a-6-hillel": {"ref":"Shabbat 31a:6","url":"https://www.sefaria.org/Shabbat.31a.6","he":"דעלך סני לחברך לא תעביד — זו היא כל התורה כולה, ואידך פירושה הוא, זיל גמור","en":"What you find hateful, do not do to your fellow. That is the whole Torah; the rest is its explanation. Go and learn.","es":"Lo que te resulta odioso no se lo hagas a tu prójimo. Esa es toda la Torá; lo demás es su explicación. Ve y estudia."},
   "mishnah-yoma-8-9-repair": {"ref":"Mishnah Yoma 8:9","url":"https://www.sefaria.org/Mishnah_Yoma.8.9","he":"עבירות שבין אדם לחברו — אין יום הכיפורים מכפר, עד שירצה את חברו","en":"For wrongs between one person and another, Yom Kippur does not atone until one has sought to make things right with the other person.","es":"Por las faltas entre una persona y otra, Yom Kipur no expía hasta que se busque reparar con la otra persona.","titles":{"en":"Making things right with another person","es":"Reparar con la otra persona"}},
   "berakhot-34b-22-teshuvah": {"ref":"Berakhot 34b:22","url":"https://www.sefaria.org/Berakhot.34b.22","he":"מקום שבעלי תשובה עומדין — צדיקים גמורים אינם עומדין","en":"Where those who have returned in teshuvah stand, the wholly righteous do not stand.","es":"Donde están quienes hicieron teshuvá, no están los justos íntegros.","titles":{"en":"The place of those who return","es":"El lugar de quienes hacen teshuvá"}},
@@ -666,6 +667,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"kiddushin-31a-11-obligation","sourceKey":"T16","at":1289.49,"lessonKeys":["A20"],"notes":{"en":"The saying is quoted. The examples about the friction of a request illustrate the teacher’s explanation, not the text of the Gemara.","es":"Se cita la máxima. Los ejemplos sobre la resistencia que produce una petición ilustran la explicación del maestro, no el texto de la Guemará."}},
   {"id":"shabbat-31a-6-hillel","sourceKey":"T16","at":97.81,"lessonKeys":["A20"],"notes":{"en":"The teacher contrasts Hillel’s phrasing with the positive command to love one’s fellow.","es":"El maestro contrasta la formulación de Hilel con el mandato positivo de amar al prójimo."}},
   {"id":"lev-19-18-love-neighbor","sourceKey":"T16","at":178.28,"lessonKeys":["A20"]},
   {"id":"lev-19-18-love-neighbor","sourceKey":"T17","at":291.04,"lessonKeys":["A09"],"notes":{"en":"The verse is quoted. The application to practicing care for oneself is the teacher’s reading.","es":"Se cita el versículo. La aplicación a la práctica del cuidado propio es una lectura del maestro."}},

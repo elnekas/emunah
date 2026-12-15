@@ -499,3 +499,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T16: How Giving Becomes Love
 - Opening through 1116.81 s; 26 scenes in A20 §§1–2. Six diagrams distinguish restraint from action and show the first four tablet pairings as the teacher’s framework. Shabbat 31a:6 and Lev. 19:18 timed to the spoken renderings. Abarbanel and later sensitive asides are held; older cues remain past the cutoff. No audio change.
+
+- Extended T16 through 38:45.86, 55 mapped total. A20 §§1–2, 4–5: fifth pairing, same cup before and after the request, envy versus wanting something similar, five protected aspects of dignity, and giving rather than receiving as the route to love in this class. Six new diagrams and verified Kiddushin 31a:11 at the Hebrew quotation. Family/legal specifics, etymology, and older audio remain untouched; legacy cues continue after the cutoff.
