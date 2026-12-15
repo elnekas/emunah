@@ -486,3 +486,5 @@ Close a recording only when all teaching scenes are accounted for and tested. T1
 
 ### T19: Presencia humana y el ascenso del alma
 - Reviewed the first 17:47 of the Spanish recording. Twenty-one mapped scenes follow S04 §§1–4: a shared corporate provider, redirected motion on a belt, projected surroundings, a delegated avatar, access loss and a parallel community. Seven custom diagrams show the mechanisms in the explicitly fictional dream, not predictions. The physical scene persists when digital visibility is lost. Speculative dialogue is held; older cues remain after 1067.27 s. No audio changes.
+
+- Extended T19 through 32:00.75 (21 additional mapped scenes, 42 total). S04 §§4–6 connect the discussion of mediated access to a second dream, differentiating physical intensity, restraint, the boundary and invitation to cross, and melodic communication. Six scene-specific diagrams depict the dream; it is not presented as prediction, clinical guidance, or an attributed Torah account. Prior cues remain after 1920.75 s. No audio changes.

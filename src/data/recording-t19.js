@@ -2,7 +2,7 @@ export const t19Film = {
   "sourceKey": "T19",
   "language": "es",
   "duration": 3126.45,
-  "reviewedThrough": 1067.27,
+  "reviewedThrough": 1920.75,
   "beats": [
     {
       "id": "T19-B01",
@@ -388,8 +388,386 @@ export const t19Film = {
       "kind": "contrast"
     },
     {
-      "id": "T19-tail",
+      "id": "T19-B27",
       "start": 1067.27,
+      "end": 1083.31,
+      "title": "Intercambio de transición",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T19-B28",
+      "start": 1083.31,
+      "end": 1136.47,
+      "title": "Conexión, privacidad y percepción dependen del mismo intermediario",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 4,
+      "canonicalHeading": "Más allá del horizonte corporativo: La realidad fracturada",
+      "concept": "T19.hub",
+      "labels": [
+        "Acceso",
+        "Privacidad",
+        "Lo que se percibe"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B29",
+      "start": 1136.47,
+      "end": 1219.06,
+      "title": "Cronología de los sueños y lectura futura; no se fija una predicción",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B30",
+      "start": 1219.06,
+      "end": 1255.46,
+      "title": "La segunda ciudad tiene dentro lo que la primera solo proyectaba",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.city",
+      "labels": [
+        "Jardín real",
+        "Plaza interior",
+        "Agua"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B31",
+      "start": 1255.46,
+      "end": 1289.54,
+      "title": "Un solo edificio contiene entornos habitables distintos",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.city",
+      "labels": [
+        "Unidad del edificio",
+        "Diversidad interna"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B32",
+      "start": 1289.54,
+      "end": 1323.94,
+      "title": "La altura representa una diferencia en cómo se vive lo físico",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.levels",
+      "labels": [
+        "Fisicalidad intensa",
+        "Moderación",
+        "Ligereza"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B33",
+      "start": 1323.94,
+      "end": 1373.42,
+      "title": "En el sueño, un rasgo toma la forma de un compañero insistente",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.trait",
+      "labels": [
+        "Rasgo personal",
+        "Figura exterior",
+        "Presión"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B34",
+      "start": 1373.42,
+      "end": 1397.42,
+      "title": "Disfrutar la comida no significa poder detenerse",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.trait",
+      "labels": [
+        "Placer",
+        "Impulso",
+        "Pausa bloqueada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B35",
+      "start": 1397.42,
+      "end": 1439.66,
+      "title": "La presión cambia de forma: del sistema al impulso personificado",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.trait",
+      "labels": [
+        "Coacción externa",
+        "Inclinación representada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B36",
+      "start": 1439.66,
+      "end": 1478.19,
+      "title": "En los niveles intermedios la presión no desaparece: se modera",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.levels",
+      "labels": [
+        "Domina",
+        "Molesta",
+        "Pierde fuerza"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B37",
+      "start": 1478.19,
+      "end": 1505.04,
+      "title": "Estar al lado de una frontera no basta para poder cruzarla",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.gate",
+      "labels": [
+        "Umbral",
+        "Intento de cruce",
+        "Paso bloqueado"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B38",
+      "start": 1505.04,
+      "end": 1526.95,
+      "title": "Pregunta antes de continuar el relato",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T19-B39",
+      "start": 1526.95,
+      "end": 1565.28,
+      "title": "Las porciones hacen visible el contraste entre abundancia y medida",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.meal",
+      "labels": [
+        "Porción excesiva",
+        "Porción moderada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B40",
+      "start": 1565.28,
+      "end": 1575.72,
+      "title": "Una porción menor puede dar más placer dentro del relato",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.meal",
+      "labels": [
+        "Cantidad",
+        "Intensidad del disfrute"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B41",
+      "start": 1575.72,
+      "end": 1608.93,
+      "title": "La atención pasa de la fiesta al intercambio de ideas",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.sound",
+      "labels": [
+        "Estímulo exterior",
+        "Ideas compartidas"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B42",
+      "start": 1608.93,
+      "end": 1646.18,
+      "title": "En el piso inferior la energía sube y baja: fiesta, cansancio y descanso",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.levels",
+      "labels": [
+        "Actividad",
+        "Fatiga",
+        "Descanso"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B43",
+      "start": 1646.18,
+      "end": 1685.12,
+      "title": "Un mismo rasgo se exagera abajo y se modera más arriba",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.trait",
+      "labels": [
+        "Mismo rasgo",
+        "Intensidad distinta"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B44",
+      "start": 1685.12,
+      "end": 1723.86,
+      "title": "El placer inmediato coexiste con una incomodidad que mueve a subir",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.levels",
+      "labels": [
+        "Disfrute presente",
+        "Inquietud",
+        "Deseo de cambio"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B45",
+      "start": 1723.86,
+      "end": 1755.09,
+      "title": "Querer probar lo de arriba no implica carecer de comida abajo",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura de los niveles ascendentes del alma",
+      "concept": "T19.gate",
+      "labels": [
+        "Abundancia abajo",
+        "Umbral",
+        "Anhelo de otra experiencia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B46",
+      "start": 1755.09,
+      "end": 1785.26,
+      "title": "La melodía sirve como medio de contacto en las salas altas",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.sound",
+      "labels": [
+        "Instrumentos",
+        "Señal compartida",
+        "Conexión"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B47",
+      "start": 1785.26,
+      "end": 1805.08,
+      "title": "Una invitación desde arriba abre una ruta que antes no estaba disponible",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.gate",
+      "labels": [
+        "Llamado",
+        "Permiso",
+        "Ascenso"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B48",
+      "start": 1805.08,
+      "end": 1828.85,
+      "title": "La luz y la comunicación directa distinguen los pisos más altos",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.sound",
+      "labels": [
+        "Presencia luminosa",
+        "Comunicación sin voz"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B49",
+      "start": 1828.85,
+      "end": 1842.31,
+      "title": "Intercambio breve, repetido en la transcripción",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T19-B50",
+      "start": 1842.31,
+      "end": 1868.17,
+      "title": "En vez de adquirir la idea mediante discusión, se comparte una idea ya comprendida",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.sound",
+      "labels": [
+        "Discusión",
+        "Comprensión",
+        "Transmisión directa"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-B51",
+      "start": 1868.17,
+      "end": 1920.75,
+      "title": "El bocado no elimina lo físico; cambia cuánto se necesita",
+      "status": "mapped",
+      "lesson": "S04",
+      "ordinal": 6,
+      "canonicalHeading": "Ascendiendo a la Radiantez: La Experiencia de las Esferas Superiores",
+      "concept": "T19.meal",
+      "labels": [
+        "Alimento físico",
+        "Cantidad pequeña",
+        "Sustento dentro del sueño"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T19-tail",
+      "start": 1920.75,
       "end": 3126.45,
       "title": "Tramo pendiente de revisión detallada",
       "status": "unreviewed"
