@@ -2,7 +2,6 @@ export const t10Film = {
   "sourceKey": "T10",
   "language": "es",
   "duration": 2992.01,
-  "reviewedThrough": 2462.73,
   "beats": [
     {
       "id": "T10-B01",
@@ -1343,8 +1342,353 @@ export const t10Film = {
     {
       "id": "T10-B97",
       "start": 2462.73,
+      "end": 2477.3,
+      "title": "La pregunta práctica: qué puedo cambiar desde donde estoy",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.action",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta práctica: qué puedo cambiar desde donde estoy"
+      ]
+    },
+    {
+      "id": "T10-B98",
+      "start": 2477.3,
+      "end": 2490.2,
+      "title": "Entrar en la cueva o bajar al valle: dos rutas en el mismo libro",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Decisiones condicionales y una realidad unificada",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "Entrar en la cueva o bajar al valle: dos rutas en el mismo libro"
+      ]
+    },
+    {
+      "id": "T10-B99",
+      "start": 2490.2,
+      "end": 2505.86,
+      "title": "Un propósito común no obliga a que todas las rutas sean iguales",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "Un propósito común no obliga a que todas las rutas sean iguales"
+      ]
+    },
+    {
+      "id": "T10-B100",
+      "start": 2505.86,
+      "end": 2522,
+      "title": "La pregunta enlaza dos temas: elegir una acción y rezar",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta enlaza dos temas: elegir una acción y rezar"
+      ]
+    },
+    {
+      "id": "T10-B101",
+      "start": 2522,
+      "end": 2541.76,
+      "title": "El cambio que se discute empieza en quien elige",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.chess",
+      "kind": "contrast",
+      "labels": [
+        "El cambio que se discute empieza en quien elige"
+      ]
+    },
+    {
+      "id": "T10-B102",
+      "start": 2541.76,
+      "end": 2567.4,
+      "title": "Rezar, aprender y actuar son maneras de practicar ese cambio",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.chess",
+      "kind": "contrast",
+      "labels": [
+        "Rezar, aprender y actuar son maneras de practicar ese cambio"
+      ]
+    },
+    {
+      "id": "T10-B103",
+      "start": 2567.4,
+      "end": 2586.25,
+      "title": "En el tablero, una amenaza depende de dónde esté la pieza",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.chess",
+      "kind": "contrast",
+      "labels": [
+        "En el tablero, una amenaza depende de dónde esté la pieza"
+      ]
+    },
+    {
+      "id": "T10-B104",
+      "start": 2586.25,
+      "end": 2606.33,
+      "title": "Mover la pieza cambia la respuesta sin reprogramar el juego",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.chess",
+      "kind": "contrast",
+      "labels": [
+        "Mover la pieza cambia la respuesta sin reprogramar el juego"
+      ]
+    },
+    {
+      "id": "T10-B105",
+      "start": 2606.33,
+      "end": 2621.53,
+      "title": "La clase lee la tefilá como una práctica de examen y cambio personal",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "La clase lee la tefilá como una práctica de examen y cambio personal"
+      ]
+    },
+    {
+      "id": "T10-B106",
+      "start": 2621.53,
+      "end": 2638.87,
+      "title": "¿Qué se dice al llamar bendito a Hashem?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T10.bracha",
+      "kind": "contrast",
+      "labels": [
+        "¿Qué se dice al llamar bendito a Hashem?"
+      ]
+    },
+    {
+      "id": "T10-B107",
+      "start": 2638.87,
+      "end": 2652.15,
+      "title": "La bendición reconoce la fuente de lo recibido",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 7,
+      "canonicalHeading": "El regalo de la existencia",
+      "concept": "T10.bracha",
+      "kind": "contrast",
+      "labels": [
+        "La bendición reconoce la fuente de lo recibido"
+      ]
+    },
+    {
+      "id": "T10-B108",
+      "start": 2652.15,
+      "end": 2684.19,
+      "title": "El comerciante del ejemplo trata el engaño como si fuera necesario",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.trade",
+      "kind": "contrast",
+      "labels": [
+        "El comerciante del ejemplo trata el engaño como si fuera necesario"
+      ]
+    },
+    {
+      "id": "T10-B109",
+      "start": 2684.19,
+      "end": 2702.44,
+      "title": "La oración pone a prueba la idea de que ser honesto le hará perder el sustento",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.trade",
+      "kind": "contrast",
+      "labels": [
+        "La oración pone a prueba la idea de que ser honesto le hará perder el sustento"
+      ]
+    },
+    {
+      "id": "T10-B110",
+      "start": 2702.44,
+      "end": 2726.99,
+      "title": "La crisis del negocio es hipotética, no una explicación de por qué ocurren desastres",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.trade",
+      "kind": "contrast",
+      "labels": [
+        "La crisis del negocio es hipotética, no una explicación de por qué ocurren desastres"
+      ]
+    },
+    {
+      "id": "T10-B111",
+      "start": 2726.99,
+      "end": 2768.72,
+      "title": "El ejemplo se resuelve al cambiar de conducta, no al abandonar el trabajo",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T10.trade",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo se resuelve al cambiar de conducta, no al abandonar el trabajo"
+      ]
+    },
+    {
+      "id": "T10-B112",
+      "start": 2768.72,
+      "end": 2794.26,
+      "title": "La voluntad, en el modelo de la clase, también se expresa en lo que permite pasar",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "La voluntad, en el modelo de la clase, también se expresa en lo que permite pasar"
+      ]
+    },
+    {
+      "id": "T10-B113",
+      "start": 2794.26,
+      "end": 2817.22,
+      "title": "El límite marca dónde deja de verse una cualidad",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 3,
+      "canonicalHeading": "Un mundo finito requiere una revelación medida.",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "El límite marca dónde deja de verse una cualidad"
+      ]
+    },
+    {
+      "id": "T10-B114",
+      "start": 2817.22,
+      "end": 2843.54,
+      "title": "Vuelta a las piedras: la distancia también forma parte del patrón",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T10.pattern",
+      "kind": "contrast",
+      "labels": [
+        "Vuelta a las piedras: la distancia también forma parte del patrón"
+      ]
+    },
+    {
+      "id": "T10-B115",
+      "start": 2843.54,
+      "end": 2869.5,
+      "title": "Revelación y ocultamiento son categorías del argumento, no diagnósticos de una desgracia",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 5,
+      "canonicalHeading": "La necesidad del ocultamiento divino",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Revelación y ocultamiento son categorías del argumento, no diagnósticos de una desgracia"
+      ]
+    },
+    {
+      "id": "T10-B116",
+      "start": 2869.5,
+      "end": 2894.8,
+      "title": "La elección toma forma concreta: ayudar o aprovecharse de quien necesita ayuda",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "La elección toma forma concreta: ayudar o aprovecharse de quien necesita ayuda"
+      ]
+    },
+    {
+      "id": "T10-B117",
+      "start": 2894.8,
+      "end": 2919.96,
+      "title": "Pared o ventana: la oración abre espacio para decidir qué voy a hacer",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Pared o ventana: la oración abre espacio para decidir qué voy a hacer"
+      ]
+    },
+    {
+      "id": "T10-B118",
+      "start": 2919.96,
+      "end": 2949.67,
+      "title": "Reconocer que existe un límite no justifica mentir ni impedir el bien",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer que existe un límite no justifica mentir ni impedir el bien"
+      ]
+    },
+    {
+      "id": "T10-B119",
+      "start": 2949.67,
+      "end": 2952.3,
+      "title": "Cierre: ¿quiero ser la ventana o la pared?",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "Cierre: ¿quiero ser la ventana o la pared?"
+      ]
+    },
+    {
+      "id": "T10-B120",
+      "start": 2952.3,
       "end": 2992.01,
-      "title": "El desarrollo final sobre la oración queda por revisar",
+      "title": "Últimos segundos de diálogo poco claro",
       "status": "unreviewed"
     }
   ]
