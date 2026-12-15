@@ -2,7 +2,6 @@ export const t09Film = {
   "sourceKey": "T09",
   "language": "es",
   "duration": 1930.13,
-  "reviewedThrough": 1447.13,
   "beats": [
     {
       "id": "T09-B01",
@@ -814,8 +813,282 @@ export const t09Film = {
     {
       "id": "T09-B58",
       "start": 1447.13,
+      "end": 1473.69,
+      "title": "El propósito se retoma tras un breve intercambio",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B59",
+      "start": 1473.69,
+      "end": 1490.38,
+      "title": "El bien buscado es el del receptor, no una ganancia del Dador",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T09.connections",
+      "labels": [
+        "El bien buscado es el del receptor, no una ganancia del Dador"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B60",
+      "start": 1490.38,
+      "end": 1498.4,
+      "title": "Intercambio breve sin atribución clara",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B61",
+      "start": 1498.4,
+      "end": 1515.07,
+      "title": "Si Hashem no depende de nada, ¿qué puede cambiar la oración?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T10.request",
+      "labels": [
+        "Si Hashem no depende de nada, ¿qué puede cambiar la oración?"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B62",
+      "start": 1515.07,
+      "end": 1527.49,
+      "title": "Transición de la discusión; frase incompleta",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B63",
+      "start": 1527.49,
+      "end": 1566.08,
+      "title": "Un niño insiste por las llaves; la seguridad no cambia con su insistencia",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T09.keys",
+      "labels": [
+        "Un niño insiste por las llaves; la seguridad no cambia con su insistencia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B64",
+      "start": 1566.08,
+      "end": 1612.6,
+      "title": "Intercambio sobre la pregunta; no se atribuye una respuesta a las intervenciones",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B65",
+      "start": 1612.6,
+      "end": 1628.1,
+      "title": "Decir que la oración importa no equivale a decir que persuade al Dador",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T10.request",
+      "labels": [
+        "Decir que la oración importa no equivale a decir que persuade al Dador"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B66",
+      "start": 1628.1,
+      "end": 1647.8,
+      "title": "La dificultad doble: cambiar un plan y suponer que uno sabe mejor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T10.request",
+      "labels": [
+        "La dificultad doble: cambiar un plan y suponer que uno sabe mejor"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B67",
+      "start": 1647.8,
+      "end": 1666.75,
+      "title": "Desear un Ferrari no demuestra que recibirlo sea lo mejor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T09.keys",
+      "labels": [
+        "Desear un Ferrari no demuestra que recibirlo sea lo mejor"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B68",
+      "start": 1666.75,
+      "end": 1673.99,
+      "title": "El grupo pregunta cuál es la respuesta",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B69",
+      "start": 1673.99,
+      "end": 1691.27,
+      "title": "La respuesta a una situación no anula la libertad de moverse a otra",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.branch",
+      "labels": [
+        "La respuesta a una situación no anula la libertad de moverse a otra"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B70",
+      "start": 1691.27,
+      "end": 1709.47,
+      "title": "En el enfoque de la clase, rezar es trabajar sobre uno mismo",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.filter",
+      "labels": [
+        "En el enfoque de la clase, rezar es trabajar sobre uno mismo"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B71",
+      "start": 1709.47,
+      "end": 1723.94,
+      "title": "Entrar bajo techo cambia dónde estás, no la lluvia",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T09.rain",
+      "labels": [
+        "Entrar bajo techo cambia dónde estás, no la lluvia"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B72",
+      "start": 1723.94,
+      "end": 1748.14,
+      "title": "Si cambia la persona, puede cambiar cómo se aplica el mismo plan",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.branch",
+      "labels": [
+        "Si cambia la persona, puede cambiar cómo se aplica el mismo plan"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B73",
+      "start": 1748.14,
+      "end": 1765.44,
+      "title": "La oración abre un espacio para reconocer un error y decidir qué cambiar",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T10.filter",
+      "labels": [
+        "La oración abre un espacio para reconocer un error y decidir qué cambiar"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B74",
+      "start": 1765.44,
+      "end": 1796.94,
+      "title": "Mover una pieza cambia la posición, no las reglas del tablero",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T10.chess",
+      "labels": [
+        "Mover una pieza cambia la posición, no las reglas del tablero"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B75",
+      "start": 1796.94,
+      "end": 1817.06,
+      "title": "Diálogo parcialmente inteligible sobre la clase anterior",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B76",
+      "start": 1817.06,
+      "end": 1844.18,
+      "title": "El antes y el después se distinguen por lo que cambia en la persona",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T09.rain",
+      "labels": [
+        "El antes y el después se distinguen por lo que cambia en la persona"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B77",
+      "start": 1844.18,
+      "end": 1869.28,
+      "title": "Ejemplo de trabajo: recuperar la confianza y decidir dejar de hacer trampa",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T10.trade",
+      "labels": [
+        "Ejemplo de trabajo: recuperar la confianza y decidir dejar de hacer trampa"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B78",
+      "start": 1869.28,
+      "end": 1891.2,
+      "title": "Cierre del ejemplo y pregunta del grupo; no se infieren causas de sufrimientos reales",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B79",
+      "start": 1891.2,
+      "end": 1909.6,
+      "title": "La pregunta por rezar por otros se abre con la idea de una comunidad conectada",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T09.community",
+      "labels": [
+        "La pregunta por rezar por otros se abre con la idea de una comunidad conectada"
+      ],
+      "kind": "contrast"
+    },
+    {
+      "id": "T09-B80",
+      "start": 1909.6,
       "end": 1930.13,
-      "title": "El cierre de la conversación y los puntos restantes quedan por revisar",
+      "title": "Intercambio final sin un punto didáctico claro adicional",
       "status": "unreviewed"
     }
   ]

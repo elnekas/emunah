@@ -1,5 +1,8 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "T09.community": {kind:"contrast", art:"/visuals/t09-community.svg"},
+  "T09.rain": {kind:"contrast", art:"/visuals/t09-rain.svg"},
+  "T09.keys": {kind:"contrast", art:"/visuals/t09-keys.svg"},
   "T09.board": {kind:"contrast", art:"/visuals/t10-storyboard.svg"},
   "T09.code": {kind:"contrast", art:"/visuals/t10-folder.svg"},
   "T09.plug": {kind:"contrast", art:"/visuals/t12-plug.svg"},
