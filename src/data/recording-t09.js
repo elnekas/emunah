@@ -2,7 +2,7 @@ export const t09Film = {
   "sourceKey": "T09",
   "language": "es",
   "duration": 1930.13,
-  "reviewedThrough": 710.6,
+  "reviewedThrough": 1447.13,
   "beats": [
     {
       "id": "T09-B01",
@@ -403,8 +403,419 @@ export const t09Film = {
     {
       "id": "T09-B29",
       "start": 710.6,
+      "end": 740,
+      "title": "Para nosotros, revisar una decisión puede ser una forma de aprender",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T09.exception",
+      "kind": "contrast",
+      "labels": [
+        "Para nosotros, revisar una decisión puede ser una forma de aprender"
+      ]
+    },
+    {
+      "id": "T09-B30",
+      "start": 740,
+      "end": 769.22,
+      "title": "Cambiar porque apareció un impulso no equivale a corregir un error",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 5,
+      "canonicalHeading": "Elegir la construcción cuando la destrucción es posible",
+      "concept": "T09.commit",
+      "kind": "contrast",
+      "labels": [
+        "Cambiar porque apareció un impulso no equivale a corregir un error"
+      ]
+    },
+    {
+      "id": "T09-B31",
+      "start": 769.22,
+      "end": 792.6,
+      "title": "Sostener el propósito no obliga a sostener una decisión equivocada",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T09.exception",
+      "kind": "contrast",
+      "labels": [
+        "Sostener el propósito no obliga a sostener una decisión equivocada"
+      ]
+    },
+    {
+      "id": "T09-B32",
+      "start": 792.6,
+      "end": 815.55,
+      "title": "La información nueva ofrece una razón distinta de la urgencia del momento",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T09.exception",
+      "kind": "contrast",
+      "labels": [
+        "La información nueva ofrece una razón distinta de la urgencia del momento"
+      ]
+    },
+    {
+      "id": "T09-B33",
+      "start": 815.55,
+      "end": 843.27,
+      "title": "Un «después» pertenece al marco temporal que se está explicando",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 2,
+      "canonicalHeading": "Hashem existiendo fuera del marco temporal",
+      "concept": "T09.branch",
+      "kind": "contrast",
+      "labels": [
+        "Un «después» pertenece al marco temporal que se está explicando"
+      ]
+    },
+    {
+      "id": "T09-B34",
+      "start": 843.27,
+      "end": 861.25,
+      "title": "Las escenas del guion gráfico se pueden ver juntas",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 2,
+      "canonicalHeading": "Hashem existiendo fuera del marco temporal",
+      "concept": "T09.board",
+      "kind": "contrast",
+      "labels": [
+        "Las escenas del guion gráfico se pueden ver juntas"
+      ]
+    },
+    {
+      "id": "T09-B35",
+      "start": 861.25,
+      "end": 884.12,
+      "title": "El director no descubre al personaje al mismo tiempo que el público",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 2,
+      "canonicalHeading": "Hashem existiendo fuera del marco temporal",
+      "concept": "T09.board",
+      "kind": "contrast",
+      "labels": [
+        "El director no descubre al personaje al mismo tiempo que el público"
+      ]
+    },
+    {
+      "id": "T09-B36",
+      "start": 884.12,
+      "end": 905.92,
+      "title": "La comparación distingue una sorpresa de una decisión tomada con conocimiento",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T09.board",
+      "kind": "contrast",
+      "labels": [
+        "La comparación distingue una sorpresa de una decisión tomada con conocimiento"
+      ]
+    },
+    {
+      "id": "T09-B37",
+      "start": 905.92,
+      "end": 928.55,
+      "title": "La pregunta del alumno devuelve el argumento a nuestra capacidad de rectificar",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T09.exception",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta del alumno devuelve el argumento a nuestra capacidad de rectificar"
+      ]
+    },
+    {
+      "id": "T09-B38",
+      "start": 928.55,
+      "end": 950.73,
+      "title": "No seguir en el error es sensato; eso no resuelve un acertijo contradictorio",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T09.stone",
+      "kind": "contrast",
+      "labels": [
+        "No seguir en el error es sensato; eso no resuelve un acertijo contradictorio"
+      ]
+    },
+    {
+      "id": "T09-B39",
+      "start": 950.73,
+      "end": 978,
+      "title": "La conclusión del segundo punto vuelve a Shalem: no adquirir lo que falta",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 3,
+      "canonicalHeading": "Shalem: El centro afirmativo",
+      "concept": "T09.cup",
+      "kind": "contrast",
+      "labels": [
+        "La conclusión del segundo punto vuelve a Shalem: no adquirir lo que falta"
+      ]
+    },
+    {
+      "id": "T09-B40",
+      "start": 978,
+      "end": 1013.36,
+      "title": "Tercer punto: la pregunta no es dónde se guarda un libro de física",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 1,
+      "canonicalHeading": "La Realidad Necesaria",
+      "concept": "T09.code",
+      "kind": "contrast",
+      "labels": [
+        "Tercer punto: la pregunta no es dónde se guarda un libro de física"
+      ]
+    },
+    {
+      "id": "T09-B41",
+      "start": 1013.36,
+      "end": 1023.78,
+      "title": "El código del programa no es un objeto que aparezca dentro de su pantalla",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T09.code",
+      "kind": "contrast",
+      "labels": [
+        "El código del programa no es un objeto que aparezca dentro de su pantalla"
+      ]
+    },
+    {
+      "id": "T09-B42",
+      "start": 1023.78,
+      "end": 1047.76,
+      "title": "Intercambio entre alumnos sobre el ejemplo del intermediario",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B43",
+      "start": 1047.76,
+      "end": 1074.5,
+      "title": "La ley escrita describe la regularidad; la clase pregunta qué la sostiene",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.code",
+      "kind": "contrast",
+      "labels": [
+        "La ley escrita describe la regularidad; la clase pregunta qué la sostiene"
+      ]
+    },
+    {
+      "id": "T09-B44",
+      "start": 1074.5,
+      "end": 1106.02,
+      "title": "En fútbol, los jugadores conocen y aplican las reglas",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.games",
+      "kind": "contrast",
+      "labels": [
+        "En fútbol, los jugadores conocen y aplican las reglas"
+      ]
+    },
+    {
+      "id": "T09-B45",
+      "start": 1106.02,
+      "end": 1131.84,
+      "title": "En ajedrez, no son las piezas las que leen las reglas",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.games",
+      "kind": "contrast",
+      "labels": [
+        "En ajedrez, no son las piezas las que leen las reglas"
+      ]
+    },
+    {
+      "id": "T09-B46",
+      "start": 1131.84,
+      "end": 1159.88,
+      "title": "La comparación pregunta qué mantiene el orden de un mundo",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.games",
+      "kind": "contrast",
+      "labels": [
+        "La comparación pregunta qué mantiene el orden de un mundo"
+      ]
+    },
+    {
+      "id": "T09-B47",
+      "start": 1159.88,
+      "end": 1187.22,
+      "title": "No hace falta imaginar que cada pieza lleva un manual dentro",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.code",
+      "kind": "contrast",
+      "labels": [
+        "No hace falta imaginar que cada pieza lleva un manual dentro"
+      ]
+    },
+    {
+      "id": "T09-B48",
+      "start": 1187.22,
+      "end": 1210.79,
+      "title": "El argumento vuelve a la dependencia presente, no solo a un primer comienzo",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 5,
+      "canonicalHeading": "El pulso ininterrumpido de la creación",
+      "concept": "T09.plug",
+      "kind": "contrast",
+      "labels": [
+        "El argumento vuelve a la dependencia presente, no solo a un primer comienzo"
+      ]
+    },
+    {
+      "id": "T09-B49",
+      "start": 1210.79,
+      "end": 1238.22,
+      "title": "Pantalla sin corriente: el ejemplo marca una dependencia continua",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 4,
+      "canonicalHeading": "La corriente constante del ser",
+      "concept": "T09.plug",
+      "kind": "contrast",
+      "labels": [
+        "Pantalla sin corriente: el ejemplo marca una dependencia continua"
+      ]
+    },
+    {
+      "id": "T09-B50",
+      "start": 1238.22,
+      "end": 1260.52,
+      "title": "El espacio forma parte de lo sostenido en la comparación",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 7,
+      "canonicalHeading": "El marco de la realidad: Olam, Shaná y Nefesh",
+      "concept": "T09.frame",
+      "kind": "contrast",
+      "labels": [
+        "El espacio forma parte de lo sostenido en la comparación"
+      ]
+    },
+    {
+      "id": "T09-B51",
+      "start": 1260.52,
+      "end": 1286.96,
+      "title": "Cuarto punto: si la Fuente es independiente, lo sostenido no la completa",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+      "concept": "T09.connections",
+      "kind": "contrast",
+      "labels": [
+        "Cuarto punto: si la Fuente es independiente, lo sostenido no la completa"
+      ]
+    },
+    {
+      "id": "T09-B52",
+      "start": 1286.96,
+      "end": 1317.31,
+      "title": "La mitzvá no aporta a Hashem algo que le hiciera falta",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 1,
+      "canonicalHeading": "La autosuficiencia absoluta de Hashem",
+      "concept": "T09.connections",
+      "kind": "contrast",
+      "labels": [
+        "La mitzvá no aporta a Hashem algo que le hiciera falta"
+      ]
+    },
+    {
+      "id": "T09-B53",
+      "start": 1317.31,
+      "end": 1349.49,
+      "title": "Buscar el propósito del lado de quien recibe, no de una necesidad del Dador",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T09.connections",
+      "kind": "contrast",
+      "labels": [
+        "Buscar el propósito del lado de quien recibe, no de una necesidad del Dador"
+      ]
+    },
+    {
+      "id": "T09-B54",
+      "start": 1349.49,
+      "end": 1374.57,
+      "title": "Intercambio informal antes de la alusión talmúdica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B55",
+      "start": 1374.57,
+      "end": 1387.09,
+      "title": "«Mis hijos me han vencido»: la clase evoca la risa en el relato talmúdico",
+      "status": "mapped",
+      "lesson": "A11",
+      "ordinal": 7,
+      "canonicalHeading": "Preservando la integridad del mapa",
+      "concept": "T09.debate",
+      "kind": "contrast",
+      "labels": [
+        "«Mis hijos me han vencido»: la clase evoca la risa en el relato talmúdico"
+      ]
+    },
+    {
+      "id": "T09-B56",
+      "start": 1387.09,
+      "end": 1416.39,
+      "title": "Comparación improvisada y preguntas con voces superpuestas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T09-B57",
+      "start": 1416.39,
+      "end": 1447.13,
+      "title": "Se plantea la pregunta por el propósito, sin darla por resuelta",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T09.connections",
+      "kind": "contrast",
+      "labels": [
+        "Se plantea la pregunta por el propósito, sin darla por resuelta"
+      ]
+    },
+    {
+      "id": "T09-B58",
+      "start": 1447.13,
       "end": 1930.13,
-      "title": "La flexibilidad humana y el resto de la clase quedan por cotejar",
+      "title": "El cierre de la conversación y los puntos restantes quedan por revisar",
       "status": "unreviewed"
     }
   ]

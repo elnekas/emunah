@@ -346,7 +346,9 @@ export const legacyLessonLinks = {
     "A04",
     "A05",
     "A06",
-    "A09"
+    "A09",
+    "A08",
+    "A11"
   ],
   "T10": [
     "A01",

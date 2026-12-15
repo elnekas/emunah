@@ -667,6 +667,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id": "bava-metzia-59b-5-my-children", "sourceKey": "T09", "at": 1380.11, "lessonKeys": ["A11"], "notes": {"en": "A student alludes to the laugh and ‘My children have defeated Me.’ This recording does not retell the full oven dispute.", "es": "Una alumna alude a la risa y a «Mis hijos me han vencido». La grabación no vuelve a contar toda la disputa del horno."}},
   {"id": "chagigah-12a-15-enough", "sourceKey": "T10", "at": 902.59, "lessonKeys": ["A02"], "notes": {"en": "The teacher paraphrases the rabbinic reading of Shaddai as the one who said ‘Enough’ to the world.", "es": "El maestro parafrasea la lectura rabínica de Shaddai como quien le dijo al mundo «Basta»."}},
   {"id": "chagigah-12a-15-enough", "sourceKey": "T12", "at": 263.56, "lessonKeys": ["A02"], "notes": {"en": "The class paraphrases the rabbinic reading of Shaddai as the one who told the world ‘Enough,’ then uses it to discuss limits.", "es": "La clase parafrasea la lectura rabínica de Shaddai como quien le dijo al mundo «Basta» y la aplica a los límites de lo creado."}},
   {"id":"shabbat-31a-6-hillel","sourceKey":"T15","at":8.52,"lessonKeys":["A20"]},
