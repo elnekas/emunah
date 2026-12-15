@@ -667,6 +667,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id": "chagigah-12a-15-enough", "sourceKey": "T12", "at": 263.56, "lessonKeys": ["A02"], "notes": {"en": "The class paraphrases the rabbinic reading of Shaddai as the one who told the world ‘Enough,’ then uses it to discuss limits.", "es": "La clase parafrasea la lectura rabínica de Shaddai como quien le dijo al mundo «Basta» y la aplica a los límites de lo creado."}},
   {"id":"shabbat-31a-6-hillel","sourceKey":"T15","at":8.52,"lessonKeys":["A20"]},
   {"id":"lev-19-18-love-neighbor","sourceKey":"T15","at":22.38,"lessonKeys":["A20"]},
   {"id":"exodus-20-7-name-in-vain","sourceKey":"T15","at":667.30,"lessonKeys":["A20"],"notes":{"en":"This is the command; the parallel to taking a person out of place is the teacher’s reading.","es":"Este es el mandamiento; el paralelo con sacar a alguien de su lugar es una lectura del maestro."}},
