@@ -140,16 +140,10 @@ export const t20Film = {
       "lesson": "A07",
       "ordinal": 7,
       "canonicalHeading": "Definiendo el reino de lo no físico",
-      "concept": "T20.ink",
+      "concept": "A07.s7",
       "kind": "contrast",
       "labels": [
         "La tinta tiene tamaño; el número que representa no"
-      ],
-      "visualCues": [
-        {
-          "at": 0,
-          "view": "art"
-        }
       ]
     },
     {
