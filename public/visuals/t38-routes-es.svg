@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 530" role="img" aria-labelledby="title detail"><title id="title">Mismo oficio, distinto recorrido</title><desc id="detail">Dos recorridos cruzan una línea que indica un mismo oficio. Uno parte más abajo en el eje del desafío. Sin ver el punto inicial, el resultado externo no basta para comparar el esfuerzo.</desc><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#735a3b" stroke-opacity=".095"/></pattern></defs><rect x="1" y="1" width="678" height="528" rx="29" fill="#f8efda" stroke="#d0bb95" stroke-width="2"/><rect x="2" y="2" width="676" height="526" rx="29" fill="url(#grid)"/><g font-family="Georgia,serif" fill="#232847"><text x="43" y="60" font-size="37" >Mismo oficio, distinto recorrido</text>
+<text x="43" y="106" font-size="25" >El resultado visible no cuenta toda la historia.</text>
+<path d="M196 167H628" stroke="#936532" stroke-width="3" stroke-dasharray="8 8"/>
+<text x="613" y="151" font-size="24" text-anchor="end" fill="#784518">Mismo oficio</text>
+<path d="M208 250C238 249 243 223 249 207S277 182 309 167" fill="none" stroke="#445685" stroke-width="6" stroke-linecap="round"/>
+<path d="M208 395C276 384 299 365 343 325S408 339 444 285 501 190 541 167" fill="none" stroke="#247569" stroke-width="6" stroke-linecap="round"/>
+<circle cx="208" cy="250" r="9" fill="#f8efda" stroke="#445685" stroke-width="3"/><circle cx="208" cy="395" r="9" fill="#f8efda" stroke="#247569" stroke-width="3"/><circle cx="309" cy="167" r="10" fill="#445685" stroke="none" stroke-width="3"/><circle cx="541" cy="167" r="10" fill="#247569" stroke="none" stroke-width="3"/>
+<text x="43" y="252" font-size="27" fill="#364879">Inicio A</text><text x="43" y="399" font-size="27" fill="#1b6057">Inicio B</text>
+<text x="43" y="469" font-size="24" >Para hablar de esfuerzo, mira desde dónde salió.</text></g></svg>

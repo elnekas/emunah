@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 530" role="img" aria-labelledby="title detail"><title id="title">Consecuencias reales, rumbo común</title><desc id="detail">Rutas con bifurcaciones y puntos de consecuencias se acercan a un horizonte común; sus recorridos no se vuelven idénticos.</desc><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#735a3b" stroke-opacity=".095"/></pattern></defs><rect x="1" y="1" width="678" height="528" rx="29" fill="#f8efda" stroke="#d0bb95" stroke-width="2"/><rect x="2" y="2" width="676" height="526" rx="29" fill="url(#grid)"/><g font-family="Georgia,serif" fill="#232847"><text x="45" y="59" font-size="41" >Dos formas de gobierno</text>
+<text x="45" y="103" font-size="26" >Mishpat: las decisiones dejan huellas</text>
+<path d="M75 277C125 277 146 258 181 242S249 165 280 174 342 202 385 201 456 188 515 172" fill="none" stroke="#324573" stroke-width="5"/>
+<path d="M75 277C125 277 146 258 181 242S249 248 280 274 343 313 385 289 459 232 515 257" fill="none" stroke="#324573" stroke-width="5"/>
+<path d="M181 242C218 307 244 364 289 365S370 338 409 350 474 355 515 327" fill="none" stroke="#324573" stroke-width="5"/>
+<path d="M538 156v191" stroke="#a46427" stroke-width="3" stroke-dasharray="7 9"/>
+<path d="M561 172c55 30 55 125 0 155" fill="none" stroke="#a46427" stroke-width="4"/>
+<circle cx="75" cy="277" r="11" fill="#f8efda" stroke="#324573" stroke-width="3"/><circle cx="181" cy="242" r="7" fill="#a46427" stroke="none" stroke-width="3"/><circle cx="280" cy="174" r="7" fill="#a46427" stroke="none" stroke-width="3"/><circle cx="280" cy="274" r="7" fill="#a46427" stroke="none" stroke-width="3"/><circle cx="385" cy="289" r="7" fill="#a46427" stroke="none" stroke-width="3"/><circle cx="289" cy="365" r="7" fill="#a46427" stroke="none" stroke-width="3"/>
+<text x="45" y="423" font-size="32" fill="#784518">Yijud: el rumbo no se pierde</text>
+<text x="45" y="465" font-size="25" >El horizonte no borra las huellas del camino.</text></g></svg>

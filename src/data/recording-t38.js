@@ -1,0 +1,486 @@
+export const t38Film = {
+  "sourceKey": "T38",
+  "language": "es",
+  "duration": 3274.730667,
+  "reviewedThrough": 1007.08,
+  "beats": [
+    {
+      "id": "T38-B01",
+      "start": 0.0,
+      "end": 26.6,
+      "title": "Apertura con conversación difícil de distinguir",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B02",
+      "start": 26.6,
+      "end": 47.23,
+      "title": "Mishpat: las acciones tienen consecuencias",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 7,
+      "canonicalHeading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Mishpat: las acciones tienen consecuencias"
+      ]
+    },
+    {
+      "id": "T38-B03",
+      "start": 47.23,
+      "end": 67.4,
+      "title": "Una acción puede afectar a muchas personas",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Una acción puede afectar a muchas personas"
+      ]
+    },
+    {
+      "id": "T38-B04",
+      "start": 67.4,
+      "end": 79.43,
+      "title": "Pregunta de un participante parcialmente audible",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B05",
+      "start": 79.43,
+      "end": 143.71,
+      "title": "La capacidad amplía el alcance, para ayudar o dañar",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La capacidad amplía el alcance, para ayudar o dañar"
+      ]
+    },
+    {
+      "id": "T38-B06",
+      "start": 143.71,
+      "end": 187.6,
+      "title": "Un registro de actos no fija la dirección de la historia",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 4,
+      "canonicalHeading": "Los límites de la justicia y la necesidad del propósito divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Un registro de actos no fija la dirección de la historia"
+      ]
+    },
+    {
+      "id": "T38-B07",
+      "start": 187.6,
+      "end": 212.1,
+      "title": "Un mismo mundo: consecuencias reales y una dirección común",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 7,
+      "canonicalHeading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+      "concept": "T38.models",
+      "kind": "contrast",
+      "labels": [
+        "Un mismo mundo: consecuencias reales y una dirección común"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B08",
+      "start": 212.1,
+      "end": 236.18,
+      "title": "La ocultación deja margen para elegir",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 5,
+      "canonicalHeading": "La necesidad del ocultamiento divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La ocultación deja margen para elegir"
+      ]
+    },
+    {
+      "id": "T38-B09",
+      "start": 236.18,
+      "end": 277.78,
+      "title": "Si las normas morales operaran como la gravedad",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 5,
+      "canonicalHeading": "La necesidad del ocultamiento divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Si las normas morales operaran como la gravedad"
+      ]
+    },
+    {
+      "id": "T38-B10",
+      "start": 277.78,
+      "end": 306.24,
+      "title": "La diferencia entre una regularidad física y una obligación",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 5,
+      "canonicalHeading": "La necesidad del ocultamiento divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La diferencia entre una regularidad física y una obligación"
+      ]
+    },
+    {
+      "id": "T38-B11",
+      "start": 306.24,
+      "end": 334.49,
+      "title": "Dos preguntas distintas: cómo elegimos y adónde se dirige la creación",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 7,
+      "canonicalHeading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+      "concept": "T38.models",
+      "kind": "contrast",
+      "labels": [
+        "Dos preguntas distintas: cómo elegimos y adónde se dirige la creación"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B12",
+      "start": 334.49,
+      "end": 343.82,
+      "title": "El fin previsto no depende de una sola decisión humana",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 6,
+      "canonicalHeading": "El despliegue del propósito divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El fin previsto no depende de una sola decisión humana"
+      ]
+    },
+    {
+      "id": "T38-B13",
+      "start": 343.82,
+      "end": 376.66,
+      "title": "Intercambio sobre el Guehinom y distintas tradiciones; queda pendiente de revisión",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B14",
+      "start": 376.66,
+      "end": 403.14,
+      "title": "El Guehinom descrito aquí como proceso de reparación",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 8,
+      "canonicalHeading": "La naturaleza transformadora del Guehinom",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El Guehinom descrito aquí como proceso de reparación"
+      ]
+    },
+    {
+      "id": "T38-B15",
+      "start": 403.14,
+      "end": 429.05,
+      "title": "El destino de la creación se entiende desde el bien del receptor",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 2,
+      "canonicalHeading": "La creación es para el bien del receptor.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El destino de la creación se entiende desde el bien del receptor"
+      ]
+    },
+    {
+      "id": "T38-B16",
+      "start": 429.05,
+      "end": 455.49,
+      "title": "La libertad no desaparece porque haya un propósito",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 7,
+      "canonicalHeading": "La Interacción Armoniosa de Dos Modelos de Gobierno",
+      "concept": "T38.models",
+      "kind": "contrast",
+      "labels": [
+        "La libertad no desaparece porque haya un propósito"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B17",
+      "start": 455.49,
+      "end": 494.53,
+      "title": "Yijud: revelar la unidad sin borrar lo ocurrido",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 6,
+      "canonicalHeading": "El despliegue del propósito divino",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Yijud: revelar la unidad sin borrar lo ocurrido"
+      ]
+    },
+    {
+      "id": "T38-B18",
+      "start": 494.53,
+      "end": 513.96,
+      "title": "Del rumbo de la historia a la forma de una vida",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Del rumbo de la historia a la forma de una vida"
+      ]
+    },
+    {
+      "id": "T38-B19",
+      "start": 513.96,
+      "end": 559.26,
+      "title": "Reshimu: la huella que queda en el espacio",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Reshimu: la huella que queda en el espacio"
+      ]
+    },
+    {
+      "id": "T38-B20",
+      "start": 559.26,
+      "end": 584.72,
+      "title": "Retirar barro o desplazarlo no dejan necesariamente la misma forma",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Retirar barro o desplazarlo no dejan necesariamente la misma forma"
+      ]
+    },
+    {
+      "id": "T38-B21",
+      "start": 584.72,
+      "end": 610.38,
+      "title": "La presión del objeto deja su forma en negativo",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La presión del objeto deja su forma en negativo"
+      ]
+    },
+    {
+      "id": "T38-B22",
+      "start": 610.38,
+      "end": 655.2,
+      "title": "El molde de la galleta transmite la forma sin ser la galleta",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El molde de la galleta transmite la forma sin ser la galleta"
+      ]
+    },
+    {
+      "id": "T38-B23",
+      "start": 655.2,
+      "end": 697.82,
+      "title": "El espacio formado también da forma a lo que recibe",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El espacio formado también da forma a lo que recibe"
+      ]
+    },
+    {
+      "id": "T38-B24",
+      "start": 697.82,
+      "end": 730.16,
+      "title": "La luz que entra se recibe en un espacio ya delimitado",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 4,
+      "canonicalHeading": "La arquitectura de la voluntad divina",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La luz que entra se recibe en un espacio ya delimitado"
+      ]
+    },
+    {
+      "id": "T38-B25",
+      "start": 730.16,
+      "end": 758.87,
+      "title": "La pieza retirada deja un hueco con contorno propio",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La pieza retirada deja un hueco con contorno propio"
+      ]
+    },
+    {
+      "id": "T38-B26",
+      "start": 758.87,
+      "end": 790.6,
+      "title": "La huella como imagen del espacio que una persona puede ocupar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La huella como imagen del espacio que una persona puede ocupar"
+      ]
+    },
+    {
+      "id": "T38-B27",
+      "start": 790.6,
+      "end": 818.44,
+      "title": "El punto de partida cambia qué opciones están al alcance",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El punto de partida cambia qué opciones están al alcance"
+      ]
+    },
+    {
+      "id": "T38-B28",
+      "start": 818.44,
+      "end": 898.49,
+      "title": "Dos recorridos pueden terminar en el mismo oficio",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Dos recorridos pueden terminar en el mismo oficio"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B29",
+      "start": 898.49,
+      "end": 947.39,
+      "title": "Para ver el esfuerzo hay que conocer el punto de partida",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Para ver el esfuerzo hay que conocer el punto de partida"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B30",
+      "start": 947.39,
+      "end": 992.86,
+      "title": "Un rango de opciones no decide qué hará la persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Un rango de opciones no decide qué hará la persona"
+      ]
+    },
+    {
+      "id": "T38-B31",
+      "start": 992.86,
+      "end": 1007.08,
+      "title": "Aceptar el contorno no equivale a dejar de crecer",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar el contorno no equivale a dejar de crecer"
+      ]
+    },
+    {
+      "id": "T38-B32",
+      "start": 1007.08,
+      "end": 3274.730667,
+      "title": "Continuación pendiente de cotejar con la clase",
+      "status": "unreviewed"
+    }
+  ]
+};
