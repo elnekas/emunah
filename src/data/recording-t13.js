@@ -2,7 +2,6 @@ export const t13Film = {
   "sourceKey": "T13",
   "language": "es",
   "duration": 2167.27,
-  "reviewedThrough": 747.37,
   "beats": [
     {
       "id": "T13-B01",
@@ -397,11 +396,719 @@ export const t13Film = {
       "end": 747.37
     },
     {
-      "id": "T13-tail",
+      "id": "T13-B27",
       "start": 747.37,
+      "end": 765.97,
+      "title": "Fortalecer lo que cuesta es una tarea, no la única",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Fortalecer lo que cuesta es una tarea, no la única"
+      ]
+    },
+    {
+      "id": "T13-B28",
+      "start": 765.97,
+      "end": 803.3,
+      "title": "La atención se acostumbra a buscar lo que está fallando",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "La atención se acostumbra a buscar lo que está fallando"
+      ]
+    },
+    {
+      "id": "T13-B29",
+      "start": 803.3,
+      "end": 850.14,
+      "title": "Las redes nos enfrentan a una selección de vidas ajenas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.window",
+      "kind": "contrast",
+      "labels": [
+        "Las redes nos enfrentan a una selección de vidas ajenas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B30",
+      "start": 850.14,
+      "end": 890.05,
+      "title": "Hasta las dificultades pueden convertirse en contenido para ganar atención",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.window",
+      "kind": "contrast",
+      "labels": [
+        "Hasta las dificultades pueden convertirse en contenido para ganar atención"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B31",
+      "start": 890.05,
+      "end": 917.23,
+      "title": "Una vitrina de mejores momentos no es una vida entera",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.window",
+      "kind": "contrast",
+      "labels": [
+        "Una vitrina de mejores momentos no es una vida entera"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B32",
+      "start": 917.23,
+      "end": 933.97,
+      "title": "La comida que sí se publica no representa todas las comidas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.window",
+      "kind": "contrast",
+      "labels": [
+        "La comida que sí se publica no representa todas las comidas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B33",
+      "start": 933.97,
+      "end": 955.27,
+      "title": "La comparación enfrenta la vida propia con momentos escogidos de otros",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T13.window",
+      "kind": "contrast",
+      "labels": [
+        "La comparación enfrenta la vida propia con momentos escogidos de otros"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B34",
+      "start": 955.27,
+      "end": 1000.34,
+      "title": "En la boleta, una nota baja acapara la atención",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "En la boleta, una nota baja acapara la atención"
+      ]
+    },
+    {
+      "id": "T13-B35",
+      "start": 1000.34,
+      "end": 1034.92,
+      "title": "Ser bueno en matemáticas no significa que ya no haya nada que desarrollar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Ser bueno en matemáticas no significa que ya no haya nada que desarrollar"
+      ]
+    },
+    {
+      "id": "T13-B36",
+      "start": 1034.92,
+      "end": 1046.91,
+      "title": "Una fortaleza también merece trabajo deliberado",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Una fortaleza también merece trabajo deliberado"
+      ]
+    },
+    {
+      "id": "T13-B37",
+      "start": 1046.91,
+      "end": 1060,
+      "title": "Breve interrupción antes de retomar la clase",
+      "status": "interlude"
+    },
+    {
+      "id": "T13-B38",
+      "start": 1060,
+      "end": 1096.15,
+      "title": "La proporción 80/20 ilustra una prioridad, no una regla fija",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "La proporción 80/20 ilustra una prioridad, no una regla fija"
+      ]
+    },
+    {
+      "id": "T13-B39",
+      "start": 1096.15,
+      "end": 1146.48,
+      "title": "Desarrollar un talento puede dar margen para atender una debilidad",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Desarrollar un talento puede dar margen para atender una debilidad"
+      ]
+    },
+    {
+      "id": "T13-B40",
+      "start": 1146.48,
+      "end": 1184.32,
+      "title": "Ser el mejor del salón no es lo mismo que alcanzar tu potencial",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Ser el mejor del salón no es lo mismo que alcanzar tu potencial"
+      ]
+    },
+    {
+      "id": "T13-B41",
+      "start": 1184.32,
+      "end": 1218.94,
+      "title": "Concentrar casi todo el esfuerzo en el déficit deja un talento sin cultivar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Concentrar casi todo el esfuerzo en el déficit deja un talento sin cultivar"
+      ]
+    },
+    {
+      "id": "T13-B42",
+      "start": 1218.94,
+      "end": 1249.28,
+      "title": "Reconocer una capacidad y dejar de actuar desde la culpa son dos tareas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer una capacidad y dejar de actuar desde la culpa son dos tareas"
+      ]
+    },
+    {
+      "id": "T13-B43",
+      "start": 1249.28,
+      "end": 1262.62,
+      "title": "Cuidar los puntos débiles sin dejar que dicten toda la misión",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T13.effort",
+      "kind": "contrast",
+      "labels": [
+        "Cuidar los puntos débiles sin dejar que dicten toda la misión"
+      ]
+    },
+    {
+      "id": "T13-B44",
+      "start": 1262.62,
+      "end": 1307.95,
+      "title": "El esfuerzo de perfeccionarse toma forma en un ser de dos dimensiones",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 5,
+      "canonicalHeading": "La arquitectura del desarrollo humano: un diseño divino",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "El esfuerzo de perfeccionarse toma forma en un ser de dos dimensiones"
+      ]
+    },
+    {
+      "id": "T13-B45",
+      "start": 1307.95,
+      "end": 1332.57,
+      "title": "Aceite y agua: dos dimensiones distintas forman una sola persona",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "Aceite y agua: dos dimensiones distintas forman una sola persona"
+      ]
+    },
+    {
+      "id": "T13-B46",
+      "start": 1332.57,
+      "end": 1375.28,
+      "title": "Pregunta a la clase y respuestas parcialmente audibles",
+      "status": "held"
+    },
+    {
+      "id": "T13-B47",
+      "start": 1375.28,
+      "end": 1415.04,
+      "title": "Cuerpo no equivale a mal ni Neshama equivale automáticamente a bien",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "Cuerpo no equivale a mal ni Neshama equivale automáticamente a bien"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B48",
+      "start": 1415.04,
+      "end": 1452.96,
+      "title": "Primera pregunta: quién dirige; segunda: hacia dónde van",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "Primera pregunta: quién dirige; segunda: hacia dónde van"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B49",
+      "start": 1452.96,
+      "end": 1478.76,
+      "title": "La tensión inicial enfrenta necesidades físicas y espirituales",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 6,
+      "canonicalHeading": "Instintos: Energía dirigida, no maldad",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "La tensión inicial enfrenta necesidades físicas y espirituales"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B50",
+      "start": 1478.76,
+      "end": 1493.24,
+      "title": "Comer adquiere su sentido por el cómo y el para qué",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 6,
+      "canonicalHeading": "Instintos: Energía dirigida, no maldad",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "Comer adquiere su sentido por el cómo y el para qué"
+      ]
+    },
+    {
+      "id": "T13-B51",
+      "start": 1493.24,
+      "end": 1546.22,
+      "title": "El respeto puede sostener una relación o convertirse en culto al ego",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 6,
+      "canonicalHeading": "Instintos: Energía dirigida, no maldad",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "El respeto puede sostener una relación o convertirse en culto al ego"
+      ]
+    },
+    {
+      "id": "T13-B52",
+      "start": 1546.22,
+      "end": 1578.46,
+      "title": "El autorrespeto no es lo mismo que buscar honor por sí mismo",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 6,
+      "canonicalHeading": "Instintos: Energía dirigida, no maldad",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "El autorrespeto no es lo mismo que buscar honor por sí mismo"
+      ]
+    },
+    {
+      "id": "T13-B53",
+      "start": 1578.46,
+      "end": 1604.18,
+      "title": "El jinete necesita al caballo para llegar; el caballo necesita cuidado",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "El jinete necesita al caballo para llegar; el caballo necesita cuidado"
+      ]
+    },
+    {
+      "id": "T13-B54",
+      "start": 1604.18,
+      "end": 1623.12,
+      "title": "La confianza no empieza por forzar al caballo, sino por cuidarlo",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "La confianza no empieza por forzar al caballo, sino por cuidarlo"
+      ]
+    },
+    {
+      "id": "T13-B55",
+      "start": 1623.12,
+      "end": 1667.6,
+      "title": "El cuidado del propio cuerpo también es un acto de dar",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 8,
+      "canonicalHeading": "Tu propio mejor amigo: El fundamento de la misión",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "El cuidado del propio cuerpo también es un acto de dar"
+      ]
+    },
+    {
+      "id": "T13-B56",
+      "start": 1667.6,
+      "end": 1711.94,
+      "title": "Caballo y jinete se vuelven un equipo antes de elegir su causa",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "Caballo y jinete se vuelven un equipo antes de elegir su causa"
+      ]
+    },
+    {
+      "id": "T13-B57",
+      "start": 1711.94,
+      "end": 1746.91,
+      "title": "El impulso y el entendimiento son maneras distintas de llevar las riendas",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 7,
+      "canonicalHeading": "El Orden Melech: Moach, Lev, Kaved",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "El impulso y el entendimiento son maneras distintas de llevar las riendas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B58",
+      "start": 1746.91,
+      "end": 1774.02,
+      "title": "La disciplina sola no decide si se actuará bien",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "La disciplina sola no decide si se actuará bien"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B59",
+      "start": 1774.02,
+      "end": 1811.39,
+      "title": "Ejemplo histórico: no se ilustra la generalización sobre reacciones individuales",
+      "status": "held"
+    },
+    {
+      "id": "T13-B60",
+      "start": 1811.39,
+      "end": 1836.37,
+      "title": "Un jinete puede dominar las riendas y elegir un rumbo dañino",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "Un jinete puede dominar las riendas y elegir un rumbo dañino"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B61",
+      "start": 1836.37,
+      "end": 1888.15,
+      "title": "La mano dura puede lograr obediencia sin generar confianza",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 2,
+      "canonicalHeading": "El eco vacío de la coacción",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "La mano dura puede lograr obediencia sin generar confianza"
+      ]
+    },
+    {
+      "id": "T13-B62",
+      "start": 1888.15,
+      "end": 1900.99,
+      "title": "Bajo presión se ve si había confianza o solo imposición",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 2,
+      "canonicalHeading": "El eco vacío de la coacción",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "Bajo presión se ve si había confianza o solo imposición"
+      ]
+    },
+    {
+      "id": "T13-B63",
+      "start": 1900.99,
+      "end": 1940.32,
+      "title": "La alternativa es dar lo necesario y poner límites que cuiden",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "La alternativa es dar lo necesario y poner límites que cuiden"
+      ]
+    },
+    {
+      "id": "T13-B64",
+      "start": 1940.32,
+      "end": 1967.28,
+      "title": "Cuando hay confianza, la cooperación no depende de la fuerza",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "Cuando hay confianza, la cooperación no depende de la fuerza"
+      ]
+    },
+    {
+      "id": "T13-B65",
+      "start": 1967.28,
+      "end": 2005.46,
+      "title": "El autocontrol se construye con cuidado, no con culpa ni desprecio",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 8,
+      "canonicalHeading": "Tu propio mejor amigo: El fundamento de la misión",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "El autocontrol se construye con cuidado, no con culpa ni desprecio"
+      ]
+    },
+    {
+      "id": "T13-B66",
+      "start": 2005.46,
+      "end": 2033.17,
+      "title": "La unidad de cuerpo y Neshama permite dirigir las fuerzas hacia un propósito",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 7,
+      "canonicalHeading": "El cuerpo y la Neshama requieren una amistad protectora y guiada",
+      "concept": "T13.choice",
+      "kind": "contrast",
+      "labels": [
+        "La unidad de cuerpo y Neshama permite dirigir las fuerzas hacia un propósito"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T13-B67",
+      "start": 2033.17,
+      "end": 2079.9,
+      "title": "El tamaño del universo no determina el valor de una vida",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "El tamaño del universo no determina el valor de una vida"
+      ]
+    },
+    {
+      "id": "T13-B68",
+      "start": 2079.9,
+      "end": 2101.04,
+      "title": "La misión propia viene con herramientas para desempeñarla",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "La misión propia viene con herramientas para desempeñarla"
+      ]
+    },
+    {
+      "id": "T13-B69",
+      "start": 2101.04,
+      "end": 2121.12,
+      "title": "Mejorarse y aportar al mundo llevan de vuelta al propósito",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 3,
+      "canonicalHeading": "El bien supremo es la cercanía y la semejanza con el Dador, no un placer pasivo e infinito",
+      "concept": "T13.core",
+      "kind": "contrast",
+      "labels": [
+        "Mejorarse y aportar al mundo llevan de vuelta al propósito"
+      ]
+    },
+    {
+      "id": "T13-B70",
+      "start": 2121.12,
+      "end": 2158.51,
+      "title": "Ser tu propio amigo: el cuidado une cuerpo y Neshama",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 8,
+      "canonicalHeading": "Tu propio mejor amigo: El fundamento de la misión",
+      "concept": "T13.rider",
+      "kind": "contrast",
+      "labels": [
+        "Ser tu propio amigo: el cuidado une cuerpo y Neshama"
+      ]
+    },
+    {
+      "id": "T13-B71",
+      "start": 2158.51,
       "end": 2167.27,
-      "title": "Resto de la clase: sincronización detallada pendiente",
-      "status": "unreviewed"
+      "title": "Preguntas finales y despedida",
+      "status": "interlude"
     }
   ]
 };
