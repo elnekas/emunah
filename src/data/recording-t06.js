@@ -2,7 +2,7 @@ export const t06Film = {
   "sourceKey": "T06",
   "language": "es",
   "duration": 2651.56,
-  "reviewedThrough": 1269.42,
+  "reviewedThrough": 1924.86,
   "beats": [
     {
       "id": "T06-B01",
@@ -724,6 +724,388 @@ export const t06Film = {
     {
       "id": "T06-B52",
       "start": 1269.42,
+      "end": 1284.17,
+      "title": "El grupo propone el «pienso, luego existo» de Descartes",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "El grupo propone el «pienso, luego existo» de Descartes"
+      ]
+    },
+    {
+      "id": "T06-B53",
+      "start": 1284.17,
+      "end": 1305.09,
+      "title": "La clase presenta el cogito como un paso de pensar a afirmar que existo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "La clase presenta el cogito como un paso de pensar a afirmar que existo"
+      ]
+    },
+    {
+      "id": "T06-B54",
+      "start": 1305.09,
+      "end": 1324.18,
+      "title": "La pregunta cambia de demostrar mi existencia a notar que estoy aquí ahora",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta cambia de demostrar mi existencia a notar que estoy aquí ahora"
+      ]
+    },
+    {
+      "id": "T06-B55",
+      "start": 1324.18,
+      "end": 1343.44,
+      "title": "Comienza un ejercicio de atención con los ojos cerrados",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Comienza un ejercicio de atención con los ojos cerrados"
+      ]
+    },
+    {
+      "id": "T06-B56",
+      "start": 1343.44,
+      "end": 1374.17,
+      "title": "Poner a un lado por un momento lo que conocemos por los sentidos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Poner a un lado por un momento lo que conocemos por los sentidos"
+      ]
+    },
+    {
+      "id": "T06-B57",
+      "start": 1374.17,
+      "end": 1393.95,
+      "title": "Nombre, lugar e historia pueden quedar en segundo plano sin borrar al que experimenta",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Nombre, lugar e historia pueden quedar en segundo plano sin borrar al que experimenta"
+      ]
+    },
+    {
+      "id": "T06-B58",
+      "start": 1393.95,
+      "end": 1415.74,
+      "title": "La atención se dirige al presente, no al yo que reconstruyo con recuerdos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "La atención se dirige al presente, no al yo que reconstruyo con recuerdos"
+      ]
+    },
+    {
+      "id": "T06-B59",
+      "start": 1415.74,
+      "end": 1446.24,
+      "title": "Notar la presencia no es lo mismo que recordar cómo me llamo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Notar la presencia no es lo mismo que recordar cómo me llamo"
+      ]
+    },
+    {
+      "id": "T06-B60",
+      "start": 1446.24,
+      "end": 1472.46,
+      "title": "Puedo dudar de si sueño sin negar que algo está siendo experimentado",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Puedo dudar de si sueño sin negar que algo está siendo experimentado"
+      ]
+    },
+    {
+      "id": "T06-B61",
+      "start": 1472.46,
+      "end": 1498.26,
+      "title": "Los datos de mi biografía se pueden revisar sin eliminar mi presencia actual",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "Los datos de mi biografía se pueden revisar sin eliminar mi presencia actual"
+      ]
+    },
+    {
+      "id": "T06-B62",
+      "start": 1498.26,
+      "end": 1520.92,
+      "title": "Intervención y ejemplo repetido; se deja sin visual específico",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B63",
+      "start": 1520.92,
+      "end": 1536.94,
+      "title": "La clase llama emuná a esa certeza inmediata de existir",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T08.basis",
+      "kind": "contrast",
+      "labels": [
+        "La clase llama emuná a esa certeza inmediata de existir"
+      ]
+    },
+    {
+      "id": "T06-B64",
+      "start": 1536.94,
+      "end": 1563.8,
+      "title": "Los sentidos se comparan con cámaras que miran hacia afuera y envían datos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 2,
+      "canonicalHeading": "Cómo Daat construye un mundo lógico",
+      "concept": "T06.cameras",
+      "kind": "contrast",
+      "labels": [
+        "Los sentidos se comparan con cámaras que miran hacia afuera y envían datos"
+      ]
+    },
+    {
+      "id": "T06-B65",
+      "start": 1563.8,
+      "end": 1592.9,
+      "title": "La «cámara interna» es una metáfora de notar la propia presencia sin recurrir a un recuerdo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.cameras",
+      "kind": "contrast",
+      "labels": [
+        "La «cámara interna» es una metáfora de notar la propia presencia sin recurrir a un recuerdo"
+      ]
+    },
+    {
+      "id": "T06-B66",
+      "start": 1592.9,
+      "end": 1606.9,
+      "title": "Confirmar algo por un argumento no es la misma experiencia que advertirlo directamente",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "Confirmar algo por un argumento no es la misma experiencia que advertirlo directamente"
+      ]
+    },
+    {
+      "id": "T06-B67",
+      "start": 1606.9,
+      "end": 1642.9,
+      "title": "El nombre se aprende al asociarlo con quien ya se reconoce presente",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "El nombre se aprende al asociarlo con quien ya se reconoce presente"
+      ]
+    },
+    {
+      "id": "T06-B68",
+      "start": 1642.9,
+      "end": 1674.86,
+      "title": "El conocimiento sitúa cada dato en relación con un yo que ya está ahí",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.cameras",
+      "kind": "contrast",
+      "labels": [
+        "El conocimiento sitúa cada dato en relación con un yo que ya está ahí"
+      ]
+    },
+    {
+      "id": "T06-B69",
+      "start": 1674.86,
+      "end": 1703.91,
+      "title": "La dificultad de traducción no se resuelve diciendo que emuná es fe sin pruebas",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 1,
+      "canonicalHeading": "Palabras familiares y la búsqueda de claridad",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "La dificultad de traducción no se resuelve diciendo que emuná es fe sin pruebas"
+      ]
+    },
+    {
+      "id": "T06-B70",
+      "start": 1703.91,
+      "end": 1735.26,
+      "title": "Creer que algo es así sin saberlo sigue siendo distinto de constatarlo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Creer que algo es así sin saberlo sigue siendo distinto de constatarlo"
+      ]
+    },
+    {
+      "id": "T06-B71",
+      "start": 1735.26,
+      "end": 1769.25,
+      "title": "Desde afuera ambas posturas pueden parecer iguales; para quien vive la certeza no lo son",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T08.basis",
+      "kind": "contrast",
+      "labels": [
+        "Desde afuera ambas posturas pueden parecer iguales; para quien vive la certeza no lo son"
+      ]
+    },
+    {
+      "id": "T06-B72",
+      "start": 1769.25,
+      "end": 1789.95,
+      "title": "El punto no se toma por una opinión más probable, sino por una certeza de partida",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T08.basis",
+      "kind": "contrast",
+      "labels": [
+        "El punto no se toma por una opinión más probable, sino por una certeza de partida"
+      ]
+    },
+    {
+      "id": "T06-B73",
+      "start": 1789.95,
+      "end": 1813.47,
+      "title": "El segundo ejercicio vuelve a la atención de lo que está ocurriendo ahora",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 5,
+      "canonicalHeading": "Colocar objetos conocidos en el escenario de la conciencia",
+      "concept": "T06.present",
+      "kind": "contrast",
+      "labels": [
+        "El segundo ejercicio vuelve a la atención de lo que está ocurriendo ahora"
+      ]
+    },
+    {
+      "id": "T06-B74",
+      "start": 1813.47,
+      "end": 1842.44,
+      "title": "El yo se presenta en un contexto más amplio del que recibe información",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.cameras",
+      "kind": "contrast",
+      "labels": [
+        "El yo se presenta en un contexto más amplio del que recibe información"
+      ]
+    },
+    {
+      "id": "T06-B75",
+      "start": 1842.44,
+      "end": 1880.84,
+      "title": "«Yo» y «dentro de una realidad» son dos aspectos de la misma experiencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.cameras",
+      "kind": "contrast",
+      "labels": [
+        "«Yo» y «dentro de una realidad» son dos aspectos de la misma experiencia"
+      ]
+    },
+    {
+      "id": "T06-B76",
+      "start": 1880.84,
+      "end": 1904.28,
+      "title": "El vitral deja llegar luz pero modifica cómo aparece a quien la recibe",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T12.window",
+      "kind": "contrast",
+      "labels": [
+        "El vitral deja llegar luz pero modifica cómo aparece a quien la recibe"
+      ]
+    },
+    {
+      "id": "T06-B77",
+      "start": 1904.28,
+      "end": 1924.86,
+      "title": "Sentidos e intelecto forman una imagen; no agotan la realidad",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T12.window",
+      "kind": "contrast",
+      "labels": [
+        "Sentidos e intelecto forman una imagen; no agotan la realidad"
+      ]
+    },
+    {
+      "id": "T06-B78",
+      "start": 1924.86,
       "end": 2651.56,
       "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
       "status": "unreviewed"
