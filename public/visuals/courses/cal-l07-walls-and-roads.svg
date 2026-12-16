@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" role="img" aria-labelledby="title desc">
+<title id="title">The walls are still standing</title><desc id="desc">An intact walled city and sanctuary are shown inside a siege perimeter. Two roads are cut before the city wall is breached.</desc>
+<defs><radialGradient id="paper"><stop stop-color="#fff4dd"/><stop offset="1" stop-color="#e4cfac"/></radialGradient><marker id="end" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8" fill="none" stroke="#815f44" stroke-width="1.6"/></marker></defs>
+<rect width="760" height="540" rx="30" fill="url(#paper)"/>
+<g fill="none" stroke="#a59075" stroke-opacity=".3"><path d="M22 172Q126 45 280 113T650 112M0 381Q86 284 173 317M552 395Q625 367 753 395M15 407Q89 332 176 353"/></g>
+<text x="380" y="69" fill="#2e3045" font-family="Georgia,serif" font-size="43" text-anchor="middle">The walls are still standing</text>
+<path d="M88 351L278 304M589 265L708 256" fill="none" stroke="#b79461" stroke-width="14" stroke-linecap="round"/>
+<ellipse cx="381" cy="279" rx="219" ry="137" fill="none" stroke="#9f4c3c" stroke-width="4" stroke-dasharray="8 9"/>
+<path d="M181 320l18 33m-22-1 27-24M585 250l17 32m-25 0 32-29" stroke="#9f4c3c" stroke-width="6" stroke-linecap="round"/>
+<path d="M274 220L341 180 443 188 504 234 495 330 441 365 337 360 278 315z" fill="#deca9d" stroke="#484659" stroke-width="7" stroke-linejoin="round"/>
+<path d="M274 220L341 180 443 188 504 234 495 330 441 365 337 360 278 315z" fill="none" stroke="#faf0d7" stroke-width="2" stroke-dasharray="3 10"/>
+<path d="M339 279h85v53h-85z" fill="#f7e6bb" stroke="#484659" stroke-width="3"/>
+<path d="M331 280l52-39 50 39z" fill="#bd8a48" stroke="#484659" stroke-width="3"/>
+<path d="M374 298h18v34h-18z" fill="#484659"/>
+<path d="M188 173l86 44M621 344l-27-50" fill="none" stroke="#815f44" stroke-width="2" marker-end="url(#end)"/>
+<g font-family="system-ui,sans-serif" fill="#492f29" font-size="23"><text x="86" y="165">Wall intact</text><text x="581" y="373">Road cut</text></g>
+<text x="380" y="471" fill="#2e3045" font-family="Georgia,serif" font-size="32" text-anchor="middle">The siege comes before the breach.</text>
+</svg>
+

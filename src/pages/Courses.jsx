@@ -1,3 +1,4 @@
+import {sourceEditPlayback} from '@/data/source-edit-playback.js';
 import React,{lazy,Suspense,useEffect,useMemo,useState} from 'react';
 import {Link,useParams,useSearchParams} from 'react-router-dom';
 import {ArrowRight,BookOpen,CalendarDays,Compass,ExternalLink} from 'lucide-react';
@@ -64,6 +65,17 @@ function CourseHome({course}){
     <ResourceCards course={course}/>
   </>;
 }
+function courseElapsed(lesson,sourceTime){
+  const spans=sourceEditPlayback[lesson.source]?.keptSpans;
+  if (!spans?.length) return sourceTime;
+  let elapsed=0;
+  for (const {start,end} of spans) {
+    if (sourceTime<start) return elapsed;
+    if (sourceTime<=end) return elapsed+sourceTime-start;
+    elapsed+=end-start;
+  }
+  return elapsed;
+}
 function CourseLesson({course,lesson}){
   const es=course.language==='es',t=(a,b)=>tr(es,a,b), [params]=useSearchParams();
   const rawTime=params.get('t'), requested=params.get('watch')==='class'?(lesson.editStart??0):rawTime!==null&&/^\d{1,5}(\.\d{1,3})?$/.test(rawTime)?Number(rawTime):null;
@@ -93,7 +105,7 @@ function CourseLesson({course,lesson}){
         {lesson.chapters.map((ch,i)=><a key={ch.id} href={'#'+ch.id}><span>{lead(i+1)}</span>{ch.title}</a>)}</nav>
       {lesson.chapters.map((ch,i)=><article className="course-chapter" key={ch.id} id={ch.id}>
         <div><span className="course-overline">{t('Concept','Concepto')} {lead(i+1)}</span><h2>{ch.title}</h2><p>{ch.body}</p>
-          {lesson.source&&Number.isFinite(ch.start)&&<Link to={path+'?t='+ch.start}>{t('Jump to the class recording','Ir a la grabación')} · {torahTime(ch.start-(lesson.editStart||0))} <ArrowRight size={15}/></Link>}</div>
+          {lesson.source&&Number.isFinite(ch.start)&&<Link to={path+'?t='+ch.start}>{t('Jump to the class recording','Ir a la grabación')} · {torahTime(courseElapsed(lesson,ch.start))} <ArrowRight size={15}/></Link>}</div>
         <div>{ch.diagram&&<img src={courseDiagram(ch)} alt={ch.alt} loading={i===0?'eager':'lazy'} decoding="async"/>}
           {ch.art&&<details className="course-chapter-art"><summary>{t('View illustration','Ver ilustración')}</summary><img src={ch.art.url} alt={ch.art.alt} loading="lazy"/></details>}</div>
       </article>)}
@@ -104,7 +116,7 @@ function CourseLesson({course,lesson}){
         <h3><a href={x.url} target="_blank" rel="noopener noreferrer">{x.ref}</a></h3>
         <blockquote><p lang="he" dir="rtl">{x.he}</p><p>{x[course.language]}</p></blockquote>
         {x.notes?.[course.language]&&<p className="course-note">{x.notes[course.language]}</p>}
-        {Number.isFinite(x.at)&&<Link to={path+'?t='+x.at}>{t('Watch at','Ver en')} {torahTime(x.at-(lesson.editStart||0))}</Link>}
+        {Number.isFinite(x.at)&&<Link to={path+'?t='+x.at}>{t('Watch at','Ver en')} {torahTime(courseElapsed(lesson,x.at))}</Link>}
       </article>)}</div></section>}
   </>;
 }

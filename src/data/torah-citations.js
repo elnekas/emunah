@@ -1,6 +1,10 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "cal-ezekiel-siege": {"ref": "Ezekiel 24:2", "url": "https://www.sefaria.org/Ezekiel.24.2", "he": "כתב לך את שם היום את עצם היום הזה סמך מלך בבל אל ירושלם בעצם היום הזה", "en": "Write down the date, this very day: on this very day the king of Babylon laid siege to Jerusalem."},
+  "cal-zechariah-tenth": {"ref": "Zechariah 8:19", "url": "https://www.sefaria.org/Zechariah.8.19", "he": "וצום העשירי יהיה לבית יהודה לששון ולשמחה ולמעדים טובים", "en": "The fast of the tenth month will become joy and gladness and a good festival for the house of Judah."},
+  "cal-genesis-cain-wandering": {"ref": "Genesis 4:12", "url": "https://www.sefaria.org/Genesis.4.12", "he": "נע ונד תהיה בארץ", "en": "You will be a wanderer and a fugitive on the earth."},
+  "cal-genesis-cain-mark": {"ref": "Genesis 4:15", "url": "https://www.sefaria.org/Genesis.4.15", "he": "וישם יהוה לקין אות לבלתי הכות אתו כל מצאו", "en": "Hashem set a sign for Cain so no one who found him would strike him."},
   "ramchal-derekh-hashem-creator-2-shalem": {"ref": "Derekh Hashem I:1:2", "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_the_Creator.2", "he": "שהוא מצוי שלם בכל מיני שלימות ולא נמצא בו חסרון כלל", "en": "He is a being complete in every kind of perfection, with no deficiency at all.", "es": "Es un ser completo en toda clase de perfección, en quien no hay carencia alguna.", "lessonKeys": ["A04"]},
   "t05-bereshit-rabbah-hamakom": {"ref": "Bereshit Rabbah 68:9", "url": "https://www.sefaria.org/Bereshit_Rabbah.68.9", "he": "שהוא מקומו של עולם ואין עולמו מקומו", "en": "He is the place of the world, but His world is not His place.", "es": "Él es el lugar del mundo, pero su mundo no es su lugar."},
   "cal-rashi-genesis-first-command": {"ref": "Rashi on Genesis 1:1:1", "url": "https://www.sefaria.org/Rashi_on_Genesis.1.1.1", "he": "לא היה צריך להתחיל את התורה אלא מהחדש הזה לכם, שהיא מצוה ראשונה שנצטוו בה ישראל", "en": "The Torah could have begun with ‘This month shall be for you,’ the first commandment given to Israel."},
@@ -678,6 +682,10 @@ export const torahCitations = {
 export const torahMentions = [
   {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T05", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
   {"id": "cal-rashi-genesis-first-command", "sourceKey": "CAL-R001", "at": 242.77, "lessonKeys": [], "notes": {"en": "Rashi asks why the Torah begins with creation rather than this command. The birth-of-a-people comparison is the teacher’s interpretation."}},
+  {"id": "cal-ezekiel-siege", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "The class opens by describing the event without naming Ezekiel."}, "at": 18.99},
+  {"id": "cal-zechariah-tenth", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "The verse names the fast of the tenth month and looks toward its transformation."}, "parallel": true},
+  {"id": "cal-genesis-cain-wandering", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "Cain’s wandering is the sentence. The class uses it to reflect on how an act can come to define someone."}, "at": 1098.46},
+  {"id": "cal-genesis-cain-mark", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "In the verse the sign is protective; the class’s connection to identity is an interpretation, not a cause given in Genesis."}, "at": 1090.84},
   {"id": "cal-exodus-12-2", "sourceKey": "CAL-R001", "at": 269.51, "lessonKeys": []},
   {"id": "cal-chullin-60b-luminaries", "sourceKey": "CAL-R001", "at": 1278.89, "lessonKeys": [], "notes": {"en": "The story is recognizable here; the speaker calls it a midrash without naming Chullin. The light-as-renewal teaching is an application."}},
   {"id": "cal-ecclesiastes-1-9", "sourceKey": "CAL-R001", "at": 2296.85, "lessonKeys": [], "notes": {"en": "The contrast with renewal ‘under the moon’ is the teacher’s own phrase, not part of the verse."}},

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" role="img" aria-labelledby="title desc">
+<title id="title">The open sea and the strait</title><desc id="desc">Two views from a boat in the same body of water. In the strait, shores narrow the boat’s sightline even though water continues beyond them.</desc>
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#b8d2c9"/><stop offset="1" stop-color="#5f8d8e"/></linearGradient><pattern id="waves" width="36" height="22" patternUnits="userSpaceOnUse"><path d="M0 13q8-5 17 0t19 0" fill="none" stroke="#ecf4dc" opacity=".4"/></pattern></defs>
+<rect width="760" height="540" rx="30" fill="#f2e5cb"/>
+<text x="380" y="66" font-family="Georgia,serif" text-anchor="middle" font-size="45" fill="#30364b">What a strait changes</text>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-size="24" fill="#30364b"><text x="194" y="119">Open water</text><text x="566" y="119">Narrow passage</text></g>
+<g transform="translate(43 145)"><rect width="302" height="278" rx="18" fill="url(#sea)"/><rect width="302" height="278" rx="18" fill="url(#waves)"/><path d="M151 242L22 35Q150 9 280 35z" fill="#ffe4a6" fill-opacity=".51" stroke="#fff1bb" stroke-width="2"/><path d="M139 251l12-27 12 27-12-5z" fill="#323b54" stroke="#fcf2d4" stroke-width="2"/></g>
+<g transform="translate(415 145)"><rect width="302" height="278" rx="18" fill="url(#sea)"/><rect width="302" height="278" rx="18" fill="url(#waves)"/><path d="M151 242L103 35Q151 20 199 35z" fill="#ffe4a6" fill-opacity=".51" stroke="#fff1bb" stroke-width="2"/><path d="M0 203V97q54-9 73-29 23-26 37-18-6 30-9 50-7 46-101 103zM302 203V97q-54-9-73-29-23-26-37-18 6 30 9 50 7 46 101 103z" fill="#c8a376" stroke="#f3e3bd" stroke-width="3"/><path d="M139 251l12-27 12 27-12-5z" fill="#323b54" stroke="#fcf2d4" stroke-width="2"/></g>
+<text x="380" y="487" font-family="Georgia,serif" text-anchor="middle" font-size="30" fill="#30364b">The view narrows. The sea doesn’t.</text>
+</svg>
+

@@ -16,6 +16,11 @@
       "title": "Torah sources from the Chanukah class",
       "description": "Read the Hebrew texts and English translations alongside the lesson.",
       "href": "/courses/jewish-calendar/kislev-chanukah#course-sources"
+    },
+    {
+      "title": "Torah sources from the Asarah B’Tevet class",
+      "description": "The siege of Jerusalem, the fast of the tenth month, and the story of Cain.",
+      "href": "/courses/jewish-calendar/asarah-btevet#course-sources"
     }
   ],
   "roadmap": [
@@ -52,7 +57,7 @@
     {
       "number": 7,
       "title": "Asarah B’Tevet and Meitzar",
-      "lesson": null
+      "lesson": "asarah-btevet"
     },
     {
       "number": 8,
@@ -313,6 +318,323 @@
             "alt": "In the existing Emunah illustration, a walker pauses and breathes amid a hurried city."
           },
           "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/b008cd68dfc4c851e5d512cc0674b9e6_kislev-inner-sanctuary.mp3"
+        }
+      ]
+    },
+    {
+      "id": "asarah-btevet",
+      "number": 7,
+      "title": "Asarah B’Tevet",
+      "subtitle": "The Siege Before the Breach",
+      "intro": "Why fast for a siege while the city walls are still standing? The class starts with the siege of Jerusalem and follows that question into the boundaries we build for ourselves.",
+      "date": "2026-12-14",
+      "source": "CAL-R066",
+      "duration": 2590.016,
+      "editStart": 0.15,
+      "editedDuration": 1964.74,
+      "cover": "cal-l07-walls-and-roads",
+      "chapters": [
+        {
+          "conceptId": "CAL-07-siege",
+          "id": "siege",
+          "title": "The fast marks the beginning of the siege",
+          "start": 0.15,
+          "end": 31.25,
+          "diagram": "cal-l07-walls-and-roads",
+          "alt": "A siege ring cuts two roads while Jerusalem’s wall and sanctuary remain intact.",
+          "body": "On the tenth of the tenth month, the king of Babylon laid siege to Jerusalem. The fast remembers the beginning of the siege, not the day the wall was breached or the Temple burned.",
+          "citations": [
+            "cal-ezekiel-siege",
+            "cal-zechariah-tenth"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/553adc3b767dd99620bc39ac5637ea9e_tevet-siege.mp3"
+        },
+        {
+          "conceptId": "CAL-07-walls",
+          "id": "walls",
+          "title": "The city can look the same after access is cut",
+          "start": 73.54,
+          "end": 121.5,
+          "diagram": "cal-l07-walls-and-roads",
+          "alt": "A siege ring cuts two roads while Jerusalem’s wall and sanctuary remain intact.",
+          "body": "The gates and walls may be standing while the roads in and out are already cut. This is the class’s central question: why remember the turning point before anything visibly falls?",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/349e5efc3d44b755ed33f6751c9deac9_tevet-walls.mp3"
+        },
+        {
+          "conceptId": "CAL-07-sea-and-strait",
+          "id": "sea-and-strait",
+          "title": "The view narrows, not the sea",
+          "start": 407.56,
+          "end": 480.88,
+          "diagram": "cal-l07-strait-and-sea",
+          "alt": "Two boats on the same sea see different horizons. Shores cut the field of view in the strait.",
+          "body": "The open sea can give an impression of vastness. In a strait, nearby shores bound the view. The class connects matzor (siege), metzar (narrow place) and Mitzrayim by wordplay; this is not a historical derivation of the name Egypt.",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/2a433a4c84df775aab20e569fd336625_tevet-sea-and-strait.mp3"
+        },
+        {
+          "conceptId": "CAL-07-role",
+          "id": "role",
+          "title": "A boundary is not the same as being trapped",
+          "start": 809.92,
+          "end": 869.77,
+          "diagram": "cal-l07-roles",
+          "alt": "Two walls with the same outline: one has a usable exit, and one traps the person inside.",
+          "body": "The roles we use around different people can be useful. The risk is mistaking a role for the whole person and no longer being able to step out of it.",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/0a7bc99a9f87141a04ca6d69de183513_tevet-role.mp3"
+        },
+        {
+          "conceptId": "CAL-07-choose",
+          "id": "choose",
+          "title": "A wall you can use still has a gate",
+          "start": 974,
+          "end": 1041.9,
+          "diagram": "cal-l07-roles",
+          "alt": "Two walls with the same outline: one has a usable exit, and one traps the person inside.",
+          "body": "The class contrasts adapting how you act to the setting with being stuck in one performance. The issue is not whether you ever show a different side of yourself, but whether you can choose which side to show.",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/69b581079e5e66b08792d0e77ba5873c_tevet-choose.mp3"
+        },
+        {
+          "conceptId": "CAL-07-cain",
+          "id": "cain",
+          "title": "Cain’s mark and Cain’s wandering",
+          "start": 1085.46,
+          "end": 1149.1,
+          "diagram": "cal-l07-cain",
+          "alt": "The wandering path and the protective sign are pictured separately, as they are described in Genesis.",
+          "body": "Genesis sentences Cain to wander and separately gives him a sign that protects him from being killed. The class reads the combination as a way to think about identity after wrongdoing; the text does not say the mark caused the wandering.",
+          "citations": [
+            "cal-genesis-cain-wandering",
+            "cal-genesis-cain-mark"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/4c4721137e96422ef2497987f4075c43_tevet-cain.mp3"
+        },
+        {
+          "conceptId": "CAL-07-five-things",
+          "id": "five-things",
+          "title": "Try setting five descriptions aside",
+          "start": 1726.18,
+          "end": 1754.18,
+          "diagram": "cal-l07-five-things",
+          "alt": "Five numbered labels are temporarily set aside to make room for a question about values and choices.",
+          "body": "Write down five descriptions you usually use for yourself. Imagine setting each one aside. What matters to you even if a role changes? Treat what comes up as a clue, not a diagnosis or proof about who you are.",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/f570cc1399372cece56819bd9cc5ee47_tevet-five-things.mp3"
+        }
+      ],
+      "recordingTimeline": [
+        {
+          "start": 0.15,
+          "end": 56.3,
+          "chapter": "siege",
+          "title": "The siege begins on the tenth of the tenth month"
+        },
+        {
+          "start": 67.82,
+          "end": 73.54,
+          "chapter": "siege",
+          "title": "The date is observed even when it occurs on Friday"
+        },
+        {
+          "start": 73.54,
+          "end": 121.5,
+          "chapter": "walls",
+          "title": "Why mark a siege before the walls are breached?"
+        },
+        {
+          "start": 148.6,
+          "end": 161.8,
+          "chapter": "walls",
+          "title": "A defense can still be standing when access is constrained"
+        },
+        {
+          "start": 161.82,
+          "end": 213.3,
+          "chapter": "sea-and-strait",
+          "title": "Matzor, metzar, and Mitzrayim as a thread through the class"
+        },
+        {
+          "start": 213.3,
+          "end": 303.8,
+          "chapter": "walls",
+          "title": "Exile and Egypt as the class’s prototype"
+        },
+        {
+          "start": 303.8,
+          "end": 407.56,
+          "chapter": "sea-and-strait",
+          "title": "The sea as an image of vastness"
+        },
+        {
+          "start": 407.56,
+          "end": 480.88,
+          "chapter": "sea-and-strait",
+          "title": "A strait changes your field of view"
+        },
+        {
+          "start": 480.88,
+          "end": 519.04,
+          "chapter": "role",
+          "title": "The walls of a city as a comparison for a public persona"
+        },
+        {
+          "start": 519.04,
+          "end": 605.9,
+          "chapter": "role",
+          "title": "Roles can be learned, chosen, or pressed onto us"
+        },
+        {
+          "start": 605.9,
+          "end": 645.42,
+          "chapter": "walls",
+          "title": "Before the collapse, notice the narrowing"
+        },
+        {
+          "start": 654.12,
+          "end": 681.4,
+          "chapter": "walls",
+          "title": "The class recaps the difference between the siege and the breach"
+        },
+        {
+          "start": 681.4,
+          "end": 742.12,
+          "chapter": "sea-and-strait",
+          "title": "Reading the transition from siege to narrowness to exile"
+        },
+        {
+          "start": 742.12,
+          "end": 823.95,
+          "chapter": "role",
+          "title": "Two ways a protective role takes shape"
+        },
+        {
+          "start": 823.95,
+          "end": 870.02,
+          "chapter": "role",
+          "title": "A wall can protect without defining the person inside"
+        },
+        {
+          "start": 870.02,
+          "end": 889.74,
+          "chapter": "walls",
+          "title": "A stable surface can hide a constraint already in place"
+        },
+        {
+          "start": 954,
+          "end": 974,
+          "chapter": "walls",
+          "title": "A siege begins while life still looks normal"
+        },
+        {
+          "start": 974,
+          "end": 1041.9,
+          "chapter": "choose",
+          "title": "The funny person can still choose when not to make the joke"
+        },
+        {
+          "start": 1041.9,
+          "end": 1085.46,
+          "chapter": "cain",
+          "title": "The story of Cain and Abel opens another way into the question"
+        },
+        {
+          "start": 1085.46,
+          "end": 1149.1,
+          "chapter": "cain",
+          "title": "Cain is both a wanderer and a person given a protective mark"
+        },
+        {
+          "start": 1149.1,
+          "end": 1211.1,
+          "chapter": "role",
+          "title": "An experience can shape a person without exhausting who they are"
+        },
+        {
+          "start": 1291.02,
+          "end": 1343.8,
+          "chapter": "choose",
+          "title": "Different settings can call for different boundaries"
+        },
+        {
+          "start": 1555.25,
+          "end": 1586.18,
+          "chapter": "five-things",
+          "title": "Write down five things you say when introducing yourself"
+        },
+        {
+          "start": 1586.18,
+          "end": 1607.88,
+          "chapter": "role",
+          "title": "Labels become limiting when there is no room to move"
+        },
+        {
+          "start": 1707.08,
+          "end": 1754.26,
+          "chapter": "five-things",
+          "title": "Take the five descriptions away in imagination and see what remains"
+        },
+        {
+          "start": 1797.68,
+          "end": 1866.06,
+          "chapter": "choose",
+          "title": "Having a side to yourself does not mean displaying it everywhere"
+        },
+        {
+          "start": 1866.06,
+          "end": 1932.46,
+          "chapter": "role",
+          "title": "Achievement can be valued without being treated as the whole person"
+        },
+        {
+          "start": 1999.7,
+          "end": 2054.04,
+          "chapter": "role",
+          "title": "Loving music is not the same as having to be the best musician"
+        },
+        {
+          "start": 2054.04,
+          "end": 2118.6,
+          "chapter": "role",
+          "title": "Separating the wall from what the wall protects"
+        },
+        {
+          "start": 2118.6,
+          "end": 2181.18,
+          "chapter": "choose",
+          "title": "A skill can be exercised deliberately rather than on autopilot"
+        },
+        {
+          "start": 2181.18,
+          "end": 2256.12,
+          "chapter": "five-things",
+          "title": "Notice what feels lighter when a label is set aside"
+        },
+        {
+          "start": 2256.12,
+          "end": 2344.76,
+          "chapter": "five-things",
+          "title": "Try tracing where the expectation began"
+        },
+        {
+          "start": 2344.76,
+          "end": 2396.54,
+          "chapter": "walls",
+          "title": "The internal lesson of the siege"
+        },
+        {
+          "start": 2396.54,
+          "end": 2473.9,
+          "chapter": "choose",
+          "title": "Class discussion: whether a learned trait can become part of you"
+        },
+        {
+          "start": 2473.9,
+          "end": 2577.7,
+          "chapter": "choose",
+          "title": "Class discussion: distinguish growing a capacity from being compelled to use it"
         }
       ]
     }

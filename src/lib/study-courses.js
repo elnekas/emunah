@@ -12,6 +12,17 @@ export function courseScene(chapter,lesson) {
     }:null};
 }
 export function courseWatchRows(course,lesson) {
+  if (lesson.recordingTimeline?.length) {
+    const chapters=new Map(lesson.chapters.map(ch=>[ch.id,ch]));
+    return lesson.recordingTimeline.flatMap((row,i)=>{
+      const chapter=chapters.get(row.chapter);
+      if (!chapter || !(row.end>row.start)) return [];
+      return [{id:lesson.id+'-watch-'+(i+1),start:row.start,end:row.end,
+        key:coursePath(course.id,lesson.id)+'#'+chapter.id,isFilm:true,type:'mapped',language:course.language,
+        scene:{...courseScene(chapter,lesson),heading:row.title,body:'',clip:null}}];
+    });
+  }
+
   return lesson.chapters.filter(ch=>Number.isFinite(ch.start)&&ch.end>ch.start).map(ch=>({
     id:ch.id,start:ch.start,end:ch.end,key:coursePath(course.id,lesson.id)+'#'+ch.id,
     isFilm:true,type:'mapped',language:course.language,scene:courseScene(ch,lesson)
