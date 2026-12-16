@@ -7,6 +7,7 @@ import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
+import Courses from './pages/Courses';
 import Curriculum from './pages/Curriculum';
 import Lesson from './pages/Lesson';
 import EditorDashboard from './pages/editor/EditorDashboard';
@@ -58,6 +59,9 @@ const AuthenticatedApp = () => {
       <Route path="/reset-password" element={<ResetPassword />} />
       <Route path="/" element={<Home />} />
       <Route path="/curriculum" element={<Curriculum />} />
+      <Route path="/courses" element={<Courses />} />
+      <Route path="/courses/:courseId" element={<Courses />} />
+      <Route path="/courses/:courseId/:lessonId" element={<Courses />} />
       <Route path="/lesson/:lessonKey" element={<Lesson />} />
       <Route element={<ProtectedRoute unauthenticatedElement={<Navigate to={`/login?returnTo=${encodeURIComponent(location.pathname + location.search)}`} replace />} />}>
         <Route element={<EditorLayout />}>

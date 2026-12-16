@@ -1,0 +1,28 @@
+{
+  "id": "inner-parsha",
+  "language": "es",
+  "label": "Parashá",
+  "title": "La Torá microcósmica",
+  "subtitle": "Las dimensiones interiores de la parashá",
+  "description": "Un recorrido por los cinco libros de la Torá. Explora cada parashá como relato, como mundo y como pregunta para la vida interior.",
+  "theme": "ember",
+  "resources": [
+    {
+      "title": "Atlas microcósmico de la Torá",
+      "description": "El mapa compartido: 54 parashiyot, tres perspectivas y 14 trayectorias.",
+      "href": "/courses/inner-parsha#map"
+    },
+    {
+      "title": "Material compartido en Gemini",
+      "description": "Recurso externo. Gemini puede pedir iniciar sesión.",
+      "href": "https://share.gemini.google/ywprJi83elbN"
+    }
+  ],
+  "roadmap": [],
+  "lessons": [],
+  "intake": {
+    "language": "es",
+    "verified": "source ID and date",
+    "conceptIdFormat": "PAR-<portion>-<teaching-key>"
+  }
+}

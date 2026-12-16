@@ -6,11 +6,11 @@ import LessonWatchPlayer from '@/components/lesson/LessonWatchPlayer';
 import { buildWatchScenes } from '@/lib/lesson-watch';
 import './lesson-watch.css';
 
-export default function LessonWatch({ lesson, language, clipsByKey }) {
+export default function LessonWatch({ lesson, language, clipsByKey, suppliedScenes }) {
   const scenesByLanguage = useMemo(() => ({
-    en: buildWatchScenes(lesson, 'en', clipsByKey),
-    es: buildWatchScenes(lesson, 'es', clipsByKey),
-  }), [lesson, clipsByKey]);
+    en: suppliedScenes ? suppliedScenes.en || [] : buildWatchScenes(lesson, 'en', clipsByKey),
+    es: suppliedScenes ? suppliedScenes.es || [] : buildWatchScenes(lesson, 'es', clipsByKey),
+  }), [lesson, clipsByKey, suppliedScenes]);
   const [override, setOverride] = useState(null);
   const [open, setOpen] = useState(false);
   const watchButton = useRef(null);

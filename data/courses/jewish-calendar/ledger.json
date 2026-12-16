@@ -1,0 +1,218 @@
+{
+  "id": "jewish-calendar",
+  "language": "en",
+  "label": "Jewish Calendar",
+  "title": "The Architecture of Time",
+  "subtitle": "The Jewish calendar as a way to read time, not just keep track of it.",
+  "description": "Move through the Jewish year one class at a time. Each lesson pairs the structure of sacred time with the question of how we actually live it.",
+  "theme": "sky",
+  "resources": [
+    {
+      "title": "Torah sources from the Chanukah class",
+      "description": "Read the Hebrew texts and English translations alongside the lesson.",
+      "href": "/courses/jewish-calendar/kislev-chanukah#course-sources"
+    }
+  ],
+  "roadmap": [
+    {
+      "number": 1,
+      "title": "Matrix of Reality: Olam, Shanah, Nefesh",
+      "lesson": null
+    },
+    {
+      "number": 2,
+      "title": "Rosh Chodesh: Renewal and the Observer",
+      "lesson": null,
+      "identified": true
+    },
+    {
+      "number": 3,
+      "title": "Shabbat: Cessation and Sanctuary in Time",
+      "lesson": null
+    },
+    {
+      "number": 4,
+      "title": "The Inner Mishkan and the 39 Melachot",
+      "lesson": null
+    },
+    {
+      "number": 5,
+      "title": "Mar Cheshvan: Navigating the Void",
+      "lesson": null
+    },
+    {
+      "number": 6,
+      "title": "Kislev & Chanukah",
+      "lesson": "kislev-chanukah"
+    },
+    {
+      "number": 7,
+      "title": "Asarah B’Tevet and Meitzar",
+      "lesson": null
+    },
+    {
+      "number": 8,
+      "title": "Shevat and Tu B’Shevat",
+      "lesson": null
+    },
+    {
+      "number": 9,
+      "title": "The Four Parshiyot",
+      "lesson": null
+    },
+    {
+      "number": 10,
+      "title": "Adar and the Leap Year",
+      "lesson": null
+    },
+    {
+      "number": 11,
+      "title": "Nisan and the Exodus",
+      "lesson": null
+    },
+    {
+      "number": 12,
+      "title": "Iyar and Pesach Sheni",
+      "lesson": null
+    },
+    {
+      "number": 13,
+      "title": "Sefirat HaOmer",
+      "lesson": null
+    },
+    {
+      "number": 14,
+      "title": "Shavuot",
+      "lesson": null
+    },
+    {
+      "number": 15,
+      "title": "Tammuz and the Three Weeks",
+      "lesson": null
+    },
+    {
+      "number": 16,
+      "title": "Tisha B’Av to Tu B’Av",
+      "lesson": null
+    },
+    {
+      "number": 17,
+      "title": "Elul",
+      "lesson": null
+    },
+    {
+      "number": 18,
+      "title": "Rosh Hashanah",
+      "lesson": null
+    },
+    {
+      "number": 19,
+      "title": "Aseret Yemei Teshuvah, Yom Kippur & Sukkot",
+      "lesson": null
+    },
+    {
+      "number": 20,
+      "title": "Shemini Atzeret",
+      "lesson": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kislev-chanukah",
+      "number": 6,
+      "title": "Kislev & Chanukah",
+      "subtitle": "Reshut HaYachid, Oral Torah, and Light from Darkness",
+      "intro": "What does darkness tell us, and who decides what time means? This class moves from the first winter and the new moon to a lamp at the threshold, then ends with one practical moment of stillness.",
+      "date": "2026-12-07",
+      "source": "EMU-L26-R060",
+      "duration": 3319,
+      "cover": "light-outward",
+      "chapters": [
+        {
+          "id": "three-observances",
+          "title": "A people keeps time at three scales",
+          "start": 326.28,
+          "end": 374,
+          "body": "The teaching begins with the traditional account of Yavan’s pressure on Shabbat, Rosh Chodesh, and brit milah. The class puts these side by side: a weekly pause, a month declared by a community, and a covenant carried by the person. Taken together, they ask who gets to give shape to Jewish time.",
+          "diagram": "three-observances",
+          "alt": "Three arcs show the week, month, and life joined by a single covenant thread.",
+          "citations": [
+            "megillat-antiochus-10-three-observances",
+            "bereshit-rabbah-2-4-horn"
+          ],
+          "conceptId": "CAL-06-three-observances"
+        },
+        {
+          "id": "first-winter",
+          "title": "Adam’s first winter: what the dark can and cannot tell us",
+          "start": 486.94,
+          "end": 537.52,
+          "body": "Adam watches the days grow shorter and takes the change as a sign that the world is ending because of what he did. When daylight begins to return, the same cycle becomes legible in a different way. The class uses that shift to ask how quickly we turn what we see into a story about what it means. The Talmud does not identify Adam’s celebration with Chanukah.",
+          "diagram": "first-winter",
+          "alt": "Daylight bars shorten toward the turning point and then lengthen; the same cycle receives two readings.",
+          "citations": [
+            "avodah-zarah-8a-adam-winter"
+          ],
+          "conceptId": "CAL-06-first-winter"
+        },
+        {
+          "id": "declaring-month",
+          "title": "From seeing a crescent to sharing a date",
+          "start": 1355.5,
+          "end": 1432.12,
+          "body": "A new moon is a natural event; Rosh Chodesh is also a shared date. The Mishnah’s sequence distinguishes what the witnesses see, what the court examines, and what Beit Din declares. The class uses the difference to show how observation and delegated responsibility meet. The process is not a license to move dates at will.",
+          "diagram": "declaring-month",
+          "alt": "An observed crescent becomes testimony before Beit Din, whose declaration is shared by the community.",
+          "citations": [
+            "mishnah-rh-2-6-testimony",
+            "mishnah-rh-2-7-declaration"
+          ],
+          "conceptId": "CAL-06-declaring-month"
+        },
+        {
+          "id": "light-outward",
+          "title": "Temple windows and a light at the threshold",
+          "start": 1766.62,
+          "end": 1904.72,
+          "body": "The class reads the shape of the Temple windows as a picture of light moving outward and sets it beside the Chanukah lamp at a doorway or window. An interior source can be visible to the street without moving out of the home. The Talmud distinguishes doorway, upper-floor window, and an exception in danger; the broader image of light moving outward is the class’s interpretation.",
+          "diagram": "light-outward",
+          "alt": "A cutaway compares a window widening toward the outside with a Chanukah lamp at the boundary of home and street.",
+          "citations": [
+            "i-kings-6-4-temple-windows",
+            "rashi-kings-6-4-outward-windows",
+            "shabbat-21b-8-door-window",
+            "rashi-genesis-24-67-sarah-tent"
+          ],
+          "conceptId": "CAL-06-light-outward"
+        },
+        {
+          "id": "inner-sanctuary",
+          "title": "The inner sanctuary: a pause you can practice",
+          "start": 3059.48,
+          "end": 3134.24,
+          "body": "The closing brings the image down to a single moment: pause in the middle of the rush and let attention settle before answering or moving. Nothing outside has to stop first. The practice is a way to notice the space between what is happening and how you meet it.",
+          "diagram": "inner-sanctuary",
+          "alt": "An uneven rhythm gives way to a single breath and steadier attention, while the outside rhythm continues.",
+          "citations": [],
+          "conceptId": "CAL-06-inner-sanctuary"
+        }
+      ]
+    }
+  ],
+  "intake": {
+    "language": "en",
+    "verified": "source ID and date",
+    "lessonStatus": "published-selection",
+    "conceptIdFormat": "CAL-<lesson>-<teaching-key>",
+    "identifiedRecordings": [
+      {
+        "id": "CAL-R001",
+        "date": "2026-10-19",
+        "language": "en",
+        "workingTitle": "Rosh Chodesh: Renewal and the Observer",
+        "lessonNumber": 2,
+        "status": "identified; private original and rough transcript verified; prepare checked derivative"
+      }
+    ]
+  }
+}

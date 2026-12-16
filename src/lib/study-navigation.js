@@ -17,6 +17,7 @@ export function withStudyLanguage(href, lang) {
 
 export function activeStudyArea(pathname, search) {
   const view = new URLSearchParams(search).get('view');
+  if (pathname === '/courses' || pathname.startsWith('/courses/')) return 'courses';
   if (pathname.startsWith('/editor')) return 'editor';
   if (pathname.startsWith('/lesson/')) return 'lesson';
   if (pathname === '/curriculum' || (pathname === '/' && view === 'lessons')) return 'curriculum';

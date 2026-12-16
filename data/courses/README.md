@@ -1,0 +1,8 @@
+# Separate course ledgers
+
+- The Architecture of Time (Jewish Calendar): English. Use the Calendar ledger and course research; distinguish planned classes from actual recordings.
+- La Torá microcósmica (Inner Dimensions of Parsha): Spanish. The Atlas is supplied planning and research data, not a recording manifest and not proof that an interpretation is a quotation. Cite primary texts independently. Tag atlas framework applications as such.
+
+For each incoming file, verify author/class/date and deduplicate against all existing media. Identify home course from the opening, syllabus and transcript rather than language alone; ambiguous files stay in intake. Keep originals untouched, make a leveled/clean derivative, and retain the original-to-edited time map. In that course’s ledger, assign one durable ID per teaching, record exact source intervals, map to a course lesson, and mark gaps, alternate clips and citation review. Attach reviewed diagrams/illustrations and named passages, then build the lesson’s edited visual program and the separate spoken-order full-class Watch. No duplicate audio upload is needed when the public original already exists. Cross-links to other courses do not change the home ledger. Publish only after source range, language, graphics, and playback checks. Keep private URLs and unrelated personal material out.
+
+Each chapter in the Calendar ledger ties an authored visual and text section to a reviewed original interval on the same published recording. The Atlas dataset comes from the course map supplied by its owner; do not interpret atlas rows as recorded classes or republish the package’s research and private notebook materials.

@@ -1,20 +1,21 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { BookOpen, House, LibraryBig, Pencil } from 'lucide-react';
+import { BookOpen, Compass, House, LibraryBig, Pencil } from 'lucide-react';
 import { useAuth } from '@/lib/AuthContext';
 import useStudyLink from '@/hooks/useStudyLink';
 import { activeStudyArea, studyLanguage } from '@/lib/study-navigation';
 import './site-navigation.css';
 
-export default function Topbar() {
+export default function Topbar({forcedLanguage} = {}) {
   const { pathname, search, hash } = useLocation();
   const { user } = useAuth();
   const link = useStudyLink();
-  const es = studyLanguage(search, hash) === 'es';
+  const es = (forcedLanguage || studyLanguage(search, hash)) === 'es';
   const active = activeStudyArea(pathname, search);
   const items = [
     { key: 'home', to: '/', title: es ? 'Inicio' : 'Home', icon: House },
     { key: 'curriculum', to: '/curriculum', title: es ? 'Lecciones' : 'Lessons', icon: BookOpen },
+    { key: 'courses', to: '/courses', title: es ? 'Cursos' : 'Courses', icon: Compass },
     { key: 'sources', to: '/?view=sources', title: es ? 'Biblioteca' : 'Source Library', icon: LibraryBig },
   ];
   const skipToContent = event => {

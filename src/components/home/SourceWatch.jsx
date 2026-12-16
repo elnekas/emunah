@@ -12,6 +12,7 @@ import { originalDurations } from '@/data/source-watch-timing';
 import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys } from '@/lib/source-watch';
 import { linkedLessons } from '@/data/source-library';
 import { compileRecordingFilm, getRecordingFilm, recordingFilmLessons, recordingVisualAt, validateRecordingFilm } from '@/lib/recording-first';
+import { overlayCourseRows } from '@/lib/study-courses.js';
 import '@/components/lesson/lesson-watch.css';
 import './source-watch.css';
 
@@ -20,7 +21,7 @@ const labelTime = n => {
   return (z >= 3600 ? Math.floor(z / 3600) + ':' + p(Math.floor(z / 60) % 60) : Math.floor(z / 60)) + ':' + p(z % 60);
 };
 
-function Screen({ sourceKey, title, language, lessons, expected, initialTime=null, close }) {
+function Screen({ sourceKey, title, language, lessons, expected, initialTime=null, close, courseRows, returnToCourse }) {
   const es = language === 'es'; const t = (en, sp) => es ? sp : en;
   const closeRef = useRef(null);
   const player = useRef(null);
@@ -51,8 +52,9 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     const original = filmAudit?.ok
       ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough)
       : earlier();
-    return timeline ? filterSourceScenesForEdit(original,timeline) : original;
-  }, [sourceKey,lessonMap,film,filmAudit,timeline]);
+    const ordered=overlayCourseRows(original,courseRows);
+    return timeline ? filterSourceScenesForEdit(ordered,timeline) : ordered;
+  }, [sourceKey,lessonMap,film,filmAudit,timeline,courseRows]);
   const resolvedFilm = !!filmAudit?.ok;
   const gaps = intervals.filter(row => (row.type === 'ledger-gap' && !row.application) || row.type === 'unreviewed').length;
   const overview = useMemo(() => classOverviewScene(sourceKey,title,intervals,linkedLessons(sourceKey),lessonMap,language), [sourceKey,title,intervals,lessonMap,language]);
@@ -122,7 +124,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     } else player.current.pause();
   };
   return <section id="source-watch-presentation" className="lesson-watch-entry lesson-watch-presentation source-watch-screen" role="dialog" aria-modal="true" aria-label={title} lang={language}>
-    <WatchChrome closeRef={closeRef} onClose={close} closeLabel={t('Back to Source Library', 'Volver a la biblioteca')}
+    <WatchChrome closeRef={closeRef} onClose={close} closeLabel={returnToCourse?t('Back to the course','Volver al curso'):t('Back to Source Library', 'Volver a la biblioteca')}
       typeLabel={isEdited ? editedTitle : t('Original class', 'Clase original')}>
       {citations.length > 0 && <button ref={sourcesButton} type="button" className="watch-scenes-button" onClick={() => { setIndexOpen(false); setSourcesOpen(v => !v); }}
         aria-expanded={sourcesOpen} aria-controls={sourcesOpen ? 'source-watch-torah' : undefined}>{t('Sources', 'Fuentes')}</button>}
@@ -200,7 +202,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   </section>;
 }
 
-export default function SourceWatch({ sourceKey, title, language, seconds, lessons, requestedTime=null }) {
+export default function SourceWatch({ sourceKey, title, language, seconds, lessons, requestedTime=null, courseRows, returnToCourse=false }) {
   const [open, setOpen] = useState(() => Number.isFinite(requestedTime));
   const close = React.useCallback(() => setOpen(false), []);
   const es = language === 'es';
@@ -210,9 +212,9 @@ export default function SourceWatch({ sourceKey, title, language, seconds, lesso
       <WatchLaunch open={open} controls="source-watch-presentation" onClick={() => setOpen(true)}>
         {isEdited ? (es ? 'Ver clase editada' : 'Watch edited class') : es ? 'Ver clase original' : 'Watch original class'}
       </WatchLaunch>
-      <small>{Number.isFinite(getRecordingFilm(sourceKey)?.reviewedThrough) ? (es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter') : getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : sourceHasTimedVisuals(sourceKey) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
+      <small>{Number.isFinite(getRecordingFilm(sourceKey)?.reviewedThrough) ? (es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter') : getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : (courseRows?.length || sourceHasTimedVisuals(sourceKey)) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
     </div>
     {open && createPortal(<Screen sourceKey={sourceKey} title={title} language={language} lessons={lessons}
-      expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime} close={close}/>,document.body)}
+      expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime} close={close} courseRows={courseRows} returnToCourse={returnToCourse}/>,document.body)}
   </>;
 }
