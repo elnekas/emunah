@@ -2,7 +2,7 @@ export const t06Film = {
   "sourceKey": "T06",
   "language": "es",
   "duration": 2651.56,
-  "reviewedThrough": 603.88,
+  "reviewedThrough": 1269.42,
   "beats": [
     {
       "id": "T06-B01",
@@ -389,6 +389,341 @@ export const t06Film = {
     {
       "id": "T06-B27",
       "start": 603.88,
+      "end": 629.58,
+      "title": "Transición y búsqueda del texto",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B28",
+      "start": 629.58,
+      "end": 648.52,
+      "title": "Ramjal abre con dos verbos: tener emuná y saber",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Ramjal abre con dos verbos: tener emuná y saber"
+      ]
+    },
+    {
+      "id": "T06-B29",
+      "start": 648.52,
+      "end": 670.33,
+      "title": "La clase pone a prueba tres traducciones: fe, fidelidad y confianza",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 1,
+      "canonicalHeading": "Palabras familiares y la búsqueda de claridad",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "La clase pone a prueba tres traducciones: fe, fidelidad y confianza"
+      ]
+    },
+    {
+      "id": "T06-B30",
+      "start": 670.33,
+      "end": 688.51,
+      "title": "Si son dos verbos sobre lo mismo, ¿qué aporta el segundo?",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Si son dos verbos sobre lo mismo, ¿qué aporta el segundo?"
+      ]
+    },
+    {
+      "id": "T06-B31",
+      "start": 688.51,
+      "end": 710.29,
+      "title": "Prestar a una amiga de confianza no confirma aún que haya devuelto el dinero",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T25.loan",
+      "kind": "contrast",
+      "labels": [
+        "Prestar a una amiga de confianza no confirma aún que haya devuelto el dinero"
+      ]
+    },
+    {
+      "id": "T06-B32",
+      "start": 710.29,
+      "end": 732.23,
+      "title": "Intervenciones simultáneas antes de retomar el ejemplo",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B33",
+      "start": 732.23,
+      "end": 757.43,
+      "title": "La persona puede ser confiable y aun así el pago futuro no se ha comprobado",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T25.loan",
+      "kind": "contrast",
+      "labels": [
+        "La persona puede ser confiable y aun así el pago futuro no se ha comprobado"
+      ]
+    },
+    {
+      "id": "T06-B34",
+      "start": 757.43,
+      "end": 780.11,
+      "title": "Recibir el pago cambia el tipo de certeza: ahora ya ocurrió",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T25.loan",
+      "kind": "contrast",
+      "labels": [
+        "Recibir el pago cambia el tipo de certeza: ahora ya ocurrió"
+      ]
+    },
+    {
+      "id": "T06-B35",
+      "start": 780.11,
+      "end": 799.08,
+      "title": "El té a la vista no requiere apostar que está en el vaso",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "El té a la vista no requiere apostar que está en el vaso"
+      ]
+    },
+    {
+      "id": "T06-B36",
+      "start": 799.08,
+      "end": 824.3,
+      "title": "Conocer bien a alguien puede dar razones para confiar sin saber el resultado",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T25.loan",
+      "kind": "contrast",
+      "labels": [
+        "Conocer bien a alguien puede dar razones para confiar sin saber el resultado"
+      ]
+    },
+    {
+      "id": "T06-B37",
+      "start": 824.3,
+      "end": 854.59,
+      "title": "Distinguir confianza informada de fe ciega no resuelve todavía el sentido de emuná",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 1,
+      "canonicalHeading": "Palabras familiares y la búsqueda de claridad",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir confianza informada de fe ciega no resuelve todavía el sentido de emuná"
+      ]
+    },
+    {
+      "id": "T06-B38",
+      "start": 854.59,
+      "end": 883.56,
+      "title": "En este argumento, la fe como sustituto de saber no explica los dos verbos juntos",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "En este argumento, la fe como sustituto de saber no explica los dos verbos juntos"
+      ]
+    },
+    {
+      "id": "T06-B39",
+      "start": 883.56,
+      "end": 914.2,
+      "title": "Ser fiel a alguien y captar un dato son cuestiones diferentes",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 1,
+      "canonicalHeading": "Palabras familiares y la búsqueda de claridad",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Ser fiel a alguien y captar un dato son cuestiones diferentes"
+      ]
+    },
+    {
+      "id": "T06-B40",
+      "start": 914.2,
+      "end": 945.82,
+      "title": "La pregunta queda abierta: ¿qué modo de captar la realidad se está nombrando?",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T08.basis",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta queda abierta: ¿qué modo de captar la realidad se está nombrando?"
+      ]
+    },
+    {
+      "id": "T06-B41",
+      "start": 945.82,
+      "end": 974.15,
+      "title": "Vuelve la ciudad de ideas que construimos con datos parciales",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 2,
+      "canonicalHeading": "Cómo Daat construye un mundo lógico",
+      "concept": "T06.bricks",
+      "kind": "contrast",
+      "labels": [
+        "Vuelve la ciudad de ideas que construimos con datos parciales"
+      ]
+    },
+    {
+      "id": "T06-B42",
+      "start": 974.15,
+      "end": 998.65,
+      "title": "Razonar bien no corrige una premisa que era errónea",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "Razonar bien no corrige una premisa que era errónea"
+      ]
+    },
+    {
+      "id": "T06-B43",
+      "start": 998.65,
+      "end": 1028.42,
+      "title": "Un dato de origen que cambia puede obligar a reconsiderar muchas conclusiones",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "Un dato de origen que cambia puede obligar a reconsiderar muchas conclusiones"
+      ]
+    },
+    {
+      "id": "T06-B44",
+      "start": 1028.42,
+      "end": 1105.61,
+      "title": "Digresión sobre percepciones equivocadas; no se extraen afirmaciones clínicas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B45",
+      "start": 1105.61,
+      "end": 1133.82,
+      "title": "La dificultad de conocer se retoma entre intervenciones breves",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B46",
+      "start": 1133.82,
+      "end": 1151.23,
+      "title": "En la vida diaria usamos información razonable sin tratarla como infalible",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "En la vida diaria usamos información razonable sin tratarla como infalible"
+      ]
+    },
+    {
+      "id": "T06-B47",
+      "start": 1151.23,
+      "end": 1173.91,
+      "title": "Al pisar el suelo y dejar algo en la mesa usamos lo aprendido sin comprobarlo de nuevo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 2,
+      "canonicalHeading": "Cómo Daat construye un mundo lógico",
+      "concept": "T06.sieve",
+      "kind": "contrast",
+      "labels": [
+        "Al pisar el suelo y dejar algo en la mesa usamos lo aprendido sin comprobarlo de nuevo"
+      ]
+    },
+    {
+      "id": "T06-B48",
+      "start": 1173.91,
+      "end": 1202.4,
+      "title": "Una expectativa puede funcionar todos los días y seguir siendo revisable",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "Una expectativa puede funcionar todos los días y seguir siendo revisable"
+      ]
+    },
+    {
+      "id": "T06-B49",
+      "start": 1202.4,
+      "end": 1232.87,
+      "title": "Un dato contrario puede mostrar que la interpretación anterior no bastaba",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 3,
+      "canonicalHeading": "Las vulnerabilidades ocultas dentro de nuestra arquitectura cognitiva",
+      "concept": "T06.revise",
+      "kind": "contrast",
+      "labels": [
+        "Un dato contrario puede mostrar que la interpretación anterior no bastaba"
+      ]
+    },
+    {
+      "id": "T06-B50",
+      "start": 1232.87,
+      "end": 1253.7,
+      "title": "La clase pregunta si hay alguna certeza que no se obtenga por inferencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 6,
+      "canonicalHeading": "Ani b'metziut: La conciencia de existir",
+      "concept": "T08.basis",
+      "kind": "contrast",
+      "labels": [
+        "La clase pregunta si hay alguna certeza que no se obtenga por inferencia"
+      ]
+    },
+    {
+      "id": "T06-B51",
+      "start": 1253.7,
+      "end": 1269.42,
+      "title": "Respuestas del grupo antes de nombrar un ejemplo filosófico",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B52",
+      "start": 1269.42,
       "end": 2651.56,
       "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
       "status": "unreviewed"
