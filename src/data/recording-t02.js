@@ -355,6 +355,13 @@ export const t02Film = {
         "La creación no es solo un momento pasado: sostiene lo que existe ahora"
       ],
       "end": 609.72
+    },
+    {
+      "id": "T02-B26",
+      "start": 609.72,
+      "end": 2614.912,
+      "title": "Resto de la clase: sincronización detallada pendiente",
+      "status": "unreviewed"
     }
   ]
 };
