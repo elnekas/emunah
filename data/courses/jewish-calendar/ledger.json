@@ -8,6 +8,11 @@
   "theme": "sky",
   "resources": [
     {
+      "title": "Torah sources from the Rosh Chodesh class",
+      "description": "Read Exodus, Rashi, the Mishnah, and the other texts discussed in the lesson.",
+      "href": "/courses/jewish-calendar/rosh-chodesh#course-sources"
+    },
+    {
       "title": "Torah sources from the Chanukah class",
       "description": "Read the Hebrew texts and English translations alongside the lesson.",
       "href": "/courses/jewish-calendar/kislev-chanukah#course-sources"
@@ -22,8 +27,7 @@
     {
       "number": 2,
       "title": "Rosh Chodesh: Renewal and the Observer",
-      "lesson": null,
-      "identified": true
+      "lesson": "rosh-chodesh"
     },
     {
       "number": 3,
@@ -118,6 +122,107 @@
   ],
   "lessons": [
     {
+      "id": "rosh-chodesh",
+      "number": 2,
+      "title": "Rosh Chodesh",
+      "subtitle": "The Moon, the Witness, and the Power to Renew",
+      "intro": "Why is a calendar among the first things a people needs? The opening class follows the crescent from the sky to the courtroom, then asks what its return can teach about renewal.",
+      "date": "2026-10-19",
+      "source": "CAL-R001",
+      "duration": 2447.296,
+      "editedDuration": 2173.45,
+      "editStart": 176.55,
+      "cover": "two-clocks",
+      "chapters": [
+        {
+          "conceptId": "CAL-02-new-month-mitzvah",
+          "id": "new-month-mitzvah",
+          "title": "Why begin with a new month?",
+          "start": 242.77,
+          "end": 322.28,
+          "body": "Rashi’s first comment asks why the Torah opens with creation rather than the first commandment addressed to Israel: ‘This month shall be for you.’ The class sets the birth of a people beside the creation of the world. The link between the Exodus and the birth of a people is the teacher’s reading, not a second explanation quoted from Rashi.",
+          "diagram": "first-commandment",
+          "alt": "Two openings, one for the world and one for a people, meet at a calendar threshold.",
+          "citations": [
+            "cal-rashi-genesis-first-command",
+            "cal-exodus-12-2"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/3e058f8e9a148e3c3ce626eeed70267e_rosh-chodesh-new-month-mitzvah.mp3"
+        },
+        {
+          "conceptId": "CAL-02-two-clocks",
+          "id": "two-clocks",
+          "title": "Two clocks have to agree",
+          "start": 538.39,
+          "end": 588.87,
+          "body": "Twelve lunar months are shorter than a solar year by roughly eleven days. The class shows why an additional month is needed in some years: without it, the festivals would drift through the seasons. Pesach staying in spring is the concrete example. The lunar rhythm remains visible without giving up the solar seasons.",
+          "diagram": "two-clocks",
+          "alt": "A row of twelve lunar months leaves a gap against the solar year; an added month in some years realigns Pesach with spring.",
+          "citations": [],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/8724d8c7718f27e73d470358324375af_rosh-chodesh-two-clocks.mp3"
+        },
+        {
+          "conceptId": "CAL-02-witness-and-court",
+          "id": "witness-and-court",
+          "title": "The moon is seen; a month is declared",
+          "start": 627.67,
+          "end": 673.37,
+          "body": "A thin crescent becomes something a witness can describe. Beit Din examines the report before declaring the month. The calendar here does not ignore astronomy; observation, testimony and a public decision each do a different job.",
+          "diagram": "declaring-month",
+          "alt": "The crescent, Beit Din, and the declared date form a three-step chain.",
+          "citations": [
+            "mishnah-rh-2-6-testimony",
+            "mishnah-rh-2-7-declaration"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/8ef3dd8dd4c95b9e19371e14f898bea4_rosh-chodesh-witness-and-court.mp3"
+        },
+        {
+          "conceptId": "CAL-02-count-and-event",
+          "id": "count-and-event",
+          "title": "The count and the day of revelation",
+          "start": 811.64,
+          "end": 866.96,
+          "body": "The Omer moves from a count of forty-nine days to the fiftieth day. The class places that liturgical count alongside the account of the approach to Sinai and Moshe’s extra day. The Talmud preserves a dispute about the sixth or seventh of Sivan; the class develops the seventh-day reading rather than settling the historical calendar for everyone.",
+          "diagram": "count-and-event",
+          "alt": "Two timelines distinguish the Omer count from the different rabbinic readings of the date of revelation.",
+          "citations": [
+            "leviticus-23-16-fifty",
+            "shabbat-87a-2-added-day",
+            "shabbat-86b-5-sinai-dispute"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/62691236f9fa8bb8a2bec0c587fedbf6_rosh-chodesh-count-and-event.mp3"
+        },
+        {
+          "conceptId": "CAL-02-two-luminaries",
+          "id": "two-luminaries",
+          "title": "A crown that cannot be shared",
+          "start": 1263.73,
+          "end": 1324.46,
+          "body": "The class retells the story of the moon objecting that two kings cannot wear one crown. In Chullin, the response is that the moon should diminish itself. The class uses that story to think about waxing and waning and the possibility of renewed light; the spiritual reading is distinct from the text of the story.",
+          "diagram": "two-luminaries",
+          "alt": "Two luminaries share a crown motif, then the moon diminishes while the sun keeps the same visual size.",
+          "citations": [
+            "cal-chullin-60b-luminaries"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/3a46968ab0ab3046f2341f949fbe9d88_rosh-chodesh-two-luminaries.mp3"
+        },
+        {
+          "conceptId": "CAL-02-under-the-moon",
+          "id": "under-the-moon",
+          "title": "Renewal need not begin from nothing",
+          "start": 2197.72,
+          "end": 2308.98,
+          "body": "The class contrasts Shanah, the repeating year, with Chodesh, the month and its association with newness. Kohelet says there is nothing new under the sun. The speaker’s phrase about what can be new ‘under the moon’ is a deliberate teaching contrast, not part of the verse. The practical question is what response can be new when a familiar moment comes around again.",
+          "diagram": "under-the-moon",
+          "alt": "Two turns of the same calendar cycle lead to different choices, illustrating renewal within repetition.",
+          "citations": [
+            "cal-ecclesiastes-1-9"
+          ],
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/2ed8636d81832e9a15470be9c1518e72_rosh-chodesh-under-the-moon.mp3"
+        }
+      ]
+    },
+    {
       "id": "kislev-chanukah",
       "number": 6,
       "title": "Kislev & Chanukah",
@@ -140,7 +245,8 @@
             "megillat-antiochus-10-three-observances",
             "bereshit-rabbah-2-4-horn"
           ],
-          "conceptId": "CAL-06-three-observances"
+          "conceptId": "CAL-06-three-observances",
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/3c10468e1c7f571c8fb8fc271b3d0401_kislev-three-observances.mp3"
         },
         {
           "id": "first-winter",
@@ -153,7 +259,8 @@
           "citations": [
             "avodah-zarah-8a-adam-winter"
           ],
-          "conceptId": "CAL-06-first-winter"
+          "conceptId": "CAL-06-first-winter",
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/4e9be1a4c5e561b214cd88aaf8b797c5_kislev-first-winter.mp3"
         },
         {
           "id": "declaring-month",
@@ -167,7 +274,8 @@
             "mishnah-rh-2-6-testimony",
             "mishnah-rh-2-7-declaration"
           ],
-          "conceptId": "CAL-06-declaring-month"
+          "conceptId": "CAL-06-declaring-month",
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/c0e2c7cea9ce3dfb38e751391ce7c48e_kislev-declaring-month.mp3"
         },
         {
           "id": "light-outward",
@@ -187,7 +295,8 @@
           "art": {
             "url": "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/23124932e_Mikdashfinal.png",
             "alt": "Course illustration of the Beit Hamikdash"
-          }
+          },
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/26f49500c8fca4d4ef3f4b3e612a18d8_kislev-light-outward.mp3"
         },
         {
           "id": "inner-sanctuary",
@@ -202,7 +311,8 @@
           "art": {
             "url": "/visuals/gemini/A14-S06-I01.webp",
             "alt": "In the existing Emunah illustration, a walker pauses and breathes amid a hurried city."
-          }
+          },
+          "clipUrl": "https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/b008cd68dfc4c851e5d512cc0674b9e6_kislev-inner-sanctuary.mp3"
         }
       ]
     }
@@ -219,7 +329,7 @@
         "language": "en",
         "workingTitle": "Rosh Chodesh: Renewal and the Observer",
         "lessonNumber": 2,
-        "status": "identified; private original and rough transcript verified; prepare checked derivative"
+        "status": "published edited teaching; transcript kept in restricted workspace; original preserved"
       }
     ]
   }

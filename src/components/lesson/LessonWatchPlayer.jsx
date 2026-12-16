@@ -8,16 +8,12 @@ const timeLabel = seconds => {
   return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
 };
 
-const offsetFor = clip => Number.isFinite(clip?.source_start_seconds) ? clip.source_start_seconds : 0;
-const boundedClip = clip => Number.isFinite(clip?.source_start_seconds);
-
 const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, language, title }, ref) {
   const es = language === 'es'; const t = (en, sp) => es ? sp : en;
   const element = useRef(null); const current = useRef(0); const command = useRef(0);
   const [index, setIndex] = useState(0); const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0); const [duration, setDuration] = useState(0);
   const pending = useRef(null);
-  const completedBoundary = useRef(false);
   const gesture = useRef(null);
   const cueTrack = useMemo(() => {
     let total = 0;
@@ -42,8 +38,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     const epoch = ++command.current;
     if (reset) {
       audio.pause(); setPlaying(false); setTime(startTime); setDuration(0);
-      pending.current = boundedClip(next.clip) ? offsetFor(next.clip) + startTime : startTime || null;
-      completedBoundary.current = false;
+      pending.current = startTime || null;
       setVisualOverride(null);
       current.current = idx; setIndex(idx);
       if (next.clip) { audio.src = next.clip.clip_url; }
@@ -70,7 +65,7 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     if (playing) { ++command.current; audio.pause(); return; }
     if (done) { playAt(Math.max(0, nextWatchIndex(scenes, -1, false)), true); return; }
     if (!scene.clip) { advance(true); return; }
-    playAt(index, true, audio.ended || completedBoundary.current || audio.getAttribute('src') !== scene.clip.clip_url);
+    playAt(index, true, audio.ended || audio.getAttribute('src') !== scene.clip.clip_url);
   };
   useEffect(() => {
     const warm = scenes.slice(index, index + 3).flatMap(item => [item.image?.url, item.diagram?.diagram_url]).filter(Boolean);
@@ -91,8 +86,8 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
     if (idx < 0) return;
     const local = at - cueTrack.starts[idx];
     if (idx === current.current && element.current.readyState >= 1 && !done) {
-      const seek = Math.min(local, scenes[idx].clip.duration_seconds || element.current.duration);
-      element.current.currentTime = Math.min(element.current.duration, offsetFor(scenes[idx].clip) + seek); setTime(seek);
+      const seek = Math.min(local, element.current.duration);
+      element.current.currentTime = seek; setTime(seek);
     } else playAt(idx, playing, true, local);
   };
   const state = done ? t('End of lesson', 'Fin de la lección') :
@@ -138,22 +133,10 @@ const LessonWatchPlayer = forwardRef(function LessonWatchPlayer({ scenes, langua
       </div>
       {/* No timing-aligned caption track is available. The lesson text is labeled above. */}
       <audio ref={element} preload="metadata" onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)} onTimeUpdate={e => {
-          if (pending.current != null || e.currentTarget.seeking || completedBoundary.current) return;
-          const audio=e.currentTarget, clip=scenes[current.current]?.clip;
-          const local=Math.max(0,audio.currentTime-offsetFor(clip));
-          if (boundedClip(clip)&&local>=clip.duration_seconds) {
-            completedBoundary.current=true;
-            const wasPlaying=!audio.paused;
-            audio.pause();
-            setTime(clip.duration_seconds);
-            if(wasPlaying) advance(true);
-          } else setTime(local);
-        }}
+        onPause={() => setPlaying(false)} onTimeUpdate={e => { if (pending.current == null) setTime(e.currentTarget.currentTime); }}
         onLoadedMetadata={e => {
           const audio = e.currentTarget;
-          const clip=scenes[current.current]?.clip;
-          setDuration(boundedClip(clip) ? clip.duration_seconds : audio.duration);
+          setDuration(audio.duration);
           if (pending.current != null) {
             audio.currentTime = Math.min(pending.current, audio.duration);
             pending.current = null;

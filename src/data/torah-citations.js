@@ -1,6 +1,11 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "cal-rashi-genesis-first-command": {"ref": "Rashi on Genesis 1:1:1", "url": "https://www.sefaria.org/Rashi_on_Genesis.1.1.1", "he": "לא היה צריך להתחיל את התורה אלא מהחדש הזה לכם, שהיא מצוה ראשונה שנצטוו בה ישראל", "en": "The Torah could have begun with ‘This month shall be for you,’ the first commandment given to Israel."},
+  "cal-exodus-12-2": {"ref": "Exodus 12:2", "url": "https://www.sefaria.org/Exodus.12.2", "he": "החדש הזה לכם ראש חדשים ראשון הוא לכם לחדשי השנה", "en": "This month shall be for you the beginning of months; it shall be the first of the months of the year."},
+  "cal-chullin-60b-luminaries": {"ref": "Chullin 60b:2", "url": "https://www.sefaria.org/Chullin.60b.2", "he": "אפשר לשני מלכים שישתמשו בכתר אחד? אמר לה: לכי ומעטי את עצמך.", "en": "Can two kings use one crown? He said to her: Go and make yourself smaller."},
+  "cal-ecclesiastes-1-9": {"ref": "Ecclesiastes 1:9", "url": "https://www.sefaria.org/Ecclesiastes.1.9", "he": "ואין כל חדש תחת השמש", "en": "There is nothing new under the sun."},
+
   "proverbs-27-19-water": {"ref": "Proverbs 27:19", "url": "https://www.sefaria.org/Proverbs.27.19", "he": "כמים הפנים לפנים כן לב האדם לאדם", "en": "As in water face answers to face, so the human heart answers to another.", "es": "Como en el agua un rostro responde a otro, así el corazón de una persona a otra."},
   "numbers-13-33-grasshoppers": {"ref": "Numbers 13:33", "url": "https://www.sefaria.org/Numbers.13.33", "he": "ונהי בעינינו כחגבים וכן היינו בעיניהם", "en": "We were like grasshoppers in our own eyes, and so we were in their eyes.", "es": "Éramos como saltamontes a nuestros propios ojos, y así éramos a sus ojos."},
   "kiddushin-31a-11-obligation": {"ref":"Kiddushin 31a:11","url":"https://www.sefaria.org/Kiddushin.31a.11","he":"גדול מצווה ועושה ממי שאינו מצווה ועושה","en":"Greater is one who is commanded and acts than one who is not commanded and acts.","es":"Es mayor quien cumple estando obligado que quien cumple sin estar obligado."},
@@ -669,6 +674,16 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id": "cal-rashi-genesis-first-command", "sourceKey": "CAL-R001", "at": 242.77, "lessonKeys": [], "notes": {"en": "Rashi asks why the Torah begins with creation rather than this command. The birth-of-a-people comparison is the teacher’s interpretation."}},
+  {"id": "cal-exodus-12-2", "sourceKey": "CAL-R001", "at": 269.51, "lessonKeys": []},
+  {"id": "cal-chullin-60b-luminaries", "sourceKey": "CAL-R001", "at": 1278.89, "lessonKeys": [], "notes": {"en": "The story is recognizable here; the speaker calls it a midrash without naming Chullin. The light-as-renewal teaching is an application."}},
+  {"id": "cal-ecclesiastes-1-9", "sourceKey": "CAL-R001", "at": 2296.85, "lessonKeys": [], "notes": {"en": "The contrast with renewal ‘under the moon’ is the teacher’s own phrase, not part of the verse."}},
+  {"id": "mishnah-rh-2-6-testimony", "sourceKey": "CAL-R001", "at": 635.17, "lessonKeys": []},
+  {"id": "mishnah-rh-2-7-declaration", "sourceKey": "CAL-R001", "at": 658.31, "lessonKeys": []},
+  {"id": "leviticus-23-16-fifty", "sourceKey": "CAL-R001", "at": 815.96, "lessonKeys": []},
+  {"id": "shabbat-87a-2-added-day", "sourceKey": "CAL-R001", "at": 850.7, "lessonKeys": []},
+  {"id": "shabbat-86b-5-sinai-dispute", "sourceKey": "CAL-R001", "at": 844.88, "lessonKeys": [], "parallel": true, "notes": {"en": "The passage records both the sixth and seventh; the speaker develops the seventh-day reading."}},
+
   {"id": "ramchal-derekh-hashem-creator-1", "sourceKey": "T06", "at": 635.4, "lessonKeys": ["A01"], "notes": {"en": "The class says the verbs in Spanish as ‘know and have emunah.’ The Hebrew text has ‘have emunah and know.’ The class’s argument is that both refer to the same point.", "es": "La clase enuncia los verbos en español como «saber y tener emuná». El hebreo dice «tener emuná y saber». La clase trabaja que ambos se refieren al mismo punto."}},
   {"id": "proverbs-27-19-water", "sourceKey": "T08", "at": 1413.78, "lessonKeys": ["A18"], "notes": {"en": "The speaker distinguishes the verse from the added gloss ‘it reflects you.’", "es": "El maestro distingue el versículo de la glosa añadida «te refleja»."}},
   {"id": "numbers-13-33-grasshoppers", "sourceKey": "T08", "at": 1370.41, "lessonKeys": ["A18"], "notes": {"en": "The class uses the order of the report to explore self-image. The second clause is part of the spies’ report, not independent confirmation.", "es": "La clase usa el orden del relato para explorar la autoimagen. La segunda cláusula es parte del informe de los exploradores, no una confirmación independiente."}},

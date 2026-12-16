@@ -7,9 +7,8 @@ export const originalAudio=source=>'/functions/publicClassAudio?source='+encodeU
 export function courseScene(chapter,lesson) {
   return {heading:chapter.title,body:chapter.body,image:chapter.art||null,cues:[{at:0,view:'diagram'}],
     diagram:{diagram_url:courseDiagram(chapter),diagram_caption:chapter.alt},
-    clip:lesson.source&&Number.isFinite(chapter.start)&&chapter.end>chapter.start?{
-      clip_url:originalAudio(lesson.source)+'&section='+encodeURIComponent(chapter.id),
-      source_start_seconds:chapter.start,duration_seconds:chapter.end-chapter.start
+    clip:chapter.clipUrl&&Number.isFinite(chapter.start)&&chapter.end>chapter.start?{
+      clip_url:chapter.clipUrl,duration_seconds:chapter.end-chapter.start
     }:null};
 }
 export function courseWatchRows(course,lesson) {

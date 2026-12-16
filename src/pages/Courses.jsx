@@ -59,15 +59,14 @@ function CourseHome({course}){
         <span>{t('Class','Clase')} {lead(lesson.number)}</span><h3>{lesson.title}</h3><p>{lesson.subtitle}</p><b>{t('Read & watch','Leer y ver')} <ArrowRight size={16}/></b></Link>)}</div>:<p>El atlas ya se puede explorar. Las lecciones aparecerán a medida que se incorporen las clases en español.</p>}
     </section>
     <section id="classes" className="course-section"><h2>{t('Class recordings','Grabaciones de las clases')}</h2>
-      {course.lessons.filter(l=>l.source).length?<ul className="course-resources">{course.lessons.filter(l=>l.source).map(l=><li key={l.id}><Link to={coursePath(course.id,l.id)+'?watch=class'}>{l.title} <ArrowRight size={15}/></Link><p>{fmt(l.date,course.language)} · {Math.round(l.duration/60)} min · {t('Original class with selected visuals','Clase original con visuales seleccionados')}</p></li>)}</ul>:<p>Las grabaciones verificadas se añadirán aquí con su visor en el orden de la clase.</p>}
-      {course.id==='jewish-calendar'&&<p className="course-note">The October 19 opening class on Rosh Chodesh has been identified; its recording is not yet published here.</p>}
+      {course.lessons.filter(l=>l.source).length?<ul className="course-resources">{course.lessons.filter(l=>l.source).map(l=><li key={l.id}><Link to={coursePath(course.id,l.id)+'?watch=class'}>{l.title} <ArrowRight size={15}/></Link><p>{fmt(l.date,course.language)} · {Math.round((l.editedDuration||l.duration)/60)} min · {l.editedDuration?t('Edited class with selected visuals','Clase editada con visuales seleccionados'):t('Original class with selected visuals','Clase original con visuales seleccionados')}</p></li>)}</ul>:<p>Las grabaciones verificadas se añadirán aquí con su visor en el orden de la clase.</p>}
     </section>
     <ResourceCards course={course}/>
   </>;
 }
 function CourseLesson({course,lesson}){
   const es=course.language==='es',t=(a,b)=>tr(es,a,b), [params]=useSearchParams();
-  const rawTime=params.get('t'), requested=params.get('watch')==='class'?0:rawTime!==null&&/^\d{1,5}(\.\d{1,3})?$/.test(rawTime)?Number(rawTime):null;
+  const rawTime=params.get('t'), requested=params.get('watch')==='class'?(lesson.editStart??0):rawTime!==null&&/^\d{1,5}(\.\d{1,3})?$/.test(rawTime)?Number(rawTime):null;
   const [legacy,setLegacy]=useState(()=>new Map());
   useEffect(()=>{if(!lesson.source)return;let stop=false;
     base44.entities.LessonContent.filter({course_key:'emunah-main',publication_status:'published'},'lesson_number',200)
@@ -94,7 +93,7 @@ function CourseLesson({course,lesson}){
         {lesson.chapters.map((ch,i)=><a key={ch.id} href={'#'+ch.id}><span>{lead(i+1)}</span>{ch.title}</a>)}</nav>
       {lesson.chapters.map((ch,i)=><article className="course-chapter" key={ch.id} id={ch.id}>
         <div><span className="course-overline">{t('Concept','Concepto')} {lead(i+1)}</span><h2>{ch.title}</h2><p>{ch.body}</p>
-          {lesson.source&&Number.isFinite(ch.start)&&<Link to={path+'?t='+ch.start}>{t('Jump to the original class','Ir a la grabación')} · {torahTime(ch.start)} <ArrowRight size={15}/></Link>}</div>
+          {lesson.source&&Number.isFinite(ch.start)&&<Link to={path+'?t='+ch.start}>{t('Jump to the class recording','Ir a la grabación')} · {torahTime(ch.start-(lesson.editStart||0))} <ArrowRight size={15}/></Link>}</div>
         <div>{ch.diagram&&<img src={courseDiagram(ch)} alt={ch.alt} loading={i===0?'eager':'lazy'} decoding="async"/>}
           {ch.art&&<details className="course-chapter-art"><summary>{t('View illustration','Ver ilustración')}</summary><img src={ch.art.url} alt={ch.art.alt} loading="lazy"/></details>}</div>
       </article>)}
@@ -105,7 +104,7 @@ function CourseLesson({course,lesson}){
         <h3><a href={x.url} target="_blank" rel="noopener noreferrer">{x.ref}</a></h3>
         <blockquote><p lang="he" dir="rtl">{x.he}</p><p>{x[course.language]}</p></blockquote>
         {x.notes?.[course.language]&&<p className="course-note">{x.notes[course.language]}</p>}
-        {Number.isFinite(x.at)&&<Link to={path+'?t='+x.at}>{t('Watch at','Ver en')} {torahTime(x.at)}</Link>}
+        {Number.isFinite(x.at)&&<Link to={path+'?t='+x.at}>{t('Watch at','Ver en')} {torahTime(x.at-(lesson.editStart||0))}</Link>}
       </article>)}</div></section>}
   </>;
 }

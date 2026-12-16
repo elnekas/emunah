@@ -24,5 +24,1142 @@
     "language": "es",
     "verified": "source ID and date",
     "conceptIdFormat": "PAR-<portion>-<teaching-key>"
-  }
+  },
+  "atlasStatus": "supplied course map; classes and interpretations await recording/source review",
+  "plannedParshiyot": [
+    {
+      "portion": 1,
+      "key": "PAR-01",
+      "title": "Bereishit",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-01-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-01-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-01-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 2,
+      "key": "PAR-02",
+      "title": "Noach",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-02-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-02-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-02-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 3,
+      "key": "PAR-03",
+      "title": "Lech Lecha",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-03-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-03-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-03-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 4,
+      "key": "PAR-04",
+      "title": "Vayera",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-04-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-04-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-04-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 5,
+      "key": "PAR-05",
+      "title": "Chayei Sarah",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-05-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-05-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-05-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 6,
+      "key": "PAR-06",
+      "title": "Toldot",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-06-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-06-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-06-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 7,
+      "key": "PAR-07",
+      "title": "Vayetzei",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-07-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-07-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-07-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 8,
+      "key": "PAR-08",
+      "title": "Vayishlach",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-08-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-08-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-08-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 9,
+      "key": "PAR-09",
+      "title": "Vayeshev",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-09-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-09-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-09-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 10,
+      "key": "PAR-10",
+      "title": "Miketz",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-10-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-10-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-10-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 11,
+      "key": "PAR-11",
+      "title": "Vayigash",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-11-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-11-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-11-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 12,
+      "key": "PAR-12",
+      "title": "Vayechi",
+      "book": "bereishit",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-12-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-12-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-12-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 13,
+      "key": "PAR-13",
+      "title": "Shemot",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-13-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-13-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-13-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 14,
+      "key": "PAR-14",
+      "title": "Va'era",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-14-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-14-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-14-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 15,
+      "key": "PAR-15",
+      "title": "Bo",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-15-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-15-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-15-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 16,
+      "key": "PAR-16",
+      "title": "Beshalach",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-16-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-16-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-16-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 17,
+      "key": "PAR-17",
+      "title": "Yitro",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-17-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-17-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-17-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 18,
+      "key": "PAR-18",
+      "title": "Mishpatim",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-18-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-18-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-18-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 19,
+      "key": "PAR-19",
+      "title": "Terumah",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-19-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-19-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-19-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 20,
+      "key": "PAR-20",
+      "title": "Tetzaveh",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-20-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-20-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-20-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 21,
+      "key": "PAR-21",
+      "title": "Ki Tisa",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-21-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-21-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-21-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 22,
+      "key": "PAR-22",
+      "title": "Vayakhel",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-22-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-22-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-22-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 23,
+      "key": "PAR-23",
+      "title": "Pekudei",
+      "book": "shemot",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-23-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-23-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-23-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 24,
+      "key": "PAR-24",
+      "title": "Vayikra",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-24-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-24-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-24-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 25,
+      "key": "PAR-25",
+      "title": "Tzav",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-25-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-25-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-25-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 26,
+      "key": "PAR-26",
+      "title": "Shemini",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-26-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-26-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-26-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 27,
+      "key": "PAR-27",
+      "title": "Tazria",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-27-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-27-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-27-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 28,
+      "key": "PAR-28",
+      "title": "Metzora",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-28-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-28-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-28-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 29,
+      "key": "PAR-29",
+      "title": "Acharei Mot",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-29-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-29-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-29-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 30,
+      "key": "PAR-30",
+      "title": "Kedoshim",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-30-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-30-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-30-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 31,
+      "key": "PAR-31",
+      "title": "Emor",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-31-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-31-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-31-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 32,
+      "key": "PAR-32",
+      "title": "Behar",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-32-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-32-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-32-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 33,
+      "key": "PAR-33",
+      "title": "Bechukotai",
+      "book": "vayikra",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-33-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-33-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-33-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 34,
+      "key": "PAR-34",
+      "title": "Bamidbar",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-34-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-34-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-34-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 35,
+      "key": "PAR-35",
+      "title": "Naso",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-35-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-35-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-35-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 36,
+      "key": "PAR-36",
+      "title": "Behaalotcha",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-36-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-36-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-36-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 37,
+      "key": "PAR-37",
+      "title": "Shlach",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-37-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-37-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-37-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 38,
+      "key": "PAR-38",
+      "title": "Korach",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-38-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-38-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-38-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 39,
+      "key": "PAR-39",
+      "title": "Chukat",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-39-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-39-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-39-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 40,
+      "key": "PAR-40",
+      "title": "Balak",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-40-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-40-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-40-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 41,
+      "key": "PAR-41",
+      "title": "Pinchas",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-41-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-41-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-41-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 42,
+      "key": "PAR-42",
+      "title": "Matot",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-42-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-42-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-42-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 43,
+      "key": "PAR-43",
+      "title": "Masei",
+      "book": "bamidbar",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-43-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-43-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-43-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 44,
+      "key": "PAR-44",
+      "title": "Devarim",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-44-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-44-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-44-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 45,
+      "key": "PAR-45",
+      "title": "Va'etchanan",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-45-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-45-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-45-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 46,
+      "key": "PAR-46",
+      "title": "Ekev",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-46-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-46-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-46-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 47,
+      "key": "PAR-47",
+      "title": "Re'eh",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-47-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-47-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-47-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 48,
+      "key": "PAR-48",
+      "title": "Shoftim",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-48-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-48-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-48-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 49,
+      "key": "PAR-49",
+      "title": "Ki Teitzei",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-49-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-49-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-49-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 50,
+      "key": "PAR-50",
+      "title": "Ki Tavo",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-50-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-50-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-50-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 51,
+      "key": "PAR-51",
+      "title": "Nitzavim",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-51-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-51-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-51-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 52,
+      "key": "PAR-52",
+      "title": "Vayelech",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-52-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-52-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-52-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 53,
+      "key": "PAR-53",
+      "title": "Ha'azinu",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-53-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-53-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-53-self",
+          "perspective": "self"
+        }
+      ]
+    },
+    {
+      "portion": 54,
+      "key": "PAR-54",
+      "title": "Vezot Haberachah",
+      "book": "devarim",
+      "status": "map only",
+      "concepts": [
+        {
+          "key": "PAR-54-narrative",
+          "perspective": "narrative"
+        },
+        {
+          "key": "PAR-54-world",
+          "perspective": "world"
+        },
+        {
+          "key": "PAR-54-self",
+          "perspective": "self"
+        }
+      ]
+    }
+  ]
 }
