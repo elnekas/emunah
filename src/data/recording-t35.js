@@ -2,7 +2,6 @@ export const t35Film = {
   "sourceKey": "T35",
   "language": "es",
   "duration": 1838.058667,
-  "reviewedThrough": 1197.2,
   "beats": [
     {
       "id": "T35-B01",
@@ -603,10 +602,409 @@ export const t35Film = {
       ]
     },
     {
-      "id": "T35-tail",
+      "id": "T35-B39",
       "start": 1197.2,
+      "end": 1207.35,
+      "title": "Que exista una opción no responde si nos hace bien",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Que exista una opción no responde si nos hace bien"
+      ]
+    },
+    {
+      "id": "T35-B40",
+      "start": 1207.35,
+      "end": 1222.27,
+      "title": "Antes de aceptar el sí o el no, preguntar de dónde sale la reacción",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 6,
+      "canonicalHeading": "Identificando la voz antes de la elección",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Antes de aceptar el sí o el no, preguntar de dónde sale la reacción"
+      ]
+    },
+    {
+      "id": "T35-B41",
+      "start": 1222.27,
+      "end": 1246.77,
+      "title": "Una primera reacción puede venir de una defensa aprendida",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Una primera reacción puede venir de una defensa aprendida"
+      ]
+    },
+    {
+      "id": "T35-B42",
+      "start": 1246.77,
+      "end": 1268.37,
+      "title": "Anticipar el fracaso puede hacer que un reto valioso parezca indeseable",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 6,
+      "canonicalHeading": "Identificando la voz antes de la elección",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Anticipar el fracaso puede hacer que un reto valioso parezca indeseable"
+      ]
+    },
+    {
+      "id": "T35-B43",
+      "start": 1268.37,
+      "end": 1294.28,
+      "title": "Una alarma interna puede sonar aunque no corresponda a esta situación",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Una alarma interna puede sonar aunque no corresponda a esta situación"
+      ]
+    },
+    {
+      "id": "T35-B44",
+      "start": 1294.28,
+      "end": 1328.15,
+      "title": "Comprobar una posibilidad y evaluar cómo nos afecta requieren preguntas distintas",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Comprobar una posibilidad y evaluar cómo nos afecta requieren preguntas distintas"
+      ]
+    },
+    {
+      "id": "T35-B45",
+      "start": 1328.15,
+      "end": 1352.53,
+      "title": "Una persona de confianza puede ayudar a contrastar los hechos",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 8,
+      "canonicalHeading": "El santuario de la pausa",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Una persona de confianza puede ayudar a contrastar los hechos"
+      ]
+    },
+    {
+      "id": "T35-B46",
+      "start": 1352.53,
+      "end": 1373.35,
+      "title": "Otra persona puede contrastar la realidad, pero no decidir por ti qué te importa",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Otra persona puede contrastar la realidad, pero no decidir por ti qué te importa"
+      ]
+    },
+    {
+      "id": "T35-B47",
+      "start": 1373.35,
+      "end": 1390.12,
+      "title": "Una mirada imparcial puede ayudar a descubrir en qué punto te trabas",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 8,
+      "canonicalHeading": "El santuario de la pausa",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Una mirada imparcial puede ayudar a descubrir en qué punto te trabas"
+      ]
+    },
+    {
+      "id": "T35-B48",
+      "start": 1390.12,
+      "end": 1415.99,
+      "title": "Alusión personal: no se generaliza ni se acompaña con un diagrama",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T35-B49",
+      "start": 1415.99,
+      "end": 1430.49,
+      "title": "Notar hacia dónde te inclinas es distinto de entender por qué",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 6,
+      "canonicalHeading": "Identificando la voz antes de la elección",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Notar hacia dónde te inclinas es distinto de entender por qué"
+      ]
+    },
+    {
+      "id": "T35-B50",
+      "start": 1430.49,
+      "end": 1449.36,
+      "title": "Que una opción sea la más fácil no hace que sea la que de verdad quieres",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 6,
+      "canonicalHeading": "Identificando la voz antes de la elección",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Que una opción sea la más fácil no hace que sea la que de verdad quieres"
+      ]
+    },
+    {
+      "id": "T35-B51",
+      "start": 1449.36,
+      "end": 1472.86,
+      "title": "Separar la preferencia de la defensa que intenta decidir por ti",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Separar la preferencia de la defensa que intenta decidir por ti"
+      ]
+    },
+    {
+      "id": "T35-B52",
+      "start": 1472.86,
+      "end": 1495.24,
+      "title": "Tercera pregunta: aunque sea real y me importe, ¿puedo hacerlo ahora?",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Tercera pregunta: aunque sea real y me importe, ¿puedo hacerlo ahora?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B53",
+      "start": 1495.24,
+      "end": 1522.42,
+      "title": "Estudiar física puede ser real y atractivo sin encajar con la vida actual",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.physics",
+      "kind": "contrast",
+      "labels": [
+        "Estudiar física puede ser real y atractivo sin encajar con la vida actual"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B54",
+      "start": 1522.42,
+      "end": 1552.16,
+      "title": "Tiempo, dinero y responsabilidades cambian lo que cabe hoy",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.physics",
+      "kind": "contrast",
+      "labels": [
+        "Tiempo, dinero y responsabilidades cambian lo que cabe hoy"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B55",
+      "start": 1552.16,
+      "end": 1566.4,
+      "title": "Primero: ¿la opción existe de verdad?",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Primero: ¿la opción existe de verdad?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B56",
+      "start": 1566.4,
+      "end": 1587.57,
+      "title": "Después: ¿me hace bien o responde a un miedo automático?",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Después: ¿me hace bien o responde a un miedo automático?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B57",
+      "start": 1587.57,
+      "end": 1610.37,
+      "title": "Por último: ¿tengo los medios para hacerlo ahora?",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Por último: ¿tengo los medios para hacerlo ahora?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B58",
+      "start": 1610.37,
+      "end": 1658.11,
+      "title": "El costo de una decisión también puede afectar vínculos, no solo el presupuesto",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "El costo de una decisión también puede afectar vínculos, no solo el presupuesto"
+      ]
+    },
+    {
+      "id": "T35-B59",
+      "start": 1658.11,
+      "end": 1681.56,
+      "title": "Intercambio sobre una situación particular; sin resumen personal",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T35-B60",
+      "start": 1681.56,
+      "end": 1694.87,
+      "title": "Mirar desde fuera antes de dejar que una sola voz decida",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Mirar desde fuera antes de dejar que una sola voz decida"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B61",
+      "start": 1694.87,
+      "end": 1724.67,
+      "title": "Realidad, corazón y medios responden tres preguntas distintas",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.three",
+      "kind": "contrast",
+      "labels": [
+        "Realidad, corazón y medios responden tres preguntas distintas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T35-B62",
+      "start": 1724.67,
+      "end": 1742.58,
+      "title": "Preguntas superpuestas antes del ejemplo de los boletos",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T35-B63",
+      "start": 1742.58,
+      "end": 1794.23,
+      "title": "Un boleto puede existir y resultar atractivo, pero quedar fuera del presupuesto",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 7,
+      "canonicalHeading": "Navegando el coro de demandas en conflicto",
+      "concept": "T35.core",
+      "kind": "contrast",
+      "labels": [
+        "Un boleto puede existir y resultar atractivo, pero quedar fuera del presupuesto"
+      ]
+    },
+    {
+      "id": "T35-B64",
+      "start": 1794.23,
       "end": 1838.058667,
-      "title": "Último tramo: sincronización detallada pendiente",
+      "title": "Conversación final sin un nuevo punto de enseñanza claro",
       "status": "unreviewed"
     }
   ]
