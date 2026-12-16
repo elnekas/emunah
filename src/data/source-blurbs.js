@@ -3,7 +3,7 @@ export const sourceBlurbs = {
   "T01": "Introduces the language of emunah and neshama, tests what it means for Hashem to be present everywhere, and asks how prayer changes the person praying.",
   "T02": "Starts with what it means for Hashem to lack nothing, then asks why people still pray and how to think about divine presence beyond space and time.",
   "T03": "Revisits why prayer matters if Hashem lacks nothing, how the Creator relates to the created world, and what the Torah’s blueprint means for personal growth.",
-  "T04": "Uses how we see and think to distinguish proof from direct awareness, then asks what our dependence on Hashem does and does not imply.",
+  "T04": "A longer audio version of the Spanish class on daat and emunah (T06), with an extended closing explanation of bitajón, or trust.",
   "T05": "Uses the example of keeping a boundary around food to explore freedom and strength, then connects perfect divine choice with the human work of prayer.",
   "T06": "Sets reasoning and sensory evidence alongside direct awareness of existence, and uses an imagined world to distinguish a creation from its maker.",
   "T07": "Reviews emunah as awareness, creation’s dependence on Hashem, and why human choice and divine knowledge need not compete on a single timeline.",
