@@ -2,7 +2,7 @@ export const t36Film = {
   "sourceKey": "T36",
   "language": "es",
   "duration": 3039.424,
-  "reviewedThrough": 1022.1,
+  "reviewedThrough": 1726.48,
   "beats": [
     {
       "id": "T36-B01",
@@ -562,8 +562,618 @@ export const t36Film = {
       ]
     },
     {
-      "id": "T36-tail",
+      "id": "T36-B34",
       "start": 1022.1,
+      "end": 1052.6,
+      "title": "Encontrar a quién culpar no es lo mismo que encontrar qué hacer",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Encontrar a quién culpar no es lo mismo que encontrar qué hacer"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B35",
+      "start": 1052.6,
+      "end": 1070.08,
+      "title": "La culpa puede detenerse en uno mismo o en otro sin abrir una salida",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "La culpa puede detenerse en uno mismo o en otro sin abrir una salida"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B36",
+      "start": 1070.08,
+      "end": 1101.48,
+      "title": "«Así soy» puede convertir la culpa en una condena sin margen de cambio",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "«Así soy» puede convertir la culpa en una condena sin margen de cambio"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B37",
+      "start": 1101.48,
+      "end": 1129.36,
+      "title": "Una pregunta del grupo distingue la falta real del dolor de sentirse atacado",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.pain",
+      "kind": "contrast",
+      "labels": [
+        "Una pregunta del grupo distingue la falta real del dolor de sentirse atacado"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B38",
+      "start": 1129.36,
+      "end": 1150.8,
+      "title": "Reconocer el daño y recuperar margen de acción son tareas distintas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer el daño y recuperar margen de acción son tareas distintas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B39",
+      "start": 1150.8,
+      "end": 1175.66,
+      "title": "Sentirse sin opciones no demuestra que no haya ninguna",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Sentirse sin opciones no demuestra que no haya ninguna"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B40",
+      "start": 1175.66,
+      "end": 1194.12,
+      "title": "Quedar paralizado no es necesariamente una elección consciente",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Quedar paralizado no es necesariamente una elección consciente"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B41",
+      "start": 1194.12,
+      "end": 1204.62,
+      "title": "Una salida empieza por ver qué herramientas tenemos y cuáles faltan",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Una salida empieza por ver qué herramientas tenemos y cuáles faltan"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B42",
+      "start": 1204.62,
+      "end": 1221.58,
+      "title": "Puedo reconocer un error o un límite sin definirme por él",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Puedo reconocer un error o un límite sin definirme por él"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B43",
+      "start": 1221.58,
+      "end": 1226.54,
+      "title": "Que alguien pueda ayudar no significa que pueda dar mi paso por mí",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.help",
+      "kind": "contrast",
+      "labels": [
+        "Que alguien pueda ayudar no significa que pueda dar mi paso por mí"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B44",
+      "start": 1226.54,
+      "end": 1242.7,
+      "title": "El mismo contraste aparece en la crianza, la pareja y el trabajo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "El mismo contraste aparece en la crianza, la pareja y el trabajo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B45",
+      "start": 1242.7,
+      "end": 1272.86,
+      "title": "Responsabilidad práctica: reconocer la limitación y decidir un paso",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Responsabilidad práctica: reconocer la limitación y decidir un paso"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B46",
+      "start": 1272.86,
+      "end": 1355.91,
+      "title": "Ejemplo personal de acompañamiento; se conserva sin convertirlo en consejo clínico",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T36-B47",
+      "start": 1355.91,
+      "end": 1362.46,
+      "title": "La ayuda y la búsqueda de una salida pueden ir juntas",
+      "status": "mapped",
+      "lesson": "A13",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura de la confianza: estrategia, esfuerzo y oración",
+      "concept": "T36.help",
+      "kind": "contrast",
+      "labels": [
+        "La ayuda y la búsqueda de una salida pueden ir juntas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B48",
+      "start": 1362.46,
+      "end": 1374.42,
+      "title": "La conversación con Hashem puede empezar con un enojo honesto",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 8,
+      "canonicalHeading": "Validating Experience in Prayer",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "La conversación con Hashem puede empezar con un enojo honesto"
+      ]
+    },
+    {
+      "id": "T36-B49",
+      "start": 1374.42,
+      "end": 1391.57,
+      "title": "No hace falta negar lo difícil para empezar a buscar opciones",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "No hace falta negar lo difícil para empezar a buscar opciones"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B50",
+      "start": 1391.57,
+      "end": 1412.93,
+      "title": "Buscar una salida no garantiza encontrarla; sí permite poner opciones a prueba",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Buscar una salida no garantiza encontrarla; sí permite poner opciones a prueba"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B51",
+      "start": 1412.93,
+      "end": 1433.34,
+      "title": "Ahora la clase distingue la responsabilidad de quien habla de la de quien responde",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Ahora la clase distingue la responsabilidad de quien habla de la de quien responde"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B52",
+      "start": 1433.34,
+      "end": 1454.8,
+      "title": "Hay un margen entre oír un insulto y tomarlo como definición de uno mismo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Hay un margen entre oír un insulto y tomarlo como definición de uno mismo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B53",
+      "start": 1454.8,
+      "end": 1489.45,
+      "title": "La maestra puede entender el contexto sin tomar la provocación como un veredicto",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "La maestra puede entender el contexto sin tomar la provocación como un veredicto"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B54",
+      "start": 1489.45,
+      "end": 1517,
+      "title": "Con una persona cercana, la misma distancia puede costar más",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Con una persona cercana, la misma distancia puede costar más"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B55",
+      "start": 1517,
+      "end": 1538.03,
+      "title": "La capacidad de elegir cómo responder no borra el efecto de lo que se dijo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "La capacidad de elegir cómo responder no borra el efecto de lo que se dijo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B56",
+      "start": 1538.03,
+      "end": 1563.21,
+      "title": "Que otro pueda regular su respuesta no me exime de cuidar cómo le hablo",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Que otro pueda regular su respuesta no me exime de cuidar cómo le hablo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B57",
+      "start": 1563.21,
+      "end": 1590.43,
+      "title": "Cuidar mis palabras y trabajar mi respuesta son dos responsabilidades a la vez",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Cuidar mis palabras y trabajar mi respuesta son dos responsabilidades a la vez"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B58",
+      "start": 1590.43,
+      "end": 1614.82,
+      "title": "No podemos dar por sentada la capacidad del otro para recibir lo que decimos",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "No podemos dar por sentada la capacidad del otro para recibir lo que decimos"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B59",
+      "start": 1614.82,
+      "end": 1645.15,
+      "title": "Entender el límite del otro puede abrir espacio antes de responder",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.two",
+      "kind": "contrast",
+      "labels": [
+        "Entender el límite del otro puede abrir espacio antes de responder"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B60",
+      "start": 1645.15,
+      "end": 1673.18,
+      "title": "La clase propone observar cómo un recuerdo puede teñir el estado de ánimo",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 8,
+      "canonicalHeading": "Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza",
+      "concept": "T36.loop",
+      "kind": "contrast",
+      "labels": [
+        "La clase propone observar cómo un recuerdo puede teñir el estado de ánimo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B61",
+      "start": 1673.18,
+      "end": 1695.33,
+      "title": "Otro recuerdo puede cambiar el foco, aunque no de inmediato ni a voluntad",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 8,
+      "canonicalHeading": "Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza",
+      "concept": "T36.loop",
+      "kind": "contrast",
+      "labels": [
+        "Otro recuerdo puede cambiar el foco, aunque no de inmediato ni a voluntad"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B62",
+      "start": 1695.33,
+      "end": 1715.54,
+      "title": "Los pensamientos influyen en las emociones y también reciben su influencia",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 6,
+      "canonicalHeading": "Desorden de abajo hacia arriba: Reacción, Emoción y Excusas Intelectuales",
+      "concept": "T36.loop",
+      "kind": "contrast",
+      "labels": [
+        "Los pensamientos influyen en las emociones y también reciben su influencia"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B63",
+      "start": 1715.54,
+      "end": 1726.48,
+      "title": "Un ciclo puede reforzarse; observarlo permite buscar dónde intervenir",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 8,
+      "canonicalHeading": "Escuchar los estratos inferiores: Pasar de la reacción a la gobernanza",
+      "concept": "T36.loop",
+      "kind": "contrast",
+      "labels": [
+        "Un ciclo puede reforzarse; observarlo permite buscar dónde intervenir"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-tail",
+      "start": 1726.48,
       "end": 3039.424,
       "title": "Resto de la clase: sincronización detallada pendiente",
       "status": "unreviewed"
