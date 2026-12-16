@@ -134,7 +134,7 @@ export const t02Film = {
     {
       "id": "T02-B10",
       "start": 234.26,
-      "title": "Una piedra imposible de mover: ¿qué presupone la pregunta?",
+      "title": "Dos preguntas de apertura: la piedra y el conocimiento previo",
       "status": "mapped",
       "lesson": "A03",
       "ordinal": 3,
@@ -142,22 +142,7 @@ export const t02Film = {
       "concept": "T02.stone",
       "kind": "contrast",
       "labels": [
-        "Una piedra imposible de mover: ¿qué presupone la pregunta?"
-      ],
-      "end": 237.96
-    },
-    {
-      "id": "T02-B11",
-      "start": 237.96,
-      "title": "Conocer ya presupone un antes: la objeción a la elección",
-      "status": "mapped",
-      "lesson": "A03",
-      "ordinal": 6,
-      "canonicalHeading": "El error temporal de saber ya",
-      "concept": "T02.knows",
-      "kind": "contrast",
-      "labels": [
-        "Conocer ya presupone un antes: la objeción a la elección"
+        "Mover la piedra y saber de antemano: dos preguntas que presuponen un antes y un después"
       ],
       "end": 247.28
     },
