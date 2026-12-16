@@ -65,6 +65,8 @@ export const conceptVisuals = {
   "T36.agency": {kind:"contrast", art:"/visuals/t36-agency-after-harm-es.svg"},
   "T36.two": {kind:"contrast", art:"/visuals/t36-speaking-and-responding-es.svg"},
   "T36.loop": {kind:"contrast", art:"/visuals/t36-thought-emotion-loop-es.svg"},
+  "T36.focus": {kind:"contrast", art:"/visuals/t36-elephant-and-hippo-es.svg"},
+  "T36.cliff": {kind:"contrast", art:"/visuals/t36-turn-from-cliff-es.svg"},
   "T36.help": {kind:"contrast", art:"/visuals/t36-walking-with-help-es.svg"},
   "T36.edge": {kind:"contrast", art:"/visuals/t36-edge-of-self-es.svg"},
   "T36.pain": {kind:"contrast", art:"/visuals/t36-two-kinds-of-pain-es.svg"},

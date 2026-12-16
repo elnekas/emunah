@@ -2,7 +2,6 @@ export const t36Film = {
   "sourceKey": "T36",
   "language": "es",
   "duration": 3039.424,
-  "reviewedThrough": 1726.48,
   "beats": [
     {
       "id": "T36-B01",
@@ -1172,11 +1171,856 @@ export const t36Film = {
       ]
     },
     {
-      "id": "T36-tail",
+      "id": "T36-B64",
       "start": 1726.48,
-      "end": 3039.424,
-      "title": "Resto de la clase: sincronización detallada pendiente",
+      "end": 1782.38,
+      "title": "Hacer silencio un momento puede permitir escuchar mejor",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 8,
+      "canonicalHeading": "El santuario de la pausa",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Hacer silencio un momento puede permitir escuchar mejor"
+      ]
+    },
+    {
+      "id": "T36-B65",
+      "start": 1782.38,
+      "end": 1804.66,
+      "title": "Intentar borrar a la fuerza una imagen puede mantenerla en primer plano",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "Intentar borrar a la fuerza una imagen puede mantenerla en primer plano"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B66",
+      "start": 1804.66,
+      "end": 1829.57,
+      "title": "Tener otra imagen preparada ofrece un lugar adonde dirigir la atención",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "Tener otra imagen preparada ofrece un lugar adonde dirigir la atención"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B67",
+      "start": 1829.57,
+      "end": 1854.17,
+      "title": "La primera imagen no siempre se elige; el foco siguiente sí puede cambiar",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 8,
+      "canonicalHeading": "El santuario de la pausa",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "La primera imagen no siempre se elige; el foco siguiente sí puede cambiar"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B68",
+      "start": 1854.17,
+      "end": 1884.02,
+      "title": "Elefante rosa e hipopótamo naranja: un ensayo para cambiar de foco",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "Elefante rosa e hipopótamo naranja: un ensayo para cambiar de foco"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B69",
+      "start": 1884.02,
+      "end": 1906.82,
+      "title": "Cambiar el foco no cambia de inmediato los hechos ni lo que sentimos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Cambiar el foco no cambia de inmediato los hechos ni lo que sentimos"
+      ]
+    },
+    {
+      "id": "T36-B70",
+      "start": 1906.82,
+      "end": 1928.21,
+      "title": "Nombrar al responsable no sustituye el trabajo que queda por hacer",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Nombrar al responsable no sustituye el trabajo que queda por hacer"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B71",
+      "start": 1928.21,
+      "end": 1951.84,
+      "title": "Si aún no tengo una solución, puedo empezar por averiguar qué es posible",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Si aún no tengo una solución, puedo empezar por averiguar qué es posible"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B72",
+      "start": 1951.84,
+      "end": 1973.77,
+      "title": "El pensamiento «no hay salida» no merece la última palabra antes de buscar",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 8,
+      "canonicalHeading": "El santuario de la pausa",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "El pensamiento «no hay salida» no merece la última palabra antes de buscar"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B73",
+      "start": 1973.77,
+      "end": 2000.25,
+      "title": "Preparar una respuesta en un momento estable ayuda a recordarla en uno difícil",
+      "status": "mapped",
+      "lesson": "A16",
+      "ordinal": 5,
+      "canonicalHeading": "Interrumpiendo el piloto automático ",
+      "concept": "T36.focus",
+      "kind": "contrast",
+      "labels": [
+        "Preparar una respuesta en un momento estable ayuda a recordarla en uno difícil"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B74",
+      "start": 2000.25,
+      "end": 2021.04,
+      "title": "La imagen de la isla pone el precipicio frente a la persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "La imagen de la isla pone el precipicio frente a la persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B75",
+      "start": 2021.04,
+      "end": 2057.39,
+      "title": "Lo que falta parece estar del otro lado; el miedo y el borde son reales",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Lo que falta parece estar del otro lado; el miedo y el borde son reales"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B76",
+      "start": 2057.39,
+      "end": 2068.08,
+      "title": "El precipicio marca un límite, no una orden de cruzarlo",
+      "status": "mapped",
+      "lesson": "A10",
+      "ordinal": 5,
+      "canonicalHeading": "Los límites pueden dar forma en lugar de solo privar.",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "El precipicio marca un límite, no una orden de cruzarlo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B77",
+      "start": 2068.08,
+      "end": 2099.94,
+      "title": "Cambiar de dirección deja ver un terreno que estaba a nuestra espalda",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Cambiar de dirección deja ver un terreno que estaba a nuestra espalda"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B78",
+      "start": 2099.94,
+      "end": 2121.67,
+      "title": "Reconocer el miedo no significa culparse por haber llegado al borde",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer el miedo no significa culparse por haber llegado al borde"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B79",
+      "start": 2121.67,
+      "end": 2141.33,
+      "title": "Respetar el precipicio y apartarse de él pueden ser el mismo acto",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Respetar el precipicio y apartarse de él pueden ser el mismo acto"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B80",
+      "start": 2141.33,
+      "end": 2162.04,
+      "title": "El dolor puede señalar dónde no se debe insistir",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "El dolor puede señalar dónde no se debe insistir"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B81",
+      "start": 2162.04,
+      "end": 2184.11,
+      "title": "La pregunta cambia: ¿qué recursos sí existen de este lado?",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta cambia: ¿qué recursos sí existen de este lado?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B82",
+      "start": 2184.11,
+      "end": 2213.02,
+      "title": "El propósito propio no exige disponer de todos los recursos ajenos",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "El propósito propio no exige disponer de todos los recursos ajenos"
+      ]
+    },
+    {
+      "id": "T36-B83",
+      "start": 2213.02,
+      "end": 2227.67,
+      "title": "Mirar solo la pérdida no revela las opciones que todavía hay",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Mirar solo la pérdida no revela las opciones que todavía hay"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B84",
+      "start": 2227.67,
+      "end": 2260.21,
+      "title": "Aprender a usar las propias capacidades no es lo mismo que quedarse sin apoyo",
+      "status": "mapped",
+      "lesson": "A09",
+      "ordinal": 1,
+      "canonicalHeading": "La Imposibilidad de una Independencia Otorgada",
+      "concept": "T36.help",
+      "kind": "contrast",
+      "labels": [
+        "Aprender a usar las propias capacidades no es lo mismo que quedarse sin apoyo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B85",
+      "start": 2260.21,
+      "end": 2282.37,
+      "title": "Reconocer una capacidad vale si abre un paso concreto",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer una capacidad vale si abre un paso concreto"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B86",
+      "start": 2282.37,
+      "end": 2323.34,
+      "title": "El grupo pregunta si reconocer un límite puede convertirse en resignación",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "El grupo pregunta si reconocer un límite puede convertirse en resignación"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B87",
+      "start": 2323.34,
+      "end": 2333.16,
+      "title": "Aceptar que el borde existe y buscar una solución son dos pasos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.cliff",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar que el borde existe y buscar una solución son dos pasos"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B88",
+      "start": 2333.16,
+      "end": 2354.96,
+      "title": "Un límite real puede seguir doliendo mientras buscamos otra dirección",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.pain",
+      "kind": "contrast",
+      "labels": [
+        "Un límite real puede seguir doliendo mientras buscamos otra dirección"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B89",
+      "start": 2354.96,
+      "end": 2386.68,
+      "title": "La clase distingue el daño del relato que nos deja sin ninguna opción",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.pain",
+      "kind": "contrast",
+      "labels": [
+        "La clase distingue el daño del relato que nos deja sin ninguna opción"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B90",
+      "start": 2386.68,
+      "end": 2419.56,
+      "title": "Intercambio sobre motivos de quien causa daño; no se generalizan sus intenciones",
       "status": "unreviewed"
+    },
+    {
+      "id": "T36-B91",
+      "start": 2419.56,
+      "end": 2463.03,
+      "title": "El maestro aclara que sí existe el maltrato y que reconocer el daño importa",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.pain",
+      "kind": "contrast",
+      "labels": [
+        "El maestro aclara que sí existe el maltrato y que reconocer el daño importa"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B92",
+      "start": 2463.03,
+      "end": 2489.01,
+      "title": "El grupo pregunta si se puede reconocer una causa sin quedar atrapado en ella",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "El grupo pregunta si se puede reconocer una causa sin quedar atrapado en ella"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B93",
+      "start": 2489.01,
+      "end": 2506.92,
+      "title": "La pérdida de una capacidad no se niega al buscar qué hacer con ella",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "La pérdida de una capacidad no se niega al buscar qué hacer con ella"
+      ]
+    },
+    {
+      "id": "T36-B94",
+      "start": 2506.92,
+      "end": 2545.67,
+      "title": "No tener una habilidad y haberla perdido se viven de maneras distintas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T36.pain",
+      "kind": "contrast",
+      "labels": [
+        "No tener una habilidad y haberla perdido se viven de maneras distintas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B95",
+      "start": 2545.67,
+      "end": 2582.03,
+      "title": "Reconocer la pérdida deja abiertas distintas formas de buscar ayuda",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer la pérdida deja abiertas distintas formas de buscar ayuda"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B96",
+      "start": 2582.03,
+      "end": 2611.21,
+      "title": "Aprender otra habilidad es una posibilidad, no un borrado de lo perdido",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Aprender otra habilidad es una posibilidad, no un borrado de lo perdido"
+      ]
+    },
+    {
+      "id": "T36-B97",
+      "start": 2611.21,
+      "end": 2654.88,
+      "title": "Una persona puede ser responsable del daño; eso no decide cada paso de quien lo sufrió",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Una persona puede ser responsable del daño; eso no decide cada paso de quien lo sufrió"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B98",
+      "start": 2654.88,
+      "end": 2683.25,
+      "title": "Anécdota personal; no se utiliza para juzgar cómo alguien lleva el daño",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T36-B99",
+      "start": 2683.25,
+      "end": 2707.77,
+      "title": "Pedir que alguien rinda cuentas y decidir qué hacer ahora son preguntas distintas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Pedir que alguien rinda cuentas y decidir qué hacer ahora son preguntas distintas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B100",
+      "start": 2707.77,
+      "end": 2732.47,
+      "title": "El arrepentimiento por una acción puede orientar la reparación sin volverla identidad",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "El arrepentimiento por una acción puede orientar la reparación sin volverla identidad"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B101",
+      "start": 2732.47,
+      "end": 2764.7,
+      "title": "Mirar qué hago ahora no requiere negar la historia de lo ocurrido",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T36.agency",
+      "kind": "contrast",
+      "labels": [
+        "Mirar qué hago ahora no requiere negar la historia de lo ocurrido"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T36-B102",
+      "start": 2764.7,
+      "end": 2831.44,
+      "title": "Pregunta final: ¿tiene sentido rezar por algo que aún no ha ocurrido?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Pregunta final: ¿tiene sentido rezar por algo que aún no ha ocurrido?"
+      ]
+    },
+    {
+      "id": "T36-B103",
+      "start": 2831.44,
+      "end": 2878.94,
+      "title": "Rezar por el futuro no es afirmar que ya sabemos lo que pasará",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Rezar por el futuro no es afirmar que ya sabemos lo que pasará"
+      ]
+    },
+    {
+      "id": "T36-B104",
+      "start": 2878.94,
+      "end": 2913.26,
+      "title": "Pedir por adelantado no equivale a pronosticar un problema",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Pedir por adelantado no equivale a pronosticar un problema"
+      ]
+    },
+    {
+      "id": "T36-B105",
+      "start": 2913.26,
+      "end": 2943.98,
+      "title": "Una petición futura también puede revelar cómo quiero crecer hoy",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "Una petición futura también puede revelar cómo quiero crecer hoy"
+      ]
+    },
+    {
+      "id": "T36-B106",
+      "start": 2943.98,
+      "end": 2979.07,
+      "title": "El maestro apunta a plegarias por hijos futuros, sin afirmar una obligación nueva",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "El maestro apunta a plegarias por hijos futuros, sin afirmar una obligación nueva"
+      ]
+    },
+    {
+      "id": "T36-B107",
+      "start": 2979.07,
+      "end": 3007.92,
+      "title": "La conversación contrasta rezar en fechas señaladas y rezar en lo cotidiano",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "La conversación contrasta rezar en fechas señaladas y rezar en lo cotidiano"
+      ]
+    },
+    {
+      "id": "T36-B108",
+      "start": 3007.92,
+      "end": 3027.23,
+      "title": "La oración preventiva no exige ensayar todos los futuros posibles",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T36.core",
+      "kind": "contrast",
+      "labels": [
+        "La oración preventiva no exige ensayar todos los futuros posibles"
+      ]
+    },
+    {
+      "id": "T36-B109",
+      "start": 3027.23,
+      "end": 3039.424,
+      "title": "La conversación queda abierta y la clase termina",
+      "status": "noninstructional"
     }
   ]
 };
