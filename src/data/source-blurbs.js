@@ -13,7 +13,7 @@ export const sourceBlurbs = {
   "T11": "Asks what an immense universe has to do with one person’s mission if creation fills no need in Hashem.",
   "T12": "Asks why a perfect Creator leaves room for human choices, and connects the gift of independence with the work of making room for someone else.",
   "T13": "Explores how body and neshama can protect and guide each other, and how befriending yourself supports the work only you can do.",
-  "T14": "Shows how to direct instincts without treating them as enemies, and why growth has to be measured from a person’s real starting point.",
+  "T14": "An alternate index for the same recording as The Friendship Between Body and Neshama (T13).",
   "T15": "Pairs the Ten Commandments to identify areas of human dignity, then contrasts avoiding harm with actively caring for another person.",
   "T16": "Connects self-respect to love of others and distinguishes giving for the recipient from giving for pleasure, approval, or leverage.",
   "T17": "Connects the limits of perception with patterns of criticism and self-judgment, and asks how to train attention without losing healthy boundaries.",

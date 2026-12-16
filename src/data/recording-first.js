@@ -33,6 +33,8 @@ export const recordingFilms = {
   T01: t01Film,
   T02: t02Film,
   T13: t13Film,
+  // Decoded audio is identical. Keep one editorial timeline for both catalogue indexes.
+  T14: {...t13Film, sourceKey:"T14", alternateOf:"T13", beats:t13Film.beats.map(b=>({...b,id:b.id.replace(/^T13(?=-)/,"T14")}))},
   T04: t04Film,
   T05: t05Film,
   T06: t06Film,
