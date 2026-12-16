@@ -1,3 +1,4 @@
+import { t20Film } from "./recording-t20.js";
 import { t35Film } from "./recording-t35.js";
 import { t01Film } from "./recording-t01.js";
 import { t13Film } from "./recording-t13.js";
@@ -34,6 +35,7 @@ export const recordingFilms = {
   T01: t01Film,
   T02: t02Film,
   T13: t13Film,
+  T20: t20Film,
   T35: t35Film,
   // Decoded audio is identical. Keep one editorial timeline for both catalogue indexes.
   T14: {...t13Film, sourceKey:"T14", alternateOf:"T13", beats:t13Film.beats.map(b=>({...b,id:b.id.replace(/^T13(?=-)/,"T14")}))},
