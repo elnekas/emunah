@@ -2,7 +2,7 @@ export const t08Film = {
   "sourceKey": "T08",
   "language": "es",
   "duration": 2771.52,
-  "reviewedThrough": 606.8,
+  "reviewedThrough": 1202.46,
   "beats": [
     {
       "id": "T08-B01",
@@ -365,6 +365,312 @@ export const t08Film = {
     {
       "id": "T08-B27",
       "start": 606.8,
+      "end": 625.08,
+      "title": "Los ejemplos de circunstancias personales quedan sin una explicación causal",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T08-B28",
+      "start": 625.08,
+      "end": 661.52,
+      "title": "La pregunta se desplaza de qué ocurre a qué trabajo puedo hacer ahora",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta se desplaza de qué ocurre a qué trabajo puedo hacer ahora"
+      ]
+    },
+    {
+      "id": "T08-B29",
+      "start": 661.52,
+      "end": 680.9,
+      "title": "El ejemplo de sufrimiento queda sin diagrama ni generalización",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T08-B30",
+      "start": 680.9,
+      "end": 715.34,
+      "title": "Prestar más atención a los vínculos no equivale necesariamente a volverse más religioso",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T09.community",
+      "kind": "contrast",
+      "labels": [
+        "Prestar más atención a los vínculos no equivale necesariamente a volverse más religioso"
+      ]
+    },
+    {
+      "id": "T08-B31",
+      "start": 715.34,
+      "end": 738.42,
+      "title": "Despertar y elegir en qué dirección crecer son dos cosas distintas",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "Despertar y elegir en qué dirección crecer son dos cosas distintas"
+      ]
+    },
+    {
+      "id": "T08-B32",
+      "start": 738.42,
+      "end": 765,
+      "title": "La práctica propone hacer una pausa consciente antes de necesitar una alarma",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T08.wake",
+      "kind": "contrast",
+      "labels": [
+        "La práctica propone hacer una pausa consciente antes de necesitar una alarma"
+      ]
+    },
+    {
+      "id": "T08-B33",
+      "start": 765,
+      "end": 783.38,
+      "title": "El propósito puede verse en cómo actuamos con las personas cercanas",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T09.community",
+      "kind": "contrast",
+      "labels": [
+        "El propósito puede verse en cómo actuamos con las personas cercanas"
+      ]
+    },
+    {
+      "id": "T08-B34",
+      "start": 783.38,
+      "end": 803.29,
+      "title": "La pregunta del grupo: ¿cómo sé dónde trabajar si nadie me despierta?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T08.wake",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta del grupo: ¿cómo sé dónde trabajar si nadie me despierta?"
+      ]
+    },
+    {
+      "id": "T08-B35",
+      "start": 803.29,
+      "end": 834.05,
+      "title": "Las relaciones cotidianas dan pistas concretas de dónde prestar atención",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T08.wake",
+      "kind": "contrast",
+      "labels": [
+        "Las relaciones cotidianas dan pistas concretas de dónde prestar atención"
+      ]
+    },
+    {
+      "id": "T08-B36",
+      "start": 834.05,
+      "end": 866.54,
+      "title": "Reconocer un rumbo y sostener el trabajo para seguirlo no son lo mismo",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T10.branch",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer un rumbo y sostener el trabajo para seguirlo no son lo mismo"
+      ]
+    },
+    {
+      "id": "T08-B37",
+      "start": 866.54,
+      "end": 879.32,
+      "title": "Intervención breve antes de la explicación",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T08-B38",
+      "start": 879.32,
+      "end": 911.92,
+      "title": "Usar toda la energía en corregir debilidades puede dejar poco espacio para crecer",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Usar toda la energía en corregir debilidades puede dejar poco espacio para crecer"
+      ]
+    },
+    {
+      "id": "T08-B39",
+      "start": 911.92,
+      "end": 946.99,
+      "title": "Atender lo difícil no exige dedicarle toda la energía disponible",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Atender lo difícil no exige dedicarle toda la energía disponible"
+      ]
+    },
+    {
+      "id": "T08-B40",
+      "start": 946.99,
+      "end": 966.43,
+      "title": "Que un talento ya sea fácil no significa que no necesite práctica",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Que un talento ya sea fácil no significa que no necesite práctica"
+      ]
+    },
+    {
+      "id": "T08-B41",
+      "start": 966.43,
+      "end": 1005.37,
+      "title": "En el ejemplo escolar, practicar matemáticas desarrolla la facilidad que ya existe",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "En el ejemplo escolar, practicar matemáticas desarrolla la facilidad que ya existe"
+      ]
+    },
+    {
+      "id": "T08-B42",
+      "start": 1005.37,
+      "end": 1031.89,
+      "title": "La confianza ganada en una fortaleza puede ayudar a afrontar lo difícil",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "La confianza ganada en una fortaleza puede ayudar a afrontar lo difícil"
+      ]
+    },
+    {
+      "id": "T08-B43",
+      "start": 1031.89,
+      "end": 1073.85,
+      "title": "Dos maneras de repartir el esfuerzo cambian lo que queda para las demás tareas",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Dos maneras de repartir el esfuerzo cambian lo que queda para las demás tareas"
+      ]
+    },
+    {
+      "id": "T08-B44",
+      "start": 1073.85,
+      "end": 1093.74,
+      "title": "Mirar el reloj y esperar la alarma son dos maneras de darse cuenta",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 6,
+      "canonicalHeading": "Tefilah preventiva y despertar interno",
+      "concept": "T08.wake",
+      "kind": "contrast",
+      "labels": [
+        "Mirar el reloj y esperar la alarma son dos maneras de darse cuenta"
+      ]
+    },
+    {
+      "id": "T08-B45",
+      "start": 1093.74,
+      "end": 1109.28,
+      "title": "Qué disfruto y qué se me da bien sirven de pistas, no de un destino fijado",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T10.filter",
+      "kind": "contrast",
+      "labels": [
+        "Qué disfruto y qué se me da bien sirven de pistas, no de un destino fijado"
+      ]
+    },
+    {
+      "id": "T08-B46",
+      "start": 1109.28,
+      "end": 1132.93,
+      "title": "La petición toma forma al preguntar qué herramienta necesito para aportar mejor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "La petición toma forma al preguntar qué herramienta necesito para aportar mejor"
+      ]
+    },
+    {
+      "id": "T08-B47",
+      "start": 1132.93,
+      "end": 1166.99,
+      "title": "Practicar una capacidad puede dar confianza para trabajar también otros retos",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Practicar una capacidad puede dar confianza para trabajar también otros retos"
+      ]
+    },
+    {
+      "id": "T08-B48",
+      "start": 1166.99,
+      "end": 1202.46,
+      "title": "La facilidad con los números puede convertirse en un servicio a otras personas",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "La facilidad con los números puede convertirse en un servicio a otras personas"
+      ]
+    },
+    {
+      "id": "T08-B49",
+      "start": 1202.46,
       "end": 2771.52,
       "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
       "status": "unreviewed"
