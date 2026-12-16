@@ -5,7 +5,7 @@ export const coursePath=(course,lesson)=>'/courses/'+course+(lesson?'/'+lesson:'
 export const courseDiagram=chapter=>'/visuals/courses/'+chapter.diagram+'.svg';
 export const originalAudio=source=>'/functions/publicClassAudio?source='+encodeURIComponent(source);
 export function courseScene(chapter,lesson) {
-  return {heading:chapter.title,body:chapter.body,cues:[{at:0,view:'diagram'}],
+  return {heading:chapter.title,body:chapter.body,image:chapter.art||null,cues:[{at:0,view:'diagram'}],
     diagram:{diagram_url:courseDiagram(chapter),diagram_caption:chapter.alt},
     clip:lesson.source&&Number.isFinite(chapter.start)&&chapter.end>chapter.start?{
       clip_url:originalAudio(lesson.source)+'&section='+encodeURIComponent(chapter.id),

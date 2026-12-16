@@ -183,7 +183,11 @@
             "shabbat-21b-8-door-window",
             "rashi-genesis-24-67-sarah-tent"
           ],
-          "conceptId": "CAL-06-light-outward"
+          "conceptId": "CAL-06-light-outward",
+          "art": {
+            "url": "https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/23124932e_Mikdashfinal.png",
+            "alt": "Course illustration of the Beit Hamikdash"
+          }
         },
         {
           "id": "inner-sanctuary",
@@ -194,7 +198,11 @@
           "diagram": "inner-sanctuary",
           "alt": "An uneven rhythm gives way to a single breath and steadier attention, while the outside rhythm continues.",
           "citations": [],
-          "conceptId": "CAL-06-inner-sanctuary"
+          "conceptId": "CAL-06-inner-sanctuary",
+          "art": {
+            "url": "/visuals/gemini/A14-S06-I01.webp",
+            "alt": "In the existing Emunah illustration, a walker pauses and breathes amid a hurried city."
+          }
         }
       ]
     }

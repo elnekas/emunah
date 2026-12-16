@@ -95,7 +95,8 @@ function CourseLesson({course,lesson}){
       {lesson.chapters.map((ch,i)=><article className="course-chapter" key={ch.id} id={ch.id}>
         <div><span className="course-overline">{t('Concept','Concepto')} {lead(i+1)}</span><h2>{ch.title}</h2><p>{ch.body}</p>
           {lesson.source&&Number.isFinite(ch.start)&&<Link to={path+'?t='+ch.start}>{t('Jump to the original class','Ir a la grabación')} · {torahTime(ch.start)} <ArrowRight size={15}/></Link>}</div>
-        {ch.diagram&&<img src={courseDiagram(ch)} alt={ch.alt} loading={i===0?'eager':'lazy'} decoding="async"/>}
+        <div>{ch.diagram&&<img src={courseDiagram(ch)} alt={ch.alt} loading={i===0?'eager':'lazy'} decoding="async"/>}
+          {ch.art&&<details className="course-chapter-art"><summary>{t('View illustration','Ver ilustración')}</summary><img src={ch.art.url} alt={ch.art.alt} loading="lazy"/></details>}</div>
       </article>)}
     </section>
     {citations.length>0&&<section className="course-section" id="course-sources"><h2>{t('Torah sources','Fuentes de Torá')}</h2>
