@@ -2,7 +2,6 @@ export const t02Film = {
   "sourceKey": "T02",
   "language": "es",
   "duration": 2614.912,
-  "reviewedThrough": 1906.88,
   "beats": [
     {
       "id": "T02-B01",
@@ -1215,11 +1214,332 @@ export const t02Film = {
       "end": 1906.88
     },
     {
-      "id": "T02-tail",
+      "id": "T02-B90",
       "start": 1906.88,
-      "end": 2614.912,
-      "title": "Resto de la clase: sincronización detallada pendiente",
-      "status": "unreviewed"
+      "title": "En nosotros, imaginar un mundo y producirlo físicamente son cosas distintas",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T02.imagined",
+      "kind": "contrast",
+      "labels": [
+        "En nosotros, imaginar un mundo y producirlo físicamente son cosas distintas"
+      ],
+      "end": 1935.63
+    },
+    {
+      "id": "T02-B91",
+      "start": 1935.63,
+      "title": "La pregunta del personaje imaginario pone a prueba el alcance de la analogía",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T02.imagined",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta del personaje imaginario pone a prueba el alcance de la analogía"
+      ],
+      "end": 1960.79
+    },
+    {
+      "id": "T02-B92",
+      "start": 1960.79,
+      "title": "La memoria y la visión humanas muestran límites distintos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T02.limits",
+      "kind": "contrast",
+      "labels": [
+        "La memoria y la visión humanas muestran límites distintos"
+      ],
+      "end": 1987.17
+    },
+    {
+      "id": "T02-B93",
+      "start": 1987.17,
+      "title": "La clase usa «sin límite» y «sin división» como dos aspectos de la sencillez",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T02.simplicity",
+      "kind": "contrast",
+      "labels": [
+        "La clase usa «sin límite» y «sin división» como dos aspectos de la sencillez"
+      ],
+      "end": 2016.59
+    },
+    {
+      "id": "T02-B94",
+      "start": 2016.59,
+      "title": "El ojo no oye y el oído no ve: cada facultad humana tiene su dominio",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T02.senses",
+      "kind": "contrast",
+      "labels": [
+        "El ojo no oye y el oído no ve: cada facultad humana tiene su dominio"
+      ],
+      "end": 2049.21
+    },
+    {
+      "id": "T02-B95",
+      "start": 2049.21,
+      "title": "La recapitulación prepara el paso de pshitut a yijud",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T02.simplicity",
+      "kind": "contrast",
+      "labels": [
+        "La recapitulación prepara el paso de pshitut a yijud"
+      ],
+      "end": 2067.84
+    },
+    {
+      "id": "T02-B96",
+      "start": 2067.84,
+      "title": "Una digresión compara las reglas del mundo con lo que ocurre bajo esas reglas",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.law",
+      "kind": "contrast",
+      "labels": [
+        "Una digresión compara las reglas del mundo con lo que ocurre bajo esas reglas"
+      ],
+      "end": 2085.4
+    },
+    {
+      "id": "T02-B97",
+      "start": 2085.4,
+      "title": "El ejemplo del reloj en el bosque, sin resolver aquí su atribución histórica",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.watch",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo del reloj en el bosque, sin resolver aquí su atribución histórica"
+      ],
+      "end": 2130.04
+    },
+    {
+      "id": "T02-B98",
+      "start": 2130.04,
+      "title": "Al encontrar el reloj, la analogía invita a preguntar por su origen",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.watch",
+      "kind": "contrast",
+      "labels": [
+        "Al encontrar el reloj, la analogía invita a preguntar por su origen"
+      ],
+      "end": 2151.08
+    },
+    {
+      "id": "T02-B99",
+      "start": 2151.08,
+      "title": "La clase contrasta dos preguntas: cómo surge lo complejo y de qué depende el marco",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.law",
+      "kind": "contrast",
+      "labels": [
+        "La clase contrasta dos preguntas: cómo surge lo complejo y de qué depende el marco"
+      ],
+      "end": 2204.0
+    },
+    {
+      "id": "T02-B100",
+      "start": 2204.0,
+      "title": "La clase abre una objeción desde la evolución; los detalles científicos no se resumen aquí",
+      "status": "unreviewed",
+      "end": 2284.09
+    },
+    {
+      "id": "T02-B101",
+      "start": 2284.09,
+      "title": "El maestro dirige la pregunta a la realidad entera, no a un órgano particular",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.law",
+      "kind": "contrast",
+      "labels": [
+        "El maestro dirige la pregunta a la realidad entera, no a un órgano particular"
+      ],
+      "end": 2319.7
+    },
+    {
+      "id": "T02-B102",
+      "start": 2319.7,
+      "title": "Un mecanismo que opera dentro del mundo no es lo mismo que el marco donde opera",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 2,
+      "canonicalHeading": "La realidad requiere una fuente",
+      "concept": "T02.law",
+      "kind": "contrast",
+      "labels": [
+        "Un mecanismo que opera dentro del mundo no es lo mismo que el marco donde opera"
+      ],
+      "end": 2352.88
+    },
+    {
+      "id": "T02-B103",
+      "start": 2352.88,
+      "title": "Ejemplo de simulación narrado sin identificar con certeza el estudio",
+      "status": "unreviewed",
+      "end": 2394.82
+    },
+    {
+      "id": "T02-B104",
+      "start": 2394.82,
+      "title": "La simulación ilustra la distinción entre lo que sucede dentro y las reglas que lo permiten",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T02.model",
+      "kind": "contrast",
+      "labels": [
+        "La simulación ilustra la distinción entre lo que sucede dentro y las reglas que lo permiten"
+      ],
+      "end": 2419.59
+    },
+    {
+      "id": "T02-B105",
+      "start": 2419.59,
+      "title": "La clase vuelve de la simulación al recorrido de percibir, recordar e imaginar",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T02.senses",
+      "kind": "contrast",
+      "labels": [
+        "La clase vuelve de la simulación al recorrido de percibir, recordar e imaginar"
+      ],
+      "end": 2457.45
+    },
+    {
+      "id": "T02-B106",
+      "start": 2457.45,
+      "title": "El maestro conecta la regularidad con una fuente que no depende de esas reglas",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 5,
+      "canonicalHeading": "El pulso ininterrumpido de la creación",
+      "concept": "T02.law",
+      "kind": "contrast",
+      "labels": [
+        "El maestro conecta la regularidad con una fuente que no depende de esas reglas"
+      ],
+      "end": 2488.48
+    },
+    {
+      "id": "T02-B107",
+      "start": 2488.48,
+      "title": "El sexto punto es la unicidad de la fuente",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 5,
+      "canonicalHeading": "La Necesidad de la Unidad",
+      "concept": "T02.unity",
+      "kind": "contrast",
+      "labels": [
+        "El sexto punto es la unicidad de la fuente"
+      ],
+      "end": 2506.4
+    },
+    {
+      "id": "T02-B108",
+      "start": 2506.4,
+      "title": "Distinguir dos objetos presupone un límite entre ellos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 6,
+      "canonicalHeading": "La Singularidad más allá de la Limitación",
+      "concept": "T02.unity",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir dos objetos presupone un límite entre ellos"
+      ],
+      "end": 2528.5
+    },
+    {
+      "id": "T02-B109",
+      "start": 2528.5,
+      "title": "Ese límite no puede funcionar como frontera física de la propia fuente",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 6,
+      "canonicalHeading": "La Singularidad más allá de la Limitación",
+      "concept": "T02.unity",
+      "kind": "contrast",
+      "labels": [
+        "Ese límite no puede funcionar como frontera física de la propia fuente"
+      ],
+      "end": 2558.82
+    },
+    {
+      "id": "T02-B110",
+      "start": 2558.82,
+      "title": "La clase prueba qué estaría presuponiendo si postulara dos fuentes independientes",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 5,
+      "canonicalHeading": "La Necesidad de la Unidad",
+      "concept": "T02.unity",
+      "kind": "contrast",
+      "labels": [
+        "La clase prueba qué estaría presuponiendo si postulara dos fuentes independientes"
+      ],
+      "end": 2581.44
+    },
+    {
+      "id": "T02-B111",
+      "start": 2581.44,
+      "title": "Repaso final: existencia, plenitud, necesidad, independencia, sencillez y unidad",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 3,
+      "canonicalHeading": "Shalem: El centro afirmativo",
+      "concept": "T02.six",
+      "kind": "contrast",
+      "labels": [
+        "Repaso final: existencia, plenitud, necesidad, independencia, sencillez y unidad"
+      ],
+      "end": 2596.5
+    },
+    {
+      "id": "T02-B112",
+      "start": 2596.5,
+      "title": "Pregunta final muy breve, parcialmente audible",
+      "status": "unreviewed",
+      "end": 2604.8
+    },
+    {
+      "id": "T02-B113",
+      "start": 2604.8,
+      "title": "Despedida",
+      "status": "noninstructional",
+      "end": 2614.912
     }
   ]
 };
