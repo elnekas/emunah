@@ -2,7 +2,6 @@ export const t06Film = {
   "sourceKey": "T06",
   "language": "es",
   "duration": 2651.56,
-  "reviewedThrough": 1924.86,
   "beats": [
     {
       "id": "T06-B01",
@@ -1106,9 +1105,367 @@ export const t06Film = {
     {
       "id": "T06-B78",
       "start": 1924.86,
-      "end": 2651.56,
-      "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
+      "end": 1948.92,
+      "title": "Lo que queda tras una pared y lo que siente otra persona no están en mi imagen",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "Lo que queda tras una pared y lo que siente otra persona no están en mi imagen"
+      ]
+    },
+    {
+      "id": "T06-B79",
+      "start": 1948.92,
+      "end": 1968.27,
+      "title": "El vitral deja pasar algo de la luz sin contener toda su fuente",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "El vitral deja pasar algo de la luz sin contener toda su fuente"
+      ]
+    },
+    {
+      "id": "T06-B80",
+      "start": 1968.27,
+      "end": 1989.38,
+      "title": "Reconocer que existo en una realidad no equivale a describirla entera",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer que existo en una realidad no equivale a describirla entera"
+      ]
+    },
+    {
+      "id": "T06-B81",
+      "start": 1989.38,
+      "end": 2006.44,
+      "title": "La clase compara el nombre que aprende el yo con el nombre que da a su contexto",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "La clase compara el nombre que aprende el yo con el nombre que da a su contexto"
+      ]
+    },
+    {
+      "id": "T06-B82",
+      "start": 2006.44,
+      "end": 2038.98,
+      "title": "Hamakom nombra aquí lo que sostiene la experiencia, no su imagen filtrada",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "Hamakom nombra aquí lo que sostiene la experiencia, no su imagen filtrada"
+      ]
+    },
+    {
+      "id": "T06-B83",
+      "start": 2038.98,
+      "end": 2068,
+      "title": "Ejemplos personales de cuidado y preocupación, sin visual individual",
       "status": "unreviewed"
+    },
+    {
+      "id": "T06-B84",
+      "start": 2068,
+      "end": 2107.1,
+      "title": "El ejemplo pasa de recibir datos aislados a vivir continuamente en relación",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo pasa de recibir datos aislados a vivir continuamente en relación"
+      ]
+    },
+    {
+      "id": "T06-B85",
+      "start": 2107.1,
+      "end": 2127.93,
+      "title": "La realidad misma no se reduce a lo que veo a través de ella",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "La realidad misma no se reduce a lo que veo a través de ella"
+      ]
+    },
+    {
+      "id": "T06-B86",
+      "start": 2127.93,
+      "end": 2157.97,
+      "title": "La lectura de Ramjal reúne lo que aprendo y el hecho de estar ya en relación",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "La lectura de Ramjal reúne lo que aprendo y el hecho de estar ya en relación"
+      ]
+    },
+    {
+      "id": "T06-B87",
+      "start": 2157.97,
+      "end": 2181.26,
+      "title": "Vuelve el personaje imaginado: el autor no es otro objeto de su escena",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T09.frame",
+      "kind": "contrast",
+      "labels": [
+        "Vuelve el personaje imaginado: el autor no es otro objeto de su escena"
+      ]
+    },
+    {
+      "id": "T06-B88",
+      "start": 2181.26,
+      "end": 2201.25,
+      "title": "El personaje no puede salir de la historia solo recorriendo más de su mundo",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "La búsqueda del Creador: Un error fundamental",
+      "concept": "T09.frame",
+      "kind": "contrast",
+      "labels": [
+        "El personaje no puede salir de la historia solo recorriendo más de su mundo"
+      ]
+    },
+    {
+      "id": "T06-B89",
+      "start": 2201.25,
+      "end": 2224.61,
+      "title": "Ampliar lo comprendido amplía la imagen, no borra la diferencia con lo que la sostiene",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "Ampliar lo comprendido amplía la imagen, no borra la diferencia con lo que la sostiene"
+      ]
+    },
+    {
+      "id": "T06-B90",
+      "start": 2224.61,
+      "end": 2239.31,
+      "title": "Emuná nombra la conciencia de una relación continua, no la posibilidad de verlo todo",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "Emuná nombra la conciencia de una relación continua, no la posibilidad de verlo todo"
+      ]
+    },
+    {
+      "id": "T06-B91",
+      "start": 2239.31,
+      "end": 2248.94,
+      "title": "Pregunta parcialmente audible",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B92",
+      "start": 2248.94,
+      "end": 2267.54,
+      "title": "Distinguir datos sobre mí, el medio por el que percibo y aquello a lo que apuntan",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir datos sobre mí, el medio por el que percibo y aquello a lo que apuntan"
+      ]
+    },
+    {
+      "id": "T06-B93",
+      "start": 2267.54,
+      "end": 2288.12,
+      "title": "El vitral es medio de relación, no el otro término de la relación",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T06.glass",
+      "kind": "contrast",
+      "labels": [
+        "El vitral es medio de relación, no el otro término de la relación"
+      ]
+    },
+    {
+      "id": "T06-B94",
+      "start": 2288.12,
+      "end": 2327.54,
+      "title": "El cuidado cotidiano da contenido a la pregunta por lo que sostiene la vida",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 7,
+      "canonicalHeading": "El regalo de la existencia",
+      "concept": "T10.plug",
+      "kind": "contrast",
+      "labels": [
+        "El cuidado cotidiano da contenido a la pregunta por lo que sostiene la vida"
+      ]
+    },
+    {
+      "id": "T06-B95",
+      "start": 2327.54,
+      "end": 2362.76,
+      "title": "Concluir que hay un Creador y advertir una relación presente no son la misma experiencia",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 7,
+      "canonicalHeading": "La Emunah es una conciencia fundacional directa, no una prueba",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Concluir que hay un Creador y advertir una relación presente no son la misma experiencia"
+      ]
+    },
+    {
+      "id": "T06-B96",
+      "start": 2362.76,
+      "end": 2395.5,
+      "title": "Al nombrar su dependencia actual, la clase pasa de una idea distante a una relación",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "Al nombrar su dependencia actual, la clase pasa de una idea distante a una relación"
+      ]
+    },
+    {
+      "id": "T06-B97",
+      "start": 2395.5,
+      "end": 2413.12,
+      "title": "Saber que alguien existió en la historia contrasta con recibir existencia ahora",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 8,
+      "canonicalHeading": "El pulso del presente: Emuná como conexión constante",
+      "concept": "T10.plug",
+      "kind": "contrast",
+      "labels": [
+        "Saber que alguien existió en la historia contrasta con recibir existencia ahora"
+      ]
+    },
+    {
+      "id": "T06-B98",
+      "start": 2413.12,
+      "end": 2470.53,
+      "title": "Cierre y pausa antes de las preguntas del grupo",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T06-B99",
+      "start": 2470.53,
+      "end": 2496.18,
+      "title": "Una estudiante pregunta cómo puede tener certeza de algo que no es ella",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "Una estudiante pregunta cómo puede tener certeza de algo que no es ella"
+      ]
+    },
+    {
+      "id": "T06-B100",
+      "start": 2496.18,
+      "end": 2518.66,
+      "title": "El teatro, la obra y quien la mira no son lo mismo",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "El teatro, la obra y quien la mira no son lo mismo"
+      ]
+    },
+    {
+      "id": "T06-B101",
+      "start": 2518.66,
+      "end": 2540.74,
+      "title": "El escenario ilustra el contexto en que hay experiencia, sin identificarlo con lo que aparece",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.stage",
+      "kind": "contrast",
+      "labels": [
+        "El escenario ilustra el contexto en que hay experiencia, sin identificarlo con lo que aparece"
+      ]
+    },
+    {
+      "id": "T06-B102",
+      "start": 2540.74,
+      "end": 2615.58,
+      "title": "Ejemplo humorístico y afirmaciones generales sobre creencias ajenas; no se usa como prueba",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B103",
+      "start": 2615.58,
+      "end": 2624.94,
+      "title": "Pregunta final parcialmente audible",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T06-B104",
+      "start": 2624.94,
+      "end": 2651.56,
+      "title": "Bitajón se introduce como confianza; la grabación termina durante la distinción",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 1,
+      "canonicalHeading": "Palabras familiares y la búsqueda de claridad",
+      "concept": "T06.twoways",
+      "kind": "contrast",
+      "labels": [
+        "Bitajón se introduce como confianza; la grabación termina durante la distinción"
+      ]
     }
   ]
 };

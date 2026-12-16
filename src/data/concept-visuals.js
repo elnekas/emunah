@@ -13,6 +13,8 @@ export const conceptVisuals = {
   "T06.revise": {kind:"contrast", art:"/visuals/t06-revise.svg"},
   "T06.present": {kind:"contrast", art:"/visuals/t06-present.svg"},
   "T06.cameras": {kind:"contrast", art:"/visuals/t06-cameras.svg"},
+  "T06.glass": {kind:"contrast", art:"/visuals/t06-glass.svg"},
+  "T06.stage": {kind:"contrast", art:"/visuals/t06-stage.svg"},
   "T06.plan": {kind:"contrast", art:"/visuals/t06-plan.svg"},
   "T06.sieve": {kind:"contrast", art:"/visuals/t06-sieve.svg"},
   "T06.bricks": {kind:"contrast", art:"/visuals/t06-bricks.svg"},
