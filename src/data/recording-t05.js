@@ -2,7 +2,7 @@ export const t05Film = {
   "sourceKey": "T05",
   "language": "es",
   "duration": 2025.05,
-  "reviewedThrough": 642.99,
+  "reviewedThrough": 1322.41,
   "beats": [
     {
       "id": "T05-B01",
@@ -378,8 +378,359 @@ export const t05Film = {
       ]
     },
     {
-      "id": "T05-PENDING",
+      "id": "T05-B28",
       "start": 642.99,
+      "end": 669.54,
+      "title": "La fuerza que vemos remite a su origen",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "El vocabulario de la acción frente a la esencia",
+      "concept": "T05.effects"
+    },
+    {
+      "id": "T05-B29",
+      "start": 669.54,
+      "end": 693.36,
+      "title": "Ser el origen de una capacidad no es ser esa capacidad",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "El vocabulario de la acción frente a la esencia",
+      "concept": "T05.effects"
+    },
+    {
+      "id": "T05-B30",
+      "start": 693.36,
+      "end": 719.5,
+      "title": "La voluntad como cualidad; la pregunta por el mal queda abierta",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "El vocabulario de la acción frente a la esencia",
+      "concept": "T05.effects"
+    },
+    {
+      "id": "T05-B31",
+      "start": 719.5,
+      "end": 740.13,
+      "title": "En el ejemplo de las papas, la persona se pone el límite",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 4,
+      "canonicalHeading": "Límites y la elección de la autolimitación",
+      "concept": "T05.fries"
+    },
+    {
+      "id": "T05-B32",
+      "start": 740.13,
+      "end": 770.12,
+      "title": "Los dos amigos eligen lo mismo, pero toman rumbos distintos",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 4,
+      "canonicalHeading": "Límites y la elección de la autolimitación",
+      "concept": "T05.twofriends",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B33",
+      "start": 770.12,
+      "end": 791.45,
+      "title": "¿Más opciones en el momento significan más libertad?",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 4,
+      "canonicalHeading": "Límites y la elección de la autolimitación",
+      "concept": "T05.twofriends",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B34",
+      "start": 791.45,
+      "end": 816.99,
+      "title": "Libertad también es poder actuar según lo que decidiste",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 4,
+      "canonicalHeading": "Límites y la elección de la autolimitación",
+      "concept": "T05.twofriends",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B35",
+      "start": 816.99,
+      "end": 836.94,
+      "title": "La decisión sobre la piedra abarca toda su historia",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T05.fixed"
+    },
+    {
+      "id": "T05-B36",
+      "start": 836.94,
+      "end": 863.69,
+      "title": "Cambiar un límite deliberado no demuestra por sí solo más fuerza",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T05.fixed"
+    },
+    {
+      "id": "T05-B37",
+      "start": 863.69,
+      "end": 889.4,
+      "title": "Cambiar por sorpresa implicaría una decisión inicial incompleta",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 4,
+      "canonicalHeading": "Las implicaciones del cambio y la limitación",
+      "concept": "T05.revise"
+    },
+    {
+      "id": "T05-B38",
+      "start": 889.4,
+      "end": 906.62,
+      "title": "Si aparece un dato nuevo, estamos hablando de una decisión en el tiempo",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 4,
+      "canonicalHeading": "Las implicaciones del cambio y la limitación",
+      "concept": "T05.revise"
+    },
+    {
+      "id": "T05-B39",
+      "start": 906.62,
+      "end": 918.02,
+      "title": "La imagen cambia: ver juntas las posibilidades de la piedra",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T05.fixed"
+    },
+    {
+      "id": "T05-B40",
+      "start": 918.02,
+      "end": 939.32,
+      "title": "Un punto de polvo basta: el tamaño no es lo que explica el límite",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 3,
+      "canonicalHeading": "Poder definido por la voluntad eterna perfecta",
+      "concept": "T09.stone",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B41",
+      "start": 939.32,
+      "end": 957.31,
+      "title": "Una decisión fija también puede incluir una condición",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Decisiones condicionales y una realidad unificada",
+      "concept": "T05.rule"
+    },
+    {
+      "id": "T05-B42",
+      "start": 957.31,
+      "end": 978.59,
+      "title": "La condición cambia el desenlace, no la regla",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 5,
+      "canonicalHeading": "Decisiones condicionales y una realidad unificada",
+      "concept": "T05.rule"
+    },
+    {
+      "id": "T05-B43",
+      "start": 978.59,
+      "end": 1001.57,
+      "title": "Contar dos sucesos en orden no demuestra un cambio de ánimo",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T05.storyboard"
+    },
+    {
+      "id": "T05-B44",
+      "start": 1001.57,
+      "end": 1023.87,
+      "title": "Pasaje sin palabras verificadas en el borrador",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B45",
+      "start": 1023.87,
+      "end": 1040.32,
+      "title": "La secuencia narrada y el plano desde el que se explica",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 5,
+      "canonicalHeading": "Más allá del temperamento secuencial",
+      "concept": "T05.storyboard"
+    },
+    {
+      "id": "T05-B46",
+      "start": 1040.32,
+      "end": 1058.26,
+      "title": "Pausa para organizar el ejercicio",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T05-B47",
+      "start": 1058.26,
+      "end": 1073.98,
+      "title": "Primero, imaginar al personaje y el lugar donde vive",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T05.author"
+    },
+    {
+      "id": "T05-B48",
+      "start": 1073.98,
+      "end": 1097.43,
+      "title": "Edad, aspecto y entorno: todas son pistas dentro del mundo imaginado",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T05.author"
+    },
+    {
+      "id": "T05-B49",
+      "start": 1097.43,
+      "end": 1137.94,
+      "title": "El grupo comparte el personaje del ejercicio",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B50",
+      "start": 1137.94,
+      "end": 1168.52,
+      "title": "El personaje busca a quien lo imaginó",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "La búsqueda del Creador: Un error fundamental",
+      "concept": "T05.seek"
+    },
+    {
+      "id": "T05-B51",
+      "start": 1168.52,
+      "end": 1189.85,
+      "title": "El arcoíris puede ser una pista; ¿puede ser la autora?",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.rainbow",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B52",
+      "start": 1189.85,
+      "end": 1237.12,
+      "title": "Reconocer una decisión de la autora no es encontrarla dentro de la escena",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.rainbow",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B53",
+      "start": 1237.12,
+      "end": 1265.44,
+      "title": "Del arcoíris al planeta: cambiar de escala no cambia de plano",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "La búsqueda del Creador: Un error fundamental",
+      "concept": "T05.zoom",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B54",
+      "start": 1265.44,
+      "end": 1282.7,
+      "title": "Intercambio de respuestas sobre el planeta",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B55",
+      "start": 1282.7,
+      "end": 1300.08,
+      "title": "Ni la galaxia ni el universo sacan al personaje de su mundo",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 2,
+      "canonicalHeading": "La búsqueda del Creador: Un error fundamental",
+      "concept": "T05.zoom",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B56",
+      "start": 1300.08,
+      "end": 1322.41,
+      "title": "Señalar lo creado no es señalar a su creador",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.notparts"
+    },
+    {
+      "id": "T05-PENDING",
+      "start": 1322.41,
       "end": 2025.05,
       "title": "Resto de la clase pendiente de revisión detallada",
       "status": "unreviewed"
