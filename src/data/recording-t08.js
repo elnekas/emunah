@@ -2,7 +2,7 @@ export const t08Film = {
   "sourceKey": "T08",
   "language": "es",
   "duration": 2771.52,
-  "reviewedThrough": 1711.93,
+  "reviewedThrough": 2331.75,
   "beats": [
     {
       "id": "T08-B01",
@@ -971,6 +971,388 @@ export const t08Film = {
     {
       "id": "T08-B69",
       "start": 1711.93,
+      "end": 1740.22,
+      "title": "El repaso de independencia y existencia necesaria introduce el quinto punto",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+      "concept": "T08.center",
+      "kind": "contrast",
+      "labels": [
+        "El repaso de independencia y existencia necesaria introduce el quinto punto"
+      ]
+    },
+    {
+      "id": "T08-B70",
+      "start": 1740.22,
+      "end": 1762.07,
+      "title": "Pshitut plantea una sencillez que no significa pobreza de capacidades",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "Pshitut plantea una sencillez que no significa pobreza de capacidades"
+      ]
+    },
+    {
+      "id": "T08-B71",
+      "start": 1762.07,
+      "end": 1773.33,
+      "title": "En nosotros, una sola facultad depende de muchos pasos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "En nosotros, una sola facultad depende de muchos pasos"
+      ]
+    },
+    {
+      "id": "T08-B72",
+      "start": 1773.33,
+      "end": 1814.01,
+      "title": "Para ver se necesita luz, un ojo que la reciba y un cerebro que procese la señal",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T12.sight",
+      "kind": "contrast",
+      "labels": [
+        "Para ver se necesita luz, un ojo que la reciba y un cerebro que procese la señal"
+      ]
+    },
+    {
+      "id": "T08-B73",
+      "start": 1814.01,
+      "end": 1835.59,
+      "title": "Oír también depende de una cadena: vibración, oído y procesamiento",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T12.hearing",
+      "kind": "contrast",
+      "labels": [
+        "Oír también depende de una cadena: vibración, oído y procesamiento"
+      ]
+    },
+    {
+      "id": "T08-B74",
+      "start": 1835.59,
+      "end": 1855.63,
+      "title": "El ojo y el oído no pueden intercambiar sus funciones",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "El ojo y el oído no pueden intercambiar sus funciones"
+      ]
+    },
+    {
+      "id": "T08-B75",
+      "start": 1855.63,
+      "end": 1867.19,
+      "title": "La pared y la distancia muestran límites de cada sentido",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T12.sight",
+      "kind": "contrast",
+      "labels": [
+        "La pared y la distancia muestran límites de cada sentido"
+      ]
+    },
+    {
+      "id": "T08-B76",
+      "start": 1867.19,
+      "end": 1891.85,
+      "title": "En este argumento, las distintas facultades humanas no implican órganos en la Fuente",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "En este argumento, las distintas facultades humanas no implican órganos en la Fuente"
+      ]
+    },
+    {
+      "id": "T08-B77",
+      "start": 1891.85,
+      "end": 1912.6,
+      "title": "El personaje imaginado sirve para plantear la pregunta, no para reducir la realidad a una fantasía",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T09.frame",
+      "kind": "contrast",
+      "labels": [
+        "El personaje imaginado sirve para plantear la pregunta, no para reducir la realidad a una fantasía"
+      ]
+    },
+    {
+      "id": "T08-B78",
+      "start": 1912.6,
+      "end": 1937.86,
+      "title": "Imaginar una silla y construir una que resista no son la misma capacidad",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T12.chair",
+      "kind": "contrast",
+      "labels": [
+        "Imaginar una silla y construir una que resista no son la misma capacidad"
+      ]
+    },
+    {
+      "id": "T08-B79",
+      "start": 1937.86,
+      "end": 1958.22,
+      "title": "El diseño humano necesita materiales, técnica y trabajo para volverse objeto",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T12.chair",
+      "kind": "contrast",
+      "labels": [
+        "El diseño humano necesita materiales, técnica y trabajo para volverse objeto"
+      ]
+    },
+    {
+      "id": "T08-B80",
+      "start": 1958.22,
+      "end": 1985.2,
+      "title": "La tesis de sencillez no supone una cadena de fabricación en Hashem",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "La tesis de sencillez no supone una cadena de fabricación en Hashem"
+      ]
+    },
+    {
+      "id": "T08-B81",
+      "start": 1985.2,
+      "end": 2012.17,
+      "title": "La dificultad está en pensar toda esa diversidad sin dividir la Fuente en partes",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "La dificultad está en pensar toda esa diversidad sin dividir la Fuente en partes"
+      ]
+    },
+    {
+      "id": "T08-B82",
+      "start": 2012.17,
+      "end": 2033.39,
+      "title": "Un sistema digital combina secuencias de dos estados para expresar información muy distinta",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T08.binary",
+      "kind": "contrast",
+      "labels": [
+        "Un sistema digital combina secuencias de dos estados para expresar información muy distinta"
+      ]
+    },
+    {
+      "id": "T08-B83",
+      "start": 2033.39,
+      "end": 2054.96,
+      "title": "Un mundo simulado puede emerger de un código que no se parece a lo que ves",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T08.binary",
+      "kind": "contrast",
+      "labels": [
+        "Un mundo simulado puede emerger de un código que no se parece a lo que ves"
+      ]
+    },
+    {
+      "id": "T08-B84",
+      "start": 2054.96,
+      "end": 2074.74,
+      "title": "La clase usa los dos estados como imagen de mostrar y ocultar",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T08.binary",
+      "kind": "contrast",
+      "labels": [
+        "La clase usa los dos estados como imagen de mostrar y ocultar"
+      ]
+    },
+    {
+      "id": "T08-B85",
+      "start": 2074.74,
+      "end": 2097.04,
+      "title": "Una facultad muestra un aspecto de manera acotada, no la totalidad",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T12.window",
+      "kind": "contrast",
+      "labels": [
+        "Una facultad muestra un aspecto de manera acotada, no la totalidad"
+      ]
+    },
+    {
+      "id": "T08-B86",
+      "start": 2097.04,
+      "end": 2143.59,
+      "title": "Pausa e intercambio sin un punto didáctico claro",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T08-B87",
+      "start": 2143.59,
+      "end": 2174.35,
+      "title": "Un mismo código puede producir cosas tan distintas como imagen y sonido",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T08.binary",
+      "kind": "contrast",
+      "labels": [
+        "Un mismo código puede producir cosas tan distintas como imagen y sonido"
+      ]
+    },
+    {
+      "id": "T08-B88",
+      "start": 2174.35,
+      "end": 2196.43,
+      "title": "Lo que llega al receptor se presenta con límites",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T12.window",
+      "kind": "contrast",
+      "labels": [
+        "Lo que llega al receptor se presenta con límites"
+      ]
+    },
+    {
+      "id": "T08-B89",
+      "start": 2196.43,
+      "end": 2221.91,
+      "title": "Intelecto, vista e imaginación son ejemplos de lo que se recibe por separado",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "Intelecto, vista e imaginación son ejemplos de lo que se recibe por separado"
+      ]
+    },
+    {
+      "id": "T08-B90",
+      "start": 2221.91,
+      "end": 2242.01,
+      "title": "Recibimos aspectos distinguibles en vez de una totalidad imposible de abarcar",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T08.prism",
+      "kind": "contrast",
+      "labels": [
+        "Recibimos aspectos distinguibles en vez de una totalidad imposible de abarcar"
+      ]
+    },
+    {
+      "id": "T08-B91",
+      "start": 2242.01,
+      "end": 2263.61,
+      "title": "El prisma desvía cada color de modo distinto y hace visible el espectro",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T08.prism",
+      "kind": "contrast",
+      "labels": [
+        "El prisma desvía cada color de modo distinto y hace visible el espectro"
+      ]
+    },
+    {
+      "id": "T08-B92",
+      "start": 2263.61,
+      "end": 2289.71,
+      "title": "La clase toma el prisma como imagen de la recepción, no como descripción física de Hashem",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T08.prism",
+      "kind": "contrast",
+      "labels": [
+        "La clase toma el prisma como imagen de la recepción, no como descripción física de Hashem"
+      ]
+    },
+    {
+      "id": "T08-B93",
+      "start": 2289.71,
+      "end": 2302.68,
+      "title": "Justicia, bondad e intelecto aparecen como expresiones distinguibles",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 2,
+      "canonicalHeading": "El vocabulario de la acción frente a la esencia",
+      "concept": "T08.prism",
+      "kind": "contrast",
+      "labels": [
+        "Justicia, bondad e intelecto aparecen como expresiones distinguibles"
+      ]
+    },
+    {
+      "id": "T08-B94",
+      "start": 2302.68,
+      "end": 2331.75,
+      "title": "Volver al ejemplo de los talentos: no todos expresamos las mismas capacidades",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Volver al ejemplo de los talentos: no todos expresamos las mismas capacidades"
+      ]
+    },
+    {
+      "id": "T08-B95",
+      "start": 2331.75,
       "end": 2771.52,
       "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
       "status": "unreviewed"

@@ -5,6 +5,8 @@ export const conceptVisuals = {
   "T08.strengths": {kind:"contrast", art:"/visuals/t08-strengths.svg"},
   "T08.reflection": {kind:"contrast", art:"/visuals/t08-reflection.svg"},
   "T08.feed": {kind:"contrast", art:"/visuals/t08-feed.svg"},
+  "T08.binary": {kind:"contrast", art:"/visuals/t08-binary.svg"},
+  "T08.prism": {kind:"contrast", art:"/visuals/t08-prism.svg"},
   "T08.center": {kind:"contrast", art:"/visuals/t08-center.svg"},
   "T08.basis": {kind:"contrast", art:"/visuals/t08-basis.svg"},
   "T09.rain": {kind:"contrast", art:"/visuals/t09-rain.svg"},
