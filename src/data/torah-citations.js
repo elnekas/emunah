@@ -683,6 +683,7 @@ export const torahCitations = {
 
 export const torahMentions = [
   {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T05", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
+  {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T01", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
   {"id": "cal-rashi-genesis-first-command", "sourceKey": "CAL-R001", "at": 242.77, "lessonKeys": [], "notes": {"en": "Rashi asks why the Torah begins with creation rather than this command. The birth-of-a-people comparison is the teacher’s interpretation."}},
   {"id": "cal-ezekiel-siege", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "The class opens by describing the event without naming Ezekiel."}, "at": 18.99},
   {"id": "cal-zechariah-tenth", "sourceKey": "CAL-R066", "lessonKeys": [], "notes": {"en": "The verse names the fast of the tenth month and looks toward its transformation."}, "parallel": true},

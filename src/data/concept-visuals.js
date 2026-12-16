@@ -51,6 +51,7 @@ export const conceptVisuals = {
   "T09.commit": {kind:"contrast", art:"/visuals/t09-commit.svg"},
   "T09.preference": {kind:"contrast", art:"/visuals/t09-preference.svg"},
   "T02.chess": {kind:"contrast", art:"/visuals/t02-chess-es.svg"},
+  "T13.edge": {kind:"contrast", art:"/visuals/t13-not-another-orbit-es.svg"},
   "T10.chess": {kind:"contrast", art:"/visuals/t10-chess.svg"},
   "T10.bracha": {kind:"contrast", art:"/visuals/t10-bracha.svg"},
   "T10.trade": {kind:"contrast", art:"/visuals/t10-trade.svg"},

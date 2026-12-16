@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" role="img" aria-labelledby="title desc">
+<title id="title">No es otra órbita</title><desc id="desc">El dibujo compara ampliar una medida espacial con dejar de aplicarla. No propone un lugar físico fuera del universo.</desc>
+<defs><radialGradient id="space"><stop stop-color="#394a68"/><stop offset="1" stop-color="#171c32"/></radialGradient><radialGradient id="earth" cx=".32" cy=".28"><stop stop-color="#b6d0bb"/><stop offset=".55" stop-color="#719a96"/><stop offset="1" stop-color="#3a6374"/></radialGradient></defs>
+<rect width="720" height="512" rx="30" fill="#f0e3c8"/>
+<text x="360" y="68" text-anchor="middle" fill="#292d43" font-family="Georgia,serif" font-size="46">No es otra órbita</text>
+<rect x="52" y="107" width="616" height="270" rx="22" fill="url(#space)"/>
+<g fill="#ecdbaf" opacity=".7"><circle cx="89" cy="157" r="1.8"/><circle cx="125" cy="191" r="1.5"/><circle cx="273" cy="195" r="2.1"/><circle cx="311" cy="154" r="1.8"/><circle cx="630" cy="145" r="2"/><circle cx="470" cy="151" r="1.6"/><circle cx="569" cy="173" r="1.9"/><circle cx="346" cy="289" r="1.7"/><circle cx="101" cy="299" r="1.7"/></g>
+<path d="M351 127v223" stroke="#e8dabc" stroke-opacity=".34"/>
+<g fill="none" stroke="#c0ac80"><ellipse cx="202" cy="233" rx="77" ry="40" transform="rotate(-17 202 233)"/><ellipse cx="202" cy="233" rx="113" ry="62" transform="rotate(-17 202 233)" stroke-dasharray="5 5"/></g>
+<circle cx="202" cy="233" r="33" fill="url(#earth)"/><path d="M270 201l5-12 12 4" fill="none" stroke="#e6b971" stroke-width="3"/>
+<g stroke-width="5" stroke-linecap="round"><path d="M420 244h175m-159 0v-12m32 12v-12m32 12v-12m32 12v-12m32 12v-12" stroke="#ceb98c"/><path d="M462 285l92-90" stroke="#df8b73"/></g>
+<g fill="#fff2d3" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle"><text x="202" y="338">Más lejos: misma medida</text><text x="506" y="338">Fuera de esa categoría</text></g>
+<text x="360" y="444" text-anchor="middle" fill="#292d43" font-family="Georgia,serif" font-size="28">La pregunta no se resuelve alejando el borde.</text>
+</svg>
