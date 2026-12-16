@@ -1,6 +1,7 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "t20-deut-blood-life": {"ref":"Deuteronomy 12:23","url":"https://www.sefaria.org/Deuteronomy.12.23","he":"כי הדם הוא הנפש","en":"For the blood is the life.","es":"Porque la sangre es la vida.","notes":{"en":"The verse gives a reason not to consume blood. The map of soul faculties in the class is an interpretive development, not a claim made by the verse.","es":"El versículo explica por qué no se consume sangre. El mapa de facultades del alma es una interpretación de la clase, no una afirmación del versículo."}},
   "t02-ramchal-unity": {"ref": "Derekh Hashem I:1:6", "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_the_Creator.6", "he": "שהמצוי הזה ית״ש מוכרח שיהיה א׳ ולא יותר", "en": "This Being, blessed be He, must be one and not more.", "es": "Este Ser, bendito sea, ha de ser uno y no más."},
   "t02-ramchal-simplicity": {"ref": "Derekh Hashem I:1:5", "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_the_Creator.5", "he": "שמציאותו ית׳ מציאות פשוט בלי הרכבה וריבוי כלל", "en": "His existence is simple, with no composition or multiplicity at all.", "es": "Su existencia es simple, sin composición ni multiplicidad alguna."},
   "cal-ezekiel-siege": {"ref": "Ezekiel 24:2", "url": "https://www.sefaria.org/Ezekiel.24.2", "he": "כתב לך את שם היום את עצם היום הזה סמך מלך בבל אל ירושלם בעצם היום הזה", "en": "Write down the date, this very day: on this very day the king of Babylon laid siege to Jerusalem."},
@@ -682,6 +683,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"t20-deut-blood-life","sourceKey":"T20","at":1073.06,"lessonKeys":["A17"],"notes":{"en":"The Hebrew phrase is recognizable in the oral teaching.","es":"La frase hebrea se reconoce en la exposición oral."}},
   {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T05", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
   {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T01", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
   {"id": "cal-rashi-genesis-first-command", "sourceKey": "CAL-R001", "at": 242.77, "lessonKeys": [], "notes": {"en": "Rashi asks why the Torah begins with creation rather than this command. The birth-of-a-people comparison is the teacher’s interpretation."}},

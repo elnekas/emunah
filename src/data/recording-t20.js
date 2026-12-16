@@ -2,7 +2,7 @@ export const t20Film = {
   "sourceKey": "T20",
   "language": "es",
   "duration": 2994.143492,
-  "reviewedThrough": 1046.25,
+  "reviewedThrough": 2172.11,
   "beats": [
     {
       "id": "T20-B01",
@@ -487,10 +487,455 @@ export const t20Film = {
       ]
     },
     {
-      "id": "T20-tail",
+      "id": "T20-B33",
       "start": 1046.25,
+      "end": 1066.3,
+      "title": "La clase extiende la distinción entre idea y soporte a la Neshama",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "La clase extiende la distinción entre idea y soporte a la Neshama"
+      ]
+    },
+    {
+      "id": "T20-B34",
+      "start": 1066.3,
+      "end": 1080.59,
+      "title": "«La sangre es la vida»: el versículo que la clase toma como punto de partida",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "«La sangre es la vida»: el versículo que la clase toma como punto de partida"
+      ]
+    },
+    {
+      "id": "T20-B35",
+      "start": 1080.59,
+      "end": 1142.5,
+      "title": "Digresión sobre análisis de sangre y rasgos personales; sin conclusión médica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B36",
+      "start": 1142.5,
+      "end": 1155.86,
+      "title": "La clase distingue lo que una señal indica de la señal misma",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "La clase distingue lo que una señal indica de la señal misma"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B37",
+      "start": 1155.86,
+      "end": 1169.78,
+      "title": "El código informático sirve de analogía para distinguir instrucciones y soporte",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "El código informático sirve de analogía para distinguir instrucciones y soporte"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B38",
+      "start": 1169.78,
+      "end": 1280.16,
+      "title": "Conversación sobre sangre, órganos y médula; no se infiere una correspondencia anatómica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B39",
+      "start": 1280.16,
+      "end": 1315.69,
+      "title": "Moach, Lev y Kaved: el mapa de tres planos del maestro",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 7,
+      "canonicalHeading": "El Orden Melech: Moach, Lev, Kaved",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Moach, Lev y Kaved: el mapa de tres planos del maestro"
+      ]
+    },
+    {
+      "id": "T20-B40",
+      "start": 1315.69,
+      "end": 1366.8,
+      "title": "Estudios no identificados y afirmaciones sobre la localización de decisiones",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B41",
+      "start": 1366.8,
+      "end": 1385.6,
+      "title": "Ruaj se introduce como el plano intermedio del modelo de la clase",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 1,
+      "canonicalHeading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Ruaj se introduce como el plano intermedio del modelo de la clase"
+      ]
+    },
+    {
+      "id": "T20-B42",
+      "start": 1385.6,
+      "end": 1583.72,
+      "title": "Digresión sobre oxígeno, combustión y motores; no se trata como una lección de fisiología",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B43",
+      "start": 1583.72,
+      "end": 1621.98,
+      "title": "El maestro vuelve a distinguir instinto, emoción e intelecto",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 1,
+      "canonicalHeading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "El maestro vuelve a distinguir instinto, emoción e intelecto"
+      ]
+    },
+    {
+      "id": "T20-B44",
+      "start": 1621.98,
+      "end": 1641.84,
+      "title": "El mapa llega a Moach: pensar y relacionar ideas",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "El mapa llega a Moach: pensar y relacionar ideas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B45",
+      "start": 1641.84,
+      "end": 1666.48,
+      "title": "Una red sirve de imagen para la huella física, no para identificarla con la idea",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 3,
+      "canonicalHeading": "Distinguiendo la correlación de la causalidad",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "Una red sirve de imagen para la huella física, no para identificarla con la idea"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B46",
+      "start": 1666.48,
+      "end": 1693.18,
+      "title": "Una idea y la forma en que queda registrada son dos preguntas",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 3,
+      "canonicalHeading": "Distinguiendo la correlación de la causalidad",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "Una idea y la forma en que queda registrada son dos preguntas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B47",
+      "start": 1693.18,
+      "end": 1768.42,
+      "title": "Afirmaciones fisiológicas sobre intuición y reacciones; se conserva el audio sin ilustrarlas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B48",
+      "start": 1768.42,
+      "end": 1800.96,
+      "title": "La pregunta vuelve a cómo algo físico puede codificar información",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "La pregunta vuelve a cómo algo físico puede codificar información"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B49",
+      "start": 1800.96,
+      "end": 1826.77,
+      "title": "Oír un nombre y entender que nos llaman no es lo mismo que oír un sonido",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.trace",
+      "kind": "contrast",
+      "labels": [
+        "Oír un nombre y entender que nos llaman no es lo mismo que oír un sonido"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B50",
+      "start": 1826.77,
+      "end": 1861.27,
+      "title": "Aprender el número uno deja una huella; la huella no es el número",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Aprender el número uno deja una huella; la huella no es el número"
+      ]
+    },
+    {
+      "id": "T20-B51",
+      "start": 1861.27,
+      "end": 1892.59,
+      "title": "El grupo pregunta si cambiar el signo cambia la suma",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.number",
+      "kind": "contrast",
+      "labels": [
+        "El grupo pregunta si cambiar el signo cambia la suma"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B52",
+      "start": 1892.59,
+      "end": 1905.49,
+      "title": "Cambiar el nombre no cambia el objeto ni la relación",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Cambiar el nombre no cambia el objeto ni la relación"
+      ]
+    },
+    {
+      "id": "T20-B53",
+      "start": 1905.49,
+      "end": 1925.07,
+      "title": "Un sombrero tiene nombres distintos en idiomas distintos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Un sombrero tiene nombres distintos en idiomas distintos"
+      ]
+    },
+    {
+      "id": "T20-B54",
+      "start": 1925.07,
+      "end": 1950.27,
+      "title": "Un mismo sombrero puede proteger del sol o señalar pertenencia",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 8,
+      "canonicalHeading": "Distinguiendo reinos: el físico, el espiritual y la Fuente Divina",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Un mismo sombrero puede proteger del sol o señalar pertenencia"
+      ]
+    },
+    {
+      "id": "T20-B55",
+      "start": 1950.27,
+      "end": 1961.85,
+      "title": "La Neshama se presenta como vínculo entre concepto y acción física",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "La Neshama se presenta como vínculo entre concepto y acción física"
+      ]
+    },
+    {
+      "id": "T20-B56",
+      "start": 1961.85,
+      "end": 1993.1,
+      "title": "El grupo distingue contar de la manera de escribir el conteo",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.number",
+      "kind": "contrast",
+      "labels": [
+        "El grupo distingue contar de la manera de escribir el conteo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B57",
+      "start": 1993.1,
+      "end": 2027.84,
+      "title": "Decimal y binario pueden expresar exactamente la misma cantidad",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.number",
+      "kind": "contrast",
+      "labels": [
+        "Decimal y binario pueden expresar exactamente la misma cantidad"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B58",
+      "start": 2027.84,
+      "end": 2069.08,
+      "title": "Intercambio parcialmente audible antes de retomar las matemáticas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B59",
+      "start": 2069.08,
+      "end": 2092.78,
+      "title": "Las matemáticas describen patrones que reconocemos en el mundo",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.number",
+      "kind": "contrast",
+      "labels": [
+        "Las matemáticas describen patrones que reconocemos en el mundo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B60",
+      "start": 2092.78,
+      "end": 2141.53,
+      "title": "Ejemplos sobre espirales y átomos; no se ilustran equivalencias científicas no demostradas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B61",
+      "start": 2141.53,
+      "end": 2172.11,
+      "title": "El número ayuda a describir lo que vemos sin ser el objeto descrito",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 7,
+      "canonicalHeading": "Definiendo el reino de lo no físico",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "El número ayuda a describir lo que vemos sin ser el objeto descrito"
+      ]
+    },
+    {
+      "id": "T20-tail",
+      "start": 2172.11,
       "end": 2994.143492,
-      "title": "Resto de la clase: sincronización detallada pendiente",
+      "title": "Último tramo: sincronización detallada pendiente",
       "status": "unreviewed"
     }
   ]

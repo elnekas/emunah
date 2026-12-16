@@ -55,6 +55,8 @@ export const conceptVisuals = {
   "T13.window": {kind:"contrast", art:"/visuals/t13-life-and-feed-es.svg"},
   "T35.three": {kind:"contrast", art:"/visuals/t35-three-tests-es.svg"},
   "T35.physics": {kind:"contrast", art:"/visuals/t35-physics-now-es.svg"},
+  "T20.number": {kind:"contrast", art:"/visuals/t20-same-five-es.svg"},
+  "T20.trace": {kind:"contrast", art:"/visuals/t20-signal-meaning-es.svg"},
   "T20.stone": {kind:"contrast", art:"/visuals/t20-stone-relations-es.svg"},
   "T20.ink": {kind:"contrast", art:"/visuals/t20-idea-ink-es.svg"},
   "T35.joke": {kind:"contrast", art:"/visuals/t35-shortcut-es.svg"},
