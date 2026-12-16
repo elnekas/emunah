@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="title desc">
+<title id="title">Las llaves del auto</title><desc id="desc">Una petición urgente a un adulto no hace seguro que un niño maneje.</desc>
+<defs><linearGradient id="paper" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbf1dc"/><stop offset="1" stop-color="#eadbc2"/></linearGradient><linearGradient id="brass" x2=".8" y2="1"><stop stop-color="#d7b075"/><stop offset="1" stop-color="#a76c37"/></linearGradient></defs>
+<rect width="720" height="540" rx="34" fill="url(#paper)"/>
+<path d="M44 115H676M44 432H676" stroke="#9d7756" stroke-opacity=".34" stroke-width="2"/>
+<text x="360" y="88" font-family="Georgia,serif" font-size="46" fill="#292d43" text-anchor="middle">Las llaves del auto</text>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M72 212q0-29 29-29h151q28 0 28 29v68q0 29-28 29h-80l-27 25 5-25h-49q-29 0-29-29z" fill="#fff7e8" stroke="#a5835a" stroke-width="2"/>
+<text x="176" y="239" font-family="system-ui,sans-serif" font-size="22" fill="#392d29" text-anchor="middle">«¿Me das</text>
+<text x="176" y="270" font-family="system-ui,sans-serif" font-size="22" fill="#392d29" text-anchor="middle">las llaves?»</text>
+<path d="M293 247h38m-10-10 10 10-10 10" stroke="#9b7550" stroke-width="3" fill="none"/>
+<circle cx="378" cy="234" r="37" fill="none" stroke="#384052" stroke-width="10"/>
+<path d="M389 262l43 70 18 4 4-14 17 4 7-18-57-53c-1-12-5-21-15-26a28 28 0 1 0-17 33z" fill="url(#brass)" stroke="#694529" stroke-width="3"/>
+<circle cx="397" cy="247" r="7" fill="#f2e5ca" stroke="#694529" stroke-width="2"/>
+<path d="M501 247h52" stroke="#9b7550" stroke-width="3" stroke-dasharray="6 8"/>
+<circle cx="582" cy="245" r="45" fill="#e7decc" stroke="#494e62" stroke-width="5"/>
+<circle cx="582" cy="245" r="10" fill="#494e62"/>
+<path d="M546 222l36 23 36-23M582 245v44" fill="none" stroke="#494e62" stroke-width="5"/>
+<path d="M547 277l69-67" fill="none" stroke="#9d493b" stroke-width="6"/>
+</g>
+<text x="172" y="381" font-family="system-ui,sans-serif" font-size="24" fill="#292d43" text-anchor="middle">El niño quiere manejar</text>
+<text x="553" y="370" font-family="system-ui,sans-serif" font-size="24" fill="#292d43" text-anchor="middle">El adulto ve</text>
+<text x="553" y="400" font-family="system-ui,sans-serif" font-size="24" fill="#292d43" text-anchor="middle">el riesgo</text>
+<text x="360" y="469" font-family="Georgia,serif" font-size="26" fill="#292d43" text-anchor="middle">Insistir no vuelve segura la decisión.</text>
+</svg>

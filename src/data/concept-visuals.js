@@ -58,6 +58,7 @@ export const conceptVisuals = {
   "T10.filter": {kind:"contrast", art:"/visuals/t10-filter.svg"},
   "T10.coffee": {kind:"contrast", art:"/visuals/t10-coffee.svg"},
   "T10.branch": {kind:"contrast", art:"/visuals/t10-branch.svg"},
+  "T02.keys": {kind:"contrast", art:"/visuals/t02-car-keys-es.svg"},
   "T10.piano": {kind:"contrast", art:"/visuals/t30-bowling-and-piano.svg"},
   "T10.request": {kind:"contrast", art:"/visuals/t10-request.svg"},
   "T10.bus": {kind:"contrast", art:"/visuals/t10-bus.svg"},
