@@ -1,6 +1,7 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "t05-bereshit-rabbah-hamakom": {"ref": "Bereshit Rabbah 68:9", "url": "https://www.sefaria.org/Bereshit_Rabbah.68.9", "he": "שהוא מקומו של עולם ואין עולמו מקומו", "en": "He is the place of the world, but His world is not His place.", "es": "Él es el lugar del mundo, pero su mundo no es su lugar."},
   "cal-rashi-genesis-first-command": {"ref": "Rashi on Genesis 1:1:1", "url": "https://www.sefaria.org/Rashi_on_Genesis.1.1.1", "he": "לא היה צריך להתחיל את התורה אלא מהחדש הזה לכם, שהיא מצוה ראשונה שנצטוו בה ישראל", "en": "The Torah could have begun with ‘This month shall be for you,’ the first commandment given to Israel."},
   "cal-exodus-12-2": {"ref": "Exodus 12:2", "url": "https://www.sefaria.org/Exodus.12.2", "he": "החדש הזה לכם ראש חדשים ראשון הוא לכם לחדשי השנה", "en": "This month shall be for you the beginning of months; it shall be the first of the months of the year."},
   "cal-chullin-60b-luminaries": {"ref": "Chullin 60b:2", "url": "https://www.sefaria.org/Chullin.60b.2", "he": "אפשר לשני מלכים שישתמשו בכתר אחד? אמר לה: לכי ומעטי את עצמך.", "en": "Can two kings use one crown? He said to her: Go and make yourself smaller."},
@@ -674,6 +675,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id": "t05-bereshit-rabbah-hamakom", "sourceKey": "T05", "at": 1653.61, "lessonKeys": ["A01"], "notes": {"en": "The teacher gives the recognizable wording, without naming the midrash. “Place” here is not a coordinate.", "es": "El maestro pronuncia la frase reconocible sin indicar el nombre del midrash. Aquí «lugar» no es una coordenada."}},
   {"id": "cal-rashi-genesis-first-command", "sourceKey": "CAL-R001", "at": 242.77, "lessonKeys": [], "notes": {"en": "Rashi asks why the Torah begins with creation rather than this command. The birth-of-a-people comparison is the teacher’s interpretation."}},
   {"id": "cal-exodus-12-2", "sourceKey": "CAL-R001", "at": 269.51, "lessonKeys": []},
   {"id": "cal-chullin-60b-luminaries", "sourceKey": "CAL-R001", "at": 1278.89, "lessonKeys": [], "notes": {"en": "The story is recognizable here; the speaker calls it a midrash without naming Chullin. The light-as-renewal teaching is an application."}},

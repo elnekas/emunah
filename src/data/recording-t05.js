@@ -2,7 +2,6 @@ export const t05Film = {
   "sourceKey": "T05",
   "language": "es",
   "duration": 2025.05,
-  "reviewedThrough": 1322.41,
   "beats": [
     {
       "id": "T05-B01",
@@ -729,11 +728,419 @@ export const t05Film = {
       "concept": "T05.notparts"
     },
     {
-      "id": "T05-PENDING",
+      "id": "T05-B57",
       "start": 1322.41,
-      "end": 2025.05,
-      "title": "Resto de la clase pendiente de revisión detallada",
+      "end": 1341.89,
+      "title": "Que el mundo dependa de su autora no lo convierte en su autora",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.notparts"
+    },
+    {
+      "id": "T05-B58",
+      "start": 1341.89,
+      "end": 1379.87,
+      "title": "La autora imagina una aparición dentro de su relato",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.projection",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B59",
+      "start": 1379.87,
+      "end": 1392.68,
+      "title": "¿Ver una figura que se presenta como autora cambia el problema?",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.projection",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B60",
+      "start": 1392.68,
+      "end": 1421.78,
+      "title": "Una proyección puede ser real como imagen sin ser su origen",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.projection",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B61",
+      "start": 1421.78,
+      "end": 1447.06,
+      "title": "El personaje no conoce a la autora desde la perspectiva de la autora",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T05.author"
+    },
+    {
+      "id": "T05-B62",
+      "start": 1447.06,
+      "end": 1467.58,
+      "title": "Si el personaje ha de existir, la comunicación tiene que llegar a su mundo",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.projection",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B63",
+      "start": 1467.58,
+      "end": 1489.7,
+      "title": "Un diario puede transmitir algo de la autora sin confundirla con una imagen",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.diary",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B64",
+      "start": 1489.7,
+      "end": 1505.72,
+      "title": "El personaje puede aprender a conocerla sin verla",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.diary",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B65",
+      "start": 1505.72,
+      "end": 1524.28,
+      "title": "En la amistad, escuchar lo que le importa a la otra persona abre cercanía",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 3,
+      "canonicalHeading": "Honrar al ser como fundamento del amor",
+      "concept": "T05.diary",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B66",
+      "start": 1524.28,
+      "end": 1540.74,
+      "title": "Intercambio breve con palabras no verificadas",
       "status": "unreviewed"
+    },
+    {
+      "id": "T05-B67",
+      "start": 1540.74,
+      "end": 1569.99,
+      "title": "En vez de bajar como figura, la autora envía lo que quiere decir",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T05.diary",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B68",
+      "start": 1569.99,
+      "end": 1588.39,
+      "title": "El personaje recibe la comunicación en su propio plano",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.notparts"
+    },
+    {
+      "id": "T05-B69",
+      "start": 1588.39,
+      "end": 1622.04,
+      "title": "Dentro de la historia queda lugar para la respuesta del personaje",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Conocimiento divino y agencia humana genuina",
+      "concept": "T05.book",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B70",
+      "start": 1622.04,
+      "end": 1653.61,
+      "title": "El mundo depende de su fuente, no al revés",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T05.notparts"
+    },
+    {
+      "id": "T05-B71",
+      "start": 1653.61,
+      "end": 1662.62,
+      "title": "Hamakom: el mundo no contiene aquello de lo que depende",
+      "status": "mapped",
+      "lesson": "A01",
+      "ordinal": 8,
+      "canonicalHeading": "Viviendo dentro del espacio infinito de Hamakom",
+      "concept": "T06.glass",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B72",
+      "start": 1662.62,
+      "end": 1685.58,
+      "title": "La pregunta pasa de la creación a la oración",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T05.fixed"
+    },
+    {
+      "id": "T05-B73",
+      "start": 1685.58,
+      "end": 1695.93,
+      "title": "Breve pausa antes de retomar la pregunta",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B74",
+      "start": 1695.93,
+      "end": 1718.8,
+      "title": "Si no se cambia el plan, ¿qué hace la tefilá?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T05.fixed"
+    },
+    {
+      "id": "T05-B75",
+      "start": 1718.8,
+      "end": 1741.5,
+      "title": "La imagen del consejo no solicitado pone a prueba el supuesto",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 2,
+      "canonicalHeading": "La ilusión del buzón de sugerencias divino",
+      "concept": "T10.request"
+    },
+    {
+      "id": "T05-B76",
+      "start": 1741.5,
+      "end": 1779.81,
+      "title": "Objeciones y ejemplo de enfermedad sin una correspondencia visual verificada",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B77",
+      "start": 1779.81,
+      "end": 1795.11,
+      "title": "La tefilá como ejercicio de transformación de quien reza",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T05.mirror"
+    },
+    {
+      "id": "T05-B78",
+      "start": 1795.11,
+      "end": 1825.55,
+      "title": "En la alabanza, cada imagen de la naturaleza recuerda la dependencia",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T09.connections",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B79",
+      "start": 1825.55,
+      "end": 1839.3,
+      "title": "Reconocer algo de verdad puede cambiar cómo se actúa",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T05.mirror"
+    },
+    {
+      "id": "T05-B80",
+      "start": 1839.3,
+      "end": 1861.21,
+      "title": "En el ejemplo del negocio, la confianza cambia el modo de actuar",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T10.trade",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B81",
+      "start": 1861.21,
+      "end": 1882.51,
+      "title": "Tomar conciencia y actuar de otro modo cambia la posición de la persona",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T09.rain"
+    },
+    {
+      "id": "T05-B82",
+      "start": 1882.51,
+      "end": 1898.33,
+      "title": "El esfuerzo importa por el cambio que produce, no como precio del favor",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T05.mirror"
+    },
+    {
+      "id": "T05-B83",
+      "start": 1898.33,
+      "end": 1936.29,
+      "title": "Aplicación pastoral delicada; no se presenta como regla sobre el sufrimiento",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T05-B84",
+      "start": 1936.29,
+      "end": 1961.24,
+      "title": "La modificación de la tefilá ocurre en quien reza",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T05.mirror"
+    },
+    {
+      "id": "T05-B85",
+      "start": 1961.24,
+      "end": 1990.77,
+      "title": "La persona que cambia forma parte de una red de relaciones",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T09.connections",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B86",
+      "start": 1990.77,
+      "end": 2006.93,
+      "title": "La clase vuelve al reconocimiento que precede al cambio",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T09.connections",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T05-B87",
+      "start": 2006.93,
+      "end": 2025.05,
+      "title": "El libro vuelve como respuesta; la grabación termina a mitad de la idea",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 7,
+      "canonicalHeading": "Conocimiento divino y agencia humana genuina",
+      "concept": "T05.book",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
     }
   ]
 };
