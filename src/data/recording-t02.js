@@ -2,7 +2,7 @@ export const t02Film = {
   "sourceKey": "T02",
   "language": "es",
   "duration": 2614.912,
-  "reviewedThrough": 1262.24,
+  "reviewedThrough": 1906.88,
   "beats": [
     {
       "id": "T02-B01",
@@ -783,8 +783,440 @@ export const t02Film = {
       "end": 1262.24
     },
     {
-      "id": "T02-tail",
+      "id": "T02-B55",
       "start": 1262.24,
+      "title": "Modim: la clase pasa de las peticiones al agradecimiento",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T02.modim",
+      "kind": "contrast",
+      "labels": [
+        "Modim: la clase pasa de las peticiones al agradecimiento"
+      ],
+      "end": 1266.44
+    },
+    {
+      "id": "T02-B56",
+      "start": 1266.44,
+      "title": "Dar y recibir como un lenguaje simbólico, no como roles de hombres y mujeres",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T02.modim",
+      "kind": "contrast",
+      "labels": [
+        "Dar y recibir como un lenguaje simbólico, no como roles de hombres y mujeres"
+      ],
+      "end": 1302.24
+    },
+    {
+      "id": "T02-B57",
+      "start": 1302.24,
+      "title": "El maestro contrasta las fórmulas de bendición con el lenguaje de Modim",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T02.modim",
+      "kind": "contrast",
+      "labels": [
+        "El maestro contrasta las fórmulas de bendición con el lenguaje de Modim"
+      ],
+      "end": 1330.91
+    },
+    {
+      "id": "T02-B58",
+      "start": 1330.91,
+      "title": "¿Qué podemos aportar si a Hashem no le hace falta nada?",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 1,
+      "canonicalHeading": "La autosuficiencia absoluta de Hashem",
+      "concept": "T02.modim",
+      "kind": "contrast",
+      "labels": [
+        "¿Qué podemos aportar si a Hashem no le hace falta nada?"
+      ],
+      "end": 1354.97
+    },
+    {
+      "id": "T02-B59",
+      "start": 1354.97,
+      "title": "Decir «gracias» por indicación de otro no es lo mismo que agradecer",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T02.gratitude",
+      "kind": "contrast",
+      "labels": [
+        "Decir «gracias» por indicación de otro no es lo mismo que agradecer"
+      ],
+      "end": 1378.05
+    },
+    {
+      "id": "T02-B60",
+      "start": 1378.05,
+      "title": "El agradecimiento reconoce un bien recibido desde dentro",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 3,
+      "canonicalHeading": "La naturaleza reflexiva de la Tefilah",
+      "concept": "T02.gratitude",
+      "kind": "contrast",
+      "labels": [
+        "El agradecimiento reconoce un bien recibido desde dentro"
+      ],
+      "end": 1398.94
+    },
+    {
+      "id": "T02-B61",
+      "start": 1398.94,
+      "title": "Modim reconoce lo ya recibido, en vez de pedir lo que falta",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 7,
+      "canonicalHeading": "La oración como discurso real y movimiento interno",
+      "concept": "T02.gratitude",
+      "kind": "contrast",
+      "labels": [
+        "Modim reconoce lo ya recibido, en vez de pedir lo que falta"
+      ],
+      "end": 1436.8
+    },
+    {
+      "id": "T02-B62",
+      "start": 1436.8,
+      "title": "Una pregunta trae el ejemplo de Moshé ante un decreto",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 1,
+      "canonicalHeading": "La inmutabilidad del Plan Divino",
+      "concept": "T02.moshe",
+      "kind": "contrast",
+      "labels": [
+        "Una pregunta trae el ejemplo de Moshé ante un decreto"
+      ],
+      "end": 1448.86
+    },
+    {
+      "id": "T02-B63",
+      "start": 1448.86,
+      "title": "Una conversación se vive en el tiempo, sin situar a Hashem en el antes y el después",
+      "status": "mapped",
+      "lesson": "A03",
+      "ordinal": 2,
+      "canonicalHeading": "Hashem existiendo fuera del marco temporal",
+      "concept": "T02.prayer",
+      "kind": "contrast",
+      "labels": [
+        "Una conversación se vive en el tiempo, sin situar a Hashem en el antes y el después"
+      ],
+      "end": 1472.26
+    },
+    {
+      "id": "T02-B64",
+      "start": 1472.26,
+      "title": "La clase desplaza la pregunta: ¿qué cambiaría en la posición de Moshé?",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T02.board",
+      "kind": "contrast",
+      "labels": [
+        "La clase desplaza la pregunta: ¿qué cambiaría en la posición de Moshé?"
+      ],
+      "end": 1490.67
+    },
+    {
+      "id": "T02-B65",
+      "start": 1490.67,
+      "title": "Salir del jaque: se mueve una pieza, no se cambian las reglas",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T02.chess",
+      "kind": "contrast",
+      "labels": [
+        "Salir del jaque: se mueve una pieza, no se cambian las reglas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ],
+      "end": 1519.12
+    },
+    {
+      "id": "T02-B66",
+      "start": 1519.12,
+      "title": "El mismo sistema puede responder de otra manera a una posición nueva",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 5,
+      "canonicalHeading": "Una persona transformada ocupa una relación distinta frente al mismo plan divino.",
+      "concept": "T02.chess",
+      "kind": "contrast",
+      "labels": [
+        "El mismo sistema puede responder de otra manera a una posición nueva"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ],
+      "end": 1540.1
+    },
+    {
+      "id": "T02-B67",
+      "start": 1540.1,
+      "title": "Pregunta: ¿cómo entender la tefilá por otra persona?",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 9,
+      "canonicalHeading": "Alinearse con la revelación a través de la tefilah y la acción",
+      "concept": "T02.others",
+      "kind": "contrast",
+      "labels": [
+        "Pregunta: ¿cómo entender la tefilá por otra persona?"
+      ],
+      "end": 1562.52
+    },
+    {
+      "id": "T02-B68",
+      "start": 1562.52,
+      "title": "El maestro describe la oración por otro mediante un vínculo entre personas",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T02.others",
+      "kind": "contrast",
+      "labels": [
+        "El maestro describe la oración por otro mediante un vínculo entre personas"
+      ],
+      "end": 1595.96
+    },
+    {
+      "id": "T02-B69",
+      "start": 1595.96,
+      "title": "El cambio personal no se presenta como un acto aislado",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 2,
+      "canonicalHeading": "Las ondas expansivas de la agencia humana",
+      "concept": "T02.others",
+      "kind": "contrast",
+      "labels": [
+        "El cambio personal no se presenta como un acto aislado"
+      ],
+      "end": 1611.59
+    },
+    {
+      "id": "T02-B70",
+      "start": 1611.59,
+      "title": "Repaso del cuarto punto: la dependencia no es recíproca",
+      "status": "mapped",
+      "lesson": "A05",
+      "ordinal": 6,
+      "canonicalHeading": "Independencia Divina: todo depende de Hashem mientras Él no depende de nada",
+      "concept": "T02.independence",
+      "kind": "contrast",
+      "labels": [
+        "Repaso del cuarto punto: la dependencia no es recíproca"
+      ],
+      "end": 1628.04
+    },
+    {
+      "id": "T02-B71",
+      "start": 1628.04,
+      "title": "El quinto punto: ¿por qué hablar de sencillez y no de complejidad?",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T02.simplicity",
+      "kind": "contrast",
+      "labels": [
+        "El quinto punto: ¿por qué hablar de sencillez y no de complejidad?"
+      ],
+      "end": 1685.42
+    },
+    {
+      "id": "T02-B72",
+      "start": 1685.42,
+      "title": "Para ver, la luz reflejada tiene que llegar al ojo",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T02.eye",
+      "kind": "contrast",
+      "labels": [
+        "Para ver, la luz reflejada tiene que llegar al ojo"
+      ],
+      "end": 1707.5
+    },
+    {
+      "id": "T02-B73",
+      "start": 1707.5,
+      "title": "La retina y el nervio óptico forman etapas distintas del proceso",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 1,
+      "canonicalHeading": "La complejidad de la percepción humana",
+      "concept": "T02.eye",
+      "kind": "contrast",
+      "labels": [
+        "La retina y el nervio óptico forman etapas distintas del proceso"
+      ],
+      "end": 1723.36
+    },
+    {
+      "id": "T02-B74",
+      "start": 1723.36,
+      "title": "La imagen que reconocemos depende de lo que interpreta el cerebro",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T02.eye",
+      "kind": "contrast",
+      "labels": [
+        "La imagen que reconocemos depende de lo que interpreta el cerebro"
+      ],
+      "end": 1742.82
+    },
+    {
+      "id": "T02-B75",
+      "start": 1742.82,
+      "title": "La clase contrasta ese proceso con un ver que no depende de órganos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T02.simplicity",
+      "kind": "contrast",
+      "labels": [
+        "La clase contrasta ese proceso con un ver que no depende de órganos"
+      ],
+      "end": 1760.06
+    },
+    {
+      "id": "T02-B76",
+      "start": 1760.06,
+      "title": "Para nosotros, oír, recordar e imaginar no funcionan por el mismo mecanismo",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 2,
+      "canonicalHeading": "La intrincada arquitectura de la experiencia humana",
+      "concept": "T02.senses",
+      "kind": "contrast",
+      "labels": [
+        "Para nosotros, oír, recordar e imaginar no funcionan por el mismo mecanismo"
+      ],
+      "end": 1795.28
+    },
+    {
+      "id": "T02-B77",
+      "start": 1795.28,
+      "title": "La sencillez divina no se describe como un conjunto de facultades corporales",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T02.simplicity",
+      "kind": "contrast",
+      "labels": [
+        "La sencillez divina no se describe como un conjunto de facultades corporales"
+      ],
+      "end": 1811.1
+    },
+    {
+      "id": "T02-B78",
+      "start": 1811.1,
+      "title": "En el ser humano, imaginar algo no basta para producirlo",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T02.making",
+      "kind": "contrast",
+      "labels": [
+        "En el ser humano, imaginar algo no basta para producirlo"
+      ],
+      "end": 1825.64
+    },
+    {
+      "id": "T02-B79",
+      "start": 1825.64,
+      "title": "Diseñar una silla no garantiza que se sostenga al construirla",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T02.chair",
+      "kind": "contrast",
+      "labels": [
+        "Diseñar una silla no garantiza que se sostenga al construirla"
+      ],
+      "end": 1847.3
+    },
+    {
+      "id": "T02-B80",
+      "start": 1847.3,
+      "title": "Material, oficio y ejecución separan el diseño del objeto",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 4,
+      "canonicalHeading": "La unidad del pensamiento y la creación",
+      "concept": "T02.chair",
+      "kind": "contrast",
+      "labels": [
+        "Material, oficio y ejecución separan el diseño del objeto"
+      ],
+      "end": 1860.97
+    },
+    {
+      "id": "T02-B81",
+      "start": 1860.97,
+      "title": "Vivian y su personaje: una historia existe mientras su autora la sostiene",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 1,
+      "canonicalHeading": "Creando al personaje y al mundo: El experimento mental",
+      "concept": "T02.imagined",
+      "kind": "contrast",
+      "labels": [
+        "Vivian y su personaje: una historia existe mientras su autora la sostiene"
+      ],
+      "end": 1885.56
+    },
+    {
+      "id": "T02-B82",
+      "start": 1885.56,
+      "title": "La autora no depende de lo que ocurra dentro del mundo imaginado",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T02.imagined",
+      "kind": "contrast",
+      "labels": [
+        "La autora no depende de lo que ocurra dentro del mundo imaginado"
+      ],
+      "end": 1906.88
+    },
+    {
+      "id": "T02-tail",
+      "start": 1906.88,
       "end": 2614.912,
       "title": "Resto de la clase: sincronización detallada pendiente",
       "status": "unreviewed"
