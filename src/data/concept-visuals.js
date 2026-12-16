@@ -3,6 +3,8 @@ export const conceptVisuals = {
   "T09.community": {kind:"contrast", art:"/visuals/t09-community.svg"},
   "T08.wake": {kind:"contrast", art:"/visuals/t08-wake.svg"},
   "T08.strengths": {kind:"contrast", art:"/visuals/t08-strengths.svg"},
+  "T08.reflection": {kind:"contrast", art:"/visuals/t08-reflection.svg"},
+  "T08.feed": {kind:"contrast", art:"/visuals/t08-feed.svg"},
   "T08.center": {kind:"contrast", art:"/visuals/t08-center.svg"},
   "T08.basis": {kind:"contrast", art:"/visuals/t08-basis.svg"},
   "T09.rain": {kind:"contrast", art:"/visuals/t09-rain.svg"},

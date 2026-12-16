@@ -2,7 +2,7 @@ export const t08Film = {
   "sourceKey": "T08",
   "language": "es",
   "duration": 2771.52,
-  "reviewedThrough": 1202.46,
+  "reviewedThrough": 1711.93,
   "beats": [
     {
       "id": "T08-B01",
@@ -671,6 +671,306 @@ export const t08Film = {
     {
       "id": "T08-B49",
       "start": 1202.46,
+      "end": 1249.64,
+      "title": "El riesgo del ejemplo: dejar de cultivar el talento porque ya alcanza para aprobar",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "El riesgo del ejemplo: dejar de cultivar el talento porque ya alcanza para aprobar"
+      ]
+    },
+    {
+      "id": "T08-B50",
+      "start": 1249.64,
+      "end": 1276.84,
+      "title": "Un talento puede estar sin descubrir, y una debilidad no se da por perdida",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Un talento puede estar sin descubrir, y una debilidad no se da por perdida"
+      ]
+    },
+    {
+      "id": "T08-B51",
+      "start": 1276.84,
+      "end": 1310.61,
+      "title": "El ejemplo escolar pasa a la vida: trabajar lo difícil sin abandonar lo que sí puedes hacer",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo escolar pasa a la vida: trabajar lo difícil sin abandonar lo que sí puedes hacer"
+      ]
+    },
+    {
+      "id": "T08-B52",
+      "start": 1310.61,
+      "end": 1326.11,
+      "title": "Tropezar en un hábito no obliga a abandonar la oración ni las demás acciones buenas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 6,
+      "canonicalHeading": "Más allá de la culpa: Abrazar la responsabilidad como capacidad de acción",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Tropezar en un hábito no obliga a abandonar la oración ni las demás acciones buenas"
+      ]
+    },
+    {
+      "id": "T08-B53",
+      "start": 1326.11,
+      "end": 1356.39,
+      "title": "Una falla concreta se agranda hasta parecer un juicio sobre toda la persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T21.spies",
+      "kind": "contrast",
+      "labels": [
+        "Una falla concreta se agranda hasta parecer un juicio sobre toda la persona"
+      ]
+    },
+    {
+      "id": "T08-B54",
+      "start": 1356.39,
+      "end": 1370.41,
+      "title": "El relato de los exploradores introduce la imagen de los gigantes",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T21.spies",
+      "kind": "contrast",
+      "labels": [
+        "El relato de los exploradores introduce la imagen de los gigantes"
+      ]
+    },
+    {
+      "id": "T08-B55",
+      "start": 1370.41,
+      "end": 1392.39,
+      "title": "Los exploradores describen primero cómo se vieron y luego cómo creían que los veían",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T21.spies",
+      "kind": "contrast",
+      "labels": [
+        "Los exploradores describen primero cómo se vieron y luego cómo creían que los veían"
+      ]
+    },
+    {
+      "id": "T08-B56",
+      "start": 1392.39,
+      "end": 1413.78,
+      "title": "Lo que pienso de mí influye en lo que supongo de la mirada ajena",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.reflection",
+      "kind": "contrast",
+      "labels": [
+        "Lo que pienso de mí influye en lo que supongo de la mirada ajena"
+      ]
+    },
+    {
+      "id": "T08-B57",
+      "start": 1413.78,
+      "end": 1429.55,
+      "title": "Proverbios compara el rostro en el agua con el corazón frente al otro",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.reflection",
+      "kind": "contrast",
+      "labels": [
+        "Proverbios compara el rostro en el agua con el corazón frente al otro"
+      ]
+    },
+    {
+      "id": "T08-B58",
+      "start": 1429.55,
+      "end": 1464.13,
+      "title": "La clase aplica el espejo a nuestras interpretaciones, no a lo que el otro necesariamente piensa",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.reflection",
+      "kind": "contrast",
+      "labels": [
+        "La clase aplica el espejo a nuestras interpretaciones, no a lo que el otro necesariamente piensa"
+      ]
+    },
+    {
+      "id": "T08-B59",
+      "start": 1464.13,
+      "end": 1491.14,
+      "title": "En redes, las fotos seleccionadas y los «me gusta» dejan fuera gran parte del día",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "En redes, las fotos seleccionadas y los «me gusta» dejan fuera gran parte del día"
+      ]
+    },
+    {
+      "id": "T08-B60",
+      "start": 1491.14,
+      "end": 1517.44,
+      "title": "Comparo mi vida entera con una selección de los mejores momentos ajenos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "Comparo mi vida entera con una selección de los mejores momentos ajenos"
+      ]
+    },
+    {
+      "id": "T08-B61",
+      "start": 1517.44,
+      "end": 1538.87,
+      "title": "Saber que el muro está filtrado no borra por sí solo el efecto de verlo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "Saber que el muro está filtrado no borra por sí solo el efecto de verlo"
+      ]
+    },
+    {
+      "id": "T08-B62",
+      "start": 1538.87,
+      "end": 1568.29,
+      "title": "Un desayuno común y una foto de vacaciones no son muestras comparables",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "Un desayuno común y una foto de vacaciones no son muestras comparables"
+      ]
+    },
+    {
+      "id": "T08-B63",
+      "start": 1568.29,
+      "end": 1599.59,
+      "title": "También elijo mi mejor foto cuando soy yo quien publica",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "También elijo mi mejor foto cuando soy yo quien publica"
+      ]
+    },
+    {
+      "id": "T08-B64",
+      "start": 1599.59,
+      "end": 1632.59,
+      "title": "El círculo se alimenta cuando una selección se toma por la vida completa",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "El círculo se alimenta cuando una selección se toma por la vida completa"
+      ]
+    },
+    {
+      "id": "T08-B65",
+      "start": 1632.59,
+      "end": 1652.95,
+      "title": "Vuelve la pregunta de la oración: qué puedo aportar con mis capacidades",
+      "status": "mapped",
+      "lesson": "A06",
+      "ordinal": 4,
+      "canonicalHeading": "Alinear nuestras peticiones con nuestra misión única",
+      "concept": "T10.request",
+      "kind": "contrast",
+      "labels": [
+        "Vuelve la pregunta de la oración: qué puedo aportar con mis capacidades"
+      ]
+    },
+    {
+      "id": "T08-B66",
+      "start": 1652.95,
+      "end": 1662.55,
+      "title": "La facilidad con los números puede servir para compartir sabiduría",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "La facilidad con los números puede servir para compartir sabiduría"
+      ]
+    },
+    {
+      "id": "T08-B67",
+      "start": 1662.55,
+      "end": 1686.31,
+      "title": "Otras capacidades pueden tomar la forma de bondad, cuidado o misericordia",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 8,
+      "canonicalHeading": "El alcance infinito de una misión singular",
+      "concept": "T09.community",
+      "kind": "contrast",
+      "labels": [
+        "Otras capacidades pueden tomar la forma de bondad, cuidado o misericordia"
+      ]
+    },
+    {
+      "id": "T08-B68",
+      "start": 1686.31,
+      "end": 1711.93,
+      "title": "Quedarse mirando solo el obstáculo puede dejar el talento sin usar y el reto sin energía",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T08.strengths",
+      "kind": "contrast",
+      "labels": [
+        "Quedarse mirando solo el obstáculo puede dejar el talento sin usar y el reto sin energía"
+      ]
+    },
+    {
+      "id": "T08-B69",
+      "start": 1711.93,
       "end": 2771.52,
       "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
       "status": "unreviewed"
