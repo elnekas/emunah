@@ -2,7 +2,6 @@ export const t20Film = {
   "sourceKey": "T20",
   "language": "es",
   "duration": 2994.143492,
-  "reviewedThrough": 2172.11,
   "beats": [
     {
       "id": "T20-B01",
@@ -932,11 +931,412 @@ export const t20Film = {
       ]
     },
     {
-      "id": "T20-tail",
+      "id": "T20-B62",
       "start": 2172.11,
-      "end": 2994.143492,
-      "title": "Último tramo: sincronización detallada pendiente",
+      "end": 2247.62,
+      "title": "Discusión sobre modelos físicos; la analogía teológica no se presenta como conclusión científica",
       "status": "unreviewed"
+    },
+    {
+      "id": "T20-B63",
+      "start": 2247.62,
+      "end": 2261.66,
+      "title": "La clase pasa de la analogía del punto a la piedra de fundación",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.foundation",
+      "kind": "contrast",
+      "labels": [
+        "La clase pasa de la analogía del punto a la piedra de fundación"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B64",
+      "start": 2261.66,
+      "end": 2269.36,
+      "title": "Even Shetiyá: el punto de partida en la tradición del Templo",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.foundation",
+      "kind": "contrast",
+      "labels": [
+        "Even Shetiyá: el punto de partida en la tradición del Templo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B65",
+      "start": 2269.36,
+      "end": 2286.58,
+      "title": "La clase enlaza la piedra de fundación con el relato de Yaakov y las piedras",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.foundation",
+      "kind": "contrast",
+      "labels": [
+        "La clase enlaza la piedra de fundación con el relato de Yaakov y las piedras"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B66",
+      "start": 2286.58,
+      "end": 2319.16,
+      "title": "El Arón tiene dimensiones propias; la tradición no lo cuenta en la medida del recinto",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.ark",
+      "kind": "contrast",
+      "labels": [
+        "El Arón tiene dimensiones propias; la tradición no lo cuenta en la medida del recinto"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B67",
+      "start": 2319.16,
+      "end": 2333.05,
+      "title": "La clase interpreta al Arón como imagen de un espacio que depende de su fuente",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.ark",
+      "kind": "contrast",
+      "labels": [
+        "La clase interpreta al Arón como imagen de un espacio que depende de su fuente"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B68",
+      "start": 2333.05,
+      "end": 2358.4,
+      "title": "La clase compara recipientes de tres relatos sin identificarlos entre sí",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.vessels",
+      "kind": "contrast",
+      "labels": [
+        "La clase compara recipientes de tres relatos sin identificarlos entre sí"
+      ]
+    },
+    {
+      "id": "T20-B69",
+      "start": 2358.4,
+      "end": 2382.96,
+      "title": "El arca de Noaj sirve como analogía de una capacidad que excede lo esperado",
+      "status": "mapped",
+      "lesson": "A14",
+      "ordinal": 3,
+      "canonicalHeading": "Olam: La geografía de la presencia",
+      "concept": "T20.vessels",
+      "kind": "contrast",
+      "labels": [
+        "El arca de Noaj sirve como analogía de una capacidad que excede lo esperado"
+      ]
+    },
+    {
+      "id": "T20-B70",
+      "start": 2382.96,
+      "end": 2398.68,
+      "title": "Juego de palabras no verificado y pasaje de transición",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B71",
+      "start": 2398.68,
+      "end": 2413.42,
+      "title": "Las medidas describen cómo se nos muestra el mundo, no cómo es su Fuente",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Las medidas describen cómo se nos muestra el mundo, no cómo es su Fuente"
+      ]
+    },
+    {
+      "id": "T20-B72",
+      "start": 2413.42,
+      "end": 2492.28,
+      "title": "Excursión por teoría de cuerdas e información; no se toma como evidencia teológica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B73",
+      "start": 2492.28,
+      "end": 2521.06,
+      "title": "La clase vuelve a distinguir lo que se mide de lo que se comprende",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 8,
+      "canonicalHeading": "Distinguiendo reinos: el físico, el espiritual y la Fuente Divina",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "La clase vuelve a distinguir lo que se mide de lo que se comprende"
+      ]
+    },
+    {
+      "id": "T20-B74",
+      "start": 2521.06,
+      "end": 2542.78,
+      "title": "La Neshama enlaza el plano del sentido con la acción física",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 2,
+      "canonicalHeading": "Neshama, intelecto y la interfaz física",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "La Neshama enlaza el plano del sentido con la acción física"
+      ]
+    },
+    {
+      "id": "T20-B75",
+      "start": 2542.78,
+      "end": 2598.64,
+      "title": "Interrupción y pregunta práctica fuera del hilo central",
+      "status": "noninstructional"
+    },
+    {
+      "id": "T20-B76",
+      "start": 2598.64,
+      "end": 2620.54,
+      "title": "La clase reúne cualidades, emociones y facultades en el retrato de una persona",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 1,
+      "canonicalHeading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+      "concept": "T20.traits",
+      "kind": "contrast",
+      "labels": [
+        "La clase reúne cualidades, emociones y facultades en el retrato de una persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B77",
+      "start": 2620.54,
+      "end": 2640.58,
+      "title": "Distintas personas tienen distintas combinaciones de talentos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T20.traits",
+      "kind": "contrast",
+      "labels": [
+        "Distintas personas tienen distintas combinaciones de talentos"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B78",
+      "start": 2640.58,
+      "end": 2655,
+      "title": "Las cualidades no operan solas: forman una persona que actúa con el cuerpo",
+      "status": "mapped",
+      "lesson": "A17",
+      "ordinal": 1,
+      "canonicalHeading": "Mapeando el mundo interior: alma, conciencia y cuerpo",
+      "concept": "T20.traits",
+      "kind": "contrast",
+      "labels": [
+        "Las cualidades no operan solas: forman una persona que actúa con el cuerpo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B79",
+      "start": 2655,
+      "end": 2677.16,
+      "title": "El maestro recuerda la correspondencia tradicional entre miembros y mitzvot positivas",
+      "status": "mapped",
+      "lesson": "A11",
+      "ordinal": 1,
+      "canonicalHeading": "El microcosmos humano: Adam como Olam Katan",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "El maestro recuerda la correspondencia tradicional entre miembros y mitzvot positivas"
+      ]
+    },
+    {
+      "id": "T20-B80",
+      "start": 2677.16,
+      "end": 2693.24,
+      "title": "Las capacidades se desarrollan en colaboración con el cuerpo y a través de los actos",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Las capacidades se desarrollan en colaboración con el cuerpo y a través de los actos"
+      ]
+    },
+    {
+      "id": "T20-B81",
+      "start": 2693.24,
+      "end": 2709.64,
+      "title": "Desarrollarse no es una tarea que otro pueda completar por uno",
+      "status": "mapped",
+      "lesson": "A08",
+      "ordinal": 7,
+      "canonicalHeading": "El desarrollo ganado cambia lo que el receptor es",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Desarrollarse no es una tarea que otro pueda completar por uno"
+      ]
+    },
+    {
+      "id": "T20-B82",
+      "start": 2709.64,
+      "end": 2731.15,
+      "title": "Se puede cultivar la generosidad y a la vez quedar corto en el modo de hablar",
+      "status": "mapped",
+      "lesson": "A20",
+      "ordinal": 5,
+      "canonicalHeading": "La alquimia de dar",
+      "concept": "T20.core",
+      "kind": "contrast",
+      "labels": [
+        "Se puede cultivar la generosidad y a la vez quedar corto en el modo de hablar"
+      ]
+    },
+    {
+      "id": "T20-B83",
+      "start": 2731.15,
+      "end": 2798,
+      "title": "La exposición pasa a gilgul; la analogía de reciclaje queda pendiente de una sección propia",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B84",
+      "start": 2798,
+      "end": 2829.03,
+      "title": "Intercambio personal y especulativo; no se atribuyen circunstancias familiares a gilgul",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B85",
+      "start": 2829.03,
+      "end": 2900.82,
+      "title": "El maestro vuelve a su explicación de gilgul; no se presenta todavía como doctrina universal",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B86",
+      "start": 2900.82,
+      "end": 2916.41,
+      "title": "Transición de la explicación de gilgul a la analogía de un juego",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T20-B87",
+      "start": 2916.41,
+      "end": 2936.23,
+      "title": "Un personaje de juego puede reunir velocidad e inteligencia en proporciones distintas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T20.traits",
+      "kind": "contrast",
+      "labels": [
+        "Un personaje de juego puede reunir velocidad e inteligencia en proporciones distintas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B88",
+      "start": 2936.23,
+      "end": 2953.34,
+      "title": "Tener una fortaleza no exige tener el máximo en todas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T20.traits",
+      "kind": "contrast",
+      "labels": [
+        "Tener una fortaleza no exige tener el máximo en todas"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T20-B89",
+      "start": 2953.34,
+      "end": 2994.143492,
+      "title": "Final de la clase y despedida",
+      "status": "noninstructional"
     }
   ]
 };
