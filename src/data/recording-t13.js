@@ -580,7 +580,7 @@ export const t13Film = {
       "start": 1046.91,
       "end": 1060,
       "title": "Breve interrupción antes de retomar la clase",
-      "status": "interlude"
+      "status": "noninstructional"
     },
     {
       "id": "T13-B38",
@@ -707,7 +707,7 @@ export const t13Film = {
       "start": 1332.57,
       "end": 1375.28,
       "title": "Pregunta a la clase y respuestas parcialmente audibles",
-      "status": "held"
+      "status": "unreviewed"
     },
     {
       "id": "T13-B47",
@@ -924,7 +924,7 @@ export const t13Film = {
       "start": 1774.02,
       "end": 1811.39,
       "title": "Ejemplo histórico: no se ilustra la generalización sobre reacciones individuales",
-      "status": "held"
+      "status": "unreviewed"
     },
     {
       "id": "T13-B60",
@@ -1108,7 +1108,7 @@ export const t13Film = {
       "start": 2158.51,
       "end": 2167.27,
       "title": "Preguntas finales y despedida",
-      "status": "interlude"
+      "status": "noninstructional"
     }
   ]
 };
