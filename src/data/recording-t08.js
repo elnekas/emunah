@@ -2,7 +2,6 @@ export const t08Film = {
   "sourceKey": "T08",
   "language": "es",
   "duration": 2771.52,
-  "reviewedThrough": 2331.75,
   "beats": [
     {
       "id": "T08-B01",
@@ -1353,9 +1352,285 @@ export const t08Film = {
     {
       "id": "T08-B95",
       "start": 2331.75,
-      "end": 2771.52,
-      "title": "Sigue el audio original; falta revisar esta parte de la línea de tiempo",
+      "end": 2349.24,
+      "title": "Shalem vuelve a ser el centro: no se confunde la Fuente con lo que se recibe",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 3,
+      "canonicalHeading": "Shalem: El centro afirmativo",
+      "concept": "T08.center",
+      "kind": "contrast",
+      "labels": [
+        "Shalem vuelve a ser el centro: no se confunde la Fuente con lo que se recibe"
+      ]
+    },
+    {
+      "id": "T08-B96",
+      "start": 2349.24,
+      "end": 2373.18,
+      "title": "Un límite permite distinguir lo creado y no convierte a la criatura en la Fuente",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 8,
+      "canonicalHeading": "Dependencia sin divinización",
+      "concept": "T10.bounds",
+      "kind": "contrast",
+      "labels": [
+        "Un límite permite distinguir lo creado y no convierte a la criatura en la Fuente"
+      ]
+    },
+    {
+      "id": "T08-B97",
+      "start": 2373.18,
+      "end": 2391.98,
+      "title": "El sexto punto pregunta qué significa decir que Hashem es uno",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 5,
+      "canonicalHeading": "La Necesidad de la Unidad",
+      "concept": "T12.oneness",
+      "kind": "contrast",
+      "labels": [
+        "El sexto punto pregunta qué significa decir que Hashem es uno"
+      ]
+    },
+    {
+      "id": "T08-B98",
+      "start": 2391.98,
+      "end": 2402.34,
+      "title": "Si uno termina donde empieza el otro, la frontera limita a ambos",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 6,
+      "canonicalHeading": "La Singularidad más allá de la Limitación",
+      "concept": "T08.boundary",
+      "kind": "contrast",
+      "labels": [
+        "Si uno termina donde empieza el otro, la frontera limita a ambos"
+      ]
+    },
+    {
+      "id": "T08-B99",
+      "start": 2402.34,
+      "end": 2428.39,
+      "title": "En el argumento, dos realidades mutuamente delimitadas no serían absolutas",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 5,
+      "canonicalHeading": "La Necesidad de la Unidad",
+      "concept": "T08.boundary",
+      "kind": "contrast",
+      "labels": [
+        "En el argumento, dos realidades mutuamente delimitadas no serían absolutas"
+      ]
+    },
+    {
+      "id": "T08-B100",
+      "start": 2428.39,
+      "end": 2447.64,
+      "title": "El repaso vuelve a creación, existencia necesaria e independencia",
+      "status": "mapped",
+      "lesson": "A04",
+      "ordinal": 3,
+      "canonicalHeading": "Shalem: El centro afirmativo",
+      "concept": "T08.center",
+      "kind": "contrast",
+      "labels": [
+        "El repaso vuelve a creación, existencia necesaria e independencia"
+      ]
+    },
+    {
+      "id": "T08-B101",
+      "start": 2447.64,
+      "end": 2472.88,
+      "title": "Si ver y oír dependieran de piezas diferentes, ya no sería la sencillez descrita",
+      "status": "mapped",
+      "lesson": "A07",
+      "ordinal": 3,
+      "canonicalHeading": "Pshitut: La simplicidad absoluta de Hashem",
+      "concept": "T12.senses",
+      "kind": "contrast",
+      "labels": [
+        "Si ver y oír dependieran de piezas diferentes, ya no sería la sencillez descrita"
+      ]
+    },
+    {
+      "id": "T08-B102",
+      "start": 2472.88,
+      "end": 2484.07,
+      "title": "El cierre plantea una pregunta nueva: de dónde viene el mal",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "El cierre plantea una pregunta nueva: de dónde viene el mal"
+      ]
+    },
+    {
+      "id": "T08-B103",
+      "start": 2484.07,
+      "end": 2516.22,
+      "title": "Ejemplo de salud y enfermedad; no se infiere una causa médica ni personal",
       "status": "unreviewed"
+    },
+    {
+      "id": "T08-B104",
+      "start": 2516.22,
+      "end": 2539.84,
+      "title": "Tener un límite y sufrir una carencia no son lo mismo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "Tener un límite y sufrir una carencia no son lo mismo"
+      ]
+    },
+    {
+      "id": "T08-B105",
+      "start": 2539.84,
+      "end": 2559.72,
+      "title": "El ejemplo de las alas cambia la expectativa, no el cuerpo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo de las alas cambia la expectativa, no el cuerpo"
+      ]
+    },
+    {
+      "id": "T08-B106",
+      "start": 2559.72,
+      "end": 2572.35,
+      "title": "La comparación también puede hacerse con el propio estado anterior",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "La comparación también puede hacerse con el propio estado anterior"
+      ]
+    },
+    {
+      "id": "T08-B107",
+      "start": 2572.35,
+      "end": 2587.01,
+      "title": "El ejemplo del hambre compara cómo estoy ahora con un estado que conozco",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T10.lack",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo del hambre compara cómo estoy ahora con un estado que conozco"
+      ]
+    },
+    {
+      "id": "T08-B108",
+      "start": 2587.01,
+      "end": 2602.23,
+      "title": "El punto de referencia puede venir de otros, de mi pasado o de lo que imagino",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "El punto de referencia puede venir de otros, de mi pasado o de lo que imagino"
+      ]
+    },
+    {
+      "id": "T08-B109",
+      "start": 2602.23,
+      "end": 2628.98,
+      "title": "Una foto de perfección puede hacer sentir que falta algo que nunca estuvo ahí",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.feed",
+      "kind": "contrast",
+      "labels": [
+        "Una foto de perfección puede hacer sentir que falta algo que nunca estuvo ahí"
+      ]
+    },
+    {
+      "id": "T08-B110",
+      "start": 2628.98,
+      "end": 2670.38,
+      "title": "Intercambio con ejemplos sobre necesidades y pérdida, sin una inferencia clínica",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T08-B111",
+      "start": 2670.38,
+      "end": 2681.24,
+      "title": "La sombra sirve como imagen de la luz que no llega a un lugar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 2,
+      "canonicalHeading": "La naturaleza dual del dolor: Deficiencia frente a disminución",
+      "concept": "T10.shutter",
+      "kind": "contrast",
+      "labels": [
+        "La sombra sirve como imagen de la luz que no llega a un lugar"
+      ]
+    },
+    {
+      "id": "T08-B112",
+      "start": 2681.24,
+      "end": 2700.04,
+      "title": "La explicación retoma mostrar y ocultar, y distingue la existencia creada de lo ilimitado",
+      "status": "mapped",
+      "lesson": "A02",
+      "ordinal": 4,
+      "canonicalHeading": "La revelación como una expresión filtrada",
+      "concept": "T08.binary",
+      "kind": "contrast",
+      "labels": [
+        "La explicación retoma mostrar y ocultar, y distingue la existencia creada de lo ilimitado"
+      ]
+    },
+    {
+      "id": "T08-B113",
+      "start": 2700.04,
+      "end": 2736.16,
+      "title": "Ejemplo de enfermedad y muerte; no se presenta como regla para interpretar una pérdida",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T08-B114",
+      "start": 2736.16,
+      "end": 2766.05,
+      "title": "Incluso sin compararnos con otros, una expectativa propia puede cambiar cómo se siente un límite",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 10,
+      "canonicalHeading": "Reentrenando la lente: Más allá del hábito de la crítica",
+      "concept": "T08.baseline",
+      "kind": "contrast",
+      "labels": [
+        "Incluso sin compararnos con otros, una expectativa propia puede cambiar cómo se siente un límite"
+      ]
+    },
+    {
+      "id": "T08-B115",
+      "start": 2766.05,
+      "end": 2771.52,
+      "title": "Despedida de la clase",
+      "status": "noninstructional"
     }
   ]
 };
