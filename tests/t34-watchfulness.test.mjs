@@ -15,7 +15,7 @@ const combine=(exact,broad,ids)=>combineReviewedPrefix(exact,broad,film.reviewed
 test('T34 retains existing passages and splits only the broad range around a bilingual opening diagram',()=>{
   assert.equal(sourceEditPlayback[key],undefined);
   assert.equal(film.duration,2691.733333);
-  assert.deepEqual(validateRecordingFilm(film),{ok:true,errors:[],mapped:2,gaps:0,pending:3,noninstructional:0});
+  assert.deepEqual(validateRecordingFilm(film),{ok:true,errors:[],mapped:3,gaps:0,pending:4,noninstructional:0});
   const play=combine(rows,old,['T34-B02']);
   assert.equal(play.length,old.length+2);
   assert.deepEqual(play.filter(r=>r.type==='passage'),old.filter(r=>r.type==='passage'));

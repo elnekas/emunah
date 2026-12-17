@@ -11,13 +11,13 @@ for(const lang of ['en','es'])s['article_markdown_'+lang]=read(new URL('../data/
 const lessons=new Map([['S02',s]]);
 const key='T34',film=getRecordingFilm(key), old=sourceIntervals(key,lessons);
 const raw=compileRecordingFilm(film,lessons);
-const play=(ids=film.refinedLedgerBeatIds)=>combineReviewedPrefix(raw,old,film.reviewedThrough,film.reviewedBeatIds,ids);
+const play=(ids=['T34-B02','T34-B04'])=>combineReviewedPrefix(raw,old,film.reviewedThrough,film.reviewedBeatIds,ids);
 
 test('the T34 safeguards scene refines only one broad row on its original audio clock',()=>{
   assert.equal(film.duration,2691.733333);
   assert.equal(film.reviewedThrough,0);
   const audit=validateRecordingFilm(film);
-  assert.deepEqual(audit,{ok:true,errors:[],mapped:2,gaps:0,pending:3,noninstructional:0});
+  assert.deepEqual(audit,{ok:true,errors:[],mapped:3,gaps:0,pending:4,noninstructional:0});
   const baseline=play(['T34-B02']), all=play(), replaced=intervalAt(baseline,2330);
   assert.deepEqual([replaced.start,replaced.end,replaced.type],[2260.18,2404.72,'ledger']);
   const outside=r=>r.end<=replaced.start||r.start>=replaced.end;

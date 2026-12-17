@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Wash at a steady pace and leave a clean plate</title>
+  <desc id="desc">At the sink, two hands wash a plate, with short repeated strokes indicating steady movement. To the right, a plate with leftover food is marked incomplete, while a clean plate is in a dish rack below it. Both pace and the quality of the finished work matter.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff9ed"/><stop offset="1" stop-color="#e8dac0"/></linearGradient>
+    <linearGradient id="tile" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#dedecd"/><stop offset="1" stop-color="#b2bda9"/></linearGradient>
+    <linearGradient id="sink" x2=".8" y2="1"><stop stop-color="#334d48"/><stop offset=".4" stop-color="#719187"/><stop offset="1" stop-color="#526b63"/></linearGradient>
+    <linearGradient id="porcelain" x2=".8" y2=".8"><stop stop-color="#fffdf4"/><stop offset=".7" stop-color="#eee9d6"/><stop offset="1" stop-color="#d4d6c5"/></linearGradient>
+    <linearGradient id="flesh" x2=".4" y2="1"><stop stop-color="#e2ac82"/><stop offset="1" stop-color="#c18b69"/></linearGradient>
+    <linearGradient id="copper" x2=".4" y2="1"><stop stop-color="#c3a16f"/><stop offset="1" stop-color="#79674c"/></linearGradient>
+    <pattern id="grout" width="64" height="47" patternUnits="userSpaceOnUse">
+      <path d="M0 0h64v47" stroke="#c7c8ab" stroke-width="1.6" fill="none"/>
+    </pattern>
+    <g id="plate">
+      <ellipse cy="4" rx="99" ry="68" fill="#545a4d" opacity=".16"/>
+      <ellipse rx="96" ry="65" fill="url(#porcelain)" stroke="#6e7f70" stroke-width="2.7"/>
+      <ellipse rx="80" ry="53" fill="none" stroke="#abc1b0" stroke-width="2"/>
+      <ellipse rx="61" ry="39" fill="#faf9e8" stroke="#c2cdb9" stroke-width="2"/>
+      <path d="M-77-22q17-25 47-29" fill="none" stroke="#fffdf4" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="rag">
+      <path d="M-39-13q13-11 30-14l36 1 9 19-7 12-40 9-23-8z" fill="#cda872" stroke="#836642" stroke-width="2.2"/>
+      <path d="M-37-7q14 8 30 6l39-9m-63 15q11 4 26 1l34-8" fill="none" stroke="#f2d39b" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#paper)"/>
+  <path d="M31 22h738v457H31z" stroke="#99836b" stroke-opacity=".48" fill="none"/>
+  <path d="M498 43v411" fill="none" stroke="#b8a484" stroke-width="1.5"/>
+  <!-- Sink and hands: a real task, not a clock or a stopwatch icon. -->
+  <rect x="52" y="46" width="420" height="405" rx="12" fill="url(#tile)" stroke="#9aa596" stroke-width="1.5"/>
+  <path d="M53 47h418v122H53z" fill="#e1e0ca"/>
+  <path d="M53 47h418v122H53z" fill="url(#grout)"/>
+  <path d="M52 169h420" stroke="#899888" stroke-width="2"/>
+  <path d="M66 247q4-27 36-39l284-33q32-1 55 20l22 178q3 28-23 38l-328 23q-30 1-38-29z" fill="#86978b" stroke="#627368" stroke-width="2.8"/>
+  <path d="M77 248q2-18 32-26l278-32q31-4 44 19l22 158q2 28-24 31l-313 25q-26 1-34-25z" fill="url(#sink)" stroke="#becbbc" stroke-width="4.4"/>
+  <path d="M85 254l47 111 298-24m4-119-4 119 22 28M132 365l-19 54" fill="none" stroke="#b3c3b5" stroke-opacity=".53" stroke-width="2.5"/>
+  <ellipse cx="343" cy="376" rx="19" ry="10" fill="#afbbb0" stroke="#456258" stroke-width="2.6"/>
+  <ellipse cx="343" cy="376" rx="10" ry="5" fill="#597268"/>
+  <path d="M183 219q25-6 38 3" fill="none" stroke="#536961" stroke-width="8" opacity=".38"/>
+  <path d="M200 215v-83q2-43 40-48 33 1 36 29l1 13" fill="none" stroke="#665b47" stroke-width="16" stroke-linecap="round"/>
+  <path d="M197 215v-83q2-43 40-48 33 1 36 29l1 13" fill="none" stroke="url(#copper)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M181 219q12-11 33-5l9 6q-7 10-39 7z" fill="#a18e67" stroke="#6a6047" stroke-width="2.4"/>
+  <path d="M270 139q-4 39-6 62m13-61-5 62m10-61-3 63" fill="none" stroke="#bcddd2" stroke-opacity=".76" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M56 317q27-9 48-7l60 21-20 42-46-8-42-14z" fill="#496b60" stroke="#34564a" stroke-width="2.8"/>
+  <path d="M138 330q10-5 27-3l30-12 22 1q7 3 5 7l-25 5 30-1q6 1 5 5l-31 8 24-3q7 0 5 6l-30 11 15-3q7 1 4 5l-18 11-38 4-19 2z" fill="url(#flesh)" stroke="#805b46" stroke-width="2.8" stroke-linejoin="round"/>
+  <use href="#plate" transform="translate(249 284) rotate(-14) scale(1.08)"/>
+  <path d="M206 260q12-12 31-11m-25 24q15-13 29-11m-22 23q12-10 22-10" fill="none" stroke="#5c8678" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M464 214l-55 5-45 18 18 44 38-12 44-8z" fill="#547569" stroke="#34564a" stroke-width="2.8"/>
+  <path d="M366 238q-27 11-43 10l-27 8-27 8q-6 7 1 8l31-7-27 10q-5 8 4 6l32-10-29 14q-3 6 4 5l32-12-19 12q-4 7 4 5l26-13 29-2 19-3z" fill="url(#flesh)" stroke="#805b46" stroke-width="2.8" stroke-linejoin="round"/>
+  <use href="#rag" transform="translate(290 289) rotate(-16) scale(.79)"/>
+  <path d="M197 313q42 22 84-6m-65 20q35 14 66-5m-49 18q26 7 50-8" fill="none" stroke="#48776e" stroke-width="3.2" stroke-linecap="round" opacity=".83"/>
+  <circle cx="208" cy="320" r="3.9" fill="#ecf6e6"/><circle cx="228" cy="331" r="4.4" fill="#ecf6e6" opacity=".88"/>
+  <!-- Two outcomes: the half-washed plate is visibly incomplete; the clean plate belongs in the rack. -->
+  <path d="M511 248h242" fill="none" stroke="#b8a484" stroke-opacity=".74" stroke-width="1.5"/>
+  <use href="#plate" transform="translate(627 158) rotate(-5) scale(1.05)"/>
+  <path d="M619 147q15-15 29-8 11 4 16 17-4 12-17 15l-22-5q-14-7-6-19z" fill="#bd9464" opacity=".68"/>
+  <path d="M609 161q9-13 19-9t10 9q-1 4 4 4t11-3m-39-8q13-4 22 1 4 6 13 1 8-2 12-8m-24 3q14-7 13-12" fill="none" stroke="#a7794d" stroke-width="3.3" stroke-linecap="round"/>
+  <path d="m599 163 2 3m12 8 4-2m46-1 4 2m-6-22 3 3" stroke="#93623d" stroke-width="3.7" stroke-linecap="round"/>
+  <circle cx="707" cy="199" r="20" fill="#f1d7bf" stroke="#a36b59" stroke-width="2.4"/>
+  <path d="m700 192 14 14m0-14-14 14" stroke="#8f5248" stroke-width="3.9" stroke-linecap="round"/>
+  <path d="M536 398h177l-14 21H552z" fill="#879a87" opacity=".46"/>
+  <use href="#plate" transform="translate(625 348) rotate(-6) scale(1.06)"/>
+  <path d="M536 378v22h181v-19m-177 18 16-64m14 64 9-44m13 44 8-43m15 43 7-44m15 44 7-44m14 44 8-43m14 43 10-45m12 45 13-60m-174 76h170" fill="none" stroke="#50796b" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="712" cy="407" r="20" fill="#d8e7cd" stroke="#64866f" stroke-width="2.4"/>
+  <path d="m704 407 5 5 11-12" fill="none" stroke="#3f6b55" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
