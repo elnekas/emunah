@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">A rail that protects; barriers that block</title>
+  <desc id="desc">Two illustrations contrast the effect of a safeguard. Above, a person stands on a path next to a steep drop. A rail follows the edge, leaving the route open. Below, a person on level ground faces layer after layer of barriers straight across the route. The figure stops before them and an open book waits beyond.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff8e7"/><stop offset="1" stop-color="#efdfc5"/></linearGradient>
+    <linearGradient id="rock" x2=".25" y2="1"><stop stop-color="#be8c69"/><stop offset="1" stop-color="#866451"/></linearGradient>
+    <linearGradient id="drop" x2=".8" y2="1"><stop stop-color="#73827b"/><stop offset="1" stop-color="#b4bd9f"/></linearGradient>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#e9dcb9"/><stop offset="1" stop-color="#d3c099"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#ffe9a7" stop-opacity=".9"/><stop offset="1" stop-color="#efd590" stop-opacity="0"/></radialGradient>
+    <g id="person">
+      <ellipse cy="0" rx="20" ry="4" fill="#5f5646" opacity=".22"/>
+      <path d="M-9-30l-4 26 12 1 8-28m2 1L20-6l10-3-8-24" fill="#464c46" stroke="#393d36" stroke-width="1.4"/>
+      <path d="M-12-6l-6 5v3h15l3-5m18-6 8 1 7-2 4 4-4 3-13 1z" fill="#514438"/>
+      <path d="M-10-50q-2-14 11-17 11-1 17 9l5 26-13 6-21-2-4-11z" fill="#4f7067" stroke="#344e45" stroke-width="2.4"/>
+      <path d="M11-59l13 11 11 2-1 8-16-1-12-8" fill="#5b7d70" stroke="#344e45" stroke-width="1.9"/>
+      <path d="M34-45l7-1q6 0 6 4l-3 3-11 1" fill="#cb9771" stroke="#785742" stroke-width="1.7"/>
+      <path d="M-6-68q-5-6-1-15 4-10 12-11 14 0 15 10l-1 4 4 6-6 2q-1 7-8 7l-8-3-5 1z" fill="#d3a27a" stroke="#765440" stroke-width="1.8"/>
+      <path d="M-8-77q-5-5-1-13 5-10 15-8 11-3 15 8l-4 5-8-5q-7 8-13 7v8z" fill="#504034"/>
+    </g>
+    <g id="gate" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0l41 56 31-1-42-57z" fill="#6e5d4f" opacity=".17" stroke="none"/>
+      <path d="M0 0v-57l42 54v60M0-48l42 54M0-17l42 54M9-36v32m11-20v32m11-17v31" stroke="#825c4b" stroke-width="5.4"/>
+      <path d="M0 0v-57l42 54v60M0-48l42 54M0-17l42 54M9-36v32m11-20v32m11-17v31" stroke="#c69a71" stroke-width="2" transform="translate(.8 -1)"/>
+      <path d="m15-23 9 11v12l-9-11z" fill="#ae774b" stroke="#75543f" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#paper)"/>
+  <path d="M31 21h738v458H31zM52 247h696" fill="none" stroke="#998367" stroke-opacity=".54"/>
+  <!-- A real edge: the guardrail follows the walkway instead of crossing it. -->
+  <g>
+    <path d="M269 148 742 135v94H211z" fill="url(#drop)" opacity=".74"/>
+    <path d="M142 131 632 87 741 142 700 192 684 197 620 221l-46-1-24 15-43-7-30 3-73-9-51 7-67-5-51-27-38-16z" fill="url(#rock)" stroke="#89664e" stroke-width="2"/>
+    <path d="m228 182 48 10 50 21m31-38 19 17 28 30m81-50 26 23 13 29m64-57 12 19 23 34m42-57 11 13 11 18" fill="none" stroke="#efd5a8" stroke-width="2.4" opacity=".53"/>
+    <path d="M61 154 622 67 741 122 174 186z" fill="url(#tile)" stroke="#a78b62" stroke-width="2.6"/>
+    <path d="M110 157 703 107" fill="none" stroke="#926b3c" stroke-width="2.9" stroke-dasharray="6 7" opacity=".65"/>
+    <path d="m667 112 26-4-10 11m10-11-16-9" fill="none" stroke="#89613b" stroke-width="2.6"/>
+    <use href="#person" transform="translate(221 147) scale(.77)"/>
+    <path d="M191 182v-35m89 25v-38m88 29v-39m85 29v-39m84 28v-38m87 30V97m82 26V85M191 147 706 85M191 162l515-60" fill="none" stroke="#436258" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M191 145 706 83M191 160l515-60" fill="none" stroke="#8eaa89" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="none" stroke="#5a756c" stroke-opacity=".73" stroke-width="1.6">
+      <path d="m611 233 78-9m-46 12 61-7m3-11 30-4"/>
+    </g>
+  </g>
+  <!-- Flat path: the added obstacles cross the route rather than guarding an edge. -->
+  <g>
+    <path d="M55 384 635 311 743 356 165 448z" fill="url(#tile)" stroke="#a78b62" stroke-width="2.5"/>
+    <path d="m60 414 98 43 583-89m-675 57 88 40 591-88m-545-14 105 47m236-97 116 48" fill="none" stroke="#b49d78" stroke-width="1.5" opacity=".62"/>
+    <path d="m85 405 202-26m201-23 129-16" fill="none" stroke="#aa8047" stroke-width="2.7" stroke-dasharray="6 7" opacity=".7"/>
+    <path d="m262 375 26 3-24 10" fill="none" stroke="#aa8047" stroke-width="2.6" stroke-linejoin="round"/>
+    <use href="#person" transform="translate(186 400) scale(.77)"/>
+    <use href="#gate" transform="translate(295 353)"/>
+    <use href="#gate" transform="translate(366 344)"/>
+    <use href="#gate" transform="translate(437 335)"/>
+    <ellipse cx="650" cy="337" rx="101" ry="76" fill="url(#light)"/>
+    <path d="M613 356v20m71-27v17m-66-4 59-8" fill="none" stroke="#73533a" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="m592 346 73-16 39 17-78 18z" fill="#98714d" stroke="#725238" stroke-width="2.6"/>
+    <path d="M612 324q21-10 36-5 10-10 31-10l12 21q-16 0-30 12-17-6-34 1z" fill="#5e695b" stroke="#4e584c" stroke-width="2.1" transform="translate(0 3)"/>
+    <path d="M612 321q21-10 36-5 10-10 31-10l12 21q-16 0-30 12-17-6-34 1z" fill="#fff0c5" stroke="#8f7650" stroke-width="1.8"/>
+    <path d="m648 316 13 23m-38-17q12-5 22-2m-18 8q11-5 21-2m9-11 17-5m-14 11 18-6m-15 11 18-7" fill="none" stroke="#9e7a50" stroke-width="1.25" opacity=".82"/>
+  </g>
+</svg>
