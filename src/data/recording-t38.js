@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 1894.2,
+  "reviewedThrough": 2196.6,
   "beats": [
     {
       "id": "T38-B01",
@@ -929,6 +929,234 @@ export const t38Film = {
     {
       "id": "T38-B59",
       "start": 1894.2,
+      "end": 1919.14,
+      "title": "Practicar la puntualidad donde hace falta, sin negar el temperamento",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Practicar la puntualidad donde hace falta, sin negar el temperamento"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B60",
+      "start": 1919.14,
+      "end": 1947.1,
+      "title": "Concentrar el esfuerzo en lo que falta o realmente causa daño",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Concentrar el esfuerzo en lo que falta o realmente causa daño"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B61",
+      "start": 1947.1,
+      "end": 1958.34,
+      "title": "La culpa por ser como eres puede desviar el esfuerzo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La culpa por ser como eres puede desviar el esfuerzo"
+      ]
+    },
+    {
+      "id": "T38-B62",
+      "start": 1958.34,
+      "end": 1962.89,
+      "title": "Pausa y confirmación breve",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B63",
+      "start": 1962.89,
+      "end": 1999.38,
+      "title": "Aceptar el punto de partida y seguir ajustando la conducta",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar el punto de partida y seguir ajustando la conducta"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B64",
+      "start": 1999.38,
+      "end": 2027.51,
+      "title": "Las propias inclinaciones ayudan a ocupar un lugar en el conjunto",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.puzzle",
+      "kind": "contrast",
+      "labels": [
+        "Las propias inclinaciones ayudan a ocupar un lugar en el conjunto"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B65",
+      "start": 2027.51,
+      "end": 2036.89,
+      "title": "Distinguir una tarea desagradable de una situación dañina",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir una tarea desagradable de una situación dañina"
+      ]
+    },
+    {
+      "id": "T38-B66",
+      "start": 2036.89,
+      "end": 2053.62,
+      "title": "Alusión y ejemplo oral pendientes de comprobar",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B67",
+      "start": 2053.62,
+      "end": 2061.08,
+      "title": "El criterio no es imitar a otro, sino llenar tu propia pieza",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.puzzle",
+      "kind": "contrast",
+      "labels": [
+        "El criterio no es imitar a otro, sino llenar tu propia pieza"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B68",
+      "start": 2061.08,
+      "end": 2084.71,
+      "title": "Intercambio con partes poco inteligibles",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B69",
+      "start": 2084.71,
+      "end": 2112.6,
+      "title": "Aceptar un rasgo no significa dejar de esforzarse ni renunciar a límites",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar un rasgo no significa dejar de esforzarse ni renunciar a límites"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B70",
+      "start": 2112.6,
+      "end": 2144.46,
+      "title": "La culpa por tu temperamento puede bloquear el crecimiento",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La culpa por tu temperamento puede bloquear el crecimiento"
+      ]
+    },
+    {
+      "id": "T38-B71",
+      "start": 2144.46,
+      "end": 2163.01,
+      "title": "Reconocer dónde estás para elegir metas que puedas trabajar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer dónde estás para elegir metas que puedas trabajar"
+      ]
+    },
+    {
+      "id": "T38-B72",
+      "start": 2163.01,
+      "end": 2196.6,
+      "title": "Dentro de un mismo interés, buscar un trabajo que dé espacio a tu forma de actuar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Dentro de un mismo interés, buscar un trabajo que dé espacio a tu forma de actuar"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B73",
+      "start": 2196.6,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"
