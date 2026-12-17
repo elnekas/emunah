@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Marks on the page and the idea they carry</title>
+  <desc id="desc">The word Sunset is written in ink. An arrow points from the page to a reader imagining a sun meeting the horizon. The sunset is an example of the idea held by the reader, not the ink itself.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#8b632d"/></marker>
+  </defs>
+  <rect x="9" y="9" width="1582" height="982" rx="52" fill="#fbf3df" stroke="#cdb991" stroke-width="8"/>
+  <path d="M174 190H507L597 280V733H174Z" fill="#d9dded" stroke="#324575" stroke-width="13" stroke-linejoin="round" opacity=".72" transform="translate(14 17)"/>
+  <path d="M159 171H497L588 266V723H159Z" fill="#fffaf0" stroke="#324575" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M497 171V266H588" fill="#dce4f4" stroke="#324575" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M202 327H532M202 503H532M202 571H532M202 639H490" fill="none" stroke="#c5cbe0" stroke-width="10" stroke-linecap="round"/>
+  <text x="374" y="449" text-anchor="middle" font-family="'Liberation Serif', Georgia, serif" font-size="88" font-weight="700" fill="#2b3e66">Sunset</text>
+  <path d="M643 423H888" fill="none" stroke="#8b632d" stroke-width="16" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M966 183Q966 153 996 153H1405Q1443 153 1443 191V548Q1443 591 1400 591H988Q951 591 951 553V211Q951 183 966 183Z" fill="#d9e5df" stroke="#2c665b" stroke-width="13" stroke-linejoin="round" stroke-dasharray="19 15"/>
+  <g stroke="#83602d" stroke-width="13" fill="#e8b762" stroke-linecap="round">
+    <path d="M1115 391A84 84 0 0 1 1283 391Z"/>
+    <path d="M1199 264V230M1115 287L1092 264M1283 287L1306 264M1082 339L1048 329M1316 339L1350 329" fill="none"/>
+    <path d="M1021 391H1377" stroke-width="15"/>
+  </g>
+  <path d="M1022 444Q1065 424 1108 444T1194 444T1280 444T1366 444 M1057 498Q1100 480 1143 498T1229 498T1315 498" fill="none" stroke="#2c665b" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#cee0d7" stroke="#2c665b" stroke-width="11">
+    <circle cx="1214" cy="629" r="15"/>
+    <circle cx="1198" cy="675" r="10"/>
+    <circle cx="1197" cy="773" r="49"/>
+    <path d="M1093 909V894Q1093 848 1153 848H1241Q1301 848 1301 894V909" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

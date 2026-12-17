@@ -104,9 +104,37 @@ const t27CupCues = new Map([
   ]],
 ]);
 
+// Ink can carry an idea without being the idea. Sunset is an illustration, not a quotation.
+const t27MarksVisual = {
+  id:'T27-MARKS-AND-MEANING',
+  variant:'imported',
+  url:'/visuals/t27-marks-and-meaning.svg',
+  order:['physical_marks','conveys_meaning','idea_understood'],
+  labels:[
+    {id:'physical_marks',x_pct:23.4,y_pct:17.1,en:'Marks on paper',es:'Marcas en el papel',
+      detail:{en:'You can see and touch the page and the ink on it.',es:'Puedes ver y tocar el papel y la tinta.'}},
+    {id:'conveys_meaning',x_pct:47.5,y_pct:42.3,en:'The marks carry an idea',es:'Las marcas transmiten una idea',
+      detail:{en:'Someone can convey an idea by making marks that another person understands.',es:'Alguien puede transmitir una idea con marcas que otra persona entiende.'}},
+    {id:'idea_understood',x_pct:75,y_pct:15.3,en:'The idea is not the ink',es:'La idea no es la tinta',
+      detail:{en:'For example, reading the word “sunset” can bring the idea to mind. The idea is not made of ink.',es:'Por ejemplo, leer la palabra inglesa “sunset” puede hacerte pensar en una puesta de sol. Esa idea no está hecha de tinta.'}}
+  ],
+  en:{title:'Marks and meaning',alt:'A page with the word Sunset points to a reader picturing a sun on the horizon. The visible marks are not the idea that the reader understands.',note:'The sunset is an illustration of the distinction the class makes.'},
+  es:{title:'Marcas y significado',alt:'Una página con la palabra inglesa Sunset apunta a una persona que imagina el sol en el horizonte. Las marcas visibles no son la idea que la persona entiende.',note:'La puesta de sol ilustra la distinción que hace la clase.'}
+};
+const t27MarksCues = new Map([
+  ['T27-B32', [
+    [1735.97, 'physical_marks'], // "scratches on a piece of paper"
+    [1742.73, 'idea_understood'], // "information is a conceptual thing"
+    [1751.57, 'conveys_meaning'], // "physical things can contain information"
+  ]],
+]);
+
 const groupsBySource = new Map([
   ['T25',t25Groups],
-  ['T27',[{canonical:'A07-S08-D01', visual:t27CupVisual, cues:t27CupCues}]],
+  ['T27',[
+    {canonical:'A07-S08-D01', visual:t27CupVisual, cues:t27CupCues},
+    {canonical:'A07-S08-D01', visual:t27MarksVisual, cues:t27MarksCues},
+  ]],
 ]);
 const groupForBeat = (source,beat) => groupsBySource.get(source)?.find(group => group.cues.has(beat));
 
