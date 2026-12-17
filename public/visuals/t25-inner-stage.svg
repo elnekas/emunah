@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">El escenario por dentro</title>
+  <desc id="desc">Los personajes hablan dentro de un cuadro. Fuera del cuadro hay una voz que se oye sin ver a quien habla. La persona que mira también puede ver una escena aparte que no está ocurriendo en la escena principal.</desc>
+  <defs>
+    <marker id="trace" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#2b695d"/></marker>
+  </defs>
+  <rect x="9" y="9" width="1582" height="982" rx="52" fill="#fbf3df" stroke="#cdb991" stroke-width="8"/>
+  <!-- The present scene: characters, their visible dialogue and the frame. -->
+  <rect x="113" y="112" width="823" height="452" rx="45" fill="#e7e9f0" stroke="#324575" stroke-width="13"/>
+  <g fill="none" stroke="#324575" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M344 190H483Q512 190 512 219V262Q512 292 483 292H425L391 326V292H344Q315 292 315 263V219Q315 190 344 190Z" fill="#fcf6e8"/>
+    <path d="M361 242H462" stroke-dasharray="1 29" stroke-width="15"/>
+    <circle cx="384" cy="370" r="42" fill="#becae2"/>
+    <path d="M291 505V481Q291 433 349 433H414Q471 433 471 481V505" fill="#becae2"/>
+    <circle cx="650" cy="370" r="42" fill="#cfd8e8"/>
+    <path d="M558 505V481Q558 433 617 433H681Q739 433 739 481V505" fill="#cfd8e8"/>
+  </g>
+  <!-- Voice-over: a waveform outside the frame, no depicted speaker. -->
+  <rect x="1027" y="167" width="438" height="155" rx="76" fill="#f0d8aa" stroke="#aa7b3b" stroke-width="9"/>
+  <g stroke="#805724" stroke-linecap="round">
+    <path d="M1092 244H1131M1155 226V262M1189 199V289M1223 218V270M1257 201V287M1291 222V266M1325 231V257M1349 244H1399" stroke-width="14"/>
+    <path d="M1003 244H940" stroke-width="9" stroke-dasharray="12 17"/>
+  </g>
+  <!-- The viewer and the cutaway are distinct from the present frame. -->
+  <rect x="940" y="565" width="506" height="316" rx="43" fill="#deeadf" stroke="#2b695d" stroke-width="11" stroke-dasharray="19 16"/>
+  <g stroke="#2b695d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="1106" cy="682" r="35" fill="#b0cfc0"/>
+    <path d="M1042 799V774Q1042 735 1090 735H1122Q1144 735 1168 750L1215 769L1195 802L1159 788V827H1042Z" fill="#b0cfc0"/>
+    <path d="M1198 631H1342V709H1263L1234 736V709H1198Z" fill="#fcf6e8"/>
+    <path d="M1228 664H1310" stroke-dasharray="1 25"/>
+    <path d="M434 762Q637 737 909 723" stroke-dasharray="13 26" fill="none" marker-end="url(#trace)"/>
+  </g>
+  <g fill="#e6ddd0" stroke="#324575" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M264 792Q334 716 414 776Q348 848 264 792Z"/>
+    <circle cx="339" cy="783" r="24" fill="#324575"/>
+    <path d="M326 731L317 695M375 739L396 707M287 755L253 731" fill="none"/>
+  </g>
+</svg>

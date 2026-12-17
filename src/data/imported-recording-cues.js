@@ -37,16 +37,60 @@ const t25DaatCues = new Map([
   ]],
 ]);
 
+// The source uses voice-over and a film cutaway, not A01's generic prop metaphor.
+const t25StageSection = 'A01-S05-D01';
+const t25StageVisual = {
+  id:'T25-INNER-STAGE',
+  variant:'imported',
+  url:'/visuals/t25-inner-stage.svg',
+  order:['visible_dialogue','unseen_voice','cutaway','viewer','inner_rehearsal'],
+  labels:[
+    {id:'visible_dialogue',x_pct:24.5,y_pct:18.8,en:'Dialogue on screen',es:'Diálogo en escena',
+      detail:{en:'You see the characters who are speaking in the scene.',es:'Ves a los personajes que están hablando en la escena.'}},
+    {id:'unseen_voice',x_pct:77.9,y_pct:16.7,en:'Voice-over',es:'Voz en off',
+      detail:{en:'You hear a voice without seeing who is speaking.',es:'Oyes una voz sin ver a quien habla.'}},
+    {id:'cutaway',x_pct:61,y_pct:56.5,en:'A scene apart',es:'Un corte de escena',
+      detail:{en:'The film cuts to something outside the scene taking place now.',es:'La película corta a algo que no está ocurriendo en la escena del presente.'}},
+    {id:'viewer',x_pct:24.8,y_pct:71.5,en:'What the viewer sees',es:'Lo que ve quien mira',
+      detail:{en:'The viewer can see the cutaway even when the characters in the main scene do not.',es:'Quien mira puede ver ese corte, aunque los personajes de la escena principal no lo vean.'}},
+    {id:'inner_rehearsal',x_pct:81.1,y_pct:63.1,en:'Imagine saying it',es:'Imaginar decirlo',
+      detail:{en:'You can imagine saying something without actually saying it.',es:'Puedes imaginar que dices algo sin llegar a decirlo.'}}
+  ],
+  en:{title:'The stage inside',alt:'Characters speak in a framed scene. A waveform outside the frame is heard but has no visible speaker. The viewer sees a separate scene in a dashed frame.',note:'A film can show, let you hear, or cut away. The class uses these as images of inner experience.'},
+  es:{title:'El escenario por dentro',alt:'Los personajes hablan dentro de un marco. Una onda fuera del marco representa una voz sin hablante visible. Quien mira también ve un cuadro aparte, en una línea discontinua.',note:'Una película puede mostrar, dejarte oír o cortar a otra escena. La clase lo usa como imagen de la experiencia interior.'}
+};
+
+const t25StageCues = new Map([
+  ['T25-B17', [
+    [820.31, 'unseen_voice'], // "voz en off"
+    [828.83, 'visible_dialogue'], // "hablan los personajes"
+    [839.59, 'unseen_voice'], // "lo que se escucha ... no se ve nadie diciendo"
+  ]],
+  ['T25-B18', [
+    [842.15, 'unseen_voice'], // continuation of the previous sentence
+    [845.33, 'cutaway'], // "o como los flashback"
+    [854.19, 'viewer'], // "observador ... algo que los personajes ... no [ven]"
+    [868.24, 'inner_rehearsal'], // "te imaginas diciendo algo"
+  ]],
+]);
+
+const t25Groups = [
+  {canonical:t25DaatPipeline, visual:t25DaatVisual, cues:t25DaatCues},
+  {canonical:t25StageSection, visual:t25StageVisual, cues:t25StageCues},
+];
+const t25GroupForBeat = (source,beat) => source === 'T25' ? t25Groups.find(group => group.cues.has(beat)) : undefined;
+
 // A source occurrence may use a tighter diagram without changing the lesson artwork.
 export function recordingImportedVisual(canonical, source, beat) {
-  return canonical?.id === t25DaatPipeline && source === 'T25' && t25DaatCues.has(beat)
-    ? t25DaatVisual : null;
+  const group = t25GroupForBeat(source,beat);
+  return group && canonical?.id === group.canonical ? group.visual : null;
 }
 
 // This pilot is opt-in by exact source, beat and visual; no legacy highlights are restored.
 export function importedRecordingCues(visual, source, beat, start, end) {
-  if (visual?.variant !== 'imported' || visual.id !== t25DaatVisual.id || source !== 'T25') return [];
-  return (t25DaatCues.get(beat) || []).flatMap(([at, labelId]) => {
+  const group = t25GroupForBeat(source,beat);
+  if (!group || visual?.variant !== 'imported' || visual.id !== group.visual.id) return [];
+  return group.cues.get(beat).flatMap(([at, labelId]) => {
     const highlight = visual.labels.findIndex(label => label.id === labelId);
     return highlight >= 0 && at >= start && at < end
       ? [{ at: at - start, highlight, view: 'diagram' }] : [];
