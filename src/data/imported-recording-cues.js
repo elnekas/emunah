@@ -129,7 +129,36 @@ const t27MarksCues = new Map([
   ]],
 ]);
 
+// Source exact: the teacher names the three symbols, then places them in a kingdom metaphor.
+const t39MelechVisual = {
+  id:'T39-MELECH-KINGDOM',
+  variant:'imported',
+  url:'/visuals/t39-melech-kingdom.svg',
+  order:['moach','lev','kaved','kingdom'],
+  labels:[
+    {id:'moach',x_pct:17.56,y_pct:47.3,en:'Moach · brain',es:'Moach · cerebro',
+      detail:{en:'The teacher starts with Moach, the word for brain.',es:'La clase empieza por Moach, la palabra para cerebro.'}},
+    {id:'lev',x_pct:50.1,y_pct:47.3,en:'Lev · heart',es:'Lev · corazón',
+      detail:{en:'Lev is the second name in this model: heart.',es:'El segundo nombre de este modelo es Lev: corazón.'}},
+    {id:'kaved',x_pct:82.56,y_pct:47.3,en:'Kaved · liver',es:'Kaved · hígado',
+      detail:{en:'Kaved means liver. The three Hebrew initials form Melech.',es:'Kaved significa hígado. Las tres iniciales hebreas forman Melech.'}},
+    {id:'kingdom',x_pct:50.1,y_pct:7.4,en:'Melech · king',es:'Melech · rey',
+      detail:{en:'The class compares directing our own inner world to governing a kingdom.',es:'La clase compara dirigir el mundo interior con gobernar un reino.'}}
+  ],
+  en:{title:'Melech and the inner kingdom',alt:'A crown joins symbols for brain, heart and liver to represent the three names in the teaching model.',note:'A model of inner life, not an anatomical diagram.'},
+  es:{title:'Melech y el reino interior',alt:'Una corona agrupa símbolos de cerebro, corazón e hígado para representar los tres nombres que usa el maestro.',note:'Un modelo de la vida interior, no un esquema anatómico.'}
+};
+const t39MelechCues = new Map([
+  ['T39-B04', [
+    [280.92, 'moach'], // "moaj, cerebro"
+    [284.76, 'lev'], // "lev, que es el corazón"
+    [287.94, 'kaved'], // "el hígado"
+    [291.74, 'kingdom'], // "melech" then explicit governance metaphor
+  ]],
+]);
+
 const groupsBySource = new Map([
+  ['T39',[{canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues}]],
   ['T25',t25Groups],
   ['T27',[
     {canonical:'A07-S08-D01', visual:t27CupVisual, cues:t27CupCues},
