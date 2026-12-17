@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 1600.76,
+  "reviewedThrough": 1894.2,
   "beats": [
     {
       "id": "T38-B01",
@@ -753,6 +753,182 @@ export const t38Film = {
     {
       "id": "T38-B49",
       "start": 1600.76,
+      "end": 1647.14,
+      "title": "Elegir el entorno conociendo tu temperamento",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Elegir el entorno conociendo tu temperamento"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B50",
+      "start": 1647.14,
+      "end": 1671.16,
+      "title": "La libertad no exige convertirte en otra persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "La libertad no exige convertirte en otra persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B51",
+      "start": 1671.16,
+      "end": 1692,
+      "title": "La pieza delimita el espacio; tú eliges cómo llenarlo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.puzzle",
+      "kind": "contrast",
+      "labels": [
+        "La pieza delimita el espacio; tú eliges cómo llenarlo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B52",
+      "start": 1692,
+      "end": 1722.92,
+      "title": "Cada pieza aporta al conjunto; el juicio se refiere a tu parte",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.puzzle",
+      "kind": "contrast",
+      "labels": [
+        "Cada pieza aporta al conjunto; el juicio se refiere a tu parte"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B53",
+      "start": 1722.92,
+      "end": 1754.04,
+      "title": "La dirección de la historia no la decide una sola persona",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 4,
+      "canonicalHeading": "Los límites de la justicia y la necesidad del propósito divino",
+      "concept": "T38.models",
+      "kind": "contrast",
+      "labels": [
+        "La dirección de la historia no la decide una sola persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B54",
+      "start": 1754.04,
+      "end": 1792.88,
+      "title": "Distinguir el propósito que guía la historia de nuestra respuesta",
+      "status": "mapped",
+      "lesson": "A19",
+      "ordinal": 6,
+      "canonicalHeading": "El despliegue del propósito divino",
+      "concept": "T38.models",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir el propósito que guía la historia de nuestra respuesta"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B55",
+      "start": 1792.88,
+      "end": 1813.42,
+      "title": "Pregunta de un participante con pasajes poco claros",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B56",
+      "start": 1813.42,
+      "end": 1863.28,
+      "title": "No confundir un rasgo neutro con una conducta dañina",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "No confundir un rasgo neutro con una conducta dañina"
+      ]
+    },
+    {
+      "id": "T38-B57",
+      "start": 1863.28,
+      "end": 1873.7,
+      "title": "Intervención breve de un participante",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B58",
+      "start": 1873.7,
+      "end": 1894.2,
+      "title": "Ser flexible no elimina la necesidad de estructura",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Ser flexible no elimina la necesidad de estructura"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B59",
+      "start": 1894.2,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"

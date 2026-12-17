@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="title desc">
+<title id="title">Una pieza, un rompecabezas</title><desc id="desc">Una pieza dorada forma parte de una imagen mayor. La ampliación muestra el espacio de esa pieza y el trabajo de llenarlo.</desc>
+<defs><pattern id="p" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M0 18.5H19" stroke="#e8d9c5" opacity=".6"/></pattern><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffdda0"/><stop offset="1" stop-color="#c48534"/></linearGradient><path id="piece" d="M0 0h21c-2-15 20-15 18 0h21v20c15-2 15 20 0 18v22H39c2-15-20-15-18 0H0V38c15 2 15-20 0-18Z"/></defs>
+<rect width="640" height="560" rx="26" fill="#faf2e4"/><rect x="18" y="18" width="604" height="524" rx="22" fill="url(#p)"/>
+<g fill="#303930" text-anchor="middle" font-family="system-ui,sans-serif"><text x="320" y="64" font-size="34" font-weight="700">Tu pieza y el conjunto</text><text x="320" y="100" font-size="22">Dos escalas del mismo rompecabezas</text></g>
+<g transform="translate(57 155)"><rect width="240" height="240" rx="10" fill="#91a995" stroke="#3f614f" stroke-width="3"/><path d="M5 149Q70 105 136 154T236 124V235H5Z" fill="#bdc8a1"/><path d="M4 194q47-36 78-18t65-15q42-41 90-18" fill="none" stroke="#e6ebce" stroke-width="14"/>
+<g stroke="#3f614f" stroke-width="2.2" fill="none" opacity=".75"><path d="M0 80h29c-2-17 23-17 21 0h59c-2 16 24 16 22 0h60c-2-17 23-17 21 0h28M0 160h29c-2 17 23 17 21 0h59c-2-16 24-16 22 0h60c-2 17 23 17 21 0h28M80 0v29c17-2 17 23 0 21v59c-16-2-16 24 0 22v60c17-2 17 23 0 21v28M160 0v29c-17-2-17 23 0 21v59c16-2 16 24 0 22v60c-17-2-17 23 0 21v28"/></g>
+<path d="M80 80h29c-2 16 24 16 22 0h29v29c16-2 16 24 0 22v29h-29c2-16-24-16-22 0H80v-29c-16 2-16-24 0-22Z" fill="#eab965" stroke="#754b24" stroke-width="3"/></g>
+<path d="M226 270c61-12 102-13 153-10" fill="none" stroke="#835627" stroke-width="3" stroke-dasharray="6 8"/>
+<circle cx="468" cy="273" r="96" fill="#fff8e9" stroke="#835627" stroke-width="3"/>
+<use href="#piece" transform="translate(401 207) scale(2.05)" fill="url(#g)" stroke="#754b24" stroke-width="1.7"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" fill="#303930"><text x="177" y="449" font-size="26" font-weight="700">El conjunto</text><text x="177" y="481" font-size="21">Muchas piezas</text><text x="465" y="449" font-size="26" font-weight="700">Tu parte</text><text x="465" y="481" font-size="21">Cómo llenas tu espacio</text></g></svg>
