@@ -184,7 +184,33 @@ const t39NoticingCues = new Map([
   ]],
 ]);
 
+// The initial class passage connects the work of the Mishkan and stopping on Shabbat.
+const r040SanctuaryVisual = {
+  id:'R040-SANCTUARY-TIME',
+  variant:'imported',
+  url:'/visuals/r040-sanctuary-time.svg',
+  order:['mishkan','work','shabbat'],
+  labels:[
+    {id:'mishkan',x_pct:23.625,y_pct:18.2,en:'Mishkan: a sanctuary in space',es:'Mishkán: un santuario en el espacio',
+      detail:{en:'The Mishkan is a place of encounter.',es:'El Mishkán es un lugar de encuentro.'}},
+    {id:'work',x_pct:50.2,y_pct:37.1,en:'The kinds of work connect them',es:'Los tipos de trabajo los relacionan',
+      detail:{en:'The teacher connects the work of building the Mishkan to the kinds of work set aside on Shabbat.',es:'El maestro relaciona la construcción del Mishkán con los tipos de trabajo de los que nos abstenemos en Shabat.'}},
+    {id:'shabbat',x_pct:85.625,y_pct:29.6,en:'Shabbat: a sanctuary in time',es:'Shabat: un santuario en el tiempo',
+      detail:{en:'In place there is a sanctuary to go to; in time, there is a moment to stop.',es:'En el espacio hay un santuario al que ir; en el tiempo, un momento para detenerse.'}}
+  ],
+  en:{title:'A sanctuary in space and time',alt:'A tent represents the Mishkan. The kinds of work involved in its construction connect to a week with a marked pause for Shabbat.',note:'The classroom comparison is between a place of encounter and a time set apart.'},
+  es:{title:'Un santuario en el espacio y en el tiempo',alt:'Una tienda representa el Mishkán. Los tipos de trabajo de su construcción se relacionan con la pausa de Shabat en la semana.',note:'La clase compara un lugar de encuentro con un tiempo que se aparta.'}
+};
+const r040SanctuaryCues = new Map([
+  ['EMU-L26-R040-B03', [
+    [52.26,'mishkan'],
+    [64.30,'work'],
+    [94.40,'shabbat'],
+  ]],
+]);
+
 const groupsBySource = new Map([
+  ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues}]],
   ['T39',[
     {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
     {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},

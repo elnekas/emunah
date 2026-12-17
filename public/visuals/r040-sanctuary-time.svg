@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">A sanctuary in place and in time</title>
+  <desc id="desc">A tent represents the Mishkan. A line connects the work of construction to a week ending in a marked pause, representing Shabbat as a sanctuary in time.</desc>
+  <rect x="9" y="9" width="1582" height="982" rx="52" fill="#fbf3df" stroke="#cdb991" stroke-width="8"/>
+  <rect x="104" y="182" width="546" height="600" rx="53" fill="#e5eafa" stroke="#929fbe" stroke-width="9"/>
+  <rect x="950" y="182" width="546" height="600" rx="53" fill="#e7eadc" stroke="#839b87" stroke-width="9"/>
+  <g fill="#d4def4" stroke="#405582" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M192 633 378 347 562 633Z"/>
+    <path d="M378 347V276m-54 351 54-117 54 117Z" fill="#f6e4bb"/>
+    <path d="M166 654H598M208 634 185 681m354-47 32 47" fill="none" stroke-width="12"/>
+  </g>
+  <path d="M649 463H951" stroke="#9a7042" stroke-width="16" stroke-linecap="round" stroke-dasharray="12 26"/>
+  <path d="M748 416 803 371 857 416V509L803 554 748 509Z" fill="#efdaaf" stroke="#8b6235" stroke-width="15" stroke-linejoin="round"/>
+  <g fill="none" stroke="#78502c" stroke-width="13" stroke-linecap="round">
+    <path transform="translate(803 463) rotate(-45)" stroke-width="9" stroke-linejoin="round" d="M-7-15H-25a15 15 0 0 0 0 30H-7a15 15 0 0 0 15-15M7 15H25a15 15 0 0 0 0-30H7A15 15 0 0 0-8 0"/>
+  </g>
+  <path d="M1034 617H1406" stroke="#55766a" stroke-width="13" stroke-linecap="round"/>
+  <g fill="#d6e4d9" stroke="#50776b" stroke-width="8">
+    <circle cx="1038" cy="617" r="17"/><circle cx="1090" cy="617" r="17"/><circle cx="1142" cy="617" r="17"/>
+    <circle cx="1194" cy="617" r="17"/><circle cx="1246" cy="617" r="17"/><circle cx="1298" cy="617" r="17"/>
+  </g>
+  <path d="M1370 558V483" stroke="#2d6557" stroke-width="12" stroke-dasharray="12 14" stroke-linecap="round"/>
+  <circle cx="1370" cy="617" r="43" fill="#efc778" stroke="#8d6434" stroke-width="11"/>
+  <circle cx="1370" cy="383" r="87" fill="#f2db9d" stroke="#926728" stroke-width="13"/>
+  <path d="M1348 350V416M1392 350V416" stroke="#926728" stroke-width="17" stroke-linecap="round"/>
+</svg>

@@ -1,3 +1,4 @@
+import { r040Film } from './recording-r040.js';
 import { t39Film } from "./recording-t39.js";
 import { t38Film } from "./recording-t38.js";
 import { t36Film, t37Film } from "./recording-t36.js";
@@ -35,6 +36,7 @@ import { editedClassFilms } from './edited-classes-2026-12-08.js';
 // Derived, sanitized teaching scenes in original spoken order; no recordings or transcript text.
 export const recordingFilms = {
   ...editedClassFilms,
+  "EMU-L26-R040": r040Film,
   T01: t01Film,
   T02: t02Film,
   T13: t13Film,
