@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" role="img" aria-labelledby="title desc">
+<title id="title">¿Qué entorno te permite funcionar mejor?</title><desc id="desc">Un camino bifurcado conduce a una localidad tranquila y a una ciudad activa. Son dos ambientes con ritmos distintos, no un orden de mérito.</desc>
+<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffbef"/><stop offset="1" stop-color="#f2e4ce"/></linearGradient></defs>
+<rect width="640" height="490" rx="24" fill="url(#paper)"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#263c34"><text x="320" y="61" font-size="31" font-weight="700">Dos entornos, dos ritmos</text><text x="320" y="96" font-size="21">Lo que te gusta imaginar no siempre</text><text x="320" y="123" font-size="21">es lo que te hace bien a diario.</text></g>
+<path d="M40 311Q133 237 304 303T600 311L600 338H40Z" fill="#bed1b2"/><path d="M42 333Q160 298 270 330M375 329Q498 293 600 333" fill="none" stroke="#73947b" stroke-width="3"/>
+<path d="M320 347V325Q319 306 286 298L162 274M320 325Q321 306 354 298L478 274" fill="none" stroke="#926132" stroke-width="8" stroke-linecap="round"/>
+<circle cx="320" cy="350" r="13" fill="#c68643" stroke="#744820" stroke-width="2"/>
+<g stroke="#3f6756" stroke-linejoin="round" stroke-width="4"><path d="M83 259v-33l35-25 36 25v33Zm61 0v-47l37-27 36 27v47" fill="#e8d2a6"/><path d="M75 227l43-33 43 33m-29-17 49-33 46 33" fill="none"/><path d="M112 259v-19h14v19m49 0v-22h16v22" fill="#8ab096"/><path d="M229 259v-41m-12 22 12-30 14 30Z" fill="#83a789"/></g>
+<g stroke="#435e70" stroke-width="4" stroke-linejoin="round"><path d="M389 259v-54h40v54m5 0v-85h52v85m5 0v-65h42v65m5 0v-47h24v47" fill="#a9c3c6"/><path d="M448 194h7m12 0h7m-26 19h7m12 0h7m-26 19h7m12 0h7m-69-12h13m-13 16h13m83-26h10m-10 16h10m-10 16h10" fill="none"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#263c34"><text x="157" y="389" font-size="25" font-weight="700">Localidad tranquila</text><text x="157" y="423" font-size="20">Cercanía y poco ruido</text><text x="479" y="389" font-size="25" font-weight="700">Ciudad activa</text><text x="479" y="423" font-size="20">Movimiento y variedad</text><text x="320" y="465" font-size="21" font-weight="600">¿Con cuál ritmo funcionas mejor?</text></g></svg>

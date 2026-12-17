@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 2464.93,
+  "reviewedThrough": 2772.22,
   "beats": [
     {
       "id": "T38-B01",
@@ -1362,6 +1362,214 @@ export const t38Film = {
     {
       "id": "T38-B86",
       "start": 2464.93,
+      "end": 2480.54,
+      "title": "Puente hacia el siguiente ejemplo, con algunas palabras poco claras",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B87",
+      "start": 2480.54,
+      "end": 2511.28,
+      "title": "Un entorno tranquilo y cercano puede encajar con ciertas preferencias",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.environment",
+      "kind": "contrast",
+      "labels": [
+        "Un entorno tranquilo y cercano puede encajar con ciertas preferencias"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B88",
+      "start": 2511.28,
+      "end": 2532.12,
+      "title": "Imaginarse en un lugar no es lo mismo que vivir su ritmo cotidiano",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.environment",
+      "kind": "contrast",
+      "labels": [
+        "Imaginarse en un lugar no es lo mismo que vivir su ritmo cotidiano"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B89",
+      "start": 2532.12,
+      "end": 2565.05,
+      "title": "Las grandes decisiones pueden llegar antes de conocernos bien",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Las grandes decisiones pueden llegar antes de conocernos bien"
+      ]
+    },
+    {
+      "id": "T38-B90",
+      "start": 2565.05,
+      "end": 2599.22,
+      "title": "Distinguir una expectativa ajena de un camino profesional propio",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir una expectativa ajena de un camino profesional propio"
+      ]
+    },
+    {
+      "id": "T38-B91",
+      "start": 2599.22,
+      "end": 2607.58,
+      "title": "Intervención parcialmente inteligible",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B92",
+      "start": 2607.58,
+      "end": 2620.98,
+      "title": "Los planes de los amigos pueden confundirse con el deseo propio",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Los planes de los amigos pueden confundirse con el deseo propio"
+      ]
+    },
+    {
+      "id": "T38-B93",
+      "start": 2620.98,
+      "end": 2635.07,
+      "title": "Pregunta y pausa, sin interpretación visual asignada",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B94",
+      "start": 2635.07,
+      "end": 2660.86,
+      "title": "La experiencia de una clase puede poner a prueba un interés supuesto",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La experiencia de una clase puede poner a prueba un interés supuesto"
+      ]
+    },
+    {
+      "id": "T38-B95",
+      "start": 2660.86,
+      "end": 2685.62,
+      "title": "Intercambio sobre incomodidad y contexto, con pasajes poco claros",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B96",
+      "start": 2685.62,
+      "end": 2697.16,
+      "title": "La ciudad puede ajustarse mejor a otra persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.environment",
+      "kind": "contrast",
+      "labels": [
+        "La ciudad puede ajustarse mejor a otra persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B97",
+      "start": 2697.16,
+      "end": 2725.82,
+      "title": "Distinguir lo que necesita cambiar de lo que necesita otro entorno",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir lo que necesita cambiar de lo que necesita otro entorno"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B98",
+      "start": 2725.82,
+      "end": 2749.77,
+      "title": "Una inclinación a conversar puede encontrar un uso en el trabajo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Una inclinación a conversar puede encontrar un uso en el trabajo"
+      ]
+    },
+    {
+      "id": "T38-B99",
+      "start": 2749.77,
+      "end": 2772.22,
+      "title": "Practicar la apertura sin tener que elegir el papel más público",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Practicar la apertura sin tener que elegir el papel más público"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B100",
+      "start": 2772.22,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"
