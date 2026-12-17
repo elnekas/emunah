@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 1349.98,
+  "reviewedThrough": 1600.76,
   "beats": [
     {
       "id": "T38-B01",
@@ -602,6 +602,157 @@ export const t38Film = {
     {
       "id": "T38-B40",
       "start": 1349.98,
+      "end": 1388.81,
+      "title": "Pelear contra el propio temperamento puede agotar el esfuerzo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Pelear contra el propio temperamento puede agotar el esfuerzo"
+      ]
+    },
+    {
+      "id": "T38-B41",
+      "start": 1388.81,
+      "end": 1414.67,
+      "title": "Escoger un entorno que encaje no es huir de la responsabilidad",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Escoger un entorno que encaje no es huir de la responsabilidad"
+      ]
+    },
+    {
+      "id": "T38-B42",
+      "start": 1414.67,
+      "end": 1437.05,
+      "title": "Una cita puntual exige una estrategia, no otra personalidad",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Una cita puntual exige una estrategia, no otra personalidad"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B43",
+      "start": 1437.05,
+      "end": 1468.67,
+      "title": "Flexibilidad cotidiana, puntualidad donde sí importa",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Flexibilidad cotidiana, puntualidad donde sí importa"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B44",
+      "start": 1468.67,
+      "end": 1493.58,
+      "title": "No rehacer el molde: recortar lo que sobra y extender lo que falta",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "No rehacer el molde: recortar lo que sobra y extender lo que falta"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B45",
+      "start": 1493.58,
+      "end": 1509.34,
+      "title": "Intervención parcialmente audible de un participante",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B46",
+      "start": 1509.34,
+      "end": 1555.82,
+      "title": "Cumplir una obligación no exige adoptar la rutina más exigente",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Cumplir una obligación no exige adoptar la rutina más exigente"
+      ]
+    },
+    {
+      "id": "T38-B47",
+      "start": 1555.82,
+      "end": 1586.24,
+      "title": "Hacer un esfuerzo especial por una cita que no se puede mover",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Hacer un esfuerzo especial por una cita que no se puede mover"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B48",
+      "start": 1586.24,
+      "end": 1600.76,
+      "title": "El horario de otra persona no tiene que ser tu medida",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "El horario de otra persona no tiene que ser tu medida"
+      ]
+    },
+    {
+      "id": "T38-B49",
+      "start": 1600.76,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"

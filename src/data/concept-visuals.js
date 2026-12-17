@@ -1,5 +1,6 @@
 // One visual identity per teaching concept; renderers can choose a suitable layout.
 export const conceptVisuals = {
+  "T38.commitments": {kind:"contrast", art:"/visuals/t38-commitments-es.svg"},
   "T38.fit": {kind:"contrast", art:"/visuals/t38-fit-es.svg"},
   "T38.routes": {kind:"contrast", art:"/visuals/t38-routes-es.svg"},
   "T38.models": {kind:"contrast", art:"/visuals/t38-models-es.svg"},

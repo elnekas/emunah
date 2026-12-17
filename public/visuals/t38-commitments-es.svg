@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+<title id="title">Que el día sea flexible no borra una cita fija</title>
+<desc id="desc">Las actividades que se pueden mover tienen espacio para cambiar de hora. Una cita con hora fija conserva su sitio y recibe un margen de preparación antes.</desc>
+<defs><pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 13L13 0" stroke="#d8c095" stroke-width="1" opacity=".20"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#49675b"/></marker></defs>
+<rect width="720" height="560" rx="28" fill="#f5ecd8"/><rect x="21" y="21" width="678" height="518" rx="22" fill="url(#grain)" stroke="#d6bd93"/>
+<text x="360" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#2c4237">Flexibilidad y responsabilidad</text>
+<text x="66" y="147" font-family="system-ui" font-size="24" fill="#2f584a" font-weight="700">Lo que se puede mover</text>
+<path d="M81 211H639" fill="none" stroke="#9cb09a" stroke-width="2"/>
+<rect x="109" y="181" width="159" height="60" rx="12" fill="#c4d1b9" stroke="#6a876d" stroke-width="2"/>
+<rect x="282" y="181" width="158" height="60" rx="12" fill="none" stroke="#6a876d" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M213 260H335" fill="none" stroke="#49675b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="188" y="218" text-anchor="middle" font-family="system-ui" font-size="20" fill="#283d31">Tarea flexible</text>
+<text x="66" y="327" font-family="system-ui" font-size="24" fill="#805338" font-weight="700">Lo que tiene hora fija</text>
+<path d="M81 406H639" fill="none" stroke="#bd9c7b" stroke-width="2"/>
+<rect x="248" y="374" width="175" height="62" rx="11" fill="#e6cdac" stroke="#9c7955" stroke-width="2"/>
+<rect x="433" y="374" width="173" height="62" rx="11" fill="#986243" stroke="#68452e" stroke-width="2"/>
+<text x="335" y="398" text-anchor="middle" font-family="system-ui" font-size="19" fill="#4f3a2a">Margen para</text><text x="335" y="420" text-anchor="middle" font-family="system-ui" font-size="19" fill="#4f3a2a">prepararte</text>
+<text x="519" y="413" text-anchor="middle" font-family="system-ui" font-size="20" fill="#fff3db">Cita fija</text>
+<text x="360" y="493" text-anchor="middle" font-family="system-ui" font-size="22" fill="#3e5649">Proteger un compromiso no exige cambiar quién eres.</text></svg>
