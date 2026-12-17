@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 2772.22,
+  "reviewedThrough": 3274.730667,
   "beats": [
     {
       "id": "T38-B01",
@@ -1594,8 +1594,377 @@ export const t38Film = {
     {
       "id": "T38-B100",
       "start": 2772.22,
+      "end": 2779,
+      "title": "Intercambio breve con voces superpuestas",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B101",
+      "start": 2779,
+      "end": 2801.7,
+      "title": "La misma persona puede hablar poco en una reunión y dar clase a un grupo grande",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.contexto",
+      "kind": "contrast",
+      "labels": [
+        "La misma persona puede hablar poco en una reunión y dar clase a un grupo grande"
+      ],
+      "artAlt": "La misma figura escucha en un grupo pequeño y explica frente a una clase numerosa. El entorno cambia.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        },
+        {
+          "at": 15.98,
+          "view": "art",
+          "note": "En el aula puede hablar ante un grupo grande."
+        }
+      ]
+    },
+    {
+      "id": "T38-B102",
+      "start": 2801.7,
+      "end": 2829.96,
+      "title": "Pregunta del grupo sobre capacidades que no han tenido ocasión de mostrarse",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B103",
+      "start": 2829.96,
+      "end": 2870.94,
+      "title": "Escuchar lo que llevas dentro antes de juzgarlo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T38.raices",
+      "kind": "contrast",
+      "labels": [
+        "Escuchar lo que llevas dentro antes de juzgarlo"
+      ],
+      "artAlt": "Las raíces permanecen aunque la planta apenas se vea. Darle espacio permite descubrir lo que ya estaba ahí.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        },
+        {
+          "at": 15.19,
+          "view": "art",
+          "note": "¿Qué puedes escuchar antes de hacer una lista de reproches?"
+        }
+      ]
+    },
+    {
+      "id": "T38-B104",
+      "start": 2870.94,
+      "end": 2889.04,
+      "title": "Aceptar un rasgo no significa renunciar al esfuerzo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.ajuste",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar un rasgo no significa renunciar al esfuerzo"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "diagram"
+        }
+      ]
+    },
+    {
+      "id": "T38-B105",
+      "start": 2889.04,
+      "end": 2917.41,
+      "title": "Si un rasgo no hace daño, ¿puedes cambiar el entorno en vez de combatirlo?",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.ajuste",
+      "kind": "contrast",
+      "labels": [
+        "Si un rasgo no hace daño, ¿puedes cambiar el entorno en vez de combatirlo?"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "diagram"
+        }
+      ]
+    },
+    {
+      "id": "T38-B106",
+      "start": 2917.41,
+      "end": 2936.1,
+      "title": "Pregunta sobre las metas personales y la felicidad",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B107",
+      "start": 2936.1,
+      "end": 2950.98,
+      "title": "Una meta puede mejorar lo que haces sin exigirte ser otra persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.ajuste",
+      "kind": "contrast",
+      "labels": [
+        "Una meta puede mejorar lo que haces sin exigirte ser otra persona"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "diagram"
+        }
+      ]
+    },
+    {
+      "id": "T38-B108",
+      "start": 2950.98,
+      "end": 2972.14,
+      "title": "Dos tareas distintas: cultivar tus capacidades y poner límites a lo que te daña",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.cuidado",
+      "kind": "contrast",
+      "labels": [
+        "Dos tareas distintas: cultivar tus capacidades y poner límites a lo que te daña"
+      ],
+      "artAlt": "Un tutor sostiene un brote y una poda frena una rama dañina. Hay donde crecer y hay donde poner límites.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B109",
+      "start": 2972.14,
+      "end": 2986.39,
+      "title": "Ejercitar tus propias fortalezas en vez de intentar ser alguien más",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T38.raices",
+      "kind": "contrast",
+      "labels": [
+        "Ejercitar tus propias fortalezas en vez de intentar ser alguien más"
+      ],
+      "artAlt": "Las raíces permanecen aunque la planta apenas se vea. Darle espacio permite descubrir lo que ya estaba ahí.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B110",
+      "start": 2986.39,
+      "end": 3003.37,
+      "title": "Aprender un instrumento por el gusto del reto, sin tener que ganar un concurso",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.musica",
+      "kind": "contrast",
+      "labels": [
+        "Aprender un instrumento por el gusto del reto, sin tener que ganar un concurso"
+      ],
+      "artAlt": "Practicar un instrumento como reto personal y elegir una vida en los escenarios son metas distintas.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B111",
+      "start": 3003.37,
+      "end": 3041.99,
+      "title": "Preguntas sobre el cambio personal",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B112",
+      "start": 3041.99,
+      "end": 3089.19,
+      "title": "El ejemplo del músico: poder aprender y elegir a qué dedicar la vida son preguntas distintas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.musica",
+      "kind": "contrast",
+      "labels": [
+        "El ejemplo del músico: poder aprender y elegir a qué dedicar la vida son preguntas distintas"
+      ],
+      "artAlt": "Practicar un instrumento como reto personal y elegir una vida en los escenarios son metas distintas.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        },
+        {
+          "at": 16.74,
+          "view": "art",
+          "note": "Un reto personal no exige una carrera musical."
+        },
+        {
+          "at": 40.32,
+          "view": "art",
+          "note": "¿Es mi sueño o viene de otra parte?"
+        }
+      ]
+    },
+    {
+      "id": "T38-B113",
+      "start": 3089.19,
+      "end": 3108.99,
+      "title": "Una clase de canto puede valer la pena por lo que aprendes",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.musica",
+      "kind": "contrast",
+      "labels": [
+        "Una clase de canto puede valer la pena por lo que aprendes"
+      ],
+      "artAlt": "Practicar un instrumento como reto personal y elegir una vida en los escenarios son metas distintas.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B114",
+      "start": 3108.99,
+      "end": 3127.13,
+      "title": "¿Qué has hecho con las capacidades que ya tienes?",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T38.raices",
+      "kind": "contrast",
+      "labels": [
+        "¿Qué has hecho con las capacidades que ya tienes?"
+      ],
+      "artAlt": "Las raíces permanecen aunque la planta apenas se vea. Darle espacio permite descubrir lo que ya estaba ahí.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B115",
+      "start": 3127.13,
+      "end": 3165.08,
+      "title": "El esfuerzo que gastas en ser otra persona puede faltar donde más lo necesitas",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.cuidado",
+      "kind": "contrast",
+      "labels": [
+        "El esfuerzo que gastas en ser otra persona puede faltar donde más lo necesitas"
+      ],
+      "artAlt": "Un tutor sostiene un brote y una poda frena una rama dañina. Hay donde crecer y hay donde poner límites.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        },
+        {
+          "at": 14.46,
+          "view": "art",
+          "note": "¿Qué necesita un límite y qué necesita apoyo para crecer?"
+        }
+      ]
+    },
+    {
+      "id": "T38-B116",
+      "start": 3165.08,
+      "end": 3187.72,
+      "title": "Lo que se pierde de vista al mirar solo lo que falta",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T38.jardin",
+      "kind": "contrast",
+      "labels": [
+        "Lo que se pierde de vista al mirar solo lo que falta"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        },
+        {
+          "at": 10.6,
+          "view": "art",
+          "note": "De frente, el precipicio. Detrás, un jardín lleno de vida."
+        }
+      ]
+    },
+    {
+      "id": "T38-B117",
+      "start": 3187.72,
+      "end": 3234.66,
+      "title": "Intervención del grupo sobre la infancia y las expectativas del entorno",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B118",
+      "start": 3234.66,
+      "end": 3246.06,
+      "title": "Volver a dar una oportunidad a una capacidad que quedó opacada",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 11,
+      "canonicalHeading": "Redescubriendo fortalezas ocultas",
+      "concept": "T38.raices",
+      "kind": "contrast",
+      "labels": [
+        "Volver a dar una oportunidad a una capacidad que quedó opacada"
+      ],
+      "artAlt": "Las raíces permanecen aunque la planta apenas se vea. Darle espacio permite descubrir lo que ya estaba ahí.",
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B119",
+      "start": 3246.06,
       "end": 3274.730667,
-      "title": "Continuación pendiente de cotejar con la clase",
+      "title": "Intercambio de cierre con varias voces",
       "status": "unreviewed"
     }
   ]
