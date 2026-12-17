@@ -74,6 +74,12 @@ export default function ParshaAtlas(){
         {active&&<article className="course-tile atlas-detail" aria-live="polite">
           <span>{atlas.books[active.book].name} · {tiers[active.tier]} · {active.status==='Classical Anchor'?'Anclaje clásico indicado':'Aplicación del marco'}</span>
           <h3>{active.name} <small lang="he" dir="rtl">{active.hebrew}</small></h3><p lang="en">{active.subtitle}</p>
+          <div className="course-pills">
+            <a href={`https://olam-katan-garden-of-worlds-c276432d.base44.app/journey/aliyot/?p=${active.id}`} target="_blank" rel="noopener noreferrer" hrefLang="en"
+              aria-label={`Leer ${active.name} por aliyá en el Atlas (inglés, nueva pestaña)`}>
+              Leer por aliyá en el Atlas (inglés) <span aria-hidden="true">↗</span>
+            </a>
+          </div>
           <div className="course-pills" role="group" aria-label="Perspectiva">{Object.entries(lenses).map(([id,label])=><button key={id} aria-pressed={lens===id} onClick={()=>setLens(id)}>{label}</button>)}</div>
           {['narrative','world','self'].filter(id=>lens==='all'||lens===id).map(id=><section key={id}><h4>{lenses[id]}</h4><p lang="en">{active.lenses[id]}</p></section>)}
           <details><summary>Pregunta para explorar y práctica</summary><p lang="en">{active.inquiry}</p><p lang="en">{active.practice}</p></details>
