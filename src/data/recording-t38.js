@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 2196.6,
+  "reviewedThrough": 2464.93,
   "beats": [
     {
       "id": "T38-B01",
@@ -1157,6 +1157,211 @@ export const t38Film = {
     {
       "id": "T38-B73",
       "start": 2196.6,
+      "end": 2216.58,
+      "title": "Un trabajo flexible también tiene compromisos fijos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "Un trabajo flexible también tiene compromisos fijos"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B74",
+      "start": 2216.58,
+      "end": 2249.34,
+      "title": "Un mismo conocimiento financiero puede servir en dos entornos distintos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Un mismo conocimiento financiero puede servir en dos entornos distintos"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B75",
+      "start": 2249.34,
+      "end": 2255.16,
+      "title": "Un entorno que a alguien le pesa puede ser el preferido de otro",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.routes",
+      "kind": "contrast",
+      "labels": [
+        "Un entorno que a alguien le pesa puede ser el preferido de otro"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B76",
+      "start": 2255.16,
+      "end": 2286.12,
+      "title": "Intercambio con pasajes poco claros, sin asignación visual",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B77",
+      "start": 2286.12,
+      "end": 2314.18,
+      "title": "Una meta puede exigir que cambies demasiado de tu temperamento",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Una meta puede exigir que cambies demasiado de tu temperamento"
+      ]
+    },
+    {
+      "id": "T38-B78",
+      "start": 2314.18,
+      "end": 2321.89,
+      "title": "La flexibilidad y un grado razonable de estructura son compatibles",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.commitments",
+      "kind": "contrast",
+      "labels": [
+        "La flexibilidad y un grado razonable de estructura son compatibles"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B79",
+      "start": 2321.89,
+      "end": 2325.24,
+      "title": "Pregunta breve poco clara",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B80",
+      "start": 2325.24,
+      "end": 2358.88,
+      "title": "Dirigir el esfuerzo hacia deberes descuidados o conductas que dañan",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 9,
+      "canonicalHeading": "La arquitectura del esfuerzo: Más allá de las apariencias superficiales",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Dirigir el esfuerzo hacia deberes descuidados o conductas que dañan"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B81",
+      "start": 2358.88,
+      "end": 2382.08,
+      "title": "Intentar convertirte en otro puede distraerte de lo que sí toca corregir",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Intentar convertirte en otro puede distraerte de lo que sí toca corregir"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B82",
+      "start": 2382.08,
+      "end": 2430.82,
+      "title": "Ejemplo familiar pendiente de una síntesis fiel y de un apoyo visual",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B83",
+      "start": 2430.82,
+      "end": 2439.43,
+      "title": "Poner límites y moldear la conducta sin borrar el temperamento",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Poner límites y moldear la conducta sin borrar el temperamento"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B84",
+      "start": 2439.43,
+      "end": 2453.19,
+      "title": "Intercambio de voces previo al siguiente ejemplo",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B85",
+      "start": 2453.19,
+      "end": 2464.93,
+      "title": "La creatividad y la inclinación técnica son ejemplos de temperamentos distintos",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "La creatividad y la inclinación técnica son ejemplos de temperamentos distintos"
+      ]
+    },
+    {
+      "id": "T38-B86",
+      "start": 2464.93,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"
