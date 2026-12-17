@@ -50,7 +50,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const intervals = useMemo(() => {
     const earlier = () => sourceIntervals(sourceKey, lessonMap);
     const original = filmAudit?.ok
-      ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough)
+      ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough, film.reviewedBeatIds)
       : earlier();
     const ordered=overlayCourseRows(original,courseRows);
     return timeline ? filterSourceScenesForEdit(ordered,timeline) : ordered;

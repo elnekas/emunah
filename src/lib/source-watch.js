@@ -98,7 +98,7 @@ export function navigationFor(intervals, time) {
 
 // An in-progress film supersedes the old timings only on its reviewed prefix.
 // The earlier excerpt/overview timings still play on the unreviewed tail.
-export function combineReviewedPrefix(prefix, previous, cutoff) {
+export function combineReviewedPrefix(prefix, previous, cutoff, reviewedBeatIds = []) {
   if (!Number.isFinite(cutoff)) return prefix;
   const before = prefix.filter(row => row.end <= cutoff);
   const after = previous.flatMap(row => {
@@ -106,5 +106,9 @@ export function combineReviewedPrefix(prefix, previous, cutoff) {
     if (start >= row.end || row.end-start < (row.type==='passage' ? 4 : 10)) return [];
     return [{...row,start,scene:{...row.scene,clip:{...row.scene.clip,duration_seconds:row.end-start}}}];
   });
-  return [...before,...after];
+  if (!reviewedBeatIds.length) return [...before,...after];
+  // A separately reviewed scene may fill a gap, never trim an older source interval.
+  const islands=prefix.filter(row => row.start>=cutoff && row.type==='mapped' && reviewedBeatIds.includes(row.id)
+    && !after.some(other => row.start<other.end && other.start<row.end));
+  return [...before,...after,...islands].sort((a,b)=>a.start-b.start);
 }

@@ -17,9 +17,9 @@ test('R040 opens in space and time and returns to the Ark measurement without re
   assert.equal(sourceEditPlayback[key],undefined);
   assert.equal(f.duration,3151.104);
   const audit=validateRecordingFilm(f);
-  assert.ok(audit.ok); assert.equal(audit.mapped,5); assert.equal(audit.pending,4); assert.equal(audit.noninstructional,1);
+  assert.ok(audit.ok); assert.equal(audit.mapped,6); assert.equal(audit.pending,5); assert.equal(audit.noninstructional,1);
   const old=sourceIntervals(key,lessons);
-  const play=combineReviewedPrefix(compileRecordingFilm(f,lessons),old,f.reviewedThrough);
+  const play=combineReviewedPrefix(compileRecordingFilm(f,lessons),old,f.reviewedThrough,f.reviewedBeatIds);
   assert.equal(intervalAt(play,20).type,'noninstructional');
   const first=intervalAt(play,45);
   assert.equal(first.key,'A02'); assert.equal(first.scene.explanatory?.id,'A02-S07-D01');
@@ -84,10 +84,30 @@ test('R040 opens in space and time and returns to the Ark measurement without re
   assert.equal(rightX+rightWidth,wholeX+wholeWidth);
   assert.equal(leftWidth+rightWidth,wholeWidth);
   assert.ok(old.some(r=>r.start>=443));
-  assert.deepEqual(play.filter(r=>r.start>=443),old.filter(r=>r.start>=443));
+  const later=old.filter(r=>r.start>=443);
+  assert.deepEqual(later.map(r=>r.start),[443.5,1114.86,2322.14,2543.98,2727.82]);
+  assert.deepEqual(play.filter(r=>r.start>=443 && r.id!=='EMU-L26-R040-B11'),later);
+  assert.equal(intervalAt(play,410),null);
+  assert.equal(intervalAt(play,578.73),null);
+  assert.equal(intervalAt(play,634.68),null);
+  const heart=intervalAt(play,599);
+  assert.deepEqual([heart.start,heart.end,heart.key,heart.scene.explanatory.id],[578.74,634.68,'A14','R040-HEART-AND-ACTION']);
+  for(const [t,pin] of [[581,'intention'],[602,'effect'],[619,'pause'],[601.5,'effect'],[592,'intention']]){
+    const cue=recordingVisualAt(heart,t-heart.start);
+    assert.equal(cue.view,'diagram');
+    assert.equal(heart.scene.explanatory.labels[cue.highlight].id,pin);
+  }
+  assert.equal(heart.scene.explanatory.labels.every(l=>l.detail.en && l.detail.es),true);
+  assert.ok(readFileSync(new URL('../public'+heart.scene.explanatory.url,import.meta.url),'utf8').includes('id="ripple"'));
+  // An opted-in row must not displace any existing fallback. Unselected and pending rows cannot enter gaps.
+  const staged=compileRecordingFilm(f,lessons);
+  const collision={...heart,start:480,end:500};
+  const guarded=combineReviewedPrefix(staged.map(r=>r.id===heart.id?collision:r),old,f.reviewedThrough,[heart.id,'EMU-L26-R040-B08']);
+  assert.deepEqual(guarded,combineReviewedPrefix(staged,old,f.reviewedThrough));
   for(const lang of ['en','es']){
     const scene=buildWatchScenes(lessons.get('A14'),lang)[3];
     assert.equal(scene.explanatory?.id,'A14-S04-D01');
+    assert.equal(buildWatchScenes(lessons.get('A14'),lang)[4].explanatory?.id,'A14-S05-D01');
     assert.deepEqual(scene.cues,[]);
     assert.equal(buildWatchScenes(lessons.get('A14'),lang)[2].explanatory.id,'A14-S03-D01');
   }

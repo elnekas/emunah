@@ -259,11 +259,29 @@ const r040TzviVisual = {
 };
 const r040TzviCues=new Map([['EMU-L26-R040-B09',[[261.34,'deer'],[263.52,'fold'],[277.84,'inhabitants']]]]);
 
+// The class distinguishes the heart's intentions, their outward effect and a pause in that interaction.
+const r040HeartVisual = {
+  id:'R040-HEART-AND-ACTION',variant:'imported',url:'/visuals/r040-heart-and-action.svg',
+  order:['intention','effect','pause'],
+  labels:[
+    {id:'intention',x_pct:26.5,y_pct:32.2,en:'Where action begins',es:'Donde nace una acción',
+      detail:{en:'A desire or a need can move us to act.',es:'Un deseo o una necesidad puede llevarnos a actuar.'}},
+    {id:'effect',x_pct:60,y_pct:36.1,en:'What the action changes',es:'Lo que cambia al actuar',
+      detail:{en:'The upper hand drops a pebble. The ripples show what an action changes outside the person.',es:'La mano de arriba deja caer una piedra. Las ondas muestran el efecto de una acción en el mundo exterior.'}},
+    {id:'pause',x_pct:26.5,y_pct:78.6,en:'When the outward action pauses',es:'Cuando se detiene la acción',
+      detail:{en:'Below, the hand rests. The person can attend to what is happening within, without trying to produce an effect outside.',es:'Abajo, la mano descansa. La persona puede atender a lo que sucede dentro de sí sin buscar un efecto afuera.'}}
+  ],
+  en:{title:'What remains when the outward action pauses?',alt:'In the upper scene a gold path runs from a person’s chest through a hand to ripples in water. Below, the same person rests; the only glow is at the chest.',note:'The pebble is a visual example. The teacher calls that inward stopping place a sanctuary of the heart.'},
+  es:{title:'¿Qué queda cuando hacemos una pausa?',alt:'Arriba, un trazo dorado une el pecho de una persona con su mano y las ondas en el agua. Abajo, la misma persona está quieta; la luz queda en el pecho.',note:'La piedra es un ejemplo visual. El maestro llama santuario del corazón a ese lugar interior de pausa.'}
+};
+const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'effect'],[618.30,'pause']]]]);
+
 const groupsBySource = new Map([
   ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues},
     {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues},
     {canonical:'A14-S03-D01', visual:r040BowingVisual, cues:r040BowingCues},
-    {canonical:'A14-S03-D01', visual:r040TzviVisual, cues:r040TzviCues}]],
+    {canonical:'A14-S03-D01', visual:r040TzviVisual, cues:r040TzviCues},
+    {canonical:'A14-S05-D01', visual:r040HeartVisual, cues:r040HeartCues}]],
   ['T39',[
     {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
     {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},

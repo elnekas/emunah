@@ -4,6 +4,7 @@ export const r040Film = {
   language:'en',
   duration:3151.104,
   reviewedThrough:327.06,
+  reviewedBeatIds:['EMU-L26-R040-B11'], // Independent of the earlier reviewed opening.
   beats:[
     {id:'EMU-L26-R040-B01',start:0,end:32,status:'noninstructional',
       title:'Class logistics before the teaching begins'},
@@ -33,7 +34,13 @@ export const r040Film = {
       lesson:'A14',ordinal:3,canonicalHeading:'Olam: The Geography of Presence',
       title:'Standing close together, with room to bow',concept:'R040.room-to-bow',kind:'contrast',
       labels:['Standing close together','Room to bow']},
-    {id:'EMU-L26-R040-B08',start:327.06,end:3151.104,status:'unreviewed',
-      title:'The rest of this class has not yet received this detailed review'},
+    {id:'EMU-L26-R040-B08',start:327.06,end:578.74,status:'unreviewed',
+      title:'Intervening discussion; previously timed class material remains available'},
+    {id:'EMU-L26-R040-B11',start:578.74,end:634.68,status:'mapped',
+      lesson:'A14',ordinal:5,canonicalHeading:'Nefesh: The Sanctuary Within',
+      title:'What remains when the outward action pauses?',concept:'R040.heart-and-action',kind:'contrast',
+      labels:['An intention within','An action reaches outside','Attention returns within']},
+    {id:'EMU-L26-R040-B12',start:634.68,end:3151.104,status:'unreviewed',
+      title:'Later material has not yet received this detailed review'},
   ],
 };

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">An action reaches outward; attention can also rest within</title>
+  <desc id="desc">A pair of scenes on one page. Above, a gold thread travels from a person's chest to their open fingertips; a falling pebble sends ripples across a bowl. Below, the same figure rests their hand at the chest. The water is unchanged and the gold thread circles quietly within. The scene illustrates, rather than quotes, the class.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f9f0db"/><stop offset="1" stop-color="#eadac0"/></linearGradient>
+    <linearGradient id="robe" x2="1" y2=".9"><stop stop-color="#324c49"/><stop offset=".63" stop-color="#557068"/><stop offset="1" stop-color="#70847a"/></linearGradient>
+    <linearGradient id="clay" x2="0" y2="1"><stop stop-color="#be8259"/><stop offset=".56" stop-color="#996345"/><stop offset="1" stop-color="#76503e"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#ffda83" stop-opacity=".88"/><stop offset=".38" stop-color="#e7b568" stop-opacity=".42"/><stop offset="1" stop-color="#dfa957" stop-opacity="0"/></radialGradient>
+    <pattern id="engrave" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-1 3 3-1m-2 10 8-8m-2 10 4-4" fill="none" stroke="#4b3f35" stroke-width=".65" opacity=".35"/></pattern>
+    <g id="body">
+      <!-- The face, collar, seated body and cup occupy the same positions in both views. -->
+      <path d="M104 211q5-63 31-98 19-22 51-30l43 6q25 8 42 34l31 87z" fill="url(#robe)" stroke="#344843" stroke-width="2.6"/>
+      <path d="M108 210q9-46 28-77m-12 77q15-66 40-91m-27 90q17-37 30-47m76 49q1-41-11-76" fill="none" stroke="#aabc9f" stroke-width="2" opacity=".62"/>
+      <path d="M168 92q11-9 15-28l33-2 1 22 15 7-24 29z" fill="#bd8767" stroke="#70523f" stroke-width="2"/>
+      <path d="M164 90q14 12 45 23l17-24 9 4-22 41q-24-14-57-38z" fill="#d9c39a" stroke="#85765c" stroke-width="2"/>
+      <path d="M175 21q13-17 38-11 21 6 23 27l-1 13 9 15-10 3q0 11-9 14-20 6-34-6l-11-19q-11-4-11-14z" fill="#d7a17d" stroke="#71503d" stroke-width="2.6"/>
+      <path d="M170 47q-8-4-6-11-4-12 3-17-2-10 8-14 4-9 15-7 8-6 16-2 13-3 21 5 13 2 13 17l-4 13-8-10-10 2-8-5-9 6q-1 17-15 18l-1 16-8-5z" fill="#473e34"/>
+      <path d="m218 42 11 1m-8 4 6 1m2 25-8 1m-41-23q-8-7-7 1 0 6 6 9" fill="none" stroke="#71503d" stroke-width="2" stroke-linecap="round"/>
+      <path d="M186 92q8 4 12 5" fill="none" stroke="#916549" stroke-width="2"/>
+    </g>
+    <g id="vessel">
+      <ellipse cx="526" cy="200" rx="106" ry="6" fill="#705943" opacity=".15"/>
+      <path d="M396 157q12 40 70 48 38 6 85-1 66-10 78-47z" fill="url(#clay)" stroke="#755843" stroke-width="2.8"/>
+      <path d="M401 162q104 35 223 0m-209 18q89 25 189 0" fill="none" stroke="#e1b78b" stroke-width="2.5"/>
+      <ellipse cx="512.5" cy="156" rx="116.5" ry="17" fill="#8eaa98" stroke="#735d47" stroke-width="3"/>
+      <path d="M400 159q108 29 225 0" fill="none" stroke="#e0c39b" stroke-width="3"/>
+    </g>
+    <g id="seed"><circle r="38" fill="url(#aura)"/><path d="M-6 2q0-9 10-15 8 12 0 21-7 6-10-6z" fill="#f3c46d" stroke="#fff1c1" stroke-width="2"/></g>
+    <g id="room"><path d="M54 210h692" stroke="#9d8565" stroke-width="1.6"/><path d="M73 214h665" stroke="#c4ac88" stroke-width="1"/><use href="#body"/><use href="#vessel"/></g>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#paper)"/>
+  <path d="M35 22h730v456H35z" fill="none" stroke="#947c5b" stroke-width="1" opacity=".44"/>
+  <path d="M53 250h694" fill="none" stroke="#998365" stroke-width="1.4"/>
+  <g transform="translate(0 27)">
+    <use href="#room"/>
+    <!-- An arm opens the outward path: sleeve, wrist, fingers, stone, then the disturbance. -->
+    <path d="M226 102q13-5 30 12l40 22q31-5 58-17l16 29q-43 23-72 23-46-9-72-31z" fill="url(#robe)" stroke="#344843" stroke-width="2.8"/>
+    <path d="M342 122l14-6 17 31-14 8z" fill="#cfb78d" stroke="#897558" stroke-width="2"/>
+    <path d="M359 118q28-12 42-25 7-5 15-1l26 10 13 4q7 3 2 7l-30-5q14 9 22 14 3 5-3 6l-22-12-10-2q12 8 15 13 1 5-5 4l-19-13-11-3-28 21z" fill="#d7a17d" stroke="#71503d" stroke-linejoin="round" stroke-width="2.2"/>
+    <path d="M214 134q28 2 55 15t62-5l28-12q17-8 35-18" fill="none" stroke="#c49752" stroke-width="8" opacity=".35"/>
+    <path d="M214 134q28 2 55 15t62-5l28-12q17-8 35-18" fill="none" stroke="#f5ca73" stroke-width="3.8" stroke-linecap="round"/>
+    <use href="#seed" x="212" y="134"/>
+    <path d="M447 124v4" stroke="#b18c46" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M442 134q3-6 9-3 6 4 2 9-7 3-11-2z" fill="#a77d3e" stroke="#6f5737" stroke-width="1.8"/>
+    <g id="ripple" fill="none" stroke="#385f5b" stroke-width="2.5">
+      <ellipse cx="463" cy="152.5" rx="14" ry="2.9"/><ellipse cx="469" cy="153.5" rx="30" ry="5.6"/><path d="M430 155q29 14 82 1m-81-5q29-9 72-3"/>
+    </g>
+  </g>
+  <g transform="translate(0 259)">
+    <use href="#room"/>
+    <path d="M229 104q21-1 36 24l22 53q2 17-12 17-15 1-29-12l-55-42 17-25 36 27-16-28z" fill="url(#robe)" stroke="#344843" stroke-width="2.8"/>
+    <path d="m186 142 14-29 12 7-15 29z" fill="#cfb78d" stroke="#897558" stroke-width="2"/>
+    <path d="M195 121q5-9 12-13l13-5q6-2 5 3l-12 7 21-7q5 0 4 4l-20 9 19-6q5 1 2 5l-17 9 11-3q4 2 0 5l-20 9-14-3-9-6z" fill="#d7a17d" stroke="#71503d" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="214" cy="134" rx="38" ry="35" fill="url(#aura)"/>
+    <path d="M234 150q-7 15-24 13-23-3-27-21m3-28q9-15 27-14" fill="none" stroke="#c99b50" stroke-width="3" stroke-linecap="round"/>
+    <use href="#seed" x="213" y="134"/>
+  </g>
+</svg>
