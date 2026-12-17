@@ -78,17 +78,47 @@ const t25Groups = [
   {canonical:t25DaatPipeline, visual:t25DaatVisual, cues:t25DaatCues},
   {canonical:t25StageSection, visual:t25StageVisual, cues:t25StageCues},
 ];
-const t25GroupForBeat = (source,beat) => source === 'T25' ? t25Groups.find(group => group.cues.has(beat)) : undefined;
+// Exact example from T27-B34: a relation changes, not the shape/material of its cup.
+const t27CupVisual = {
+  id:'T27-CUP-OWNERSHIP',
+  variant:'imported',
+  url:'/visuals/t27-cup-ownership.svg',
+  order:['same_cup','ownership','responsibility'],
+  labels:[
+    {id:'same_cup',x_pct:24,y_pct:13.5,en:'The same cup before and after',es:'La misma taza antes y después',
+      detail:{en:'There is no new mark on the cup that tells you who owns it.',es:'No aparece en la taza una marca nueva que diga a quién pertenece.'}},
+    {id:'ownership',x_pct:75.56,y_pct:69.2,en:'A different relationship',es:'Una relación distinta',
+      detail:{en:'The cup now belongs to you, even though nothing physical changed.',es:'Ahora la taza te pertenece, aunque no haya cambiado nada físico.'}},
+    {id:'responsibility',x_pct:47.5,y_pct:70.4,en:'A question of responsibility',es:'Una cuestión de responsabilidad',
+      detail:{en:'If someone trips over the cup, the teacher asks us to consider responsibility.',es:'Si alguien tropieza con la taza, el maestro plantea la cuestión de quién responde.'}}
+  ],
+  en:{title:'The cup and its owner',alt:'Two identical cups flank a before-and-after arrow. A line links the second cup to a person; a question mark stands for a question of responsibility.',note:'Owning the cup changes your relationship to it, not the cup itself.'},
+  es:{title:'La taza y su dueño',alt:'Dos tazas idénticas marcan el antes y el después. Una línea une la segunda taza a una persona y un signo de interrogación señala una cuestión de responsabilidad.',note:'Ser dueño de la taza cambia tu relación con ella, no la taza.'}
+};
+const t27CupCues = new Map([
+  ['T27-B34', [
+    [1833.83, 'ownership'], // "I acquire" it
+    [1853.35, 'same_cup'], // "where ... is my name in this cup?"
+    [1862.04, 'responsibility'], // "implications ... somebody trips over my cup"
+    [1890.01, 'ownership'], // possession as a real, non-measurable relation, in the class's terms
+  ]],
+]);
+
+const groupsBySource = new Map([
+  ['T25',t25Groups],
+  ['T27',[{canonical:'A07-S08-D01', visual:t27CupVisual, cues:t27CupCues}]],
+]);
+const groupForBeat = (source,beat) => groupsBySource.get(source)?.find(group => group.cues.has(beat));
 
 // A source occurrence may use a tighter diagram without changing the lesson artwork.
 export function recordingImportedVisual(canonical, source, beat) {
-  const group = t25GroupForBeat(source,beat);
+  const group = groupForBeat(source,beat);
   return group && canonical?.id === group.canonical ? group.visual : null;
 }
 
 // This pilot is opt-in by exact source, beat and visual; no legacy highlights are restored.
 export function importedRecordingCues(visual, source, beat, start, end) {
-  const group = t25GroupForBeat(source,beat);
+  const group = groupForBeat(source,beat);
   if (!group || visual?.variant !== 'imported' || visual.id !== group.visual.id) return [];
   return group.cues.get(beat).flatMap(([at, labelId]) => {
     const highlight = visual.labels.findIndex(label => label.id === labelId);
