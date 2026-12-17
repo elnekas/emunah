@@ -9,7 +9,7 @@ import { hydrateLessonArticles } from '@/lib/lesson-content';
 import { sourceEditPlayback } from '@/data/source-edit-playback';
 import { filterSourceScenesForEdit, resolveSourceEditPlayback } from '@/lib/source-edit-timeline';
 import { originalDurations } from '@/data/source-watch-timing';
-import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys } from '@/lib/source-watch';
+import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys, sourceWatchCoverageLabel } from '@/lib/source-watch';
 import { linkedLessons } from '@/data/source-library';
 import { compileRecordingFilm, getRecordingFilm, recordingFilmLessons, recordingVisualAt, validateRecordingFilm } from '@/lib/recording-first';
 import { overlayCourseRows } from '@/lib/study-courses.js';
@@ -50,7 +50,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const intervals = useMemo(() => {
     const earlier = () => sourceIntervals(sourceKey, lessonMap);
     const original = filmAudit?.ok
-      ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough, film.reviewedBeatIds)
+      ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough, film.reviewedBeatIds, film.refinedLedgerBeatIds)
       : earlier();
     const ordered=overlayCourseRows(original,courseRows);
     return timeline ? filterSourceScenesForEdit(ordered,timeline) : ordered;
@@ -157,7 +157,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
       {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
         onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
-        <header>{resolvedFilm ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
+        <header>{resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
         {resolvedFilm && gaps>0 && <p className="source-film-status">{t('Proposed additions and passages still under review are labeled below.', 'Las propuestas y los pasajes aún en revisión aparecen marcados.')}</p>}
         <button type="button" className="source-overview-button" aria-pressed={overviewOnly} onClick={() => {setOverviewOnly(v=>!v);setIndexOpen(false);}}>
           {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
@@ -212,7 +212,7 @@ export default function SourceWatch({ sourceKey, title, language, seconds, lesso
       <WatchLaunch open={open} controls="source-watch-presentation" onClick={() => setOpen(true)}>
         {isEdited ? (es ? 'Ver clase editada' : 'Watch edited class') : es ? 'Ver clase original' : 'Watch original class'}
       </WatchLaunch>
-      <small>{Number.isFinite(getRecordingFilm(sourceKey)?.reviewedThrough) ? (es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter') : getRecordingFilm(sourceKey) ? (es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order') : (courseRows?.length || sourceHasTimedVisuals(sourceKey)) ? (es ? 'Escenas parciales' : 'Selected passages visualized') : (es ? 'Con mapa de la clase' : 'Includes a class map')}</small>
+      <small>{sourceWatchCoverageLabel(getRecordingFilm(sourceKey), courseRows?.length || sourceHasTimedVisuals(sourceKey), language)}</small>
     </div>
     {open && createPortal(<Screen sourceKey={sourceKey} title={title} language={language} lessons={lessons}
       expected={seconds || originalDurations[sourceKey]} initialTime={requestedTime} close={close} courseRows={courseRows} returnToCourse={returnToCourse}/>,document.body)}

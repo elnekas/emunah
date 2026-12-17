@@ -15,6 +15,17 @@ const figure = (kind, labels) => ({
 const chapterId = row => row.type + ':' + (row.lesson || row.key) + ':' + (row.ordinal || row.heading || '');
 const exactSourceKey = key => key === 'T14' ? 'T13' : key;
 export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[exactSourceKey(key)]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
+export function sourceWatchCoverageLabel(film, hasTimedVisuals, language) {
+  const es=language==='es';
+  const reviewed=film?.reviewedThrough;
+  if (Number.isFinite(reviewed) && reviewed>0)
+    return es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter';
+  if (film && !Number.isFinite(reviewed))
+    return es ? 'Narración y visuales en orden original' : 'Narration and visuals in spoken order';
+  if (hasTimedVisuals || reviewed===0)
+    return es ? 'Escenas parciales' : 'Selected passages visualized';
+  return es ? 'Con mapa de la clase' : 'Includes a class map';
+}
 export function sourceLessonKeys(sourceKey) {
   return [...new Set([
     ...(sourceWatchTiming[exactSourceKey(sourceKey)] || []).map(row => row[2]),
@@ -98,7 +109,7 @@ export function navigationFor(intervals, time) {
 
 // An in-progress film supersedes the old timings only on its reviewed prefix.
 // The earlier excerpt/overview timings still play on the unreviewed tail.
-export function combineReviewedPrefix(prefix, previous, cutoff, reviewedBeatIds = []) {
+export function combineReviewedPrefix(prefix, previous, cutoff, reviewedBeatIds = [], refinedLedgerBeatIds = []) {
   if (!Number.isFinite(cutoff)) return prefix;
   const before = prefix.filter(row => row.end <= cutoff);
   const after = previous.flatMap(row => {
@@ -106,9 +117,27 @@ export function combineReviewedPrefix(prefix, previous, cutoff, reviewedBeatIds 
     if (start >= row.end || row.end-start < (row.type==='passage' ? 4 : 10)) return [];
     return [{...row,start,scene:{...row.scene,clip:{...row.scene.clip,duration_seconds:row.end-start}}}];
   });
-  if (!reviewedBeatIds.length) return [...before,...after];
+  if (!reviewedBeatIds.length && !refinedLedgerBeatIds.length) return [...before,...after];
   // A separately reviewed scene may fill a gap, never trim an older source interval.
   const islands=prefix.filter(row => row.start>=cutoff && row.type==='mapped' && reviewedBeatIds.includes(row.id)
     && !after.some(other => row.start<other.end && other.start<row.end));
-  return [...before,...after,...islands].sort((a,b)=>a.start-b.start);
+  // Only an explicitly approved exact scene can replace part of one broad ledger row.
+  // Leave competing excerpts, edited intervals and other reviewed timings intact.
+  let result=[...before,...after,...islands];
+  for (const row of prefix) {
+    if (row.start<cutoff || row.type!=='mapped' || !refinedLedgerBeatIds.includes(row.id)) continue;
+    const overlapping=result.filter(old=>row.start<old.end && old.start<row.end);
+    if (overlapping.length!==1) continue;
+    const [fallback]=overlapping;
+    if (fallback.type!=='ledger' || fallback.key!==row.key || fallback.language!==row.language
+      || row.start<fallback.start || row.end>fallback.end) continue;
+    const slice=(start,end)=>({...fallback,start,end,scene:{...fallback.scene,
+      clip:{...fallback.scene.clip,duration_seconds:end-start}}});
+    result=result.flatMap(old=>old!==fallback?[old]:[
+      ...(old.start<row.start?[slice(old.start,row.start)]:[]),
+      row,
+      ...(row.end<old.end?[slice(row.end,old.end)]:[]),
+    ]);
+  }
+  return result.sort((a,b)=>a.start-b.start);
 }
