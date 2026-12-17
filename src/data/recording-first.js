@@ -1,3 +1,4 @@
+import { r044Film } from './recording-r044.js';
 import { r049Film } from './recording-r049.js';
 import { r040Film } from './recording-r040.js';
 import { t34Film } from './recording-t34.js';
@@ -40,6 +41,7 @@ export const recordingFilms = {
   ...editedClassFilms,
   T34:t34Film,
   "EMU-L26-R040": r040Film,
+  "EMU-L26-R044": r044Film,
   "EMU-L26-R049": r049Film,
   T01: t01Film,
   T02: t02Film,

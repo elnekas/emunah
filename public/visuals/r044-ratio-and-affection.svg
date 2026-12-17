@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">A ratio and a relationship</title><desc id="d">One tile and two equal tiles show a count. Two gold lines connect a child with their parents without assigning quantities. The ticks of a measuring strip stop before a heart: twice what unit?</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".8" gradientUnits="objectBoundingBox"><stop stop-color="#fbf5e6"/><stop offset="1" stop-color="#eddebf"/></linearGradient>
+    <linearGradient id="night" x2="1" y2=".7" gradientUnits="objectBoundingBox"><stop stop-color="#223c44"/><stop offset="1" stop-color="#264e4d"/></linearGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#836643" opacity=".26"/><circle cx="8" cy="9" r=".5" fill="#836643" opacity=".2"/></pattern>
+    <g id="tile"><path d="m0-32 48 20v40L0 10-48 28v-40z" fill="#305954" opacity=".16" transform="translate(3 12)"/><path d="m0-37 49 20v25L0 29-49 8v-25z" fill="#44786b" stroke="#274a44" stroke-width="3" stroke-linejoin="round"/><path d="M-49-17 0 3l49-20M0 3v26" fill="none" stroke="#203f3c" stroke-width="3"/><path d="m0-32 39 16L0 0l-39-16z" fill="#90b7a0"/><circle cy="-16" r="6" fill="#faf2cc"/></g>
+    <path id="heart" d="M0 23C-10 15-33 0-30-15c2-17 22-20 30-4 8-16 28-13 30 4C33 0 10 15 0 23Z"/>
+  </defs>
+  <rect width="800" height="500" rx="15" fill="url(#paper)"/><rect width="800" height="500" rx="15" fill="url(#grain)"/>
+  <!-- Count independent units. A colon compares counts; the tile does not give an abstract number dimensions. -->
+  <g fill="none" stroke="#c7b99d" stroke-width="2"><path d="M119 127h178m139 0h250"/></g>
+  <g font-family="Georgia,serif" font-size="39" font-style="italic" text-anchor="middle" fill="#415c52"><text x="211" y="48">1</text><text x="553" y="48">2</text></g>
+  <use href="#tile" transform="translate(210 91)"/><use href="#tile" transform="translate(498 91)"/><use href="#tile" transform="translate(609 91)"/>
+  <g fill="#967d4d"><circle cx="357" cy="79" r="4.5"/><circle cx="357" cy="96" r="4.5"/></g>
+  <!-- The same line weight on both sides denotes connection only, never a measured or equal amount of affection. -->
+  <path d="M0 160q145-12 305-3t495-5v173q-176 14-359 4T0 334z" fill="url(#night)"/>
+  <g fill="none" stroke="#efca83" stroke-width="4" stroke-linecap="round"><path d="M245 253c48 0 70 43 128 31m57 0c60 6 77-29 118-35"/></g>
+  <g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M143 292q7-45 37-54l31-1q36 11 40 55z" fill="#b18670" stroke="#162f36"/><path d="M167 231q-6-40 22-43 30-3 29 29l-5 31-22 5-22-8z" fill="#273a3b"/><path d="M174 209q14 0 23-10 3 11 17 16l-4 16q-6 14-15 14-15-1-21-20z" fill="#dbaa84"/><path d="m179 247 16 17 15-18" fill="none" stroke="#ecd0a2"/>
+    <path d="M353 299q5-29 30-39l18 5 20-5q24 7 30 40z" fill="#bd9a56" stroke="#1b3838"/><path d="M379 242q0-23 20-24 22 0 23 22-6 25-20 25-15 0-23-23z" fill="#edc699"/><path d="M378 241q-3-24 17-27 24-3 29 20-15-4-18-9-9 7-28 16z" fill="#473a32"/>
+    <path d="M546 290q4-38 38-52l28 1q37 12 47 51z" fill="#71978b" stroke="#183a39"/><path d="M576 212q1-23 23-22 25 1 27 25l-9 23-18 12-17-15z" fill="#c48b67"/><path d="M574 213q0-29 22-30 29-1 30 29l-10-7-4-10q-10 11-38 18z" fill="#293333"/><path d="M579 222q8 12 19 15 9-1 22-16-1 23-21 30-18-5-20-29z" fill="#3f3d36"/>
+  </g>
+  <g fill="#efca83"><circle cx="245" cy="253" r="5"/><circle cx="548" cy="249" r="5"/></g>
+  <!-- An actual marked edge gives way to blank paper: no unit is specified for this relationship. -->
+  <path d="M139 400h218l-13 11 13 12-13 12 8 8H139z" fill="#d7b677" stroke="#917143" stroke-width="3"/>
+  <path d="M155 401v24m17-24v12m17-12v18m17-18v12m17-12v24m17-24v12m17-12v18m17-18v12m17-12v24m17-24v12m17-12v18" fill="none" stroke="#765b38" stroke-width="3"/>
+  <path d="M367 420h62" fill="none" stroke="#ac906b" stroke-dasharray="4 10" stroke-width="3" stroke-linecap="round"/>
+  <use href="#heart" transform="translate(489 426)" fill="#a9554f" stroke="#793c3b" stroke-width="3"/>
+  <text x="548" y="435" font-family="Georgia,serif" font-size="48" fill="#805b46">× 2?</text>
+</svg>

@@ -1,3 +1,4 @@
+import { r044ComparingVisual, r044ComparingCues } from './recording-r044.js';
 import { r049MeasureVisual, r049MeasureCues } from './recording-r049.js';
 // Original recording clock, not an excerpt/edited clock. Stable Gemini label IDs.
 // T25 subsegments from source chunks C010–C011, checked against the Spanish audio timestamps.
@@ -278,6 +279,7 @@ const r040HeartVisual = {
 const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'effect'],[618.30,'pause']]]]);
 
 const groupsBySource = new Map([
+  ['EMU-L26-R044',[{canonical:'A07-S07-D01', visual:r044ComparingVisual, cues:r044ComparingCues}]],
   ['EMU-L26-R049',[{canonical:'A03-S04-D01', visual:r049MeasureVisual, cues:r049MeasureCues}]],
   ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues},
     {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues},
