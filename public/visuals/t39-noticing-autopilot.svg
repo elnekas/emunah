@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Distintos mapas, una pregunta en común</title>
+  <desc id="desc">Dos hojas con recorridos distintos conservan sus formas. Abajo, un ojo observa una ruta repetida. Los mapas no se emparejan: la pregunta compartida es qué hacemos sin notarlo.</desc>
+  <rect x="9" y="9" width="1582" height="982" rx="52" fill="#fbf3df" stroke="#cdb991" stroke-width="8"/>
+  <!-- Separate reference cards. No term-to-term correspondence. -->
+  <rect x="159" y="134" width="438" height="363" rx="50" fill="#e3e7f2" stroke="#394f78" stroke-width="12"/>
+  <rect x="1003" y="134" width="438" height="363" rx="50" fill="#dce9df" stroke="#315f51" stroke-width="12"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M254 392C267 339 316 350 321 293S380 229 395 268 467 309 511 225M254 392H300M349 377 414 361 513 389" stroke="#394f78" stroke-width="14"/>
+    <path d="M1093 330Q1185 231 1335 314M1093 410Q1175 343 1248 402T1351 359M1108 249H1225" stroke="#315f51" stroke-width="14" stroke-dasharray="21 28"/>
+    <!-- Dashed connectors converge on the common question, not on each other's labels. -->
+    <path d="M378 510V557Q378 596 425 596H653 M1222 510V557Q1222 596 1175 596H947" stroke="#a0784b" stroke-width="13" stroke-dasharray="12 23"/>
+    <path d="M677 596Q800 490 923 596Q800 702 677 596Z" fill="#f0d8a9" stroke="#805824" stroke-width="13"/>
+    <circle cx="800" cy="596" r="38" fill="#805824"/>
+    <path d="M800 703V743" stroke="#805824" stroke-width="13"/>
+    <path d="M724 823C724 772 897 772 897 823S724 873 724 823Z" stroke="#7f7e8a" stroke-width="14"/>
+    <path d="M781 790H840" stroke="#f7e4ba" stroke-width="37"/>
+    <path d="M786 779H835M786 801H835" stroke="#805824" stroke-width="13"/>
+  </g>
+</svg>

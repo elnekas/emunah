@@ -17,9 +17,9 @@ test('T39 first exact Melech teaching uses its original clock and preserves the 
   assert.ok(!sourceEditPlayback.T39);
   const v=validateRecordingFilm(f);
   assert.ok(v.ok);
-  assert.equal(v.mapped,1);
+  assert.equal(v.mapped,2);
   assert.equal(v.pending,4);
-  assert.equal(f.reviewedThrough,315.73);
+  assert.equal(f.reviewedThrough,377.58);
   const draft=compileRecordingFilm(f,lessons);
   const old=sourceIntervals('T39',lessons);
   const play=combineReviewedPrefix(draft,old,f.reviewedThrough);
@@ -37,7 +37,7 @@ test('T39 first exact Melech teaching uses its original clock and preserves the 
     assert.equal(r.scene.explanatory.labels[q.highlight]?.id??null,id);
   }
   assert.equal(intervalAt(play,249).type,'unreviewed');
-  assert.equal(intervalAt(play,316).type,'ledger');
+  assert.equal(intervalAt(play,316).id,'T39-B05');
   assert.equal(intervalAt(play,390).type,'passage');
   const oldExact=old.filter(r=>r.type==='passage');
   assert.ok(oldExact.length>0);
@@ -47,4 +47,25 @@ test('T39 first exact Melech teaching uses its original clock and preserves the 
     assert.equal(s.explanatory?.id,'A17-S07-D01');
     assert.deepEqual(s.cues,[]);
   }
+});
+
+test('T39 transition compares models without swapping any original canonical excerpts', () => {
+  const f=recordingFilms.T39, draft=compileRecordingFilm(f,lessons), old=sourceIntervals('T39',lessons);
+  const play=combineReviewedPrefix(draft,old,f.reviewedThrough);
+  const chapter=play.find(r=>r.id==='T39-B05');
+  assert.equal(chapter.type,'mapped');
+  assert.deepEqual([chapter.start,chapter.end],[315.73,377.58]);
+  assert.equal(chapter.key,'A17');
+  assert.equal(chapter.scene.explanatory?.id,'T39-NOTICING-AUTOPILOT');
+  assert.equal(chapter.scene.explanatory?.url,'/visuals/t39-noticing-autopilot.svg');
+  for(const [t,pin] of [[321,null],[339,'psychology'],[357,'comparison'],[370,'seeing_habits'],[340,'psychology']]){
+    const row=intervalAt(play,t);
+    const cue=recordingVisualAt(row,t-row.start);
+    assert.equal(cue.view,'diagram');
+    assert.equal(row.scene.explanatory.labels[cue.highlight]?.id??null,pin);
+  }
+  assert.equal(intervalAt(play,310).scene.explanatory?.id,'T39-MELECH-KINGDOM');
+  assert.equal(intervalAt(play,380),null); // old broad tail < 10s falls back to the class overview by design
+  assert.equal(intervalAt(play,390).scene.explanatory?.id,'A17-S01-D01');
+  for (const lang of ['en','es']) assert.equal(buildWatchScenes(lessons.get('A17'),lang)[0].explanatory?.id,'A17-S01-D01');
 });

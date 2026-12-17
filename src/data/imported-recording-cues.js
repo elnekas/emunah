@@ -157,8 +157,38 @@ const t39MelechCues = new Map([
   ]],
 ]);
 
+// The class compares vocabularies and speaks of possible overlap, not identical levels.
+const t39NoticingVisual = {
+  id:'T39-NOTICING-AUTOPILOT',
+  variant:'imported',
+  url:'/visuals/t39-noticing-autopilot.svg',
+  order:['tradition','psychology','comparison','seeing_habits'],
+  labels:[
+    {id:'tradition',x_pct:23.625,y_pct:13.4,en:'The earlier teaching models',es:'Los modelos anteriores',
+      detail:{en:'The class is comparing ways of describing inner life, not matching every category.',es:'La clase compara formas de describir la vida interior, sin emparejar cada categoría.'}},
+    {id:'psychology',x_pct:76.375,y_pct:13.4,en:'Conscious and subconscious',es:'Consciente y subconsciente',
+      detail:{en:'The teacher introduces conscious and subconscious as terms used in psychology.',es:'El maestro introduce «consciente» y «subconsciente» como términos de la psicología.'}},
+    {id:'comparison',x_pct:50,y_pct:42.4,en:'Possible overlap',es:'Un posible terreno común',
+      detail:{en:'The teacher suggests that some ideas overlap, not that all the categories match.',es:'El maestro sugiere que algunas ideas coinciden, no que todas las categorías sean equivalentes.'}},
+    {id:'seeing_habits',x_pct:50,y_pct:59.6,en:'Notice what runs automatically',es:'Notar lo que hacemos en automático',
+      detail:{en:'Noticing an automatic reaction is the first step toward responding less automatically.',es:'Notar una reacción automática es el primer paso para no responder siempre en automático.'}}
+  ],
+  en:{title:'Different maps, a common question',alt:'Two separate diagrams lead to a shared eye that notices a repeated path. The diagrams are not matched to each other.',note:'The class suggests possible overlap. The practical question is what we do without noticing.'},
+  es:{title:'Distintos mapas, una pregunta en común',alt:'Dos mapas separados llevan a un ojo que observa un recorrido repetido. Los mapas no se emparejan entre sí.',note:'La clase plantea un posible terreno común. La pregunta práctica es qué hacemos sin notarlo.'}
+};
+const t39NoticingCues = new Map([
+  ['T39-B05', [
+    [337.58, 'psychology'], // "consciente ... subconsciente"
+    [354.25, 'comparison'], // "overlap ... un espacio en común"
+    [366.65, 'seeing_habits'], // "concientizar" and being less automatic
+  ]],
+]);
+
 const groupsBySource = new Map([
-  ['T39',[{canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues}]],
+  ['T39',[
+    {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
+    {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},
+  ]],
   ['T25',t25Groups],
   ['T27',[
     {canonical:'A07-S08-D01', visual:t27CupVisual, cues:t27CupCues},
