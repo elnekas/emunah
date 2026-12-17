@@ -3,7 +3,7 @@ export const r040Film = {
   sourceKey:'EMU-L26-R040',
   language:'en',
   duration:3151.104,
-  reviewedThrough:221.46,
+  reviewedThrough:327.06,
   beats:[
     {id:'EMU-L26-R040-B01',start:0,end:32,status:'noninstructional',
       title:'Class logistics before the teaching begins'},
@@ -21,7 +21,13 @@ export const r040Film = {
       lesson:'A14',ordinal:3,canonicalHeading:'Olam: The Geography of Presence',
       title:'The Ark and the measure of the room',concept:'R040.ark-measure',kind:'contrast',
       labels:['The chamber','The Ark','The spaces on either side']},
-    {id:'EMU-L26-R040-B06',start:221.46,end:3151.104,status:'unreviewed',
+    {id:'EMU-L26-R040-B06',start:221.46,end:308.40,status:'unreviewed',
+      title:'The class continues with other pictures of space; there is no reviewed visual here'},
+    {id:'EMU-L26-R040-B07',start:308.40,end:327.06,status:'mapped',
+      lesson:'A14',ordinal:3,canonicalHeading:'Olam: The Geography of Presence',
+      title:'Standing close together, with room to bow',concept:'R040.room-to-bow',kind:'contrast',
+      labels:['Standing close together','Room to bow']},
+    {id:'EMU-L26-R040-B08',start:327.06,end:3151.104,status:'unreviewed',
       title:'The rest of this class has not yet received this detailed review'},
   ],
 };

@@ -227,9 +227,25 @@ const r040ArkVisual = {
 };
 const r040ArkCues=new Map([['EMU-L26-R040-B05',[[175.58,'room'],[196.40,'ark'],[205.68,'clearances']]]]);
 
+// Compare the two conditions described in Pirkei Avot, not a reconstructed floor plan.
+const r040BowingVisual = {
+  id:'R040-ROOM-TO-BOW',variant:'imported',url:'/visuals/r040-room-to-bow.svg',
+  order:['standing','bowing'],
+  labels:[
+    {id:'standing',x_pct:25,y_pct:52,en:'Standing shoulder to shoulder',es:'De pie, hombro con hombro',
+      detail:{en:'The people standing in the Temple had very little room between them.',es:'Las personas que estaban de pie en el Templo tenían muy poco espacio entre sí.'}},
+    {id:'bowing',x_pct:74,y_pct:60,en:'Room for each person to bow',es:'Espacio para que cada persona se postre',
+      detail:{en:'In the Mishnah’s account, everyone has room to bow fully even though they were standing packed together.',es:'Según la Mishná, todos tienen espacio para postrarse por completo aunque antes estaban de pie muy juntos.'}}
+  ],
+  en:{title:'Standing crowded, room to bow',alt:'Two views of the same space. Four figures stand shoulder to shoulder on the left. The same four have each been given room to bow on the right.',note:'The Mishnah describes this as a miracle in the Temple. The two views compare what it says, not how it happened.'},
+  es:{title:'Apretados de pie, con espacio para postrarse',alt:'Dos vistas del mismo espacio: a la izquierda, cuatro personas están de pie hombro con hombro; a la derecha, cada una de esas mismas personas tiene espacio para postrarse.',note:'La Mishná lo presenta como un milagro del Templo. Las dos vistas comparan lo que se describe, no cómo ocurrió.'}
+};
+const r040BowingCues=new Map([['EMU-L26-R040-B07',[[310.82,'standing'],[317.98,'bowing']]]]);
+
 const groupsBySource = new Map([
   ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues},
-    {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues}]],
+    {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues},
+    {canonical:'A14-S03-D01', visual:r040BowingVisual, cues:r040BowingCues}]],
   ['T39',[
     {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
     {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},

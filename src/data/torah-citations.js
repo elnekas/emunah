@@ -1,6 +1,7 @@
 import { editedClassCitations, editedClassMentions } from './edited-classes-2026-12-08.js';
 // Reviewed primary texts, original translations, and verified recording times.
 export const torahCitations = {
+  "avot-5-5-room-to-bow": {"ref":"Pirkei Avot 5:5","url":"https://www.sefaria.org/Pirkei_Avot.5.5","he":"עומדים צפופים ומשתחוים רווחים","en":"They stood crowded together and bowed with room to spare.","es":"De pie estaban apretados, y al postrarse tenían espacio."},
   "t20-foundation": {"ref": "Yoma 54b:2", "url": "https://www.sefaria.org/Yoma.54b.2", "he": "ושתיה היתה נקראת. תנא: שממנה הושתת העולם", "en": "It was called Shetiyya. A teaching explains: from it the world was founded.", "es": "Se llamaba Shetiyá. Una enseñanza explica: a partir de ella se fundó el mundo."},
   "t20-yakov-stones": {"ref": "Chullin 91b", "url": "https://www.sefaria.org/Chullin.91b", "he": "שנתקבצו כל אותן אבנים למקום אחד", "en": "All those stones gathered in one place.", "es": "Todas aquellas piedras se reunieron en un mismo lugar.", "notes": {"en": "The class connects this reading of Genesis 28 to the foundation stone. Chullin does not identify them here.", "es": "La clase conecta esta lectura de Génesis 28 con la piedra de fundación. Julín no las identifica aquí."}},
   "t20-ark-measure": {"ref": "Megillah 10b", "url": "https://www.sefaria.org/Megillah.10b", "he": "מקום ארון אינו מן המדה", "en": "The Ark’s place is not counted in the measure.", "es": "El lugar del Arón no se cuenta en la medida.", "notes": {"en": "The printed passage specifies ten cubits on either side; the class gives a different figure in its retelling.", "es": "El texto indica diez amot a cada lado; el relato oral da una cifra distinta."}},
@@ -687,6 +688,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"avot-5-5-room-to-bow","sourceKey":"EMU-L26-R040","at":317.98,"parallel":true,"lessonKeys":[],"notes":{"en":"Related reading. The Mishnah counts the extra room for bowing among the Temple’s miracles; the class retells the contrast without naming the text.","es":"Lectura relacionada. La Mishná cuenta el espacio para postrarse entre los milagros del Templo; la clase relata el contraste sin nombrar el texto."}},
   {"id":"t20-ark-measure","sourceKey":"EMU-L26-R040","at":196.40,"parallel":true,"lessonKeys":[],"notes":{"en":"Related reading: Megillah 10b:16. The class retells the tradition that the Ark took up no measured space, without naming a tractate or giving dimensions.","es":"Lectura relacionada: Meguilá 10b:16. La clase relata la tradición de que el Arón no contaba en la medida, sin nombrar un tratado ni dar cifras."}},
   {"id": "t20-foundation", "sourceKey": "T20", "at": 2261.66, "lessonKeys": ["A14"], "notes": {"en": "Recognizable in the class without a named citation.", "es": "Reconocible en la clase sin que se cite la referencia por nombre."}},
   {"id": "t20-yakov-stones", "sourceKey": "T20", "at": 2269.36, "lessonKeys": ["A14"], "notes": {"en": "Recognizable in the class without a named citation.", "es": "Reconocible en la clase sin que se cite la referencia por nombre."}},

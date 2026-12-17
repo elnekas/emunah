@@ -17,7 +17,7 @@ test('R040 opens in space and time and returns to the Ark measurement without re
   assert.equal(sourceEditPlayback[key],undefined);
   assert.equal(f.duration,3151.104);
   const audit=validateRecordingFilm(f);
-  assert.ok(audit.ok); assert.equal(audit.mapped,3); assert.equal(audit.pending,2); assert.equal(audit.noninstructional,1);
+  assert.ok(audit.ok); assert.equal(audit.mapped,4); assert.equal(audit.pending,3); assert.equal(audit.noninstructional,1);
   const old=sourceIntervals(key,lessons);
   const play=combineReviewedPrefix(compileRecordingFilm(f,lessons),old,f.reviewedThrough);
   assert.equal(intervalAt(play,20).type,'noninstructional');
@@ -40,7 +40,26 @@ test('R040 opens in space and time and returns to the Ark measurement without re
     const cue=recordingVisualAt(ark,t-ark.start);
     assert.equal(cue.view,'diagram');assert.equal(ark.scene.explanatory.labels[cue.highlight].id,id);
   }
-  assert.equal(intervalAt(play,221.47),null);
+  assert.equal(intervalAt(play,221.47).type,'unreviewed');
+  assert.equal(intervalAt(play,281).type,'unreviewed');
+  assert.equal(intervalAt(play,302).type,'unreviewed');
+  const bowing=intervalAt(play,312);
+  assert.deepEqual([bowing.start,bowing.end,bowing.key,bowing.language,bowing.scene.explanatory.id],
+    [308.40,327.06,'A14','en','R040-ROOM-TO-BOW']);
+  for(const [t,id] of [[311,'standing'],[312,'standing'],[320,'bowing'],[312,'standing']]){
+    const cue=recordingVisualAt(bowing,t-bowing.start);
+    assert.equal(cue.view,'diagram');assert.equal(bowing.scene.explanatory.labels[cue.highlight].id,id);
+  }
+  assert.equal(intervalAt(play,327.08),null);
+  const bowingSource=citationsForRecording(key).find(c=>c.id==='avot-5-5-room-to-bow');
+  assert.equal(bowingSource.at,317.98);assert.equal(bowingSource.parallel,true);
+  assert.match(bowingSource.url,/Pirkei_Avot[.]5[.]5/);
+  assert.match(bowingSource.notes.en,/without naming the text/);
+  const bowingSvg=readFileSync(new URL('../public'+bowing.scene.explanatory.url,import.meta.url),'utf8');
+  assert.equal(bowingSvg.match(/href="#frame"/g).length,2);
+  const positions=type=>[...bowingSvg.matchAll(new RegExp('href="#'+type+'" x="([^"]+)" y="([^"]+)" color="([^"]+)"','g'))].map(m=>m.slice(1));
+  assert.equal(positions('standing').length,4);
+  assert.deepEqual(positions('standing'),positions('bowed'));
   const source=citationsForRecording(key).find(c=>c.id==='t20-ark-measure');
   assert.equal(source.at,196.40);assert.equal(source.parallel,true);
   assert.match(source.notes.en,/without naming a tractate/);
