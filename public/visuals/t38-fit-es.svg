@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+<title id="title">Mismo molde, tres formas de trabajar</title>
+<desc id="desc">Una pieza de arcilla llena parte del molde. El exceso que se sale del contorno se recorta; la zona vacía se rellena; la parte que ya encaja se conserva.</desc>
+<defs><pattern id="stone" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 21L21 0M14 22L22 14" stroke="#d6bf94" stroke-width="1" opacity=".22"/></pattern><marker id="point" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#564d38"/></marker></defs>
+<rect width="720" height="560" rx="29" fill="#faf2df"/><rect x="24" y="24" width="672" height="512" rx="22" fill="url(#stone)" stroke="#dac7a1"/>
+<text x="360" y="77" fill="#2f4138" text-anchor="middle" font-family="Georgia,serif" font-size="31">Mismo molde, tres formas de trabajar</text>
+<path d="M225 156 Q268 131 299 168 Q320 190 348 181 Q381 156 416 177 Q444 197 472 194 Q498 190 511 223 L518 297 Q490 338 445 329 Q411 315 383 347 Q354 370 318 349 Q277 322 248 336 Q204 329 204 285 L209 197 Z" fill="#e1c49a" stroke="#6e5739" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M222 156 Q263 129 298 168 Q319 189 348 180 Q375 158 413 176 Q441 197 474 193 Q500 192 525 210 L555 244 Q567 269 532 284 L518 297 Q490 315 445 301 Q412 285 383 313 Q356 336 324 314 Q284 290 255 322 Q216 334 204 285 L209 197 Z" fill="#9e684b" stroke="#704833" stroke-width="4"/>
+<path d="M509 218L525 210L555 244Q567 269 532 284L518 297Z" fill="#bd7b58" stroke="#764e3a" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M363 256C388 268 408 281 431 307" stroke="#fff1d4" stroke-width="3.8" fill="none" marker-end="url(#point)"/>
+<text x="501" y="134" fill="#433827" font-family="system-ui" font-weight="700" font-size="21">Recortar lo que sobra</text><path d="M580 143L548 223" stroke="#564d38" stroke-width="2" marker-end="url(#point)"/>
+<text x="63" y="391" fill="#433827" font-family="system-ui" font-weight="700" font-size="21">Conservar lo que encaja</text><path d="M210 376L246 302" stroke="#564d38" stroke-width="2" marker-end="url(#point)"/>
+<text x="439" y="405" fill="#433827" font-family="system-ui" font-weight="700" font-size="21">Estirar donde falta</text><path d="M470 382L448 332" stroke="#564d38" stroke-width="2" marker-end="url(#point)"/>
+<text x="360" y="483" fill="#41564d" text-anchor="middle" font-family="system-ui" font-size="24">Cambiar una parte no exige rehacer toda la pieza.</text></svg>

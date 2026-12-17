@@ -2,7 +2,7 @@ export const t38Film = {
   "sourceKey": "T38",
   "language": "es",
   "duration": 3274.730667,
-  "reviewedThrough": 1007.08,
+  "reviewedThrough": 1349.98,
   "beats": [
     {
       "id": "T38-B01",
@@ -478,6 +478,130 @@ export const t38Film = {
     {
       "id": "T38-B32",
       "start": 1007.08,
+      "end": 1075.15,
+      "title": "Introducción al ejemplo de crecimiento personal",
+      "status": "unreviewed"
+    },
+    {
+      "id": "T38-B33",
+      "start": 1075.15,
+      "end": 1150.35,
+      "title": "Un hábito que queremos cambiar no es toda nuestra manera de ser",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Un hábito que queremos cambiar no es toda nuestra manera de ser"
+      ]
+    },
+    {
+      "id": "T38-B34",
+      "start": 1150.35,
+      "end": 1214.56,
+      "title": "Aceptar un rasgo puede ser una decisión, no una resignación",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Aceptar un rasgo puede ser una decisión, no una resignación"
+      ]
+    },
+    {
+      "id": "T38-B35",
+      "start": 1214.56,
+      "end": 1236.12,
+      "title": "Ser flexible no impide trabajar en llegar a tiempo",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Ser flexible no impide trabajar en llegar a tiempo"
+      ]
+    },
+    {
+      "id": "T38-B36",
+      "start": 1236.12,
+      "end": 1256.4,
+      "title": "Ocupar tu propia pieza sin copiar la de otra persona",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Ocupar tu propia pieza sin copiar la de otra persona"
+      ]
+    },
+    {
+      "id": "T38-B37",
+      "start": 1256.4,
+      "end": 1287.1,
+      "title": "Reconocer el contorno de la pieza en vez de pelear con él",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.core",
+      "kind": "contrast",
+      "labels": [
+        "Reconocer el contorno de la pieza en vez de pelear con él"
+      ]
+    },
+    {
+      "id": "T38-B38",
+      "start": 1287.1,
+      "end": 1329.66,
+      "title": "El molde: recortar lo que sobra y estirar donde falta",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 7,
+      "canonicalHeading": "El Reshimu: Aceptando su pieza de rompecabezas única",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "El molde: recortar lo que sobra y estirar donde falta"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B39",
+      "start": 1329.66,
+      "end": 1349.98,
+      "title": "Distinguir lo que hay que corregir, desarrollar o aceptar",
+      "status": "mapped",
+      "lesson": "A18",
+      "ordinal": 8,
+      "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
+      "concept": "T38.fit",
+      "kind": "contrast",
+      "labels": [
+        "Distinguir lo que hay que corregir, desarrollar o aceptar"
+      ],
+      "visualCues": [
+        {
+          "at": 0,
+          "view": "art"
+        }
+      ]
+    },
+    {
+      "id": "T38-B40",
+      "start": 1349.98,
       "end": 3274.730667,
       "title": "Continuación pendiente de cotejar con la clase",
       "status": "unreviewed"
