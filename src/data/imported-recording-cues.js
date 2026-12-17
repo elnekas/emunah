@@ -209,8 +209,27 @@ const r040SanctuaryCues = new Map([
   ]],
 ]);
 
+// Same teaching as Spanish T20-B66. This original-clock adaptation avoids both
+// the Spanish labels and numeric claims not spoken in the English class.
+const r040ArkVisual = {
+  id:'R040-ARK-MEASURE',variant:'imported',url:'/visuals/r040-ark-measure.svg',
+  order:['room','ark','clearances'],
+  labels:[
+    {id:'room',x_pct:72,y_pct:14.4,en:'The whole chamber',es:'Toda la sala',
+      detail:{en:'The upper bar gives the full span between the interior walls.',es:'La barra superior representa toda la distancia entre las paredes interiores.'}},
+    {id:'ark',x_pct:50,y_pct:45.5,en:'The Ark stands inside',es:'El Arón está adentro',
+      detail:{en:'The Ark has a place and dimensions of its own.',es:'El Arón tiene un lugar y dimensiones propias.'}},
+    {id:'clearances',x_pct:27,y_pct:79.8,en:'The two clear spaces',es:'Los dos espacios libres',
+      detail:{en:'In the tradition retold here, the spaces on either side already account for the whole room. No extra width is counted for the Ark.',es:'Según la tradición que se relata, los espacios libres a ambos lados ya suman la medida de toda la sala. No se añade el ancho del Arón.'}}
+  ],
+  en:{title:'The Ark and the measure of the room',alt:'The room plan shows the Ark. The upper bar spans the room; the two pieces below meet and reach the same endpoints.',note:'The bars compare measures in the rabbinic account; the room plan shows location, not scale.'},
+  es:{title:'El Arón y la medida de la sala',alt:'El plano muestra el Arón. La barra superior abarca la sala; las dos piezas de abajo se unen y llegan a los mismos extremos.',note:'Las barras comparan las medidas del relato rabínico; el plano muestra dónde está el Arón, no su tamaño a escala.'}
+};
+const r040ArkCues=new Map([['EMU-L26-R040-B05',[[175.58,'room'],[196.40,'ark'],[205.68,'clearances']]]]);
+
 const groupsBySource = new Map([
-  ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues}]],
+  ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues},
+    {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues}]],
   ['T39',[
     {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
     {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},

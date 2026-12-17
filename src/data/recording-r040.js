@@ -3,7 +3,7 @@ export const r040Film = {
   sourceKey:'EMU-L26-R040',
   language:'en',
   duration:3151.104,
-  reviewedThrough:99.92,
+  reviewedThrough:221.46,
   beats:[
     {id:'EMU-L26-R040-B01',start:0,end:32,status:'noninstructional',
       title:'Class logistics before the teaching begins'},
@@ -15,7 +15,13 @@ export const r040Film = {
       lesson:'A14',ordinal:4,canonicalHeading:'Shabbat: Sanctuary in Time',
       title:'A sanctuary in a place, and a sanctuary in time',concept:'A14.s4',kind:'contrast',
       labels:['Mishkan','The kinds of work','Shabbat']},
-    {id:'EMU-L26-R040-B04',start:99.92,end:3151.104,status:'unreviewed',
+    {id:'EMU-L26-R040-B04',start:99.92,end:170.34,status:'unreviewed',
+      title:'The comparison of place and time continues; no detailed visual has been assigned here'},
+    {id:'EMU-L26-R040-B05',start:170.34,end:221.46,status:'mapped',
+      lesson:'A14',ordinal:3,canonicalHeading:'Olam: The Geography of Presence',
+      title:'The Ark and the measure of the room',concept:'R040.ark-measure',kind:'contrast',
+      labels:['The chamber','The Ark','The spaces on either side']},
+    {id:'EMU-L26-R040-B06',start:221.46,end:3151.104,status:'unreviewed',
       title:'The rest of this class has not yet received this detailed review'},
   ],
 };

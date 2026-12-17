@@ -687,6 +687,7 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {"id":"t20-ark-measure","sourceKey":"EMU-L26-R040","at":196.40,"parallel":true,"lessonKeys":[],"notes":{"en":"Related reading: Megillah 10b:16. The class retells the tradition that the Ark took up no measured space, without naming a tractate or giving dimensions.","es":"Lectura relacionada: Meguilá 10b:16. La clase relata la tradición de que el Arón no contaba en la medida, sin nombrar un tratado ni dar cifras."}},
   {"id": "t20-foundation", "sourceKey": "T20", "at": 2261.66, "lessonKeys": ["A14"], "notes": {"en": "Recognizable in the class without a named citation.", "es": "Reconocible en la clase sin que se cite la referencia por nombre."}},
   {"id": "t20-yakov-stones", "sourceKey": "T20", "at": 2269.36, "lessonKeys": ["A14"], "notes": {"en": "Recognizable in the class without a named citation.", "es": "Reconocible en la clase sin que se cite la referencia por nombre."}},
   {"id": "t20-ark-measure", "sourceKey": "T20", "at": 2286.58, "lessonKeys": ["A14"], "notes": {"en": "Recognizable in the class without a named citation.", "es": "Reconocible en la clase sin que se cite la referencia por nombre."}},

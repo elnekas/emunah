@@ -5,9 +5,10 @@ import { buildWatchScenes } from '../src/lib/lesson-watch.js';
 import { compileRecordingFilm, recordingVisualAt, validateRecordingFilm } from '../src/lib/recording-first.js';
 import { combineReviewedPrefix, intervalAt, sourceIntervals } from '../src/lib/source-watch.js';
 import { recordingFilms } from '../src/data/recording-first.js';
+import { citationsForRecording } from '../src/lib/torah-citations.js';
 import { sourceEditPlayback } from '../src/data/source-edit-playback.js';
 
-test('the original R040 introductory teaching gains two exact scenes without rewriting later topics', () => {
+test('R040 opens in space and time and returns to the Ark measurement without rewriting later topics', () => {
   const lessons=new Map(JSON.parse(readFileSync(new URL('../data/ledger/lessons.json',import.meta.url),'utf8')).filter(l=>['A02','A14'].includes(l.lesson_key)).map(l=>{
     for(const lang of ['en','es'])l['article_markdown_'+lang]=readFileSync(new URL('../data/lessons/'+l.lesson_key+'_'+lang+'.md',import.meta.url),'utf8');
     return [l.lesson_key,l];
@@ -16,7 +17,7 @@ test('the original R040 introductory teaching gains two exact scenes without rew
   assert.equal(sourceEditPlayback[key],undefined);
   assert.equal(f.duration,3151.104);
   const audit=validateRecordingFilm(f);
-  assert.ok(audit.ok); assert.equal(audit.mapped,2); assert.equal(audit.pending,1); assert.equal(audit.noninstructional,1);
+  assert.ok(audit.ok); assert.equal(audit.mapped,3); assert.equal(audit.pending,2); assert.equal(audit.noninstructional,1);
   const old=sourceIntervals(key,lessons);
   const play=combineReviewedPrefix(compileRecordingFilm(f,lessons),old,f.reviewedThrough);
   assert.equal(intervalAt(play,20).type,'noninstructional');
@@ -31,12 +32,31 @@ test('the original R040 introductory teaching gains two exact scenes without rew
     assert.equal(cue.view,'diagram');
     assert.equal(row.scene.explanatory.labels[cue.highlight]?.id,id);
   }
-  assert.equal(intervalAt(play,120),null); // No forced visual for the following off-scope material.
+  assert.equal(intervalAt(play,120).type,'unreviewed'); // No forced illustration of the preceding discussion.
+  const ark=intervalAt(play,197);
+  assert.deepEqual([ark.start,ark.end,ark.key,ark.language,ark.scene.explanatory.id],
+    [170.34,221.46,'A14','en','R040-ARK-MEASURE']);
+  for(const [t,id] of [[176,'room'],[197,'ark'],[206,'clearances'],[177,'room']]){
+    const cue=recordingVisualAt(ark,t-ark.start);
+    assert.equal(cue.view,'diagram');assert.equal(ark.scene.explanatory.labels[cue.highlight].id,id);
+  }
+  assert.equal(intervalAt(play,221.47),null);
+  const source=citationsForRecording(key).find(c=>c.id==='t20-ark-measure');
+  assert.equal(source.at,196.40);assert.equal(source.parallel,true);
+  assert.match(source.notes.en,/without naming a tractate/);
+  assert.doesNotMatch(source.notes.en,/different figure/);
+  const svg=readFileSync(new URL('../public'+ark.scene.explanatory.url,import.meta.url),'utf8');
+  const bar=id=>svg.match(new RegExp('id="'+id+'" d="M([0-9]+) [0-9]+h([0-9]+)v')).slice(1).map(Number);
+  const [wholeX,wholeWidth]=bar('room-strip'),[leftX,leftWidth]=bar('left-strip'),[rightX,rightWidth]=bar('right-strip');
+  assert.equal(wholeX,leftX);assert.equal(leftX+leftWidth,rightX);
+  assert.equal(rightX+rightWidth,wholeX+wholeWidth);
+  assert.equal(leftWidth+rightWidth,wholeWidth);
   assert.ok(old.some(r=>r.start>=443));
   assert.deepEqual(play.filter(r=>r.start>=443),old.filter(r=>r.start>=443));
   for(const lang of ['en','es']){
     const scene=buildWatchScenes(lessons.get('A14'),lang)[3];
     assert.equal(scene.explanatory?.id,'A14-S04-D01');
     assert.deepEqual(scene.cues,[]);
+    assert.equal(buildWatchScenes(lessons.get('A14'),lang)[2].explanatory.id,'A14-S03-D01');
   }
 });
