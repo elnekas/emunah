@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" role="img" lang="es" aria-labelledby="title desc">
+  <title id="title">Dos maneras de organizar el día</title>
+  <desc id="desc">Una misma jornada se puede planificar por bloques o dejar con margen para improvisar. Conocer tu ritmo ayuda al elegir dónde vivir, con quién compartir la vida y en qué trabajar.</desc>
+  <rect x="1" y="1" width="678" height="498" rx="30" fill="#fbf3df" stroke="#d0bb95" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Georgia, 'Liberation Serif', serif" font-size="38" fill="#232847">
+    <text x="340" y="63" font-weight="bold" font-size="44">¿Qué ritmo te va?</text>
+    <g stroke="#a27536" fill="none" stroke-linecap="round" stroke-width="5">
+      <circle cx="79" cy="125" r="19" fill="#eed39c"/>
+      <path d="M79 92V85 M79 158V165 M46 125H39 M112 125H119 M56 102L51 97 M102 102L107 97 M56 148L51 153 M102 148L107 153 M135 125H545"/>
+      <path d="M610 94A31 31 0 1 0 631 148A32 32 0 0 1 610 94Z" fill="#eed39c"/>
+    </g>
+    <g stroke="#334679" stroke-width="4" fill="#e2e6f1">
+      <rect x="52" y="193" width="136" height="54" rx="8"/>
+      <rect x="199" y="193" width="136" height="54" rx="8"/>
+      <rect x="346" y="193" width="136" height="54" rx="8"/>
+      <rect x="493" y="193" width="136" height="54" rx="8"/>
+      <path d="M102 220H138 M249 220H285 M396 220H432 M543 220H579" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <text x="340" y="294" fill="#334679">Todo planeado</text>
+    <g stroke="#196255" stroke-width="4" fill="#d5e8de">
+      <path d="M56 362H622" stroke-dasharray="5 10"/>
+      <rect x="52" y="335" width="115" height="54" rx="24"/>
+      <rect x="514" y="335" width="115" height="54" rx="24"/>
+      <path d="M237 348L219 362L237 376 M443 348L461 362L443 376 M219 362H461" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="293" y="335" width="95" height="54" rx="24"/>
+    </g>
+    <text x="340" y="446" fill="#196255">Margen para improvisar</text>
+  </g>
+</svg>

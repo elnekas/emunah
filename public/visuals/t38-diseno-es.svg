@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" role="img" lang="es" aria-labelledby="title desc">
+  <title id="title">Un interés por los espacios, dos maneras de ejercerlo</title>
+  <desc id="desc">Dos vistas de una habitación: en arquitectura, el plano y las medidas; en diseño de interiores, el mobiliario que se puede mover. En este ejemplo alguien busca más flexibilidad sin alejarse de lo que le interesa.</desc>
+  <rect x="1" y="1" width="678" height="498" rx="30" fill="#fbf3df" stroke="#d0bb95" stroke-width="2"/>
+  <g font-family="Georgia, 'Liberation Serif', serif" text-anchor="middle" fill="#232847">
+    <text x="340" y="64" font-size="44" font-weight="bold">Diseñar espacios</text>
+    <path d="M340 85C340 131 172 87 172 144 M340 85C340 131 508 87 508 144" stroke="#a27536" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <g fill="#8d612c"><circle cx="340" cy="85" r="8"/><circle cx="172" cy="145" r="6"/><circle cx="508" cy="145" r="6"/></g>
+    <g stroke="#334679" stroke-width="5" fill="none" stroke-linejoin="round">
+      <path d="M71 345V183H286V345H71" fill="#e2e6f1" stroke="none"/>
+      <path d="M139 345H71V183H286V345H209 M203 183V264H286 M71 277H108" stroke-width="9"/>
+      <path d="M139 345V275A70 70 0 0 1 209 345 M50 183V345 M38 183H62M38 345H62" stroke-width="3"/>
+      <path d="M94 183H167M286 280V321" stroke="#fbf3df"/>
+    </g>
+    <g stroke="#196255" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M394 345V183H609V345 M394 345H609" stroke-width="4"/>
+      <path d="M441 285V257Q441 227 475 227H505Q539 227 539 257V285Z" fill="#d5e8de"/>
+      <path d="M455 315V336 M525 315V336 M575 245V333 M559 333H591"/>
+      <path d="M440 316Q427 316 427 303V274Q427 262 440 262Q453 262 453 274V286H527V274Q527 262 540 262Q553 262 553 274V303Q553 316 540 316Z" fill="#d5e8de"/>
+      <path d="M555 248L565 209H585L595 248Z" fill="#eed39c"/>
+    </g>
+    <g font-size="38" font-weight="bold">
+      <text x="172" y="410" fill="#334679">Arquitectura</text>
+      <text x="508" y="410" fill="#196255">Diseño de</text>
+      <text x="508" y="454" fill="#196255">interiores</text>
+    </g>
+  </g>
+</svg>

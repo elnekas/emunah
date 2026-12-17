@@ -754,22 +754,28 @@ export const t38Film = {
       "id": "T38-B49",
       "start": 1600.76,
       "end": 1647.14,
-      "title": "Elegir el entorno conociendo tu temperamento",
+      "title": "Elegir según tu temperamento",
       "status": "mapped",
       "lesson": "A18",
       "ordinal": 8,
       "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
-      "concept": "T38.routes",
+      "concept": "T38.ritmo",
       "kind": "contrast",
       "labels": [
-        "Elegir el entorno conociendo tu temperamento"
+        "Elegir según tu temperamento"
       ],
       "visualCues": [
         {
           "at": 0,
           "view": "art"
+        },
+        {
+          "at": 27.4,
+          "view": "art",
+          "note": "¿Dónde vivir, con quién y en qué trabajar?"
         }
-      ]
+      ],
+      "artAlt": "Una jornada planificada por bloques frente a otra con margen para improvisar."
     },
     {
       "id": "T38-B50",
@@ -1137,22 +1143,28 @@ export const t38Film = {
       "id": "T38-B72",
       "start": 2163.01,
       "end": 2196.6,
-      "title": "Dentro de un mismo interés, buscar un trabajo que dé espacio a tu forma de actuar",
+      "title": "Un ejemplo: dos formas de diseñar",
       "status": "mapped",
       "lesson": "A18",
       "ordinal": 8,
       "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
-      "concept": "T38.routes",
+      "concept": "T38.diseno",
       "kind": "contrast",
       "labels": [
-        "Dentro de un mismo interés, buscar un trabajo que dé espacio a tu forma de actuar"
+        "Un ejemplo: dos formas de diseñar"
       ],
       "visualCues": [
         {
           "at": 0,
           "view": "art"
+        },
+        {
+          "at": 15.42,
+          "view": "art",
+          "note": "Quizá diseñar interiores te dé más flexibilidad."
         }
-      ]
+      ],
+      "artAlt": "Dos maneras de diseñar un espacio: el plano de arquitectura y el mobiliario de diseño de interiores."
     },
     {
       "id": "T38-B73",
@@ -1179,43 +1191,55 @@ export const t38Film = {
       "id": "T38-B74",
       "start": 2216.58,
       "end": 2249.34,
-      "title": "Un mismo conocimiento financiero puede servir en dos entornos distintos",
+      "title": "Un ejemplo: dos maneras de trabajar en finanzas",
       "status": "mapped",
       "lesson": "A18",
       "ordinal": 8,
       "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
-      "concept": "T38.routes",
+      "concept": "T38.finanzas",
       "kind": "contrast",
       "labels": [
-        "Un mismo conocimiento financiero puede servir en dos entornos distintos"
+        "Un ejemplo: dos maneras de trabajar en finanzas"
       ],
       "visualCues": [
         {
           "at": 0,
           "view": "art"
+        },
+        {
+          "at": 10.84,
+          "view": "art",
+          "note": "El contador trabaja con Excel a horas precisas."
+        },
+        {
+          "at": 16.52,
+          "view": "art",
+          "note": "El asesor trata con clientes y tiene más flexibilidad de horario."
         }
-      ]
+      ],
+      "artAlt": "De las finanzas salen dos ramas: el contador usa una hoja de cálculo con horario fijo y el asesor se reúne con clientes con más flexibilidad."
     },
     {
       "id": "T38-B75",
       "start": 2249.34,
       "end": 2255.16,
-      "title": "Un entorno que a alguien le pesa puede ser el preferido de otro",
+      "title": "Hay quien prefiere trabajar sin interrupciones",
       "status": "mapped",
       "lesson": "A18",
       "ordinal": 8,
       "canonicalHeading": "Honrando su diseño: Aceptación, responsabilidad y propósito",
-      "concept": "T38.routes",
+      "concept": "T38.finanzas",
       "kind": "contrast",
       "labels": [
-        "Un entorno que a alguien le pesa puede ser el preferido de otro"
+        "Hay quien prefiere trabajar sin interrupciones"
       ],
       "visualCues": [
         {
           "at": 0,
           "view": "art"
         }
-      ]
+      ],
+      "artAlt": "En la rama del contador, una hoja de cálculo. Para algunas personas ese trabajo es justo lo que buscan."
     },
     {
       "id": "T38-B76",

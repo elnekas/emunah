@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" lang="es" role="img" aria-labelledby="title desc">
+  <title id="title">Un ejemplo: dos maneras de trabajar en finanzas</title>
+  <desc id="desc">El mismo saber se ramifica hacia dos ritmos de trabajo. El contador usa una hoja de cálculo con horario fijo. El asesor trata con clientes y tiene más flexibilidad de horario. Las dos ramas tienen el mismo peso.</desc>
+  <rect x="1" y="1" width="678" height="498" rx="30" fill="#fbf3df" stroke="#d0bb95" stroke-width="2"/>
+  <g fill="#232847" font-family="Georgia, 'Liberation Serif', serif" text-anchor="middle">
+    <text x="340" y="62" font-size="44" font-weight="bold">Finanzas</text>
+    <g fill="none" stroke="#a27536" stroke-width="5" stroke-linecap="round">
+      <path d="M340 85C340 131 172 87 172 144 M340 85C340 131 508 87 508 144"/>
+    </g>
+    <circle cx="340" cy="85" r="8" fill="#8d612c"/>
+    <circle cx="172" cy="145" r="6" fill="#8d612c"/>
+    <circle cx="508" cy="145" r="6" fill="#8d612c"/>
+    <g fill="none" stroke="#334679" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="78" y="168" width="188" height="122" rx="10" fill="#e2e6f1"/>
+      <path d="M78 201H266M78 231H266M78 261H266M140 202V290M202 202V290" stroke-width="3"/>
+      <path d="M96 185H137M166 185H184M222 185H242M101 218H118M163 248H181M222 276H244"/>
+      <path d="M52 298H292L274 316H69Z" fill="#fffaf0"/>
+      <path d="M151 304H193" stroke-width="4"/>
+    </g>
+    <g stroke="#196255" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="#d5e8de">
+      <path d="M483 170H533Q546 170 546 183V203Q546 216 533 216H514L497 230V216H483Q470 216 470 203V183Q470 170 483 170Z"/>
+      <path d="M488 193H528" fill="none" stroke-width="5" stroke-dasharray="1 12"/>
+      <circle cx="430" cy="233" r="26"/>
+      <circle cx="586" cy="233" r="26"/>
+      <path d="M390 316V296Q390 273 413 273H437L465 295H488V315H453L433 302M626 316V296Q626 273 603 273H579L551 295H528V315H563L583 302"/>
+      <path d="M430 317H586"/>
+      <path d="M492 288H526L536 309H482Z" fill="#fffaf0" stroke-width="4"/>
+    </g>
+    <g font-size="39" font-weight="bold">
+      <text x="172" y="374" fill="#334679">Contador</text>
+      <text x="508" y="374" fill="#196255">Asesor</text>
+    </g>
+    <g font-size="35">
+      <text x="172" y="421">Hoja de cálculo</text>
+      <text x="172" y="462">Horario fijo</text>
+      <text x="508" y="421">Clientes</text>
+      <text x="508" y="462">Horario flexible</text>
+    </g>
+  </g>
+</svg>
