@@ -242,10 +242,28 @@ const r040BowingVisual = {
 };
 const r040BowingCues=new Map([['EMU-L26-R040-B07',[[310.82,'standing'],[317.98,'bowing']]]]);
 
+// Gittin's image, not a depiction of the territory or of animal-skin preparation.
+const r040TzviVisual = {
+  id:'R040-ERETZ-TZVI',variant:'imported',url:'/visuals/r040-eretz-tzvi.svg',
+  order:['deer','fold','inhabitants'],
+  labels:[
+    {id:'deer',x_pct:21,y_pct:26,en:'A deer in the comparison',es:'Un ciervo en la comparación',
+      detail:{en:'The class explains the name Eretz Tzvi by telling a rabbinic comparison to a deer.',es:'La clase explica el nombre Éretz Tzví con una comparación rabínica con un ciervo.'}},
+    {id:'fold',x_pct:72,y_pct:29,en:'The compact fold',es:'El pliegue recogido',
+      detail:{en:'The rabbinic story speaks of a deer’s hide that no longer fits once detached. A small fold inside a wider outline represents that idea.',es:'El relato rabínico dice que la piel del ciervo, una vez separada, ya no le queda. El pliegue dentro de un contorno más amplio representa esa imagen.'}},
+    {id:'inhabitants',x_pct:55,y_pct:77,en:'A place with room for its people',es:'Un lugar con espacio para su gente',
+      detail:{en:'The text compares the land of Israel to the deer: it makes room when inhabited and contracts when empty. Here the image is about making room, not measuring territory.',es:'El texto compara la tierra de Israel con el ciervo: se ensancha cuando está habitada y se recoge cuando queda vacía. La imagen habla de hacer espacio, no de medir territorio.'}}
+  ],
+  en:{title:'Eretz Tzvi: a place that makes room',alt:'A whole deer and a fabric sketch sit above a shared landscape. The wider fabric outline returns below as land making room for people and homes.',note:'This is a rabbinic comparison from Gittin, not a wildlife claim, a map, or a prediction about population or borders.'},
+  es:{title:'Éretz Tzví: un lugar que hace espacio',alt:'Un ciervo y un pliegue de tela aparecen sobre un paisaje compartido. El contorno amplio de la tela reaparece abajo como un lugar con espacio para gente y viviendas.',note:'Es una comparación rabínica de Guitín, no una observación zoológica, un mapa ni un pronóstico sobre la población o las fronteras.'}
+};
+const r040TzviCues=new Map([['EMU-L26-R040-B09',[[261.34,'deer'],[263.52,'fold'],[277.84,'inhabitants']]]]);
+
 const groupsBySource = new Map([
   ['EMU-L26-R040',[{canonical:'A14-S04-D01', visual:r040SanctuaryVisual, cues:r040SanctuaryCues},
     {canonical:'A14-S03-D01', visual:r040ArkVisual, cues:r040ArkCues},
-    {canonical:'A14-S03-D01', visual:r040BowingVisual, cues:r040BowingCues}]],
+    {canonical:'A14-S03-D01', visual:r040BowingVisual, cues:r040BowingCues},
+    {canonical:'A14-S03-D01', visual:r040TzviVisual, cues:r040TzviCues}]],
   ['T39',[
     {canonical:'A17-S07-D01', visual:t39MelechVisual, cues:t39MelechCues},
     {canonical:'A17-S01-D01', visual:t39NoticingVisual, cues:t39NoticingCues},

@@ -17,7 +17,7 @@ test('R040 opens in space and time and returns to the Ark measurement without re
   assert.equal(sourceEditPlayback[key],undefined);
   assert.equal(f.duration,3151.104);
   const audit=validateRecordingFilm(f);
-  assert.ok(audit.ok); assert.equal(audit.mapped,4); assert.equal(audit.pending,3); assert.equal(audit.noninstructional,1);
+  assert.ok(audit.ok); assert.equal(audit.mapped,5); assert.equal(audit.pending,4); assert.equal(audit.noninstructional,1);
   const old=sourceIntervals(key,lessons);
   const play=combineReviewedPrefix(compileRecordingFilm(f,lessons),old,f.reviewedThrough);
   assert.equal(intervalAt(play,20).type,'noninstructional');
@@ -41,7 +41,20 @@ test('R040 opens in space and time and returns to the Ark measurement without re
     assert.equal(cue.view,'diagram');assert.equal(ark.scene.explanatory.labels[cue.highlight].id,id);
   }
   assert.equal(intervalAt(play,221.47).type,'unreviewed');
-  assert.equal(intervalAt(play,281).type,'unreviewed');
+  assert.equal(intervalAt(play,254).type,'unreviewed');
+  const tzvi=intervalAt(play,281);
+  assert.deepEqual([tzvi.start,tzvi.end,tzvi.key,tzvi.language,tzvi.scene.explanatory.id],
+    [255.04,289.22,'A14','en','R040-ERETZ-TZVI']);
+  for(const [t,id] of [[262,'deer'],[264,'fold'],[281,'inhabitants'],[262,'deer']]){
+    const cue=recordingVisualAt(tzvi,t-tzvi.start);
+    assert.equal(cue.view,'diagram');assert.equal(tzvi.scene.explanatory.labels[cue.highlight].id,id);
+  }
+  assert.match(tzvi.scene.explanatory.en.note,/not a wildlife claim, a map, or a prediction/);
+  const tzviSource=citationsForRecording(key).find(c=>c.id==='gittin-57a-13-eretz-tzvi');
+  assert.equal(tzviSource.at,277.84);assert.equal(tzviSource.parallel,true);
+  assert.match(tzviSource.url,/Gittin[.]57a[.]13/);
+  assert.match(tzviSource.notes.en,/without naming the tractate/);
+  assert.equal(intervalAt(play,290).type,'unreviewed');
   assert.equal(intervalAt(play,302).type,'unreviewed');
   const bowing=intervalAt(play,312);
   assert.deepEqual([bowing.start,bowing.end,bowing.key,bowing.language,bowing.scene.explanatory.id],

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Eretz Tzvi: an image of making room</title>
+  <desc id="desc">At upper left a deer stands whole and unharmed. Beside it a small, pleated fabric study sits inside a larger dashed outline. Below, a shared landscape takes up the larger fold and holds a cluster of people and homes. This is a rabbinic comparison, not a map or an observation about wildlife.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff9eb"/><stop offset="1" stop-color="#eee0c8"/></linearGradient>
+    <linearGradient id="velvet" x2=".6" y2="1"><stop stop-color="#d2a569"/><stop offset="1" stop-color="#ad7651"/></linearGradient>
+    <linearGradient id="field" x2=".8" y2="1"><stop stop-color="#c9b98e"/><stop offset="1" stop-color="#a5a77d"/></linearGradient>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2m-2 12L11-1M9 11l2-2" stroke="#785c44" stroke-width=".6" opacity=".37"/></pattern>
+    <path id="fold" d="M13-5Q23-18 55-24l77-18q38-7 71 2l70 20q29 8 40 30-8 20-20 30-52 13-103 14L57 48Q17 44 5 30-3 15 13-5Z"/>
+    <g id="person"><ellipse cx="0" cy="11" rx="8" ry="3" fill="#75634f" opacity=".25"/><path d="M0 0q-8 0-8 11h16q0-11-8-11z" fill="currentColor" stroke="#534639" stroke-width="1"/><circle cy="-3" r="4" fill="#c99060" stroke="#695342" stroke-width="1"/></g>
+    <g id="house"><path d="M-17 3v20h29V3L-4-9z" fill="#e0c595" stroke="#73564a" stroke-width="1.6"/><path d="M-21 4-3-12 17 3l-5 4L-4-4-18 7z" fill="#a36d4c" stroke="#81583f" stroke-width="1.15"/><path d="M-5 22v-9h7v9m4-12v5h4v-5z" fill="#5d6056"/></g>
+  </defs>
+  <rect width="800" height="500" rx="23" fill="url(#paper)"/>
+  <path d="M22 23h756v454H22z" fill="none" stroke="#8e7b5e" stroke-opacity=".25"/>
+
+  <!-- A whole animal, not a procedure. The fabric study is separate from the animal. -->
+  <g transform="translate(68 68)">
+    <path d="M1 135q112-28 225 0m-205 16q100-20 185 0" fill="none" stroke="#92845d" stroke-width="1.5" opacity=".48"/>
+    <ellipse cx="117" cy="128" rx="84" ry="12" fill="#b1a17c" opacity=".28"/>
+    <path d="M56 64l-20-15q-7-6-10 0 7 15 25 25" fill="#996b4b" stroke="#654a3d" stroke-width="2.2"/>
+    <path d="M70 84q4 23-4 38l3 9 7 1 3-6 6-30m42-8-4 37 6 6h8l-1-5-2-28" fill="#a67954" stroke="#654a3d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 83q8 19 1 36l5 8h8l-1-5-2-28m63-6q-1 17 2 34l-3 9h-9l2-6-3-28" fill="#bd9060" stroke="#654a3d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M45 69q25-22 70-8 19 6 35-8l24-26 15-1 3 13-14 26-9 13q-13 24-45 24l-42-7q-30-2-37-26z" fill="#ad7c51" stroke="#654a3d" stroke-width="2.5"/>
+    <path d="M67 79q48 18 79-2l23-26" fill="none" stroke="#e8c79a" stroke-width="3.5" stroke-linecap="round" opacity=".73"/>
+    <path d="M172 35q0-20 15-19l21 7 16 14-13 9-21-5-9 8z" fill="#b88757" stroke="#654a3d" stroke-width="2.3"/>
+    <path d="M183 23l-9-14q-4-8-13-5l11 16 9 5m12-4 12-12q9-8 12-2l-6 13-10 4" fill="#b88757" stroke="#654a3d" stroke-width="2.2"/>
+    <circle cx="199" cy="28" r="2.9" fill="#40352e"/>
+    <path d="M219 35l6 2-4 5" fill="#5c4235"/>
+    <g fill="#e4bc88" opacity=".8"><circle cx="77" cy="66" r="2"/><circle cx="91" cy="69" r="2"/><circle cx="110" cy="74" r="2"/><circle cx="124" cy="72" r="2"/></g>
+  </g>
+  <g transform="translate(414 133)">
+    <use href="#fold" fill="none" stroke="#a38665" stroke-width="2.4" stroke-dasharray="7 6"/>
+    <g transform="translate(62 8) scale(.63 .74)">
+      <use href="#fold" fill="url(#velvet)" stroke="#78583f" stroke-width="3.5"/>
+      <use href="#fold" fill="url(#hatch)"/>
+      <path d="M30 24q78-18 123-20 54-3 115 15M59 33q88-13 121-9t65 10M85 45q100-13 138 1" fill="none" stroke="#654e3c" stroke-width="2" opacity=".66"/>
+      <path d="M63 19q66-14 127-12" fill="none" stroke="#ecd0a1" stroke-width="2.6"/>
+    </g>
+  </g>
+  <path d="M72 230h656" stroke="#ad9371" stroke-width="1.4" stroke-dasharray="2 7" opacity=".67"/>
+
+  <!-- The same broad folded outline forms a non-geographic shared landscape. -->
+  <g transform="translate(111 341) scale(1.83 1.83)">
+    <use href="#fold" transform="translate(2 5)" fill="#796d56" opacity=".19"/>
+    <use href="#fold" fill="url(#field)" stroke="#73745d" stroke-width="1.8"/>
+    <path d="M13 10Q65-16 105-10l46-15 54 12 53 1 40 14q-33 15-64 10L140 5 76 20z" fill="#849276" opacity=".74"/>
+    <path d="M8 24q58-3 110-13 31-7 61 8l87-5 35 10-10 16q-48 13-124 14L55 47Q21 41 8 30z" fill="#c9b382" opacity=".94"/>
+    <path d="M12 27q71 11 127-5 21-6 56 2 45 11 98 5" fill="none" stroke="#eee0ac" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M42 15l-6-8m11 8 3-10m220 24 7-10m-3 9 9-3m-44-23 2-8" fill="none" stroke="#6e795d" stroke-width="1.5"/>
+    <g transform="translate(74 6) scale(.72)"><use href="#house"/></g>
+    <g transform="translate(202 -2) scale(.79)"><use href="#house"/></g>
+    <g transform="translate(253 15) scale(.55)"><use href="#house"/></g>
+    <use href="#person" x="110" y="22" color="#356b61"/><use href="#person" x="132" y="17" color="#975843"/>
+    <use href="#person" x="151" y="25" color="#686f86"/><use href="#person" x="181" y="25" color="#90564c"/>
+    <use href="#person" x="209" y="27" color="#356b61"/><use href="#person" x="229" y="27" color="#8a6f43"/>
+  </g>
+</svg>
