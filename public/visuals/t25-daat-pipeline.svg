@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">De los sentidos a la memoria</title>
+  <desc id="desc">Llegan señales como el roce de una silla o de un calcetín. Un filtro separa lo que queda de fondo, que se desvanece abajo, de lo que se guarda en memoria, a la derecha.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#526780"/></marker>
+    <marker id="keep" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#2c6b58"/></marker>
+  </defs>
+  <rect x="9" y="9" width="1582" height="982" rx="52" fill="#fbf3df" stroke="#cdb991" stroke-width="8"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M427 384H595" stroke="#526780" stroke-width="16" marker-end="url(#tip)"/>
+    <path d="M786 384H1130" stroke="#2c6b58" stroke-width="16" marker-end="url(#keep)"/>
+    <path d="M692 508V609Q692 728 811 728H883" stroke="#9f7550" stroke-width="16" stroke-dasharray="22 24"/>
+  </g>
+  <g stroke="#324575" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="65" y="222" width="338" height="338" rx="48" fill="#e7e9f0" stroke="none"/>
+    <path d="M112 347V305Q112 295 122 295H156Q166 295 166 305V364H239Q253 364 253 378V404H137Q112 404 112 379Z" fill="#b6c5df"/>
+    <path d="M137 407V475M233 407V475M166 343H210" fill="none"/>
+    <path d="M310 304H360V394Q360 422 334 436L291 457Q266 468 254 445T271 411L310 390Z" fill="#fbf3df"/>
+    <path d="M311 323H359M311 343H359" stroke-width="8"/>
+  </g>
+  <g stroke="#87612e" stroke-width="15" stroke-linejoin="round">
+    <path d="M582 287H802L730 389V475L652 526V389Z" fill="#f0d8aa"/>
+    <path d="M610 317H775M632 349H752" stroke-width="8" opacity=".6"/>
+  </g>
+  <g fill="#b48661">
+    <circle cx="927" cy="727" r="20"/><circle cx="992" cy="727" r="16" opacity=".62"/><circle cx="1053" cy="727" r="13" opacity=".32"/>
+  </g>
+  <g fill="none" stroke="#2c6b58" stroke-width="15" stroke-linejoin="round">
+    <rect x="1166" y="251" width="277" height="261" rx="33" fill="#cee2d6"/>
+    <path d="M1187 278H1422M1187 362H1422M1187 436H1422" stroke-width="9"/>
+    <path d="M1264 318H1344M1264 399H1344M1264 473H1344" stroke-linecap="round"/>
+  </g>
+</svg>

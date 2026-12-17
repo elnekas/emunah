@@ -1,3 +1,4 @@
+import { importedRecordingCues } from './imported-recording-cues.js';
 import { theaterAfterScenery } from './recording-36-theater-after-scenery.js';
 import { sustainedBeforeNoticing } from './recording-36-sustained-before-noticing.js';
 import { beyondDistanceVisual } from './recording-31-beyond-distance.js';
@@ -59,6 +60,8 @@ export function lessonExplanatoryVisual(lessonKey,ordinal,language,heading){
 }
 
 export function explanatoryCues(visual,source,beat,start,end){
+  const imported = importedRecordingCues(visual,source,beat,start,end);
+  if (imported.length) return imported;
   if (visual?.source !== source || visual?.beat !== beat) return [];
   return visual.cues.filter(([at])=>at>=start && at<end).map(([at,highlight])=>({at:at-start,highlight,view:'diagram'}));
 }

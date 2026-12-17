@@ -4,6 +4,7 @@ import { recordingFilms } from '../data/recording-first.js';
 import { buildWatchScenes } from './lesson-watch.js';
 
 import { explanatoryVisual, explanatoryCues } from '../data/explanatory-visuals.js';
+import { recordingImportedVisual } from '../data/imported-recording-cues.js';
 
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
@@ -101,7 +102,8 @@ export function compileRecordingFilm(recording, lessons) {
     const isMapped=Boolean(mapped);
     const contextual=teaching.has(type) ? explanatoryVisual(b.concept) : null;
     const canonicalExplainer=isMapped ? canonical?.explanatory : null;
-    const explanatory=contextual || canonicalExplainer || null;
+    const sourceExplainer=recordingImportedVisual(canonicalExplainer,recording.sourceKey,b.id);
+    const explanatory=contextual || sourceExplainer || canonicalExplainer || null;
     const synced=explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
     const cues=synced.length ? synced : (b.visualCues||[]).map(c=>{
       if(explanatory?.variant!=='imported') return {...c};
