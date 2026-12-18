@@ -144,7 +144,7 @@
     const L = labels();
     const labelName = activeCharacter.charName || activeCharacter.displayName || 'Character';
     if (card) {
-      card.classList.toggle('hidden', !activeCharacter.isDeepZoom);
+      card.classList.remove('hidden');
       card.querySelector('#ok-char-chat-kicker').textContent = L.charKicker;
       card.querySelector('#ok-char-chat-text').textContent = L.charText(labelName);
       card.querySelector('#ok-char-chat-btn').textContent = L.charBtn(labelName);
@@ -226,6 +226,7 @@
     document.documentElement,
     document.getElementById('zoom-panel'),
     document.getElementById('inspector-olam-view'),
+    document.getElementById('inspector-archetype-view'),
     document.getElementById('character-timeline-dock'),
   ].filter(Boolean);
 
