@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">The theater, the stage, and the person watching</title>
+<desc id="desc">A cutaway theater surrounds a seated observer and a stage. The illuminated stage contains a landscape picture, an open album, and a place marker, objects representing what is perceived and remembered.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#eae0d1"/><stop offset="1" stop-color="#c6aec1"/></linearGradient>
+ <linearGradient id="wall" x2=".8" y2="1"><stop stop-color="#5c5b82"/><stop offset=".69" stop-color="#33375d"/><stop offset="1" stop-color="#252b46"/></linearGradient>
+ <linearGradient id="floor" x2=".8" y2="1"><stop stop-color="#876b89"/><stop offset="1" stop-color="#4a435f"/></linearGradient>
+ <linearGradient id="stage" x2=".25" y2="1"><stop stop-color="#dfb37c"/><stop offset="1" stop-color="#99664b"/></linearGradient>
+ <linearGradient id="curtain" x2="1" y2=".12"><stop stop-color="#ca8582"/><stop offset=".5" stop-color="#9c5064"/><stop offset="1" stop-color="#612e48"/></linearGradient>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffe6a8" stop-opacity=".56"/><stop offset="1" stop-color="#ffe7ae" stop-opacity=".07"/></linearGradient>
+ <pattern id="paper-grain" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M1 13h.9m7-7h1.3m7 9h.8M3 3h.9" stroke="#9f8298" stroke-width="1.4" opacity=".15" stroke-linecap="round"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="800" height="500" rx="20" fill="url(#paper)"/><rect width="800" height="500" rx="20" fill="url(#paper-grain)"/>
+<!-- The cutaway line describes one enclosing room, including both audience and stage. -->
+<path d="M57 146 323 35 724 76 756 303 498 466 58 342z" fill="#513650" opacity=".22" filter="url(#soft)" transform="translate(0 7)"/>
+<path d="M65 144 322 42 725 82 748 305 491 452 64 336z" fill="url(#wall)" stroke="#f4e3c7" stroke-width="6" stroke-linejoin="round"/>
+<path d="M68 145 322 43 725 82 720 124 320 90 69 185z" fill="#a090a6" opacity=".68"/>
+<path d="M73 160 316 64 715 101M70 194 319 101 713 130" fill="none" stroke="#eee0bd" stroke-width="3" opacity=".58"/>
+<path d="M65 286 329 196 748 305 491 452 64 336z" fill="url(#floor)" stroke="#44405c" stroke-width="3"/>
+<path d="M98 326 331 242 686 331M159 357 378 261 646 356M242 382 427 277 595 385M321 405 466 290 545 413" fill="none" stroke="#b691a2" stroke-width="2" opacity=".35"/>
+<path d="M65 144 322 42 725 82 748 305 491 452 64 336z" fill="none" stroke="#f4e3c7" stroke-width="5" stroke-linejoin="round"/>
+<!-- Angle of the actual stage, its curtain and warm pools of light; the contents are on the platform, not the auditorium. -->
+<path d="M453 286 646 249 726 284 726 303 521 361 455 317z" fill="#613645" stroke="#392f45" stroke-width="3"/>
+<path d="M441 269 645 227 725 284 518 337z" fill="url(#stage)" stroke="#f1c692" stroke-width="3" stroke-linejoin="round"/>
+<path d="M460 277 646 239M481 290 664 250M500 302 683 262M511 319 703 276" fill="none" stroke="#794b42" opacity=".44" stroke-width="2"/>
+<path d="M448 269 462 146 493 138 485 273zM648 231 654 116 685 118 690 267z" fill="url(#curtain)" stroke="#5e334c" stroke-width="3"/>
+<path d="M462 147 489 137 654 111 688 118 684 143 658 140 632 139 564 161 492 173 459 165z" fill="url(#curtain)" stroke="#5e334c" stroke-width="3"/>
+<path d="M470 166l-7 100m17-96-1 93m184-117 8 98m5-99 6 102" fill="none" stroke="#f1b1a1" opacity=".53" stroke-width="2"/>
+<path d="M514 157l-21 136 81-14-47-125m80-20-17 138 94-18-64-122" fill="url(#light)"/>
+<ellipse cx="578" cy="284" rx="108" ry="23" transform="rotate(-13 578 284)" fill="#ffe7b5" opacity=".21"/>
+<!-- Props suggested by the metaphor: perceived surroundings and remembered material. -->
+<g transform="translate(524 216) rotate(-12)"><path d="M3 21-3 63m48-41 5 41M20 22v43" stroke="#593d44" stroke-width="5" stroke-linecap="round"/><rect width="47" height="42" rx="2" fill="#f8dfa2" stroke="#66434a" stroke-width="3"/><path d="M4 34 16 17l12 11 9-14 6 19z" fill="#777f8e"/><circle cx="13" cy="12" r="4" fill="#cc7865"/><path d="M4 35 43 35" stroke="#c18d63" stroke-width="2"/></g>
+<g transform="translate(579 282) rotate(-13)"><path d="M-16 0q10-9 22-5 12-6 23 1v17q-12-4-24 1-12-3-22 4z" fill="#f7e3b5" stroke="#705158" stroke-width="3"/><path d="M6-4 5 13" stroke="#9f7b69" stroke-width="2"/><path d="M-11 5l10-3m-10 8 10-3m12-4 10-3m-10 8 11-3" stroke="#a17c74" stroke-width="1.6"/></g>
+<path d="M631 218c-11 1-18 8-17 19s19 33 19 33 18-26 17-35-8-18-19-17z" fill="#a34e60" stroke="#f3cb92" stroke-width="3"/><circle cx="632" cy="236" r="5" fill="#fff0d2"/>
+<!-- A footprint-like sight line ends at the platform; the spectator remains in the hall. -->
+<path d="M284 301Q365 278 435 268" fill="none" stroke="#f8dba1" opacity=".77" stroke-width="3" stroke-dasharray="5 10" stroke-linecap="round"/>
+<path d="m427 259 13 8-9 11" fill="none" stroke="#f8dba1" stroke-width="3" opacity=".77" stroke-linecap="round"/>
+<g transform="translate(216 283)"><path d="M-18 14q-21 4-22 18l8 36 48 15 26-14-6-9-32 6-26-8-1-29 43 4 10-13-13-13z" fill="#8f4d67" stroke="#382b47" stroke-width="4"/>
+<path d="M-30 65-35 87m47-6-3 16m24-22 8 12" stroke="#382b47" stroke-width="5" stroke-linecap="round"/>
+<path d="M10 11c-12 4-19 15-16 35l8 14 30-6 11 20 9-2-8-32-22 3-3-20z" fill="#36475f" stroke="#e3aa8e" stroke-width="2.5"/>
+<path d="M9-15c10-4 24 3 24 15l5 7-5 4-4 10-11 4-11-4v-8c-8-7-8-21 2-28z" fill="#e5a78c" stroke="#49364b" stroke-width="2"/>
+<path d="M8-15c8-5 21-3 25 9L21-6l-6 7-3 15-7-2c-8-6-6-24 3-29z" fill="#3a3048"/><circle cx="29" cy="3" r="1.5" fill="#49364b"/>
+</g>
+<!-- Pairs of inset lamps clarify the shell and leave mobile pin clearance. -->
+<path d="M119 168v25m35-39v23m193-89v25m46-20v22" stroke="#ffd9a1" stroke-width="3" stroke-linecap="round" opacity=".67"/>
+</svg>
