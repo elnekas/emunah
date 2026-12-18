@@ -99,7 +99,7 @@
   const corePill = document.createElement('button');
   corePill.id = 'ok-core-beit-midrash-pill';
   corePill.type = 'button';
-  corePill.className = 'ok-core-beit-midrash-pill hidden';
+  corePill.className = 'hidden';
   corePill.addEventListener('click', () => {
     openDialogue({ mode: 'beit-midrash', parsha: activeParshaId });
   });
