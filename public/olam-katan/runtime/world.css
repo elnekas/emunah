@@ -1355,8 +1355,7 @@ dialog.sacred-dialog::backdrop {
 /* One viewfinder for WebGL, the picking plane and the projected HTML layer.
    Keep controls on their own surface; no translated/cropped fullscreen canvas. */
 .world-phone-ready :is(#canvas-root,.overlay-layer) {
-  position:fixed; inset:auto; left:var(--vf-x,0px); top:var(--vf-y,0px);
-  width:var(--vf-width,100%); height:var(--vf-height,100%);
+  position:fixed; inset:0; width:100%; height:100%;
   overflow:hidden;
 }
 #canvas-root canvas { display:block; width:100%!important; height:100%!important; }
@@ -1391,7 +1390,10 @@ body.world-phone-ready { background:radial-gradient(ellipse at 32% 25%,#273743,#
 /* Frosted Sky: native world chrome */
 body.world-phone-ready{--blue:#4f46e5;--ink:#171923;--muted:#70778a;--line:#dfe2eb;--ice:#fff;--soft:#f2f3f8;--field-paper:#fff;--field-ink:#171923;--field-rule:#e0e3ec;background:linear-gradient(145deg,#f7f8fc,#eef0f7 58%,#e7eaf3);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;animation:arrive .7s cubic-bezier(.2,.8,.2,1) both}
 @keyframes arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-.world-phone-ready #canvas-root{border:1px solid #dfe2eb;border-radius:16px;overflow:hidden}
+body.world-phone-ready{background:#73bdda}
+body.world-phone-ready .top-hud .brand{padding:6px 14px 6px 6px;border-radius:17px;background:#ffffffed;box-shadow:0 5px 18px #15365420}
+body.world-phone-ready :is(#zoom-panel,#inspector-panel,#cosmos-bar,.macro-timeline-dock,.stage-dock,.top-actions>button,.top-actions>select){border-color:#ffffffa6;box-shadow:0 8px 28px #15365424,0 1px 4px #15365412;backdrop-filter:blur(16px)}
+body.world-phone-ready #inspector-panel{background:#fffffff2}
 :is(.top-hud,#zoom-panel,#cosmos-bar,#inspector-panel,.field-shelf,.macro-timeline-dock,.stage-dock,.sacred-dialog){--gold:#5148c8;--text-main:#171923;--text-muted:#62697a;--border-subtle:#e0e3ec;--border-gold:#dfddff;--bg-glass:#ffffffed;--bg-glass-strong:#fff;--font-ui:system-ui,sans-serif;--font-display:system-ui,sans-serif;color:var(--ink);font-family:var(--font-ui);accent-color:var(--blue);scrollbar-color:#cdd1df transparent;scrollbar-width:thin}
 body.world-phone-ready :is(.top-hud,#zoom-panel,#cosmos-bar,#inspector-panel,.phone-transport,.macro-timeline-dock,.stage-dock,.sacred-dialog) :is(button,select,#atlas-reader-link,#atlas-course-link){font:600 12px/1 system-ui;color:#292c38;background:#fff;border:1px solid #e0e3ec;border-radius:9px;box-shadow:0 1px 2px #11182708;padding:10px 13px;cursor:pointer;transition:background .18s,box-shadow .18s,color .18s,transform .18s,border-color .18s;text-decoration:none;text-shadow:none}
 body.world-phone-ready :is(.top-hud,#zoom-panel,#cosmos-bar,#inspector-panel,.phone-transport,.macro-timeline-dock,.stage-dock,.sacred-dialog) :is(button,#atlas-reader-link,#atlas-course-link):hover{background:#f3f4fa;box-shadow:0 4px 12px #20264a12}
