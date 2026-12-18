@@ -1,0 +1,874 @@
+.okd-root {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at 20% 0%, #241c44 0%, #141026 52%, #0e0b1b 100%);
+  color: #f6efe2;
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+.okd-center {
+  align-items: center;
+  justify-content: center;
+}
+
+/* === Invitation (Ask first each time) === */
+.okd-invite-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  overflow-y: auto;
+}
+
+.okd-invite-card {
+  width: 100%;
+  max-width: 560px;
+  background: linear-gradient(165deg, rgba(35, 29, 64, 0.96) 0%, rgba(21, 17, 40, 0.98) 100%);
+  border: 1px solid rgba(244, 185, 56, 0.34);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 232, 168, 0.14);
+}
+
+.okd-invite-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f4c65d;
+  margin-bottom: 18px;
+}
+
+.okd-invite-hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.okd-portrait-ring {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid rgba(244, 185, 56, 0.72);
+  box-shadow: 0 0 26px rgba(244, 185, 56, 0.25);
+  background: #f5ecdc;
+}
+
+.okd-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.okd-invite-titles {
+  min-width: 0;
+  flex: 1;
+}
+
+.okd-invite-name {
+  font-family: var(--font-heading);
+  font-size: 30px;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #fff8ea;
+  margin: 0;
+}
+
+.okd-invite-hebrew {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  color: #f4c65d;
+  margin-top: 2px;
+}
+
+.okd-invite-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.okd-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(244, 185, 56, 0.16);
+  border: 1px solid rgba(244, 185, 56, 0.34);
+  color: #f7d37c;
+}
+
+.okd-pill-muted {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: rgba(246, 239, 226, 0.76);
+}
+
+.okd-member-row {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.okd-member-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(246, 239, 226, 0.64);
+  margin-bottom: 8px;
+}
+
+.okd-member-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.okd-member-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px 5px 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f6efe2;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.okd-member-pill.active,
+.okd-member-pill:hover {
+  border-color: rgba(244, 185, 56, 0.7);
+  background: rgba(244, 185, 56, 0.18);
+  color: #fff6dc;
+}
+
+.okd-member-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f5ecdc;
+}
+
+.okd-invite-intro {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: rgba(246, 239, 226, 0.88);
+  margin: 0 0 16px;
+}
+
+.okd-parsha-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #f7d37c;
+  background: rgba(244, 185, 56, 0.1);
+  border: 1px solid rgba(244, 185, 56, 0.24);
+  border-radius: 10px;
+  padding: 9px 12px;
+  margin-bottom: 14px;
+}
+
+.okd-ephemeral-line {
+  font-size: 12px;
+  color: rgba(246, 239, 226, 0.56);
+  margin-bottom: 20px;
+}
+
+.okd-invite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.okd-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #e7b544 0%, #c98f24 100%);
+  color: #161126;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.okd-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(231, 181, 68, 0.35);
+}
+
+.okd-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f6efe2;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.okd-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* === Chat Shell === */
+.okd-chat-shell {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  max-width: 920px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.okd-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(244, 185, 56, 0.22);
+  background: rgba(20, 16, 38, 0.92);
+}
+
+.okd-chat-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.okd-chat-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid rgba(244, 185, 56, 0.65);
+  background: #f5ecdc;
+  flex-shrink: 0;
+}
+
+.okd-chat-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.okd-chat-title-row h2 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 500;
+  color: #fff8ea;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.okd-chat-he {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  color: #f4c65d;
+}
+
+.okd-chat-sub {
+  font-size: 12px;
+  color: rgba(246, 239, 226, 0.65);
+}
+
+.okd-chat-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.okd-btn-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f6efe2;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.okd-btn-chip:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.okd-btn-end {
+  border-color: rgba(244, 185, 56, 0.35);
+  color: #f7d37c;
+}
+
+.okd-grounding-drawer {
+  padding: 12px 18px;
+  background: rgba(244, 185, 56, 0.08);
+  border-bottom: 1px solid rgba(244, 185, 56, 0.22);
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(246, 239, 226, 0.88);
+}
+
+.okd-grounding-lead {
+  margin: 0 0 6px;
+}
+
+.okd-grounding-meta {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #f4c65d;
+}
+
+.okd-grounding-sources {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: rgba(246, 239, 226, 0.72);
+}
+
+.okd-grounding-excerpt {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(244, 185, 56, 0.18);
+  font-size: 12.5px;
+}
+
+.okd-grounding-excerpt p {
+  margin: 4px 0 0;
+}
+
+.okd-chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.okd-starters-wrap {
+  margin: auto 0;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.okd-starters-note {
+  font-size: 12.5px;
+  color: rgba(246, 239, 226, 0.58);
+  margin-bottom: 16px;
+}
+
+.okd-starters-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.okd-starter-btn {
+  text-align: start;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(244, 185, 56, 0.25);
+  color: #f6efe2;
+  font-size: 13.5px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.okd-starter-btn:hover {
+  background: rgba(244, 185, 56, 0.14);
+  border-color: rgba(244, 185, 56, 0.55);
+}
+
+.okd-msg-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.okd-msg-row.user {
+  justify-content: flex-end;
+}
+
+.okd-msg-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid rgba(244, 185, 56, 0.5);
+  background: #f5ecdc;
+  flex-shrink: 0;
+}
+
+.okd-bubble {
+  max-width: min(82%, 640px);
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 14.5px;
+  line-height: 1.62;
+}
+
+.okd-bubble.user {
+  background: linear-gradient(135deg, rgba(231, 181, 68, 0.24) 0%, rgba(201, 143, 36, 0.2) 100%);
+  border: 1px solid rgba(244, 185, 56, 0.42);
+  color: #fff8ea;
+}
+
+.okd-bubble.assistant {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f6efe2;
+}
+
+.okd-markdown p {
+  margin: 0 0 10px;
+}
+
+.okd-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.okd-markdown strong {
+  color: #f7d37c;
+}
+
+.okd-thinking {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(246, 239, 226, 0.72);
+}
+
+.okd-error-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(220, 60, 60, 0.18);
+  border: 1px solid rgba(220, 60, 60, 0.4);
+  font-size: 13px;
+  color: #ffd0d0;
+}
+
+.okd-chat-input-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 14px 18px max(14px, env(safe-area-inset-bottom));
+  border-top: 1px solid rgba(244, 185, 56, 0.2);
+  background: rgba(16, 13, 32, 0.96);
+}
+
+.okd-textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff8ea;
+  padding: 11px 14px;
+  font-size: 14.5px;
+  line-height: 1.45;
+  min-height: 44px;
+  max-height: 160px;
+}
+
+.okd-textarea:focus {
+  outline: none;
+  border-color: rgba(244, 185, 56, 0.65);
+}
+
+.okd-send-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e7b544 0%, #c98f24 100%);
+  color: #161126;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.okd-send-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.okd-auth-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 20px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.okd-auth-box h3 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+.okd-auth-box p {
+  font-size: 14px;
+  color: rgba(246, 239, 226, 0.74);
+  margin: 0 0 20px;
+}
+
+/* === Beit Midrash Hall === */
+.okd-hall-shell {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.okd-hall-banner {
+  position: relative;
+  min-height: 190px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(244, 185, 56, 0.3);
+  flex-shrink: 0;
+}
+
+.okd-hall-banner-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.okd-hall-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 11, 27, 0.62) 0%, rgba(14, 11, 27, 0.88) 100%);
+}
+
+.okd-hall-banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 22px 22px;
+}
+
+.okd-btn-back-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(14, 11, 27, 0.65);
+  border: 1px solid rgba(244, 185, 56, 0.38);
+  color: #f7d37c;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.okd-hall-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f4c65d;
+}
+
+.okd-hall-banner-content h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 500;
+  margin: 4px 0 6px;
+  color: #fff8ea;
+}
+
+.okd-hall-banner-content p {
+  font-size: 14px;
+  color: rgba(246, 239, 226, 0.82);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.okd-hall-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 14px 22px 8px;
+}
+
+.okd-parsha-select-wrap,
+.okd-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f4c65d;
+  height: 40px;
+}
+
+.okd-parsha-select {
+  background: transparent;
+  border: none;
+  color: #fff8ea;
+  font-size: 13.5px;
+  outline: none;
+  min-width: 200px;
+}
+
+.okd-parsha-select option {
+  background: #1a1533;
+  color: #fff8ea;
+}
+
+.okd-search-wrap {
+  flex: 1;
+  min-width: 180px;
+}
+
+.okd-search-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #fff8ea;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.okd-tradition-pills {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 6px 22px 12px;
+  flex-shrink: 0;
+}
+
+.okd-tradition-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(246, 239, 226, 0.78);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.okd-tradition-pill.active,
+.okd-tradition-pill:hover {
+  background: rgba(244, 185, 56, 0.18);
+  border-color: rgba(244, 185, 56, 0.6);
+  color: #fff6dc;
+}
+
+.okd-hall-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 8px 22px 36px;
+}
+
+.okd-hall-section {
+  margin-bottom: 28px;
+}
+
+.okd-hall-section-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  color: #f7d37c;
+  margin: 0 0 14px;
+}
+
+.okd-mefarshim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 14px;
+}
+
+.okd-mefaresh-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  text-align: start;
+  padding: 14px;
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(34, 28, 62, 0.85) 0%, rgba(21, 17, 40, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.okd-mefaresh-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(244, 185, 56, 0.58);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.okd-mefaresh-portrait {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid rgba(244, 185, 56, 0.6);
+  background: #f5ecdc;
+  flex-shrink: 0;
+}
+
+.okd-mefaresh-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.okd-mefaresh-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.okd-mefaresh-top h3 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff8ea;
+  margin: 0;
+}
+
+.okd-mefaresh-top span {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  color: #f4c65d;
+  flex-shrink: 0;
+}
+
+.okd-mefaresh-tradition {
+  font-size: 11px;
+  color: rgba(246, 239, 226, 0.58);
+  margin: 2px 0 6px;
+}
+
+.okd-mefaresh-lens {
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: rgba(246, 239, 226, 0.8);
+  margin: 0 0 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.okd-mefaresh-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.okd-badge-gold {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(244, 185, 56, 0.2);
+  color: #f7d37c;
+}
+
+.okd-badge-count {
+  font-size: 10.5px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(246, 239, 226, 0.7);
+}
+
+.okd-empty-state {
+  font-size: 14px;
+  color: rgba(246, 239, 226, 0.6);
+  padding: 24px 0;
+}
+
+@media (max-width: 640px) {
+  .okd-invite-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .okd-invite-meta {
+    justify-content: center;
+  }
+  .okd-invite-actions {
+    flex-direction: column;
+  }
+  .okd-hall-controls,
+  .okd-tradition-pills,
+  .okd-hall-scroll {
+    padding-inline: 14px;
+  }
+}

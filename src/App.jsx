@@ -23,6 +23,7 @@ import Login from '@/pages/Login';
 import Register from '@/pages/Register';
 import ForgotPassword from '@/pages/ForgotPassword';
 import ResetPassword from '@/pages/ResetPassword';
+import OlamKatanDialogue from '@/pages/OlamKatanDialogue';
 // Add page imports here
 
 const AuthenticatedApp = () => {
@@ -63,6 +64,7 @@ const AuthenticatedApp = () => {
       <Route path="/courses/:courseId" element={<Courses />} />
       <Route path="/courses/:courseId/:lessonId" element={<Courses />} />
       <Route path="/lesson/:lessonKey" element={<Lesson />} />
+      <Route path="/olam-katan-dialogue" element={<OlamKatanDialogue />} />
       <Route element={<ProtectedRoute unauthenticatedElement={<Navigate to={`/login?returnTo=${encodeURIComponent(location.pathname + location.search)}`} replace />} />}>
         <Route element={<EditorLayout />}>
           <Route path="/editor" element={<EditorDashboard />} />
