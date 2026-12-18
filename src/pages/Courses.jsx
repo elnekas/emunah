@@ -3,6 +3,7 @@ import React,{lazy,Suspense,useEffect,useMemo,useState} from 'react';
 import {Link,useParams,useSearchParams} from 'react-router-dom';
 import {ArrowRight,BookOpen,CalendarDays,Compass,ExternalLink} from 'lucide-react';
 import Topbar from '@/components/Topbar';
+import AtlasCourseEntry from '@/components/parsha/AtlasCourseEntry';
 import LessonWatch from '@/components/lesson/LessonWatch';
 import SourceWatch from '@/components/home/SourceWatch';
 import {base44} from '@/api/base44Client';
@@ -12,6 +13,7 @@ import '@/styles/study-home.css';
 import '@/styles/study-courses.css';
 
 const ParshaAtlas=lazy(()=>import('./ParshaAtlas'));
+const AtlasResource=lazy(()=>import('@/components/parsha/AtlasResource'));
 const fmt=(date,lang)=>new Intl.DateTimeFormat(lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(date+'T12:00:00Z'));
 const tr=(es,en,sp)=>es?sp:en;
 const lead=(s)=>String(s).padStart(2,'0');
@@ -49,7 +51,7 @@ function CourseHome({course}){
       </nav></div>
       {es?<Compass className="course-hero-icon" aria-hidden="true"/>:<CalendarDays className="course-hero-icon" aria-hidden="true"/>}
     </header>
-    {es?<section id="map" className="course-section"><Suspense fallback={<p role="status">Cargando el atlas…</p>}><ParshaAtlas/></Suspense></section>:
+    {es?<section id="map" className="course-section">{course.id==='inner-parsha'&&<AtlasCourseEntry/>}<Suspense fallback={<p role="status">Cargando el atlas…</p>}><ParshaAtlas/></Suspense></section>:
       <section id="map" className="course-section"><h2>Course map</h2><p>The plan for the year. A planned class is not necessarily a published recording.</p>
       <div className="course-map-units">{[course.roadmap.slice(0,10),course.roadmap.slice(10)].map((list,i)=><details key={i} open={i===0}>
         <summary>{i===0?'Foundations of Time & the Winter Journey':'The Spring Cycle, Summer Ascent & Autumn'}</summary>
@@ -122,9 +124,10 @@ function CourseLesson({course,lesson}){
 }
 export default function Courses(){
   const {courseId,lessonId}=useParams();
-  const course=courses.find(c=>c.id===courseId), lesson=course?.lessons.find(l=>l.id===lessonId), lang=course?.language||'en';
+  const [resourceQuery]=useSearchParams(),reader=courseId==='inner-parsha'&&['atlas-reader','olam-katan'].includes(lessonId),ll=resourceQuery.get('lang');
+  const course=courses.find(c=>c.id===courseId), lesson=course?.lessons.find(l=>l.id===lessonId), lang=reader&&['es','en','he'].includes(ll)?ll:course?.language||'en';
   useEffect(()=>{const old=document.title; document.title=(lesson?.title||course?.title||'Courses')+' · Emunah';return()=>{document.title=old}},[course,lesson]);
   return <div className="study-shell" lang={lang}><Topbar forcedLanguage={lang}/><main className="study-main study-courses" id="study-main" tabIndex={-1}>
-    {courseId&&!course||lessonId&&!lesson?<><h1>{tr(lang==='es','Page not found','Página no encontrada')}</h1><Link to="/courses">{tr(lang==='es','All courses','Todos los cursos')}</Link></>:lesson?<CourseLesson key={lesson.id} course={course} lesson={lesson}/>:course?<CourseHome key={course.id} course={course}/>:<Catalogue/>}
-  </main><footer className="study-footer"><span>Emunah</span><Link to="/courses">{tr(lang==='es','All courses','Todos los cursos')}</Link></footer></div>;
+    {reader?<Suspense fallback={<p role="status">…</p>}><AtlasResource landing={lessonId==='olam-katan'}/></Suspense>:courseId&&!course||lessonId&&!lesson?<><h1>{tr(lang==='es','Page not found','Página no encontrada')}</h1><Link to="/courses">{tr(lang==='es','All courses','Todos los cursos')}</Link></>:lesson?<CourseLesson key={lesson.id} course={course} lesson={lesson}/>:course?<CourseHome key={course.id} course={course}/>:<Catalogue/>}
+  </main><footer className="study-footer" dir={lang==='he'?'rtl':undefined}><span>{lang==='he'?'אמונה':'Emunah'}</span><Link to="/courses">{lang==='he'?'כל הקורסים':tr(lang==='es','All courses','Todos los cursos')}</Link></footer></div>;
 }

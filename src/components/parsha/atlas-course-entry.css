@@ -1,0 +1,13 @@
+.atlas-course-entry{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(13rem,.7fr);align-items:center;gap:clamp(.9rem,3vw,2.4rem);margin:0 0 2rem;padding:clamp(1rem,4vw,2rem);overflow:hidden;border:1px solid #c5a576;border-radius:1.1rem;background:radial-gradient(ellipse at 93% 9%,#5c4963 0%,transparent 55%),linear-gradient(115deg,#2c243d,#453751);color:#fffaf1}
+.atlas-entry-copy>span{color:#f6d7a5;font-size:.78rem;letter-spacing:.04em;font-weight:640}
+.study-courses .atlas-course-entry h2{margin:.38rem 0;font-family:Georgia,'Times New Roman',serif;color:#fffaf1;line-height:1.12;font-size:clamp(1.65rem,3.5vw,2.6rem)}
+.study-courses .atlas-course-entry p{max-width:54ch;color:#f3ebee;line-height:1.55;margin:.3rem 0}
+.atlas-entry-actions,.atlas-entry-links{display:grid;gap:.5rem}
+.atlas-entry-actions label{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;color:#fff6e7;font-size:.86rem}
+.atlas-entry-actions select,.atlas-entry-links a{min-height:44px;box-sizing:border-box;border:1px solid #c3afb8;border-radius:.65rem;padding:.5rem .72rem;font:inherit}
+.atlas-entry-actions select{color:#30243b;background:#fff7ea}
+.atlas-entry-links a{display:flex;align-items:center;gap:.55rem;background:transparent;color:#fff9ec;font-size:.94rem;line-height:1.25;font-weight:650;text-decoration:none}
+.atlas-entry-links a:first-child{background:#f8dfb5;color:#32263a;border-color:#f8dfb5}
+.atlas-entry-links svg{width:1.1rem;height:1.1rem;flex-shrink:0}
+.atlas-entry-actions :focus-visible{outline:3px solid #edbd6d;outline-offset:3px}
+@media(max-width:630px){.atlas-course-entry{grid-template-columns:1fr}}

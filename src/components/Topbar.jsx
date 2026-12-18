@@ -10,13 +10,13 @@ export default function Topbar({forcedLanguage} = {}) {
   const { pathname, search, hash } = useLocation();
   const { user } = useAuth();
   const link = useStudyLink();
-  const es = (forcedLanguage || studyLanguage(search, hash)) === 'es';
+  const language=forcedLanguage||studyLanguage(search,hash), es=language==='es', he=language==='he';
   const active = activeStudyArea(pathname, search);
   const items = [
-    { key: 'home', to: '/', title: es ? 'Inicio' : 'Home', icon: House },
-    { key: 'curriculum', to: '/curriculum', title: es ? 'Lecciones' : 'Lessons', icon: BookOpen },
-    { key: 'courses', to: '/courses', title: es ? 'Cursos' : 'Courses', icon: Compass },
-    { key: 'sources', to: '/?view=sources', title: es ? 'Biblioteca' : 'Source Library', icon: LibraryBig },
+    { key: 'home', to: '/', title: he ? 'בית' : es ? 'Inicio' : 'Home', icon: House },
+    { key: 'curriculum', to: '/curriculum', title: he ? 'שיעורים' : es ? 'Lecciones' : 'Lessons', icon: BookOpen },
+    { key: 'courses', to: '/courses', title: he ? 'קורסים' : es ? 'Cursos' : 'Courses', icon: Compass },
+    { key: 'sources', to: '/?view=sources', title: he ? 'ספריית המקורות' : es ? 'Biblioteca' : 'Source Library', icon: LibraryBig },
   ];
   const skipToContent = event => {
     const target = document.querySelector('#study-main,main,[role="main"]');
@@ -27,11 +27,11 @@ export default function Topbar({forcedLanguage} = {}) {
     target.scrollIntoView({ block: 'start' });
   };
 
-  return <header className="site-navigation" lang={es ? 'es' : 'en'}>
-    <a className="site-navigation-skip" href="#study-main" onClick={skipToContent}>{es ? 'Saltar al contenido' : 'Skip to content'}</a>
+  return <header className="site-navigation" lang={he?'he':es?'es':'en'} dir={he?'rtl':undefined}>
+    <a className="site-navigation-skip" href="#study-main" onClick={skipToContent}>{he?'דילוג לתוכן':es ? 'Saltar al contenido' : 'Skip to content'}</a>
     <div className="site-navigation-inner">
-      <Link to={link('/')} className="site-navigation-brand"><span className="site-navigation-mark" aria-hidden="true" />Emunah</Link>
-      <nav className="site-navigation-links" aria-label={es ? 'Navegación principal' : 'Main navigation'}>
+      <Link to={link('/')} className="site-navigation-brand"><span className="site-navigation-mark" aria-hidden="true" />{he?'אמונה':'Emunah'}</Link>
+      <nav className="site-navigation-links" aria-label={he?'ניווט ראשי':es ? 'Navegación principal' : 'Main navigation'}>
         {items.map(({ key, to, title, icon: Icon }) => {
           const current = active === key ? 'page' : key === 'curriculum' && active === 'lesson' ? 'location' : undefined;
           return <Link key={key} to={link(to)} className="site-navigation-link" aria-current={current} data-active={!!current}>
@@ -40,7 +40,7 @@ export default function Topbar({forcedLanguage} = {}) {
         })}
       </nav>
       {user?.role === 'admin' && <Link to={link('/editor')} className="site-navigation-admin" aria-current={active === 'editor' ? 'page' : undefined} data-active={active === 'editor'}>
-        <Pencil size={14} aria-hidden="true" /><span>Editor</span>
+        <Pencil size={14} aria-hidden="true" /><span>{he?'עריכה':'Editor'}</span>
       </Link>}
     </div>
   </header>;
