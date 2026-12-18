@@ -8,11 +8,6 @@
   "theme": "ember",
   "resources": [
     {
-      "title": "Atlas microcósmico de la Torá",
-      "description": "El mapa compartido: 54 parashiyot, tres perspectivas y 14 trayectorias.",
-      "href": "/courses/inner-parsha#map"
-    },
-    {
       "title": "Material compartido en Gemini",
       "description": "Recurso externo. Gemini puede pedir iniciar sesión.",
       "href": "https://share.gemini.google/ywprJi83elbN"
