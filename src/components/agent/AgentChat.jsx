@@ -158,7 +158,7 @@ export default function AgentChat() {
           <div className="flex-1 flex flex-col items-center justify-center px-6 text-center">
             <MessageSquare className="w-12 h-12 text-muted-foreground/30 mb-4" />
             <h2 className="font-display text-2xl font-light text-foreground mb-2">Site Manager Agent</h2>
-            <p className="text-sm text-muted-foreground max-w-md">
+            <p className="text-[13px] text-muted-foreground max-w-md">
               Chat with the AI agent to manage courses, lessons, teaching beats, transcripts, source chunks, coverage links, and lesson versions. Start a new conversation or type a message below.
             </p>
           </div>
@@ -171,7 +171,7 @@ export default function AgentChat() {
                 </div>
               ) : messages.length === 0 ? (
                 <div className="text-center py-12">
-                  <p className="text-sm text-muted-foreground">Send a message to get started.</p>
+                  <p className="text-[13px] text-muted-foreground">Send a message to get started.</p>
                 </div>
               ) : (
                 messages.map((msg, idx) => (
@@ -193,7 +193,7 @@ export default function AgentChat() {
               placeholder="Ask the agent to add a lesson, edit a course, import content…"
               rows={1}
               aria-label="Message the editorial assistant"
-              className="min-w-0 flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
+              className="min-w-0 flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-[13px] focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
               style={{ fontFamily: 'var(--font-body)' }}
               disabled={sending}
             />

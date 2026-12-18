@@ -13,7 +13,7 @@ import BeitMidrashHall from '@/components/olam-katan/BeitMidrashHall';
 import '@/styles/olam-katan-dialogue.css';
 import '@/styles/dialogue-reading.css';
 
-export default function OlamKatanDialogue() {
+export default function OlamKatanDialogue({ onDismiss }) {
   const [params] = useSearchParams();
   const navigate = useNavigate();
 
@@ -49,6 +49,7 @@ export default function OlamKatanDialogue() {
   }, []);
 
   const closeExperience = () => {
+    if (onDismiss) return onDismiss();
     if (embedded && window.parent && window.parent !== window) {
       window.parent.postMessage({ type: 'ok-dialogue-close' }, window.location.origin);
     } else {
@@ -87,8 +88,8 @@ export default function OlamKatanDialogue() {
 
   if (!catalog) {
     return (
-      <div className="okd-root okd-center" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
-        <Loader2 className="w-7 h-7 animate-spin text-amber-300" />
+      <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
+        <Loader2 className="w-5 h-5 animate-spin" />
       </div>
     );
   }

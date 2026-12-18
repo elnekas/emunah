@@ -1,0 +1,25 @@
+/* Provide utility styles inside the dialogue only, not on the 3D scene. */
+@tailwind base;
+@tailwind utilities;
+
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  container-type: size;
+  --font-body: var(--font-ui, system-ui, sans-serif);
+  --font-heading: 'Crimson Pro', Georgia, serif;
+  font: 400 14px/1.5 var(--font-body);
+  user-select: text;
+  -webkit-user-select: text;
+}
+:host .okd-root { height: 100%; min-height: 0; }
+:host .okd-root-inline {
+  --chat-ink: var(--ink);
+  --chat-muted: var(--muted);
+  --chat-link: var(--blue);
+  --chat-soft: var(--soft);
+  --chat-rule: var(--line);
+}
+:host .okd-chat-inline .okd-inline-header { max-height: 26cqh; }
+:host .okd-chat-inline .okd-grounding-drawer { max-height: 25cqh; }

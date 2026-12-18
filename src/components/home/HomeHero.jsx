@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowDown, BookOpen } from 'lucide-react';
+import { ArrowDown, ArrowRight, BookOpen } from 'lucide-react';
+import { olamKatanHref } from '@/lib/olam-katan-link';
 import { Image } from '@/components/ui/image';
 
 const TEMPLE_ART='https://media.base44.com/images/public/6a538c6ad7d66ed159a69707/23124932e_Mikdashfinal.png';
@@ -20,6 +21,7 @@ export default function HomeHero({ activeView, publishedCount, language='en' }) 
       <p className="study-deck">{t('How do we know what we know? What changes when we live by it?','¿Cómo sabemos lo que sabemos? ¿Qué cambia al vivir de acuerdo con ello?')}</p>
       <div className="study-hero-actions">
         <a className="study-action study-action-primary" href="#study-main">{t('Explore the course','Explorar el curso')} <ArrowDown size={15} aria-hidden="true"/></a>
+        <a className="study-action study-action-world" href={olamKatanHref(language)}>{t('Olam Katan','Olam Katán')} <ArrowRight size={15} aria-hidden="true"/></a>
       </div>
       <p className="study-credit">Rabbi Daniel Elnecave <span>·</span> {t('Jerusalem','Jerusalén')}{publishedCount>0&&<> <span>·</span> {publishedCount} {t('published lessons','lecciones publicadas')}</>}</p>
     </div>

@@ -125,15 +125,18 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   };
 
   const handleSignIn = () => {
-    const returnTo = window.location.pathname + window.location.search;
-    if (inline && window.parent !== window) {
-      const parent = window.parent.location;
-      parent.href = `/login?returnTo=${encodeURIComponent(parent.pathname + parent.search)}`;
-    } else if (window.top && window.top !== window) {
-      window.top.location.href = `/login?returnTo=${encodeURIComponent(window.top.location.pathname + window.top.location.search)}`;
-    } else {
-      window.location.href = `/login?returnTo=${encodeURIComponent(returnTo)}`;
+    const destination = new URL(window.location.href);
+    if (destination.pathname.startsWith('/olam-katan/')) {
+      destination.searchParams.set('lang', lang);
+      destination.searchParams.set('inside', '1');
+      if (mode === 'character') {
+        destination.searchParams.set('entry', `${figure.isIndividual ? 'actor' : 'group'}:${figure.id}`);
+      } else {
+        destination.searchParams.set('mefaresh', figure.id);
+        if (parsha) destination.searchParams.set('parsha', parsha.id);
+      }
     }
+    window.location.assign(`/login?returnTo=${encodeURIComponent(destination.pathname + destination.search)}`);
   };
 
   const members = mode === 'character' && Array.isArray(figure.members) && figure.members.length > 1 ? figure.members : [];
