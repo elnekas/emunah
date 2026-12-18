@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Cómo se guarda un sueño de infancia</title><desc id="d">Una hoja dibujada, una hoja de calificaciones que tapa la trayectoria del cohete y un cuaderno cerrado que guarda el dibujo.</desc>
+<defs>
+ <linearGradient id="wood" x2="1" y2="1"><stop stop-color="#d8bba0"/><stop offset=".5" stop-color="#b88c69"/><stop offset="1" stop-color="#946848"/></linearGradient>
+ <linearGradient id="page" x2=".8" y2="1"><stop stop-color="#fffbeb"/><stop offset="1" stop-color="#e9dab7"/></linearGradient>
+ <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#536e81"/><stop offset=".5" stop-color="#314d61"/><stop offset="1" stop-color="#254052"/></linearGradient>
+ <pattern id="grain" width="77" height="37" patternUnits="userSpaceOnUse"><path d="M-4 7q21-4 39 0t47-1M-8 25q18-7 36-4m7-1q18 5 46-1" fill="none" stroke="#65482d" opacity=".12" stroke-width="1.5"/></pattern>
+ <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h4M0 1v3" fill="none" stroke="#d8d5ad" opacity=".13"/></pattern>
+ <pattern id="rule" width="6" height="25" patternUnits="userSpaceOnUse"><path d="M0 23h6" stroke="#a6b9c0" stroke-width="1"/></pattern>
+ <g id="rocket" stroke="#253e58" stroke-width="4" stroke-linejoin="round"><path d="M2 23c-5-18-4-44 9-62 14 19 16 44 12 62l-10 6z" fill="#f2dfac"/><path d="M3-12q6-2 17 0-2-16-9-27Q6-30 3-12z" fill="#c66149"/><circle cx="11" cy="1" r="5" fill="#81a8b4"/><path d="M1 12l-12 17 14-6m21-11 12 16-12-5" fill="#c66149"/><path d="m5 28 8 21 8-21" fill="#e2a94d" stroke="#af733f"/></g>
+ <g id="crayonstar" fill="none" stroke="#a58446" stroke-width="2.7" stroke-linecap="round"><path d="m0-6 2 4 5 1-5 2-2 5-2-5-4-2 5-1z"/></g>
+ <filter id="shadow" x="-.2" y="-.25" width="1.5" height="1.65"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<!-- Fit the original composition into the player's 8:5 canvas. Percent-coordinate pins retain their anchors. -->
+<g transform="scale(1 .8474576271)">
+<rect width="800" height="590" rx="14" fill="url(#wood)"/><rect width="800" height="590" rx="14" fill="url(#grain)"/>
+<!-- The imagined journey, drawn as one large, uneven piece of notebook paper. -->
+<g transform="rotate(-5 340 230)"><path d="M53 66 598 70 602 384 55 390z" fill="#5a412e" opacity=".33" filter="url(#shadow)"/>
+<path d="M47 57 594 60 599 378 50 382z" fill="url(#page)" stroke="#9c7753" stroke-width="3"/>
+<path d="M49 59h543v315H49z" fill="url(#rule)" opacity=".45"/>
+<path d="M86 61v317" stroke="#c98b83" stroke-width="2"/><g fill="#b49375"><circle cx="66" cy="104" r="5"/><circle cx="67" cy="211" r="5"/><circle cx="67" cy="327" r="5"/></g>
+<path d="M99 329c33-39 68-37 103-72s69-101 144-120c43-12 85 6 119-27" fill="none" stroke="#69839c" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/>
+<g transform="translate(235 177) rotate(36) scale(1.1)"><use href="#rocket"/></g>
+<path d="M466 75c-21 26-6 54 18 60-38 8-62-15-48-42 6-11 17-17 30-18z" fill="#ecc974" stroke="#a38342" stroke-width="3"/>
+<use href="#crayonstar" x="320" y="95"/><use href="#crayonstar" x="162" y="146"/><use href="#crayonstar" x="350" y="225"/><use href="#crayonstar" x="258" y="265"/>
+</g>
+<!-- A grade sheet interrupts precisely the drawn path; the single ten is the child's imagined standard, not a transcript of his grades. -->
+<g transform="rotate(8 512 247)"><path d="M394 156h300v199H394z" fill="#58412f" filter="url(#shadow)" opacity=".32"/><path d="M390 147h297v201H390z" fill="#fbf2d9" stroke="#9d8667" stroke-width="3"/>
+<path d="M392 148h294v40H392z" fill="#849491"/><path d="M411 165h64m8 0h32" stroke="#e4e6d6" stroke-width="6"/>
+<g fill="none" stroke="#acb3a4" stroke-width="2"><path d="M413 204h246M413 234h246M413 264h246M413 294h246M413 324h246M603 204v120"/></g>
+<g stroke="#a19f8a" stroke-width="5" stroke-linecap="round"><path d="M424 218h80m-80 30h58m-58 30h69m-69 30h88"/></g>
+<g fill="none" stroke="#a65543" stroke-width="4" stroke-linecap="round"><path d="m613 220 5-7v13m13-13q-10 6-4 12t10-4q3-10-6-8z"/><ellipse cx="627" cy="219" rx="23" ry="13" transform="rotate(-8 627 219)"/></g></g>
+<!-- Closed notebook: the same rocket sketch is still just visible between the cover and its pages. -->
+<g transform="rotate(-4 500 450)"><path d="M299 401 661 387 699 509 321 546z" fill="#4b372a" opacity=".4" filter="url(#shadow)"/>
+<path d="M290 405 651 386 690 512 315 536z" fill="#3d4950" stroke="#273842" stroke-width="3"/>
+<path d="M297 407 649 390 682 506 316 530z" fill="#f3dfb6" stroke="#9b8766" stroke-width="3"/>
+<path d="M476 463 635 450 658 548 514 554z" fill="#fff4d9" stroke="#9e8668" stroke-width="3"/>
+<g transform="translate(601 533) rotate(45) scale(.38)"><use href="#rocket"/></g>
+<path d="M287 390 649 370 681 486 314 516z" fill="url(#cover)" stroke="#283e4a" stroke-width="4"/><path d="M287 390 649 370 681 486 314 516z" fill="url(#cloth)"/>
+<path d="M310 392 335 511" stroke="#a6a18f" stroke-width="2"/><path d="M575 374 607 492" stroke="#c2a269" stroke-width="13"/>
+</g>
+</g>
+</svg>

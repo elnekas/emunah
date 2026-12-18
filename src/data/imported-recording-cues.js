@@ -1,3 +1,4 @@
+import { r052DreamVisual, r052DreamCues } from './recording-r052.js';
 import { r051StraitVisual, r051StraitCues } from './recording-r051.js';
 import { r050PhoneVisual, r050PhoneCues } from './recording-r050.js';
 import { r044ComparingVisual, r044ComparingCues } from './recording-r044.js';
@@ -281,6 +282,7 @@ const r040HeartVisual = {
 const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'effect'],[618.30,'pause']]]]);
 
 const groupsBySource = new Map([
+  ['EMU-L26-R052',[{canonical:'A12-S06-D01',visual:r052DreamVisual,cues:r052DreamCues}]],
   ['EMU-L26-R051',[{canonical:'A12-S01-D01',visual:r051StraitVisual,cues:r051StraitCues}]],
   ['EMU-L26-R050',[{canonical:'A17-S02-D01',visual:r050PhoneVisual,cues:r050PhoneCues}]],
   ['EMU-L26-R044',[{canonical:'A07-S07-D01', visual:r044ComparingVisual, cues:r044ComparingCues}]],
