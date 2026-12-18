@@ -4,23 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Olam Katan · The Torah in three dimensions</title>
-  <link rel="stylesheet" href="./runtime/world.css?v=glass9" />
+  <link rel="stylesheet" href="./runtime/world.css?v=glass10" />
 
   
-<link rel="stylesheet" href="./runtime/welcome.css"><link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=glass9">
+  <link rel="stylesheet" href="./runtime/welcome.css?v=glass10" />
+  <link rel="stylesheet" href="./runtime/mobile-reader.css?v=glass10" data-atlas-mobile="1" />
+  <link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=glass10">
 <meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
 <body><section id="ok-gate" aria-labelledby="ok-title">
   <div class="ok-horizon" aria-hidden="true"></div>
   <div class="ok-shell">
     <nav class="ok-meta"><a data-ok="course" class="ok-course" href="/courses/inner-parsha"></a><label><span data-ok="language"></span><select id="ok-locale"><option lang="en" value="en">English</option><option lang="es" value="es">Español</option><option lang="he" value="he">עברית</option></select></label></nav>
     <main class="ok-center">
-      <div class="ok-seal" aria-hidden="true"><i></i><b>✧</b></div>
+      <div class="ok-seal" aria-hidden="true">◈</div>
       <h1 id="ok-title" data-ok="title">Olam Katan</h1>
+      <div class="ok-quotes">
       <figure><blockquote lang="he" dir="rtl">אסתכל בה באורייתא, וברא עלמא</blockquote><figcaption><span data-ok="q1"></span> <a data-ok="s1" href="https://www.sefaria.org/Zohar,_Terumah.61.635" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
-      <div class="ok-rule" aria-hidden="true"><i></i>✦<i></i></div>
+
       <figure><blockquote lang="he" dir="rtl">אדם הוא עולם קטן</blockquote><figcaption><span data-ok="q2"></span> <a data-ok="s2" href="https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.3.3" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
-      <div class="ok-actions"><button id="ok-enter" type="button"><span data-ok="enter"></span><span class="ok-arrow" aria-hidden="true">→</span></button><button id="ok-music" type="button"></button></div>
-    </main><div class="ok-base" aria-hidden="true">✦</div>
+      </div>
+      <div class="ok-actions">
+        <button id="ok-enter" type="button"><span data-ok="enter"></span><span class="ok-arrow" aria-hidden="true">→</span></button>
+        <button id="ok-music" type="button"></button>
+      </div>
+    </main>
   </div>
 </section>
 
@@ -58,17 +65,10 @@
       <span class="brand-title">Olam Katan</span>
       <div id="zoom-panel">
         <select id="view-picker" aria-label="Zoom levels" title="Zoom levels">
-          <optgroup label="Zoom levels">
-            <option value="adam">Adam</option>
-            <option value="olam">Olam</option>
-            <option value="stage">Stage</option>
-            <option value="character" disabled hidden>Character</option>
-          </optgroup>
-          <optgroup id="adam-zoom-extras" label="Levels of Adam">
-            <option value="moach">Moach</option>
-            <option value="lev">Lev</option>
-            <option value="kaved">Kaved</option>
-          </optgroup>
+          <option value="adam">Adam</option>
+          <option value="olam">Olam</option>
+          <option value="stage">Stage</option>
+          <option value="character" disabled hidden>Character</option>
         </select>
       </div>
       <label class="all-cast-toggle"><input type="checkbox" id="chk-all-cast" /><span>Full cast</span></label>
@@ -412,8 +412,8 @@
     </div>
   </dialog>
 
-  <script type="module" src="./runtime/open.js?v=glass9"></script>
-  <script type="module" src="./runtime/character-insights.js?v=glass9"></script>
-  <script defer src="./runtime/dialogue-bridge.js?v=glass9"></script>
+  <script type="module" src="./runtime/open.js?v=glass10"></script>
+  <script type="module" src="./runtime/character-insights.js?v=glass10"></script>
+  <script defer src="./runtime/dialogue-bridge.js?v=glass10"></script>
 </body>
 </html>

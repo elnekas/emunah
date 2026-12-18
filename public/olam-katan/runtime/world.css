@@ -40,7 +40,8 @@ html, body {
 .hidden { display: none !important; }
 
 /* Glass sits only behind grouped controls and reading, never across the field. */
-:is(.brand,.top-actions,#cosmos-bar,#inspector-panel,.macro-timeline-dock,.stage-dock,.phone-transport) {
+:is(.brand,.top-actions,#cosmos-bar,#inspector-panel,.macro-timeline-dock,.stage-dock,.phone-transport),
+:where(.ok-meta > a,.ok-meta > label,.ok-quotes,.aw-brand,.aw-baracts,.aw-directory,.aw-main) {
   color:var(--ink); background:var(--mist); border:1px solid var(--rim); box-shadow:var(--field-shadow);
   -webkit-backdrop-filter:blur(19px) saturate(138%); backdrop-filter:blur(19px) saturate(138%);
 }
@@ -286,9 +287,11 @@ dialog.sacred-dialog::backdrop { background:rgb(9 15 34/.46); backdrop-filter:bl
 .dialog-block h3 { margin:0 0 4px; font-size:13px; color:var(--blue); }
 .dialog-block p { margin:0; font-size:15px; line-height:1.55; }
 
-/* The empty scene cell is also the camera's framing rectangle. The sky
-   and the picking surface stay full bleed, including behind the glass. */
-body.world-phone-ready:has(#canvas-root) {
+/* The welcome screen and reader also use the daylight world palette. */
+body, :where(#ok-gate,#atlas-reader) {
+  --sky: radial-gradient(ellipse at 85% 5%,rgb(248 252 255 / .95),transparent 54%),
+         radial-gradient(ellipse at 5% 92%,rgb(248 252 255 / .85),transparent 50%),
+         linear-gradient(150deg,#b7dcf6,#dbedfa 55%,#c2e5f2);
   --ink: #142b45;
   --muted: #405978;
   --blue: #164f97;
@@ -309,6 +312,10 @@ body.world-phone-ready:has(#canvas-root) {
   color: var(--ink);
   font: 400 14px/1.5 var(--font-ui);
   accent-color: var(--blue);
+  color-scheme: light;
+}
+/* The scene cell frames the camera, while the sky and picking stay full bleed. */
+body.world-phone-ready:has(#canvas-root) {
   isolation: isolate;
   position: relative;
   display: grid;
@@ -423,6 +430,6 @@ body.is-sizing, body.is-sizing * { user-select: none!important; -webkit-user-sel
   .phone-route-actions { padding-top:1px; }
 }
 @media (prefers-reduced-transparency:reduce) {
-  body.world-phone-ready:has(#canvas-root) { --mist:#f8fcff; }
+  body, :where(#ok-gate,#atlas-reader) { --mist:#f8fcff; }
   body.world-phone-ready[data-scene="adam"]:has(#canvas-root) { --mist:#121e35; }
 }
