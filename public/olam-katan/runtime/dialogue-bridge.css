@@ -27,6 +27,7 @@
 }
 
 #inspector-panel { overflow-anchor: none; }
+#atlas-reader .ok-inline-chat-panel { background:#fbfbfd; color-scheme:light; }
 
 .ok-inline-chat-iframe {
   width: 100%;
