@@ -103,7 +103,7 @@
   corePill.addEventListener('click', () => {
     openDialogue({ mode: 'beit-midrash', parsha: activeParshaId });
   });
-  document.body.appendChild(corePill);
+  document.getElementById('cosmos-bar')?.append(corePill);
 
   function ensureOlamInspectorCard() {
     const olamView = document.getElementById('inspector-olam-view');
@@ -133,10 +133,10 @@
   }
 
   function syncOlamVisibility() {
-    const olamBtn = document.querySelector('.zoom-level-btn[data-zoom-level="olam"]');
     const inside = document.documentElement.dataset.okScreen === 'inside';
-    const isOlam = inside && Boolean(olamBtn && olamBtn.classList.contains('active'));
-    corePill.textContent = labels().corePill;
+    const isOlam = inside && document.body.dataset.scene === 'olam';
+    corePill.textContent = currentLang() === 'he' ? 'בית המדרש' : 'Beit Midrash';
+    corePill.title = labels().corePill;
     corePill.classList.toggle('hidden', !isOlam);
     if (isOlam) {
       ensureOlamInspectorCard();
@@ -154,8 +154,7 @@
 
   const observer = new MutationObserver(syncOlamVisibility);
   observer.observe(document.documentElement, {attributeFilter:['data-ok-screen','lang']});
-  const zoom = document.querySelector('.zoom-level-btn[data-zoom-level="olam"]');
-  if (zoom) observer.observe(zoom, {attributeFilter:['class']});
+  observer.observe(document.body, {attributeFilter:['data-scene']});
   const title = document.getElementById('olam-ins-title');
   if (title) observer.observe(title, {childList:true, characterData:true, subtree:true});
   syncOlamVisibility();
