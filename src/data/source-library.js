@@ -216,7 +216,8 @@ export const recentClasses = [
     "title": "De la certeza personal a la fuente única de la realidad",
     "lessons": [
       "A01",
-      "A07"
+      "A07",
+      "A19"
     ],
     "exact": []
   },

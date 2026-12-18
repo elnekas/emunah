@@ -15,3 +15,11 @@
 @media (prefers-reduced-motion:reduce){.imported-diagram-pin{transition:none}}
 .chapter-plate[data-portrait=true] .chapter-plate-frame{width:min(100%,26rem);aspect-ratio:4/5;max-height:none;margin-inline:auto}
 .chapter-plate[data-portrait=true] .chapter-plate-caption{width:min(100%,26rem);margin-inline:auto}
+
+/* Keep the three Spanish tags and spoken caption visible in short, narrow R057 Watch frames. */
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset="R057-VIAJE-TURBULENCIA"]{padding:.30rem}
+  .source-watch-screen [data-asset="R057-VIAJE-TURBULENCIA"] .imported-diagram-canvas{max-width:12rem}
+  .source-watch-screen [data-asset="R057-VIAJE-TURBULENCIA"] .imported-diagram-legend{margin-top:.20rem}
+  .source-watch-screen [data-asset="R057-VIAJE-TURBULENCIA"] figcaption{margin-top:.20rem;padding-top:.25rem;min-height:0}
+}
