@@ -1,3 +1,4 @@
+import { r058PoleVisual, r058PoleCues } from './recording-r058.js';
 import { r057TravelVisual, r057TravelCues } from './recording-r057.js';
 import { r055RooftopVisual, r055RooftopCues } from './recording-r055.js';
 import { r053TheaterVisual, r053TheaterCues } from './recording-r053.js';
@@ -285,6 +286,7 @@ const r040HeartVisual = {
 const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'effect'],[618.30,'pause']]]]);
 
 const groupsBySource = new Map([
+  ['EMU-L26-R058',[{canonical:'A05-S03-D01',visual:r058PoleVisual,cues:r058PoleCues}]],
   ['EMU-L26-R057',[{canonical:'A19-S07-D01',visual:r057TravelVisual,cues:r057TravelCues}]],
   ['EMU-L26-R055',[{canonical:'A03-S07-D01',visual:r055RooftopVisual,cues:r055RooftopCues}]],
   ['EMU-L26-R053',[{canonical:'A01-S05-D01',visual:r053TheaterVisual,cues:r053TheaterCues}]],
