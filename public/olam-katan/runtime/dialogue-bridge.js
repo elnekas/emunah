@@ -152,22 +152,11 @@
     openDialogue({ mode: 'beit-midrash', parsha: activeParshaId });
   });
 
-  const observer = new MutationObserver(() => {
-    syncOlamVisibility();
-
-  });
-
-  const watchTargets = [
-    document.documentElement,
-    document.getElementById('zoom-panel'),
-    document.getElementById('inspector-olam-view'),
-    document.getElementById('inspector-archetype-view'),
-    document.getElementById('character-timeline-dock'),
-  ].filter(Boolean);
-
-  watchTargets.forEach((el) => {
-    observer.observe(el, { attributes: true, subtree: true, attributeFilter: ['class', 'data-ok-screen', 'lang'] });
-  });
-
+  const observer = new MutationObserver(syncOlamVisibility);
+  observer.observe(document.documentElement, {attributeFilter:['data-ok-screen','lang']});
+  const zoom = document.querySelector('.zoom-level-btn[data-zoom-level="olam"]');
+  if (zoom) observer.observe(zoom, {attributeFilter:['class']});
+  const title = document.getElementById('olam-ins-title');
+  if (title) observer.observe(title, {childList:true, characterData:true, subtree:true});
   syncOlamVisibility();
 })();

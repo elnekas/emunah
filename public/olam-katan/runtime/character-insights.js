@@ -33,14 +33,28 @@ export function showCharacter(key, name = '', reader = null) {
     frame.title = `Character chat: ${name || id}`;
     frame.src = src;
   }
-  if (reader) return;
+  if (!reader) host.scrollTop = 0;
+}
+
+let pending;
+let scheduled = false;
+function schedule(detail) {
+  if (typeof detail?.key !== 'string') return;
+  if (detail.key.startsWith('parsha:')) portion = detail.key.slice(7);
+  pending = detail;
+  if (scheduled) return;
+  scheduled = true;
   requestAnimationFrame(() => {
-    if (!panel.isConnected) return;
-    host.classList.remove('collapsed');
-    if (document.body.classList.contains('world-phone-ready') && !document.body.classList.contains('phone-insights-open') && matchMedia('(max-width:900px), (max-width:980px) and (max-height:520px)').matches) document.getElementById('btn-toggle-panel')?.click();
-    host.scrollTop = 0;
+    scheduled = false;
+    const {key, name, reader} = pending;
+    if (reader && !reader.isConnected) return;
+    showCharacter(key, name, reader);
   });
 }
+window.addEventListener('ok:selection', event => schedule(event.detail));
+let lang = document.documentElement.lang;
 new MutationObserver(() => {
-  if (focus && !focus.reader) showCharacter(focus.key, focus.name);
-}).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  if (lang === document.documentElement.lang) return;
+  lang = document.documentElement.lang;
+  if (!scheduled && focus && !focus.reader) schedule(focus);
+}).observe(document.documentElement, {attributeFilter:['lang']});
