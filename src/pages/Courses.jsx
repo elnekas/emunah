@@ -1,7 +1,7 @@
 import {olamKatanHref} from '@/lib/olam-katan-link.js';
 import {sourceEditPlayback} from '@/data/source-edit-playback.js';
 import React,{useEffect,useMemo,useState} from 'react';
-import {Link,useParams,useSearchParams} from 'react-router-dom';
+import {Link,useLocation,useParams,useSearchParams} from 'react-router-dom';
 import {ArrowRight,BookOpen,CalendarDays,Compass,ExternalLink} from 'lucide-react';
 import Topbar from '@/components/Topbar';
 import LessonWatch from '@/components/lesson/LessonWatch';
@@ -9,6 +9,7 @@ import SourceWatch from '@/components/home/SourceWatch';
 import {base44} from '@/api/base44Client';
 import {courses,coursePath,courseDiagram,courseScene,courseWatchRows} from '@/lib/study-courses.js';
 import {citationsForRecording,torahTime} from '@/lib/torah-citations';
+import {ParshaStudyIndex,ParshaStudyLesson,parshaStudyEntry} from '@/components/lesson/ParshaStudy';
 import '@/styles/study-home.css';
 import '@/styles/study-courses.css';
 
@@ -40,6 +41,14 @@ function Catalogue(){
 }
 function CourseHome({course}){
   const [params]=useSearchParams(), olamLang=params.get('lang')||course.language;
+  const {hash}=useLocation();
+  useEffect(()=>{
+    if (course.id!=='inner-parsha') return;
+    if (!hash) { window.scrollTo(0,0); return; }
+    if (!/^#(?:libro-[a-z]+|lessons|classes|resources)$/.test(hash)) return;
+    const frame=requestAnimationFrame(()=>document.getElementById(hash.slice(1))?.scrollIntoView({block:'start'}));
+    return ()=>cancelAnimationFrame(frame);
+  },[course.id,hash]);
   const es=course.language==='es', t=(a,b)=>tr(es,a,b), base=coursePath(course.id);
   return <>
     <Link className="course-crumb" to="/courses">{t('All courses','Todos los cursos')}</Link>
@@ -58,7 +67,7 @@ function CourseHome({course}){
         <ol start={i*10+1}>{list.map(row=><li key={row.number}>{row.lesson?<Link to={coursePath(course.id,row.lesson)}>{row.title}</Link>:row.title}<span>{row.lesson?'Read & watch':row.identified?'Recording identified':'Planned'}</span></li>)}</ol>
       </details>)}</div></section>}
     <section id="lessons" className="course-section"><h2>{t('Lessons','Lecciones')}</h2>
-      {course.lessons.length?<div className="course-tiles">{course.lessons.map(lesson=><Link key={lesson.id} className="course-tile" to={coursePath(course.id,lesson.id)}>
+      {course.id==='inner-parsha'?<ParshaStudyIndex/>:course.lessons.length?<div className="course-tiles">{course.lessons.map(lesson=><Link key={lesson.id} className="course-tile" to={coursePath(course.id,lesson.id)}>
         <span>{t('Class','Clase')} {lead(lesson.number)}</span><h3>{lesson.title}</h3><p>{lesson.subtitle}</p><b>{t('Read & watch','Leer y ver')} <ArrowRight size={16}/></b></Link>)}</div>:<p>Las lecciones aparecerán a medida que se incorporen las clases en español.</p>}
     </section>
     <section id="classes" className="course-section"><h2>{t('Class recordings','Grabaciones de las clases')}</h2>
@@ -124,9 +133,9 @@ function CourseLesson({course,lesson}){
 }
 export default function Courses(){
   const {courseId,lessonId}=useParams();
-  const course=courses.find(c=>c.id===courseId), lesson=course?.lessons.find(l=>l.id===lessonId), lang=course?.language||'en';
-  useEffect(()=>{const old=document.title; document.title=(lesson?.title||course?.title||'Courses')+' · Emunah';return()=>{document.title=old}},[course,lesson]);
+  const course=courses.find(c=>c.id===courseId), lesson=course?.lessons.find(l=>l.id===lessonId), parsha=course?.id==='inner-parsha'&&lessonId?parshaStudyEntry(lessonId):null, lang=course?.language||'en';
+  useEffect(()=>{const old=document.title; document.title=(lesson?.title||parsha?.name||course?.title||'Courses')+' · Emunah';return()=>{document.title=old}},[course,lesson,parsha]);
   return <div className="study-shell" lang={lang}><Topbar forcedLanguage={lang}/><main className="study-main study-courses" id="study-main" tabIndex={-1}>
-    {courseId&&!course||lessonId&&!lesson?<><h1>{tr(lang==='es','Page not found','Página no encontrada')}</h1><Link to="/courses">{tr(lang==='es','All courses','Todos los cursos')}</Link></>:lesson?<CourseLesson key={lesson.id} course={course} lesson={lesson}/>:course?<CourseHome key={course.id} course={course}/>:<Catalogue/>}
+    {courseId&&!course||lessonId&&!lesson&&!parsha?<><h1>{tr(lang==='es','Page not found','Página no encontrada')}</h1><Link to="/courses">{tr(lang==='es','All courses','Todos los cursos')}</Link></>:lesson?<CourseLesson key={lesson.id} course={course} lesson={lesson}/>:parsha?<ParshaStudyLesson key={parsha.id} entry={parsha}/>:course?<CourseHome key={course.id} course={course}/>:<Catalogue/>}
   </main><footer className="study-footer" dir={lang==='he'?'rtl':undefined}><span>{lang==='he'?'אמונה':'Emunah'}</span><Link to="/courses">{lang==='he'?'כל הקורסים':tr(lang==='es','All courses','Todos los cursos')}</Link></footer></div>;
 }

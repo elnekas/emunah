@@ -1,0 +1,73 @@
+.parsha-index {--parsha-ink:hsl(var(--ig-tx));--parsha-line:hsl(var(--ig-bdr));--parsha-card:hsl(var(--ig-bg2));color:var(--parsha-ink)}
+.parsha-index>p {max-width:66ch;line-height:1.65;margin:.4rem 0 1.1rem}
+.parsha-book-links {display:flex;flex-wrap:wrap;gap:.45rem;margin:1.1rem 0 1.8rem}
+.parsha-book-links a {padding:.55rem .8rem;border:1px solid var(--parsha-line);background:var(--parsha-card);border-radius:999px;min-height:44px}
+.parsha-book-links a:hover {border-color:hsl(var(--gold))}
+.parsha-book {margin:1.5rem 0 2.25rem;scroll-margin-top:82px}
+.parsha-book h3 {display:flex;align-items:center;gap:.65rem;font:650 1.32rem/1.15 var(--font-heading,Georgia);margin:0 0 .75rem}
+.parsha-book h3 small {font:500 .84rem/1.2 var(--font-body,sans-serif);margin-left:.35rem;opacity:.8}
+.parsha-book ol {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:.58rem}
+.parsha-book li a {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.7rem;align-items:center;padding:.72rem .84rem;min-height:64px;border:1px solid var(--parsha-line);background:var(--parsha-card);border-radius:14px;line-height:1.24}
+.parsha-book li a:hover {border-color:#7b72a1;box-shadow:0 7px 22px -15px #242552}
+.parsha-book li strong,.parsha-book li small {display:block;overflow-wrap:anywhere}
+.parsha-book li small {font-size:.73rem;color:hsl(var(--ig-tx2));margin-top:.17rem}
+.parsha-card-num {display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#edf0f8;color:#383362;font:650 .75rem/1 var(--font-heading,Georgia)}
+.parsha-study {color:hsl(var(--ig-tx));overflow-wrap:break-word}
+.parsha-study :is(.ig-hero-wrap,.ig-content) {padding-inline:0}
+.parsha-study [id] {scroll-margin-top:84px}
+.parsha-back {display:flex;flex-wrap:wrap;gap:.42rem 1rem;align-items:center;max-width:1080px;margin:auto;font-size:.82rem;color:hsl(var(--ig-tx2))}
+.parsha-back a {display:inline-flex;align-items:center;gap:.35rem;margin:0}
+.parsha-study .ig-hero-l {padding:clamp(22px,4.7vw,54px)}
+.parsha-study .ig-hero-title bdi {display:inline-block;font-size:.66em;font-weight:500;opacity:.82;margin-inline-start:.26em}
+.parsha-study .ig-hero-sub {margin:.1rem 0 .45rem}
+.parsha-study .ig-hero-cq {max-width:68ch}
+.parsha-state {max-width:1080px;margin:22px auto 50px}
+.parsha-view-switch {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;margin:0 0 .9rem;color:hsl(var(--ig-tx2));font-size:.81rem}
+.parsha-view-switch>span {margin-right:.45rem;font-weight:650}
+.parsha-view-switch button {min-height:40px;padding:.42rem .8rem;border:1px solid hsl(var(--ig-bdr));border-radius:99px;background:hsl(var(--ig-bg2));color:hsl(var(--ig-tx));font-weight:650}
+.parsha-view-switch button[aria-pressed=true] {background:#3f3a65;color:white;border-color:#3f3a65}
+.parsha-study :is(.section-header,.section-title) {margin-top:0}
+.parsha-study .section-header {align-items:center}
+.parsha-context-grid,.parsha-layers {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.72rem,2.8vw,1.75rem)}
+.parsha-context-grid h3,.parsha-layers h3,.parsha-deep h3 {font:700 .88rem/1.32 var(--font-body,sans-serif);margin:0 0 .34rem}
+.parsha-study :is(.parsha-context-grid,.parsha-layers,.parsha-deep,.parsha-book-note) p {font-size:clamp(.89rem,1.45vw,.99rem);line-height:1.65;color:hsl(var(--ig-tx2));margin:0 0 .72rem;max-width:74ch}
+.parsha-book-note,.parsha-source-list,.parsha-deep>details {margin-top:.8rem;border-top:1px solid hsl(var(--ig-bdr));padding-top:.48rem}
+.parsha-study summary {cursor:pointer;color:hsl(var(--ig-tx));padding-block:.28rem;font-size:.85rem;font-weight:670}
+.parsha-study details p {margin-top:.4rem}
+.parsha-study summary small {font-weight:500}
+.parsha-source-list ul {margin:.35rem 0 .25rem;padding-inline-start:1.25rem;font-size:.79rem;line-height:1.47}
+.parsha-source-list li {margin-bottom:.3rem}
+.parsha-study a:not(.ig-nav-btn) {text-decoration:underline;text-underline-offset:.16em}
+.parsha-reading-layout {display:grid;grid-template-columns:minmax(130px,165px) minmax(0,1fr);gap:clamp(.7rem,2.8vw,1.65rem);align-items:start}
+.parsha-toc {position:sticky;top:70px;min-width:0;border:1px solid hsl(var(--ig-bdr));border-radius:14px;padding:.72rem .75rem;background:hsl(var(--ig-bg2))}
+.parsha-toc h2 {font:650 .98rem/1.2 var(--font-heading,Georgia);margin:0 0 .45rem}
+.parsha-toc ol {list-style:none;display:grid;gap:.1rem;padding:0;margin:.2rem 0}
+.parsha-toc a {display:flex;align-items:center;gap:.46rem;padding:.3rem .18rem;min-height:32px;font-size:.76rem;color:hsl(var(--ig-tx2));text-decoration:none!important}
+.parsha-toc a:hover {color:#2f3a73;text-decoration:underline!important}
+.parsha-toc a span {font-weight:700;color:#3b4c80;display:grid;place-items:center;min-width:1.37rem;height:1.37rem;border-radius:6px;background:#edf0fb}
+.parsha-step {font-size:.71rem;letter-spacing:.09em;text-transform:uppercase;font-weight:720;color:hsl(var(--ig-tx3));margin:0 0 .15rem}
+.parsha-range-note {font-size:.83rem;line-height:1.45;color:hsl(var(--ig-tx2));padding:.5rem .65rem;border-radius:8px;background:#f6f0f8;margin-bottom:.9rem}
+.parsha-layers {gap:.62rem}
+.parsha-layers>div {padding:.8rem .9rem;border:1px solid hsl(var(--ig-bdr));border-radius:12px}
+.parsha-layers>div:first-child {background:#f1f5fb}
+.parsha-layers>div:last-child {background:#f8f2fa}
+.parsha-layers h3 span {display:inline-block;border-radius:50%;background:#3978a0;width:.48rem;height:.48rem;margin-right:.35rem;vertical-align:.13em}
+.parsha-layers>div:last-child h3 span {background:#8961a2}
+.parsha-layers h3 small {display:block;font-size:.73rem;font-weight:500;color:hsl(var(--ig-tx2));margin:.2rem 0 .28rem}
+.parsha-note-jumps {display:flex;flex-wrap:wrap;gap:.5rem;margin:.65rem 0;font-size:.8rem}
+.parsha-deep details>div {margin-top:.72rem;padding-inline-start:.65rem;border-inline-start:2px solid hsl(var(--ig-bdr))}
+.parsha-editorial {font-size:.8rem;color:hsl(var(--ig-tx2));margin:1rem 0}
+.parsha-study .parsha-pager {gap:.4rem;flex-wrap:wrap}
+.parsha-pager .ig-nav-btn {display:inline-flex;align-items:center;gap:.38rem}
+@media(max-width:720px){
+  .parsha-context-grid,.parsha-layers,.parsha-reading-layout {grid-template-columns:1fr}
+  .parsha-toc {position:static;margin-bottom:.35rem}
+  .parsha-toc ol {display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:.16rem}
+  .parsha-toc a {min-height:40px}
+}
+@media(max-width:370px){
+  .parsha-study .section {padding-inline:14px}
+  .parsha-study .section-header {gap:.65rem}
+  .parsha-study .section-num {width:36px;height:36px;font-size:18px}
+  .parsha-study .ig-nav-btn {font-size:.78rem;padding:.43rem .68rem}
+}
