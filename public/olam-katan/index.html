@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-ok-screen="gate">
+<head><script>(()=>{const p=new URLSearchParams(location.search);if(p.get("inside")==="1"||(p.has("entry")&&p.has("atlas")))document.documentElement.dataset.okScreen="boot"})()</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Olam Katan · The Torah in three dimensions</title>
+  <link rel="stylesheet" href="./runtime/world.css" />
+  
+<link rel="stylesheet" href="./runtime/welcome.css"><meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
+<body><section id="ok-gate" aria-labelledby="ok-title">
+  <div class="ok-horizon" aria-hidden="true"></div>
+  <div class="ok-shell">
+    <nav class="ok-meta"><a data-ok="course" class="ok-course" href="/courses/inner-parsha"></a><label><span data-ok="language"></span><select id="ok-locale"><option lang="en" value="en">English</option><option lang="es" value="es">Español</option><option lang="he" value="he">עברית</option></select></label></nav>
+    <main class="ok-center">
+      <div class="ok-seal" aria-hidden="true"><i></i><b>✧</b></div>
+      <h1 id="ok-title" data-ok="title">Olam Katan</h1>
+      <figure><blockquote lang="he" dir="rtl">אסתכל בה באורייתא, וברא עלמא</blockquote><figcaption><span data-ok="q1"></span> <a data-ok="s1" href="https://www.sefaria.org/Zohar,_Terumah.61.635" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
+      <div class="ok-rule" aria-hidden="true"><i></i>✦<i></i></div>
+      <figure><blockquote lang="he" dir="rtl">אדם הוא עולם קטן</blockquote><figcaption><span data-ok="q2"></span> <a data-ok="s2" href="https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.3.3" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
+      <div class="ok-actions"><button id="ok-enter" type="button"><span data-ok="enter"></span><span class="ok-arrow" aria-hidden="true">→</span></button><button id="ok-music" type="button"></button></div>
+    </main><div class="ok-base" aria-hidden="true">✦</div>
+  </div>
+</section>
+
+  <div id="canvas-root" aria-label="Interactive 3D Microcosmic Torah World"></div>
+
+  
+  <div id="adam-labels-layer" class="overlay-layer" aria-label="Adam Hemispheres and Migrating Cast">
+    <div id="hemi-katnut" class="hemisphere-badge hemi-katnut">
+      <span class="hemi-icon">☾</span>
+      <div>
+        <div class="hemi-title">KATNUT &amp; HESTER PANIM</div>
+        <div class="hemi-sub">Contraction · Concealment · Shadow</div>
+      </div>
+    </div>
+    <div id="hemi-gadlut" class="hemisphere-badge hemi-gadlut">
+      <span class="hemi-icon">✦</span>
+      <div>
+        <div class="hemi-title">GADLUT &amp; GILUY</div>
+        <div class="hemi-sub">Expansion · Revelation · Clarity</div>
+      </div>
+    </div>
+    <div id="adam-cast-container"></div>
+  </div>
+
+  
+  <div id="cosmos-labels-layer" class="overlay-layer" aria-label="Parshiot in the Olam world"></div>
+
+  
+  <div id="neighbor-labels-layer" class="overlay-layer" aria-label="Neighboring Parsha Stages"></div>
+  <div id="aliyah-labels-layer" class="overlay-layer" aria-label="Aliyah Main Event Titles on Stage"></div>
+  <div id="character-labels-layer" class="overlay-layer" aria-label="Characters in Scene"></div>
+
+  
+  <div id="rel-labels-layer" class="overlay-layer" aria-label="Related Elements Orbiting Character"></div>
+
+  
+  <div id="world-tooltip" class="world-tooltip" aria-hidden="true"></div>
+
+  
+  <header class="top-hud">
+    <div class="brand">
+      <span class="brand-emblem" aria-hidden="true">◈</span>
+      <div>
+        <div class="brand-title">OLAM KATAN</div>
+        <div class="brand-sub">Adam ↔ Olam ↔ Narrative · 54 Parshiot · 378 Aliyot</div>
+      </div>
+    </div>
+
+    <div id="level-hint-pill" class="level-hint-pill">
+      <span class="hint-dot"></span>
+      <span id="level-hint-text">Level 1 · Adam View — Click any faculty or double-click to dive into its Torah stage</span>
+    </div>
+
+    <div class="top-actions">
+      <button type="button" id="btn-gaps-hub" class="ghost-btn gold-accent">✦ 10 Anchor Portals</button>
+      <button type="button" id="btn-toggle-panel" class="ghost-btn" title="Toggle Insights Panel">Insights</button>
+      <button type="button" id="btn-mute" class="icon-btn" title="Toggle Harmonic Audio" aria-label="Toggle Harmonic Audio">♪</button>
+      <a id="atlas-reader-link" class="ghost-btn hidden" href="?atlas=reader" aria-label="Open reading view">Read</a>
+    </div>
+  </header>
+
+  
+  <aside id="zoom-panel" class="zoom-panel" aria-label="Dynamic Zoom Level Controls">
+    <div class="zoom-panel-title">ZOOM DEPTH</div>
+    <button type="button" id="btn-zoom-out" class="zoom-step-btn" title="Zoom Out One Level (−)">− Out</button>
+
+    <div class="zoom-levels-stack">
+      <button type="button" class="zoom-level-btn active" data-zoom-level="adam">
+        <span class="zl-num">1</span>
+        <span class="zl-copy">
+          <strong>ADAM</strong>
+          <small>Soul Microcosm</small>
+        </span>
+      </button>
+      <div class="zoom-connector"></div>
+      <button type="button" class="zoom-level-btn" data-zoom-level="olam">
+        <span class="zl-num">2</span>
+        <span class="zl-copy">
+          <strong>OLAM</strong>
+          <small>54 Parsha stages</small>
+        </span>
+      </button>
+      <div class="zoom-connector"></div>
+      <button type="button" class="zoom-level-btn" data-zoom-level="stage">
+        <span class="zl-num">3</span>
+        <span class="zl-copy">
+          <strong id="zl-deep-label">STAGE</strong>
+          <small id="zl-deep-sub">Aliyot &amp; Hero</small>
+        </span>
+      </button>
+    </div>
+
+    <button type="button" id="btn-zoom-in" class="zoom-step-btn" title="Zoom In One Level (+)">+ Dive</button>
+
+    
+    <div id="adam-zoom-extras" class="zoom-extras">
+      <label class="all-cast-toggle" title="Toggle between Timeline-Migrating Cast and Whole Cast at Once">
+        <input type="checkbox" id="chk-all-cast" />
+        <span>Show All Cast</span>
+      </label>
+      <div class="tier-quick-pills">
+        <button type="button" class="tier-qbtn" data-tier="moach"><span class="tier-dot moach"></span>Moach</button>
+        <button type="button" class="tier-qbtn" data-tier="lev"><span class="tier-dot lev"></span>Lev</button>
+        <button type="button" class="tier-qbtn" data-tier="kaved"><span class="tier-dot kaved"></span>Kaved</button>
+      </div>
+    </div>
+  </aside>
+
+  
+  <section id="cosmos-bar" class="cosmos-bar hidden" aria-label="Olam book and topic filters">
+    <div class="cosmos-bar-top">
+      <div class="cosmos-book-tabs" id="cosmos-book-tabs" aria-label="Zoom to Book Sector"></div>
+      <label class="toggle-chip">
+        <input type="checkbox" id="chk-doubled" />
+        <span>7 Doubled Bridges</span>
+      </label>
+    </div>
+    <div id="tag-filter-row" class="tag-filter-row"></div>
+  </section>
+
+  
+  <aside id="inspector-panel" class="inspector-panel" aria-label="Context Insights Side Panel">
+    
+    <div id="inspector-adam-view" class="inspector-mode-shell">
+      <div class="inspector-header">
+        <div class="parsha-meta-row">
+          <span id="adam-ins-kicker" class="book-badge">Level 1 · Adam Olam Katan</span>
+          <span id="adam-ins-badge" class="verse-range">Developmental Stage</span>
+        </div>
+        <div class="parsha-title-row">
+          <h1 id="adam-ins-title" class="parsha-title">1. Bereshit</h1>
+          <span id="adam-ins-hebrew" class="parsha-hebrew" lang="he" dir="rtl">בְּרֵאשִׁית</span>
+        </div>
+        <p id="adam-ins-subtitle" class="parsha-theme"></p>
+      </div>
+      <div class="inspector-body" id="adam-ins-body"></div>
+    </div>
+
+    
+    <div id="inspector-olam-view" class="inspector-mode-shell hidden">
+      <div class="inspector-header">
+        <div class="parsha-meta-row">
+          <span id="olam-ins-book" class="book-badge">Level 2 · Olam</span>
+          <span id="olam-ins-ref" class="verse-range">Gen 1:1–6:8</span>
+        </div>
+        <div class="parsha-title-row">
+          <h1 id="olam-ins-title" class="parsha-title">1. Bereshit</h1>
+          <span id="olam-ins-hebrew" class="parsha-hebrew" lang="he" dir="rtl">בְּרֵאשִׁית</span>
+        </div>
+      </div>
+      <div class="inspector-body" id="olam-ins-body"></div>
+    </div>
+
+    
+    <div id="inspector-story-view" class="inspector-mode-shell hidden">
+      <div class="inspector-header">
+        <div class="parsha-meta-row">
+          <span id="ins-book-badge" class="book-badge">Bereishit</span>
+          <span id="ins-verse-range" class="verse-range">Gen 1:1–6:8 · 146 verses</span>
+        </div>
+        <div class="parsha-title-row">
+          <h1 id="ins-parsha-name" class="parsha-title">1. Bereshit</h1>
+          <span id="ins-parsha-hebrew" class="parsha-hebrew" lang="he" dir="rtl">בְּרֵאשִׁית</span>
+        </div>
+        <p id="ins-parsha-theme" class="parsha-theme"></p>
+        <div id="ins-variant-note" class="variant-note hidden"></div>
+      </div>
+
+      <div class="depth-tabs" role="tablist" aria-label="Parallel Levels of Depth">
+        <button type="button" role="tab" class="depth-tab" data-depth="pshat">Pshat</button>
+        <button type="button" role="tab" class="depth-tab active" data-depth="dual">Dual-Layer</button>
+        <button type="button" role="tab" class="depth-tab" data-depth="olamKatan">Olam Katan</button>
+      </div>
+
+      <div class="aliyah-banner">
+        <div>
+          <span id="ins-aliyah-title" class="aliyah-title">Aliyah 1</span>
+          <span id="ins-aliyah-verses" class="aliyah-verses">1:1–2:3</span>
+        </div>
+        <span id="ins-tier-pill" class="tier-pill tier-moach">Moach / Neshama</span>
+      </div>
+
+      <div class="inspector-body">
+        <section id="sec-parsha-decoder" class="depth-card decoder-card">
+          <div class="card-label">Olam Katan Parsha Decoder</div>
+          <div id="ins-decoder-stage" class="decoder-stage"></div>
+          <div id="ins-decoder-inquiry" class="decoder-inquiry"></div>
+        </section>
+
+        <section id="sec-characters" class="depth-card char-strip-card">
+          <div class="card-label">Characters &amp; Elements on Stage · Click Insight · Double-Click Hero</div>
+          <div id="ins-characters" class="char-pills-row"></div>
+          <div id="ins-stage-props" class="char-pills-row" style="margin-top:6px"></div>
+        </section>
+
+        <section id="sec-pshat" class="depth-card pshat-card">
+          <div class="card-label">Layer I · Pshat (Literal Narrative &amp; Vessels)</div>
+          <p id="ins-pshat-text"></p>
+        </section>
+
+        <section id="sec-olam" class="depth-card olam-card">
+          <div class="card-label">Layer II · Olam Katan (Inner-Psyche Blueprint)</div>
+          <p id="ins-olam-text"></p>
+          <div class="psyche-grid">
+            <div class="psyche-cell">
+              <span class="psyche-k">Animal Motor</span>
+              <span id="ins-motor" class="psyche-v"></span>
+            </div>
+            <div class="psyche-cell">
+              <span class="psyche-k">Core Need</span>
+              <span id="ins-need" class="psyche-v"></span>
+            </div>
+            <div class="psyche-cell full">
+              <span class="psyche-k">Developmental Phase</span>
+              <span id="ins-phase" class="psyche-v"></span>
+            </div>
+          </div>
+          <div id="ins-tags" class="ins-tags"></div>
+        </section>
+
+        <details id="sec-sources" class="source-drawer">
+          <summary>Layer III · Primary Source Drawer (<span id="ins-source-count">0</span> citations)</summary>
+          <div id="ins-source-list" class="source-list"></div>
+        </details>
+
+        <div id="sec-gap-cta" class="gap-cta hidden">
+          <div class="gap-cta-badge">✦ In focus</div>
+          <div id="gap-cta-title" class="gap-cta-title"></div>
+          <div class="gap-cta-actions">
+            <button type="button" id="btn-open-gap" class="gold-btn">Enter Deep-Dive Chamber →</button>
+            <button type="button" id="btn-open-gap-2" class="gold-btn hidden">Enter Second Portal →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="inspector-archetype-view" class="inspector-mode-shell hidden">
+      <div class="inspector-header">
+        <div class="parsha-meta-row">
+          <button type="button" id="btn-back-to-story" class="back-chip">← Back to Stage</button>
+          <span id="arch-ins-tier" class="tier-pill tier-moach">Moach / Neshama</span>
+        </div>
+        <div class="hero-header-with-art">
+          <img id="arch-ins-portrait" class="hero-ins-portrait" src="./assets/cast/moshe_elder.png" alt="Character Portrait" />
+          <div style="flex:1;min-width:0">
+            <div class="parsha-title-row">
+              <h1 id="arch-ins-title" class="parsha-title">Moshe Rabbeinu</h1>
+              <span id="arch-ins-hebrew" class="parsha-hebrew" lang="he" dir="rtl">מֹשֶׁה</span>
+            </div>
+            <div id="arch-ins-anchor" class="verse-range">Primary Pshat Anchor: Ex 2–Deut 34</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="inspector-body">
+        
+        <section id="char-rel-card" class="depth-card rel-bridge-card hidden">
+          <div class="rel-card-top">
+            <span class="card-label" id="char-rel-kicker">Relational Bridge</span>
+            <button type="button" id="btn-rel-clear" class="mini-x-btn" title="Dismiss relation">✕</button>
+          </div>
+          <div class="rel-title-row">
+            <img id="char-rel-portrait" class="rel-ins-portrait hidden" src="" alt="" />
+            <h3 id="char-rel-title" class="rel-card-title"></h3>
+          </div>
+          <div class="rel-split">
+            <div class="rel-col">
+              <span class="psyche-k">Simple Narrative (Pshat)</span>
+              <p id="char-rel-pshat"></p>
+            </div>
+            <div class="rel-col rel-olam">
+              <span class="psyche-k">Inner Personal (Olam Katan)</span>
+              <p id="char-rel-olam"></p>
+            </div>
+          </div>
+          <button type="button" id="btn-rel-shift" class="gold-btn" style="margin-top:8px;width:100%">Double-Click or Press: Shift Perspective Here →</button>
+        </section>
+
+        <section class="depth-card olam-card">
+          <div class="card-label">Inner Koach HaNefesh · Part of You Represented</div>
+          <p id="arch-ins-part-of-me"></p>
+        </section>
+
+        <section class="depth-card">
+          <div class="card-label">Simple Narrative &amp; Character Trajectory Arc</div>
+          <div id="arch-ins-trajectory" class="trajectory-list"></div>
+        </section>
+
+        <section class="depth-card">
+          <div class="card-label">Personal Life Challenges Where This Archetype Awakens</div>
+          <ul id="arch-ins-challenges" class="challenge-list"></ul>
+        </section>
+
+        <div class="polarity-grid">
+          <div class="polarity-box shadow-box">
+            <span class="psyche-k">Katnut / Hester Panim</span>
+            <p id="arch-ins-shadow"></p>
+          </div>
+          <div class="polarity-box light-box">
+            <span class="psyche-k">Gadlut / Giluy</span>
+            <p id="arch-ins-rectified"></p>
+          </div>
+        </div>
+
+        <section class="depth-card practice-card">
+          <div class="card-label">Grounding Practice</div>
+          <p id="arch-ins-practice"></p>
+        </section>
+
+        <details class="source-drawer">
+          <summary>Sources cited in this reading</summary>
+          <p id="arch-ins-sources" style="margin:8px 0 0;font-size:12px;line-height:1.5;color:#e6dcc4"></p>
+        </details>
+
+        <div class="arch-footer-actions">
+          <button type="button" id="btn-arch-center-stage" class="gold-btn">✦ Enter Character Center-Stage</button>
+          <button type="button" id="btn-arch-fly-setting" class="ghost-btn">Visit Base Parsha →</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  
+  
+  
+
+  
+  <footer id="macro-timeline-dock" class="macro-timeline-dock" aria-label="54-Parsha Developmental Timeline">
+    <div class="timeline-top">
+      <button type="button" id="btn-timeline-play" class="play-btn" title="Play/Pause 54-Parsha Journey">▶ Play</button>
+      <div class="timeline-stage-readout">
+        <strong id="tl-parsha-label">1. Bereshit (בְּרֵאשִׁית)</strong>
+        <span id="tl-state-label">Genesis &amp; First Concealment</span>
+      </div>
+      <div class="state-meters" id="tl-meters-wrap">
+        <div class="meter-item">
+          <span class="meter-labels"><span>☾ Hester</span><strong id="tl-hester-val">72%</strong><span>Giluy ✦</span></span>
+          <div class="meter-track"><div id="tl-hester-fill" class="meter-fill giluy-fill" style="width:72%"></div></div>
+        </div>
+        <div class="meter-item">
+          <span class="meter-labels"><span>☾ Katnut</span><strong id="tl-gadlus-val">58%</strong><span>Gadlut ✦</span></span>
+          <div class="meter-track"><div id="tl-gadlus-fill" class="meter-fill gadlus-fill" style="width:58%"></div></div>
+        </div>
+      </div>
+      <button type="button" id="btn-tl-dive" class="gold-btn">Dive Into Olam →</button>
+    </div>
+    <div class="timeline-scrubber-row">
+      <input type="range" id="macro-timeline-slider" min="1" max="54" value="1" step="1" aria-label="Scrub Torah Timeline from Parsha 1 to 54" />
+      <div class="timeline-book-marks">
+        <span>1 · Bereishit</span>
+        <span>13 · Shemot</span>
+        <span>24 · Vayikra</span>
+        <span>34 · Bamidbar</span>
+        <span>44 · Devarim</span>
+        <span>54 · Simchat Torah</span>
+      </div>
+    </div>
+  </footer>
+
+  
+  <footer id="stage-dock" class="stage-dock hidden" aria-label="Parsha Stage & Aliyah Timeline">
+    <div class="dock-row nav-row">
+      <div class="book-pills" id="book-pills" aria-label="Five Books of the Torah"></div>
+      <div class="parsha-picker">
+        <button type="button" id="btn-prev-parsha" class="step-btn" title="Previous Parsha" aria-label="Previous Parsha">←</button>
+        <select id="parsha-select" aria-label="Select Parsha"></select>
+        <button type="button" id="btn-next-parsha" class="step-btn" title="Next Parsha" aria-label="Next Parsha">→</button>
+      </div>
+      <div class="aliyah-scrubber-inline">
+        <span class="scrub-tag">Scrub Aliyot</span>
+        <input type="range" id="aliyah-slider" min="0" max="6" value="0" step="1" aria-label="Scrub Aliyot 1 to 7" />
+      </div>
+    </div>
+    <div class="dock-row aliyot-row" id="aliyot-steps" aria-label="Seven Conceptually Titled Aliyot"></div>
+  </footer>
+
+  
+  <footer id="character-timeline-dock" class="macro-timeline-dock hidden" aria-label="Character Arc Timeline">
+    <div class="timeline-top">
+      <button type="button" id="btn-char-return-stage" class="ghost-btn">← Return to Parsha Stage</button>
+      <div class="timeline-stage-readout">
+        <strong id="char-tl-hero">Moshe Rabbeinu · Character Arc</strong>
+        <span id="char-tl-beat">Scrub to trace transformation across the Chumash</span>
+      </div>
+      <button type="button" id="btn-char-zoom-adam" class="ghost-btn gold-accent">↑ Zoom Out to Adam</button>
+    </div>
+    <div class="char-arc-scrubber">
+      <input type="range" id="char-arc-slider" min="0" max="3" value="0" step="1" aria-label="Scrub Character Arc" />
+      <div id="char-arc-stops" class="char-arc-stops"></div>
+    </div>
+  </footer>
+
+  
+  <dialog id="gap-dialog" class="sacred-dialog" closedby="any" aria-labelledby="gap-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-top">
+        <div>
+          <div id="gap-dialog-kicker" class="dialog-kicker">Anchor Module #1</div>
+          <h1 id="gap-dialog-title" class="dialog-title">Gan Eden’s Garments and Exile After Ayeka</h1>
+          <div id="gap-dialog-loc" class="dialog-loc"></div>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="close-btn" aria-label="Close Deep-Dive Modal">✕</button>
+        </form>
+      </div>
+
+      <div id="gap-nav-pills" class="gap-nav-pills" aria-label="All 10 Anchor Modules"></div>
+
+      <div class="dialog-content">
+        <div class="dialog-block">
+          <h3>Pshat Precision</h3>
+          <p id="gap-pshat"></p>
+        </div>
+        <div class="dialog-block">
+          <h3>Sources cited</h3>
+          <p id="gap-sources"></p>
+        </div>
+        <div class="dialog-block synthesis-block">
+          <h3>Olam Katan Synthesis</h3>
+          <p id="gap-synthesis"></p>
+        </div>
+        <div class="dialog-block reflection-block">
+          <h3>Contemplative Paradigm Shift</h3>
+          <p id="gap-reflection"></p>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button type="button" id="btn-gap-visit" class="primary-btn">Visit This Aliyah in 3D →</button>
+        <form method="dialog">
+          <button type="submit" class="ghost-btn">Return to World</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./runtime/open.js"></script>
+</body>
+</html>

@@ -1,3 +1,4 @@
+import {olamKatanHref} from '@/lib/olam-katan-link.js';
 import {sourceEditPlayback} from '@/data/source-edit-playback.js';
 import React,{useEffect,useMemo,useState} from 'react';
 import {Link,useParams,useSearchParams} from 'react-router-dom';
@@ -38,11 +39,13 @@ function Catalogue(){
   </>;
 }
 function CourseHome({course}){
+  const [params]=useSearchParams(), olamLang=params.get('lang')||course.language;
   const es=course.language==='es', t=(a,b)=>tr(es,a,b), base=coursePath(course.id);
   return <>
     <Link className="course-crumb" to="/courses">{t('All courses','Todos los cursos')}</Link>
     <header className="course-heading" data-theme={course.theme}><div><span className="course-overline">{course.label} · {t('English','Español')}</span><h1>{course.title}</h1><p>{course.description}</p>
       <nav className="course-pills" aria-label={t('Course sections','Secciones del curso')}>
+        {course.id==='inner-parsha'&&<a href={olamKatanHref(olamLang)}>{olamLang==='he'?'עולם קטן':'Olam Katan'}</a>}
         <a href="#lessons">{t('Lessons','Lecciones')}</a>
         <a href="#classes">{t('Class recordings','Grabaciones')}</a><a href="#resources">{t('Resources','Recursos')}</a>
       </nav></div>
