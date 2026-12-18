@@ -369,7 +369,7 @@ body.is-sizing, body.is-sizing * { user-select: none!important; -webkit-user-sel
   body.world-phone-ready:has(#canvas-root) { --edge: 10px; row-gap: 7px; }
   .world-phone-ready :is(.macro-timeline-dock,.stage-dock) { display:none; }
   .world-phone-ready:not(.phone-insights-open) .insights-float { display:none; }
-  body.world-phone-ready:not(.phone-insights-open) { column-gap:0; }
+  body.world-phone-ready:has(#canvas-root):not(.phone-insights-open) { column-gap:0; }
   .world-phone-ready #phone-follow-hero:not([hidden]) { display: block; }
   .phone-route { display: contents; }
   .phone-title, .phone-back[disabled] { display:none; }
@@ -378,11 +378,11 @@ body.is-sizing, body.is-sizing * { user-select: none!important; -webkit-user-sel
   .phone-caption { display:contents; }
   .phone-count { color:var(--muted); font-size:12px; font-variant-numeric: tabular-nums; }
   .phone-meter { display:none; margin:0; }
-  .phone-transport[data-mode="stage"] .phone-meter { display:block; grid-column:1/-1; padding:4px 0 0; font-size:13px; line-height:1.25; font-weight:550; }
+  .phone-transport[data-mode="stage"] .phone-meter { display:block; grid-column:1/-1; grid-row:1; padding:4px 0 0; font-size:13px; line-height:1.25; font-weight:550; }
   .phone-route-actions { display:grid; grid-column:1/-1; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px; border-top:1px solid var(--line); padding-top:3px; }
   .phone-route-actions select { width:100%; font-size:16px; }
   .phone-route-actions button { color:var(--blue); font-size:13px; background:var(--soft); }
-  .phone-transport input[type=range] { height:34px; }
+  .world-phone-ready .phone-transport input[type=range] { height:36px; }
   #cosmos-bar { max-width:100%; gap:3px; }
   #cosmos-bar .toggle-chip { display:none; }
   #cosmos-bar select { flex:1; min-width:0; }
@@ -419,7 +419,7 @@ body.is-sizing, body.is-sizing * { user-select: none!important; -webkit-user-sel
   body.world-phone-ready:has(#canvas-root) { row-gap:5px; --edge:8px; }
   .top-hud :is(button,a,select),#cosmos-bar :is(button,select),.phone-transport :is(button,select) { min-height:32px; }
   .phone-transport { padding-block:2px; }
-  .phone-transport input[type=range] { height:28px; }
+  .world-phone-ready .phone-transport input[type=range] { height:28px; }
   .phone-route-actions { padding-top:1px; }
 }
 @media (prefers-reduced-transparency:reduce) {
