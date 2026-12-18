@@ -1,0 +1,1 @@
+{"kind": "emunah.parsha.atlas", "schema": 1, "revision": "sha256:7011fb203ba4481936820d5c0baf0fce2330e1f4b4ea7881eb0a04283e482fac", "locales": ["es", "en", "he"], "modes": {"reader": ["es", "en", "he"], "world": ["es", "en", "he"]}}

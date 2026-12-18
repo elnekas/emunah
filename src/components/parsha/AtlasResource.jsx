@@ -1,10 +1,15 @@
 import React,{useCallback,useEffect,useRef,useState} from 'react';
 import {useNavigate,useSearchParams} from 'react-router-dom';
-import {Volume2,VolumeX} from 'lucide-react';
+import {Compass,Volume2,VolumeX} from 'lucide-react';
 import AtlasGateway,{gateCopy} from './AtlasGateway';
 import AtlasCourseReader,{readerHref} from './AtlasCourseReader';
 import {atlasHref,readAtlasRelease} from '@/lib/parsha-atlas-release';
 const muteKey='emunah.parsha.musicMuted.v1';
+const worldLabel={
+ en:'Explore Bereshit and Lech Lecha in 3D',
+ es:'Explora Bereshit y Lej Lejá en 3D',
+ he:'סיור בתלת־ממד: בראשית ולך לך'
+};
 export default function AtlasResource({landing}){
  const navigate=useNavigate(),[q]=useSearchParams(),lang=['en','he'].includes(q.get('lang'))?q.get('lang'):'es',t=gateCopy[lang];
  const [full,setFull]=useState([]), [muted,setMuted]=useState(()=>{try{return localStorage.getItem(muteKey)==='1'}catch{return false}}),[playing,setPlaying]=useState(false);
@@ -18,5 +23,5 @@ export default function AtlasResource({landing}){
  const enter=()=>{if(!muted&&!began.current){began.current=true;start()}navigate(readerHref(lang,'bereshit'))};
  return <><audio ref={audio} src="/audio/olam-katan-entrance.mp3" preload="none" onEnded={()=>setPlaying(false)} onPause={()=>setPlaying(false)}/>
  {landing?<AtlasGateway lang={lang} enter={enter} audioControl={control}/>:<>
- <div lang={lang} dir={lang==='he'?'rtl':'ltr'} className="atlas-reader-music">{full.includes(lang)&&<><a className="atlas-music-control" href={atlasHref(lang,'reader')}>{lang==='he'?'כל רשומות האטלס':lang==='es'?'Todas las fichas del atlas':'All Atlas entries'}</a><a className="atlas-music-control" href={atlasHref(lang,'world')}>{lang==='he'?'לעולם התלת־ממדי':lang==='es'?'Explorar el mundo 3D':'Explore the 3D world'}</a></>}{control}</div><AtlasCourseReader/></>}</>;
+ <div lang={lang} dir={lang==='he'?'rtl':'ltr'} className="atlas-reader-music">{full.includes(lang)&&<a className="atlas-reader-world" href={atlasHref(lang,'world')}><Compass size={18} aria-hidden="true"/>{worldLabel[lang]}</a>}{control}</div><AtlasCourseReader/></>}</>;
 }
