@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">De una secuencia a un video</title><desc id="desc">Una secuencia ordenada de ceros y unos entra en un teléfono. Su pantalla muestra un video. Aparte, una silueta con líneas de eco introduce la comparación humana sin representar el pensamiento como código.</desc>
+<defs>
+ <radialGradient id="ground" cx=".4" cy=".47" r=".8"><stop stop-color="#284d4c"/><stop offset=".67" stop-color="#203333"/><stop offset="1" stop-color="#282725"/></radialGradient>
+ <linearGradient id="metal" x2=".78" y2=".82"><stop stop-color="#e2bd7d"/><stop offset=".26" stop-color="#66716a"/><stop offset=".55" stop-color="#cf9e62"/><stop offset="1" stop-color="#4f4940"/></linearGradient>
+ <linearGradient id="sun" x2=".25" y2="1"><stop stop-color="#6c9d9a"/><stop offset=".5" stop-color="#cdd2a7"/><stop offset="1" stop-color="#e3b77c"/></linearGradient>
+ <linearGradient id="person" x2="1" y2=".2"><stop stop-color="#647e72"/><stop offset=".55" stop-color="#3d5a52"/><stop offset="1" stop-color="#263c3b"/></linearGradient>
+ <linearGradient id="etched"><stop stop-color="#f4d8a7"/><stop offset=".56" stop-color="#cfaf76"/><stop offset="1" stop-color="#608778"/></linearGradient>
+ <pattern id="paper" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="6" r=".7" fill="#f6dfbe" opacity=".15"/><circle cx="10" cy="12" r=".65" fill="#15292b" opacity=".35"/></pattern>
+ <g id="zero"><rect x="1" y="1" width="12" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="3.5"/></g>
+ <g id="one"><path d="m1 7 6-6v20m-5 0h10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <path id="head" d="M609 393q16-23 24-48 7-19 6-39-7 2-16-1-7-5-9-18l-4-7 4-6-8-4 2-8-11-1q-4-1-1-6l14-21-2-6q-2-12 1-26 4-26 20-41 19-18 46-18 35-1 58 26 17 19 17 46 0 32-21 55-13 19-12 42 0 17 8 35 8 15 25 28-25 20-65 23-41 4-76-5Z"/>
+ <clipPath id="headClip"><use xlink:href="#head"/></clipPath>
+</defs>
+<rect width="800" height="500" rx="16" fill="url(#ground)"/><rect width="800" height="500" rx="16" fill="url(#paper)"/>
+<!-- A single engraved technical plate; a separate oval holds the human analogy. -->
+<rect x="13" y="13" width="774" height="474" rx="10" stroke="#ac986e" stroke-opacity=".36" fill="none"/>
+<path d="M35 54V35h19m692 0h19v19M35 446v19h19m692 0h19v-19" fill="none" stroke="#baaa85" stroke-width="2"/>
+<g fill="none"><ellipse cx="348" cy="259" rx="198" ry="180" stroke="#adc3a6" opacity=".12"/><path d="M144 342q70 90 183 93m-140-293q45-54 123-68" stroke="#c5ab7f" stroke-dasharray="2 7" stroke-width="2" opacity=".6"/></g>
+<!-- Binary notation reappears on the phone's exposed board, where the sequence becomes action. -->
+<g transform="translate(38 196)">
+ <path d="M0 12Q0 4 9 4h142l33 37-32 36H9Q0 77 0 69Z" fill="#142e31" stroke="#b7a67a" stroke-width="2"/>
+ <g color="#f5d7a1" transform="translate(13 30)"><use xlink:href="#one"/><use x="22" xlink:href="#zero"/><use x="45" xlink:href="#one"/><use x="67" xlink:href="#one"/><use x="89" xlink:href="#zero"/><use x="112" xlink:href="#one"/></g>
+ <g fill="#91aba1"><circle cx="15" cy="15" r="2"/><circle cx="15" cy="65" r="2"/></g>
+</g>
+<path d="M217 237h37l24 24h50" fill="none" stroke="#eac17e" stroke-width="4"/><path d="M219 247h31l24 24h53" fill="none" stroke="#819e91" stroke-width="2"/>
+<g transform="translate(301 68) rotate(-7 96 175)">
+ <ellipse cx="107" cy="355" rx="109" ry="15" fill="#121e21" opacity=".58"/>
+ <rect x="6" y="6" width="192" height="344" rx="27" fill="#313b36" stroke="#9e8e71" stroke-width="4"/>
+ <rect width="192" height="344" rx="25" fill="url(#metal)" stroke="#ead1a2" stroke-width="2"/>
+ <rect x="6" y="6" width="179" height="332" rx="22" fill="#182f32"/>
+ <path d="M14 35q0-14 14-14h137q13 0 13 15v153H14Z" fill="url(#sun)"/>
+ <circle cx="139" cy="64" r="18" fill="#fff0c0" opacity=".9"/>
+ <path d="m14 154 36-34 24 18 40-49 64 49v52H14Z" fill="#839c89"/>
+ <path d="m14 158 34-16 28 15 65-38 37 16v55H14Z" fill="#456b63"/>
+ <path d="m14 173 60-12 26 3 48-14 30 4v36H14Z" fill="#294e49"/>
+ <circle cx="94" cy="98" r="27" fill="#163435" fill-opacity=".83" stroke="#f8e8bc" stroke-width="2"/><path d="m87 85 21 13-21 13Z" fill="#fff0c9"/>
+ <path d="M28 178h134" stroke="#9eb5a2" stroke-width="3"/><path d="M28 178h51" stroke="#f8d395" stroke-width="4"/><circle cx="79" cy="178" r="3.5" fill="#fff0cf"/>
+ <path d="M12 199h168v110q0 15-12 16H26q-14 0-14-15Z" fill="#254a47"/>
+ <g fill="none" stroke="#c1ab78" stroke-width="2"><path d="M14 219h34l12 12h51m-97-3h30l12 13h55m-97-4h25l12 13h60m-97-5h18l13 15h65m10-50v-19m12 19v-19m12 19v-19m12 19v-19"/></g>
+ <rect x="104" y="213" width="55" height="59" rx="6" fill="#172e32" stroke="#ddb677" stroke-width="2"/>
+ <g transform="translate(109 232) scale(.48)" color="#f6dbaa"><use xlink:href="#one"/><use x="16" xlink:href="#zero"/><use x="32" xlink:href="#one"/><use x="48" xlink:href="#one"/><use x="64" xlink:href="#zero"/><use x="80" xlink:href="#one"/></g>
+ <g fill="none" stroke="#809d8c" stroke-width="2"><path d="M117 273v12l-18 18H58m67-30v15l-21 22H47m87-37v16l13 13h22"/><circle cx="54" cy="303" r="3"/><circle cx="44" cy="310" r="3"/></g>
+ <rect x="71" y="13" width="51" height="4" rx="2" fill="#7a9287"/><circle cx="151" cy="13" r="2" fill="#7a9287"/>
+</g>
+<!-- No connecting wire to the person: echo of structure, not a claim about biology. -->
+<ellipse cx="663" cy="256" rx="107" ry="151" stroke="#96a695" stroke-opacity=".4" stroke-dasharray="2 7" stroke-width="2" fill="none"/>
+<use xlink:href="#head" fill="url(#person)" stroke="url(#etched)" stroke-width="3"/>
+<g clip-path="url(#headClip)" fill="none" stroke="#a2b6a0"><path d="M620 340c47-15 77-42 90-81s17-67 67-92m-150 190c70-23 82-56 99-100s37-64 64-71m-158 190c63-9 92-59 117-109s39-53 60-60" stroke-width="2" opacity=".47"/><path d="M620 322c29-12 52-32 65-57s14-51 49-85" stroke="#efd4a0" stroke-width="3" opacity=".67"/></g>
+<path d="m611 228 8-3 7 3m-19 45 8 2m22 30q12-1 23-9" stroke="#b9b495" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M567 378q-21-14-29-35m38 42q-32-19-41-44" stroke="#bda579" fill="none" stroke-width="2" opacity=".62"/>
+</svg>
