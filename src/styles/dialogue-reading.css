@@ -1,0 +1,30 @@
+.okd-root {
+  --surface:#192220; --raised:#26312f; --rule:#ffffff24; --paper:#f5f7f4; --secondary:#c0cdc8; --sage:#b4e3ca; --deep:#12251c;
+  background:var(--surface);color:var(--paper);scrollbar-color:#61736b transparent;
+}
+.okd-root :is(.okd-chat-shell,.okd-inline-header,.okd-chat-header,.okd-chat-input-bar,.okd-grounding-drawer,.okd-invite-card,.okd-hall-banner) {background:var(--surface);border-color:var(--rule);box-shadow:none}
+.okd-root .okd-inline-header {padding:12px 16px;gap:10px}
+.okd-root .okd-inline-kicker {font-size:18px;font-weight:600;color:var(--paper);letter-spacing:-.02em;text-transform:none;white-space:normal;line-height:1.3}
+.okd-root :is(.okd-inline-kicker svg,.okd-auth-box>svg,.okd-markdown strong,.okd-chat-he) {color:var(--sage)}
+.okd-root .okd-inline-kicker svg {width:18px;height:18px;flex:none}
+.okd-root :is(.okd-btn-chip,.okd-inline-member-pill,.okd-starter-btn,.okd-textarea) {background:var(--raised);color:var(--paper);border:1px solid var(--rule);box-shadow:none;border-radius:10px;font-size:14px;padding:7px 11px}
+.okd-root .okd-btn-chip svg {width:16px;height:16px}
+.okd-root :is(.okd-inline-member-pill.active,.okd-starter-btn:hover,.okd-textarea:focus,.okd-btn-chip:hover) {border-color:var(--sage);box-shadow:none}
+.okd-root .okd-chat-messages {padding:16px;gap:16px;min-height:0;overflow-wrap:anywhere;overscroll-behavior:contain}
+.okd-root .okd-starters-grid {gap:10px}
+.okd-root .okd-starter-btn {padding:12px 14px;text-align:start;font-size:16px;line-height:1.45}
+.okd-root :is(.okd-starters-note,.okd-grounding-lead,.okd-grounding-sources,.okd-auth-box p,.okd-grounding-excerpt p) {font-size:15px;line-height:1.5;color:var(--secondary)}
+.okd-root .okd-auth-box h3 {font-size:21px;color:var(--paper)}
+.okd-root .okd-bubble {min-width:0;font-size:16px;line-height:1.6;border:0;color:var(--paper);border-radius:12px}
+.okd-root .okd-bubble.assistant {background:none;padding:0;flex:1;max-width:none}
+.okd-root .okd-bubble.user {background:#30473f;padding:10px 14px}
+.okd-root .okd-msg-avatar {background:var(--raised);color:var(--sage);border:none;width:28px;height:28px}
+.okd-root .okd-chat-input-bar {padding:12px 14px;gap:10px}
+.okd-root .okd-textarea {font-size:16px;line-height:1.45;min-height:46px;padding:10px 12px}
+.okd-root .okd-textarea::placeholder {color:var(--secondary)}
+.okd-root :is(.okd-send-btn,.okd-btn-primary) {background:var(--sage);color:var(--deep);border-radius:10px;box-shadow:none}
+.okd-root .okd-send-btn {width:46px;height:46px}
+@media(max-height:350px){
+  .okd-root .okd-inline-header {padding:6px 12px;max-height:26vh}
+  .okd-root .okd-chat-input-bar,.okd-root .okd-chat-messages {padding:8px 10px}
+}

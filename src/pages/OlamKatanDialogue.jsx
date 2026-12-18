@@ -11,6 +11,7 @@ import DialogueInvitation from '@/components/olam-katan/DialogueInvitation';
 import DialogueChat from '@/components/olam-katan/DialogueChat';
 import BeitMidrashHall from '@/components/olam-katan/BeitMidrashHall';
 import '@/styles/olam-katan-dialogue.css';
+import '@/styles/dialogue-reading.css';
 
 export default function OlamKatanDialogue() {
   const [params] = useSearchParams();
