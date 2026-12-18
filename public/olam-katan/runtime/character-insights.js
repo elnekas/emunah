@@ -4,6 +4,10 @@ let focus;
 export function showCharacter(key, name = '', reader = null) {
   const host = reader || document.getElementById('inspector-panel');
   if (!host) return;
+  if (!reader && !document.getElementById('inspector-archetype-view')?.classList.contains('hidden')) {
+    focus = null;
+    return;
+  }
   const [kind, id] = key.split(':');
   let panel = host.querySelector(':scope > .ok-inline-chat-panel');
   if (kind === 'parsha') portion = id;
@@ -56,5 +60,11 @@ let lang = document.documentElement.lang;
 new MutationObserver(() => {
   if (lang === document.documentElement.lang) return;
   lang = document.documentElement.lang;
+  const frame = document.getElementById('focused-character-chat');
+  if (frame?.getAttribute('src')) {
+    const url = new URL(frame.src);
+    url.searchParams.set('lang', lang);
+    frame.src = url.href;
+  }
   if (!scheduled && focus && !focus.reader) schedule(focus);
 }).observe(document.documentElement, {attributeFilter:['lang']});

@@ -44,6 +44,16 @@
   }
 }
 
+#inspector-archetype-view:not(.hidden) {
+  overflow-y: auto;
+  overflow-anchor: none;
+}
+#inspector-archetype-view > .inspector-body {
+  flex: none;
+  overflow: visible;
+}
+#focused-character-chat { height: clamp(215px, 40dvh, 340px); }
+
 .ok-inline-chat-iframe {
   width: 100%;
   height: clamp(230px, 44dvh, 360px);
