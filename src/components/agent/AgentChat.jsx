@@ -193,7 +193,7 @@ export default function AgentChat() {
               placeholder="Ask the agent to add a lesson, edit a course, import content…"
               rows={1}
               aria-label="Message the editorial assistant"
-              className="min-w-0 flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-[13px] focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
+              className="min-w-0 flex-1 resize-none rounded-md border border-border bg-background px-3 py-2 text-[13px] placeholder:text-[13px] focus:outline-none focus:ring-1 focus:ring-ring min-h-[40px] max-h-[200px]"
               style={{ fontFamily: 'var(--font-body)' }}
               disabled={sending}
             />

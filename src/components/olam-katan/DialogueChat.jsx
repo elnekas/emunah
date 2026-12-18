@@ -19,7 +19,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [sending, setSending] = useState(false);
-  const [authNeeded, setAuthNeeded] = useState(false);
+  const [authNeeded, setAuthNeeded] = useState(null);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
   const scrollRef = useRef(null);
@@ -39,7 +39,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   useEffect(() => {
     let active = true;
     base44.auth.isAuthenticated().then((authed) => {
-      if (active && !authed) setAuthNeeded(true);
+      if (active) setAuthNeeded(!authed);
     }).catch(() => {
       if (active) setAuthNeeded(true);
     });
@@ -105,7 +105,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
     } catch (e) {
       const msg = e?.message || 'Could not send message.';
-      if (/401|unauth|login/i.test(msg)) {
+      if (e?.status === 401 || /401|unauth|login/i.test(msg)) {
         setAuthNeeded(true);
       } else {
         setError(msg);
@@ -138,6 +138,10 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     }
     window.location.assign(`/login?returnTo=${encodeURIComponent(destination.pathname + destination.search)}`);
   };
+
+  if (authNeeded === null) {
+    return <div role="status" className="okd-center flex flex-1"><Loader2 className="w-5 h-5 animate-spin" /></div>;
+  }
 
   const members = mode === 'character' && Array.isArray(figure.members) && figure.members.length > 1 ? figure.members : [];
 

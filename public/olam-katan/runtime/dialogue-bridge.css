@@ -32,7 +32,7 @@
   border:0; border-bottom:1px solid var(--line); border-radius:0; box-shadow:none;
 }
 
-.ok-inline-chat-iframe {
+.ok-inline-chat-surface {
   width: 100%;
   height: clamp(230px, 44dvh, 360px);
   border: none;
@@ -101,7 +101,7 @@
   background: #141026;
 }
 
-.ok-dialogue-iframe {
+.ok-dialogue-surface {
   width: 100%;
   height: 100%;
   border: none;

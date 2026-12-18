@@ -23,13 +23,14 @@ import Login from '@/pages/Login';
 import Register from '@/pages/Register';
 import ForgotPassword from '@/pages/ForgotPassword';
 import ResetPassword from '@/pages/ResetPassword';
+import Mfa from '@/pages/Mfa';
 import OlamKatanDialogue from '@/pages/OlamKatanDialogue';
 // Add page imports here
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
   const location = useLocation();
-  const authPage = ['/login', '/register', '/forgot-password', '/reset-password'].includes(location.pathname);
+  const authPage = ['/login', '/register', '/forgot-password', '/reset-password', '/mfa'].includes(location.pathname);
 
   // Show loading spinner while checking app public settings or auth
   if (isLoadingPublicSettings || isLoadingAuth) {
@@ -58,6 +59,7 @@ const AuthenticatedApp = () => {
       <Route path="/register" element={<Register />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
+      <Route path="/mfa" element={<Mfa />} />
       <Route path="/" element={<Home />} />
       <Route path="/curriculum" element={<Curriculum />} />
       <Route path="/courses" element={<Courses />} />

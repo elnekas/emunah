@@ -4,12 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Olam Katan · The Torah in three dimensions</title>
-  <link rel="stylesheet" href="./runtime/world.css?v=glass10" />
+  <link rel="stylesheet" href="./runtime/world.css?v=glass11" />
+  <script type="module" async src="./runtime/dialogue-host.js?v=glass11"></script>
 
   
   <link rel="stylesheet" href="./runtime/welcome.css?v=glass10" />
   <link rel="stylesheet" href="./runtime/mobile-reader.css?v=glass10" data-atlas-mobile="1" />
-  <link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=glass10">
+  <link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=glass11">
 <meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
 <body><section id="ok-gate" aria-labelledby="ok-title">
   <div class="ok-horizon" aria-hidden="true"></div>
@@ -214,7 +215,7 @@
     
     <div id="inspector-archetype-view" class="inspector-mode-shell hidden">
       <section class="ok-inline-chat-panel" data-no-localize>
-        <iframe id="focused-character-chat" class="ok-inline-chat-iframe" title="Character chat"></iframe>
+        <ok-dialogue id="focused-character-chat" class="ok-inline-chat-surface" role="region" aria-label="Character chat"></ok-dialogue>
       </section>
       <div class="inspector-header">
         <div class="parsha-meta-row">
@@ -412,8 +413,8 @@
     </div>
   </dialog>
 
-  <script type="module" src="./runtime/open.js?v=glass10"></script>
-  <script type="module" src="./runtime/character-insights.js?v=glass10"></script>
-  <script defer src="./runtime/dialogue-bridge.js?v=glass10"></script>
+  <script type="module" src="./runtime/open.js?v=glass11"></script>
+  <script type="module" src="./runtime/character-insights.js?v=glass11"></script>
+  <script defer src="./runtime/dialogue-bridge.js?v=glass11"></script>
 </body>
 </html>

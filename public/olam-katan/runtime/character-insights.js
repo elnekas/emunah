@@ -21,21 +21,21 @@ export function showCharacter(key, name = '', reader = null) {
     panel = document.createElement('section');
     panel.className = 'ok-inline-chat-panel';
     panel.dataset.noLocalize = '';
-    const frame = document.createElement('iframe');
-    frame.className = 'ok-inline-chat-iframe';
-    frame.title = `Character chat: ${name || id}`;
-    panel.append(frame);
+    const chat = document.createElement('ok-dialogue');
+    chat.className = 'ok-inline-chat-surface';
+    chat.setAttribute('role', 'region');
+    panel.append(chat);
     host.prepend(panel);
   }
-  const frame = panel.firstElementChild;
-  const params = new URLSearchParams({embedded:'1', inline:'1', mode:'character', lang:document.documentElement.lang, char:kind === 'actor' ? id : name});
+  const chat = panel.querySelector('ok-dialogue');
+  const params = new URLSearchParams({inline:'1', mode:'character', lang:document.documentElement.lang, char:kind === 'actor' ? id : name});
   if (kind === 'group') params.set('archetype', id);
   if (kind === 'actor' && name) params.set('actorName', name);
   if (portion) params.set('parsha', portion);
-  const src = '/olam-katan-dialogue?' + params;
-  if (frame.getAttribute('src') !== src) {
-    frame.title = `Character chat: ${name || id}`;
-    frame.src = src;
+  const query = params.toString();
+  if (chat.dataset.query !== query) {
+    chat.setAttribute('aria-label', `Character chat: ${name || id}`);
+    chat.dataset.query = query;
   }
   if (!reader) host.scrollTop = 0;
 }
@@ -56,15 +56,19 @@ function schedule(detail) {
   });
 }
 window.addEventListener('ok:selection', event => schedule(event.detail));
+document.addEventListener('ok-dialogue-close', ({target}) => {
+  if (target.id === 'focused-character-chat') document.getElementById('btn-back-to-story')?.click();
+  else target.closest('.ok-inline-chat-panel')?.remove();
+});
 let lang = document.documentElement.lang;
 new MutationObserver(() => {
   if (lang === document.documentElement.lang) return;
   lang = document.documentElement.lang;
-  const frame = document.getElementById('focused-character-chat');
-  if (frame?.getAttribute('src')) {
-    const url = new URL(frame.src);
-    url.searchParams.set('lang', lang);
-    frame.src = url.href;
+  const chat = document.getElementById('focused-character-chat');
+  if (chat?.dataset.query) {
+    const params = new URLSearchParams(chat.dataset.query);
+    params.set('lang', lang);
+    chat.dataset.query = params.toString();
   }
   if (!scheduled && focus && !focus.reader) schedule(focus);
 }).observe(document.documentElement, {attributeFilter:['lang']});

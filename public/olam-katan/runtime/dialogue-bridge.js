@@ -1,5 +1,6 @@
 (() => {
   let activeParshaId = 1;
+  let resumeMefaresh = new URLSearchParams(location.search).get('mefaresh');
 
   function currentLang() {
     const lang = document.documentElement.lang;
@@ -50,30 +51,31 @@
   overlay.innerHTML = `
     <div class="ok-dialogue-frame-wrap">
       <button type="button" class="ok-dialogue-close" aria-label="Close dialogue">✕</button>
-      <iframe class="ok-dialogue-iframe" title="Olam Katan Dialogue"></iframe>
+      <ok-dialogue class="ok-dialogue-surface" data-no-localize></ok-dialogue>
     </div>
   `;
   document.body.appendChild(overlay);
 
-  const iframe = overlay.querySelector('.ok-dialogue-iframe');
+  const chat = overlay.querySelector('ok-dialogue');
   const closeBtn = overlay.querySelector('.ok-dialogue-close');
+  let launcher;
 
   function closeDialogue() {
     overlay.classList.add('hidden');
-    iframe.src = 'about:blank';
+    delete chat.dataset.query;
+    launcher?.focus({ preventScroll: true });
   }
 
   function openDialogue(params) {
-    const url = new URL('/olam-katan-dialogue', window.location.origin);
-    url.searchParams.set('embedded', '1');
-    url.searchParams.set('lang', currentLang());
-    Object.entries(params).forEach(([k, v]) => {
-      if (v !== undefined && v !== null && v !== '') {
-        url.searchParams.set(k, String(v));
-      }
-    });
-    iframe.src = url.toString();
+    launcher = document.activeElement;
+    const query = new URLSearchParams({ lang: currentLang() });
+    for (const [key, value] of Object.entries(params)) {
+      if (value) query.set(key, value);
+    }
+    chat.dataset.query = query.toString();
+    overlay.setAttribute('aria-label', labels().olamKicker);
     overlay.classList.remove('hidden');
+    closeBtn.focus({ preventScroll: true });
   }
 
   closeBtn.addEventListener('click', closeDialogue);
@@ -85,11 +87,7 @@
       closeDialogue();
     }
   });
-  window.addEventListener('message', (e) => {
-    if (e.origin === window.location.origin && e.data?.type === 'ok-dialogue-close') {
-      closeDialogue();
-    }
-  });
+  chat.addEventListener('ok-dialogue-close', closeDialogue);
 
   window.addEventListener('ok:character-entered', ({detail}) => {
     if (detail?.parshaId) activeParshaId = detail.parshaId;
@@ -134,6 +132,15 @@
 
   function syncOlamVisibility() {
     const inside = document.documentElement.dataset.okScreen === 'inside';
+    if (inside && resumeMefaresh) {
+      const url = new URL(location.href);
+      if (!overlay.isConnected) document.body.append(overlay);
+      openDialogue({ mode: 'beit-midrash', mefaresh: resumeMefaresh, parsha: url.searchParams.get('parsha') });
+      resumeMefaresh = null;
+      url.searchParams.delete('mefaresh');
+      url.searchParams.delete('parsha');
+      history.replaceState(history.state, '', url);
+    }
     const isOlam = inside && document.body.dataset.scene === 'olam';
     corePill.textContent = currentLang() === 'he' ? 'בית המדרש' : 'Beit Midrash';
     corePill.title = labels().corePill;
