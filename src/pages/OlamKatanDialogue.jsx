@@ -22,6 +22,7 @@ export default function OlamKatanDialogue() {
   const inline = params.get('inline') === '1';
   const archetypeParam = params.get('archetype') || '';
   const charParam = params.get('char') || '';
+  const actorName = params.get('actorName') || '';
   const mefareshParam = params.get('mefaresh') || '';
   const parshaParam = params.get('parsha') ? Number(params.get('parsha')) : null;
 
@@ -66,16 +67,16 @@ export default function OlamKatanDialogue() {
     }
     return resolveCharacter(catalog, {
       archetypeId: archetypeParam,
-      characterId: selectedCharId,
+      characterId: selectedCharId, actorName, inline,
     });
-  }, [catalog, initialMode, selectedMefareshId, archetypeParam, selectedCharId]);
+  }, [catalog, initialMode, selectedMefareshId, archetypeParam, selectedCharId, actorName, inline]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
-  if (loadError) {
+  if (loadError || (inline && catalog && !activeFigure)) {
     return (
       <div className="okd-root okd-center" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
-        <p className="text-sm text-amber-200">{loadError}</p>
+        <p className="text-sm text-amber-200">{loadError || ({en:'No chat profile found for this character.', es:'No se encontró el perfil de este personaje.', he:'לא נמצא פרופיל לדמות זו.'})[lang]}</p>
         <button type="button" onClick={closeExperience} className="okd-btn-ghost mt-4">
           {t.returnWorld}
         </button>

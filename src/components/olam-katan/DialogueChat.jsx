@@ -126,7 +126,10 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
   const handleSignIn = () => {
     const returnTo = window.location.pathname + window.location.search;
-    if (window.top && window.top !== window) {
+    if (inline && window.parent !== window) {
+      const parent = window.parent.location;
+      parent.href = `/login?returnTo=${encodeURIComponent(parent.pathname + parent.search)}`;
+    } else if (window.top && window.top !== window) {
       window.top.location.href = `/login?returnTo=${encodeURIComponent(window.top.location.pathname + window.top.location.search)}`;
     } else {
       window.location.href = `/login?returnTo=${encodeURIComponent(returnTo)}`;

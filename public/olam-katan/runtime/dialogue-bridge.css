@@ -26,8 +26,22 @@
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
 }
 
-.ok-inline-chat-panel.hidden {
-  display: none !important;
+#inspector-panel:has(> .ok-inline-chat-panel) {
+  overflow-y: auto;
+  overflow-anchor: none;
+}
+#inspector-panel:has(> .ok-inline-chat-panel) .inspector-mode-shell {
+  height: auto;
+  flex: none;
+}
+#inspector-panel:has(> .ok-inline-chat-panel) .inspector-body {
+  flex: none;
+  overflow: visible;
+}
+@media (max-width: 900px) {
+  #inspector-panel:has(> .ok-inline-chat-panel) .ok-inline-chat-iframe {
+    height: clamp(140px, calc(33dvh - 8px), 325px);
+  }
 }
 
 .ok-inline-chat-iframe {

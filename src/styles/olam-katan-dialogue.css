@@ -1006,7 +1006,10 @@
 }
 
 .okd-chat-inline .okd-auth-box {
-  padding: 16px 14px;
+  min-height: 0;
+  overflow-y: auto;
+  justify-content: safe center;
+  padding: 10px 14px;
 }
 
 .okd-chat-inline .okd-auth-box h3 {

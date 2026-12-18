@@ -10,12 +10,12 @@ export function loadDialogueCatalog() {
   return catalogPromise;
 }
 
-export function resolveCharacter(catalog, { archetypeId, characterId }) {
+export function resolveCharacter(catalog, { archetypeId, characterId, actorName, inline }) {
   if (!catalog) return null;
   if (characterId) {
     const exact = catalog.characters.find(
       (c) => c.id === characterId || c.name.toLowerCase() === String(characterId).toLowerCase()
-    );
+    ) || (actorName && catalog.characters.find(c => c.name.toLowerCase() === actorName.toLowerCase()));
     if (exact) {
       const arch = catalog.archetypes.find((a) => a.id === exact.archetypeId);
       return {
@@ -35,7 +35,7 @@ export function resolveCharacter(catalog, { archetypeId, characterId }) {
       return { ...arch, archetypeId: arch.id, isIndividual: false };
     }
   }
-  const fallback = catalog.characters[0];
+  const fallback = !inline && catalog.characters[0];
   return fallback ? { ...fallback, members: [], isIndividual: true } : null;
 }
 

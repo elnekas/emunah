@@ -1,7 +1,5 @@
 (() => {
-  let activeCharacter = null;
   let activeParshaId = 1;
-  let lastInlineKey = '';
 
   function currentLang() {
     const lang = document.documentElement.lang;
@@ -93,49 +91,11 @@
     }
   });
 
-  // The character panel owns a stable frame; only navigate when its subject changes.
-  const panel = document.getElementById('ok-char-chat-panel');
-  const inlineFrame = document.getElementById('ok-char-chat-iframe');
-  function refreshCharacterControls() {
-    if (!panel || !inlineFrame || !activeCharacter) return;
-    if (panel.hidden) panel.hidden = false;
-
-    const lang = currentLang();
-    const archetype = activeCharacter.archetypeId || '';
-    const charName = activeCharacter.charName || '';
-    const parsha = activeCharacter.parshaId || activeParshaId || '';
-    const nextKey = `${lang}|${archetype}|${charName}|${parsha}`;
-
-    if (nextKey !== lastInlineKey) {
-      lastInlineKey = nextKey;
-      const url = new URL('/olam-katan-dialogue', window.location.origin);
-      url.searchParams.set('embedded', '1');
-      url.searchParams.set('inline', '1');
-      url.searchParams.set('mode', 'character');
-      url.searchParams.set('lang', lang);
-      if (archetype) url.searchParams.set('archetype', String(archetype));
-      if (charName) url.searchParams.set('char', String(charName));
-      if (parsha) url.searchParams.set('parsha', String(parsha));
-      inlineFrame.src = url.toString();
-    }
-  }
-
-  window.addEventListener('ok:character-entered', (e) => {
-    activeCharacter = e.detail || null;
-    if (activeCharacter?.parshaId) activeParshaId = activeCharacter.parshaId;
-    refreshCharacterControls();
-    requestAnimationFrame(() => {
-      const inspector = document.getElementById('inspector-panel');
-      if (!panel || !inspector || panel.closest('.hidden')) return;
-      if (activeCharacter?.isDeepZoom && inspector.inert) {
-        document.getElementById('btn-toggle-panel')?.click();
-      }
-      inspector.scrollTop = 0;
-      panel.parentElement.scrollTop = 0;
-    });
+  window.addEventListener('ok:character-entered', ({detail}) => {
+    if (detail?.parshaId) activeParshaId = detail.parshaId;
   });
 
-  // 2. Golden Core Beit Midrash entry (3D click + floating center pill + Olam inspector button)
+  // Golden Core Beit Midrash entry
   const corePill = document.createElement('button');
   corePill.id = 'ok-core-beit-midrash-pill';
   corePill.type = 'button';
@@ -194,7 +154,7 @@
 
   const observer = new MutationObserver(() => {
     syncOlamVisibility();
-    if (activeCharacter) refreshCharacterControls();
+
   });
 
   const watchTargets = [
