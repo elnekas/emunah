@@ -1,6 +1,7 @@
 (() => {
   let activeCharacter = null;
   let activeParshaId = 1;
+  let lastInlineKey = '';
 
   function currentLang() {
     const lang = document.documentElement.lang;
@@ -92,65 +93,43 @@
     }
   });
 
-  // 1. Character Deep-Zoom Invitation UI
+  // 1. Character Inline Chat inside the top of the Insights Panel
   function ensureCharacterControls() {
     const archBody = document.querySelector('#inspector-archetype-view .inspector-body');
-    if (archBody && !document.getElementById('ok-char-chat-card')) {
-      const card = document.createElement('section');
-      card.id = 'ok-char-chat-card';
-      card.className = 'ok-chat-cta-card hidden';
-      card.innerHTML = `
-        <div class="ok-chat-cta-label" id="ok-char-chat-kicker"></div>
-        <p class="ok-chat-cta-text" id="ok-char-chat-text"></p>
-        <button type="button" id="ok-char-chat-btn" class="ok-chat-cta-btn"></button>
-      `;
-      archBody.insertBefore(card, archBody.firstChild);
-      card.querySelector('#ok-char-chat-btn').addEventListener('click', () => {
-        if (!activeCharacter) return;
-        openDialogue({
-          mode: 'character',
-          archetype: activeCharacter.archetypeId,
-          char: activeCharacter.charName || '',
-          parsha: activeCharacter.parshaId || activeParshaId,
-        });
-      });
-    }
-
-    const charDockTop = document.querySelector('#character-timeline-dock .timeline-top');
-    if (charDockTop && !document.getElementById('ok-dock-char-chat-btn')) {
-      const btn = document.createElement('button');
-      btn.id = 'ok-dock-char-chat-btn';
-      btn.type = 'button';
-      btn.className = 'gold-btn';
-      btn.addEventListener('click', () => {
-        if (!activeCharacter) return;
-        openDialogue({
-          mode: 'character',
-          archetype: activeCharacter.archetypeId,
-          char: activeCharacter.charName || '',
-          parsha: activeCharacter.parshaId || activeParshaId,
-        });
-      });
-      charDockTop.insertBefore(btn, charDockTop.lastElementChild);
+    if (archBody && !document.getElementById('ok-char-chat-panel')) {
+      const panel = document.createElement('section');
+      panel.id = 'ok-char-chat-panel';
+      panel.className = 'ok-inline-chat-panel hidden';
+      panel.innerHTML = `<iframe id="ok-char-chat-iframe" class="ok-inline-chat-iframe" title="Character Dialogue"></iframe>`;
+      archBody.insertBefore(panel, archBody.firstChild);
     }
   }
 
   function refreshCharacterControls() {
     ensureCharacterControls();
-    const card = document.getElementById('ok-char-chat-card');
-    const dockBtn = document.getElementById('ok-dock-char-chat-btn');
-    if (!activeCharacter) return;
+    const panel = document.getElementById('ok-char-chat-panel');
+    const inlineFrame = document.getElementById('ok-char-chat-iframe');
+    if (!panel || !inlineFrame || !activeCharacter) return;
 
-    const L = labels();
-    const labelName = activeCharacter.charName || activeCharacter.displayName || 'Character';
-    if (card) {
-      card.classList.remove('hidden');
-      card.querySelector('#ok-char-chat-kicker').textContent = L.charKicker;
-      card.querySelector('#ok-char-chat-text').textContent = L.charText(labelName);
-      card.querySelector('#ok-char-chat-btn').textContent = L.charBtn(labelName);
-    }
-    if (dockBtn) {
-      dockBtn.textContent = L.charBtn(labelName);
+    panel.classList.remove('hidden');
+
+    const lang = currentLang();
+    const archetype = activeCharacter.archetypeId || '';
+    const charName = activeCharacter.charName || '';
+    const parsha = activeCharacter.parshaId || activeParshaId || '';
+    const nextKey = `${lang}|${archetype}|${charName}|${parsha}`;
+
+    if (nextKey !== lastInlineKey) {
+      lastInlineKey = nextKey;
+      const url = new URL('/olam-katan-dialogue', window.location.origin);
+      url.searchParams.set('embedded', '1');
+      url.searchParams.set('inline', '1');
+      url.searchParams.set('mode', 'character');
+      url.searchParams.set('lang', lang);
+      if (archetype) url.searchParams.set('archetype', String(archetype));
+      if (charName) url.searchParams.set('char', String(charName));
+      if (parsha) url.searchParams.set('parsha', String(parsha));
+      inlineFrame.src = url.toString();
     }
   }
 

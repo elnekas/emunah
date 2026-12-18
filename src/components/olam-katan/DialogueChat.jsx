@@ -13,7 +13,7 @@ import {
 
 const AGENT_NAME = 'olam_katan_dialogue';
 
-export default function DialogueChat({ mode, figure, parsha, lang = 'en', onEnd }) {
+export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline = false, onSelectMember, onEnd }) {
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
   const [conversation, setConversation] = useState(null);
   const [messages, setMessages] = useState([]);
@@ -133,41 +133,76 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', onEnd 
     }
   };
 
-  return (
-    <div className="okd-chat-shell">
-      <header className="okd-chat-header">
-        <div className="okd-chat-identity">
-          <div className="okd-chat-avatar">
-            <Image src={figure.portraitUrl} alt={figure.name} className="w-full h-full object-cover" fittingType="fill" />
-          </div>
-          <div className="min-w-0">
-            <div className="okd-chat-title-row">
-              <h2>{figure.name}</h2>
-              {figure.hebrew && <span lang="he" dir="rtl" className="okd-chat-he">{figure.hebrew}</span>}
-            </div>
-            <div className="okd-chat-sub">
-              {mode === 'mefaresh' ? figure.tradition : (figure.anchor || 'Olam Katan')}
-              {parsha ? ` · ${parsha.name}` : ''}
-            </div>
-          </div>
-        </div>
+  const members = mode === 'character' && Array.isArray(figure.members) && figure.members.length > 1 ? figure.members : [];
 
-        <div className="okd-chat-header-actions">
-          <button
-            type="button"
-            className="okd-btn-chip"
-            onClick={() => setShowGrounding((v) => !v)}
-          >
-            <BookOpen className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">{t.ledgerGrounding}</span>
-            {showGrounding ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
-          </button>
-          <button type="button" className="okd-btn-chip okd-btn-end" onClick={onEnd}>
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>{t.endChat}</span>
-          </button>
-        </div>
-      </header>
+  return (
+    <div className={`okd-chat-shell${inline ? ' okd-chat-inline' : ''}`}>
+      {inline ? (
+        <header className="okd-inline-header">
+          <div className="okd-inline-header-top">
+            <span className="okd-inline-kicker">
+              <Sparkles className="w-3 h-3" />
+              <span>{t.characterInviteTitle} · {figure.name}</span>
+            </span>
+            <button
+              type="button"
+              className="okd-btn-chip okd-btn-chip-xs"
+              onClick={() => setShowGrounding((v) => !v)}
+            >
+              <BookOpen className="w-3 h-3" />
+              {showGrounding ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
+            </button>
+          </div>
+          {members.length > 0 && onSelectMember && (
+            <div className="okd-inline-members">
+              {members.map((m) => (
+                <button
+                  key={m.id}
+                  type="button"
+                  onClick={() => onSelectMember(m.id)}
+                  className={`okd-inline-member-pill${m.id === figure.id ? ' active' : ''}`}
+                >
+                  {m.name}
+                </button>
+              ))}
+            </div>
+          )}
+        </header>
+      ) : (
+        <header className="okd-chat-header">
+          <div className="okd-chat-identity">
+            <div className="okd-chat-avatar">
+              <Image src={figure.portraitUrl} alt={figure.name} className="w-full h-full object-cover" fittingType="fill" />
+            </div>
+            <div className="min-w-0">
+              <div className="okd-chat-title-row">
+                <h2>{figure.name}</h2>
+                {figure.hebrew && <span lang="he" dir="rtl" className="okd-chat-he">{figure.hebrew}</span>}
+              </div>
+              <div className="okd-chat-sub">
+                {mode === 'mefaresh' ? figure.tradition : (figure.anchor || 'Olam Katan')}
+                {parsha ? ` · ${parsha.name}` : ''}
+              </div>
+            </div>
+          </div>
+
+          <div className="okd-chat-header-actions">
+            <button
+              type="button"
+              className="okd-btn-chip"
+              onClick={() => setShowGrounding((v) => !v)}
+            >
+              <BookOpen className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">{t.ledgerGrounding}</span>
+              {showGrounding ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+            </button>
+            <button type="button" className="okd-btn-chip okd-btn-end" onClick={onEnd}>
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>{t.endChat}</span>
+            </button>
+          </div>
+        </header>
+      )}
 
       {showGrounding && (
         <div className="okd-grounding-drawer">

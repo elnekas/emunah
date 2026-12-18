@@ -19,6 +19,7 @@ export default function OlamKatanDialogue() {
   const initialMode = params.get('mode') === 'beit-midrash' ? 'beit-midrash' : 'character';
   const lang = ['en', 'es', 'he'].includes(params.get('lang')) ? params.get('lang') : 'en';
   const embedded = params.get('embedded') === '1';
+  const inline = params.get('inline') === '1';
   const archetypeParam = params.get('archetype') || '';
   const charParam = params.get('char') || '';
   const mefareshParam = params.get('mefaresh') || '';
@@ -29,9 +30,12 @@ export default function OlamKatanDialogue() {
   const [selectedCharId, setSelectedCharId] = useState(charParam);
   const [selectedMefareshId, setSelectedMefareshId] = useState(mefareshParam);
   const [activeParshaId, setActiveParshaId] = useState(parshaParam);
-  // Always starts at 'hall' (for Beit Midrash) or 'invite' (Ask first each time) — never auto-starts chat
   const [stage, setStage] = useState(
-    initialMode === 'beit-midrash' && !mefareshParam ? 'hall' : 'invite'
+    inline && initialMode === 'character'
+      ? 'chat'
+      : initialMode === 'beit-midrash' && !mefareshParam
+        ? 'hall'
+        : 'invite'
   );
 
   useEffect(() => {
@@ -88,7 +92,7 @@ export default function OlamKatanDialogue() {
   }
 
   return (
-    <div className="okd-root" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
+    <div className={`okd-root${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
       {initialMode === 'beit-midrash' && stage === 'hall' && (
         <BeitMidrashHall
           catalog={catalog}
@@ -130,6 +134,8 @@ export default function OlamKatanDialogue() {
           figure={activeFigure}
           parsha={activeParsha}
           lang={lang}
+          inline={inline}
+          onSelectMember={(memberId) => setSelectedCharId(memberId)}
           onEnd={() => {
             if (initialMode === 'beit-midrash') {
               setSelectedMefareshId('');
