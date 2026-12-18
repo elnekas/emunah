@@ -192,7 +192,8 @@ export const recentClasses = [
     "title": "The reality of ideas and the freedom to shape oneself",
     "lessons": [
       "A08",
-      "A09"
+      "A09",
+      "A03"
     ],
     "exact": []
   },

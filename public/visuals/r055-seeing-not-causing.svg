@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">Seeing two routes from a rooftop</title>
+<desc id="d">A person on a rooftop can see an ochre car on one street and a blue car on a second street. The cars are still separate. An open ring marks the shared intersection, and a dotted line indicates the rooftop view, not a force on the cars.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#efe4d0"/><stop offset="1" stop-color="#cdb6a3"/></linearGradient>
+ <linearGradient id="asphalt" x2=".2" y2="1"><stop stop-color="#647581"/><stop offset="1" stop-color="#455663"/></linearGradient>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#f3dfb4"/><stop offset="1" stop-color="#cfa985"/></linearGradient>
+ <linearGradient id="brick" x2=".7" y2="1"><stop stop-color="#b27669"/><stop offset="1" stop-color="#81515e"/></linearGradient>
+ <pattern id="grain" width="19" height="23" patternUnits="userSpaceOnUse"><path d="M2 2h1M13 17h1M9 10h1" stroke="#8a6660" stroke-width="1.4" stroke-linecap="round" opacity=".18"/></pattern>
+ <pattern id="brickline" width="19" height="11" patternUnits="userSpaceOnUse"><path d="M0 0h19m-9 0v11" fill="none" stroke="#6e4954" stroke-opacity=".34" stroke-width=".8"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+ <g id="tree"><ellipse cx="1" cy="8" rx="19" ry="12" fill="#5b6251" opacity=".24"/><path d="M-3-13h5v24h-5z" fill="#826643"/><circle cx="-7" cy="-6" r="12" fill="#718169"/><circle cx="8" cy="-11" r="13" fill="#8b9874"/><circle cx="1" cy="-20" r="11" fill="#a2a683"/><path d="M-10-16q10-8 23-3" fill="none" stroke="#cbd1a2" stroke-width="2" opacity=".65"/></g>
+ <g id="car"><rect x="-18" y="-29" width="39" height="65" rx="9" fill="#293344" opacity=".55" transform="translate(3 3)" filter="url(#soft)"/><rect x="-15" y="-29" width="30" height="59" rx="8" fill="currentColor" stroke="#f0dec7" stroke-width="2"/><rect x="-11" y="-9" width="22" height="20" rx="4" fill="#e7d7bb" opacity=".78"/><path d="M-10-15h20l3 6h-26zM-10 13h20l2 6h-24z" fill="#334e61"/><path d="M-10-24h6m8 0h6" stroke="#fff5d3" stroke-width="3" stroke-linecap="round"/><path d="M-10 25h5m10 0h5" stroke="#a64755" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<rect width="800" height="500" rx="20" fill="url(#paper)"/><rect width="800" height="500" rx="20" fill="url(#grain)"/>
+<path d="M342 33h122v159h300v110H464v164H342V302H37V192h305z" fill="#c3a98f" stroke="#f5e5c8" stroke-width="7" stroke-linejoin="round"/>
+<path d="M350 37h105v165h306v89H455v170H350V291H40v-89h310z" fill="url(#asphalt)" stroke="#40545e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M404 42v146m0 117v153M42 245h293m140 0h284" fill="none" stroke="#e8ddbf" stroke-width="3" stroke-dasharray="14 11" opacity=".68"/>
+<path d="M461 214h12m-12 17h12m-12 34h12m-12 14h12M359 304v12m17-12v12m45-12v12m15-12v12" stroke="#dac9ad" stroke-width="3" opacity=".74"/>
+<!-- Ordinary street edges and small plantings. -->
+<path d="M38 177h280m171 0h273M40 323h273m177 0h270M326 40v123m154-121v123M324 336v116m151-116v116" fill="none" stroke="#9f897a" stroke-width="2" opacity=".6"/>
+<path d="M511 345h233v93H511z" fill="#e3cfad" stroke="#bda48e" stroke-width="2" rx="10"/><path d="M535 368h185v44H535z" fill="#aab08f" opacity=".8" stroke="#879475" stroke-width="2"/><use href="#tree" x="546" y="388"/><use href="#tree" x="709" y="390"/>
+<use href="#tree" x="579" y="130"/><use href="#tree" x="655" y="142"/><use href="#tree" x="735" y="128"/>
+<use href="#tree" x="111" y="381"/><use href="#tree" x="187" y="409"/>
+<!-- Raised rooftop with a neutral observer. Neither street movement arrow starts at the rooftop. -->
+<path d="M72 149 100 40 271 48 305 121 278 188 85 188z" fill="#77515b" opacity=".35" transform="translate(5 5)" filter="url(#soft)"/>
+<path d="M79 111 284 101 284 164 113 182 78 152z" fill="url(#brick)" stroke="#614854" stroke-width="3"/>
+<path d="M79 111 284 101 284 164 113 182 78 152z" fill="url(#brickline)"/>
+<path d="M79 112 103 47 278 50 284 101 113 135z" fill="url(#roof)" stroke="#7f5b62" stroke-width="3"/>
+<path d="M85 111 108 55 272 57 278 98 114 127z" fill="none" stroke="#fff1cc" stroke-width="4"/>
+<path d="M120 147l30-5v20l-30 4zM171 140l31-5v21l-31 4zM224 132l32-5v20l-32 4z" fill="#607081" stroke="#f0c9a0" stroke-width="2"/>
+<path d="M237 83q0-10 8-14t14 2l5 12-4 17-14 4-12-12z" fill="#436376" stroke="#765264" stroke-width="2"/>
+<ellipse cx="250" cy="71" rx="7" ry="8" fill="#efaf86" stroke="#926151" stroke-width="1.5" transform="rotate(-18 250 71)"/>
+<path d="M245 66q6-8 12 1" fill="none" stroke="#544255" stroke-width="4" stroke-linecap="round"/>
+<path d="M254 79l10 4 10 5" fill="none" stroke="#e7ad83" stroke-width="3" stroke-linecap="round"/>
+<path d="M262 96q53 18 109 127" fill="none" stroke="#f8e8bd" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 8"/>
+<ellipse cx="404" cy="246" rx="29" ry="22" fill="none" stroke="#f3e3ae" stroke-width="2.5" stroke-dasharray="5 5"/>
+<use href="#car" style="color:#7db3bb" transform="translate(382 395) scale(1.1)"/>
+<use href="#car" style="color:#d7a468" transform="translate(640 224) rotate(-90) scale(1.1)"/>
+<path d="M382 354v-66m-8 11 8-11 8 11M593 224H458m12-8-12 8 12 8" fill="none" stroke="#f1dfb1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
