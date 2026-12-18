@@ -942,6 +942,12 @@
   color: #fff6dc;
 }
 
+.okd-chat-inline .okd-grounding-drawer,
+.okd-chat-inline .okd-inline-header {
+  max-height: 32vh;
+  overflow-y: auto;
+}
+.okd-chat-inline .okd-chat-input-bar { flex: none; }
 .okd-chat-inline .okd-chat-messages {
   padding: 10px 12px;
   gap: 10px;

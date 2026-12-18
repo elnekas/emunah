@@ -93,25 +93,12 @@
     }
   });
 
-  // 1. Character Inline Chat inside the top of the Insights Panel
-  function ensureCharacterControls() {
-    const archBody = document.querySelector('#inspector-archetype-view .inspector-body');
-    if (archBody && !document.getElementById('ok-char-chat-panel')) {
-      const panel = document.createElement('section');
-      panel.id = 'ok-char-chat-panel';
-      panel.className = 'ok-inline-chat-panel hidden';
-      panel.innerHTML = `<iframe id="ok-char-chat-iframe" class="ok-inline-chat-iframe" title="Character Dialogue"></iframe>`;
-      archBody.insertBefore(panel, archBody.firstChild);
-    }
-  }
-
+  // The character panel owns a stable frame; only navigate when its subject changes.
+  const panel = document.getElementById('ok-char-chat-panel');
+  const inlineFrame = document.getElementById('ok-char-chat-iframe');
   function refreshCharacterControls() {
-    ensureCharacterControls();
-    const panel = document.getElementById('ok-char-chat-panel');
-    const inlineFrame = document.getElementById('ok-char-chat-iframe');
     if (!panel || !inlineFrame || !activeCharacter) return;
-
-    panel.classList.remove('hidden');
+    if (panel.hidden) panel.hidden = false;
 
     const lang = currentLang();
     const archetype = activeCharacter.archetypeId || '';
@@ -137,6 +124,15 @@
     activeCharacter = e.detail || null;
     if (activeCharacter?.parshaId) activeParshaId = activeCharacter.parshaId;
     refreshCharacterControls();
+    requestAnimationFrame(() => {
+      const inspector = document.getElementById('inspector-panel');
+      if (!panel || !inspector || panel.closest('.hidden')) return;
+      if (activeCharacter?.isDeepZoom && inspector.inert) {
+        document.getElementById('btn-toggle-panel')?.click();
+      }
+      inspector.scrollTop = 0;
+      panel.parentElement.scrollTop = 0;
+    });
   });
 
   // 2. Golden Core Beit Midrash entry (3D click + floating center pill + Olam inspector button)

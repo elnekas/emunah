@@ -59,7 +59,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   }, [conversation?.id]);
 
   useEffect(() => {
-    if (scrollRef.current) {
+    if (scrollRef.current && messages.length) {
       scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
     }
   }, [messages, sending]);
@@ -142,7 +142,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
           <div className="okd-inline-header-top">
             <span className="okd-inline-kicker">
               <Sparkles className="w-3 h-3" />
-              <span>{t.characterInviteTitle} · {figure.name}</span>
+              <span>{figure.name}</span>
             </span>
             <button
               type="button"

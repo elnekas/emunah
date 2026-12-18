@@ -6,7 +6,7 @@
   <title>Olam Katan · The Torah in three dimensions</title>
   <link rel="stylesheet" href="./runtime/world.css" />
   
-<link rel="stylesheet" href="./runtime/welcome.css"><link rel="stylesheet" href="./runtime/dialogue-bridge.css"><meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
+<link rel="stylesheet" href="./runtime/welcome.css"><link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=inline3"><meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
 <body><section id="ok-gate" aria-labelledby="ok-title">
   <div class="ok-horizon" aria-hidden="true"></div>
   <div class="ok-shell">
@@ -276,6 +276,9 @@
 
       <div class="inspector-body">
         
+        <section id="ok-char-chat-panel" class="ok-inline-chat-panel" hidden>
+          <iframe id="ok-char-chat-iframe" class="ok-inline-chat-iframe" title="Character Dialogue"></iframe>
+        </section>
         <section id="char-rel-card" class="depth-card rel-bridge-card hidden">
           <div class="rel-card-top">
             <span class="card-label" id="char-rel-kicker">Relational Bridge</span>
@@ -457,6 +460,6 @@
   </dialog>
 
   <script type="module" src="./runtime/open.js"></script>
-  <script defer src="./runtime/dialogue-bridge.js"></script>
+  <script defer src="./runtime/dialogue-bridge.js?v=inline3"></script>
 </body>
 </html>
