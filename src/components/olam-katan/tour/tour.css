@@ -1,0 +1,66 @@
+/* Use the active world's glass and ink, including the night palette in Adam. */
+#ok-tour-root { display:contents; }
+#ok-tour-launch {
+  display:inline-flex; align-items:center; justify-content:center; gap:5px; flex:none;
+  min-height:32px; padding:5px 9px; border:0; border-radius:9px; background:none;
+  color:var(--blue); font:500 12.5px/1.3 var(--font-ui); cursor:pointer; touch-action:manipulation;
+}
+#ok-tour-launch:focus-visible, .ok-tour-dialog button:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+.ok-tour-dialog {
+  position:fixed; inset:0; width:100%; height:100%; height:100dvh; max-width:none; max-height:none;
+  margin:0; padding:0; border:0; overflow:hidden; background:transparent; color:var(--ink);
+  font:400 14px/1.5 var(--font-ui); text-align:start;
+}
+.ok-tour-dialog::backdrop { background:transparent; }
+.ok-tour-bounds {
+  position:absolute; inset:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right))
+    max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));
+}
+.ok-tour-spot {
+  position:absolute; pointer-events:none; border-radius:13px;
+  box-shadow:0 0 0 2px var(--blue), 0 0 0 150vmax rgb(3 12 31 / .5);
+}
+.ok-tour-card {
+  position:absolute; width:min(344px,100%); padding:10px 19px 16px;
+  overflow:auto; overscroll-behavior:contain; scrollbar-width:thin;
+  background:var(--mist); background-color:color-mix(in srgb, Canvas 84%, var(--soft));
+  border:1px solid var(--rim); border-radius:20px; box-shadow:0 12px 40px rgb(5 16 34 / .19);
+  -webkit-backdrop-filter:blur(22px) saturate(140%); backdrop-filter:blur(22px) saturate(140%);
+}
+.ok-tour-top, .ok-tour-actions, .ok-tour-progress, .ok-tour-card button { display:flex; align-items:center; gap:7px; }
+.ok-tour-top { min-height:36px; font-size:13px; font-weight:550; color:var(--blue); }
+.ok-tour-card h2 { margin:5px 0 6px; font:600 21px/1.2 var(--font-ui); letter-spacing:-.025em; text-wrap:balance; }
+.ok-tour-card:lang(he) h2 { letter-spacing:normal; }
+.ok-tour-card p { margin:0; color:var(--muted); font-size:14px; line-height:1.5; text-wrap:pretty; }
+.ok-tour-card button {
+  justify-content:center; min-height:36px; border:0; border-radius:11px; background:none; padding:0 11px;
+  cursor:pointer; color:var(--blue); font:500 14px/1.25 var(--font-ui); touch-action:manipulation;
+}
+.ok-tour-card .ok-tour-skip { margin-inline:auto -8px; padding-inline:8px; color:var(--muted); font-size:13px; }
+.ok-tour-actions { margin-top:16px; }
+.ok-tour-progress { gap:5px; margin-inline-end:auto; }
+.ok-tour-progress span { width:6px; height:6px; border-radius:8px; background:var(--grip); }
+.ok-tour-progress [aria-current] { width:16px; background:var(--blue); }
+.ok-tour-card .ok-tour-next { padding-inline:16px; color:Canvas; background:var(--blue); font-weight:550; gap:4px; }
+.ok-tour-card:dir(rtl) .ok-tour-next svg { transform:scaleX(-1); }
+@media (hover:hover) {
+  #ok-tour-launch:hover, .ok-tour-card button:not(.ok-tour-next):hover { background:var(--focus); color:var(--blue); }
+  .ok-tour-next:hover { filter:brightness(1.08); }
+}
+@media (pointer:coarse) {
+  #ok-tour-launch { min-width:40px; min-height:40px; }
+  .ok-tour-card button { min-height:44px; }
+}
+@media (max-width:720px) {
+  #ok-tour-launch { padding-inline:6px; }
+  #ok-tour-launch span { display:none; }
+}
+@media (max-height:440px) {
+  .ok-tour-card { width:min(406px,100%); padding:5px 16px 10px; }
+  .ok-tour-top, .ok-tour-card button { min-height:34px; }
+  .ok-tour-card h2 { font-size:19px; margin-block:2px 4px; }
+  .ok-tour-actions { margin-top:10px; }
+}
+@media (prefers-reduced-transparency:reduce) {
+  .ok-tour-card { background:Canvas; backdrop-filter:none; -webkit-backdrop-filter:none; }
+}
