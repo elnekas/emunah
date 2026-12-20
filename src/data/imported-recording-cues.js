@@ -293,7 +293,7 @@ const t17OpeningDetails={
   junction:{en:'Wanting to eat does not mean every food is an option. The class uses shrimp as an example.',es:'Tener ganas de comer no significa que cualquier alimento sea una opción. El ejemplo es el camarón.'},
   directed_response:{en:'Fruit is one way to respond to hunger within what is permitted.',es:'La fruta es una forma de responder al hambre dentro de lo permitido.'}
 };
-const t17OpeningVisual={...t17OpeningCanonical,labels:t17OpeningCanonical.labels.map(label=>({...label,detail:t17OpeningDetails[label.id]}))};
+const t17OpeningVisual={...t17OpeningCanonical,id:'T17-OPENING-INSTINCT',labels:t17OpeningCanonical.labels.map(label=>({...label,detail:t17OpeningDetails[label.id]}))};
 const t17OpeningCues=new Map([['T17-B01',[[0.30,'hunger_signal'],[7.62,'junction'],[15.14,'directed_response']]]]);
 
 const groupsBySource = new Map([
