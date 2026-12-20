@@ -11,7 +11,7 @@ const visual = {
     {id:'senses',x_pct:51,y_pct:58,en:'Through the senses',es:'Por los sentidos',detail:{
       en:'What I know about my surroundings comes through perception and reasoning.',
       es:'Lo que sé de mi entorno pasa por la percepción y el razonamiento.'}},
-    {id:'world',x_pct:81.5,y_pct:28.4,en:'The world is still real',es:'El mundo sigue siendo real',detail:{
+    {id:'world',x_pct:75.5,y_pct:22.4,en:'The world is still real',es:'El mundo sigue siendo real',detail:{
       en:'A different way of knowing the world does not make it an illusion.',
       es:'Conocer el mundo de otro modo no lo convierte en una ilusión.'}},
   ],

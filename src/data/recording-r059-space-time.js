@@ -11,7 +11,7 @@ const visual={
     {id:'grid',x_pct:47.5,y_pct:84.4,en:'The whole grid',es:'La cuadrícula entera',detail:{
       en:'An event has a where and a when. The class is asking where space and time themselves come from.',
       es:'Un suceso tiene un dónde y un cuándo. La clase pregunta de dónde vienen el espacio y el tiempo mismos.'}},
-    {id:'limit',x_pct:82.4,y_pct:64.2,en:'Limits of the picture',es:'Límites de la imagen',detail:{
+    {id:'limit',x_pct:81,y_pct:57.4,en:'Limits of the picture',es:'Límites de la imagen',detail:{
       en:'“Before” already assumes time; “outside” assumes space. Neither is a way to locate Hashem.',
       es:'«Antes» ya supone tiempo; «fuera» supone espacio. Ninguna de esas palabras sirve para ubicar a Hashem.'}},
   ],

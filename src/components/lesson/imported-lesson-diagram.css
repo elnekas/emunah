@@ -32,3 +32,12 @@
   .source-watch-screen [data-asset="R058-POLO-NORTE"] .imported-diagram-legend button{gap:.2rem;padding-inline:.12rem;min-height:2.2rem}
   .source-watch-screen [data-asset="R058-POLO-NORTE"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}
 }
+
+/* R059: leave the small marks unobstructed and keep the spoken caption in view. */
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset^="R059-"]{padding:.32rem}
+  .source-watch-screen [data-asset^="R059-"] .imported-diagram-canvas{max-width:13rem}
+  .source-watch-screen [data-asset^="R059-"] .imported-diagram-legend{column-gap:.2rem;row-gap:.12rem;margin-top:.22rem}
+  .source-watch-screen [data-asset^="R059-"] .imported-diagram-legend button{min-height:1.85rem}
+  .source-watch-screen [data-asset^="R059-"] figcaption{margin-top:.22rem;padding-top:.24rem;min-height:0}
+}
