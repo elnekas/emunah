@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -22,4 +22,17 @@ test('other recordings and exact competing intervals are not rewritten',()=>{
   const rows=[row,exact];
   assert.equal(refineR042Hunger('T17',rows),rows);
   assert.deepEqual(refineR042Hunger(source,rows),rows);
+});
+
+test('R042 restores the angels discussion as an A15 application, with no invented source citation',()=>{
+  const rows=sourceIntervals(source,new Map());
+  const row=intervalAt(rows,443);
+  assert.equal(row.scene.explanatory.url,geminiCourseDiagrams['A15-APP-CATALOG-48-V07-D01'].url);
+  assert.equal(row.heading,'La objeción de los ángeles y la misericordia');
+  assert.equal(row.language,'es');
+  assert.equal(intervalAt(rows,457.39),null);
+  assert.equal(intervalAt(rows,501),null);
+  const highlight=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+  assert.deepEqual([highlight(356),highlight(367),highlight(401),highlight(445)],[undefined,'our_work','can_fail','mercy_possible']);
+  assert.deepEqual(row.scene.cues.map(c=>+(c.at+row.start).toFixed(2)),[366.43,399.06,442.57]);
 });
