@@ -24,7 +24,7 @@ body:has(.okd-root-inline) { background:transparent; }
 .okd-chat-inline .okd-inline-header { grid-row:1; background:none; padding:10px 14px 0; border:0; max-height:26vh; }
 .okd-chat-inline .okd-inline-kicker { font:550 13px/1.35 var(--font-body); color:var(--chat-ink); text-transform:none; letter-spacing:-.01em; }
 .okd-chat-inline .okd-grounding-drawer { grid-row:2; background:var(--chat-soft); border-color:var(--chat-rule); max-height:25vh; }
-.okd-chat-inline :is(.okd-grounding-drawer *,.okd-auth-box p,.okd-starters-note) { color:var(--chat-muted); font-size:12px; }
+.okd-chat-inline :is(.okd-grounding-drawer *,.okd-starters-note) { color:var(--chat-muted); font-size:12px; }
 .okd-chat-inline .okd-chat-messages { grid-row:3; padding:8px 14px; overscroll-behavior:contain; overflow-wrap:anywhere; scrollbar-width:thin; }
 .okd-chat-inline .okd-starters-grid { gap:4px; }
 .okd-chat-inline :is(.okd-starter-btn,.okd-inline-member-pill,.okd-btn-chip) { background:var(--chat-soft); border:0; color:var(--chat-ink); border-radius:10px; font:450 12px/1.4 var(--font-body); box-shadow:none; }
@@ -33,11 +33,7 @@ body:has(.okd-root-inline) { background:transparent; }
 .okd-chat-inline .okd-msg-avatar { background:var(--chat-soft); border:0; }
 .okd-chat-inline .okd-bubble { background:none; border:0; padding:2px; font:400 13px/1.5 var(--font-body); color:var(--chat-ink); min-width:0; }
 .okd-chat-inline .okd-bubble.user { padding:7px 10px; background:var(--chat-soft); }
-.okd-chat-inline :is(.okd-markdown strong,.okd-auth-box h3,.okd-auth-box svg) { color:var(--chat-link); }
-.okd-chat-inline .okd-auth-box { grid-row:3/5; justify-content:safe center; padding-block:6px; }
-.okd-chat-inline .okd-auth-box > svg { display:none; }
-.okd-chat-inline .okd-auth-box h3 { margin-bottom:4px; line-height:1.25; }
-.okd-chat-inline .okd-auth-box p { margin-bottom:8px; line-height:1.4; }
+.okd-chat-inline .okd-markdown strong { color:var(--chat-link); }
 .okd-chat-inline .okd-btn-primary { background:var(--chat-action); color:var(--chat-on-action); box-shadow:none; }
 .okd-chat-inline .okd-btn-primary svg { color:inherit; }
 .okd-chat-inline .okd-chat-input-bar { grid-row:4; display:flex; align-items:center; gap:6px; padding:7px 12px 3px; border:0; background:none; }

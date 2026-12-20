@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
-import { Send, Loader2, ArrowLeft, BookOpen, ChevronDown, ChevronUp, LogIn, Sparkles } from 'lucide-react';
+import { Send, Loader2, ArrowLeft, BookOpen, ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
 import {
@@ -19,7 +19,6 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [sending, setSending] = useState(false);
-  const [authNeeded, setAuthNeeded] = useState(null);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
   const scrollRef = useRef(null);
@@ -35,16 +34,6 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     () => getStarterPrompts(mode, figure, parsha, lang),
     [mode, figure, parsha, lang]
   );
-
-  useEffect(() => {
-    let active = true;
-    base44.auth.isAuthenticated().then((authed) => {
-      if (active) setAuthNeeded(!authed);
-    }).catch(() => {
-      if (active) setAuthNeeded(true);
-    });
-    return () => { active = false; };
-  }, []);
 
   useEffect(() => {
     if (!conversation?.id) return;
@@ -94,22 +83,18 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       const payloadContent = !sentFirstRef.current
         ? wrapFirstUserMessage(groundingText, clean)
         : clean;
-      sentFirstRef.current = true;
 
       setMessages((prev) => [...prev, { role: 'user', content: clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
+      sentFirstRef.current = true;
 
       const updated = await base44.agents.getConversation(conv.id);
       if (Array.isArray(updated?.messages)) {
         setMessages(updated.messages);
       }
     } catch (e) {
-      const msg = e?.message || 'Could not send message.';
-      if (e?.status === 401 || /401|unauth|login/i.test(msg)) {
-        setAuthNeeded(true);
-      } else {
-        setError(msg);
-      }
+      const msg = e?.message || t.chatUnavailable;
+      setError([401, 403].includes(e?.status) || /unauth|login|sign in/i.test(msg) ? t.chatUnavailable : msg);
       setInput(clean);
     } finally {
       busyRef.current = false;
@@ -123,25 +108,6 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       sendText(input);
     }
   };
-
-  const handleSignIn = () => {
-    const destination = new URL(window.location.href);
-    if (destination.pathname.startsWith('/olam-katan/')) {
-      destination.searchParams.set('lang', lang);
-      destination.searchParams.set('inside', '1');
-      if (mode === 'character') {
-        destination.searchParams.set('entry', `${figure.isIndividual ? 'actor' : 'group'}:${figure.id}`);
-      } else {
-        destination.searchParams.set('mefaresh', figure.id);
-        if (parsha) destination.searchParams.set('parsha', parsha.id);
-      }
-    }
-    window.location.assign(`/login?returnTo=${encodeURIComponent(destination.pathname + destination.search)}`);
-  };
-
-  if (authNeeded === null) {
-    return <div role="status" className="okd-center flex flex-1"><Loader2 className="w-5 h-5 animate-spin" /></div>;
-  }
 
   const members = mode === 'character' && Array.isArray(figure.members) && figure.members.length > 1 ? figure.members : [];
 
@@ -242,104 +208,90 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         </div>
       )}
 
-      {authNeeded ? (
-        <div className="okd-auth-box">
-          <Sparkles className="w-8 h-8 text-amber-400 mb-3" />
-          <h3>{t.signInTitle}</h3>
-          <p>{t.signInBody}</p>
-          <button type="button" onClick={handleSignIn} className="okd-btn-primary">
-            <LogIn className="w-4 h-4" />
-            <span>{t.signInCta}</span>
-          </button>
-        </div>
-      ) : (
-        <>
-          <div ref={scrollRef} className="okd-chat-messages">
-            {messages.length === 0 && (
-              <div className="okd-starters-wrap">
-                <p className="okd-starters-note">{t.ephemeralNote}</p>
-                <div className="okd-starters-grid">
-                  {starters.map((prompt, i) => (
-                    <button
-                      key={i}
-                      type="button"
-                      className="okd-starter-btn"
-                      onClick={() => sendText(prompt)}
-                      disabled={sending}
-                    >
-                      {prompt}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
+      <div ref={scrollRef} className="okd-chat-messages">
+        {messages.length === 0 && (
+          <div className="okd-starters-wrap">
+            <p className="okd-starters-note">{t.ephemeralNote}</p>
+            <div className="okd-starters-grid">
+              {starters.map((prompt, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  className="okd-starter-btn"
+                  onClick={() => sendText(prompt)}
+                  disabled={sending}
+                >
+                  {prompt}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
 
-            {messages.map((msg, idx) => {
-              const isUser = msg.role === 'user';
-              const display = isUser ? extractDisplayMessage(msg.content) : msg.content;
-              if (!display) return null;
-              return (
-                <div key={idx} className={`okd-msg-row ${isUser ? 'user' : 'assistant'}`}>
-                  {!isUser && (
-                    <div className="okd-msg-avatar">
-                      <Image src={figure.portraitUrl} alt={figure.name} className="w-full h-full object-cover" fittingType="fill" />
-                    </div>
-                  )}
-                  <div className={`okd-bubble ${isUser ? 'user' : 'assistant'}`}>
-                    {isUser ? (
-                      <p>{display}</p>
-                    ) : (
-                      <div className="okd-markdown">
-                        <ReactMarkdown>{display}</ReactMarkdown>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-
-            {awaitingReply && (
-              <div className="okd-msg-row assistant">
+        {messages.map((msg, idx) => {
+          const isUser = msg.role === 'user';
+          const display = isUser ? extractDisplayMessage(msg.content) : msg.content;
+          if (!display) return null;
+          return (
+            <div key={idx} className={`okd-msg-row ${isUser ? 'user' : 'assistant'}`}>
+              {!isUser && (
                 <div className="okd-msg-avatar">
                   <Image src={figure.portraitUrl} alt={figure.name} className="w-full h-full object-cover" fittingType="fill" />
                 </div>
-                <div className="okd-bubble assistant okd-thinking">
-                  <Loader2 className="w-4 h-4 animate-spin" />
-                  <span>{t.thinking}</span>
-                </div>
+              )}
+              <div className={`okd-bubble ${isUser ? 'user' : 'assistant'}`}>
+                {isUser ? (
+                  <p>{display}</p>
+                ) : (
+                  <div className="okd-markdown">
+                    <ReactMarkdown>{display}</ReactMarkdown>
+                  </div>
+                )}
               </div>
-            )}
+            </div>
+          );
+        })}
 
-            {error && (
-              <div className="okd-error-banner" role="alert">
-                <span>{error}</span>
-                <button type="button" onClick={() => setError(null)}>✕</button>
-              </div>
-            )}
+        {awaitingReply && (
+          <div className="okd-msg-row assistant">
+            <div className="okd-msg-avatar">
+              <Image src={figure.portraitUrl} alt={figure.name} className="w-full h-full object-cover" fittingType="fill" />
+            </div>
+            <div className="okd-bubble assistant okd-thinking">
+              <Loader2 className="w-4 h-4 animate-spin" />
+              <span>{t.thinking}</span>
+            </div>
           </div>
+        )}
 
-          <div className="okd-chat-input-bar">
-            <textarea
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              onKeyDown={handleKeyDown}
-              placeholder={t.askPlaceholder}
-              rows={1}
-              className="okd-textarea"
-              disabled={sending}
-            />
-            <button
-              type="button"
-              onClick={() => sendText(input)}
-              disabled={!input.trim() || sending}
-              className="okd-send-btn"
-              aria-label="Send message"
-            >
-              {sending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
-            </button>
+        {error && (
+          <div className="okd-error-banner" role="alert">
+            <span>{error}</span>
+            <button type="button" onClick={() => setError(null)}>✕</button>
           </div>
-        </>
-      )}
+        )}
+      </div>
+
+      <div className="okd-chat-input-bar">
+        <textarea
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={handleKeyDown}
+          placeholder={t.askPlaceholder}
+          rows={1}
+          className="okd-textarea"
+          disabled={sending}
+        />
+        <button
+          type="button"
+          className="okd-send-btn"
+          onClick={() => sendText(input)}
+          disabled={!input.trim() || sending}
+          aria-label="Send message"
+        >
+          {sending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
+        </button>
+      </div>
     </div>
   );
 }
