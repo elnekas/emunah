@@ -40,8 +40,12 @@ export function refineR045Reality(sourceKey,rows){
     const art=geminiCourseDiagrams[config.file];
     // The shared illustration remains intact; only concepts addressed here get controls.
     const labels=art.labels.filter(label=>config.labels[label.id]).map(label=>({...label,detail:config.labels[label.id]}));
+    const order=art.order.filter(id=>config.labels[id]);
     const cues=config.cues.map(([at,id])=>({at:at-start,highlight:labels.findIndex(label=>label.id===id),view:'diagram'}));
     return [{...row,start,end,lesson:config.key,key:config.key,ordinal:config.ordinal,heading:config.heading,id:config.id,type:'mapped',isFilm:true,
-      scene:{heading:config.heading,explanatory:{...art,id:config.id,labels},cues,clip:{duration_seconds:end-start}}}];
+      scene:{heading:config.heading,explanatory:{...art,id:config.id,labels,order,
+        en:{title:config.id==='R045-REALITY-CHECK'?'Is the option real?':'Need and shortcut',
+          alt:config.id==='R045-REALITY-CHECK'?'Possible paths pass through a lens that distinguishes reality from fantasy.':'A real need connects with more than one possible response.'},
+        es:{title:config.heading,alt:config.id==='R045-REALITY-CHECK'?'Una lente ayuda a distinguir una opción real de la fantasía.':'De una necesidad real pueden partir varias respuestas.'}},cues,clip:{duration_seconds:end-start}}}];
   });
 }

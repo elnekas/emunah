@@ -19,6 +19,11 @@ test('R045 shares the two exact explanations while leaving the mismatched third 
   const active=(r,t)=>r.scene.explanatory.labels[recordingVisualAt(r,t-r.start).highlight]?.id;
   assert.deepEqual([active(need,238),active(need,261),active(real,501),active(real,513)],['actual_need','supposed_route','evidence_lens','fantasy']);
   assert.deepEqual(real.scene.explanatory.labels.map(x=>x.id),['evidence_lens','fantasy']);
+  for(const row of [need,real]){
+    const art=row.scene.explanatory;
+    assert.equal(art.order.length,art.labels.length);
+    assert.ok(art.order.every(id=>art.labels.some(x=>x.id===id&&Number.isFinite(x.x_pct)&&Number.isFinite(x.y_pct))));
+  }
 });
 test('R045 does not override a competing exact excerpt or affect any other class',()=>{
   const old={type:'topic',lesson:'A17',language:'es',start:231.96,end:281.96,heading:'Escuchar la necesidad bajo el impulso'};
