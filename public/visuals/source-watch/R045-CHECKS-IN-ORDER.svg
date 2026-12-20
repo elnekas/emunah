@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Three checks, in order</title>
+<desc id="desc">A single route travels from a lens that tests the evidence, past a compass that tests personal fit, to a bridge that tests practical constraints. A dotted shortcut bypasses the first checks and loops back.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbf3df"/><stop offset="1" stop-color="#ede2c8"/></linearGradient>
+ <pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#998365" opacity=".3"/></pattern>
+ <marker id="end" viewBox="0 0 16 12" refX="14" refY="6" markerWidth="3.25" markerHeight="2.5" orient="auto-start-reverse"><path d="M0 0l16 6-16 6 4-6z" fill="#456b5c"/></marker>
+ <marker id="short" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="3" markerHeight="3" orient="auto"><path d="m0 0 12 6-12 6z" fill="#a7643d"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="url(#paper)"/>
+<rect x="38" y="38" width="1524" height="924" rx="46" fill="url(#grid)" stroke="#c5af83" stroke-width="2"/>
+<!-- Contours make a single terrain; the marks aren't separate cards. -->
+<g fill="none" stroke="#ad9a78" stroke-width="3" opacity=".31">
+ <path d="M81 325Q254 223 404 291T695 274 988 301 1208 263 1512 254"/>
+ <path d="M82 285Q254 183 415 251T699 231 986 258 1207 220 1512 211"/>
+ <path d="M82 246Q254 144 426 211T703 191 984 215 1206 178 1512 168"/>
+ <path d="M77 842Q290 916 413 869T689 867 979 855 1204 876 1518 838"/>
+ <path d="M78 885Q290 959 419 910T691 910 979 895 1203 919 1520 881"/>
+</g>
+<path d="M98 530 C235 530 279 526 370 526 S681 525 782 525 1105 525 1230 525 H1485" fill="none" stroke="#d4dfd0" stroke-width="62" stroke-linecap="round"/>
+<path d="M99 530 C235 530 279 526 370 526 S681 525 782 525 1105 525 1230 525 H1490" fill="none" stroke="#456b5c" stroke-width="10" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M481 526l26-13v26zM908 525l26-13v26z" fill="#456b5c"/>
+<!-- 1: an actual lens resolves a vague outline into a clear path -->
+<g transform="translate(361 511)">
+ <circle r="125" fill="#e6ead8" stroke="#456b5c" stroke-width="10"/>
+ <circle r="101" fill="none" stroke="#7a9785" stroke-width="3"/>
+ <path d="M-134 19h271" fill="none" stroke="#456b5c" stroke-width="10"/>
+ <path d="M-108-3q42-64 91 5m-92 40q45 51 91-4" fill="none" stroke="#a7643d" stroke-width="4" stroke-dasharray="5 10" opacity=".8"/>
+ <path d="m89 86 73 73" fill="none" stroke="#896a47" stroke-width="25" stroke-linecap="round"/>
+</g>
+<!-- 2: a compass aligns the direction with the person -->
+<g transform="translate(782 519)">
+ <circle r="116" fill="#f4e3bd" stroke="#98723d" stroke-width="9"/>
+ <path d="M0-93v24M0 70v24M-93 0h24m139 0h24" stroke="#98723d" stroke-width="5"/>
+ <path d="M31-68 15 14-37 62-17-20z" fill="#bc773e" stroke="#784a36" stroke-width="5"/>
+ <path d="M15 14-37 62-17-20" fill="#eee0b9" stroke="#784a36" stroke-width="5"/>
+ <circle r="9" fill="#365b4f"/>
+</g>
+<!-- 3: banks and a bridge deck turn feasibility into a concrete crossing -->
+<g transform="translate(1210 524)">
+ <path d="M-156 60q64-35 99 7t114 0 119-4m-326 33q66-32 101 4t106 1 122-1m-322 28q66-30 101 5t108 2 111-4" stroke="#779c9c" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M-137 11 Q-66-81 0-74T137 11 M-137 11Q-66 88 0 70t137-59" fill="#e9d3a6" stroke="#806343" stroke-width="8"/>
+ <path d="M-132 12q67-33 132-31t132 31M-100-7l3 37m39-51v64m59-70v67m59-60-3 59m43-48-2 35" stroke="#97774f" stroke-width="4" fill="none"/>
+ <path d="M-122 10q67 4 122 4t129-4" stroke="#456b5c" stroke-width="8" fill="none"/>
+</g>
+<!-- Convenience-first route returns to the same spot rather than reaching the destination. -->
+<path d="M160 575 C176 753 394 775 586 779 C883 787 1148 792 1230 710 C1310 627 1091 642 1121 716 C1136 755 1178 757 1206 748" fill="none" stroke="#a7643d" stroke-width="9" stroke-dasharray="13 17" stroke-linecap="round" marker-end="url(#short)"/>
+</svg>

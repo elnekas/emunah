@@ -19,7 +19,7 @@ test('R045 shares the two exact explanations and corrects the personal-fit stret
   assert.match(fit.heading,/sea para ti/);
   assert.equal(fit.scene.explanatory.url,'/visuals/source-watch/R045-FIT-FILTER.svg');
   assert.equal(intervalAt(rows,520),null);
-  assert.equal(intervalAt(rows,1375).heading,'El segundo filtro: ¿es bueno?');
+  assert.equal(intervalAt(rows,1375),null);
   const active=(r,t)=>r.scene.explanatory.labels[recordingVisualAt(r,t-r.start).highlight]?.id;
   assert.deepEqual([active(need,238),active(need,261),active(real,501),active(real,513)],['actual_need','supposed_route','evidence_lens','fantasy']);
   assert.deepEqual(real.scene.explanatory.labels.map(x=>x.id),['evidence_lens','fantasy']);
@@ -42,4 +42,15 @@ test('an existing exact excerpt in the third timing survives and the old heading
  const old={type:'topic',lesson:'A17',language:'es',start:927,end:983.18,heading:'Opciones imaginadas y opciones reales'};
  const exact={type:'passage',start:912.47,end:926};
  assert.deepEqual(refineR045Reality(id,[exact,old]),[exact]);
+});
+
+test('R045 illustrates the three questions in spoken order, with a distinct warning and no false carryover',()=>{
+  const rows=sourceIntervals(id,new Map());
+  const lookup=t=>intervalAt(rows,t);
+  const active=t=>{ const r=lookup(t); return r.scene.explanatory.labels[recordingVisualAt(r,t-r.start).highlight]?.id; };
+  assert.deepEqual([active(1381),active(1384),active(1424),active(1566)],['reality','fit','practical','shortcut']);
+  assert.equal(lookup(1514.01),null);
+  assert.equal(lookup(1540),null);
+  assert.equal(lookup(1595.14),null);
+  assert.match(lookup(1381).scene.explanatory.url,/R045-CHECKS-IN-ORDER.svg$/);
 });

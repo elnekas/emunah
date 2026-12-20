@@ -114,9 +114,157 @@ const personalFit={
   }
 };
 
+const oldChecks=[1373.34,1431.36,'El segundo filtro: ¿es bueno?'];
+const checks={
+  "start": 1378.5,
+  "end": 1514.01,
+  "lesson": "A16",
+  "key": "A16",
+  "ordinal": 7,
+  "language": "es",
+  "heading": "Tres preguntas antes de elegir",
+  "id": "R045-CHECKS-IN-ORDER",
+  "isFilm": true,
+  "type": "mapped",
+  "scene": {
+    "heading": "Tres preguntas antes de elegir",
+    "explanatory": {
+      "id": "R045-CHECKS-IN-ORDER",
+      "variant": "imported",
+      "url": "/visuals/source-watch/R045-CHECKS-IN-ORDER.svg",
+      "order": [
+        "reality",
+        "fit",
+        "practical"
+      ],
+      "labels": [
+        {
+          "id": "reality",
+          "x_pct": 23,
+          "y_pct": 40,
+          "es": "¿Es real?",
+          "en": "Is it real?",
+          "detail": {
+            "es": "Distingue lo que sabes de aquello que todavía estás suponiendo.",
+            "en": "Separate what you know from what you are still assuming."
+          }
+        },
+        {
+          "id": "fit",
+          "x_pct": 49,
+          "y_pct": 40,
+          "es": "¿Me hace bien?",
+          "en": "Is it right for me?",
+          "detail": {
+            "es": "Entre las opciones reales, distingue cuál encaja contigo y con tus valores.",
+            "en": "Among the real options, ask which one fits you and your values."
+          }
+        },
+        {
+          "id": "practical",
+          "x_pct": 76,
+          "y_pct": 41,
+          "es": "¿Puede funcionar?",
+          "en": "Can it work in practice?",
+          "detail": {
+            "es": "Aunque la opción exista y encaje contigo, revisa si tienes los medios para llevarla a cabo.",
+            "en": "Even if the option exists and suits you, check whether you have the means to carry it out."
+          }
+        }
+      ],
+      "en": {
+        "title": "Three questions before choosing",
+        "alt": "One path passes through a lens, a compass and a bridge. A dotted shortcut skips the first questions and loops back."
+      },
+      "es": {
+        "title": "Tres preguntas antes de elegir",
+        "alt": "Un solo camino pasa por una lente, una brújula y un puente. Un atajo punteado evita las primeras preguntas y vuelve sobre sí mismo."
+      }
+    },
+    "clip": {
+      "duration_seconds": 135.51
+    },
+    "cues": [
+      {
+        "at": 1.38,
+        "highlight": 0,
+        "view": "diagram"
+      },
+      {
+        "at": 4.24,
+        "highlight": 1,
+        "view": "diagram"
+      },
+      {
+        "at": 43.45,
+        "highlight": 2,
+        "view": "diagram"
+      }
+    ]
+  }
+};
+const warning={
+  "start": 1561.46,
+  "end": 1595.14,
+  "lesson": "A16",
+  "key": "A16",
+  "ordinal": 7,
+  "language": "es",
+  "heading": "Por qué importa el orden",
+  "id": "R045-CHECKS-SHORTCUT",
+  "isFilm": true,
+  "type": "mapped",
+  "scene": {
+    "heading": "Por qué importa el orden",
+    "explanatory": {
+      "id": "R045-CHECKS-SHORTCUT",
+      "variant": "imported",
+      "url": "/visuals/source-watch/R045-CHECKS-IN-ORDER.svg",
+      "order": [
+        "shortcut"
+      ],
+      "labels": [
+        {
+          "id": "shortcut",
+          "x_pct": 52,
+          "y_pct": 78,
+          "es": "El atajo de la comodidad",
+          "en": "The convenience shortcut",
+          "detail": {
+            "es": "Si empiezas por lo más fácil, puedes quedarte con lo de siempre sin haber planteado las primeras dos preguntas.",
+            "en": "Starting with what is easiest can leave you doing the same thing without asking the first two questions."
+          }
+        }
+      ],
+      "en": {
+        "title": "Why the order matters",
+        "alt": "One path passes through a lens, a compass and a bridge. A dotted shortcut skips the first questions and loops back."
+      },
+      "es": {
+        "title": "Por qué importa el orden",
+        "alt": "Un solo camino pasa por una lente, una brújula y un puente. Un atajo punteado evita las primeras preguntas y vuelve sobre sí mismo."
+      }
+    },
+    "clip": {
+      "duration_seconds": 33.68
+    },
+    "cues": [
+      {
+        "at": 2.96,
+        "highlight": 0,
+        "view": "diagram"
+      }
+    ]
+  }
+};
+
 export function refineR045Reality(sourceKey,rows){
   if(sourceKey!==source) return rows;
-  return rows.flatMap(row=>{
+  const replaced=rows.flatMap(row=>{
+    if(matches(row,oldChecks)){
+      const blocked=rows.some(other=>other!==row && other.start<checks.end && other.end>checks.start);
+      return blocked ? [row] : [{...row,...checks}];
+    }
     // He distinguishes real possibilities from personal fit, not illusion from reality.
     if(matches(row,wronglyNamed)){
       const blocked=rows.some(other=>other!==row && other.start<personalFit.end && other.end>personalFit.start);
@@ -137,4 +285,6 @@ export function refineR045Reality(sourceKey,rows){
           alt:config.id==='R045-REALITY-CHECK'?'Possible paths pass through a lens that distinguishes reality from fantasy.':'A real need connects with more than one possible response.'},
         es:{title:config.heading,alt:config.id==='R045-REALITY-CHECK'?'Una lente ayuda a distinguir una opción real de la fantasía.':'De una necesidad real pueden partir varias respuestas.'}},cues,clip:{duration_seconds:end-start}}}];
   });
+  if(!replaced.some(row=>row.id===checks.id) || rows.some(row=>row.start<warning.end && row.end>warning.start)) return replaced;
+  return [...replaced,warning].sort((a,b)=>a.start-b.start);
 }
