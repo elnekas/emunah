@@ -50,3 +50,7 @@
   .source-watch-screen [data-asset="T17-OPENING-INSTINCT"] .imported-diagram-legend button{min-height:1.8rem}
   .source-watch-screen [data-asset="T17-OPENING-INSTINCT"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}
 }
+
+@media (max-width:300px) and (max-height:640px){
+  .source-watch-screen [data-asset="T17-OPENING-INSTINCT"] .imported-diagram-canvas{max-width:10.25rem}
+}

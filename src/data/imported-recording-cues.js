@@ -290,7 +290,7 @@ const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'
 const t17OpeningCanonical=geminiCourseDiagrams['A09-S06-D01'];
 const t17OpeningDetails={
   hunger_signal:{en:'Hunger signals a real need. It does not decide what to eat.',es:'El hambre señala una necesidad real. No decide qué comer.'},
-  junction:{en:'Wanting to eat does not mean every food is an option. The class uses shrimp as an example.',es:'Tener ganas de comer no significa que cualquier alimento sea una opción. El ejemplo es el camarón.'},
+  junction:{en:'Wanting to eat does not make shrimp an option.',es:'Tener hambre no convierte el camarón en una opción.'},
   directed_response:{en:'Fruit is one way to respond to hunger within what is permitted.',es:'La fruta es una forma de responder al hambre dentro de lo permitido.'}
 };
 const t17OpeningVisual={...t17OpeningCanonical,id:'T17-OPENING-INSTINCT',labels:t17OpeningCanonical.labels.map(label=>({...label,detail:t17OpeningDetails[label.id]}))};
