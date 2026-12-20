@@ -103,7 +103,9 @@ export function compileRecordingFilm(recording, lessons) {
     const contextual=teaching.has(type) ? explanatoryVisual(b.concept) : null;
     const canonicalExplainer=isMapped ? canonical?.explanatory : null;
     const sourceExplainer=recordingImportedVisual(canonicalExplainer,recording.sourceKey,b.id);
-    const explanatory=contextual || sourceExplainer || canonicalExplainer || null;
+    // Replace the earlier generic branching art only in this exact opening beat.
+    const preferSource=recording.sourceKey==='T17' && b.id==='T17-B01' && b.start===0 && b.end===27.08;
+    const explanatory=(preferSource ? sourceExplainer : null) || contextual || sourceExplainer || canonicalExplainer || null;
     const synced=explanatoryCues(explanatory,recording.sourceKey,b.id,b.start,b.end);
     const cues=synced.length ? synced : (b.visualCues||[]).map(c=>{
       if(explanatory?.variant!=='imported') return {...c};

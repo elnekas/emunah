@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {buildWatchScenes} from '../src/lib/lesson-watch.js';
+import {getRecordingFilm,compileRecordingFilm,recordingVisualAt} from '../src/lib/recording-first.js';
+import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
+import {importedRecordingCues,recordingImportedVisual} from '../src/data/imported-recording-cues.js';
+const lessons=new Map(JSON.parse(readFileSync(new URL('../data/ledger/lessons.json',import.meta.url))).map(l=>{
+  for(const lang of ['en','es'])l['article_markdown_'+lang]=readFileSync(new URL('../data/lessons/'+l.lesson_key+'_'+lang+'.md',import.meta.url),'utf8');
+  return [l.lesson_key,l];
+}));
+const canonical=geminiCourseDiagrams['A09-S06-D01'];
+test('T17 opening reuses existing Gemini art, exact boundaries and timed original Spanish phrasing',()=>{
+  const film=getRecordingFilm('T17'),rows=compileRecordingFilm(film,lessons),opening=rows[0];
+  assert.deepEqual([opening.id,opening.start,opening.end,opening.language,opening.key],['T17-B01',0,27.08,'es','A09']);
+  assert.equal(rows.length,film.beats.length);
+  assert.deepEqual([rows[1].id,rows[1].start,rows[1].type],['T17-B02',27.08,'unreviewed']);
+  assert.equal(opening.scene.explanatory.url,canonical.url);
+  assert.ok(readFileSync(new URL('../public'+canonical.url,import.meta.url),'utf8').includes('<svg'));
+  assert.deepEqual(opening.scene.cues.map(({at,highlight})=>[at,highlight]),[[.30,0],[7.62,1],[15.14,2]]);
+  assert.deepEqual([.45,8,16,25].map(t=>recordingVisualAt(opening,t).highlight),[0,1,2,2]);
+  assert.ok(opening.scene.explanatory.labels.every(x=>x.detail.es&&x.detail.en));
+  assert.equal(recordingImportedVisual(canonical,'T17','T17-B02'),null);
+  assert.equal(recordingImportedVisual(canonical,'T18','T17-B01'),null);
+  assert.equal(importedRecordingCues(canonical,'T17','T17-B02',0,27.08).length,0);
+  const lessonScene=buildWatchScenes(lessons.get('A09'),'es').find(scene=>scene.explanatory?.id===canonical.id);
+  assert.equal(lessonScene?.explanatory,canonical);
+  assert.ok(canonical.labels.every(x=>!x.detail));
+  const another=rows.find(row=>row.id!=='T17-B01'&&row.concept==='T17.options');
+  assert.ok(another && another.scene.explanatory.id!==canonical.id);
+});
