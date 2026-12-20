@@ -4,6 +4,8 @@ import { classOverviews } from '../data/source-class-overviews.js';
 import { lessonTopicMaps } from '../data/source-lesson-topic-maps.js';
 import { buildWatchScenes } from './lesson-watch.js';
 import { sourceApprovedImportedDiagram } from '../data/imported-lesson-assets.js';
+import { refineR059Awareness } from '../data/recording-r059-awareness.js';
+import { refineR059SpaceTime } from '../data/recording-r059-space-time.js';
 
 const normalize = s => (s || '').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
 const compact = s => String(s || '').trim();
@@ -86,9 +88,9 @@ export function sourceIntervals(sourceKey, lessons) {
     if (prev?.id===id && prev.end===start) prev.end=end;
     else result.push({...row,start,end,id});
   }
-  return result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
+  return refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
     ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
-  }));
+  }))));
 }
 
 export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">Two ways of knowing</title><desc id="desc">One person is shown directly aware of their own presence, while light from the world reaches them through a window. The window is a metaphor for how we know the world, not a reason to deny it.</desc>
+<defs>
+  <linearGradient id="room" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ede1c7"/><stop offset="1" stop-color="#d3c0a0"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#597989"/><stop offset="1" stop-color="#e4b882"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#fff3ba" stop-opacity=".87"/><stop offset="1" stop-color="#ffdd92" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="500" rx="24" fill="url(#room)"/>
+<path d="M0 415L563 400 800 453V500H0Z" fill="#c5ae8b"/>
+<path d="M0 474l800-21M45 500l526-99M417 500l193-92" stroke="#9b8261" opacity=".38" stroke-width="3"/>
+<path d="M482 77h236v296H482z" fill="#9a7655"/>
+<path d="M492 87h215v275H492z" fill="#403e38"/>
+<path d="M504 97h191v251H504z" fill="url(#sky)"/>
+<path d="M504 259l75-81 47 59 69-59v170H504z" fill="#55716b"/>
+<path d="M504 296l64-45 51 35 76-29v91H504z" fill="#334f50"/>
+<circle cx="652" cy="142" r="24" fill="#fee2a2"/>
+<path d="M599 97v251M503 221h193" stroke="#443d36" stroke-width="7"/>
+<path d="M487 361h228l7 12H480z" fill="#594c3e"/>
+<path d="M504 267l-220 30 108 44 112-52z" fill="#f5dda1" opacity=".38"/>
+<path d="M514 278c-76 4-144 20-227 33" stroke="#99713e" stroke-width="3" fill="none" stroke-dasharray="7 9"/>
+<path d="M296 302l-11 10 15 4" stroke="#99713e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="257" cy="430" rx="120" ry="17" fill="#9d8464" opacity=".54"/>
+<path d="M175 416c12-88 39-96 76-99 42 0 67 22 80 99Z" fill="#37494d"/>
+<path d="M238 321v-23h34v24l-13 15z" fill="#995f44"/>
+<path d="M211 254q0-43 49-47 42-2 49 33l-5 22 8 15-13 4q-4 30-35 33-40-2-48-36z" fill="#b97c56"/>
+<path d="M212 278q-18-27-5-48 13-34 51-32 27 0 46 25-56-11-75 53l-9 13z" fill="#3f3935"/>
+<path d="M286 255h8" stroke="#49372e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="254" cy="355" r="76" fill="url(#light)"/>
+<circle cx="254" cy="355" r="24" fill="none" stroke="#eed391" stroke-width="2" opacity=".84"/>
+<circle cx="254" cy="355" r="7" fill="#f6db91"/>
+</svg>

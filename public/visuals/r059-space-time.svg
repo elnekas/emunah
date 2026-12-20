@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">The events and the grid</title><desc id="desc">A sequence of points travels along a perspective grid. A contrasting gold line outlines the entire grid. The outline marks the framework; it is not another event or a location outside space.</desc>
+<defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f4ead6"/><stop offset="1" stop-color="#dac5a1"/></linearGradient>
+  <linearGradient id="board" x2="1" y2="1"><stop stop-color="#355466"/><stop offset="1" stop-color="#1d3447"/></linearGradient>
+  <clipPath id="bounds"><path d="M252 117H584L734 373H64Z"/></clipPath>
+</defs>
+<rect width="800" height="500" rx="24" fill="url(#paper)"/>
+<path d="M65 375H734L719 404H83Z" fill="#172d3d" opacity=".22"/>
+<path d="M252 117H584L734 373H64Z" fill="url(#board)"/>
+<path d="M235 140h365M215 167h400M190 201h445M160 241h499M126 288h561M87 340h628M295 117L149 375M340 117L243 375M382 117L339 375M424 117l8 258M466 117l59 258M510 117l109 258M551 117l158 258" stroke="#91abb2" stroke-opacity=".4" stroke-width="1.7" fill="none" clip-path="url(#bounds)"/>
+<path d="M252 117H584L734 373H64Z" fill="none" stroke="#a97630" stroke-width="6" stroke-linejoin="round"/>
+<path d="M156 319c43-23 80-62 145-66 61-4 105-37 152-65 25-14 58-20 89-20" fill="none" stroke="#8edacf" stroke-width="5" stroke-linecap="round"/>
+<g fill="#d1f5eb" stroke="#163d45" stroke-width="4"><circle cx="156" cy="319" r="11"/><circle cx="301" cy="253" r="11"/><circle cx="453" cy="188" r="11"/><circle cx="542" cy="168" r="11"/></g>
+<path d="M611 321h35m-3-10 12 10-12 10" fill="none" stroke="#a4c8ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662 311l17 20m0-20-17 20" stroke="#eead8f" stroke-width="4" stroke-linecap="round"/>
+<path d="M95 397v25h610v-25" fill="none" stroke="#a97630" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
