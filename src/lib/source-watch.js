@@ -1,3 +1,4 @@
+import { refineR042Hunger } from '../data/recording-r042-hunger.js';
 import { refineR041Independence } from '../data/recording-r041-independence.js';
 import { sourceWatchTiming } from '../data/source-watch-timing.js';
 import { legacyTopicCues, recentTopicCues } from '../data/source-extra-visuals.js';
@@ -92,7 +93,8 @@ export function sourceIntervals(sourceKey, lessons) {
   const intervals=result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
     ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
   }));
-  return refineR041Independence(sourceKey, refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, intervals)));
+  const aligned = refineR041Independence(sourceKey, refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, intervals)));
+  return refineR042Hunger(sourceKey, aligned);
 }
 
 export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {

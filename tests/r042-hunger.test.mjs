@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {sourceIntervals,intervalAt} from '../src/lib/source-watch.js';
+import {recordingVisualAt} from '../src/lib/recording-first.js';
+import {refineR042Hunger} from '../src/data/recording-r042-hunger.js';
+import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
+const source='EMU-L26-R042';
+test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
+  const rows=sourceIntervals(source,new Map());
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.equal(intervalAt(rows,340),null);
+  assert.equal(intervalAt(rows,2198.26),null);
+  const row=intervalAt(rows,2180);
+  assert.equal(row.scene.explanatory.url,geminiCourseDiagrams['A09-S06-D01'].url);
+  const highlight=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+  assert.deepEqual([highlight(2170),highlight(2172.1),highlight(2175),highlight(2180),highlight(2195)],[undefined,'hunger_signal','junction','directed_response','directed_response']);
+  assert.deepEqual(row.scene.cues.map(c=>+(c.at+row.start).toFixed(2)),[2171.97,2174.15,2178.91]);
+});
+test('other recordings and exact competing intervals are not rewritten',()=>{
+  const row={type:'topic',lesson:'A09',language:'es',heading:'Escuchar el cuerpo sin darle el mando',start:2130.02,end:2188.48,scene:{}};
+  const exact={type:'passage',start:2188.48,end:2200,scene:{}};
+  const rows=[row,exact];
+  assert.equal(refineR042Hunger('T17',rows),rows);
+  assert.deepEqual(refineR042Hunger(source,rows),rows);
+});
