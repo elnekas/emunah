@@ -5,6 +5,7 @@ import OlamKatanDialogue from '@/pages/OlamKatanDialogue';
 import host from '@/components/olam-katan/dialogue-host.css?inline';
 import dialogue from '@/styles/olam-katan-dialogue.css?inline';
 import reading from '@/styles/dialogue-reading.css?inline';
+import '@/components/olam-katan/tour/TourHost';
 
 const styles = [host, dialogue, reading].join('\n');
 

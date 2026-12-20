@@ -1,5 +1,4 @@
 /* Use the active world's glass and ink, including the night palette in Adam. */
-#ok-tour-root { display:contents; }
 #ok-tour-launch {
   display:inline-flex; align-items:center; justify-content:center; gap:5px; flex:none;
   min-height:32px; padding:5px 9px; border:0; border-radius:9px; background:none;
@@ -51,9 +50,9 @@
   #ok-tour-launch { min-width:40px; min-height:40px; }
   .ok-tour-card button { min-height:44px; }
 }
-@media (max-width:720px) {
+@media (max-width:840px) {
   #ok-tour-launch { padding-inline:6px; }
-  #ok-tour-launch span { display:none; }
+  #ok-tour-launch svg { display:none; }
 }
 @media (max-height:440px) {
   .ok-tour-card { width:min(406px,100%); padding:5px 16px 10px; }
