@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -35,4 +35,23 @@ test('R042 restores the angels discussion as an A15 application, with no invente
   const highlight=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
   assert.deepEqual([highlight(356),highlight(367),highlight(401),highlight(445)],[undefined,'our_work','can_fail','mercy_possible']);
   assert.deepEqual(row.scene.cues.map(c=>+(c.at+row.start).toFixed(2)),[366.43,399.06,442.57]);
+});
+
+test('R042 gives the anonymous-versus-known comparison its exact A08 art, not a ruling',()=>{
+  const rows=sourceIntervals(source,new Map());
+  const row=intervalAt(rows,620);
+  assert.equal(row.scene.explanatory.url,geminiCourseDiagrams['A08-APP-NATIVE-35-V14-D01'].url);
+  assert.equal(row.language,'es');
+  assert.equal(intervalAt(rows,569.19),null);
+  assert.equal(intervalAt(rows,642.4),null);
+  assert.equal(intervalAt(rows,651),null);
+  const highlight=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+  assert.deepEqual([highlight(570),highlight(590),highlight(604),highlight(630)],['anonymous_dignity','anonymous_dignity','known_care','known_care']);
+  assert.match(row.scene.explanatory.labels.find(x=>x.id==='known_care').detail.es,/¿qué cambia/);
+  assert.equal(row.ordinal,undefined);
+  const old={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+  const existing={type:'passage',start:566,end:600,scene:{}};
+  const withExisting=refineR042Hunger(source,[old,existing]);
+  assert.ok(withExisting.includes(existing));
+  assert.ok(!withExisting.some(x=>x.id==='R042-GIVING-56920'));
 });

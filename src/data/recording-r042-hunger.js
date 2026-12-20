@@ -24,6 +24,17 @@ const angelsVisual={...angelsCanonical,id:'R042-ANGELS-MERCY',labels:angelsCanon
 const angelsCues=[[366.43,'our_work'],[399.06,'can_fail'],[442.57,'mercy_possible']];
 const makeCues=(timings,art,start)=>timings.map(([at,id])=>({at:at-start,highlight:art.labels.findIndex(label=>label.id===id),view:'diagram'}));
 
+const tzedakahRange={start:569.20,end:642.40};
+const tzedakahHeading='Dar en secreto y dar a conocer un regalo';
+const givingCanonical=geminiCourseDiagrams['A08-APP-NATIVE-35-V14-D01'];
+const givingWording={
+  anonymous_dignity:{en:'Giving without revealing identities can protect the dignity of the person receiving help.',es:'Dar sin revelar identidades puede proteger la dignidad de quien recibe ayuda.'},
+  known_care:{en:'With a personal gift, what changes if the recipient knows who gave it?',es:'En un regalo personal, ¿qué cambia si se sabe quién lo dio?'}
+};
+const givingVisual={...givingCanonical,id:'R042-GIVING-DIGNITY',labels:givingCanonical.labels.map(label=>({...label,
+  ...(label.id==='known_care'?{en:'When the giver is known',es:'Cuando se sabe quién dio el regalo'}:{}),detail:givingWording[label.id]}))};
+const givingCues=[[569.20,'anonymous_dignity'],[603.34,'known_care']];
+
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -31,7 +42,7 @@ export function refineR042Hunger(sourceKey,rows){
   const matches=(row,rule)=>Object.entries(rule).every(([k,v])=>row[k]===v);
   const topic=rows.find(row=>matches(row,previous));
   const conflict=rows.some(row=>row!==topic && row.start<range.end && row.end>range.start);
-  return rows.flatMap(row=>{
+  const refined=rows.flatMap(row=>{
     // The previous timeline stopped partway through a different topic and mislabeled it.
     // The 326–351 lead-in remains without a timed illustration.
     if(matches(row,stale)){
@@ -47,4 +58,10 @@ export function refineR042Hunger(sourceKey,rows){
         scene:{heading,explanatory:visual,clip:{duration_seconds:range.end-range.start},cues:makeCues(cuePoints,visual,range.start)}}
     ];
   });
+  // Exact source intervals always win; never overlay another editor's timing.
+  if(!rows.some(row=>matches(row,stale)) || refined.some(row=>row.start<tzedakahRange.end && row.end>tzedakahRange.start)) return refined;
+  return [...refined,{...tzedakahRange,source,key:'A08',lesson:'A08',language:'es',id:'R042-GIVING-56920',
+    type:'mapped',isFilm:true,heading:tzedakahHeading,scene:{heading:tzedakahHeading,explanatory:givingVisual,
+      clip:{duration_seconds:tzedakahRange.end-tzedakahRange.start},cues:makeCues(givingCues,givingVisual,tzedakahRange.start)}
+  }].sort((a,b)=>a.start-b.start);
 }
