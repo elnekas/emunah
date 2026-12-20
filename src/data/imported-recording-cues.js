@@ -1,3 +1,4 @@
+import { geminiCourseDiagrams } from './gemini-course-assets.js';
 import { r058PoleVisual, r058PoleCues } from './recording-r058.js';
 import { r057TravelVisual, r057TravelCues } from './recording-r057.js';
 import { r055RooftopVisual, r055RooftopCues } from './recording-r055.js';
@@ -285,7 +286,18 @@ const r040HeartVisual = {
 };
 const r040HeartCues=new Map([['EMU-L26-R040-B11',[[580.94,'intention'],[601.08,'effect'],[618.30,'pause']]]]);
 
+// T17 opening: reuse the exact A09 §6 art, with captions for the examples spoken here.
+const t17OpeningCanonical=geminiCourseDiagrams['A09-S06-D01'];
+const t17OpeningDetails={
+  hunger_signal:{en:'Hunger signals a real need. It does not decide what to eat.',es:'El hambre señala una necesidad real. No decide qué comer.'},
+  junction:{en:'Wanting to eat does not make shrimp an option.',es:'Tener hambre no convierte el camarón en una opción.'},
+  directed_response:{en:'Fruit is one way to respond to hunger within what is permitted.',es:'La fruta es una forma de responder al hambre dentro de lo permitido.'}
+};
+const t17OpeningVisual={...t17OpeningCanonical,id:'T17-OPENING-INSTINCT',labels:t17OpeningCanonical.labels.map(label=>({...label,detail:t17OpeningDetails[label.id]}))};
+const t17OpeningCues=new Map([['T17-B01',[[0.30,'hunger_signal'],[7.62,'junction'],[15.14,'directed_response']]]]);
+
 const groupsBySource = new Map([
+  ['T17',[{canonical:'A09-S06-D01',visual:t17OpeningVisual,cues:t17OpeningCues}]],
   ['EMU-L26-R058',[{canonical:'A05-S03-D01',visual:r058PoleVisual,cues:r058PoleCues}]],
   ['EMU-L26-R057',[{canonical:'A19-S07-D01',visual:r057TravelVisual,cues:r057TravelCues}]],
   ['EMU-L26-R055',[{canonical:'A03-S07-D01',visual:r055RooftopVisual,cues:r055RooftopCues}]],
