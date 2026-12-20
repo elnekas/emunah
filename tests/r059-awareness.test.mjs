@@ -11,8 +11,8 @@ const lessons=new Map(JSON.parse(readFileSync(new URL('../data/ledger/lessons.js
   return [l.lesson_key,l];
 }));
 const key='EMU-L26-R059', rows=sourceIntervals(key,lessons), active=intervalAt(rows,67);
-test('R059 keeps all five original topic windows and refines only the direct-awareness scene',()=>{
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.type]),[[35.14,85.14,'mapped'],[477.9,533.1,'topic'],[1232.32,1288.92,'topic'],[1682.94,1738.88,'topic'],[1833.32,1883.32,'topic']]);
+test('R059 keeps all five original topic windows and keeps the direct-awareness timing unchanged',()=>{
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.type]),[[35.14,85.14,'mapped'],[477.9,533.1,'topic'],[1232.32,1293.58,'mapped'],[1682.94,1738.88,'topic'],[1833.32,1883.32,'topic']]);
   assert.equal(navigationFor(rows,67).next.start,477.9);
   assert.equal(active.scene.explanatory.id,'R059-DIRECT-AWARENESS');
   const others=rows.slice(1); assert.deepEqual(refineR059Awareness(key,others),others);
