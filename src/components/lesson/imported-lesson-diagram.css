@@ -54,3 +54,20 @@
 @media (max-width:300px) and (max-height:640px){
   .source-watch-screen [data-asset="T17-OPENING-INSTINCT"] .imported-diagram-canvas{max-width:10.25rem}
 }
+
+/* T38 uses the original lesson art with shorter source captions and compact phone spacing. */
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset="T38-NATURAL-LAW-AND-CHOICE"]{padding:.32rem}
+  .source-watch-screen [data-asset="T38-NATURAL-LAW-AND-CHOICE"] .imported-diagram-canvas{max-width:11.5rem}
+  .source-watch-screen [data-asset="T38-NATURAL-LAW-AND-CHOICE"] .imported-diagram-legend{gap:.1rem .25rem;margin-top:.2rem}
+  .source-watch-screen [data-asset="T38-NATURAL-LAW-AND-CHOICE"] .imported-diagram-legend button{min-height:1.8rem}
+  .source-watch-screen [data-asset="T38-NATURAL-LAW-AND-CHOICE"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}
+}
+
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset="R041-INDEPENDENCE"]{padding:.32rem}
+  .source-watch-screen [data-asset="R041-INDEPENDENCE"] .imported-diagram-canvas{max-width:10.75rem}
+  .source-watch-screen [data-asset="R041-INDEPENDENCE"] .imported-diagram-legend{gap:.1rem .25rem;margin-top:.2rem}
+  .source-watch-screen [data-asset="R041-INDEPENDENCE"] .imported-diagram-legend button{min-height:1.8rem}
+  .source-watch-screen [data-asset="R041-INDEPENDENCE"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}
+}

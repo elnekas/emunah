@@ -644,6 +644,29 @@ export const torahCitations = {
       "es": "Séptimo principio: la profecía de Moshé"
     }
   },
+  "exodus-20-15-sounds": {
+    "ref": "Exodus 20:15",
+    "url": "https://www.sefaria.org/Exodus.20.15",
+    "he": "וכל העם ראים את הקולת",
+    "en": "All the people saw the sounds.",
+    "es": "Todo el pueblo veía los sonidos.",
+    "titles": {
+      "en": "The people saw the sounds",
+      "es": "El pueblo veía los sonidos"
+    }
+  },
+  "rashi-exodus-20-15-seeing": {
+    "ref": "Rashi on Exodus 20:15:2",
+    "url": "https://www.sefaria.org/Rashi_on_Exodus.20.15.2",
+    "he": "רואין את הנשמע שאי אפשר לראות במקום אחר",
+    "en": "They saw what is heard, which cannot be seen anywhere else.",
+    "es": "Veían lo que se oye, algo que no se puede ver en ningún otro lugar.",
+    "titles": {
+      "en": "Rashi on seeing what is heard",
+      "es": "Rashi sobre ver lo que se oye"
+    },
+    "relatedRecordingKeys": ["EMU-L26-R061"]
+  },
   "exodus-20-16-speak": {
     "ref": "Exodus 20:16",
     "url": "https://www.sefaria.org/Exodus.20.16",
@@ -658,6 +681,7 @@ export const torahCitations = {
   "makkot-24a-1-first-two": {
     "ref": "Makkot 24a:1",
     "url": "https://www.sefaria.org/Makkot.24a.1",
+    "relatedRecordingKeys": ["EMU-L26-R061"],
     "he": "״אנכי״ ו״לא יהיה לך״ מפי הגבורה שמענום",
     "en": "“I am” and “You shall have no other”: we heard them directly from God.",
     "es": "«Yo soy» y «No tendrás otros»: los oímos directamente de Dios.",
@@ -691,6 +715,26 @@ export const torahCitations = {
 };
 
 export const torahMentions = [
+  {
+    "id": "exodus-20-15-sounds",
+    "sourceKey": "EMU-L26-R061",
+    "at": 333.25,
+    "lessonKeys": [],
+    "notes": {
+      "en": "The class echoes the verse’s wording here. The passage describes what the people witnessed; the surrounding explanation is the teacher’s interpretation.",
+      "es": "La clase retoma aquí las palabras del versículo. El pasaje describe lo que presenció el pueblo; la explicación que lo rodea es la interpretación del maestro."
+    }
+  },
+  {
+    "id": "exodus-20-16-speak",
+    "sourceKey": "EMU-L26-R061",
+    "at": 391.09,
+    "lessonKeys": [],
+    "notes": {
+      "en": "This verse records the people’s request that Moshe speak. It does not say how many commandments they heard directly.",
+      "es": "El versículo recoge la petición del pueblo de que hable Moshé. No dice cuántos mandamientos oyeron directamente."
+    }
+  },
   {"id":"t34-mesillat-9-13","sourceKey":"T34","at":2311.86,"lessonKeys":[],"notes":{"en":"The class reads the Ramchal’s distinction between trust in Hashem and exposing oneself to danger.","es":"La clase lee la distinción del Ramjal entre confiar en Hashem y exponerse al peligro."}},
   {"id":"t34-mesillat-9-16","sourceKey":"T34","at":2327.21,"lessonKeys":[],"notes":{"en":"The class reads and explains the Ramchal’s warning about layers of precaution that can displace Torah study and service.","es":"La clase lee y explica la advertencia del Ramjal sobre las precauciones que pueden terminar desplazando el estudio de Torá y el servicio a Hashem."}},
   {"id":"gittin-57a-13-eretz-tzvi","sourceKey":"EMU-L26-R040","at":277.84,"parallel":true,"lessonKeys":[],"notes":{"en":"Related reading. The rabbinic text compares Eretz Tzvi with a deer’s hide and then speaks of room for the land’s inhabitants. The class retells the image without naming the tractate.","es":"Lectura relacionada. El texto rabínico compara Éretz Tzví con la piel del ciervo y luego habla de espacio para los habitantes de la tierra. La clase relata la imagen sin nombrar el tratado."}},

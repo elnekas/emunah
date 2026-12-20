@@ -296,7 +296,19 @@ const t17OpeningDetails={
 const t17OpeningVisual={...t17OpeningCanonical,id:'T17-OPENING-INSTINCT',labels:t17OpeningCanonical.labels.map(label=>({...label,detail:t17OpeningDetails[label.id]}))};
 const t17OpeningCues=new Map([['T17-B01',[[0.30,'hunger_signal'],[7.62,'junction'],[15.14,'directed_response']]]]);
 
+// T38 B10 distinguishes what nature does from what a person ought to do.
+const t38LawCanonical=geminiCourseDiagrams['A19-S05-D01'];
+const t38LawCopy={
+  physical_law:{en:'Natural law',es:'Ley natural',detail:{en:'Gravity pulls downward without anyone having to choose.',es:'La gravedad atrae hacia abajo sin que tengamos que elegir.'}},
+  concealment_space:{en:'Room to choose',es:'Espacio para elegir',detail:{en:'The next scene takes up why there is room for free choice.',es:'La escena siguiente explica por qué hay espacio para elegir.'}},
+  moral_agent:{en:'Moral obligation',es:'Deber moral',detail:{en:'A moral rule tells us how we ought to act.',es:'Una norma moral indica cómo deberíamos actuar.'}},
+  real_paths:{en:'Different choices',es:'Distintas elecciones',detail:{en:'The rule does not automatically determine what we do.',es:'La norma no determina automáticamente lo que hacemos.'}}
+};
+const t38LawVisual={...t38LawCanonical,id:'T38-NATURAL-LAW-AND-CHOICE',labels:t38LawCanonical.labels.map(label=>({...label,...t38LawCopy[label.id]}))};
+const t38LawCues=new Map([['T38-B10',[[278.86,'physical_law'],[295.10,'moral_agent'],[301.70,'real_paths']]]]);
+
 const groupsBySource = new Map([
+  ['T38',[{canonical:'A19-S05-D01',visual:t38LawVisual,cues:t38LawCues}]],
   ['T17',[{canonical:'A09-S06-D01',visual:t17OpeningVisual,cues:t17OpeningCues}]],
   ['EMU-L26-R058',[{canonical:'A05-S03-D01',visual:r058PoleVisual,cues:r058PoleCues}]],
   ['EMU-L26-R057',[{canonical:'A19-S07-D01',visual:r057TravelVisual,cues:r057TravelCues}]],

@@ -1,3 +1,4 @@
+import { refineR041Independence } from '../data/recording-r041-independence.js';
 import { sourceWatchTiming } from '../data/source-watch-timing.js';
 import { legacyTopicCues, recentTopicCues } from '../data/source-extra-visuals.js';
 import { classOverviews } from '../data/source-class-overviews.js';
@@ -88,9 +89,10 @@ export function sourceIntervals(sourceKey, lessons) {
     if (prev?.id===id && prev.end===start) prev.end=end;
     else result.push({...row,start,end,id});
   }
-  return refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
+  const intervals=result.filter(row=>row.end-row.start>=(row.level===3?4:10)).map(row=>({
     ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
-  }))));
+  }));
+  return refineR041Independence(sourceKey, refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, intervals)));
 }
 
 export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {
