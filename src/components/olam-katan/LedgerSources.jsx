@@ -2,9 +2,9 @@ import React from 'react';
 import styles from './ledger-sources.css?inline';
 
 const labels = {
-  en: {title:'Sources', open:'Read on Sefaria', edition:'Edition', license:'License', torah:'Torah text', commentary:'Commentary', work:'Author’s work'},
-  es: {title:'Fuentes', open:'Leer en Sefaria', edition:'Edición', license:'Licencia', torah:'Texto de la Torá', commentary:'Comentario', work:'Obra del autor'},
-  he: {title:'מקורות', open:'קריאה בספריא', edition:'מהדורה', license:'רישיון', torah:'פסוקי התורה', commentary:'פרשנות', work:'חיבור של המחבר'}
+  en: {title:'Sources', guidance:'These passages inform the reply. Only the excerpts below are quotations.', open:'Read on Sefaria', edition:'Edition', license:'License', torah:'Torah text', commentary:'Commentary', work:'Author’s work'},
+  es: {title:'Fuentes', guidance:'Estos pasajes sirven de base para la respuesta. Solo los extractos de abajo son citas textuales.', open:'Leer en Sefaria', edition:'Edición', license:'Licencia', torah:'Texto de la Torá', commentary:'Comentario', work:'Obra del autor'},
+  he: {title:'מקורות', guidance:'התשובה נשענת על המקורות האלה. רק הקטעים המובאים להלן הם ציטוטים.', open:'קריאה בספריא', edition:'מהדורה', license:'רישיון', torah:'פסוקי התורה', commentary:'פרשנות', work:'חיבור של המחבר'}
 };
 
 const text = value => typeof value === 'string' && value.trim() ? value : '';
@@ -35,6 +35,7 @@ export default function LedgerSources({ sources, lang = 'en' }) {
     <style>{styles}</style>
     <details className="okd-ledger-sources" lang={copy === labels.en ? 'en' : locale} dir={locale === 'he' ? 'rtl' : 'ltr'}>
       <summary><span aria-hidden="true" className="okd-ls-chevron">›</span><span>{copy.title}</span><span className="okd-ls-count">{rows.length}</span></summary>
+      <p className="okd-ls-guide">{copy.guidance}</p>
       <ul>{rows.map(s => {
         const licenseURL = trustedURL(s.licenseUrl, licenses);
         const credit = [text(s.author), copy[s.kind === 'verse' ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);

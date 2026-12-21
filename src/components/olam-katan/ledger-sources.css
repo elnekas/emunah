@@ -12,3 +12,5 @@
 .okd-ledger-sources a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
 .okd-ledger-sources footer,.okd-ls-meta{font-size:.84em;line-height:1.5}
 .okd-ledger-sources footer{display:flex;flex-wrap:wrap;gap:.15em .8em;margin-top:.35em}
+
+.okd-ls-guide{margin:.1em 0 .7em;font-size:.88em;line-height:1.45}
