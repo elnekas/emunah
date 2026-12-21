@@ -119,4 +119,3 @@ export async function discoverSources(input={},opts={}) {
  }
  return orderedAndLimited([...direct,...groups.flat(),...remote,...off],14);
 }
-
