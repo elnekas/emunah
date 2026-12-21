@@ -77,7 +77,7 @@ export default function OlamKatanDialogue({ onDismiss }) {
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
-  if (loadError || (inline && catalog && !activeFigure)) {
+  if (loadError || (!pilotOpen && inline && catalog && !activeFigure)) {
     return (
       <div className="okd-root okd-center" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <p className="text-sm text-amber-200">{loadError || ({en:'No chat profile found for this character.', es:'No se encontró el perfil de este personaje.', he:'לא נמצא פרופיל לדמות זו.'})[lang]}</p>
@@ -101,11 +101,17 @@ export default function OlamKatanDialogue({ onDismiss }) {
       {pilotOpen && (
         <SefariaPilot
           catalog={catalog}
-          initialPersona={activeFigure?.id}
+          initialPersona={initialMode === 'beit-midrash' ? selectedMefareshId || activeFigure?.id : activeFigure?.id}
           initialRole={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
           initialParshaId={activeParsha?.id}
           initialLang={lang}
-          onClose={() => setPilotOpen(false)}
+          onClose={() => {
+            if (initialMode === 'beit-midrash' && !activeFigure) {
+              setSelectedMefareshId('');
+              setStage('hall');
+            }
+            setPilotOpen(false);
+          }}
         />
       )}
       {!pilotOpen && (stage === 'chat' || stage === 'hall') && (
