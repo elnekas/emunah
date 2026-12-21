@@ -41,15 +41,27 @@ export function resolveRamchalScope(question,prior=null){
  if(/\b(?:all (?:your )?(?:works|books)|across your writings|switch topics|todas (?:tus )?(?:obras)|otro tema)\b|בכל (?:כתביך|הספרים)|נושא אחר/u.test(q))prior=null;
  const named=Object.keys(bookNames).filter(k=>bookNames[k].some(v=>bounded.includes(' '+norm(v)+' ')));
  const work=named.length===1?named[0]:prior?.work;
+ // “Are you saying the book starts in chapter two?” challenges a claim; it is not
+ // a request to move the reading. Corrections with a positive target still win.
+ const corrected=q.match(/(?:i (?:meant|asked (?:for|about))|me referia (?:al?|a la)|quise decir|התכוונתי (?:ל)?)\s+(.+?)(?:\s+(?:not|no el|no la|ולא)\s|$)/u);
+ if(corrected && prior?.work && !named.length)return resolveRamchalScope(corrected[1],prior);
+ const challenged=/\b(?:starts?|begins?|started|began|empieza|comienza|empieza el libro|comienza el libro)\s+(?:(?:in|at|from|with|en|con|el|la|the)\s+)*(?:(?:first|second|primer|segundo|primero)\s+)?(?:chapter|capitulo)|(?:מתחיל|מתחילה|נפתח)\s+(?:ב?פרק|ב?הפרק)|\b(?:didnt|did not|never)\s+ask\s+(?:you\s+)?(?:for|about)|\bno (?:te )?pedi |לא ביקשתי/u.test(q);
+ if(challenged && work==='dh')return prior?.work==='dh'&&prior.chapter?prior:{work:'dh',part:1,chapter:1,paragraph:null,stem:dhChapters[0][0]};
+ const denied=/\b(?:instead of|not|rather than|no el|no la)\s/u;
+ const actionable=q.split(denied)[0]||q;
  if(named.length>1)return {works:named}; // only the explicitly requested works
  const same=work===prior?.work;
  const parts=['part','parte','חלק'], chs=['chapter','capitulo','פרק','opening','פתח','siman','סימן'];
- let part=adjacent(q,parts),chapter=adjacent(q,chs);
+ let part=adjacent(actionable,parts),chapter=adjacent(actionable,chs);
  let paragraph=adjacent(q,['paragraph','section','párrafo','parrafo','סעיף','פסקה']);
+ if(chapter==null&&same&&prior?.chapter){
+  if(/\b(?:next chapter|siguiente capitulo|capitulo siguiente)\b|הפרק הבא/u.test(q))chapter=prior.chapter+1;
+  else if(/\b(?:previous chapter|preceding chapter|capitulo anterior)\b|הפרק הקודם/u.test(q))chapter=prior.chapter-1;
+ }
  const wantsIntro=/\b(?:introduction|preface|introduccion)\b|הקדמה/u.test(q);
  if(!work)return chapter!=null||part!=null||paragraph!=null?{unresolved:true}:prior?.works?prior:null;
  // Canonical named node takes priority when it is explicitly named.
- let stem=work==='dh'&&dhChapters.flat().find(n=>bounded.includes(' '+norm(n)+' '));
+ let stem=work==='dh'&&dhChapters.flat().find(n=>bounded.includes(' '+norm(n)+' ')||bounded.includes(' '+norm(n.split(', ').at(-1))+' '));
  if(stem){const pi=dhChapters.findIndex(a=>a.includes(stem));part=pi+1;chapter=dhChapters[pi].indexOf(stem)+1;}
  const punct=String(question).normalize('NFD').replace(/\p{M}/gu,'').match(/(?:^|\s)(\d+)\s*[:.]\s*(\d+)(?:\s*[:.]\s*(\d+))?(?=$|[^\d])/);
  if(punct&&named.length===1){
@@ -63,7 +75,7 @@ export function resolveRamchalScope(question,prior=null){
   if(/^\d+(?:\s|$)/.test(tail))chapter=Number(tail.split(' ')[0]);
  }
  if(wantsIntro)return {work,intro:true};
- if(chapter==null && part==null && paragraph==null && same && !named.length)return prior;
+ if(chapter==null && part==null && paragraph==null && same && (!named.length||prior?.chapter))return prior;
  if(chapter==null && part==null && paragraph!=null && same)chapter=prior?.chapter??null;
  if(work==='dh'){
   if(part==null&&chapter!=null)part=(same&&prior?.part)||1;

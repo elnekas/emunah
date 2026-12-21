@@ -1,5 +1,6 @@
 // Applies only to the native Ramchal conversation. Matching a phrase proves it appears
 // in the offered passage; it does NOT prove the model's interpretation follows from it.
+import {dhChapters} from './olam-katan-dh-chapters.js';
 const NAMES = {
   en: { grounded:'AI interpretation · compare with the Hebrew below', free:'Conversation · no verified quotation attached' },
   es: { grounded:'Interpretación de la IA · compárala con el hebreo de abajo', free:'Conversación · sin cita textual verificada' },
@@ -14,8 +15,29 @@ export function wrapRamchalTurn({grounding='',message,sources=[],scope=null}){
   // These are trusted local data only. No question or model reply goes into this shelf.
   const allowed=sources.filter(s=>s.author==='Ramchal'&&s.personaIds?.includes('ramchal')).slice(0,6);
   base.active_reading_scope=scope;
+  if(scope?.work==='dh')base.edition_order={
+    introduction:"Unnumbered introduction precedes the four parts.",
+    first_numbered_chapter:dhChapters[0][0],second_numbered_chapter:dhChapters[0][1],
+    note:"Only use this structural metadata to distinguish locations or correct a mistaken premise. It is not permission to teach a different chapter. If asked what the first chapter covers, it is Part One, On the Creator, never the purpose of creation or another work."
+  };
   base.approved_source_shelf=allowed.map(({id,ref,hebrew,sourceSpeaker})=>({id,ref,hebrew,...(sourceSpeaker?{sourceSpeaker}: {})}));
   return '<grounding_context>\n'+JSON.stringify(base,null,2)+'\n</grounding_context>\n\n<ok_citation_protocol>\n'+protocol+'\n</ok_citation_protocol>\n<ok_ledger_offer>'+JSON.stringify(allowed.map(s=>s.id))+'</ok_ledger_offer>\n\n<user_message>\n'+message+'\n</user_message>';
+}
+export function readRamchalScopeHistory(messages){
+ for(let i=messages.length-1;i>=0;i--){
+  const m=messages[i];if(m?.role!=='user'||typeof m.content!=='string')continue;
+  const match=m.content.match(/^<grounding_context>\s*([\s\S]*?)\s*<\/grounding_context>/u);
+  if(!match)continue;
+  try{
+    const b=JSON.parse(match[1]);
+    if(b.mode!=='mefaresh'||b.mefaresh?.name!=='Ramchal'||!Object.hasOwn(b,'active_reading_scope'))continue;
+    const a=b.active_reading_scope;
+    if(a===null || typeof a==='object')return {found:true,scope:a};
+    // Older scoped drafts saved only the canonical node label.
+    if(typeof a==='string'){const p=dhChapters.findIndex(ns=>ns.includes(a));if(p>=0)return {found:true,scope:{work:'dh',part:p+1,chapter:dhChapters[p].indexOf(a)+1,stem:a}};}
+  }catch{}
+ }
+ return {found:false,scope:null};
 }
 const norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').replace(/[״׳'"]/gu,'').replace(/[^א-ת]+/gu,' ').trim();
 export function readRamchalReply(content,allowed){

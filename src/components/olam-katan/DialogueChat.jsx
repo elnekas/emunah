@@ -17,7 +17,7 @@ import {
 
 import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '@/lib/olam-katan-ramchal-corpus';
 
-import {wrapRamchalTurn, readRamchalReply, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
+import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
 
 const AGENT_NAME = 'olam_katan_dialogue';
 const EMPTY_SHELF = Object.freeze([]);
@@ -121,13 +121,14 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         const docs=await loadRamchalCorpus();
         if(docs.length){selectionShelf=expandRamchalShelf(seed,docs);setExtended(docs);}
       }
-      const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,readingScope.current) : null;
+      const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
+      const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
       const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
-      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope?.stem || turn?.scope || null};
+      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
       const payloadContent = isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      setMessages((prev) => [...prev, { role: 'user', content: clean }]);
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       previousOffer.current = shelf.map(s=>s.id);
