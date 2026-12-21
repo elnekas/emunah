@@ -171,29 +171,29 @@ const AVRAHAM_DEPARTURE={
   he:'הייתי מצביע על הרגע שבו עזבתי את הבית שהכרתי. השם אמר לי ללכת אל הארץ שיראה לי, והלכתי. בעיניי, העיקר היה לעשות את הצעד הראשון בלי לראות עדיין לאן הוא יוביל.',
 };
 const AVRAHAM_EGYPT={
-  en:'The choice I’d look hardest at was in Egypt. I asked Sarai to say she was my sister to save my life. She was the one taken into Pharaoh’s house. I’d ask myself whether I put the cost of my fear on her.',
-  es:'La decisión que más revisaría fue en Egipto. Le pedí a Sarai que dijera que era mi hermana para salvar mi vida. A ella se la llevaron a la casa del faraón. Me preguntaría si hice que ella cargara con el costo de mi miedo.',
-  he:'הבחירה שהייתי בוחן מחדש היא מה שעשיתי במצרים. ביקשתי משרי לומר שהיא אחותי כדי להציל את חיי. אותה לקחו לבית פרעה. הייתי שואל את עצמי אם הפלתי עליה את המחיר של הפחד שלי.',
+  en:'The choice I’d look hardest at was on the way into Egypt. I asked Sarai to say she was my sister to save my life. She was the one taken into Pharaoh’s house. I’d ask myself whether I put the cost of my fear on her.',
+  es:'La decisión que más revisaría fue al acercarme a Egipto. Le pedí a Sarai que dijera que era mi hermana para salvar mi vida. A ella se la llevaron a la casa del faraón. Me preguntaría si hice que ella cargara con el costo de mi miedo.',
+  he:'הבחירה שהייתי בוחן מחדש היא מה שעשיתי כשהתקרבתי למצרים. ביקשתי משרי לומר שהיא אחותי כדי להציל את חיי. אותה לקחו לבית פרעה. הייתי שואל את עצמי אם הפלתי עליה את המחיר של הפחד שלי.',
 };
 const AVRAHAM_APPLICATION={
   en:'When a choice feels frightening, ask two things: What step is mine to take even though I can’t see the outcome? And who else might pay for the way I protect myself? If someone else bears the risk, pause and bring them into the decision.',
   es:'Cuando una decisión te dé miedo, hazte dos preguntas: ¿Qué paso me toca dar aunque no sepa cómo acabará? ¿Y quién podría pagar el precio de la forma en que me protejo? Si otra persona asume el riesgo, haz una pausa y toma la decisión con ella.',
   he:'כשבחירה מפחידה אותך, שאל את עצמך שתי שאלות: איזה צעד עליי לעשות גם בלי לדעת איך זה ייגמר? ומי עלול לשלם את המחיר של הדרך שבה אני מגן על עצמי? אם הסיכון נופל על מישהו אחר, כדאי לעצור ולשתף אותו בהחלטה.',
 };
-function avrahamCompound(input,intent) {
+function avrahamRetrospective(input,intent) {
   return input.personaId==='avraham' && (input.parshaId==null||input.parshaId>=3) &&
-    input.question.length<=420 && intent.personal && intent.retrospective && intent.achievement && intent.regret &&
+    input.question.length<=420 && intent.personal && intent.retrospective && intent.regret &&
     !intent.scene && !intent.eventSpecific && !intent.documentation;
 }
-function compoundReply(input){
-  return {status:'answered',explanation:'',reflection:AVRAHAM_APPLICATION[input.lang],
-    sources:[DEPARTURE_SNAPSHOT,...STORY_EGYPT_SNAPSHOTS],
-    lines:[{text:AVRAHAM_DEPARTURE[input.lang],sourceIds:['av-departure']},
+function retrospectiveReply(input,intent){
+  return {status:'answered',explanation:'',reflection:intent.application ? AVRAHAM_APPLICATION[input.lang] : '',
+    sources:[...(intent.achievement ? [DEPARTURE_SNAPSHOT] : []),...STORY_EGYPT_SNAPSHOTS],
+    lines:[...(intent.achievement ? [{text:AVRAHAM_DEPARTURE[input.lang],sourceIds:['av-departure']}] : []),
       {text:AVRAHAM_EGYPT[input.lang],sourceIds:STORY_EGYPT_SNAPSHOTS.map(s=>s.id)}]};
 }
 function avatarMilestone(input){
   const q=plainWords(input.question);
-  return input.personaId==='avraham' && (input.parshaId==null || input.parshaId>=3) && (ACHIEVEMENT_PROMPTS.has(q) || /^(?:to avraham )?(?:whats|what was|what is) your (?:greatest|biggest) (?:achievement|accomplishment)$/u.test(q));
+  return input.personaId==='avraham' && (input.parshaId==null || input.parshaId>=3) && ([...ACHIEVEMENT_PROMPTS].some(example=>plainWords(example)===q) || /^(?:to avraham )?(?:whats|what was|what is) your (?:greatest|biggest) (?:achievement|accomplishment)$/u.test(q));
 }
 function milestoneReply(input, evidence){
   return {status:'answered',explanation:'',reflection:'',sources:[evidence],
@@ -207,7 +207,7 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary,
   const reflecting=()=>reflectionOnly(input,intent) ?? NONE;
   trace?.({scope:input.parshaId ?? null, expanded:!!expanded, intent:intent.personal?'reflective':'textual'});
   const curated = selection(input);
-  if (verifiedSnapshot && avrahamCompound(input,intent)) return compoundReply(input);
+  if (verifiedSnapshot && avrahamRetrospective(input,intent)) return retrospectiveReply(input,intent);
   const canUseMilestone=avatarMilestone(input);
   if(canUseMilestone && verifiedSnapshot) return milestoneReply(input,DEPARTURE_SNAPSHOT);
   let ranked = [];
@@ -266,10 +266,10 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary,
   let lines=[];
   let ids=out.sourceIds;
   if(story){
-    if(!Array.isArray(out.lines)||out.lines.length<1||out.lines.length>3) return NONE;
+    if(!Array.isArray(out.lines)||out.lines.length<1||out.lines.length>3) return answerWithoutRank();
     lines=out.lines.map(line=>({text:bounded(line?.text,420),sourceIds:line?.sourceIds}))
       .filter(line=>line.text && !prohibitedMarkup(line.text) && !attributionInStory(line.text) && validIds(line.sourceIds));
-    if(!lines.length) return NONE;
+    if(!lines.length) return answerWithoutRank();
     ids=[...new Set(lines.flatMap(line=>line.sourceIds))];
     if(ids.length>6) return NONE;
   } else if(!explanation || !validIds(ids)) return NONE;

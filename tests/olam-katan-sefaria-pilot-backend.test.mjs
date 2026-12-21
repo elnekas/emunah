@@ -281,3 +281,45 @@ test('another figure keeps the supported part of a composite and drops unsupport
   assert.deepEqual(reply.lines,[{text:'I reassured my brothers.',sourceIds:['yo3']}]);
   assert.equal(reply.reflection,'');
 });
+
+test('implicit stage is widened for whole-life reflections, explicit scene remains protected', async () => {
+  const fail=async()=>assert.fail('whole-life snapshot must not require a dependency');
+  const prompt='What do you consider your greatest achievement and regret? How would you apply this to my life?';
+  for(const parshaId of [1,2,3,12,54]){
+    const input=sanitizeInput({personaId:'avraham',parshaId,scopeExplicit:false,question:prompt});
+    const traces=[];
+    const data=await answerPilot(input,{fetcher:fail,invoke:fail,discover:fail,verifiedSnapshot:true,trace:meta=>traces.push(meta)});
+    assert.deepEqual(traces,[{scope:null,expanded:true,intent:'reflective'}]);
+    assert.equal(data.status,'answered');
+    assert.equal(data.lines.length,2);
+    assert.match(data.reflection,/what|ask/i);
+  }
+  const early=sanitizeInput({personaId:'avraham',parshaId:2,scopeExplicit:true,question:'What was your greatest regret?'});
+  assert.equal((await answerPilot(early,{fetcher:fail,invoke:fail,verifiedSnapshot:true})).status,'no_evidence');
+});
+
+test('reversed phrasing and regret alone retain the interpretation without inventing confession', async () => {
+  const never=async()=>assert.fail('reviewed story sources should be used');
+  for(const [question,count] of [
+    ['Looking back, what was your biggest regret and proudest achievement?',2],
+    ['What was your greatest regret?',1],
+  ]) {
+    const input=sanitizeInput({personaId:'avraham',parshaId:3,scopeExplicit:false,question});
+    const reply=await answerPilot(input,{fetcher:never,invoke:never,discover:never,verifiedSnapshot:true});
+    assert.equal(reply.lines.length,count);
+    assert.match(reply.lines.at(-1).text,/way into Egypt/);
+    assert.doesNotMatch(reply.lines.at(-1).text,/greatest regret|Ramban/);
+  }
+});
+
+test('personal question can get a conversational reflection even when the model cannot answer factually', async () => {
+  const input=sanitizeInput({personaId:'moshe',parshaId:13,question:'I feel overwhelmed. What can I do in my own life?'});
+  const data=await answerPilot(input,{fetcher:api,invoke:async()=>({status:'no_evidence'})});
+  assert.equal(data.status,'reflection_only');
+  assert.match(data.reflection,/burden|lighter/);
+  assert.deepEqual(data.lines,[]);
+  assert.deepEqual(data.sources,[]);
+  const documentary=sanitizeInput({personaId:'moshe',parshaId:13,
+    question:'Show me a source for the exact words about your greatest regret and how it applies to my own life'});
+  assert.equal((await answerPilot(documentary,{fetcher:api,invoke:async()=>({status:'no_evidence'})})).status,'no_evidence');
+});
