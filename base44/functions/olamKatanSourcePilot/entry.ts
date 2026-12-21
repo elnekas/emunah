@@ -1,5 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.54';
-import { answerPilot, sanitizeInput } from './logic.mjs';
+import { answerPilot, sanitizeInput, libraryFetch } from './logic.mjs';
 import { discoverSources, DISCOVERY_TERMS } from './discover.mjs';
 
 const pace = new Map<string, { used: number; until: number }>();
@@ -28,7 +28,7 @@ export default async function (req: Request) {
   pace.set(user.id, budget);
   try {
     const reply = await answerPilot(input, {
-      fetcher: fetch,
+      fetcher: libraryFetch,
       discover: discoverSources,
       vocabulary: DISCOVERY_TERMS,
       invoke: (body: Parameters<typeof base44.asServiceRole.integrations.Core.InvokeLLM>[0]) => base44.asServiceRole.integrations.Core.InvokeLLM(body),

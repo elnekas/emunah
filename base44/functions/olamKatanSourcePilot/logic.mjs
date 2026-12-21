@@ -65,10 +65,22 @@ const cleanText = v => v.replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]*>/g,'')
 const TORAH_WORKS = new Set(['Genesis','Exodus','Leviticus','Numbers','Deuteronomy']);
 const verifiedPublic = new Map();
 const stamp = () => Date.now();
+let libraryCoolingUntil=0;
+export async function libraryFetch(url, opts) {
+  if (stamp()<libraryCoolingUntil) throw new Error('Sefaria asked the pilot to slow down');
+  const r=await fetch(url,opts);
+  if(r.status===429){
+    const retry=r.headers.get('Retry-After');
+    const seconds=retry && /^\d+$/.test(retry) ? Number(retry)*1000 : Date.parse(retry || '')-stamp();
+    libraryCoolingUntil=Math.max(libraryCoolingUntil,stamp()+Math.max(60000,Number.isFinite(seconds)?seconds:0));
+  }
+  return r;
+}
+const cacheable=fetcher=>fetcher===globalThis.fetch||fetcher===libraryFetch;
 export async function lookup(s, fetcher) {
   if (!s.version && TORAH_WORKS.has(s.work)) s={...s,version:TANAKH[0],license:TANAKH[1]};
   const cacheKey=JSON.stringify([s.ref,s.version,s.personaId]);
-  const cached=fetcher===globalThis.fetch ? verifiedPublic.get(cacheKey) : null;
+  const cached=cacheable(fetcher) ? verifiedPublic.get(cacheKey) : null;
   if(cached && cached.until > stamp()) return {...cached.value,id:s.id,kind:s.kind ?? cached.value.kind,
     author:s.author ?? cached.value.author,baseRef:s.baseRef ?? cached.value.baseRef,narratorContext:s.narratorContext ?? cached.value.narratorContext};
   const request = new URL('https://www.sefaria.org/api/v3/texts/' + encodeURIComponent(s.slug));
@@ -107,7 +119,7 @@ export async function lookup(s, fetcher) {
     version:edition.versionTitle,license:edition.license,
     licenseUrl:s.licenseUrl ?? (edition.license === 'CC-BY-SA' ? 'https://creativecommons.org/licenses/by-sa/4.0/' :
       edition.license === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : null),versionSource};
-  if(fetcher===globalThis.fetch) {
+  if(cacheable(fetcher)) {
     if(verifiedPublic.size>=180) verifiedPublic.delete(verifiedPublic.keys().next().value);
     verifiedPublic.set(cacheKey,{value:verified,until:stamp()+600000});
   }

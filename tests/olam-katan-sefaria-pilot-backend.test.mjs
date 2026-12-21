@@ -48,7 +48,7 @@ test('sourced answer only emitted after strict review, with exact source artifac
   const invoke = async request => {
     count.push(request);
     assert.equal(request.add_context_from_internet,false);
-    if (count.length === 1) return {status:'answered',explanation:'Yosef reassures his brothers.',reflection:'What would reassurance mean here?',sourceIds:['yo3']};
+    if (count.length === 1) return {status:'answered',explanation:'',reflection:'What would reassurance mean here?',sourceIds:[],lines:[{text:'I reassured my brothers.',sourceIds:['yo3']}]};
     return {approved:true};
   };
   const result=await answerPilot(input('yosef',12,'es'),{fetcher:api,invoke});
@@ -60,7 +60,7 @@ test('sourced answer only emitted after strict review, with exact source artifac
 });
 test('cross-role citation, semantic disagreement, and missing evidence fail closed', async () => {
   let n=0;
-  const generate = (sourceIds) => ({status:'answered',explanation:'Candidate.',reflection:'',sourceIds});
+  const generate = (sourceIds) => ({status:'answered',explanation:'',reflection:'',sourceIds:[],lines:[{text:'I reassured them.',sourceIds}]});
   const invented=await answerPilot(input('yosef',12),{fetcher:api,invoke:async()=>{n++;return generate(['ra3']);}});
   assert.equal(invented.status,'no_evidence');
   assert.equal(n,1);
@@ -145,4 +145,29 @@ test('broad edition selection bypasses unknown and noncommercial text instead of
   assert.equal(out.baseRef,'Exodus 2:11');
   versions.pop();
   assert.equal(await lookup(s,fetcher),null);
+});
+
+test('story dialogue is first-person text with source handles on each line, never named commentators in the line', async () => {
+  const scenario=sanitizeInput({personaId:'yosef',parshaId:12,lang:'en',question:'What was on your mind?'});
+  let n=0;
+  const good=await answerPilot(scenario,{fetcher:api,invoke:async payload=>{
+    if(++n===1) {
+      assert.match(payload.prompt,/FIRST-PERSON character voice/);
+      return {status:'answered',explanation:'',reflection:'',sourceIds:[],lines:[
+        {text:'I wanted my brothers not to be afraid.',sourceIds:['yo3']}
+      ]};
+    }
+    assert.match(payload.prompt,/each line against its own sourceIds/);
+    return {approved:true};
+  }});
+  assert.equal(good.explanation,'');
+  assert.deepEqual(good.lines,[{text:'I wanted my brothers not to be afraid.',sourceIds:['yo3']}]);
+  assert.deepEqual(good.sources.map(s=>s.id),['yo3']);
+  assert.equal(n,2);
+  const fake=await answerPilot(scenario,{fetcher:api,invoke:async()=>({
+    status:'answered',explanation:'',reflection:'',sourceIds:[],lines:[
+      {text:'Rashi says I was afraid.',sourceIds:['yo3']}
+    ],
+  })});
+  assert.equal(fake.status,'no_evidence');
 });
