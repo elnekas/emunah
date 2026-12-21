@@ -5,6 +5,10 @@ AUTHOR='moses-chaim-luzzatto-(ramchal)'
 BOOKS={
  'my':('Mesillat Yesharim','Shechem Messilat Yesharim','Path of the Just. Trans. Rabbi Yosef Sebag'),
  'dh':('Derekh Hashem','Handwritten Manuscript EH 47 C 32. 1896','Sefaria Edition 2019, Translated by Rabbi Francis Nataf'),
+ 'ten':('Asarah Perakim LeRamchal','Assarah Perakim -- Torat Emet',None),
+ 'etz':('Derech Etz Chayim (Ramchal)','Derech Etz Chayim - Wikisource',None),
+ 'essay':('Essay on Fundamentals','Maamar HaIkarim - Wikisource',None),
+ 'rhetoric':('Sefer HaMelitzah','Jerusalem, 1949',None),
  'logic':('Sefer HaHiggayon','Jerusalem, 1948',None),
  'openings':('Kalach Pitchei Chokhmah','Kalach Pitchei Chokhmah -- grimoar',None),
 }
@@ -34,7 +38,7 @@ def schema(n,path):
 def version(ref,lang,edition):
  d=api('v3/texts/'+Q.quote(ref),{'version':lang+'|'+edition});v=next(v for v in d['versions'] if v['versionTitle']==edition)
  assert d['ref']==ref and v['actualLanguage']==('he' if lang=='hebrew' else 'en') and not d.get('index_offsets_by_depth'),(ref,d.get('ref'))
- assert v['license'] in (['Public Domain','CC0'] if lang=='hebrew' else ['Public Domain','CC0','CC-BY']),v['license']
+ assert v['license'] in (['Public Domain','CC0','CC-BY-SA'] if lang=='hebrew' else ['Public Domain','CC0','CC-BY']),v['license']
  return v
 stop=set('a an as at is to of was not with their by from also that which who they may what all than would thus even he in the its his you are our those through about for then only when will were have this there him these and can has for be not out unto but one how been such does should upon ones said more our them shall shall into no same it or i your themselves say said because some any been over very therefore they me myself we our us thus man person'.split())
 def words(s):
