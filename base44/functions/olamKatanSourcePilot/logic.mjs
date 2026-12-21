@@ -51,7 +51,7 @@ export function sanitizeInput(raw) {
   const lang = ['en','es','he'].includes(raw.lang) ? raw.lang : 'en';
   const history = Array.isArray(raw.history)
     ? raw.history.slice(-3).map(item => ({question:bounded(item?.question,500),priorExplanation:bounded(item?.explanation,500)})).filter(item=>item.question) : [];
-  return { personaId, parshaId, scopeExplicit:raw.scopeExplicit!==false, question, lang, history };
+  return { personaId, parshaId, scopeExplicit:raw.scopeExplicit===true, question, lang, history };
 }
 export function selection(input) {
   const persona = PILOT[input.personaId];

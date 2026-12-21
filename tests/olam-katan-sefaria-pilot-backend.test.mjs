@@ -207,7 +207,7 @@ test('Avraham answers the exact greatest-achievement question from verified Tora
 });
 test('no off-topic or early-timeline milestone fallback, and no claim without the exact passage', async () => {
   for (const [parshaId,question] of [[2,'what was your greatest achievement'],[3,'what was your greatest achievement in the Akedah']]) {
-    const input=sanitizeInput({personaId:'avraham',parshaId,question});
+    const input=sanitizeInput({personaId:'avraham',parshaId,scopeExplicit:true,question});
     const output=await answerPilot(input,{
       fetcher:async (u,o)=> {
         assert.ok(!u.pathname.endsWith('Genesis.12.1-4'));
@@ -261,9 +261,11 @@ test('the exact multi-part Avraham prompt answers achievement, a choice he would
     assert.deepEqual(reply.sources.map(s=>s.ref),['Genesis 12:1-4','Genesis 12:10-16','Ramban on Genesis 12:10:1']);
     assert.match(reply.reflection,/who else might pay/);
   }
-  const tooSoon=sanitizeInput({personaId:'avraham',parshaId:2,question:q});
+  const tooSoon=sanitizeInput({personaId:'avraham',parshaId:2,scopeExplicit:true,question:q});
   const no=await answerPilot(tooSoon,{fetcher:fail,invoke:async()=>({status:'no_evidence'}),verifiedSnapshot:true});
-  assert.equal(no.status,'no_evidence');
+  assert.equal(no.status,'reflection_only');
+  assert.deepEqual(no.sources,[]);
+  assert.doesNotMatch(no.reflection,/Egypt|Sarai/);
 });
 
 test('another figure keeps the supported part of a composite and drops unsupported regret and dependent advice', async () => {
