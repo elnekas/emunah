@@ -23,7 +23,7 @@ new Function('require', 'module', 'exports', code)((name) => {
   if (name === 'lucide-react') return { BookOpen: () => null, Send: () => null, UserRound: () => null };
   return localRequire(name);
 }, mod, mod.exports);
-const { default: SefariaPilot, SourceDrawer, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
+const { default: SefariaPilot, SourceDrawer, CharacterLines, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
 const catalog = JSON.parse(readFileSync(new URL('../public/olam-katan/dialogue-catalog.json', import.meta.url)));
 
 test('renders the six target voices, grouped, and keeps Ramchal distinct from Rambam', () => {
@@ -96,6 +96,51 @@ test('uses the pilot function and sends only the current thread’s recent quest
   response = { data: { status: 'no_evidence', explanation: '', reflection: '', sources: [] } };
   assert.equal((await requestSefariaReply(params)).status, 'no_evidence');
 });
+test('character lines expose only their exact supporting Hebrew immediately below the line', () => {
+  const sources = [
+    { id: 'yo', kind: 'torah', ref: 'Genesis 50:19', hebrew: 'אל תיראו', url: 'https://www.sefaria.org/Genesis.50.19' },
+    { id: 'ra', kind: 'commentary', ref: 'Rashi on Genesis 50:19:1', hebrew: 'וכי במקומו אני', author: 'Rashi', url: 'https://www.sefaria.org/Rashi_on_Genesis.50.19.1' },
+  ];
+  const lines = [
+    { text: 'I told my brothers not to be afraid.', sourceIds: ['yo'] },
+    { text: 'Was it my place to take judgment into my own hands?', sourceIds: ['ra'] },
+  ];
+  const render = (lang) => renderToStaticMarkup(React.createElement(CharacterLines, { lines, sources, lang }));
+  const en = render('en');
+  assert.ok(en.includes('First-person interpretation, not a quotation'));
+  const [first, second] = Array.from(en.matchAll(/<details class="oks-line">(.*?)<\/details>/g), (m) => m[1]);
+  assert.ok(first.includes('אל תיראו'));
+  assert.ok(!first.includes('Rashi'));
+  const [secondSummary, secondSource] = second.split('</summary>');
+  assert.ok(secondSummary.includes(lines[1].text));
+  assert.ok(!secondSummary.includes('Rashi'));
+  assert.ok(secondSource.includes('וכי במקומו אני'));
+  assert.ok(secondSource.includes('Commentary · Rashi'));
+  assert.ok(secondSource.includes('href="https://www.sefaria.org/Rashi_on_Genesis.50.19.1"'));
+  assert.ok(render('he').includes('פתיחת המקורות למשפט הזה'));
+  assert.ok(render('es').includes('Ver las fuentes de esta frase'));
+});
+
+test('reply contract rejects unattached lines and sends bounded supported story continuity', async () => {
+  const answer = {
+    status: 'answered', explanation: '', reflection: 'Private reflection not forwarded',
+    sources: [{ id: 'yo', ref: 'Genesis 50:19', hebrew: 'אל תיראו' }],
+    lines: [{ text: 'I told my brothers not to be afraid.', sourceIds: ['yo'] }],
+  };
+  response = { data: answer };
+  const input = { personaId: 'yosef', lang: 'en', parshaId: 12, question: 'And then?', turns: [{ question: 'What happened?', answer }] };
+  assert.equal((await requestSefariaReply(input)).lines[0].text, answer.lines[0].text);
+  assert.deepEqual(calls.at(-1)[1].history, [{ question: 'What happened?', explanation: answer.lines[0].text }]);
+  for (const sourceIds of [[], ['missing'], ['yo', 'yo']]) {
+    response = { data: { ...answer, lines: [{ text: 'Unsupported', sourceIds }] } };
+    await assert.rejects(requestSefariaReply(input), /Invalid sourced dialogue lines/);
+  }
+  response = { data: { ...answer, sources: [{ ...answer.sources[0], hebrew: '' }] } };
+  await assert.rejects(requestSefariaReply(input), /Invalid sourced dialogue lines/);
+  response = { data: answer };
+  await assert.rejects(requestSefariaReply({ ...input, personaId: 'rashi' }), /Invalid sourced dialogue lines/);
+});
+
 test('source drawer distinguishes Torah, named commentary and thematic works in all languages', () => {
   const sources = [
     { id: 'av', kind: 'torah', ref: 'Genesis 12:1', hebrew: 'לך לך', url: 'https://www.sefaria.org/Genesis.12.1' },
