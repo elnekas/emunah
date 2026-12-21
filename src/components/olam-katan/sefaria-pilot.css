@@ -50,6 +50,20 @@
 .oks-answer h3 { color: var(--oks-gold); font-size: .75rem; margin: .55rem 0 .2rem; }
 .oks-answer h3:first-child, .oks-answer p { margin: 0; }
 .oks-answer p.oks-insufficient { color: #ffd88d; font-weight: 650; font-size: .82rem; }
+.oks-voice-note { color: var(--oks-muted); font-size: .72rem; line-height: 1.4; }
+.oks-line { border-block-end: 1px solid #504363; }
+.oks-line > summary {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: .5rem;
+  cursor: pointer; min-height: 2.75rem; padding-block: .55rem; list-style: none;
+}
+.oks-line > summary::-webkit-details-marker { display: none; }
+.oks-line > summary:hover, .oks-line[open] > summary { color: #f9d58b; }
+.oks-line-trigger {
+  display: inline-grid; place-items: center; width: 1.45rem; height: 1.45rem;
+  border: 1px solid #745f64; border-radius: .45rem; color: var(--oks-gold);
+}
+.oks-source-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.oks-line-evidence { padding: .25rem .55rem; margin-block-end: .5rem; background: #1b1829; border-radius: .45rem; }
 .oks-sources { margin-block-start: .65rem; border-block-start: 1px solid #504363; padding-block-start: .4rem; }
 .oks-sources summary { color: var(--oks-gold); cursor: pointer; min-height: 2rem; }
 .oks-sources summary svg { display: inline; vertical-align: middle; }
