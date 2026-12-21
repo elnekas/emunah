@@ -27,7 +27,7 @@ export default async function (req: Request) {
   budget.used++;
   pace.set(user.id, budget);
   try {
-    console.info('olam-katan-source-pilot: multi-part reflection request accepted');
+    console.info('olam-katan-source-pilot: scope and reflection revision accepted');
     const reply = await answerPilot(input, {
       fetcher: libraryFetch,
       discover: discoverSources,
