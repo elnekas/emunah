@@ -1,0 +1,54 @@
+import React from 'react';
+import styles from './ledger-sources.css?inline';
+
+const labels = {
+  en: {title:'Sources', open:'Read on Sefaria', edition:'Edition', license:'License', torah:'Torah text', commentary:'Commentary', work:'Author’s work'},
+  es: {title:'Fuentes', open:'Leer en Sefaria', edition:'Edición', license:'Licencia', torah:'Texto de la Torá', commentary:'Comentario', work:'Obra del autor'},
+  he: {title:'מקורות', open:'קריאה בספריא', edition:'מהדורה', license:'רישיון', torah:'פסוקי התורה', commentary:'פרשנות', work:'חיבור של המחבר'}
+};
+
+const text = value => typeof value === 'string' && value.trim() ? value : '';
+function trustedURL(value, hosts) {
+  if (!text(value)) return null;
+  try {
+    const url = new URL(value);
+    if (url.protocol !== 'https:' || !hosts.includes(url.hostname) || url.port || url.username || url.password) return null;
+    return url.href;
+  } catch { return null; }
+}
+const sefaria = ['www.sefaria.org','sefaria.org','www.sefaria.org.il','sefaria.org.il'];
+const licenses = ['creativecommons.org','www.creativecommons.org','opensource.org','www.gnu.org','gnu.org'];
+
+export default function LedgerSources({ sources, lang = 'en' }) {
+  const locale = String(lang).toLowerCase().split(/[-_]/)[0];
+  const copy = labels[locale] || labels.en;
+  const seen = new Set();
+  const rows = (Array.isArray(sources) ? sources : []).flatMap(s => {
+    if (!s || !text(s.id) || !text(s.ref) || !text(s.hebrew) || seen.has(s.id)) return [];
+    const url = trustedURL(s.url, sefaria);
+    if (!url) return [];
+    seen.add(s.id);
+    return [{ ...s, url }];
+  });
+  if (!rows.length) return null;
+  return <>
+    <style>{styles}</style>
+    <details className="okd-ledger-sources" lang={copy === labels.en ? 'en' : locale} dir={locale === 'he' ? 'rtl' : 'ltr'}>
+      <summary><span aria-hidden="true" className="okd-ls-chevron">›</span><span>{copy.title}</span><span className="okd-ls-count">{rows.length}</span></summary>
+      <ul>{rows.map(s => {
+        const licenseURL = trustedURL(s.licenseUrl, licenses);
+        const credit = [text(s.author), copy[s.kind === 'verse' ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);
+        return <li key={s.id}>
+          <strong dir="auto">{s.ref}</strong>
+          {credit.length > 0 && <div className="okd-ls-meta" dir="auto">{credit.join(' · ')}</div>}
+          <blockquote lang="he" dir="rtl">{s.hebrew}</blockquote>
+          <a href={s.url} rel="noopener noreferrer" target="_blank">{copy.open}<span aria-hidden="true"> ↗</span></a>
+          {(text(s.version) || text(s.license)) && <footer>
+            {text(s.version) && <span>{copy.edition}: <bdi>{s.version}</bdi></span>}
+            {text(s.license) && <span>{copy.license}: {licenseURL ? <a href={licenseURL} target="_blank" rel="noopener noreferrer"><bdi>{s.license}</bdi></a> : <bdi>{s.license}</bdi>}</span>}
+          </footer>}
+        </li>;
+      })}</ul>
+    </details>
+  </>;
+}
