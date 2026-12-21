@@ -31,8 +31,12 @@ export default async function (req: Request) {
       fetcher: libraryFetch,
       discover: discoverSources,
       vocabulary: DISCOVERY_TERMS,
+      verifiedSnapshot: true,
       invoke: (body: Parameters<typeof base44.asServiceRole.integrations.Core.InvokeLLM>[0]) => base44.asServiceRole.integrations.Core.InvokeLLM(body),
     });
     return Response.json(reply, { headers: noCache });
-  } catch { return error(503, 'The source pilot could not complete this reply'); }
+  } catch {
+    console.warn('olamKatanSourcePilot reply service unavailable');
+    return error(503, 'The source pilot could not complete this reply');
+  }
 }

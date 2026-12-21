@@ -143,6 +143,19 @@ const reviewSchema = {type:'object',required:['approved'],properties:{approved:{
 const NONE = {status:'no_evidence',explanation:'',reflection:'',sources:[]};
 const LANG = {en:'English',es:'Spanish',he:'Hebrew'};
 const CALL_AND_DEPARTURE=source('av-departure','Genesis 12:1-4','Genesis.12.1-4','Genesis',3,TANAKH);
+// Public-domain Sefaria Texts v3 snapshot verified 2026-12-21. This is the exact
+// pinned edition, kept so this narrow, reviewed pilot reply does not depend on vendor availability.
+const DEPARTURE_SNAPSHOT = Object.freeze({
+  id:CALL_AND_DEPARTURE.id,ref:CALL_AND_DEPARTURE.ref,work:'Genesis',kind:'torah',author:null,
+  hebrew:[
+    'ויאמר יהוה אל אברם לך לך מארצך וממולדתך ומבית אביך אל הארץ אשר אראך',
+    'ואעשך לגוי גדול ואברכך ואגדלה שמך והיה ברכה',
+    'ואברכה מברכיך ומקללך אאר ונברכו בך כל משפחת האדמה',
+    'וילך אברם כאשר דבר אליו יהוה וילך אתו לוט ואברם בן חמש שנים ושבעים שנה בצאתו מחרן',
+  ].join('\n'),
+  url:'https://www.sefaria.org/Genesis.12.1-4',version:TANAKH[0],license:TANAKH[1],
+  licenseUrl:null,versionSource:'http://www.tanach.us/Tanach.xml',
+});
 const ACHIEVEMENT_PROMPTS=new Set([
   'what was your greatest achievement','what is your greatest achievement','what do you consider your greatest achievement',
   'what do you see as your greatest achievement','what were you most proud of','what are you most proud of',
@@ -162,10 +175,11 @@ function milestoneReply(input, evidence){
   return {status:'answered',explanation:'',reflection:'',sources:[evidence],
     lines:[{text:AVRAHAM_DEPARTURE[input.lang],sourceIds:[evidence.id]}]};
 }
-export async function answerPilot(input, {fetcher, invoke, discover, vocabulary}) {
+export async function answerPilot(input, {fetcher, invoke, discover, vocabulary, verifiedSnapshot=false}) {
   const p = PILOT[input.personaId];
   const curated = selection(input);
   const canUseMilestone=avatarMilestone(input);
+  if(canUseMilestone && verifiedSnapshot) return milestoneReply(input,DEPARTURE_SNAPSHOT);
   let ranked = [];
   if (discover && (p.role !== 'character' || input.parshaId == null || input.parshaId >= p.start)) {
     const plan = await invoke({prompt: [
@@ -173,7 +187,7 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary}
       JSON.stringify({voice:p.name,parsha:input.parshaId,approvedKeywords:vocabulary,question:input.question,sameThreadDiscussion:input.history}),
     ].join('\n'),add_context_from_internet:false,response_json_schema:{
       type:'object',required:['terms','refs'],properties:{terms:{type:'array',items:{type:'string'}},refs:{type:'array',items:{type:'string'}}},
-    }});
+    }}).catch(()=>null);
     ranked = await discover({
       personaId:input.personaId,parshaId:input.parshaId,localQuery:input.question,terms:Array.isArray(plan?.terms)?plan.terms.slice(0,3):[],
       refs:Array.isArray(plan?.refs)?plan.refs.slice(0,3):[],
