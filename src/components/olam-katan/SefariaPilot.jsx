@@ -16,6 +16,7 @@ const COPY = {
     ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
     text: 'What the text says', readings: 'Text and commentary', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
     sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License', original: 'Edition source', credit: 'Hebrew text via Sefaria; formatting adapted.',
+    auto: 'Automatic', scene: 'Current scene', characterReflection: 'Character reflection, not a quotation',
     voiceNote: 'In character · First-person interpretation, not a quotation', lineSources: 'Show sources for this line',
     kinds: { torah: 'Torah text', commentary: 'Commentary', work: 'Source work', by: (name) => 'Work by ' + name, anchor: 'On' },
     empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
@@ -32,6 +33,7 @@ const COPY = {
     ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
     text: 'Lo que dice el texto', readings: 'Texto y comentario', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
     sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia', original: 'Origen de la edición', credit: 'Texto hebreo vía Sefaria; se adaptó el formato.',
+    auto: 'Automático', scene: 'Escena actual', characterReflection: 'Reflexión del personaje, no es una cita',
     voiceNote: 'En personaje · Interpretación en primera persona, no es una cita', lineSources: 'Ver las fuentes de esta frase',
     kinds: { torah: 'Texto de la Torá', commentary: 'Comentario', work: 'Obra citada', by: (name) => 'Obra de ' + name, anchor: 'Sobre' },
     empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
@@ -48,6 +50,7 @@ const COPY = {
     ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
     text: 'מה כתוב במקור', readings: 'פסוקים ופירושים', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
     sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון', original: 'מקור המהדורה', credit: 'הטקסט העברי מספריא; העיצוב הותאם לתצוגה.',
+    auto: 'אוטומטי', scene: 'הסצנה הנוכחית', characterReflection: 'הרהור בקול הדמות, לא ציטוט',
     voiceNote: 'בקול הדמות · פרשנות בגוף ראשון, לא ציטוט', lineSources: 'פתיחת המקורות למשפט הזה',
     kinds: { torah: 'פסוק מהתורה', commentary: 'פירוש', work: 'חיבור מצוטט', by: (name) => 'חיבור מאת ' + name, anchor: 'על' },
     empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
@@ -62,8 +65,25 @@ const EMPTY = Object.freeze({ turns: [], draft: '', pending: null, error: null }
 
 export const pilotEntryLabel = (lang) => (COPY[lang] || COPY.en).entry;
 const roleFor = (id) => GROUPS.find(({ ids }) => ids.includes(id))?.role;
-export const pilotThreadKey = (id, parshaId, lang) =>
-  JSON.stringify([roleFor(id), id, parshaId || null, lang]);
+export const pilotThreadKey = (id, parshaId, lang, scopeExplicit = false) =>
+  JSON.stringify([roleFor(id), id, parshaId || null, lang, scopeExplicit]);
+
+export function pilotParshaScope(id, inherited, choices) {
+  if (Object.hasOwn(choices, id)) return { parshaId: choices[id], scopeExplicit: true };
+  return { parshaId: inherited.id === id ? inherited.parshaId : null, scopeExplicit: false };
+}
+
+export function selectPilotParsha(choices, id, value) {
+  if (value === 'auto') {
+    const next = { ...choices };
+    delete next[id];
+    return next;
+  }
+  if (value === 'all') return { ...choices, [id]: null };
+  const parshaId = Number(value);
+  return Number.isInteger(parshaId) && parshaId >= 1 && parshaId <= 54
+    ? { ...choices, [id]: parshaId } : choices;
+}
 
 export function pilotState(state, { key, type, text, request, answer, error }) {
   const thread = state[key] || EMPTY;
@@ -102,15 +122,15 @@ function safeCreditUrl(input, license = false) {
   }
 }
 
-export async function requestSefariaReply({ personaId, parshaId, lang, question, turns }) {
+export async function requestSefariaReply({ personaId, parshaId, scopeExplicit = false, lang, question, turns }) {
   const history = turns.slice(-3).map(({ question, answer }) => {
     const vetted = answer?.status === 'answered' && answer.sources?.length
       ? answer.explanation.trim() || (answer.lines || []).map((line) => line.text).join(' ') : '';
     return { question: question.slice(0, 500), ...(vetted ? { explanation: vetted.slice(0, 500) } : {}) };
   });
-  const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
+  const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, scopeExplicit, lang, question, history });
   const data = envelope?.data ?? envelope;
-  if (!['answered', 'no_evidence'].includes(data?.status)
+  if (!['answered', 'no_evidence', 'reflection_only'].includes(data?.status)
     || typeof data.explanation !== 'string'
     || typeof data.reflection !== 'string'
     || !Array.isArray(data.sources)
@@ -118,6 +138,9 @@ export async function requestSefariaReply({ personaId, parshaId, lang, question,
     || (data.status === 'answered' && data.sources.length === 0)) throw new Error('Invalid sourced reply');
   if (data.status === 'answered' && roleFor(personaId) === 'character'
     && (data.explanation.trim() || !Array.isArray(data.lines) || !data.lines.length)) throw new Error('Invalid sourced dialogue lines');
+  if (data.status === 'reflection_only' && (roleFor(personaId) !== 'character'
+    || data.explanation !== '' || !data.reflection.trim() || data.sources.length !== 0
+    || !Array.isArray(data.lines) || data.lines.length !== 0)) throw new Error('Invalid character reflection');
   if (data.lines !== undefined) {
     const exactSourceIds = new Set(data.sources.filter((s) => typeof s.id === 'string' && s.id && typeof s.hebrew === 'string' && s.hebrew.trim()).map((s) => s.id));
     if (!Array.isArray(data.lines)
@@ -208,14 +231,29 @@ export function CharacterLines({ lines, sources, lang = 'en' }) {
   );
 }
 
+export function CharacterReflection({ reflection, lang = 'en' }) {
+  if (!reflection) return null;
+  const t = COPY[lang] || COPY.en;
+  return (
+    <div className="oks-character-reflection">
+      <p dir="auto">{reflection}</p>
+      <p className="oks-voice-note">{t.characterReflection}</p>
+    </div>
+  );
+}
+
 export default function SefariaPilot({ catalog, initialPersona, initialRole, initialParshaId, initialLang, onClose }) {
   const [personaId, setPersona] = useState(() => roleFor(initialPersona)
     ? initialPersona : initialRole === 'mefaresh' ? 'rashi' : 'avraham');
   const [lang, setLang] = useState(LEVELS.includes(initialLang) ? initialLang : 'en');
-  const [parshaByPersona, setParshaByPersona] = useState(() => ({
-    [personaId]: catalog.parshiyot.some((p) => p.id === initialParshaId) ? initialParshaId : null,
-  }));
-  const parshaId = parshaByPersona[personaId] ?? null;
+  const initialScope = useRef({
+    id: personaId,
+    parshaId: catalog.parshiyot.some((p) => p.id === initialParshaId) ? initialParshaId : null,
+  });
+  const [parshaChoices, setParshaChoices] = useState({});
+  const { parshaId, scopeExplicit } = pilotParshaScope(personaId, initialScope.current, parshaChoices);
+  const inheritedParsha = initialScope.current.id === personaId
+    ? catalog.parshiyot.find((p) => p.id === initialScope.current.parshaId) : null;
   const [threads, dispatch] = useReducer(pilotState, {});
   const requestSequence = useRef(0);
   const inFlight = useRef(new Set());
@@ -223,7 +261,7 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
   const mounted = useRef(false);
   const t = COPY[lang];
   const role = roleFor(personaId);
-  const key = pilotThreadKey(personaId, parshaId, lang);
+  const key = pilotThreadKey(personaId, parshaId, lang, scopeExplicit);
   const thread = threads[key] || EMPTY;
   const personas = useMemo(() => Object.fromEntries(
     [...catalog.characters, ...catalog.mefarshim].map((item) => [item.id, item])
@@ -247,7 +285,7 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
     inFlight.current.add(key);
     dispatch({ key, type: 'start', text: question, request });
     try {
-      const answer = await requestSefariaReply({ personaId, parshaId, lang, question, turns: thread.turns });
+      const answer = await requestSefariaReply({ personaId, parshaId, scopeExplicit, lang, question, turns: thread.turns });
       if (mounted.current) dispatch({ key, type: 'reply', request, answer });
     } catch (e) {
       if (mounted.current) dispatch({ key, type: 'fail', request, error: pilotErrorKey(e) });
@@ -284,11 +322,14 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
 
       <div className="oks-context">
         <label>{t.context}
-          <select value={parshaId || ''} onChange={(e) => {
-            const chosen = Number(e.target.value) || null;
-            setParshaByPersona((prev) => ({ ...prev, [personaId]: chosen }));
+          <select value={scopeExplicit ? parshaId || 'all' : 'auto'} onChange={(e) => {
+            const choice = e.target.value;
+            setParshaChoices((prev) => selectPilotParsha(prev, personaId, choice));
           }}>
-            <option value="">{t.all}</option>
+            <option value="auto">
+              {t.auto}{inheritedParsha ? ' · ' + t.scene + ': ' + (lang === 'he' ? inheritedParsha.hebrew || inheritedParsha.name : inheritedParsha.name) : ''}
+            </option>
+            <option value="all">{t.all}</option>
             {catalog.parshiyot.map((p) => <option key={p.id} value={p.id}>{lang === 'he' ? p.hebrew || p.name : p.name}</option>)}
           </select>
         </label>
@@ -319,7 +360,9 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
               {role === 'character' &&
                 <CharacterLines lines={answer.lines} sources={answer.sources} lang={lang} />}
               {answer.explanation && !(role === 'character' && answer.lines?.length) && <><h3>{role === 'mefaresh' ? t.commentary : answer.sources.some((s) => s.kind === 'commentary') ? t.readings : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
-              {answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
+              {answer.status === 'reflection_only'
+                ? <CharacterReflection reflection={answer.reflection} lang={lang} />
+                : answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
               <SourceDrawer sources={answer.sources} lang={lang} />
             </div>
           </div>
