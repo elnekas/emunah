@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[1580.3,1600.56,'A09',7],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -102,4 +102,19 @@ test('R042 exam illustration describes equal grades, not equal prizes',()=>{
  const result=refineR042Hunger(source,[stale,exact]);
  assert.ok(result.includes(exact)); assert.ok(!result.some(x=>x.id==='R042-EXAM-125864'));
  assert.ok(result.some(x=>x.id==='R042-WORK-108948'));
+});
+
+test('R042 matches the horse and rider figure only to the narrated positive care example',()=>{
+ const rows=sourceIntervals(source,new Map()), row=intervalAt(rows,1597);
+ assert.equal(row.scene.explanatory.url,geminiCourseDiagrams['A09-S07-D01'].url);
+ assert.equal(row.ordinal,7);
+ assert.equal(intervalAt(rows,1573),null);
+ assert.equal(intervalAt(rows,1600.56),null); assert.equal(intervalAt(rows,1610),null);
+ assert.deepEqual(row.scene.explanatory.labels.map(x=>x.id).sort(),['horse_power','rider_route']);
+ const active=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+ assert.deepEqual([1581,1584,1597,1585].map(active),[undefined,'rider_route','horse_power','rider_route']);
+ const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+ const exact={type:'passage',start:1584,end:1585,scene:{}};
+ const more=refineR042Hunger(source,[stale,exact]);
+ assert.ok(more.includes(exact));assert.ok(!more.some(x=>x.id==='R042-HORSE-158030'));
 });

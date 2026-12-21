@@ -173,6 +173,15 @@ const examVisual={
   ]
 };
 const examCues=[[1264.48,"copied"],[1267.46,"earned"],[1282.17,"care"],[1288.79,"difference"],[1306.55,"earned"]];
+const horseRange={start:1580.30,end:1600.56};
+const horseHeading='El caballo que recibe cuidado';
+const horseCanonical=geminiCourseDiagrams['A09-S07-D01'];
+const horseDetails={
+  rider_route:{es:'El jinete se ocupa de que el caballo coma y tenga las pezuñas cuidadas. Guiar no es solo imponer límites.',en:'The rider feeds the horse and looks after its hooves. Guidance is more than imposing limits.'},
+  horse_power:{es:'El maestro usa la respuesta del caballo al cuidado para mostrar por qué el cuerpo no tiene por qué ser un enemigo.',en:'The teacher uses the horse’s response to care to show why the body need not be an enemy.'}
+};
+const horseVisual={...horseCanonical,id:'R042-HORSE-CARE',order:['rider_route','horse_power'],labels:horseCanonical.labels.filter(x=>horseDetails[x.id]).map(x=>({...x,detail:horseDetails[x.id]}))};
+const horseCues=[[1583.10,'rider_route'],[1596.44,'horse_power']];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -220,6 +229,12 @@ export function refineR042Hunger(sourceKey,rows){
     ...examRange,source,key:'A08',lesson:'A08',language:'es',id:'R042-EXAM-125864',
     type:'mapped',isFilm:true,heading:examHeading,scene:{heading:examHeading,explanatory:examVisual,
       clip:{duration_seconds:examRange.end-examRange.start},cues:makeCues(examCues,examVisual,examRange.start)}
+  });
+  // Exact teaching motif, not a cut lesson excerpt. The next question stays outside the figure.
+  if(!refined.some(row=>row.start<horseRange.end && row.end>horseRange.start)) additions.push({
+    ...horseRange,source,key:'A09',lesson:'A09',language:'es',id:'R042-HORSE-158030',ordinal:7,
+    type:'mapped',isFilm:true,heading:horseHeading,scene:{heading:horseHeading,explanatory:horseVisual,
+      clip:{duration_seconds:horseRange.end-horseRange.start},cues:makeCues(horseCues,horseVisual,horseRange.start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }
