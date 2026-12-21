@@ -23,7 +23,7 @@ new Function('require', 'module', 'exports', code)((name) => {
   if (name === 'lucide-react') return { BookOpen: () => null, Send: () => null, UserRound: () => null };
   return localRequire(name);
 }, mod, mod.exports);
-const { default: SefariaPilot, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
+const { default: SefariaPilot, SourceDrawer, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
 const catalog = JSON.parse(readFileSync(new URL('../public/olam-katan/dialogue-catalog.json', import.meta.url)));
 
 test('renders the six target voices, grouped, and keeps Ramchal distinct from Rambam', () => {
@@ -96,6 +96,24 @@ test('uses the pilot function and sends only the current thread’s recent quest
   response = { data: { status: 'no_evidence', explanation: '', reflection: '', sources: [] } };
   assert.equal((await requestSefariaReply(params)).status, 'no_evidence');
 });
+test('source drawer distinguishes Torah, named commentary and thematic works in all languages', () => {
+  const sources = [
+    { id: 'av', kind: 'torah', ref: 'Genesis 12:1', hebrew: 'לך לך', url: 'https://www.sefaria.org/Genesis.12.1' },
+    { id: 'ra', kind: 'commentary', ref: 'Rashi on Genesis 12:1:1', author: 'Rashi', baseRef: 'Genesis 12:1' },
+    { id: 'rm', kind: 'work', ref: 'Mishneh Torah, Repentance 5:1', author: 'Rambam', license: 'CC-BY-SA', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+    { id: 'unknown', kind: 'unrecognized', ref: 'Unclassified citation', author: 'Unknown author', baseRef: 'No inferred anchor' },
+  ];
+  const render = (lang) => renderToStaticMarkup(React.createElement(SourceDrawer, { sources, lang }));
+  const en = render('en');
+  for (const label of ['Torah text', 'Commentary · Rashi', 'On <bdi>Genesis 12:1</bdi>', 'Work by Rambam']) assert.ok(en.includes(label));
+  for (const label of ['Texto de la Torá', 'Comentario · Rashi', 'Sobre <bdi>Genesis 12:1</bdi>', 'Obra de Rambam']) assert.ok(render('es').includes(label));
+  for (const label of ['פסוק מהתורה', 'פירוש · רש״י', 'על <bdi>Genesis 12:1</bdi>', 'חיבור מאת רמב״ם']) assert.ok(render('he').includes(label));
+  assert.ok(en.includes('href="https://creativecommons.org/licenses/by-sa/4.0/"'));
+  assert.ok(en.includes('lang="he" dir="rtl">לך לך'));
+  assert.ok(en.includes('Unclassified citation'));
+  assert.ok(!en.includes('No inferred anchor'));
+});
+
 test('only canonical Sefaria HTTPS links can be opened from a source drawer', () => {
   assert.equal(safeSourceUrl('https://www.sefaria.org/Genesis.12.1'), 'https://www.sefaria.org/Genesis.12.1');
   for (const url of ['http://sefaria.org', 'javascript:alert(1)', 'https://sefaria.org.bad.site', 'https://user@sefaria.org', 'https://sefaria.org:8443/test', null]) {
