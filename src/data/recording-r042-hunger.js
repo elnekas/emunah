@@ -1,3 +1,4 @@
+import {frontierVisual} from './recording-37-choice-visual.js';
 import {geminiCourseDiagrams} from './gemini-course-assets.js';
 
 const source='EMU-L26-R042';
@@ -250,6 +251,17 @@ export function refineR042Hunger(sourceKey,rows){
     ...planningRange,source,key:'A09',lesson:'A09',language:'es',id:'R042-PLANNING-149913',ordinal:6,
     type:'mapped',isFilm:true,heading:planningHeading,scene:{heading:planningHeading,explanatory:planningVisual,
       clip:{duration_seconds:planningRange.end-planningRange.start},cues:makeCues(planningCues,planningVisual,planningRange.start)}
+  });
+  // Lesson 16 application after §5, not a cut lesson excerpt or oral attribution.
+  const start=1429.50,end=1470.67;
+  const title='Dónde está la lucha de cada persona';
+  const frontier={...frontierVisual,id:'R042-CHOICE-FRONTIER',
+    es:{...frontierVisual.es,title,note:'La franja dorada marca la decisión que sí está en juego para esa persona.'},
+    en:{...frontierVisual.en,title:'Where each person’s struggle lies',note:'The gold band marks the choice that is actually at stake for that person.'}};
+  if(!refined.some(row=>row.start<end && row.end>start)) additions.push({
+    start,end,source,key:'A16',lesson:'A16',language:'es',id:'R042-FRONTIER-142950',
+    type:'mapped',isFilm:true,heading:title,scene:{heading:title,explanatory:frontier,
+      clip:{duration_seconds:end-start},cues:makeCues([[1434.38,'active'],[1436.18,'settled'],[1438.88,'ahead'],[1448.22,'active']],frontier,start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }
