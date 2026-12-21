@@ -256,9 +256,9 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary,
   const validIds = ids => Array.isArray(ids) && ids.length >= 1 && ids.length <= 3 &&
     new Set(ids).size===ids.length && ids.every(id=>typeof id==='string' && sources.some(s=>s.id===id));
   const explanation = story ? '' : bounded(out?.explanation, 1250);
-  const reflection = out?.reflection == null || out.reflection === '' ? '' : bounded(out.reflection, 750);
-  if(out?.status!=='answered' || prohibitedMarkup(explanation+'\n'+reflection) ||
-     (story && attributionInStory(reflection))) return NONE;
+  let reflection = out?.reflection == null || out.reflection === '' ? '' : bounded(out.reflection, 750);
+  if(prohibitedMarkup(reflection) || (story && attributionInStory(reflection))) reflection='';
+  if(prohibitedMarkup(explanation)) return NONE;
   let lines=[];
   let ids=out.sourceIds;
   if(story){
