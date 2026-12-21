@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "avraham-rescues-lot",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 14:14-16",
+      "hebrew": "וישמע אברם כי נשבה אחיו וירק את חניכיו ילידי ביתו שמנה עשר ושלש מאות וירדף עד דן\nויחלק עליהם לילה הוא ועבדיו ויכם וירדפם עד חובה אשר משמאל לדמשק\nוישב את כל הרכש וגם את לוט אחיו ורכשו השיב וגם את הנשים ואת העם",
+      "url": "https://www.sefaria.org/Genesis.14.14-16",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Lot",
+        "rescue",
+        "responsibility",
+        "kinship",
+        "brother",
+        "rescate",
+        "parentesco",
+        "לוט",
+        "אחיו"
+      ]
+    },
+    {
+      "id": "radak-avraham-disciples",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Radak",
+      "ref": "Radak on Genesis 14:14:3",
+      "hebrew": "חֲנִיכָיו. שֵׁם תֹּאַר בְּשֶׁקֶל שְׂרִידָיו, פְּלִיטָיו, מְלֻמָּדָיו, הַנְּעָרִים שֶׁלִּמְּדָם בְּדֶרֶךְ הָאֱמֶת לַעֲבֹד אֶת ה׳. מִן ״חֲנֹךְ לַנַּעַר״ (משלי כב:ו).",
+      "url": "https://www.sefaria.org/Radak_on_Genesis.14.14.3",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Radak",
+        "disciples",
+        "education",
+        "household",
+        "service",
+        "enseñanza",
+        "discípulos",
+        "חניכיו",
+        "חינוך"
+      ]
+    },
+    {
+      "id": "avraham-exile-promise",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 15:12-16",
+      "hebrew": "ויהי השמש לבוא ותרדמה נפלה על אברם והנה אימה חשכה גדלה נפלת עליו\nויאמר לאברם ידע תדע כי גר יהיה זרעך בארץ לא להם ועבדום וענו אתם ארבע מאות שנה\nוגם את הגוי אשר יעבדו דן אנכי ואחרי כן יצאו ברכש גדול\nואתה תבוא אל אבתיך בשלום תקבר בשיבה טובה\nודור רביעי ישובו הנה כי לא שלם עון האמרי עד הנה",
+      "url": "https://www.sefaria.org/Genesis.15.12-16",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "covenant",
+        "exile",
+        "deliverance",
+        "generations",
+        "pacto",
+        "exilio",
+        "ברית בין הבתרים",
+        "גלות"
+      ]
+    },
+    {
+      "id": "rashi-avraham-stars",
+      "personaIds": [
+        "rashi",
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 15:5:1",
+      "hebrew": "ויוצא אתו החוצה. לְפִי פְּשׁוּטוֹ הוֹצִיאוֹ מֵאָהֳלוֹ לַחוּץ לִרְאוֹת הַכּוֹכָבִים, וּלְפִי מִדְרָשׁוֹ אָמַר לוֹ צֵא מֵאִצְטַגְנִינוּת שֶׁלְּךָ שֶׁרָאִיתָ בַּמַּזָּלוֹת שֶׁאֵינְךָ עָתִיד לְהַעֲמִיד בֵּן, אַבְרָם אֵין לוֹ בֵן, אֲבָל אַבְרָהָם יֵשׁ לוֹ בֵן, שָׂרַי לֹא תֵלֵד, אֲבָל שָׂרָה תֵלֵד; אֲנִי קוֹרֵא לָכֶם שֵׁם אַחֵר וְיִשְׁתַּנֶּה הַמַּזָּל. דָּ\"אַ הוֹצִיאוֹ מֵחֲלָלוֹ שֶׁל עוֹלָם וְהִגְבִּיהוֹ לְמַעְלָה מִן הַכּוֹכָבִים, וְזֶהוּ לְשׁוֹן הַבָּטָה מִלְמַעְלָה לְמַטָּה:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.15.5.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "stars",
+        "tent",
+        "astrology",
+        "promise",
+        "names",
+        "estrellas",
+        "astrología",
+        "כוכבים",
+        "מזל"
+      ]
+    },
+    {
+      "id": "ramban-avraham-trust",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 15:6:1",
+      "hebrew": "וְהֶאֱמִן בַּה' וַיַּחְשְׁבֶהָ לוֹ צְדָקָה פֵּרֵשׁ רַשִׁ\"י (רש\"י על בראשית ט\"ו:ו'), הַקָּדוֹשׁ בָּרוּךְ הוּא חָשַׁב לוֹ צְדָקָה וּזְכוּת עַל הַאֲמָנָה שֶׁהֶאֱמִין בּוֹ. וְאֵינִי מֵבִין מָה הַזְּכוּת הַזֹּאת, לָמָּה לֹא יַאֲמִין בֵּאלֹהֵי אָמֵן וְהוּא הַנָּבִיא בְּעַצְמוֹ, וְלֹא אִישׁ אֵל וִיכַזֵּב, וּמִי שֶׁהֶאֱמִין לִשְׁחֹט אֶת בְּנוֹ הַיָּחִיד הָאָהוּב וּשְׁאָר הַנִּסְיוֹנוֹת אֵיךְ לֹא יַאֲמִין בִּבְשׂוֹרָה טוֹבָה. וְהַנָּכוֹן בְּעֵינַי כִּי יֹאמַר שֶׁהֶאֱמִין בַּה' וְחָשַׁב כִּי בְּצִדְקוֹ שֶׁל הקב\"ה יִתֵּן לוֹ זֶרַע עַל כָּל פָּנִים, לֹא בְּצִדְקַת אַבְרָם וּבִשְׂכָרוֹ, אַף עַל פִּי שֶׁאָמַר לוֹ \"שְׂכָרְךָ הַרְבֵּה מְאֹד\", וּמֵעַתָּה לֹא יִירָא פֶּן יִגְרֹם הַחֵטְא, וְאַף עַל פִּי שֶׁבַּנְּבוּאָה הָרִאשׁוֹנָה חָשַׁב שֶׁתִּהְיֶה עַל תְּנַאי כְּפִי שְׂכַר מַעֲשָׂיו, עַתָּה כֵּיוָן שֶׁהִבְטִיחוֹ שֶׁלֹּא יִירָא מִן הַחֵטְא וְיִתֵּן לוֹ זֶרַע הֶאֱמִין כִּי נָכוֹן הַדָּבָר מֵעִם הָאֱלֹהִים, אֱמֶת לֹא יָשׁוּב מִמֶּנָּה, כִּי צִדְקַת ה' הִיא וְאֵין לָהּ הֶפְסֵק, כְּעִנְיָן שֶׁכָּתוּב (ישעיהו מה כג) בִּי נִשְׁבַּעְתִּי נְאֻם ה' יָצָא מִפִּי צְדָקָה דָּבָר וְלֹא יָשׁוּב. אוֹ יֹאמַר כִּי אַבְרָהָם הֶאֱמִין שֶׁיִּהְיֶה לוֹ זֶרַע יוֹרֵשׁ עַל כָּל פָּנִים, והקב\"ה עוֹד חָשַׁב לוֹ הַהַבְטָחָה הַזּוֹ שֶׁהִבְטִיחוֹ צְדָקָה, כִּי בְּצִדְקַת ה' יַעֲשֶׂה כֵּן, כְּמוֹ \"אֱלֹהִים חֲשָׁבָהּ לְטוֹבָה\" (בראשית נ':כ'), וְכֵן \"וַתֵּחָשֶׁב לוֹ לִצְדָקָה\" (תהלים קו לא) דְּפִנְחָס, שֶׁחָשַׁב לוֹ הַבְטָחָתוֹ זוֹ שֶׁבָּטַח בַּשֵּׁם בַּמַּעֲשֶׂה הַהוּא לִצְדָקָה לְדוֹר וָדוֹר, כִּי לְעוֹלָם יִשְׁמֹר לוֹ הָאֵל בַּעֲבוּרָהּ צִדְקָתוֹ וְחַסְדּוֹ, כְּדֶרֶךְ \"לְעוֹלָם אֶשְׁמָר לוֹ חַסְדִּי\" (שם פט כט):",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.15.6.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "trust",
+        "faith",
+        "righteousness",
+        "credit",
+        "promise",
+        "confianza",
+        "justicia",
+        "אמונה",
+        "צדקה"
+      ]
+    },
+    {
+      "id": "sforno-avraham-faith",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 15:6:2",
+      "hebrew": "וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה. הָאֵל יִתְבָּרַךְ חָשַׁב זֶה הַבִּטָּחוֹן בּוֹ לִצְדָקָה וּזְכוּת לְאַבְרָהָם, וּבָזֶה הוֹדִיעַ שֶׁכְּשֶׁאָמַר אַבְרָהָם אַחַר כָּךְ בַּמָּה אֵדַע כִּי אִירָשֶׁנָּה, לֹא חָזַר בּוֹ מֵאֱמוּנָתוֹ כְּלָל, שֶׁאִם הָיָה כֵּן לֹא הָיְתָה אֱמוּנָתוֹ נֶחְשֶׁבֶת לִצְדָקָה כְּלָל, כְּאָמְרוֹ \"וּבְשׁוּב צַדִּיק מִצִּדְקָתוֹ וְעָשָׂה עָוֶל כָּל צִדְקוֹתָיו אֲשֶׁר עָשָׂה לֹא תִזָּכַרְנָה\" (יחזקאל יח:כד).",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.15.6.2",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "faith",
+        "trust",
+        "question",
+        "merit",
+        "inheritance",
+        "confianza",
+        "preguntas",
+        "בטחון",
+        "אמונה"
+      ]
+    },
+    {
+      "id": "avraham-hagar-flight",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 16:5-8",
+      "hebrew": "ותאמר שרי אל אברם חמסי עליך אנכי נתתי שפחתי בחיקך ותרא כי הרתה ואקל בעיניה ישפט יהוה ביני וביניך\nויאמר אברם אל שרי הנה שפחתך בידך עשי לה הטוב בעיניך ותענה שרי ותברח מפניה\nוימצאה מלאך יהוה על עין המים במדבר על העין בדרך שור\nויאמר הגר שפחת שרי אי מזה באת ואנה תלכי ותאמר מפני שרי גברתי אנכי ברחת",
+      "url": "https://www.sefaria.org/Genesis.16.5-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Hagar",
+        "Sarai",
+        "flight",
+        "suffering",
+        "conflict",
+        "huida",
+        "maltrato",
+        "הגר",
+        "שרי"
+      ]
+    },
+    {
+      "id": "ramban-avraham-hagar",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 16:6:1",
+      "hebrew": "וַתְּעַנֶּהָ שָׂרַי וַתִּבְרַח מִפָּנֶיהָ חָטְאָה אִמֵּנוּ בָּעִנּוּי הַזֶּה, וְגַם אַבְרָהָם בְּהַנִּיחוֹ לַעֲשׂוֹת כֵּן, וְשָׁמַע ה' אֶל עָנְיָהּ וְנָתַן לָהּ בֵּן שֶׁיְּהֵא פֶּרֶא אָדָם לְעַנּוֹת זֶרַע אַבְרָהָם וְשָׂרָה בְּכָל מִינֵי הָעִנּוּי:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.16.6.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "Hagar",
+        "Sarai",
+        "harm",
+        "mistake",
+        "regret",
+        "responsibility",
+        "maltrato",
+        "responsabilidad",
+        "הגר",
+        "חטא"
+      ]
+    },
+    {
+      "id": "avraham-new-name",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 17:1-8",
+      "hebrew": "ויהי אברם בן תשעים שנה ותשע שנים וירא יהוה אל אברם ויאמר אליו אני אל שדי התהלך לפני והיה תמים\nואתנה בריתי ביני ובינך וארבה אותך במאד מאד\nויפל אברם על פניו וידבר אתו אלהים לאמר\nאני הנה בריתי אתך והיית לאב המון גוים\nולא יקרא עוד את שמך אברם והיה שמך אברהם כי אב המון גוים נתתיך\nוהפרתי אתך במאד מאד ונתתיך לגוים ומלכים ממך יצאו\nוהקמתי את בריתי ביני ובינך ובין זרעך אחריך לדרתם לברית עולם להיות לך לאלהים ולזרעך אחריך\nונתתי לך ולזרעך אחריך את ארץ מגריך את כל ארץ כנען לאחזת עולם והייתי להם לאלהים",
+      "url": "https://www.sefaria.org/Genesis.17.1-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Abram",
+        "Avraham",
+        "name",
+        "covenant",
+        "father of nations",
+        "pacto",
+        "nombre",
+        "ברית",
+        "אברהם"
+      ]
+    },
+    {
+      "id": "sforno-avraham-whole",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 17:1:5",
+      "hebrew": "וֶהְיֵה תָמִים. וּקְנֵה הַשְּׁלֵימוּת הָאֶפְשָׁר לְמִין הָאֱנוֹשִׁי, \"הַשְׂכֵּל וְיָדוֹעַ אוֹתִי\" (ירמיה ט:כג) בִּידִיעַת דְּרָכַי וּבְהִדָּמוֹתְךָ אֵלַי כְּפִי הָאֶפְשָׁר אֶצְלְךָ, כִּי אָמְנָם פְּעֻלַּת כָּל נִמְצָא תּוֹרֶה עַל צוּרָתוֹ, כְּאָמְרוֹ \"הוֹדִיעֵנִי נָא אֶת דְּרָכֶיךָ וְאֵדָעֲךָ\" (שמות לג:יג), וְזֶה הוּא הַשְּׁלֵמוּת הָאַחֲרוֹן לְמִין הָאֱנוֹשִׁי וְהַמְכֻוָּן מֵאֵת הָאֵל יִתְבָּרַךְ בַּבְּרִיאָה, כְּאָמְרוֹ \"נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ\" (בראשית א:כו).",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.17.1.5",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "wholeness",
+        "perfection",
+        "resemblance",
+        "divine ways",
+        "semejanza",
+        "plenitud",
+        "תמים",
+        "שלמות"
+      ]
+    },
+    {
+      "id": "avraham-dust-and-ashes",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 18:27",
+      "hebrew": "ויען אברהם ויאמר הנה נא הואלתי לדבר אל אדני ואנכי עפר ואפר",
+      "url": "https://www.sefaria.org/Genesis.18.27",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "dust",
+        "ashes",
+        "Sodom",
+        "humility",
+        "courage",
+        "humildad",
+        "ceniza",
+        "עפר",
+        "אפר"
+      ]
+    },
+    {
+      "id": "sforno-avraham-educates",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 18:19:2",
+      "hebrew": "לְמַעַן אֲשֶׁר יְצַוֶּה אֶת בָּנָיו. וְכָל זֶה אָמַר הָאֵל יִתְבָּרַךְ לַעֲשׂוֹת לְמַעַן אֲשֶׁר יְצַוֶּה אַבְרָהָם לְבָנָיו בִּרְאוֹתוֹ גֹּדֶל חֲסָדָיו גַּם לָרְשָׁעִים וּמִשְׁפָּטָיו נֶגֶד הַבִּלְתִּי שָׁבִים, יִשְׁמְרוּ לַעֲשׂוֹת צְדָקָה וּמִשְׁפָּט.",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.18.19.2",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "children",
+        "legacy",
+        "kindness",
+        "justice",
+        "teaching",
+        "legado",
+        "educación",
+        "חסד",
+        "משפט"
+      ]
+    },
+    {
+      "id": "avraham-hagar-leaves",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 21:9-14",
+      "hebrew": "ותרא שרה את בן הגר המצרית אשר ילדה לאברהם מצחק\nותאמר לאברהם גרש האמה הזאת ואת בנה כי לא יירש בן האמה הזאת עם בני עם יצחק\nוירע הדבר מאד בעיני אברהם על אודת בנו\nויאמר אלהים אל אברהם אל ירע בעיניך על הנער ועל אמתך כל אשר תאמר אליך שרה שמע בקלה כי ביצחק יקרא לך זרע\nוגם את בן האמה לגוי אשימנו כי זרעך הוא\nוישכם אברהם בבקר ויקח לחם וחמת מים ויתן אל הגר שם על שכמה ואת הילד וישלחה ותלך ותתע במדבר באר שבע",
+      "url": "https://www.sefaria.org/Genesis.21.9-14",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Hagar",
+        "Yishmael",
+        "Sarah",
+        "Isaac",
+        "separation",
+        "pain",
+        "Ismael",
+        "dolor",
+        "הגר",
+        "ישמעאל"
+      ]
+    },
+    {
+      "id": "rashi-avraham-sarah-voice",
+      "personaIds": [
+        "rashi",
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 21:12:1",
+      "hebrew": "שמע בקולה. לָמַדְנוּ שֶׁהָיָה אַבְרָהָם טָפֵל לְשָׂרָה בִּנְבִיאוּת:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.21.12.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Sarah",
+        "listen",
+        "voice",
+        "prophecy",
+        "profecía",
+        "escuchar",
+        "שרה",
+        "נבואה"
+      ]
+    },
+    {
+      "id": "radak-avraham-hagar-pain",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "author": "Radak",
+      "ref": "Radak on Genesis 21:12:1",
+      "hebrew": "עַל־הַנַּעַר וְעַל־אֲמָתֶךָ. כִּי יָדַע כִּי גַּם עַל הָאָמָה רַע בְּעֵינָיו שֶׁשִּׁמְּשָׁה אוֹתוֹ כַּמָּה שָׁנִים, וְכָל שֶׁכֵּן שֶׁהָיָה לוֹ מִמֶּנָּה בֵּן. וְאַף עַל פִּי שֶׁלֹּא אָמַר אֶלָּא עַל אוֹדוֹת בְּנוֹ, זָכַר בְּנוֹ כִּי הוּא הָעִקָּר וְעָלָיו הָיָה מְרִיב עִם שָׂרָה, לֹא עַל הָאָמָה, אֲבָל הָאֵל שֶׁיָּדַע אֶת לְבָבוֹ אָמַר עַל־אֲמָתֶךָ.",
+      "url": "https://www.sefaria.org/Radak_on_Genesis.21.12.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Radak",
+        "Hagar",
+        "Yishmael",
+        "compassion",
+        "family",
+        "separation",
+        "compasión",
+        "Ismael",
+        "ישמעאל",
+        "הגר"
+      ]
+    },
+    {
+      "id": "avraham-beer-sheva",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 21:31-34",
+      "hebrew": "על כן קרא למקום ההוא באר שבע כי שם נשבעו שניהם\nויכרתו ברית בבאר שבע ויקם אבימלך ופיכל שר צבאו וישבו אל ארץ פלשתים\nויטע אשל בבאר שבע ויקרא שם בשם יהוה אל עולם\nויגר אברהם בארץ פלשתים ימים רבים",
+      "url": "https://www.sefaria.org/Genesis.21.31-34",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Beersheba",
+        "well",
+        "covenant",
+        "calling",
+        "Hashem",
+        "pozo",
+        "pacto",
+        "באר שבע",
+        "אשל"
+      ]
+    },
+    {
+      "id": "avraham-buries-sarah",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 23:3-9",
+      "hebrew": "ויקם אברהם מעל פני מתו וידבר אל בני חת לאמר\nגר ותושב אנכי עמכם תנו לי אחזת קבר עמכם ואקברה מתי מלפני\nויענו בני חת את אברהם לאמר לו\nשמענו אדני נשיא אלהים אתה בתוכנו במבחר קברינו קבר את מתך איש ממנו את קברו לא יכלה ממך מקבר מתך\nויקם אברהם וישתחו לעם הארץ לבני חת\nוידבר אתם לאמר אם יש את נפשכם לקבר את מתי מלפני שמעוני ופגעו לי בעפרון בן צחר\nויתן לי את מערת המכפלה אשר לו אשר בקצה שדהו בכסף מלא יתננה לי בתוככם לאחזת קבר",
+      "url": "https://www.sefaria.org/Genesis.23.3-9",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Sarah",
+        "grief",
+        "burial",
+        "Machpelah",
+        "purchase",
+        "stranger",
+        "duelo",
+        "sepultura",
+        "שרה",
+        "מכפלה"
+      ]
+    },
+    {
+      "id": "rashi-avraham-stranger",
+      "personaIds": [
+        "rashi",
+        "avraham"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 23:4:1",
+      "hebrew": "גר ותושב אנכי עמכם. גֵּר מֵאֶרֶץ אַחֶרֶת וְנִתְיַשַּׁבְתִּי עִמָּכֶם. וּמִדְרַשׁ אַגָּדָה אִם תִּרְצוּ הֲרֵינִי גֵּר, וְאִם לָאו אֶהְיֶה תּוֹשָׁב וְאֶטְּלֶנָּה מִן הַדִּין, שֶׁאָמַר לִי הַקָּבָּ\"ה לְזַרְעֲךָ אֶתֵּן אֶת הָאָרֶץ הַזֹּאת:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.23.4.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "stranger",
+        "resident",
+        "Machpelah",
+        "burial",
+        "forastero",
+        "residente",
+        "גר ותושב",
+        "קבר"
+      ]
+    },
+    {
+      "id": "radak-avraham-burial",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "author": "Radak",
+      "ref": "Radak on Genesis 23:4:1",
+      "hebrew": "גֵּר וְתוֹשָׁב. גֵּר אָנֹכִי כִּי יָמִים רַבִּים יָשַׁבְתִּי בֵּינֵיכֶם וְדַעְתִּי לָשֶׁבֶת עִמָּכֶם, לְפִיכָךְ אֲנִי מְבַקֵּשׁ מִכֶּם שֶׁתִּתְּנוּ לִי מָקוֹם בְּאַרְצְכֶם שֶׁיִּהְיֶה לִי אֲחֻזָּה וְלִבְנִי אַחֲרַי, וְאָנֹכִי מְבַקֵּשׁ מִכֶּם עַתָּה אֶלָּא אֲחֻזַּת קֶבֶר.",
+      "url": "https://www.sefaria.org/Radak_on_Genesis.23.4.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Radak",
+        "residency",
+        "inheritance",
+        "family",
+        "burial",
+        "residente",
+        "herencia",
+        "תושב",
+        "אחוזה"
+      ]
+    },
+    {
+      "id": "yosef-seeks-brothers",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 37:13-17",
+      "hebrew": "ויאמר ישראל אל יוסף הלוא אחיך רעים בשכם לכה ואשלחך אליהם ויאמר לו הנני\nויאמר לו לך נא ראה את שלום אחיך ואת שלום הצאן והשבני דבר וישלחהו מעמק חברון ויבא שכמה\nוימצאהו איש והנה תעה בשדה וישאלהו האיש לאמר מה תבקש\nויאמר את אחי אנכי מבקש הגידה נא לי איפה הם רעים\nויאמר האיש נסעו מזה כי שמעתי אמרים נלכה דתינה וילך יוסף אחר אחיו וימצאם בדתן",
+      "url": "https://www.sefaria.org/Genesis.37.13-17",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Heneni",
+        "brothers",
+        "search",
+        "Shechem",
+        "Dothan",
+        "here I am",
+        "hermanos",
+        "búsqueda",
+        "הנני",
+        "אחיי"
+      ]
+    },
+    {
+      "id": "rashi-yosef-here",
+      "personaIds": [
+        "rashi",
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 37:13:1",
+      "hebrew": "הנני. לְשׁוֹן עֲנָוָה וּזְרִיזוּת, נִזְדָּרֵז לְמִצְוַת אָבִיו, וְאַף עַל פִּי שֶׁהָיָה יוֹדֵעַ בְּאֶחָיו שֶׁשּׂוֹנְאִין אוֹתוֹ:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.37.13.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Heneni",
+        "humility",
+        "readiness",
+        "father",
+        "obedience",
+        "humildad",
+        "disposición",
+        "הנני",
+        "זריזות"
+      ]
+    },
+    {
+      "id": "ramban-yosef-road",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 37:15:1",
+      "hebrew": "וַיִּמְצָאֵהוּ אִישׁ וְהִנֵּה תֹעֶה בַּשָּׂדֶה יֹאמַר כִּי הוּא תּוֹעֶה מִן הַדֶּרֶךְ וְלֹא הָיָה יוֹדֵעַ אָנָה יֵלֵךְ, וְנִכְנַס בַּשָּׂדֶה כִּי בִּמְקוֹם הַמִּרְעֶה הָיָה מְבַקֵּשׁ אוֹתָם. וְיַאֲרִיךְ הַכָּתוּב בָּזֶה לְהַגִּיד כִּי סִבּוֹת רַבּוֹת בָּאוּ אֵלָיו שֶׁהָיָה רָאוּי לַחֲזֹר לוֹ, אֲבָל הַכֹּל סָבַל לִכְבוֹד אָבִיו, וּלְהוֹדִיעֵנוּ עוֹד כִּי הַגְּזֵרָה אֱמֶת וְהַחֲרִיצוּת שֶׁקֶר, כִּי זִמֵּן לוֹ הקב\"ה מוֹרֵה דֶּרֶךְ שֶׁלֹּא מִדַּעְתּוֹ לַהֲבִיאוֹ בְּיָדָם. וְלָזֶה נִתְכַּוְּנוּ רַבּוֹתֵינוּ (ב\"ר פד יד) בְּאָמְרָם כִּי הָאִישִׁים הָאֵלֶּה הֵם מַלְאָכִים, שֶׁלֹּא עַל חִנָּם הָיָה כָּל הַסִּפּוּר הַזֶּה, לְהוֹדִיעֵנוּ כִּי עֲצַת ה' הִיא תָּקוּם:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.37.15.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "brothers",
+        "wandering",
+        "stranger",
+        "providence",
+        "road",
+        "providencia",
+        "camino",
+        "תועה",
+        "דרך"
+      ]
+    },
+    {
+      "id": "yosef-pit-and-sale",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 37:23-28",
+      "hebrew": "ויהי כאשר בא יוסף אל אחיו ויפשיטו את יוסף את כתנתו את כתנת הפסים אשר עליו\nויקחהו וישלכו אתו הברה והבור רק אין בו מים\nוישבו לאכל לחם וישאו עיניהם ויראו והנה ארחת ישמעאלים באה מגלעד וגמליהם נשאים נכאת וצרי ולט הולכים להוריד מצרימה\nויאמר יהודה אל אחיו מה בצע כי נהרג את אחינו וכסינו את דמו\nלכו ונמכרנו לישמעאלים וידנו אל תהי בו כי אחינו בשרנו הוא וישמעו אחיו\nויעברו אנשים מדינים סחרים וימשכו ויעלו את יוסף מן הבור וימכרו את יוסף לישמעאלים בעשרים כסף ויביאו את יוסף מצרימה",
+      "url": "https://www.sefaria.org/Genesis.37.23-28",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "brothers",
+        "Reuven",
+        "Yehudah",
+        "pit",
+        "sale",
+        "Midianites",
+        "caravan",
+        "pozo",
+        "venta",
+        "בור",
+        "מדינים"
+      ]
+    },
+    {
+      "id": "rashi-yosef-sale",
+      "personaIds": [
+        "rashi",
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 37:28:2",
+      "hebrew": "וימשכו. בְנֵי יַעֲקֹב אֶת יוֹסֵף מִן הַבּוֹר וַיִּמְכְּרוּהוּ לַיִּשְׁמְעֵאלִים, וְיִשְׁמְעֵאלִים לַמִּדְיָנִים, וְהַמִּדְיָנִים לַמִּצְרִים:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.37.28.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "brothers",
+        "pit",
+        "sale",
+        "Ishmaelites",
+        "Midianites",
+        "venta",
+        "hermanos",
+        "וימכרו",
+        "ישמעאלים"
+      ]
+    },
+    {
+      "id": "rashbam-yosef-sale",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Rashbam",
+      "ref": "Rashbam on Genesis 37:28:1",
+      "hebrew": "ויעברו אנשים מדינים - ובתוך שהיו יושבים לאכול לחם ורחוקים היו קצת מן הבור לבלתי אכול על הדם וממתינים היו לישמעאלים שראו וקודם שבאו הישמעאלים עברו אנשים מדינים אחרים דרך שם וראוהו בבור ומשכוהו ומכרוהו המדיינים לישמעאלים.  ויש לומר: שהאחים לא ידעו ואף על פי שכתוב אשר מכרתם אותי מצרימה. יש לומר: שהגרמת מעשיהם סייעה במכירתו. זה נראה לי לפי עומק דרך פשוטו של מקרא. כי ויעברו אנשים מדינים משמע ע\"י מקרה והם מכרוהו לישמעאלים. ואף אם באתה לומר וימכרו את יוסף לישמעאלים כי אחיו מכרוהו, אם כן צריך לומר שהם ציוו למדינים סוחרים למושכו מן הבור, ואח\"כ מכרוהו לישמעאלים.",
+      "url": "https://www.sefaria.org/Rashbam_on_Genesis.37.28.1",
+      "version": "daat",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.daat.ac.il/daat/olam_hatanah/tnh_text.asp?id=130",
+      "keywords": [
+        "Rashbam",
+        "brothers",
+        "pit",
+        "sale",
+        "Midianites",
+        "alternative interpretation",
+        "venta",
+        "caravana",
+        "בור",
+        "מדינים"
+      ]
+    },
+    {
+      "id": "sforno-yosef-trust",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 39:9:2",
+      "hebrew": "הָרָעָה הַגְּדוֹלָה הַזֹּאת. לְשַׁלֵּם רָעָה תַּחַת טוֹבָה.",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.39.9.2",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "integrity",
+        "benefactor",
+        "gratitude",
+        "trust",
+        "betrayal",
+        "gratitud",
+        "traición",
+        "רעה",
+        "טובה"
+      ]
+    },
+    {
+      "id": "yosef-prison",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 39:20-23",
+      "hebrew": "ויקח אדני יוסף אתו ויתנהו אל בית הסהר מקום אשר אסורי [אסירי] המלך אסורים ויהי שם בבית הסהר\nויהי יהוה את יוסף ויט אליו חסד ויתן חנו בעיני שר בית הסהר\nויתן שר בית הסהר ביד יוסף את כל האסירם אשר בבית הסהר ואת כל אשר עשים שם הוא היה עשה\nאין שר בית הסהר ראה את כל מאומה בידו באשר יהוה אתו ואשר הוא עשה יהוה מצליח",
+      "url": "https://www.sefaria.org/Genesis.39.20-23",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "prison",
+        "responsibility",
+        "favor",
+        "trust",
+        "success",
+        "carcel",
+        "confianza",
+        "סוהר",
+        "חן"
+      ]
+    },
+    {
+      "id": "yosef-notices-sadness",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 40:6-8",
+      "hebrew": "ויבא אליהם יוסף בבקר וירא אתם והנם זעפים\nוישאל את סריסי פרעה אשר אתו במשמר בית אדניו לאמר מדוע פניכם רעים היום\nויאמרו אליו חלום חלמנו ופתר אין אתו ויאמר אלהם יוסף הלוא לאלהים פתרנים ספרו נא לי",
+      "url": "https://www.sefaria.org/Genesis.40.6-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "prison",
+        "sadness",
+        "care",
+        "dreams",
+        "attention",
+        "tristeza",
+        "cárcel",
+        "זועפים",
+        "חלומות"
+      ]
+    },
+    {
+      "id": "sforno-yosef-interprets",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 40:8:1",
+      "hebrew": "הֲלֹא לֵאלֹהִים פִּתְרוֹנִים. הִנֵּה חָכְמַת הַפִּתְרוֹן הִיא בָּאָדָם מִצַּד מַה שֶּׁהוּא בְּצֶלֶם אֱלֹהִים, וְלָזֶה יִתָּכֵן שֶׁתִּהְיֶה גַּם בִּי אַף עַל פִּי שֶׁאֲנִי עַתָּה עֶבֶד וּבְבֵית הָאֲסוּרִים, וּמִפְּנֵי זֶה אֶפְשָׁר שֶׁלֹּא צְדַקְתֶּם בְּמַה שֶׁאֲמַרְתֶּם וּפֹתֵר אֵין אֹתוֹ:",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.40.8.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "image of Hashem",
+        "wisdom",
+        "slavery",
+        "dreams",
+        "insight",
+        "sabiduría",
+        "imagen divina",
+        "צלם",
+        "פתרון"
+      ]
+    },
+    {
+      "id": "ibn-ezra-yosef-interprets",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "commentary",
+      "author": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 40:8:1",
+      "hebrew": "וטעם הלא לאלחהים פתרונים. כי פתרון החלומות לשם הוא כי הוא יודע העתיד, והראה בחלום מה יהיה למי שירצה ואם אני אפתור אותו לטוב או לרע, לא יועיל ולא יזיק, ואחר שהדבר כן, ולשם פתרון כל החלומות אל תחושו שתספרו חלומותיכם לי, וכל החלומות הולכים אחר הפה דברי יחיד הם:",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis.40.8.1",
+      "version": "Piotrkow, 1907-1911",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+      "keywords": [
+        "Ibn Ezra",
+        "dreams",
+        "future",
+        "source",
+        "interpretation",
+        "sueños",
+        "futuro",
+        "חלומות",
+        "פתרונים"
+      ]
+    },
+    {
+      "id": "yosef-promoted",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 41:38-42",
+      "hebrew": "ויאמר פרעה אל עבדיו הנמצא כזה איש אשר רוח אלהים בו\nויאמר פרעה אל יוסף אחרי הודיע אלהים אותך את כל זאת אין נבון וחכם כמוך\nאתה תהיה על ביתי ועל פיך ישק כל עמי רק הכסא אגדל ממך\nויאמר פרעה אל יוסף ראה נתתי אתך על כל ארץ מצרים\nויסר פרעה את טבעתו מעל ידו ויתן אתה על יד יוסף וילבש אתו בגדי שש וישם רבד הזהב על צוארו",
+      "url": "https://www.sefaria.org/Genesis.41.38-42",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Pharaoh",
+        "leadership",
+        "wisdom",
+        "discernment",
+        "authority",
+        "Faraón",
+        "sabiduría",
+        "פרעה",
+        "חכם"
+      ]
+    },
+    {
+      "id": "yosef-names-sons",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 41:50-52",
+      "hebrew": "וליוסף ילד שני בנים בטרם תבוא שנת הרעב אשר ילדה לו אסנת בת פוטי פרע כהן און\nויקרא יוסף את שם הבכור מנשה כי נשני אלהים את כל עמלי ואת כל בית אבי\nואת שם השני קרא אפרים כי הפרני אלהים בארץ עניי",
+      "url": "https://www.sefaria.org/Genesis.41.50-52",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "sons",
+        "Menashe",
+        "Ephraim",
+        "memory",
+        "fruitfulness",
+        "exile",
+        "hijos",
+        "memoria",
+        "מנשה",
+        "אפרים"
+      ]
+    },
+    {
+      "id": "yosef-benjamin",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 43:29-31",
+      "hebrew": "וישא עיניו וירא את בנימין אחיו בן אמו ויאמר הזה אחיכם הקטן אשר אמרתם אלי ויאמר אלהים יחנך בני\nוימהר יוסף כי נכמרו רחמיו אל אחיו ויבקש לבכות ויבא החדרה ויבך שמה\nוירחץ פניו ויצא ויתאפק ויאמר שימו לחם",
+      "url": "https://www.sefaria.org/Genesis.43.29-31",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Binyamin",
+        "brother",
+        "compassion",
+        "tears",
+        "self-control",
+        "Benjamín",
+        "llanto",
+        "רחמים",
+        "בנימין"
+      ]
+    },
+    {
+      "id": "sforno-yosef-tears",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Genesis 43:30:1",
+      "hebrew": "וַיֵּבְךְּ שָׁמָּה. שֶׁחָשַׁב בְּצָרַת אָבִיו וְאֶחָיו:",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.43.30.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "tears",
+        "father",
+        "brothers",
+        "compassion",
+        "difficulty",
+        "llanto",
+        "compasión",
+        "בכי",
+        "צרת"
+      ]
+    },
+    {
+      "id": "yosef-father-reunion",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        11
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 46:29-30",
+      "hebrew": "ויאסר יוסף מרכבתו ויעל לקראת ישראל אביו גשנה וירא אליו ויפל על צואריו ויבך על צואריו עוד\nויאמר ישראל אל יוסף אמותה הפעם אחרי ראותי את פניך כי עודך חי",
+      "url": "https://www.sefaria.org/Genesis.46.29-30",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Yaakov",
+        "father",
+        "reunion",
+        "tears",
+        "embrace",
+        "Jacob",
+        "reencuentro",
+        "יעקב",
+        "צואריו"
+      ]
+    },
+    {
+      "id": "ramban-yosef-father-reunion",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        11
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 46:29:1",
+      "hebrew": "וַיֵּרָא אֵלָיו יוֹסֵף נִרְאָה אֶל אָבִיו, \"וַיֵּבְךְּ עַל צַוָּארָיו עוֹד\", לְשׁוֹן הַרְבָּיַת בְּכִיָּה. אֲבָל יַעֲקֹב לֹא נָפַל עַל צַוַּאר יוֹסֵף בְּנוֹ וְלֹא נְשָׁקוֹ, וְאָמְרוּ רַבּוֹתֵינוּ שֶׁהָיָה קוֹרֵא קְרִיאַת שְׁמַע, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית מ\"ו:כ\"ט). וְלֹא יָדַעְתִּי טַעַם בְּ\"וַיֵּרָא אֵלָיו\", כִּי בְּיָדוּעַ שֶׁנִּתְרָאוּ כַּאֲשֶׁר נָפַל עַל צַוָּארָיו, וְעוֹד כִּי אֵינֶנּוּ דֶּרֶךְ כָּבוֹד שֶׁיִּפֹּל יוֹסֵף עַל צַוְּארֵי אָבִיו, אֲבָל שֶׁיִּשְׁתַּחֲוֶה לוֹ אוֹ שֶׁיְּנַשֵּׁק יָדָיו, כַּכָּתוּב (בראשית מ\"ח:י\"ב) \"וַיּוֹצֵא יוֹסֵף אֹתָם מֵעִם בִּרְכָּיו וַיִּשְׁתַּחוּ לְאַפָּיו\", וְהַשָּׁעָה הַזּוֹ רְאוּיָה יוֹתֵר לְהִשְׁתַּחֲוֹת לוֹ. וְכֵן כָּל \"עוֹד\" בַּכָּתוּב, תּוֹסֶפֶת עַל עִקָּר הוּא, אֵינֶנּוּ כְּמוֹ הַרְבֵּה, \"לֹא עַל אִישׁ יָשִׂים עוֹד\" (איוב לד כג), שֶׁיָּשִׂים עָלָיו כְּפִי חֲטָאָיו וְלֹא יוֹתֵר. וְהַנָּכוֹן בְּעֵינַי כִּי כְּבָר הָיוּ עֵינֵי יִשְׂרָאֵל כְּבֵדִים קְצָת מִזֹּקֶן, וּכְשֶׁבָּא יוֹסֵף בְּמִרְכֶּבֶת הַמִּשְׁנֶה וְעַל פָּנָיו הַמִּצְנֶפֶת כְּדֶרֶךְ מַלְכֵי מִצְרַיִם לֹא הָיָה נִכָּר לְאָבִיו וְגַם אֶחָיו לֹא הִכִּירוּהוּ, לְפִיכָךְ הִזְכִּיר הַכָּתוּב כִּי כַּאֲשֶׁר נִתְרָאָה אֶל אָבִיו שֶׁהִבִּיט בּוֹ וְהִכִּירוֹ, נָפַל אָבִיו עַל צַוָּארָיו וּבָכָה עָלָיו עוֹד כַּאֲשֶׁר יִבְכֶּה עָלָיו תָּמִיד עַד הַיּוֹם הַזֶּה כְּשֶׁלֹּא רָאָהוּ, וְאַחַר כָּךְ אָמַר \"אָמוּתָה הַפָּעַם אַחֲרֵי רְאוֹתִי אֶת פָּנֶיךָ\", וְדָבָר יָדוּעַ הוּא מִי דִּמְעָתוֹ מְצוּיָה, אִם הָאָב הַזָּקֵן הַמּוֹצֵא אֶת בְּנוֹ חַי לְאַחַר הַיֵּאוּשׁ וְהָאֵבֶל אוֹ הַבֵּן הַבְּכוֹר הַמּוֹלֵךְ. וְאַל תָּחוּשׁ בַּעֲבוּר אָמְרוֹ \"וַיֹּאמֶר יִשְׂרָאֵל\", כִּי מִמֶּנּוּ יְדַבֵּר וְיַחְזֹר וְיַזְכִּיר שְׁמוֹ, וְכֵן (לעיל מא מח-נ) \"וַיִּקְבֹּץ אֶת כָּל אֹכֶל שֶׁבַע שָׁנִים וְגוֹ' וּלְיוֹסֵף יֻלַּד שְׁנֵי בָנִים\", וְכֵן בִּמְקוֹמוֹת רַבִּים תָּמִיד בַּתּוֹרָה וּבַמִּקְרָא:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.46.29.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "Yaakov",
+        "who wept",
+        "tears",
+        "reunion",
+        "Jacob",
+        "llanto",
+        "יעקב",
+        "ויבך"
+      ]
+    },
+    {
+      "id": "yosef-son-blessing",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        12
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 48:13-20",
+      "hebrew": "ויקח יוסף את שניהם את אפרים בימינו משמאל ישראל ואת מנשה בשמאלו מימין ישראל ויגש אליו\nוישלח ישראל את ימינו וישת על ראש אפרים והוא הצעיר ואת שמאלו על ראש מנשה שכל את ידיו כי מנשה הבכור\nויברך את יוסף ויאמר האלהים אשר התהלכו אבתי לפניו אברהם ויצחק האלהים הרעה אתי מעודי עד היום הזה\nהמלאך הגאל אתי מכל רע יברך את הנערים ויקרא בהם שמי ושם אבתי אברהם ויצחק וידגו לרב בקרב הארץ\nוירא יוסף כי ישית אביו יד ימינו על ראש אפרים וירע בעיניו ויתמך יד אביו להסיר אתה מעל ראש אפרים על ראש מנשה\nויאמר יוסף אל אביו לא כן אבי כי זה הבכר שים ימינך על ראשו\nוימאן אביו ויאמר ידעתי בני ידעתי גם הוא יהיה לעם וגם הוא יגדל ואולם אחיו הקטן יגדל ממנו וזרעו יהיה מלא הגוים\nויברכם ביום ההוא לאמור בך יברך ישראל לאמר ישמך אלהים כאפרים וכמנשה וישם את אפרים לפני מנשה",
+      "url": "https://www.sefaria.org/Genesis.48.13-20",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Ephraim",
+        "Menashe",
+        "Yaakov",
+        "blessing",
+        "firstborn",
+        "family",
+        "bendición",
+        "primogénito",
+        "אפרים",
+        "מנשה"
+      ]
+    },
+    {
+      "id": "yosef-oath-bones",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        12
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 50:24-26",
+      "hebrew": "ויאמר יוסף אל אחיו אנכי מת ואלהים פקד יפקד אתכם והעלה אתכם מן הארץ הזאת אל הארץ אשר נשבע לאברהם ליצחק וליעקב\nוישבע יוסף את בני ישראל לאמר פקד יפקד אלהים אתכם והעלתם את עצמתי מזה\nוימת יוסף בן מאה ועשר שנים ויחנטו אתו ויישם בארון במצרים",
+      "url": "https://www.sefaria.org/Genesis.50.24-26",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "death",
+        "bones",
+        "oath",
+        "return",
+        "land",
+        "hope",
+        "juramento",
+        "esperanza",
+        "עצמות",
+        "פקד יפקד"
+      ]
+    },
+    {
+      "id": "midrash-avraham-palace",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 39:1",
+      "hebrew": "\"וַיֹּאמֶר ה' אֶל אַבְרָם לֶךְ לְךָ מֵאַרְצְךָ וְגוֹ'\" ר' יצחק פתח (תהלים מה, יא ): \"שִׁמְעִי בַת וּרְאִי וְהַטִּי אָזְנֵךְ וְשִׁכְחִי עַמֵּךְ וּבֵית אָבִיךָ\" אמר רבי יצחק משל לאחד שהיה עובר ממקום למקום וראה בירה אחת דולקת אמר תאמר שהבירה זו בלא מנהיג הציץ עליו בעל הבירה אמר לו אני הוא בעל הבירה כך לפי שהיה אבינו אברהם אומר תאמר שהעולם הזה בלא מנהיג הציץ עליו הקב\"ה ואמר לו אני הוא בעל העולם (יב): \"וְיִתְאָו הַמֶּלֶךְ יָפְיֵךְ כִּי הוּא אֲדוֹנַיִךְ\" \"וְיִתְאָו הַמֶּלֶךְ יָפְיֵךְ\" ליפותיך בעולם \"וְהִשְׁתַּחֲוִי לוֹ\" הוי \"וַיֹּאמֶר ה' אֶל אַבְרָם לך לך וגו'\":",
+      "url": "https://www.sefaria.org/Bereshit_Rabbah.39.1",
+      "version": "Wikisource Bereshit Rabbah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA_%D7%A8%D7%91%D7%94_%D7%93",
+      "keywords": [
+        "Bereshit Rabbah",
+        "Rabbi Yitzchak",
+        "palace",
+        "birah doleket",
+        "creation",
+        "questions",
+        "search",
+        "palacio",
+        "preguntas",
+        "בירה דולקת",
+        "רבי יצחק"
+      ]
+    }
+  ]
+}
