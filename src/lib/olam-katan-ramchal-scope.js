@@ -39,7 +39,8 @@ function adjacent(q,keys){
 export function resolveRamchalScope(question,prior=null){
  const q=norm(question),bounded=' '+q+' ';
  if(/\b(?:all (?:your )?(?:works|books)|across your writings|switch topics|todas (?:tus )?(?:obras)|otro tema)\b|בכל (?:כתביך|הספרים)|נושא אחר/u.test(q))prior=null;
- const named=Object.keys(bookNames).filter(k=>bookNames[k].some(v=>bounded.includes(' '+norm(v)+' ')));
+ const termsForSelection=q.split(/\s+(?:instead of|rather than|not the|not from|not in|no de|ולא)\s+/u)[0]||q;
+ const named=Object.keys(bookNames).filter(k=>bookNames[k].some(v=>(' '+termsForSelection+' ').includes(' '+norm(v)+' ')));
  const work=named.length===1?named[0]:prior?.work;
  // “Are you saying the book starts in chapter two?” challenges a claim; it is not
  // a request to move the reading. Corrections with a positive target still win.

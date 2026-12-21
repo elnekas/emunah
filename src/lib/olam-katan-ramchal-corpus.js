@@ -127,7 +127,7 @@ function pack(ranked){
   out.push(s);refs.add(s.ref);used+=s.hebrew.length;if(out.length===6)break;
  }return out;
 }
-export function selectRamchalSources(entries,question,previous=[]){
+function rankRamchalSources(entries,question,previous=[]){ 
  if(!Array.isArray(entries)||!entries.length)return [];
  const q=normalize(question);
  if(/^(?:can you (?:say more|explain that)|tell me more|go on|explain that|puedes profundizar|dime mas|explica eso|תסביר יותר|תסביר את זה|אפשר להרחיב)[ ]*$/.test(q)&&previous.length){
@@ -174,8 +174,13 @@ export function selectScopedRamchalTurn(entries,question,previous=[],prior=null)
  const scope=resolveRamchalScope(question,prior);
  const eligible=rowsInScope(entries,scope);
  let sources=[];
- const q=normalize(question);
- if(eligible.length && !/\b(?:did you (?:ever )?(?:visit|meet|invent|marry|attend)|where were you born|when were you born|as a child|your childhood|tu infancia|visitaste|inventaste|conociste personalmente)\b|האם (?:ביקרת|המצאת|פגשת)|בילדותך/u.test(q)){
+ const anecdote=/\b(?:(?:did you|you) (?:ever )?(?:visit|meet|invent|marry|attend)|where were you born|when were you born|as a child|your childhood|tu infancia|visitaste|inventaste|conociste personalmente)\b|האם (?:ביקרת|המצאת|פגשת)|בילדותך/u;
+ // Separate independently answerable clauses: an unwarranted autobiographical
+ // premise must not swallow a supported question or masquerade as a local source.
+ const clauses=String(question).split(/[?;!]+|\s+(?:and|but|also|y|pero|וגם|אבל)\s+/iu).map(x=>x.trim()).filter(x=>x&&!anecdote.test(normalize(x)));
+ const query=anecdote.test(normalize(question))?clauses.join(' '):String(question);
+ const q=normalize(query);
+ if(eligible.length && q){
    if(scope&&(scope.chapter!=null||scope.part!=null||scope.intro||scope.paragraph!=null)){
      // For a chapter overview, use the chapter itself rather than ranking words in its title.
      // The author's recap at DH I:1 §7 names all six matters, even on phones' small turn budgets.
@@ -184,10 +189,15 @@ export function selectScopedRamchalTurn(entries,question,previous=[],prior=null)
      const withoutLabels=q.replace(/(?:dere[cjkh]+ hashem|mes+il+at [yi]esharim|דרך (?:השם|ה)|מסילת ישרים|פרק|ראשון|השני|capitulo|chapter|first|second|part|parte)/gu,' ');
      const meaningful=terms(withoutLabels).filter(t=>!ignored.has(t)&&/[a-zא-ת]/.test(t));
      const overviewQ=meaningful.length<=1||/\b(?:chapter|capitulo|section|seccion|what is it about|go deeper|tell me more|explain that)\b|(?:הפרק|פרק |להרחיב)/u.test(q)&&!/\b(?:why|because|difference|mean by|why does|por que)\b|מדוע|למה/u.test(q);
-     const ranked=overviewQ?[]:selectRamchalSources(eligible,question,previous);
+     const ranked=overviewQ?[]:rankRamchalSources(eligible,query,previous);
      sources=ranked.length?ranked:pack(overview);
-   } else sources=selectRamchalSources(eligible,question,previous);
+   } else sources=rankRamchalSources(eligible,query,previous);
  }
  return {scope,sources};
 }
 
+// Compatibility for old source-reading callers; the live conversation additionally
+// receives the structural scope from this same resolver.
+export function selectRamchalSources(entries,question,previous=[]){
+  return selectScopedRamchalTurn(entries,question,previous).sources;
+}
