@@ -192,6 +192,22 @@ const planningDetails={
 };
 const planningVisual={...canonical,id:'R042-HUNGER-PLANNING',labels:canonical.labels.map(x=>({...x,detail:planningDetails[x.id]}))};
 const planningCues=[[1505.85,'hunger_signal'],[1518.21,'junction'],[1534.55,'directed_response']];
+const careRange={start:1699.75,end:1769.65};
+const careHeading='El cuidado va formando confianza';
+const careVisual={
+  id:'R042-CARE-BUILDS-TRUST',variant:'imported',url:'/visuals/source-watch/R042-CARE-BUILDS-TRUST.svg',
+  order:['plan','prepare','responsibility','trust','unmet'],
+  es:{title:careHeading,alt:'Desde una bolsa salen dos caminos: con comida preparada se llega al escritorio; sin ella, el hambre interrumpe el camino.'},
+  en:{title:'Care builds trust',alt:'Two paths branch from a bag. With lunch ready, the path reaches a desk; on the other path, hunger interrupts the way.'},
+  labels:[
+    {id:'plan',x_pct:18,y_pct:20,es:'Prever la necesidad',en:'Plan for the need',detail:{es:'Si vas a pasar el día fuera, cuenta con que tu cuerpo va a tener hambre.',en:'If you’ll be out all day, expect that your body will need food.'}},
+    {id:'prepare',x_pct:45,y_pct:32,es:'Preparar con tiempo',en:'Prepare in advance',detail:{es:'Llevar un sándwich preparado te da una opción cuando llegue el hambre.',en:'Packing a sandwich gives you an option when hunger arrives.'}},
+    {id:'responsibility',x_pct:18,y_pct:53,es:'Hacerse cargo',en:'Take responsibility',detail:{es:'La neshamá tiene que tomar en serio las necesidades del cuerpo.',en:'The neshama has to take the body’s needs seriously.'}},
+    {id:'trust',x_pct:84,y_pct:29,es:'El cuerpo puede confiar',en:'The body can trust',detail:{es:'Con ese cuidado, el cuerpo puede bajar la guardia y cooperar.',en:'With that care, the body can lower its guard and cooperate.'}},
+    {id:'unmet',x_pct:60,y_pct:77,es:'El hambre interrumpe',en:'Hunger interrupts',detail:{es:'Sin atender esa necesidad, cuesta poner atención y cooperar.',en:'When that need goes unmet, it can be harder to pay attention and cooperate.'}}
+  ]
+};
+const careCues=[[1699.75,'plan'],[1708.89,'prepare'],[1723.59,'responsibility'],[1736.31,'trust'],[1746.79,'unmet']];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -262,6 +278,12 @@ export function refineR042Hunger(sourceKey,rows){
     start,end,source,key:'A16',lesson:'A16',language:'es',id:'R042-FRONTIER-142950',
     type:'mapped',isFilm:true,heading:title,scene:{heading:title,explanatory:frontier,
       clip:{duration_seconds:end-start},cues:makeCues([[1434.38,'active'],[1436.18,'settled'],[1438.88,'ahead'],[1448.22,'active']],frontier,start)}
+  });
+  // A distinct example of trust in A09 §7; not a cut lesson clip.
+  if(!refined.some(row=>row.start<careRange.end && row.end>careRange.start)) additions.push({
+    ...careRange,source,key:'A09',lesson:'A09',language:'es',id:'R042-CARE-169975',ordinal:7,
+    type:'mapped',isFilm:true,heading:careHeading,scene:{heading:careHeading,explanatory:careVisual,
+      clip:{duration_seconds:careRange.end-careRange.start},cues:makeCues(careCues,careVisual,careRange.start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }
