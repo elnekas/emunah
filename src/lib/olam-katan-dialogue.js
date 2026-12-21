@@ -1,4 +1,4 @@
-import { loadLedgerSources, ledgerForPersona } from './olam-katan-ledger-citations';
+import { loadLedgerSources, ledgerForPersona } from './olam-katan-ledger-citations.js';
 
 function attachCitationShelves(catalog, entries) {
   if(!entries.length) return catalog;
@@ -7,7 +7,7 @@ function attachCitationShelves(catalog, entries) {
   if(!mefarshim.some(m=>m.id==='ramchal')){
     const works=entries.filter(s=>s.personaIds.includes('ramchal')&&s.kind==='work'&&s.author==='Ramchal');
     if(works.length)mefarshim.push({
-      id:'ramchal',name:'Ramchal',hebrew:'רמח״ל',era:'18th century',tradition:'Acharonim & Mussar',
+      id:'ramchal',name:'Ramchal',hebrew:'רמח״ל',era:'18th century',tradition:'Mussar & Modern Thought',
       lens:'The purpose of creation, acquiring good through choice, and the daily practice of character refinement.',
       portraitUrl:'/olam-katan/assets/props/sefer_torah.png',parshaIds:[],citations:[],citationCount:works.length,atlasExcerpts:[],
     });

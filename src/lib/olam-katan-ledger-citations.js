@@ -4,6 +4,7 @@ const KINDS = new Set(['torah','commentary','work']);
 const CHARACTER_IDS=new Set(['avraham','yosef','moshe']);
 const LEDGER_PATH='/olam-katan/ledger-source-citations.json';
 const CAP=6;
+const MAX_HEBREW_CHARS_PER_TURN=6500;
 let ledgerPromise = null;
 
 function safeSefaria(url) {
@@ -32,7 +33,7 @@ export function parseLedgerSources(doc) {
 }
 export function loadLedgerSources() {
   if(!ledgerPromise) {
-    ledgerPromise=fetch(LEDGER_PATH).then(r=>{ if(!r.ok)throw new Error('Ledger not available');return r.json(); }).then(parseLedgerSources).catch(()=>{
+    ledgerPromise=fetch(LEDGER_PATH,{signal:AbortSignal.timeout(1800)}).then(r=>{ if(!r.ok)throw new Error('Ledger not available');return r.json(); }).then(parseLedgerSources).catch(()=>{
       ledgerPromise=null;
       return [];
     });
@@ -60,7 +61,7 @@ export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
   const active=Number(parsha?.id)||null;
   const scope=all.filter(s=>mode!=='character'||!active||expand||s.parshaIds.some(id=>id<=active));
   const words=tokens(q);
-  return scope.map((s,i)=>{
+  const ranked=scope.map((s,i)=>{
     let score=0;
     for(const k of s.keywords??[]) {
       const key=normalize(k);
@@ -72,7 +73,16 @@ export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
     if(ref && (' '+q+' ').includes(' '+ref+' ')) score+=16;
     if(!expand && active && s.parshaIds.includes(active)) score+=3;
     return {s,score,i};
-  }).sort((x,y)=>y.score-x.score||x.i-y.i).slice(0,CAP).map(x=>x.s);
+  }).sort((x,y)=>y.score-x.score||x.i-y.i);
+  const chosen=[];
+  let running=0;
+  for(const {s} of ranked) {
+    if(chosen.length===CAP) break;
+    if(running+s.hebrew.length>MAX_HEBREW_CHARS_PER_TURN) continue;
+    chosen.push(s);
+    running+=s.hebrew.length;
+  }
+  return chosen;
 }
 const OFFER = '<ok_ledger_offer>';
 const END = '</ok_ledger_offer>';
