@@ -37,7 +37,7 @@ test('separate biblical episode, attributed commentary and author’s own work',
   assert.ok(plain(get('ramban-avraham-egypt').hebrew).includes('חטא'));
   assert.equal(get('avraham-departure').hebrew.split('\n').length,4);
   assert.equal(get('avraham-egypt').hebrew.split('\n').length,7);
-  assert.match(plain(get('rashi-yosef-dreams').hebrew),/נתקיימו/);
+  assert.match(plain(get('rashi-yosef-dreams').hebrew),/נתקימו/);
   assert.match(plain(get('ramban-yosef-dreams').hebrew),/בהפך/);
   assert.equal(get('sforno-moshe-suffering').author,'Sforno');
   assert.equal(get('rashi-gossip').ref,'Rashi on Leviticus 19:16:1');
