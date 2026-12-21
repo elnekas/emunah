@@ -102,3 +102,30 @@ test('independent shelves merge shared passages without changing existing citati
   assert.deepEqual(result[0].personaIds,[...base.personaIds,'yosef']);
   assert.ok(result[0].keywords.includes('cross reference'));
 });
+
+test('expanded episode and author shelves keep checked, unique records and the same prompt budget',()=>{
+  const suffixes=['','-ancestral','-moshe','-teachers'];
+  const documents=suffixes.map(s=>JSON.parse(readFileSync(new URL('../public/olam-katan/ledger-source-citations'+s+'.json',import.meta.url))));
+  const all=documents.flatMap(d=>d.entries);
+  assert.ok(all.length>110);
+  assert.equal(new Set(all.map(x=>x.id)).size,all.length);
+  for(const doc of documents)assert.equal(parseLedgerSources(doc).length,doc.entries.length);
+  const merged=mergeLedgerSources(documents);
+  assert.ok(merged.length>110);
+  for (const id of ['avraham','yosef','moshe']) {
+    const target=catalog.characters.find(x=>x.id===id);
+    const shelf=ledgerForPersona(merged,{figure:target,mode:'character'});
+    assert.ok(shelf.length>=26,id);
+    assert.ok(shelf.some(s=>s.kind==='torah')&&shelf.some(s=>s.kind==='commentary'),id);
+    assert.ok(new Set(shelf.flatMap(s=>s.parshaIds)).size>=3,id);
+    const offered=selectLedgerSources(merged,{figure:target,mode:'character',question:'What was the deepest turning point in your life?'});
+    assert.ok(offered.length<=6);
+    assert.ok(offered.reduce((n,s)=>n+s.hebrew.length,0)<=6500);
+  }
+  for (const id of ['rashi','rambam','ramchal']) {
+    const target=catalog.mefarshim.find(x=>x.id===id)||{id,name:'Ramchal'};
+    const shelf=ledgerForPersona(merged,{figure:target,mode:'mefaresh'});
+    assert.ok(shelf.length>=10,id);
+    assert.ok(shelf.every(s=>s.author===target.name));
+  }
+});
