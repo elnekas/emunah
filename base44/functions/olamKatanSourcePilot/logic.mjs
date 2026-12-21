@@ -118,7 +118,7 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary}
       type:'object',required:['terms','refs'],properties:{terms:{type:'array',items:{type:'string'}},refs:{type:'array',items:{type:'string'}}},
     }});
     ranked = await discover({
-      personaId:input.personaId,parshaId:input.parshaId,terms:Array.isArray(plan?.terms)?plan.terms.slice(0,3):[],
+      personaId:input.personaId,parshaId:input.parshaId,localQuery:input.question,terms:Array.isArray(plan?.terms)?plan.terms.slice(0,3):[],
       refs:Array.isArray(plan?.refs)?plan.refs.slice(0,3):[],
     },{fetcher});
   }

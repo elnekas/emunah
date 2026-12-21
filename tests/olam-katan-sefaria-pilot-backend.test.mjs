@@ -109,7 +109,7 @@ test('broader Rashi evidence can drive an answer even though that reference is a
       return api(url,opts);
     },
     discover:async (args)=>{
-      assert.deepEqual(Object.keys(args).sort(),['parshaId','personaId','refs','terms']);
+      assert.deepEqual(Object.keys(args).sort(),['localQuery','parshaId','personaId','refs','terms']);
       assert.equal(args.personaId,'rashi');
       assert.deepEqual(args.refs,['Genesis 22:12']);
       return [hit];
