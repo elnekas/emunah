@@ -20,6 +20,7 @@ const mod = { exports: {} };
 new Function('require', 'module', 'exports', code)((name) => {
   if (name === '@/api/base44Client') return { base44 };
   if (name === './sefaria-pilot.css?inline') return '';
+  if (name === 'lucide-react') return { BookOpen: () => null, Send: () => null, UserRound: () => null };
   return localRequire(name);
 }, mod, mod.exports);
 const { default: SefariaPilot, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
@@ -77,14 +78,18 @@ test('preserves a failed question only in its own thread and does not accept a d
   assert.equal(pilotErrorKey({ status: 401 }), 'restricted');
   assert.equal(pilotErrorKey({ status: 429 }), 'error');
 });
-test('uses the pilot function and sends only the current thread’s recent questions', async () => {
+test('uses the pilot function and sends only the current thread’s recent questions and bounded sourced explanations', async () => {
   response = { data: { status: 'answered', explanation: 'Explanation', reflection: 'Reflection', sources: [{ ref: 'Genesis 12:1' }] } };
-  const params = { personaId: 'avraham', parshaId: 3, lang: 'es', question: '¿Qué dice?', turns: Array.from({ length: 6 }, (_, i) => ({ question: 'Question ' + i, answer: 'Not sent' })) };
+  const turns = Array.from({ length: 6 }, (_, i) => ({
+    question: 'Question ' + i,
+    answer: { status: i === 4 ? 'answered' : 'no_evidence', explanation: 'x'.repeat(550), reflection: 'Not sent', sources: [{ ref: 'Genesis 12:1' }] },
+  }));
+  const params = { personaId: 'avraham', parshaId: 3, lang: 'es', question: '¿Qué dice?', turns };
   const answer = await requestSefariaReply(params);
   assert.equal(answer.status, 'answered');
   assert.deepEqual(calls.at(-1), ['olamKatanSourcePilot', {
     personaId: 'avraham', parshaId: 3, lang: 'es', question: '¿Qué dice?',
-    history: [{ question: 'Question 2' }, { question: 'Question 3' }, { question: 'Question 4' }, { question: 'Question 5' }],
+    history: [{ question: 'Question 3' }, { question: 'Question 4', explanation: 'x'.repeat(500) }, { question: 'Question 5' }],
   }]);
   response = { data: { ...answer, sources: [] } };
   await assert.rejects(requestSefariaReply(params), /Invalid sourced reply/);
