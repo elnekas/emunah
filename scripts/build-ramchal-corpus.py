@@ -65,6 +65,8 @@ for id,(title,he,en) in BOOKS.items():
    enSeg=dict(flatten(ev['text'])) if ev else {}
    count=0
    for loc,h in flatten(hv['text']):
+    # Sefaria's book catalog also contains publisher paratext; it is not the teacher speaking.
+    if ref=='Sefer HaMelitzah, Epilogue' or (id=='ten' and loc in ((1,1),(1,2))) or (id=='etz' and loc==(1,)):continue
     h=clear(h)
     if not re.search('[א-ת]',h):continue
     assert len(loc)==depth

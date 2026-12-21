@@ -15,6 +15,8 @@ import {
   getStarterPrompts,
 } from '@/lib/olam-katan-dialogue';
 
+import { loadRamchalCorpus, expandRamchalShelf, selectRamchalSources } from '@/lib/olam-katan-ramchal-corpus';
+
 const AGENT_NAME = 'olam_katan_dialogue';
 const EMPTY_SHELF = Object.freeze([]);
 
@@ -26,7 +28,18 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
-  const ledger = figure.citationShelf || EMPTY_SHELF;
+  const seed = figure.citationShelf || EMPTY_SHELF;
+  const isRamchal = mode === 'mefaresh' && figure.id === 'ramchal';
+  const [extended,setExtended] = useState(null);
+  const previousOffer = useRef([]);
+  useEffect(() => {
+    if(!isRamchal)return;
+    let current=true;
+    loadRamchalCorpus().then(rows=>{if(current)setExtended(rows)});
+    return ()=>{current=false};
+  },[isRamchal]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : seed,[seed,extended,isRamchal]);
+  const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
@@ -91,7 +104,13 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         setConversation(conv);
       }
 
-      const shelf = selectLedgerSources(ledger, { mode, figure, parsha, question: clean });
+      let selectionShelf=ledger;
+      if(isRamchal && !extended){
+        const docs=await loadRamchalCorpus();
+        if(docs.length){selectionShelf=expandRamchalShelf(seed,docs);setExtended(docs);}
+      }
+      const corpusHits=isRamchal && selectionShelf!==seed ? selectRamchalSources(selectionShelf,clean,previousOffer.current) : [];
+      const shelf=corpusHits.length ? corpusHits : selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const payloadContent = wrapLedgerCitationTurn({
         grounding: !sentFirstRef.current ? groundingText : '',
         message: clean,
@@ -100,6 +119,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
       setMessages((prev) => [...prev, { role: 'user', content: clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
+      previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
       const updated = await base44.agents.getConversation(conv.id);
@@ -202,7 +222,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
               <div className="okd-grounding-meta">
                 <span>{figure.era}</span>
                 <span>·</span>
-                <span>{figure.citationCount} {figure.citationCount === 1 ? t.citation : t.citations}</span>
+                <span>{isRamchal&&bookCount ? (lang==='es'?bookCount+' obras disponibles':lang==='he'?bookCount+' חיבורים זמינים':bookCount+' works available') : <>{figure.citationCount} {figure.citationCount === 1 ? t.citation : t.citations}</>}</span>
               </div>
               {figure.atlasExcerpts?.length > 0 && (
                 <div className="okd-grounding-excerpt">
