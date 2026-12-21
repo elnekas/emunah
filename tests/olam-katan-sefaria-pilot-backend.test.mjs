@@ -7,12 +7,13 @@ const fixtures = Object.values(PILOT).flatMap(p => p.sources);
 const api = async (url, opts) => {
   assert.equal(url.hostname,'www.sefaria.org');
   assert.equal(opts.redirect,'error');
-  const ref = decodeURIComponent(url.pathname.split('/').at(-1));
+  const slug = decodeURIComponent(url.pathname.split('/').at(-1));
   assert.ok(!url.href.includes('What%20can'));
-  const s = fixtures.find(item => item.ref === ref);
+  const s = fixtures.find(item => item.slug === slug);
   assert.ok(s);
   assert.equal(url.searchParams.get('version'),'hebrew|'+s.version);
-  return new Response(JSON.stringify({ref,versions:[{language:'he',versionTitle:s.version,license:s.license,text:['טקסט בדיקה <i>לב</i>','אמת &thinsp; ודעת']}]}));
+  assert.equal(url.searchParams.get('fill_in_missing_segments'),'0');
+  return new Response(JSON.stringify({ref:s.ref,versions:[{language:'he',versionTitle:s.version,license:s.license,text:['טקסט בדיקה <i>לב</i>','אמת &thinsp; ודעת']}]}));
 };
 
 test('only the exact six personas can be requested', () => {
