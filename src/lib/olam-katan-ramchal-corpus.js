@@ -137,6 +137,15 @@ export function selectRamchalSources(entries,question,previous=[]){
  for(const g of glossary)if(g.some(t=>qt.get(t)===1))for(const t of g)if(!qt.has(t))qt.set(t,.55);
  const numbered=String(question).match(/(?:chapter|capitulo|capítulo|פרק)?\s*(\d+)\s*[:.]\s*(\d+)/i);
  const chapter=String(question).match(/(?:chapter|capítulo|capitulo|פרק|opening|puerta|פתח)\s+(\d+)/i);
+ // Exact named reference: don't pad a precise question with unrelated paragraphs from the same book.
+ const exact=rows.filter(r=>r.normref&&(' '+q+' ').includes(' '+r.normref+' '));
+ if(exact.length){
+  const width=Math.max(...exact.map(r=>r.normref.length));
+  const ex=exact.filter(r=>r.normref.length===width);
+  const out=[];let used=0;const seen=new Set();
+  for(const {s} of ex){if(seen.has(s.hebrew)||used+s.hebrew.length>6500)continue;out.push(s);used+=s.hebrew.length;seen.add(s.hebrew);if(out.length===6)break}
+  return out;
+ }
  const ranked=[];
  for(const {s,f,normref,len} of rows){
   if(!s.personaIds.includes('ramchal')||s.author!=='Ramchal')continue;
