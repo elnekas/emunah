@@ -10,7 +10,7 @@ jobs.push(['ramchal','Mesillat Yesharim','json/Musar/Acharonim/','Shechem Messil
 async function get(path,book,lang,title,license){
 let url='https://storage.googleapis.com/sefaria-export/'+(path+book+'/'+lang+'/'+title+'.json').split('/').map(encodeURIComponent).join('/');
 let resp=await fetch(url,{signal:AbortSignal.timeout(30000)});if(!resp.ok)throw Error('Export '+resp.status+' '+url);let d=await resp.json();
-if(d.title!==book||d.language!==(lang==='Hebrew'?'he':'en')||d.versionTitle!==title||d.license!==license)throw Error('Unexpected edition/license: '+JSON.stringify([d.title,d.language,d.versionTitle,d.license,book,title]));return d;
+if(d.title!==book||d.language!==(lang==='Hebrew'?'he':'en')||d.versionTitle!==({'The Holy Scriptures A New Translation JPS 1917':'The Holy Scriptures: A New Translation (JPS 1917)'}[title]||title)||d.license!==license)throw Error('Unexpected edition/license: '+JSON.stringify([d.title,d.language,d.versionTitle,d.license,book,title]));return d;
 }
 function leaves(obj,nodes,coords,op){if(typeof obj==='string'){if(obj.trim())op(nodes,coords,obj);return}if(Array.isArray(obj)){obj.forEach((v,i)=>leaves(v,nodes,[...coords,i+1],op));return}if(obj&&typeof obj==='object')for(let [k,v] of Object.entries(obj))leaves(v,k?[...nodes,k]:nodes,coords,op);}
 const outputs=[];
