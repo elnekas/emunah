@@ -62,7 +62,15 @@ const normalizeRef = str => str?.replaceAll('_',' ').replace(/\s+/g,' ').trim()?
 const flatten = v => Array.isArray(v) ? v.flatMap(flatten) : typeof v === 'string' ? [v] : [];
 const cleanText = v => v.replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]*>/g,'')
   .replace(/&(nbsp|thinsp|ensp|emsp);/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").trim();
+const TORAH_WORKS = new Set(['Genesis','Exodus','Leviticus','Numbers','Deuteronomy']);
+const verifiedPublic = new Map();
+const stamp = () => Date.now();
 export async function lookup(s, fetcher) {
+  if (!s.version && TORAH_WORKS.has(s.work)) s={...s,version:TANAKH[0],license:TANAKH[1]};
+  const cacheKey=JSON.stringify([s.ref,s.version,s.personaId]);
+  const cached=fetcher===globalThis.fetch ? verifiedPublic.get(cacheKey) : null;
+  if(cached && cached.until > stamp()) return {...cached.value,id:s.id,kind:s.kind ?? cached.value.kind,
+    author:s.author ?? cached.value.author,baseRef:s.baseRef ?? cached.value.baseRef};
   const request = new URL('https://www.sefaria.org/api/v3/texts/' + encodeURIComponent(s.slug));
   if (s.version) request.searchParams.set('version','hebrew|' + s.version);
   else {
@@ -73,7 +81,9 @@ export async function lookup(s, fetcher) {
   }
   request.searchParams.set('return_format','text_only');
   request.searchParams.set('fill_in_missing_segments','0');
-  const res = await fetcher(request, {headers:{accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(6500)});
+  const attempt = () => fetcher(request, {headers:{accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(5200)});
+  let res = await attempt();
+  if ([502,503,504].includes(res.status)) { await res.body?.cancel(); await new Promise(r=>setTimeout(r,300)); res=await attempt(); }
   if (!res.ok) return null;
   const data = await res.json();
   if (normalizeRef(data?.ref) !== normalizeRef(s.ref)) return null;
@@ -90,13 +100,18 @@ export async function lookup(s, fetcher) {
   const hebrew = flatten(edition.text).map(cleanText).filter(Boolean).join('\n');
   if (!/[\u05d0-\u05ea]/.test(hebrew) || hebrew.length > 3400) return null;
   const versionSource = typeof edition.versionSource === 'string' && /^https?:\/\//i.test(edition.versionSource) ? edition.versionSource : null;
-  const torah = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy'].includes(s.work);
+  const torah = TORAH_WORKS.has(s.work);
   const authoredWork = s.work.startsWith('Mishneh Torah') || s.work.startsWith('Derekh Hashem');
   const author = s.author ?? (s.work.startsWith('Mishneh Torah') ? 'Rambam' : s.work.startsWith('Derekh Hashem') ? 'Ramchal' : s.work.startsWith('Rashi on ') ? 'Rashi' : null);
-  return {id:s.id,ref:s.ref,work:s.work,kind:s.kind ?? (torah ? 'torah' : authoredWork ? 'work' : 'commentary'),author,baseRef:s.baseRef ?? null,hebrew,url:'https://www.sefaria.org/'+s.slug,
+  const verified={id:s.id,ref:s.ref,work:s.work,kind:s.kind ?? (torah ? 'torah' : authoredWork ? 'work' : 'commentary'),author,baseRef:s.baseRef ?? null,hebrew,url:'https://www.sefaria.org/'+s.slug,
     version:edition.versionTitle,license:edition.license,
     licenseUrl:s.licenseUrl ?? (edition.license === 'CC-BY-SA' ? 'https://creativecommons.org/licenses/by-sa/4.0/' :
       edition.license === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : null),versionSource};
+  if(fetcher===globalThis.fetch) {
+    if(verifiedPublic.size>=180) verifiedPublic.delete(verifiedPublic.keys().next().value);
+    verifiedPublic.set(cacheKey,{value:verified,until:stamp()+600000});
+  }
+  return verified;
 }
 const answerSchema = {
   type:'object', required:['status','explanation','reflection','sourceIds'],
@@ -130,8 +145,11 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary}
   }
   const selected = [...unique.values()].slice(0, 8);
   if (!selected.length) return NONE;
-  const fetched = await Promise.allSettled(selected.map(s => lookup(s, fetcher)));
-  const sources = fetched.flatMap(x => x.status === 'fulfilled' && x.value ? [x.value] : []).slice(0, 6);
+  const sources=[];
+  for(let i=0;i<selected.length && sources.length<6;i+=3){
+    const fetched=await Promise.allSettled(selected.slice(i,i+3).map(s=>lookup(s,fetcher)));
+    sources.push(...fetched.flatMap(x=>x.status==='fulfilled'&&x.value?[x.value]:[]).slice(0,6-sources.length));
+  }
   if (!sources.length) throw new Error('Sefaria passages unavailable');
 
   const material = sources.map(({id,ref,work,hebrew,kind,author,baseRef}) => ({id,ref,work,hebrew,kind,author,baseRef}));
