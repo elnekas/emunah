@@ -1,7 +1,6 @@
 const ID = /^[a-z0-9][a-z0-9-]{3,59}$/;
 const SAFE_LICENSES = new Set(['Public Domain','CC0','CC-BY-SA']);
 const KINDS = new Set(['torah','commentary','work']);
-const CHARACTER_IDS=new Set(['avraham','yosef','moshe']);
 const LEDGER_PATHS=[
   '/olam-katan/ledger-source-citations.json',
   '/olam-katan/ledger-source-citations-ancestral.json',
@@ -32,7 +31,8 @@ export function parseLedgerSources(doc) {
       typeof s.ref!=='string'||!s.ref.trim()|| !safeSefaria(s.url) || typeof s.hebrew!=='string' ||
       !/[\u05d0-\u05ea]/u.test(s.hebrew) || s.hebrew.length>3600 || /<[^>]*>/u.test(s.hebrew)) continue;
     used.add(s.id);
-    out.push(s);
+    const keywords=Array.isArray(s.keywords)?s.keywords.filter(k=>typeof k==='string'&&k.length<=120).slice(0,40):[];
+    out.push({...s,keywords});
   }
   return out;
 }
@@ -87,7 +87,6 @@ const intersects=(a,b)=>[...a].filter(x=>b.has(x)).length;
 export function ledgerForPersona(entries, {figure,mode}) {
   const id=figure?.id;
   if(typeof id!=='string') return [];
-  if(mode==='character' && !CHARACTER_IDS.has(id)) return [];
   return entries.filter(s=>s.personaIds.includes(id) &&
     (mode==='character'||(mode==='mefaresh'&&normalize(s.author??'')===normalize(figure.name??id))));
 }
