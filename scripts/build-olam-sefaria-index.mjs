@@ -3,7 +3,7 @@
 import {writeFile} from 'node:fs/promises'; import {gzipSync} from 'node:zlib'; import {words} from '../base44/functions/olamKatanSourcePilot/wide-index.words.js';
 const out='base44/functions/olamKatanSourcePilot/',books=['Genesis','Exodus','Leviticus','Numbers','Deuteronomy'],jobs=[];
 const pd='Public Domain', rashi="Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934";
-for(const book of books)jobs.push(['rashi','Rashi on '+book,'json/Tanakh/Rishonim on Tanakh/Rashi/Torah/',rashi,pd,rashi,pd],['torah',book,'json/Tanakh/Torah/','Tanach with Text Only',pd,'The Holy Scriptures A New Translation JPS 1917',pd]);
+for(const book of books)jobs.push(['rashi','Rashi on '+book,'json/Tanakh/Rishonim on Tanakh/Rashi/Torah/',book==='Numbers'?rashi.split(', 1929')[0]+' -- corrected vocalization':rashi,pd,rashi,pd],['torah',book,'json/Tanakh/Torah/','Tanach with Text Only',pd,'The Holy Scriptures A New Translation JPS 1917',pd]);
 const madda=['Foreign Worship and Customs of the Nations','Foundations of the Torah','Human Dispositions','Repentance','Torah Study'];
 for(const name of madda)jobs.push(['rambam','Mishneh Torah, '+name,'json/Halakhah/Mishneh Torah/Sefer Madda/','Wikisource Mishneh Torah','CC-BY-SA','Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927',pd]);
 jobs.push(['ramchal','Mesillat Yesharim','json/Musar/Acharonim/','Shechem Messilat Yesharim',pd,'Path of the Just. Trans. Rabbi Yosef Sebag','CC-BY'],['ramchal','Derekh Hashem','json/Jewish Thought/Acharonim/','Handwritten Manuscript EH 47 C 32. 1896',pd,'Sefaria Edition 2019, Translated by Rabbi Francis Nataf','CC-BY']);
