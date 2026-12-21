@@ -10,6 +10,7 @@ import {
 import DialogueInvitation from '@/components/olam-katan/DialogueInvitation';
 import DialogueChat from '@/components/olam-katan/DialogueChat';
 import BeitMidrashHall from '@/components/olam-katan/BeitMidrashHall';
+import SefariaPilot, { pilotEntryLabel } from '@/components/olam-katan/SefariaPilot';
 import '@/styles/olam-katan-dialogue.css';
 import '@/styles/dialogue-reading.css';
 
@@ -29,6 +30,7 @@ export default function OlamKatanDialogue({ onDismiss }) {
 
   const [catalog, setCatalog] = useState(null);
   const [loadError, setLoadError] = useState(null);
+  const [pilotOpen, setPilotOpen] = useState(() => params.get('pilot') === '1');
   const [selectedCharId, setSelectedCharId] = useState(charParam);
   const [selectedMefareshId, setSelectedMefareshId] = useState(mefareshParam);
   const [activeParshaId, setActiveParshaId] = useState(parshaParam);
@@ -96,6 +98,24 @@ export default function OlamKatanDialogue({ onDismiss }) {
 
   return (
     <div className={`okd-root${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
+      {pilotOpen && (
+        <SefariaPilot
+          catalog={catalog}
+          initialPersona={activeFigure?.id}
+          initialRole={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
+          initialParshaId={activeParsha?.id}
+          initialLang={lang}
+          onClose={() => setPilotOpen(false)}
+        />
+      )}
+      {!pilotOpen && (stage === 'chat' || stage === 'hall') && (
+        <div style={{ display: 'flex', justifyContent: 'end', padding: '0.25rem 0.6rem' }}>
+          <button type="button" className="okd-btn-chip okd-btn-chip-xs" onClick={() => setPilotOpen(true)}>
+            {pilotEntryLabel(lang)}
+          </button>
+        </div>
+      )}
+      <div style={{ display: pilotOpen ? 'none' : 'contents' }}>
       {initialMode === 'beit-midrash' && stage === 'hall' && (
         <BeitMidrashHall
           catalog={catalog}
@@ -149,6 +169,7 @@ export default function OlamKatanDialogue({ onDismiss }) {
           }}
         />
       )}
+      </div>
     </div>
   );
 }
