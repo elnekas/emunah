@@ -166,7 +166,7 @@ test('story dialogue is first-person text with source handles on each line, neve
   assert.equal(n,2);
   const fake=await answerPilot(scenario,{fetcher:api,invoke:async()=>({
     status:'answered',explanation:'',reflection:'',sourceIds:[],lines:[
-      {text:'Rashi says I was afraid.',sourceIds:['yo3']}
+      {text:'Rashí says I was afraid.',sourceIds:['yo3']}
     ],
   })});
   assert.equal(fake.status,'no_evidence');

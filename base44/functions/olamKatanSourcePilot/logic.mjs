@@ -180,7 +180,7 @@ export async function answerPilot(input, {fetcher, invoke, discover, vocabulary}
   ].join('\n');
   const out = await invoke({prompt:instructions+'\n'+JSON.stringify({question:input.question,sameThreadDiscussion:input.history,passages:material}),add_context_from_internet:false,response_json_schema:answerSchema});
   const prohibitedMarkup = text => /https?:\/\/|<[^>]+>|\[[^\]]+\]\(|[“”]/u.test(text);
-  const attributionInStory = text => /\b(?:Rashi|Ramban|Rashbam|Sforno|Or Ha(?:Ch|H)aim|Ibn Ezra)\b|רש[״"'׳]?[יי]|רמב[״"׳']?ן|ספורנו|אבן עזרא|אור החיים/u.test(text);
+  const attributionInStory = text => /\b(?:rashi|ramban|rashbam|sforno|or ha(?:ch|h)aim|ibn ezra|rambam|ramchal|maimonides|luzzatto)\b|רש[״"'׳]?יי?|רמב[״"׳']?[םן]|רמח[״"׳']?ל|ספורנו|אבן עזרא|אור החיים/iu.test(text.normalize('NFD').replace(/\p{M}/gu,''));
   const validIds = ids => Array.isArray(ids) && ids.length >= 1 && ids.length <= 3 &&
     new Set(ids).size===ids.length && ids.every(id=>typeof id==='string' && sources.some(s=>s.id===id));
   const explanation = story ? '' : bounded(out?.explanation, 1250);
