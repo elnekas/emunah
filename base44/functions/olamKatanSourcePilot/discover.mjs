@@ -79,6 +79,8 @@ async function links(fetcher,p,parshaId,base) {
   if(typeof ref!=='string'||!ref.startsWith(stem+':') || !/^[1-9]\d{0,2}$/.test(ref.slice(stem.length+1)))continue;
   candidates.push({ref,slug:slug(ref),work:link.index_title,personaId:p,kind:'commentary',author:rec[0],baseRef:base,source:'sefaria-links'});
  }
+ const order=['Rashi','Ramban','Ibn Ezra','Sforno','Or HaChaim'];
+ candidates.sort((a,b)=>order.indexOf(a.author)-order.indexOf(b.author));
  const byAuthor=new Set();
  const first=candidates.filter(x=>{if(byAuthor.has(x.author))return false;byAuthor.add(x.author);return true});
  return orderedAndLimited([...first,...candidates],p==='rashi'?4:6);
