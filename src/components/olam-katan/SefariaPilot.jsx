@@ -112,7 +112,10 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
   const [personaId, setPersona] = useState(() => roleFor(initialPersona)
     ? initialPersona : initialRole === 'mefaresh' ? 'rashi' : 'avraham');
   const [lang, setLang] = useState(LEVELS.includes(initialLang) ? initialLang : 'en');
-  const [parshaId, setParshaId] = useState(() => catalog.parshiyot.some((p) => p.id === initialParshaId) ? initialParshaId : null);
+  const [parshaByPersona, setParshaByPersona] = useState(() => ({
+    [personaId]: catalog.parshiyot.some((p) => p.id === initialParshaId) ? initialParshaId : null,
+  }));
+  const parshaId = parshaByPersona[personaId] ?? null;
   const [threads, dispatch] = useReducer(pilotState, {});
   const requestSequence = useRef(0);
   const inFlight = useRef(new Set());
@@ -188,7 +191,10 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
 
       <div className="oks-context">
         <label>{t.context}
-          <select value={parshaId || ''} onChange={(e) => setParshaId(Number(e.target.value) || null)}>
+          <select value={parshaId || ''} onChange={(e) => {
+            const chosen = Number(e.target.value) || null;
+            setParshaByPersona((prev) => ({ ...prev, [personaId]: chosen }));
+          }}>
             <option value="">{t.all}</option>
             {catalog.parshiyot.map((p) => <option key={p.id} value={p.id}>{lang === 'he' ? p.hebrew || p.name : p.name}</option>)}
           </select>
