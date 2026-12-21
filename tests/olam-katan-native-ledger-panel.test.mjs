@@ -22,3 +22,9 @@ test('blank chat has no drawer; malformed and unsafe citations cannot become lin
  const s=render([{...sample,licenseUrl:'javascript:alert(1)',hebrew:'<script>alert(1)</script>'}],'en');
  assert.ok(s.includes('&lt;script&gt;'));assert.ok(!s.includes('javascript:'));assert.ok(!s.includes('<script>'));
 });
+
+test('production kinds retain localized source classification',()=>{
+ for (const [locale,kinds] of [['en',['Torah text','Commentary','Author’s work']],['es',['Texto de la Torá','Comentario','Obra del autor']],['he',['פסוקי התורה','פרשנות','חיבור של המחבר']]]) {
+  for (const [i,kind] of ['torah','commentary','work'].entries()) assert.ok(render([{...sample,kind}],locale).includes(kinds[i]),locale+' '+kind);
+ }
+});

@@ -38,7 +38,7 @@ export default function LedgerSources({ sources, lang = 'en' }) {
       <p className="okd-ls-guide">{copy.guidance}</p>
       <ul>{rows.map(s => {
         const licenseURL = trustedURL(s.licenseUrl, licenses);
-        const credit = [text(s.author), copy[s.kind === 'verse' ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);
+        const credit = [text(s.author), copy[(s.kind === 'torah' || s.kind === 'verse') ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);
         return <li key={s.id}>
           <strong dir="auto">{s.ref}</strong>
           {credit.length > 0 && <div className="okd-ls-meta" dir="auto">{credit.join(' · ')}</div>}
