@@ -25,7 +25,8 @@ export default function LedgerSources({ sources, lang = 'en' }) {
   const seen = new Set();
   const rows = (Array.isArray(sources) ? sources : []).flatMap(s => {
     if (!s || !text(s.id) || !text(s.ref) || !text(s.hebrew) || seen.has(s.id)) return [];
-    const url = trustedURL(s.url, sefaria);
+    const wiki = s.corpusBook==='daat' && s.author==='Ramchal' && s.sourceProvider==='Hebrew Wikisource';
+    const url = trustedURL(s.url, wiki?['he.wikisource.org']:sefaria);
     if (!url) return [];
     seen.add(s.id);
     return [{ ...s, url }];
@@ -43,8 +44,11 @@ export default function LedgerSources({ sources, lang = 'en' }) {
           <strong dir="auto">{s.ref}</strong>
           {credit.length > 0 && <div className="okd-ls-meta" dir="auto">{credit.join(' · ')}</div>}
           <blockquote lang="he" dir="rtl">{s.hebrew}</blockquote>
-          <a href={s.url} rel="noopener noreferrer" target="_blank">{copy.open}<span aria-hidden="true"> ↗</span></a>
+          <a href={s.url} rel="noopener noreferrer" target="_blank">{s.sourceProvider==='Hebrew Wikisource' ? (locale==='es'?'Leer en Wikisource':locale==='he'?'קריאה בוויקיטקסט':'Read on Wikisource'):copy.open}<span aria-hidden="true"> ↗</span></a>
           {(text(s.version) || text(s.license)) && <footer>
+            {s.sourceSpeaker&&<span lang="he" dir="rtl">{s.sourceSpeaker}</span>}
+            {s.attribution&&<span>{s.attribution}</span>}
+            {s.corpusBook&&<a href="/olam-katan/ramchal/CREDITS.txt" target="_blank" rel="noopener noreferrer">{locale==='es'?'Créditos':locale==='he'?'קרדיטים':'Edition credits'}</a>}
             {text(s.version) && <span>{copy.edition}: <bdi>{s.version}</bdi></span>}
             {text(s.license) && <span>{copy.license}: {licenseURL ? <a href={licenseURL} target="_blank" rel="noopener noreferrer"><bdi>{s.license}</bdi></a> : <bdi>{s.license}</bdi>}</span>}
           </footer>}

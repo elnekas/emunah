@@ -66,7 +66,7 @@ for id,(title,he,en) in BOOKS.items():
    count=0
    for loc,h in flatten(hv['text']):
     # Sefaria's book catalog also contains publisher paratext; it is not the teacher speaking.
-    if ref=='Sefer HaMelitzah, Epilogue' or (id=='ten' and loc in ((1,1),(1,2))) or (id=='etz' and loc==(1,)):continue
+    if (id=='openings' and loc==(104,3)) or ref=='Sefer HaMelitzah, Epilogue' or (id=='ten' and loc in ((1,1),(1,2))) or (id=='etz' and loc==(1,)):continue
     h=clear(h)
     if not re.search('[א-ת]',h):continue
     assert len(loc)==depth
@@ -86,5 +86,38 @@ for id,(title,he,en) in BOOKS.items():
   (out/name).write_bytes(blob);shards.append({'path':name,'count':end-start,'sha256':dg});start=end
  manifest['books'].append(dict(id=id,title=title,nodes=nodeInfo,segments=total_n,excerpts=len(rows),shards=shards,**ameta))
  print(id,title,total_n,len(rows),len(shards),flush=True)
+# Additional primary edition where Sefaria's Hebrew license is unknown.
+import subprocess,sys
+daatfile=pathlib.Path('/tmp/ramchal-daat-wikisource.json')
+subprocess.run([sys.executable,str(pathlib.Path(__file__).with_name('fetch-ramchal-daat.py')),str(daatfile)],check=True)
+data=json.loads(daatfile.read_text())
+assert len(data['sections'])==195 and data['license']=='CC BY-SA 4.0'
+book=dict(id='daat',title=data['title'],license=data['license'],licenseUrl=data['licenseUrl'],version=data['version'],
+ versionSource=data['source'],attribution=data['attribution'],changes=data['changes'],history=data['history'],nodes=[[data['title'],195]],
+ segments=195,shards=[],sectionMeta=[[x['numeral'],x['speaker']] for x in data['sections']])
+rows=[]
+for x in data['sections']:
+ fragment=0
+ for para in x['paragraphs']:
+  for piece in pieces(para):
+   fragment+=1
+   rows.append([0,str(x['section']),fragment,piece,[]])
+book['excerpts']=len(rows)
+for k in range(0,len(rows),84):
+ sub=rows[k:k+84];blob=compact(sub).encode();dg=hashlib.sha256(blob).hexdigest();name='daat-'+dg[:16]+'.json'
+ (out/name).write_bytes(blob);book['shards'].append(dict(path=name,count=len(sub),sha256=dg))
+manifest['books'].append(book)
 (out/'manifest.json').write_text(compact(manifest))
+tracked={s['path'] for b in manifest['books'] for s in b['shards']}
+for file in out.glob('*.json'):
+ if re.fullmatch(r'[a-z]+-[0-9a-f]{16}\.json',file.name) and file.name not in tracked:file.unlink()
+credits=['# Local Ramchal source editions','Texts: Moshe Chaim Luzzatto. Search and typography normalization and excerpt boundaries: Olam Katan.','Normalized and split derived CC BY-SA text portions are offered under their original share-alike terms.']
+for b in manifest['books']:
+ credits.append(b['title']+' · '+b['version']+' · '+b['license']+' · '+b['versionSource'])
+ if 'attribution' in b:credits.append(b['attribution']+' · '+b['licenseUrl']+' · '+b['history']+' · '+b['changes'])
+ if b['license']=='CC-BY-SA':credits.append('Wikisource contributors · '+b['versionSource']+' · https://creativecommons.org/licenses/by-sa/ · whitespace and presentation markup normalized.')
+ if b.get('keywordEdition'):
+  c=b['keywordEdition'];credits.append(c['title']+' · '+c['license']+' · '+c['licenseUrl']+' · '+c['versionSource']+' · '+c['changes'])
+(out/'CREDITS.txt').write_text('\n\n'.join(credits)+'\n')
+
 

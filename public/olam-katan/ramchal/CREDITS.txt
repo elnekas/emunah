@@ -1,0 +1,33 @@
+# Local Ramchal source editions
+
+Texts: Moshe Chaim Luzzatto. Search and typography normalization and excerpt boundaries: Olam Katan.
+
+Normalized and split derived CC BY-SA text portions are offered under their original share-alike terms.
+
+Mesillat Yesharim · Shechem Messilat Yesharim · Public Domain · http://www.shechem.org/torah/mesyesh/hindex.htm
+
+Path of the Just. Trans. Rabbi Yosef Sebag · CC-BY · https://creativecommons.org/licenses/by/4.0/ · http://dafyomireview.com/mesilat.php · English search terms selected and reordered from the aligned translation; not displayed as quotations.
+
+Derekh Hashem · Handwritten Manuscript EH 47 C 32. 1896 · Public Domain · http://etshaimmanuscripts.nl/eh_47_c_32/
+
+Sefaria Edition 2019, Translated by Rabbi Francis Nataf · CC-BY · https://creativecommons.org/licenses/by/4.0/ · Nataf translation · English search terms selected and reordered from the aligned translation; not displayed as quotations.
+
+Asarah Perakim LeRamchal · Assarah Perakim -- Torat Emet · Public Domain · http://www.ateret4u.com/online/f_01919.html#HtmpReportNum0001_L2
+
+Derech Etz Chayim (Ramchal) · Derech Etz Chayim - Wikisource · CC-BY-SA · https://he.wikisource.org/wiki/%D7%A7%D7%9C%22%D7%97_%D7%A4%D7%AA%D7%97%D7%99_%D7%97%D7%9B%D7%9E%D7%94/%D7%94%D7%A7%D7%93%D7%9E%D7%94
+
+Wikisource contributors · https://he.wikisource.org/wiki/%D7%A7%D7%9C%22%D7%97_%D7%A4%D7%AA%D7%97%D7%99_%D7%97%D7%9B%D7%9E%D7%94/%D7%94%D7%A7%D7%93%D7%9E%D7%94 · https://creativecommons.org/licenses/by-sa/ · whitespace and presentation markup normalized.
+
+Essay on Fundamentals · Maamar HaIkarim - Wikisource · CC-BY-SA · https://he.wikisource.org/wiki/%D7%9E%D7%90%D7%9E%D7%A8_%D7%94%D7%A2%D7%99%D7%A7%D7%A8%D7%99%D7%9D
+
+Wikisource contributors · https://he.wikisource.org/wiki/%D7%9E%D7%90%D7%9E%D7%A8_%D7%94%D7%A2%D7%99%D7%A7%D7%A8%D7%99%D7%9D · https://creativecommons.org/licenses/by-sa/ · whitespace and presentation markup normalized.
+
+Sefer HaMelitzah · Jerusalem, 1949 · Public Domain · https://benyehuda.org/read/20029
+
+Sefer HaHiggayon · Jerusalem, 1948 · Public Domain · https://benyehuda.org/read/17282
+
+Kalach Pitchei Chokhmah · Kalach Pitchei Chokhmah -- grimoar · Public Domain · http://www.hebrew.grimoar.cz/luzzato/kalach_pitchej_chochma.htm
+
+Da'at Tevunot · Hebrew Wikisource, complete Hebrew edition (revision 2904949) · CC BY-SA 4.0 · https://he.wikisource.org/w/index.php?oldid=2904949
+
+Moshe Chaim Luzzatto; Hebrew Wikisource contributors · https://creativecommons.org/licenses/by-sa/4.0/ · https://he.wikisource.org/w/index.php?title=%D7%93%D7%A2%D7%AA_%D7%AA%D7%91%D7%95%D7%A0%D7%95%D7%AA_%D7%A9%D7%9C%D7%9D&action=history · Stripped presentation markup, audio, editorial footnotes and UI; normalized whitespace and separated numbered dialogue turns. Paragraph breaks are local, not Sefaria numbering.

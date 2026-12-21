@@ -131,7 +131,7 @@ export function wrapLedgerCitationTurn({grounding='',message,sources}) {
     try { existing=JSON.parse(json); } catch { return null; }
   }
   const ids=sources.map(s=>s.id);
-  const base={...existing,approved_source_shelf:sources.map(({id,ref,hebrew,kind,author})=>({id,ref,hebrew,kind,author}))};
+  const base={...existing,approved_source_shelf:sources.map(({id,ref,hebrew,kind,author,sourceSpeaker})=>({id,ref,hebrew,kind,author,...(sourceSpeaker?{sourceSpeaker}: {})}))};
   // Only public author/ref/text from the checked shelf enters grounding. The actual question remains unchanged.
   return '<grounding_context>\n'+JSON.stringify(base,null,2)+'\n</grounding_context>\n\n'+
     '<ok_citation_protocol>\n'+markerInstructions+'\n</ok_citation_protocol>\n'+OFFER+JSON.stringify(ids)+END+

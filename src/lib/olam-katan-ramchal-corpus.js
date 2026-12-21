@@ -1,6 +1,7 @@
 // Local-only corpus for the Beit Midrash Ramchal chat; no external calls on chat turns.
 const BASE='/olam-katan/ramchal/';
 const aliases={
+ daat:['daat tevunot','daas tevunos','knowing heart','דעת תבונות'],
  my:['mesillat yesharim','mesilat yesharim','mesilas yesharim','path of the just','senda de los justos','מסילת ישרים'],
  dh:['derekh hashem','derech hashem','the way of god','camino de hashem','דרך השם','דרך ה'],
  logic:['sefer hahiggayon','sefer hahigayon','book of logic','libro de logica','ספר ההגיון','ספר ההיגיון'],
@@ -23,7 +24,9 @@ const glossary=[
  'soul neshama alma נפש נשמה',
  'prayer praying pray tefillah tefila oracion rezar tefilah תפלה תפילה',
  'choice choosing freewill libertad elegir albedrio בחירה בוחר',
- 'independence independent earned earning merit independencia ganar adquirir זכות קנה עצמו',
+ 'independence independent earned earning unearned deserve merecer merecido independencia adquirir זכיה זכות יגיע כפם',
+ 'gift receive receiving giving benevolence regalo recibir otorgar don הטבה להטיב מקבל מקבלים בעלי',
+ 'shame embarrassment embarrassed embarrassing vergüenza verguenza בושת בושה צדקה בהית',
  'kindness compassion mercy misericordia bondad compasion חסד רחמים',
  'creation created creator creacion creador crear בריאה בורא תכלית',
  'providence providencia hashgacha השגחה',
@@ -34,7 +37,7 @@ const glossary=[
  'prophecy prophet prophetic profecia profeta נבואה נביא',
  'resurrection resurreccion תחיה תחייה',
  'logic logic reasoning inference syllogism logica razonamiento inferencia silogismo הגיון היקש הקש מופת טענה',
- 'rhetoric persuasion retorica persuadir מליצה שכנוע',
+ 'rhetoric persuasion persuasive retorica persuadir persuasivo persuasiva discurso oratoria מליצה שכנוע רטוריקה',
  'light contraction tzimtzum tsimtsum constriccion contraccion צמצום אור',
  'sefirot sephirot sefiros sefira ספירה ספירות',
  'concealment revelation ocultamiento revelacion הסתר גילוי',
@@ -68,16 +71,18 @@ function variants(t){
 }
 const PD='https://creativecommons.org/publicdomain/mark/1.0/';
 export function decodeRamchalShard(book,rows){
- if(!book||!Object.hasOwn(aliases,book.id)||!['Public Domain','CC0','CC-BY-SA'].includes(book.license)||!Array.isArray(rows))return [];
+ if(!book||!Object.hasOwn(aliases,book.id)||!['Public Domain','CC0','CC-BY-SA','CC BY-SA 4.0'].includes(book.license)||!Array.isArray(rows))return [];
  return rows.flatMap(r=>{
   if(!Array.isArray(r)||r.length!==5)return [];
   const [node,address,fragment,hebrew,words]=r,stem=book.nodes?.[node]?.[0];
   if(!Number.isInteger(node)||typeof stem!=='string'||!stem.startsWith(book.title)||!Number.isInteger(fragment)||fragment<1||!/^\d+(?:\.\d+)*$/.test(address)||!Array.isArray(words)||typeof hebrew!=='string'||!/[א-ת]/.test(hebrew)||hebrew.length>3600||/<[^>]+>/u.test(hebrew))return [];
   const ref=stem+' '+address.replaceAll('.',':');
   const id='rc-'+book.id+'-'+node+'-'+address.replaceAll('.','-')+'-'+fragment;
-  return [{id,ref,hebrew,kind:'work',author:'Ramchal',personaIds:['ramchal'],parshaIds:[],keywords:[],
-   url:'https://www.sefaria.org/'+encodeURI(stem.replaceAll(' ','_')+'.'+address),
-   version:book.version,license:book.license,licenseUrl:book.license==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':book.license==='Public Domain'?PD:'https://creativecommons.org/licenses/by-sa/',
+  const meta=book.id==='daat'?book.sectionMeta?.[Number(address)-1]:null;
+  if(book.id==='daat'&&(!Array.isArray(meta)||!/^[א-ת]{1,4}$/.test(meta[0])||!['אמרה הנשמה','אמר השכל'].includes(meta[1])))return [];
+  return [{id,ref,hebrew,sourceProvider:meta?'Hebrew Wikisource':'Sefaria',sourceSpeaker:meta?.[1],attribution:book.attribution,kind:'work',author:'Ramchal',personaIds:['ramchal'],parshaIds:[],keywords:[],
+   url:meta?'https://he.wikisource.org/wiki/'+encodeURIComponent('דעת_תבונות_'+meta[0]):'https://www.sefaria.org/'+encodeURI(stem.replaceAll(' ','_')+'.'+address),
+   version:book.version,license:book.license,licenseUrl:book.licenseUrl||(book.license==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':book.license==='Public Domain'?PD:'https://creativecommons.org/licenses/by-sa/'),
    versionSource:book.versionSource,corpusBook:book.id,indexTerms:words,fragment}];
  });
 }
@@ -139,7 +144,11 @@ export function selectRamchalSources(entries,question,previous=[]){
   let value=0,touched=0;
   for(const [t,weight] of qt)if(f.has(t)){const df=freq.get(t)||0;value+=weight*Math.log(1+(rows.length-df+.5)/(df+.5));touched++}
   value/=1+.15*Math.log(1+len/55);
-  if(work&&chapter&&new RegExp(' '+chapter[1]+'(?: |$)').test(normref))value+=55;
+  if(work&&chapter&&['my','openings','rhetoric','logic','ten','essay','daat'].includes(work)){
+    const address=s.ref.match(/ (\d+)(?::|$)/);
+    if(!address||address[1]!==chapter[1]||/Introduction|Epilogue/.test(s.ref))continue;
+    value+=55;
+  }
   if(work&&numbered&&s.ref.endsWith(' '+numbered[1]+':'+numbered[2]))value+=350;
   if(normref&&(' '+q+' ').includes(' '+normref+' '))value+=400;
   if(touched||value||work)ranked.push({s,value});
