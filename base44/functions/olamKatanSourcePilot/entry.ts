@@ -1,5 +1,6 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.54';
 import { answerPilot, sanitizeInput } from './logic.mjs';
+import { discoverSources, DISCOVERY_TERMS } from './discover.mjs';
 
 const pace = new Map<string, { used: number; until: number }>();
 const noCache = { 'Cache-Control': 'private, no-store' };
@@ -28,6 +29,8 @@ export default async function (req: Request) {
   try {
     const reply = await answerPilot(input, {
       fetcher: fetch,
+      discover: discoverSources,
+      vocabulary: DISCOVERY_TERMS,
       invoke: (body: Parameters<typeof base44.asServiceRole.integrations.Core.InvokeLLM>[0]) => base44.asServiceRole.integrations.Core.InvokeLLM(body),
     });
     return Response.json(reply, { headers: noCache });
