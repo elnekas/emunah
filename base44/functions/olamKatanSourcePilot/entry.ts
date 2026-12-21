@@ -33,8 +33,11 @@ export default async function (req: Request) {
       discover: discoverSources,
       vocabulary: DISCOVERY_TERMS,
       verifiedSnapshot: true,
+      trace: (meta: {scope: number|null; expanded: boolean; intent: string}) =>
+        console.info('olam-katan: scope decision', input.personaId, meta.scope, meta.expanded, meta.intent),
       invoke: (body: Parameters<typeof base44.asServiceRole.integrations.Core.InvokeLLM>[0]) => base44.asServiceRole.integrations.Core.InvokeLLM(body),
     });
+    console.info('olam-katan: reply outcome', reply.status);
     return Response.json(reply, { headers: noCache });
   } catch {
     console.warn('olamKatanSourcePilot reply service unavailable');

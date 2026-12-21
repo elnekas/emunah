@@ -23,7 +23,7 @@ new Function('require', 'module', 'exports', code)((name) => {
   if (name === 'lucide-react') return { BookOpen: () => null, Send: () => null, UserRound: () => null };
   return localRequire(name);
 }, mod, mod.exports);
-const { default: SefariaPilot, SourceDrawer, CharacterLines, pilotThreadKey, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
+const { default: SefariaPilot, SourceDrawer, CharacterLines, CharacterReflection, pilotThreadKey, pilotParshaScope, selectPilotParsha, pilotState, safeSourceUrl, requestSefariaReply, pilotErrorKey } = mod.exports;
 const catalog = JSON.parse(readFileSync(new URL('../public/olam-katan/dialogue-catalog.json', import.meta.url)));
 
 test('renders the six target voices, grouped, and keeps Ramchal distinct from Rambam', () => {
@@ -89,7 +89,7 @@ test('uses the pilot function and sends only the current thread’s recent quest
   const answer = await requestSefariaReply(params);
   assert.equal(answer.status, 'answered');
   assert.deepEqual(calls.at(-1), ['olamKatanSourcePilot', {
-    personaId: 'avraham', parshaId: 3, lang: 'es', question: '¿Qué dice?',
+    personaId: 'avraham', parshaId: 3, scopeExplicit: false, lang: 'es', question: '¿Qué dice?',
     history: [{ question: 'Question 3' }, { question: 'Question 4', explanation: 'x'.repeat(500) }, { question: 'Question 5' }],
   }]);
   response = { data: { ...answer, sources: [] } };
@@ -97,6 +97,46 @@ test('uses the pilot function and sends only the current thread’s recent quest
   response = { data: { status: 'no_evidence', explanation: '', reflection: '', sources: [] } };
   assert.equal((await requestSefariaReply(params)).status, 'no_evidence');
 });
+test('inherited scope is automatic; explicit scene and all-context scopes are isolated per persona', async () => {
+  const inherited = { id: 'avraham', parshaId: 3 };
+  let choices = {};
+  assert.deepEqual(pilotParshaScope('avraham', inherited, choices), { parshaId: 3, scopeExplicit: false });
+  choices = selectPilotParsha(choices, 'avraham', '3');
+  assert.deepEqual(pilotParshaScope('avraham', inherited, choices), { parshaId: 3, scopeExplicit: true });
+  assert.notEqual(pilotThreadKey('avraham', 3, 'en'), pilotThreadKey('avraham', 3, 'en', true));
+  assert.deepEqual(pilotParshaScope('yosef', inherited, choices), { parshaId: null, scopeExplicit: false });
+  choices = selectPilotParsha(choices, 'yosef', 'all');
+  const scope = pilotParshaScope('yosef', inherited, choices);
+  assert.deepEqual(scope, { parshaId: null, scopeExplicit: true });
+  response = { data: { status: 'no_evidence', explanation: '', reflection: '', sources: [] } };
+  await requestSefariaReply({ personaId: 'yosef', ...scope, lang: 'en', question: 'What happened?', turns: [] });
+  assert.equal(calls.at(-1)[1].scopeExplicit, true);
+  assert.equal(calls.at(-1)[1].parshaId, null);
+  choices = selectPilotParsha(choices, 'avraham', 'auto');
+  assert.deepEqual(pilotParshaScope('avraham', inherited, choices), { parshaId: 3, scopeExplicit: false });
+  assert.deepEqual(pilotParshaScope('yosef', inherited, choices), scope);
+});
+
+test('reflection-only is ordinary, attributed-as-imagined text with no citations to open', async () => {
+  const reply = { status: 'reflection_only', explanation: '', reflection: 'I would start by hearing you out.', sources: [], lines: [] };
+  const params = { personaId: 'avraham', parshaId: 3, lang: 'en', question: 'Can we talk?', turns: [] };
+  response = { data: reply };
+  assert.equal((await requestSefariaReply(params)).status, 'reflection_only');
+  const render = (lang) => renderToStaticMarkup(React.createElement(CharacterReflection, { reflection: reply.reflection, lang }));
+  assert.match(render('en'), /Character reflection, not a quotation/);
+  assert.match(render('es'), /Reflexión del personaje, no es una cita/);
+  assert.match(render('he'), /הרהור בקול הדמות, לא ציטוט/);
+  assert.ok(render('en').includes(reply.reflection));
+  assert.ok(!render('en').includes('<details'));
+  await requestSefariaReply({ ...params, turns: [{ question: 'Can we talk?', answer: reply }] });
+  assert.deepEqual(calls.at(-1)[1].history, [{ question: 'Can we talk?' }]);
+  await assert.rejects(requestSefariaReply({ ...params, personaId: 'rashi' }), /Invalid character reflection/);
+  for (const patch of [{ reflection: '   ' }, { explanation: 'Pretend evidence' }, { sources: [{ ref: 'Genesis 12:1' }] }, { lines: [{ text: 'Not supported' }] }]) {
+    response = { data: { ...reply, ...patch } };
+    await assert.rejects(requestSefariaReply(params), /Invalid character reflection/);
+  }
+});
+
 test('character lines expose only their exact supporting Hebrew immediately below the line', () => {
   const sources = [
     { id: 'yo', kind: 'torah', ref: 'Genesis 50:19', hebrew: 'אל תיראו', url: 'https://www.sefaria.org/Genesis.50.19' },
