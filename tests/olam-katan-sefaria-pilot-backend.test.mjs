@@ -232,3 +232,15 @@ test('a partial start verse alone cannot ground the departure actually happening
   }]})));
   assert.equal(fetched,null);
 });
+
+test('the live handler’s verified snapshot route needs neither the model nor a network request for the reported prompt', async () => {
+  const fail=async()=>assert.fail('a vendor must not be contacted by this reviewed reply');
+  const request=sanitizeInput({personaId:'avraham',parshaId:3,lang:'en',question:'what was your greatest achievement'});
+  const reply=await answerPilot(request,{fetcher:fail,invoke:fail,discover:fail,verifiedSnapshot:true});
+  assert.equal(reply.status,'answered');
+  assert.equal(reply.sources[0].ref,'Genesis 12:1-4');
+  assert.equal(reply.sources[0].license,'Public Domain');
+  assert.equal(reply.sources[0].hebrew.split('\n').length,4);
+  assert.match(reply.sources[0].hebrew,/וילך אברם/);
+  assert.equal(reply.lines[0].sourceIds[0],reply.sources[0].id);
+});
