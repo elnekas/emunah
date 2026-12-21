@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="name desc">
+  <title id="name">Care builds trust</title>
+  <desc id="desc">A lunch prepared in the morning meets a need later. One path reaches a desk with an open book. An alternate path stops before the desk, at an empty lunch bag.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fcf2da"/><stop offset="1" stop-color="#eddabb"/></linearGradient>
+    <linearGradient id="bag" x2="1" y2="1"><stop stop-color="#dea865"/><stop offset="1" stop-color="#a96842"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="412" height="292" rx="22" fill="url(#paper)" stroke="#c9ab7d"/>
+  <path fill="none" stroke="#c7a47b" stroke-width="1.2" stroke-dasharray="2 6" d="M26 157h367"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#b6a299" stroke-width="7" d="M112 146c54 0 59 58 104 73 24 8 54 12 74 12"/>
+    <path stroke="#b28a49" stroke-width="8" d="M112 146c63 0 58-49 121-54 26-2 54 0 72 0"/>
+    <path stroke="#f4d285" stroke-width="2" d="M120 144c56-3 56-46 112-50l62 1"/>
+    <path stroke="#a86c4e" stroke-width="1.5" stroke-dasharray="2 4" opacity=".8" d="M306 231h38"/>
+    <path stroke="#a86c4e" stroke-width="3" d="M292 222l13 15m0-15-13 15"/>
+  </g>
+  <g stroke="#684830" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 120q4-15 24-19l9-2v-9q10-8 20 0v9l12 4q13 5 14 16l7 54q3 18-18 18H56q-19 0-17-17z" fill="url(#bag)"/>
+    <path d="M47 128q37-15 66 0v13q-35-11-68 2zm7 35q26-8 52-1v16q-27 7-52-1z" fill="#eec08b"/>
+    <path d="M56 149q24-11 50 0" fill="none"/>
+    <g transform="translate(173 65)">
+      <path d="m0 52 16-35 39 35-22 10z" fill="#eec686"/>
+      <path d="m3 49 13-26 35 26-19 7z" fill="#9d9f57"/>
+      <path d="m5 45 13-24 30 24-17 7z" fill="#f9da9d"/>
+      <path d="M14 22q-2-8 3-8 5 0 10 6l27 28-5 2z" fill="#eec686"/>
+    </g>
+    <g transform="translate(292 47)">
+      <path d="M8 59l-3 37m83-37 4 37" fill="none"/>
+      <path d="M2 49h94v12H2z" fill="#a76f46"/>
+      <path d="M11 41q18-6 37 2 14-10 35-6l4 13q-29-4-39 1-15-6-41-3z" fill="#fff2d2"/>
+      <path d="M48 43v8m-30-9 15 1m22 1 17-3" fill="none" stroke="#b49366" stroke-width="1.5"/>
+      <path d="M73 10h15l7 11H64z" fill="#dcad64"/>
+      <path d="M79 22v14m-9 0h17" fill="none"/>
+    </g>
+    <g transform="translate(218 199)">
+      <path d="M0 10 19 0l29 10-7 35H7z" fill="#c5a383"/>
+      <path d="m0 10 21 10 27-10M21 20v25M11 28l3 1" fill="none"/>
+      <path d="M5 11 19 5l22 6-20 6z" fill="#785d4a" stroke-width="1"/>
+    </g>
+  </g>
+  <g fill="#cfa052">
+    <circle cx="76" cy="55" r="10"/>
+    <path d="M76 36v7m0 24v7M57 55h7m24 0h7M63 42l5 5m16 17 5 5m0-27-5 5M68 64l-5 5" stroke="#cfa052" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+</svg>

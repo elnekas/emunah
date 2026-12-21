@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d">
+<title id="t">Two sides of the same table</title><desc id="d">On the left a folded screen hides the receiver. On the right the table opens up and a parent offers a bowl to a child in full view.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f9edda"/><stop offset="1" stop-color="#eadbc6"/></linearGradient>
+ <linearGradient id="linen" x2="0" y2="1"><stop stop-color="#d0b68f"/><stop offset="1" stop-color="#a68469"/></linearGradient>
+ <radialGradient id="warm"><stop stop-color="#f6ce83"/><stop offset="1" stop-color="#f5ce83" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="798" height="428" rx="26" fill="url(#paper)" stroke="#b69975" stroke-width="2"/>
+<path d="M47 339H751" stroke="#ad8d74" stroke-opacity=".48"/>
+<ellipse cx="593" cy="223" rx="213" ry="173" fill="url(#warm)" opacity=".72"/>
+<path d="M69 269Q395 217 738 267l-46 42H110Z" fill="url(#linen)" stroke="#89684d" stroke-width="2"/>
+<path d="M110 309v24m583-24v24" stroke="#89684d" stroke-width="5" stroke-linecap="round"/>
+<path d="M391 94v211" stroke="#ad8d74" stroke-width="1.5" stroke-dasharray="5 8"/>
+<!-- The unfamiliar table: a folded screen separates giver and receiver. -->
+<path d="M98 233q4-67 35-67t41 70" fill="#75838a" stroke="#46555a" stroke-width="3"/>
+<circle cx="133" cy="144" r="20" fill="#bb9979" stroke="#765b50" stroke-width="2.5"/>
+<path d="M294 241q6-57 35-57t40 52" fill="#8a8390" stroke="#67616f" stroke-width="3"/>
+<circle cx="330" cy="164" r="17" fill="#c59f80" stroke="#765b50" stroke-width="2.5"/>
+<path d="M188 154l30-14 38 21 32-16v110l-32 14-38-19-30 14z" fill="#d2c3b4" stroke="#8b7767" stroke-width="3"/>
+<path d="M218 140v110m38-89v108" stroke="#aa9684" stroke-width="2"/>
+<path d="M200 190l10-4m53 15 16-7" stroke="#ae9b8a" stroke-width="2" stroke-linecap="round"/>
+<!-- The close relationship: the bowl crosses an unobstructed line of sight. -->
+<path d="M440 242q6-75 42-75t52 72" fill="#637383" stroke="#455568" stroke-width="3"/>
+<circle cx="483" cy="139" r="22" fill="#cd9e77" stroke="#74574a" stroke-width="2.5"/>
+<path d="M652 240q6-51 33-51t43 56" fill="#7f856a" stroke="#596147" stroke-width="3"/>
+<circle cx="684" cy="171" r="18" fill="#d0a580" stroke="#74574a" stroke-width="2.5"/>
+<path d="M506 200q22 16 53 24m103-9q-20 3-37 14" fill="none" stroke="#a97b5d" stroke-width="9" stroke-linecap="round"/>
+<path d="M561 230h66q-6 25-33 25t-33-25Z" fill="#bd764e" stroke="#895238" stroke-width="2.5"/>
+<ellipse cx="594" cy="230" rx="33" ry="7" fill="#e9b77d" stroke="#895238" stroke-width="2"/>
+<path d="M578 208q-7-8 1-18m15 18q-6-8 1-18m15 18q-6-8 1-18" fill="none" stroke="#fdf0d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M518 133h128" stroke="#946946" stroke-width="1.6" stroke-dasharray="3 6" opacity=".65"/>
+</svg>

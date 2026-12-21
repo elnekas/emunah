@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="412" viewBox="0 0 800 412" role="img" aria-labelledby="t d">
+<title id="t">The stones we place and the ground that remains</title>
+<desc id="d">A worker places a stone in a rising path. An opening in the path reveals a gold seam in the foundation, which was already present beneath the entire path.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f7edde"/><stop offset="1" stop-color="#e2d1b6"/></linearGradient>
+ <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#5e5361"/><stop offset="1" stop-color="#2e313b"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffdc88" stop-opacity=".94"/><stop offset="1" stop-color="#ffc95c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="798" height="410" rx="24" fill="url(#paper)" stroke="#bda481" stroke-width="2"/>
+<path d="M32 238Q185 245 280 210T475 199Q644 119 768 122v243H32Z" fill="url(#earth)" stroke="#544955" stroke-width="2"/>
+<path d="M38 310Q210 296 331 292T505 285t257-50" fill="none" stroke="#efbc62" stroke-width="16" opacity=".17"/>
+<path d="M38 310Q210 296 331 292T505 285t257-50" fill="none" stroke="#eab866" stroke-width="5" stroke-linecap="round"/>
+<path d="M44 329Q175 321 238 325t178-17m92 14q131-9 245-53M54 282q75 5 157-22m386-41 145-46" fill="none" stroke="#a18993" stroke-width="1.5" opacity=".45"/>
+<path d="M365 199l15 29 27-8-5 27 25 35 26-2 9-34 26-15 5-34 22-29" fill="#312d38" stroke="#b39a84" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="427" cy="245" rx="82" ry="80" fill="url(#light)"/>
+<path d="M414 286l12-33 12 31" fill="none" stroke="#ffe0a0" stroke-width="2" stroke-linecap="round"/>
+<g fill="#d2b88e" stroke="#856751" stroke-width="2.5" stroke-linejoin="round">
+ <path d="M60 235l40-15 52 5-12 21-63 5Z"/>
+ <path d="M141 221l46-21 55 1-19 25-69 9Z"/>
+ <path d="M225 201l54-25 49 2-15 24-68 15Z"/>
+ <path d="M308 179l47-24 43 3-19 28-52 12Z"/>
+ <path d="M518 168l44-24 53 2-18 23-64 17Z"/>
+ <path d="M603 143l51-25 53 2-19 23-64 14Z"/>
+ <path d="M690 119l45-20 36 2-11 23-52 9Z"/>
+</g>
+<g stroke="#3d4c59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="230" cy="110" r="17" fill="#c09877"/>
+ <path d="M222 130q23 0 36 19l16 33-24 7-15-24-17 24-20 5 14-38Z" fill="#647786"/>
+ <path d="M241 145q18-10 35-13l26 5" fill="none" stroke="#a87d61" stroke-width="8"/>
+ <path d="M241 153q21 6 43-2l15-3" fill="none" stroke="#a87d61" stroke-width="8"/>
+ <path d="M291 131l21-10 26 9-13 17-31-1Z" fill="#d9bf92" stroke="#856751"/>
+</g>
+</svg>

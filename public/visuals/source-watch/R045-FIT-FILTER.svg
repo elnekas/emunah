@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="t d">
+<title id="t">Three real paths, different personal fit</title>
+<desc id="d">The three paths of music, football and law all cross the same doorway. A magnifying lens focuses on the football path, where stadium pressure may matter for this person.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#faf2df"/><stop offset="1" stop-color="#ede2c9"/></linearGradient>
+ <linearGradient id="lens" x2=".85" y2="1"><stop stop-color="#f7eee0"/><stop offset="1" stop-color="#d8e6d9"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9a8058" opacity=".27"/></pattern>
+</defs>
+<rect width="1600" height="1000" fill="url(#paper)"/>
+<rect width="1600" height="1000" fill="url(#dots)" opacity=".55"/>
+<rect x="34" y="34" width="1532" height="932" rx="35" fill="none" stroke="#beab83" stroke-width="2"/>
+<!-- Each ribbon is continuous through the common threshold. -->
+<g fill="none" stroke-linecap="round">
+ <path d="M229 220 C396 220 354 422 552 422 H746 C827 422 863 211 1013 211" stroke="#839b87" stroke-width="32" opacity=".47"/>
+ <path d="M229 500 H850 C934 500 956 511 1038 511" stroke="#a37430" stroke-width="36" opacity=".87"/>
+ <path d="M229 782 C396 782 354 578 552 578 H746 C827 578 863 792 1013 792" stroke="#839b87" stroke-width="32" opacity=".47"/>
+ <path d="M229 220 C396 220 354 422 552 422 H746 C827 422 863 211 1013 211 M229 782 C396 782 354 578 552 578 H746 C827 578 863 792 1013 792" stroke="#578173" stroke-width="3" stroke-dasharray="6 17"/>
+ <path d="M229 500 H850 C934 500 956 511 1038 511" stroke="#fbecd0" stroke-width="3" stroke-dasharray="6 16"/>
+</g>
+<!-- One threshold, not a filter eliminating any of the three possibilities. -->
+<g fill="#eddfbf" stroke="#755939" stroke-width="9" stroke-linejoin="round">
+ <path d="M548 679V392a105 105 0 0 1 210 0v287h-32V393a73 73 0 0 0-146 0v286z"/>
+ <path d="M541 681h49m124 0h53" fill="none" stroke-linecap="round"/>
+</g>
+<!-- Original examples as objects, not captions or title cards. -->
+<g fill="#faf2df" stroke="#547569" stroke-width="7">
+ <circle cx="180" cy="220" r="91"/><circle cx="180" cy="500" r="91" stroke="#a37430"/><circle cx="180" cy="782" r="91"/>
+</g>
+<g stroke="#36574d" stroke-width="7" stroke-linejoin="round" fill="none">
+ <rect x="125" y="197" width="110" height="51" rx="5"/>
+ <path d="M144 203v43m18-43v43m18-43v43m18-43v43m18-43v43" stroke-width="4"/>
+ <path d="M153 198v25m19-25v25m28-25v25m17-25v25" stroke-width="8"/>
+ <circle cx="180" cy="500" r="46"/>
+ <path d="M181 478l22 16-8 26h-28l-9-26zM181 478v-23m22 39 21-8m-29 34 14 17m-42-17-14 18m5-44-21-8" stroke-width="5"/>
+ <path d="M180 743v78m-36 0h72m-69-64h66m-57 0-17 38h34zm48 0-17 38h34z" stroke-linecap="round"/>
+</g>
+<g fill="#547569"><circle cx="1013" cy="211" r="10"/><circle cx="1013" cy="792" r="10"/></g>
+<!-- A lens enlarges one route's lived conditions; the other roads remain open. -->
+<path d="m1306 665 153 152" stroke="#745d43" stroke-width="43" stroke-linecap="round"/>
+<path d="m1318 676 139 139" stroke="#a77e48" stroke-width="16" stroke-linecap="round"/>
+<circle cx="1210" cy="508" r="185" fill="url(#lens)" stroke="#36574d" stroke-width="13"/>
+<circle cx="1210" cy="508" r="167" fill="none" stroke="#779189" stroke-width="3"/>
+<g fill="none" stroke="#50766d" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M1091 563v-61l34 34v-52l38 36v-46m164 89v-61l-34 34v-52l-38 36v-46" stroke-width="9"/>
+ <path d="M1091 568q119 49 236 0M1104 586q105 42 211 0" stroke-width="6"/>
+ <path d="M1173 446q37-34 73 0m-60 28q24-23 48 0m-66-69q41-23 83 0" stroke="#ad763b" stroke-width="6"/>
+ <circle cx="1210" cy="541" r="32" stroke-width="7"/>
+ <path d="M1210 524l17 13-7 20h-20l-7-20z" stroke-width="3"/>
+</g>
+</svg>
