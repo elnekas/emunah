@@ -85,6 +85,24 @@ export function safeSourceUrl(input) {
   }
 }
 
+export async function requestSefariaReply({ personaId, parshaId, lang, question, turns }) {
+  const history = turns.slice(-4).map((turn) => ({ question: turn.question }));
+  const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
+  const data = envelope?.data ?? envelope;
+  if (!['answered', 'no_evidence'].includes(data?.status)
+    || typeof data.explanation !== 'string'
+    || typeof data.reflection !== 'string'
+    || !Array.isArray(data.sources)
+    || data.sources.some((source) => !source || typeof source.ref !== 'string')
+    || (data.status === 'answered' && data.sources.length === 0)) throw new Error('Invalid sourced reply');
+  return data;
+}
+
+export function pilotErrorKey(error) {
+  const code = Number(error?.response?.status ?? error?.status ?? error?.statusCode);
+  return [401, 403].includes(code) ? 'restricted' : 'error';
+}
+
 function SourceDrawer({ sources, t }) {
   if (!sources.length) return null;
   return (
@@ -144,20 +162,13 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
     const question = thread.draft.trim();
     if (!question || question.length > 1000 || inFlight.current.has(key)) return;
     const request = ++requestSequence.current;
-    const history = thread.turns.slice(-4).map((turn) => ({ question: turn.question }));
     inFlight.current.add(key);
     dispatch({ key, type: 'start', text: question, request });
     try {
-      const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
-      const data = envelope?.data ?? envelope;
-      if (!['answered', 'no_evidence'].includes(data?.status)
-        || typeof data.explanation !== 'string'
-        || typeof data.reflection !== 'string'
-        || !Array.isArray(data.sources)) throw new Error('Invalid sourced reply');
-      if (mounted.current) dispatch({ key, type: 'reply', request, answer: data });
+      const answer = await requestSefariaReply({ personaId, parshaId, lang, question, turns: thread.turns });
+      if (mounted.current) dispatch({ key, type: 'reply', request, answer });
     } catch (e) {
-      const code = Number(e?.response?.status ?? e?.status ?? e?.statusCode);
-      if (mounted.current) dispatch({ key, type: 'fail', request, error: [401, 403].includes(code) ? 'restricted' : 'error' });
+      if (mounted.current) dispatch({ key, type: 'fail', request, error: pilotErrorKey(e) });
     } finally {
       inFlight.current.delete(key);
     }
