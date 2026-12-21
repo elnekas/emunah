@@ -51,6 +51,7 @@
 .oks-answer h3:first-child, .oks-answer p { margin: 0; }
 .oks-answer p.oks-insufficient { color: #ffd88d; font-weight: 650; font-size: .82rem; }
 .oks-voice-note { color: var(--oks-muted); font-size: .72rem; line-height: 1.4; }
+.oks-character-reflection .oks-voice-note { margin-block-start: .4rem; }
 .oks-line { border-block-end: 1px solid #504363; }
 .oks-line > summary {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: .5rem;
