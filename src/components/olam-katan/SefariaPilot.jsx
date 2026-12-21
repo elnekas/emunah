@@ -14,7 +14,7 @@ const COPY = {
     language: 'Language', close: 'Back to regular chat', note: 'Switch voices freely. Each voice keeps its own conversation for this parsha and language while this panel is open.',
     authNote: 'This pilot is for site admins. Regular chat is unchanged.',
     ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
-    text: 'What the text says', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
+    text: 'What the text says', readings: 'Text and commentary', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
     sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License', original: 'Edition source', credit: 'Hebrew text via Sefaria; formatting adapted.',
     kinds: { torah: 'Torah text', commentary: 'Commentary', work: 'Source work', by: (name) => 'Work by ' + name, anchor: 'On' },
     empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
@@ -29,7 +29,7 @@ const COPY = {
     language: 'Idioma', close: 'Volver al chat habitual', note: 'Cambia de voz cuando quieras. Cada voz conserva su propia conversación para esta parashá y este idioma mientras el panel esté abierto.',
     authNote: 'Este piloto es para administradores. El chat habitual no cambia.',
     ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
-    text: 'Lo que dice el texto', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
+    text: 'Lo que dice el texto', readings: 'Texto y comentario', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
     sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia', original: 'Origen de la edición', credit: 'Texto hebreo vía Sefaria; se adaptó el formato.',
     kinds: { torah: 'Texto de la Torá', commentary: 'Comentario', work: 'Obra citada', by: (name) => 'Obra de ' + name, anchor: 'Sobre' },
     empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
@@ -44,7 +44,7 @@ const COPY = {
     language: 'שפה', close: 'חזרה לשיחה הרגילה', note: 'אפשר לעבור בין הדמויות בכל רגע. כל שיחה נשמרת בנפרד לפי הדמות, הפרשה והשפה, כל עוד החלון פתוח.',
     authNote: 'הפיילוט מיועד למנהלי האתר. השיחה הרגילה לא השתנתה.',
     ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
-    text: 'מה כתוב במקור', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
+    text: 'מה כתוב במקור', readings: 'פסוקים ופירושים', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
     sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון', original: 'מקור המהדורה', credit: 'הטקסט העברי מספריא; העיצוב הותאם לתצוגה.',
     kinds: { torah: 'פסוק מהתורה', commentary: 'פירוש', work: 'חיבור מצוטט', by: (name) => 'חיבור מאת ' + name, anchor: 'על' },
     empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
@@ -273,7 +273,7 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
             <p className="oks-question" dir="auto">{question}</p>
             <div className="oks-answer">
               {answer.status === 'no_evidence' && <p className="oks-insufficient">{t.noEvidence}</p>}
-              {answer.explanation && <><h3>{role === 'mefaresh' ? t.commentary : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
+              {answer.explanation && <><h3>{role === 'mefaresh' ? t.commentary : answer.sources.some((s) => s.kind === 'commentary') ? t.readings : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
               {answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
               <SourceDrawer sources={answer.sources} lang={lang} />
             </div>
