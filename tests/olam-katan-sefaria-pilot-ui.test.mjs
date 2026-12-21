@@ -85,6 +85,7 @@ test('uses the pilot function and sends only the current thread’s recent quest
     answer: { status: i === 4 ? 'answered' : 'no_evidence', explanation: 'x'.repeat(550), reflection: 'Not sent', sources: [{ ref: 'Genesis 12:1' }] },
   }));
   const params = { personaId: 'avraham', parshaId: 3, lang: 'es', question: '¿Qué dice?', turns };
+  response = { data: { status:'answered', explanation:'', reflection:'', sources:[{id:'a',ref:'Genesis 12:1',hebrew:'לך לך'}], lines:[{text:'I was asked to go.',sourceIds:['a']}] } };
   const answer = await requestSefariaReply(params);
   assert.equal(answer.status, 'answered');
   assert.deepEqual(calls.at(-1), ['olamKatanSourcePilot', {
@@ -137,6 +138,10 @@ test('reply contract rejects unattached lines and sends bounded supported story 
   }
   response = { data: { ...answer, sources: [{ ...answer.sources[0], hebrew: '' }] } };
   await assert.rejects(requestSefariaReply(input), /Invalid sourced dialogue lines/);
+  for (const stale of [{ ...answer, lines:[] }, { ...answer, lines:undefined }, { ...answer, explanation:'Rashi says' }]) {
+    response = { data: stale };
+    await assert.rejects(requestSefariaReply(input), /Invalid sourced dialogue lines/);
+  }
   response = { data: answer };
   await assert.rejects(requestSefariaReply({ ...input, personaId: 'rashi' }), /Invalid sourced dialogue lines/);
 });

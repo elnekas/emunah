@@ -116,6 +116,8 @@ export async function requestSefariaReply({ personaId, parshaId, lang, question,
     || !Array.isArray(data.sources)
     || data.sources.some((source) => !source || typeof source.ref !== 'string')
     || (data.status === 'answered' && data.sources.length === 0)) throw new Error('Invalid sourced reply');
+  if (data.status === 'answered' && roleFor(personaId) === 'character'
+    && (data.explanation.trim() || !Array.isArray(data.lines) || !data.lines.length)) throw new Error('Invalid sourced dialogue lines');
   if (data.lines !== undefined) {
     const exactSourceIds = new Set(data.sources.filter((s) => typeof s.id === 'string' && s.id && typeof s.hebrew === 'string' && s.hebrew.trim()).map((s) => s.id));
     if (!Array.isArray(data.lines)
