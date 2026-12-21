@@ -5,7 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
 import LedgerSources from '@/components/olam-katan/LedgerSources';
 import {
-  loadLedgerSources, ledgerForPersona, selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages,
+  selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages,
 } from '@/lib/olam-katan-ledger-citations';
 import {
   DIALOGUE_COPY,
@@ -16,6 +16,7 @@ import {
 } from '@/lib/olam-katan-dialogue';
 
 const AGENT_NAME = 'olam_katan_dialogue';
+const EMPTY_SHELF = Object.freeze([]);
 
 export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline = false, onSelectMember, onEnd }) {
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
@@ -25,7 +26,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
-  const [ledger, setLedger] = useState([]);
+  const ledger = figure.citationShelf || EMPTY_SHELF;
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
@@ -40,15 +41,9 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     [mode, figure, parsha, lang]
   );
 
-  useEffect(() => {
-    let active = true;
-    loadLedgerSources().then((rows) => { if (active) setLedger(rows); });
-    return () => { active = false; };
-  }, []);
-
   const visibleMessages = useMemo(
-    () => annotateLedgerMessages(messages, ledgerForPersona(ledger, { mode, figure })),
-    [messages, ledger, mode, figure]
+    () => annotateLedgerMessages(messages, ledger),
+    [messages, ledger]
   );
 
   useEffect(() => {

@@ -32,7 +32,7 @@ export function parseLedgerSources(doc) {
 }
 export function loadLedgerSources() {
   if(!ledgerPromise) {
-    ledgerPromise=fetch(LEDGER_PATH).then(r=>r.ok?r.json():null).then(parseLedgerSources).catch(()=>{
+    ledgerPromise=fetch(LEDGER_PATH).then(r=>{ if(!r.ok)throw new Error('Ledger not available');return r.json(); }).then(parseLedgerSources).catch(()=>{
       ledgerPromise=null;
       return [];
     });
@@ -106,14 +106,14 @@ export function readLedgerCitationReply(content, allowedSources=[]) {
   if(typeof content!=='string') return {text:'',sources:[]};
   const allowed=new Map(allowedSources.map(s=>[s.id,s]));
   const ids=new Set();
-  let body=content.replace(/\[\[OK_SRC\s*:\s*([^\]\r\n]*?)(?:\]\]|$)/gimu,(match,id)=>{
+  let body=content.replace(/\[\[OK_SRC\s*:\s*([^\]\r\n]*?)(?:\]\]|\](?=$)|$)/gimu,(match,id)=>{
     const clean=id.trim();
     if(match.endsWith(']]') && ID.test(clean) && allowed.has(clean)) ids.add(clean);
     return '';
   });
   // Suppress partially streamed notation too; the finished reply will restore any actual Markdown.
   const marker='[[OK_SRC:';
-  for(let i=marker.length;i>=2;i--) {
+  for(let i=marker.length;i>=1;i--) {
     if(body.toUpperCase().endsWith(marker.slice(0,i))){body=body.slice(0,-i);break;}
   }
   body=body.replace(/<ok_(?:citation_protocol|ledger_offer)>[\s\S]*?(?:<\/ok_(?:citation_protocol|ledger_offer)>|$)/gimu,'');

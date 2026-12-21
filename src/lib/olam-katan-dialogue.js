@@ -1,11 +1,32 @@
+import { loadLedgerSources, ledgerForPersona } from './olam-katan-ledger-citations';
+
+function attachCitationShelves(catalog, entries) {
+  if(!entries.length) return catalog;
+  const withShelf=(figure,mode)=>({...figure,citationShelf:ledgerForPersona(entries,{figure,mode})});
+  const mefarshim=[...catalog.mefarshim];
+  if(!mefarshim.some(m=>m.id==='ramchal')){
+    const works=entries.filter(s=>s.personaIds.includes('ramchal')&&s.kind==='work'&&s.author==='Ramchal');
+    if(works.length)mefarshim.push({
+      id:'ramchal',name:'Ramchal',hebrew:'רמח״ל',era:'18th century',tradition:'Acharonim & Mussar',
+      lens:'The purpose of creation, acquiring good through choice, and the daily practice of character refinement.',
+      portraitUrl:'/olam-katan/assets/props/sefer_torah.png',parshaIds:[],citations:[],citationCount:works.length,atlasExcerpts:[],
+    });
+  }
+  return {...catalog,characters:catalog.characters.map(c=>withShelf(c,'character')),
+    mefarshim:mefarshim.map(c=>withShelf(c,'mefaresh'))};
+}
+
 let catalogPromise = null;
 
 export function loadDialogueCatalog() {
   if (!catalogPromise) {
-    catalogPromise = fetch('/olam-katan/dialogue-catalog.json').then((res) => {
-      if (!res.ok) throw new Error('Could not load Olam Katan ledger catalog.');
-      return res.json();
-    });
+    catalogPromise = Promise.all([
+      fetch('/olam-katan/dialogue-catalog.json').then((res) => {
+        if (!res.ok) throw new Error('Could not load Olam Katan ledger catalog.');
+        return res.json();
+      }),
+      loadLedgerSources(),
+    ]).then(([catalog,sources])=>attachCitationShelves(catalog,sources));
   }
   return catalogPromise;
 }
