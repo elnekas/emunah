@@ -171,3 +171,55 @@ test('story dialogue is first-person text with source handles on each line, neve
   })});
   assert.equal(fake.status,'no_evidence');
 });
+
+test('Avraham answers the exact greatest-achievement question from verified Torah even if the model refuses to rank it', async () => {
+  const outcomes = [
+    [{ status:'no_evidence', lines:[] }],
+    [{status:'answered', explanation:'', reflection:'', lines:[{text:'I would point to the day I left.',sourceIds:['av-departure']}]},{approved:false}],
+  ];
+  for (const results of outcomes) {
+    for (const [lang,question,needle] of [
+      ['en','what was your greatest achievement',/I’d point to the moment I left/],
+      ['es','¿Cuál fue tu mayor logro?',/Yo señalaría el momento/],
+      ['he','מה היה ההישג הגדול ביותר שלך?',/הייתי מצביע על הרגע/],
+    ]) {
+      const input=sanitizeInput({personaId:'avraham',parshaId:3,lang,question});
+      const output=await answerPilot(input,{
+        fetcher:async (u,opts)=>{
+          if(!u.pathname.endsWith('Genesis.12.1-4')) return api(u,opts);
+          assert.equal(u.searchParams.get('version'),'hebrew|Tanach with Text Only');
+          return new Response(JSON.stringify({ref:'Genesis 12:1-4',versions:[
+            {versionTitle:'Tanach with Text Only',language:'he',license:'Public Domain',text:'לך לך מארצך וילך אברם כאשר דבר אליו השם'},
+          ]}));
+        },
+        invoke:async ({prompt})=>{
+          const i=prompt.includes('Strict evidence reviewer') ? 1 : 0;
+          return results[i];
+        },
+      });
+      assert.equal(output.status,'answered');
+      assert.equal(output.explanation,'');
+      assert.match(output.lines[0].text,needle);
+      assert.deepEqual(output.lines[0].sourceIds,['av-departure']);
+      assert.equal(output.sources[0].ref,'Genesis 12:1-4');
+    }
+  }
+});
+test('no off-topic or early-timeline milestone fallback, and no claim without the exact passage', async () => {
+  for (const [parshaId,question] of [[2,'what was your greatest achievement'],[3,'what was your greatest achievement in the Akedah']]) {
+    const input=sanitizeInput({personaId:'avraham',parshaId,question});
+    const output=await answerPilot(input,{
+      fetcher:async (u,o)=> {
+        assert.ok(!u.pathname.endsWith('Genesis.12.1-4'));
+        return api(u,o);
+      },
+      invoke:async()=>({status:'no_evidence'}),
+    });
+    assert.equal(output.status,'no_evidence');
+  }
+  const input=sanitizeInput({personaId:'avraham',parshaId:3,question:'what was your greatest achievement'});
+  assert.equal((await answerPilot(input,{
+    fetcher:async (u,o)=>u.pathname.endsWith('Genesis.12.1-4') ? new Response('',{status:404}) : api(u,o),
+    invoke:async()=>({status:'no_evidence'}),
+  })).status,'no_evidence');
+});
