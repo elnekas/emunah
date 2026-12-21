@@ -244,3 +244,40 @@ test('the live handler’s verified snapshot route needs neither the model nor a
   assert.match(reply.sources[0].hebrew,/וילך אברם/);
   assert.equal(reply.lines[0].sourceIds[0],reply.sources[0].id);
 });
+
+test('the exact multi-part Avraham prompt answers achievement, a choice he would revisit, and personal application', async () => {
+  const fail=async()=>assert.fail('the exact reviewed composite should not require a network or model call');
+  const q='to avraham whats your greatest achievement and your greatest regret how how can i learn from that in my own life?';
+  for(const question of [q,'What was your greatest achievement and your greatest regret, and how can I apply that to my own life?']){
+    const input=sanitizeInput({personaId:'avraham',parshaId:3,question,lang:'en'});
+    const reply=await answerPilot(input,{fetcher:fail,invoke:fail,discover:fail,verifiedSnapshot:true});
+    assert.equal(reply.status,'answered');
+    assert.equal(reply.lines.length,2);
+    assert.match(reply.lines[0].text,/left the home/);
+    assert.match(reply.lines[1].text,/I'd|I’d/);
+    assert.match(reply.lines[1].text,/I asked Sarai/);
+    assert.doesNotMatch(reply.lines[1].text,/Ramban says|I confessed|I regretted it most/);
+    assert.deepEqual(reply.lines[1].sourceIds,['av-egypt','av-ramban']);
+    assert.deepEqual(reply.sources.map(s=>s.ref),['Genesis 12:1-4','Genesis 12:10-16','Ramban on Genesis 12:10:1']);
+    assert.match(reply.reflection,/who else might pay/);
+  }
+  const tooSoon=sanitizeInput({personaId:'avraham',parshaId:2,question:q});
+  const no=await answerPilot(tooSoon,{fetcher:fail,invoke:async()=>({status:'no_evidence'}),verifiedSnapshot:true});
+  assert.equal(no.status,'no_evidence');
+});
+
+test('another figure keeps the supported part of a composite and drops unsupported regret and dependent advice', async () => {
+  const input=sanitizeInput({personaId:'yosef',parshaId:12,question:'What mattered, what did you regret, and how could I apply it?'});
+  let n=0;
+  const reply=await answerPilot(input,{fetcher:api,invoke:async payload=>{
+    if(++n===1) return {status:'answered',explanation:'',reflection:'Follow the alleged confessed regret.',sourceIds:[],lines:[
+      {text:'I reassured my brothers.',sourceIds:['yo3']},
+      {text:'I confessed my greatest regret that same day.',sourceIds:['yo3']},
+    ]};
+    assert.match(payload.prompt,/approvedLineIndices/);
+    return {approved:false,approvedLineIndices:[0],reflectionApproved:false};
+  }});
+  assert.equal(reply.status,'answered');
+  assert.deepEqual(reply.lines,[{text:'I reassured my brothers.',sourceIds:['yo3']}]);
+  assert.equal(reply.reflection,'');
+});
