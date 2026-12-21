@@ -49,6 +49,62 @@ const dinnerVisual={
   ]
 };
 const dinnerCues=[[895.92,'screen'],[919.35,'known'],[927.91,'bowl']];
+const workRange={start:1089.48,end:1194.74};
+const workHeading="El esfuerzo y el amor que no se pierde";
+const workVisual={
+  "id": "R042-WORK-AND-MERCY",
+  "variant": "imported",
+  "url": "/visuals/source-watch/R042-WORK-AND-MERCY.svg",
+  "order": [
+    "laid_stone",
+    "opening",
+    "foundation"
+  ],
+  "es": {
+    "title": "El esfuerzo y el amor que no se pierde",
+    "alt": "Una persona coloca una piedra en un camino. Una abertura deja ver una veta dorada que continúa por debajo."
+  },
+  "en": {
+    "title": "The work we choose and the love that remains",
+    "alt": "A person places a stone on a path. An opening reveals a gold seam running continuously underneath."
+  },
+  "labels": [
+    {
+      "id": "laid_stone",
+      "x_pct": 40,
+      "y_pct": 32,
+      "es": "El crecimiento que elegimos",
+      "en": "The growth we choose",
+      "detail": {
+        "es": "Crecer por medio de nuestro propio esfuerzo sigue siendo el ideal. Nadie puede elegir por nosotros.",
+        "en": "Growing through our own effort remains the ideal. Nobody else can make that choice for us."
+      }
+    },
+    {
+      "id": "opening",
+      "x_pct": 53,
+      "y_pct": 55,
+      "es": "¿Y cuando no llegamos?",
+      "en": "What if we fall short?",
+      "detail": {
+        "es": "No alcanzar el ideal no significa que el vínculo se haya perdido.",
+        "en": "Falling short of the ideal does not mean the bond is gone."
+      }
+    },
+    {
+      "id": "foundation",
+      "x_pct": 65,
+      "y_pct": 68,
+      "es": "Un amor que ya estaba allí",
+      "en": "A love that was already there",
+      "detail": {
+        "es": "La misericordia revela un vínculo que ya existía, incluso cuando no podemos decir que lo ganamos.",
+        "en": "Mercy reveals a bond that was already there, even when we cannot say we earned it."
+      }
+    }
+  ]
+};
+const workCues=[[1093.7,"laid_stone"],[1118.14,"opening"],[1130.94,"foundation"],[1153.18,"laid_stone"],[1165.41,"foundation"]];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -84,6 +140,12 @@ export function refineR042Hunger(sourceKey,rows){
     ...dinnerRange,source,key:'A15',lesson:'A15',language:'es',id:'R042-DINNER-89592',
     type:'mapped',isFilm:true,heading:dinnerHeading,scene:{heading:dinnerHeading,explanatory:dinnerVisual,
       clip:{duration_seconds:dinnerRange.end-dinnerRange.start},cues:makeCues(dinnerCues,dinnerVisual,dinnerRange.start)}
+  });
+  // Related A15 application, not an exact excerpt or an oral citation.
+  if(!refined.some(row=>row.start<workRange.end && row.end>workRange.start)) additions.push({
+    ...workRange,source,key:'A15',lesson:'A15',language:'es',id:'R042-WORK-108948',
+    type:'mapped',isFilm:true,heading:workHeading,scene:{heading:workHeading,explanatory:workVisual,
+      clip:{duration_seconds:workRange.end-workRange.start},cues:makeCues(workCues,workVisual,workRange.start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }

@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -71,4 +71,20 @@ test('R042 dinner illustration remains separate from the giving and prayer discu
  const conflicting=refineR042Hunger(source,[stale,exact]);
  assert.ok(conflicting.includes(exact));assert.ok(!conflicting.some(r=>r.id==='R042-DINNER-89592'));
  assert.ok(conflicting.some(r=>r.id==='R042-GIVING-56920'));
+});
+
+test('R042 separates chosen effort from mercy on the original clock without overwriting exact timing',()=>{
+ const rows=sourceIntervals(source,new Map()), row=intervalAt(rows,1132);
+ assert.equal(row.scene.explanatory.url,"/visuals/source-watch/R042-WORK-AND-MERCY.svg");
+ assert.equal(row.lesson,'A15'); assert.equal(row.ordinal,undefined);
+ assert.equal(intervalAt(rows,1089.47),null); assert.equal(intervalAt(rows,1194.74),null);
+ assert.equal(intervalAt(rows,1230.37),null);
+ const active=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+ assert.deepEqual([1090,1094,1120,1132,1155,1166].map(active),[undefined,'laid_stone','opening','foundation','laid_stone','foundation']);
+ assert.match(row.scene.explanatory.labels[0].detail.es,/sigue siendo el ideal/);
+ const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+ const exact={type:'passage',start:1110,end:1120,scene:{}};
+ const conflicting=refineR042Hunger(source,[stale,exact]);
+ assert.ok(conflicting.includes(exact)); assert.ok(!conflicting.some(x=>x.id==='R042-WORK-108948'));
+ assert.ok(conflicting.some(x=>x.id==='R042-DINNER-89592'));
 });
