@@ -15,7 +15,7 @@ const COPY = {
     authNote: 'This pilot is for site admins. Regular chat is unchanged.',
     ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
     text: 'What the text says', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
-    sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License',
+    sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License', original: 'Edition source', credit: 'Hebrew text via Sefaria; formatting adapted.',
     empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
     noEvidence: 'Not enough evidence to attribute this answer.',
     restricted: 'Sign in with a site admin account to use this pilot.',
@@ -29,7 +29,7 @@ const COPY = {
     authNote: 'Este piloto es para administradores. El chat habitual no cambia.',
     ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
     text: 'Lo que dice el texto', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
-    sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia',
+    sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia', original: 'Origen de la edición', credit: 'Texto hebreo vía Sefaria; se adaptó el formato.',
     empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
     noEvidence: 'No hay suficiente evidencia para atribuir esta respuesta.',
     restricted: 'Inicia sesión con una cuenta de administrador para usar este piloto.',
@@ -43,7 +43,7 @@ const COPY = {
     authNote: 'הפיילוט מיועד למנהלי האתר. השיחה הרגילה לא השתנתה.',
     ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
     text: 'מה כתוב במקור', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
-    sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון',
+    sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון', original: 'מקור המהדורה', credit: 'הטקסט העברי מספריא; העיצוב הותאם לתצוגה.',
     empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
     noEvidence: 'אין די ראיות במקורות כדי לייחס את התשובה הזאת.',
     restricted: 'כדי להשתמש בפיילוט, יש להתחבר בחשבון מנהל האתר.',
@@ -85,8 +85,23 @@ export function safeSourceUrl(input) {
   }
 }
 
+function safeCreditUrl(input, license = false) {
+  try {
+    const url = new URL(input);
+    if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
+    if (license && (url.hostname !== 'creativecommons.org' || !/^\/(licenses|publicdomain)\//.test(url.pathname))) return null;
+    return url.href;
+  } catch {
+    return null;
+  }
+}
+
 export async function requestSefariaReply({ personaId, parshaId, lang, question, turns }) {
-  const history = turns.slice(-4).map((turn) => ({ question: turn.question }));
+  const history = turns.slice(-3).map(({ question, answer }) => ({
+    question: question.slice(0, 500),
+    ...(answer?.status === 'answered' && answer.sources?.length
+      ? { explanation: answer.explanation.slice(0, 500) } : {}),
+  }));
   const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
   const data = envelope?.data ?? envelope;
   if (!['answered', 'no_evidence'].includes(data?.status)
@@ -110,6 +125,8 @@ function SourceDrawer({ sources, t }) {
       <summary><BookOpen size={14} aria-hidden="true" /> {t.sources} ({sources.length})</summary>
       {sources.map((s, index) => {
         const url = safeSourceUrl(s.url);
+        const editionLink = safeCreditUrl(s.versionSource);
+        const licenseLink = safeCreditUrl(s.licenseUrl, true);
         return (
           <article className="oks-source" key={s.id || index}>
             {url
@@ -117,7 +134,12 @@ function SourceDrawer({ sources, t }) {
               : <strong dir="auto">{s.ref}</strong>}
             {s.hebrew && <blockquote aria-label={t.exact} lang="he" dir="rtl">{s.hebrew}</blockquote>}
             <div className="oks-edition" dir="auto">
-              {[s.work, s.version && t.edition + ': ' + s.version, s.license && t.license + ': ' + s.license].filter(Boolean).join(' · ')}
+              <div>{[s.work, s.version && t.edition + ': ' + s.version].filter(Boolean).join(' · ')}</div>
+              <div>{t.credit}</div>
+              {editionLink && <div><a href={editionLink} target="_blank" rel="noreferrer">{t.original}</a></div>}
+              {s.license && <div>{t.license}: {licenseLink
+                ? <a href={licenseLink} target="_blank" rel="noreferrer">{s.license}</a>
+                : s.license}</div>}
             </div>
           </article>
         );
