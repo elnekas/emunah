@@ -54,3 +54,18 @@ test('R045 illustrates the three questions in spoken order, with a distinct warn
   assert.equal(lookup(1595.14),null);
   assert.match(lookup(1381).scene.explanatory.url,/R045-CHECKS-IN-ORDER.svg$/);
 });
+
+test('R045 reuses the evidence lens for conjecture and the imagined ideal, without stretching past the speech',()=>{
+ const rows=sourceIntervals(id,new Map());
+ const active=t=>{const row=intervalAt(rows,t); return row.scene.explanatory.labels[recordingVisualAt(row,t-row.start).highlight].id;};
+ assert.deepEqual([active(670),active(677),active(718),active(2585),active(2616)],
+   ['evidence_lens','fantasy','evidence_lens','fantasy','evidence_lens']);
+ assert.equal(intervalAt(rows,727.01),null);
+ assert.equal(intervalAt(rows,2620),null);
+ for (const t of [670,2585]) assert.equal(intervalAt(rows,t).scene.explanatory.url,'/visuals/gemini/A16-S06-D01.svg');
+});
+test('R045 evidence correction preserves any competing exact timing',()=>{
+ const old={type:'topic',lesson:'A17',language:'es',start:2569.64,end:2627.46,heading:'Cuando el deseo ya eligió'};
+ const exact={type:'passage',start:2573.43,end:2586};
+ assert.deepEqual(refineR045Reality(id,[old,exact]),[exact]);
+});

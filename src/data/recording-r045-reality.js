@@ -258,9 +258,42 @@ const warning={
   }
 };
 
+const wronglyNamedIdeal=[2569.64,2627.46,'Cuando el deseo ya eligió'];
+const evidenceFollowups=[
+  {
+    id:'R045-EVIDENCE-AND-CONJECTURE',start:668.62,end:727.01,
+    title:{en:'What you know and what you’re assuming',es:'Lo que sabes y lo que estás suponiendo'},
+    alt:{en:'An evidence lens distinguishes clues from assumptions.',es:'Una lente de evidencia distingue las señales de las suposiciones.'},
+    lens:{en:'What do you know?',es:'¿Qué sabes?',detail:{en:'Before deciding what to do, check what you actually know and whether your premise is real.',es:'Antes de decidir qué hacer, comprueba qué sabes y si tu punto de partida es real.'}},
+    fantasy:{en:'What are you assuming?',es:'¿Qué estás suponiendo?',detail:{en:'You can take a clue seriously without treating your interpretation as certain.',es:'Puedes tomar en serio una señal sin dar por cierta tu interpretación.'}},
+    cues:[[668.62,0],[675.66,1],[715.57,0]]
+  },
+  {
+    id:'R045-REAL-AND-IMAGINED-OPTIONS',start:2573.43,end:2619.31,
+    title:{en:'A real person versus an imagined ideal',es:'Una persona real frente a un ideal imaginado'},
+    alt:{en:'A lens separates a real option from one that exists only in the imagination.',es:'Una lente distingue una opción real de otra que solo existe en la imaginación.'},
+    lens:{en:'An actual option',es:'Una opción real',detail:{en:'The person in front of you is an actual option; the imagined alternative isn’t right now.',es:'La persona que tienes delante es una opción real; la alternativa imaginada no lo es por ahora.'}},
+    fantasy:{en:'An imagined ideal',es:'Un ideal imaginado',detail:{en:'An ideal can feel like a second option even when it only exists in the imagination.',es:'Un ideal puede sentirse como una segunda opción aunque solo exista en la imaginación.'}},
+    cues:[[2576.47,1],[2613.21,0]]
+  },
+];
+function evidenceRow(config) {
+  const {id,start,end,title,alt,lens,fantasy,cues}=config;
+  const art=geminiCourseDiagrams['A16-S06-D01'];
+  const order=['evidence_lens','fantasy'];
+  const labels=order.map((id,i)=>({...art.labels.find(l=>l.id===id),...(i?fantasy:lens)}));
+  return {id,start,end,key:'A16',lesson:'A16',ordinal:6,heading:title.es,language:lang,isFilm:true,type:'mapped',
+    scene:{heading:title.es,explanatory:{...art,id,order,labels,en:{title:title.en,alt:alt.en},es:{title:title.es,alt:alt.es}},
+      cues:cues.map(([at,highlight])=>({at:Math.round((at-start)*100)/100,highlight,view:'diagram'})),clip:{duration_seconds:end-start}}};
+}
+
 export function refineR045Reality(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const replaced=rows.flatMap(row=>{
+    if(matches(row,wronglyNamedIdeal)){
+      const evidence=evidenceFollowups[1];
+      return rows.some(other=>other!==row && other.start<evidence.end && other.end>evidence.start) ? [] : [evidenceRow(evidence)];
+    }
     if(matches(row,oldChecks)){
       const blocked=rows.some(other=>other!==row && other.start<checks.end && other.end>checks.start);
       return blocked ? [row] : [{...row,...checks}];
@@ -285,6 +318,9 @@ export function refineR045Reality(sourceKey,rows){
           alt:config.id==='R045-REALITY-CHECK'?'Possible paths pass through a lens that distinguishes reality from fantasy.':'A real need connects with more than one possible response.'},
         es:{title:config.heading,alt:config.id==='R045-REALITY-CHECK'?'Una lente ayuda a distinguir una opción real de la fantasía.':'De una necesidad real pueden partir varias respuestas.'}},cues,clip:{duration_seconds:end-start}}}];
   });
-  if(!replaced.some(row=>row.id===checks.id) || rows.some(row=>row.start<warning.end && row.end>warning.start)) return replaced;
-  return [...replaced,warning].sort((a,b)=>a.start-b.start);
+  const additions=[];
+  if(replaced.some(row=>row.id===checks.id) && !rows.some(row=>row.start<warning.end && row.end>warning.start)) additions.push(warning);
+  const evidence=evidenceFollowups[0];
+  if(rows.some(row=>matches(row,oldChecks)) && !rows.some(row=>row.start<evidence.end && row.end>evidence.start)) additions.push(evidenceRow(evidence));
+  return additions.length ? [...replaced,...additions].sort((a,b)=>a.start-b.start) : replaced;
 }
