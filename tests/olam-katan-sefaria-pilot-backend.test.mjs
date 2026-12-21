@@ -1,0 +1,72 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { PILOT, sanitizeInput, selection, lookup, answerPilot } from '../base44/functions/olamKatanSourcePilot/logic.mjs';
+
+const input = (personaId, parshaId=null, lang='en') => sanitizeInput({personaId,parshaId,lang,question:'What can we learn?'});
+const fixtures = Object.values(PILOT).flatMap(p => p.sources);
+const api = async (url, opts) => {
+  assert.equal(url.hostname,'www.sefaria.org');
+  assert.equal(opts.redirect,'error');
+  const ref = decodeURIComponent(url.pathname.split('/').at(-1));
+  assert.ok(!url.href.includes('What%20can'));
+  const s = fixtures.find(item => item.ref === ref);
+  assert.ok(s);
+  assert.equal(url.searchParams.get('version'),'hebrew|'+s.version);
+  return new Response(JSON.stringify({ref,versions:[{language:'he',versionTitle:s.version,license:s.license,text:['טקסט בדיקה <i>לב</i>','אמת &thinsp; ודעת']}]}));
+};
+
+test('only the exact six personas can be requested', () => {
+  assert.deepEqual(Object.keys(PILOT),['avraham','yosef','moshe','rambam','ramchal','rashi']);
+  for(const bad of ['constructor','toString','__proto__','yehudah','ramban']) assert.equal(input(bad),null);
+  assert.equal(sanitizeInput({personaId:'rashi',question:'x'.repeat(1201)}),null);
+  assert.equal(input('rashi','12'),null);
+  assert.equal(input('rashi',55),null);
+  assert.equal(input('rashi',null,'fr').lang,'en');
+});
+test('characters are bounded by scene chronology; teachers do not borrow each other’s works', () => {
+  assert.deepEqual(selection(input('yosef',9)).map(x=>x.id),['yo1']);
+  assert.deepEqual(selection(input('yosef',12)).map(x=>x.id),['yo1','yo2','yo3']);
+  assert.deepEqual(selection(input('moshe',12)),[]);
+  assert.deepEqual(selection(input('rashi',12)).map(x=>x.id),['ra3']);
+  assert.deepEqual(selection(input('rambam',12)).map(x=>x.id),['rm1','rm2']);
+  assert.deepEqual(selection(input('ramchal',12)).map(x=>x.id),['rc1','rc2']);
+});
+test('vendor markup cleaned, exact Hebrew, license, edition and ref checked; no question sent to Sefaria', async () => {
+  const s = PILOT.yosef.sources[2];
+  const result = await lookup(s,api);
+  assert.equal(result.hebrew,'טקסט בדיקה לב\nאמת   ודעת');
+  assert.equal(result.url,'https://www.sefaria.org/Genesis.50.19-21');
+  const fake = overrides => async () => new Response(JSON.stringify({ref:s.ref,versions:[{language:'he',versionTitle:s.version,license:s.license,text:'אמת',...overrides}]}));
+  assert.equal(await lookup(s,fake({license:'unknown'})),null);
+  assert.equal(await lookup(s,fake({versionTitle:'Other edition'})),null);
+  assert.equal(await lookup(s,fake({language:'en'})),null);
+  assert.equal(await lookup(s,fake({text:'English only'})),null);
+});
+test('sourced answer only emitted after strict review, with exact source artifact', async () => {
+  const count=[];
+  const invoke = async request => {
+    count.push(request);
+    assert.equal(request.add_context_from_internet,false);
+    if (count.length === 1) return {status:'answered',explanation:'Yosef reassures his brothers.',reflection:'What would reassurance mean here?',sourceIds:['yo3']};
+    return {approved:true};
+  };
+  const result=await answerPilot(input('yosef',12,'es'),{fetcher:api,invoke});
+  assert.equal(result.status,'answered');
+  assert.deepEqual(result.sources.map(x=>x.id),['yo3']);
+  assert.equal(count.length,2);
+  assert.match(count[0].prompt,/Spanish/);
+  assert.doesNotMatch(count[0].prompt,/Rashi on Genesis/);
+});
+test('cross-role citation, semantic disagreement, and missing evidence fail closed', async () => {
+  let n=0;
+  const generate = (sourceIds) => ({status:'answered',explanation:'Candidate.',reflection:'',sourceIds});
+  const invented=await answerPilot(input('yosef',12),{fetcher:api,invoke:async()=>{n++;return generate(['ra3']);}});
+  assert.equal(invented.status,'no_evidence');
+  assert.equal(n,1);
+  n=0;
+  const rejected=await answerPilot(input('yosef',12),{fetcher:api,invoke:async()=>++n===1?generate(['yo3']):{approved:false}});
+  assert.equal(rejected.status,'no_evidence');
+  assert.deepEqual(rejected.sources,[]);
+  const shouldNotCall = async()=>assert.fail('unexpected generation or retrieval');
+  assert.equal((await answerPilot(input('moshe',12),{fetcher:shouldNotCall,invoke:shouldNotCall})).status,'no_evidence');
+});
