@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[1580.3,1600.56,'A09',7],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[1499.13,1550.39,'A09',6],[1580.3,1600.56,'A09',7],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -117,4 +117,21 @@ test('R042 matches the horse and rider figure only to the narrated positive care
  const exact={type:'passage',start:1584,end:1585,scene:{}};
  const more=refineR042Hunger(source,[stale,exact]);
  assert.ok(more.includes(exact));assert.ok(!more.some(x=>x.id==='R042-HORSE-158030'));
+});
+
+test('R042 planning reuses the hunger figure but has independent original-clock cues',()=>{
+ const rows=sourceIntervals(source,new Map()), row=intervalAt(rows,1536), late=intervalAt(rows,2180);
+ assert.equal(row.scene.explanatory.url,late.scene.explanatory.url);
+ assert.notEqual(row.scene.explanatory.id,late.scene.explanatory.id);
+ assert.equal(row.ordinal,6);
+ assert.equal(intervalAt(rows,1499.12),null); assert.equal(intervalAt(rows,1550.39),null);
+ assert.equal(intervalAt(rows,1471.2),null);
+ const active=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+ assert.deepEqual([1500,1507,1520,1536,1520].map(active),[undefined,'hunger_signal','junction','directed_response','junction']);
+ assert.deepEqual(row.scene.cues.map(c=>+(row.start+c.at).toFixed(2)),[1505.85,1518.21,1534.55]);
+ assert.deepEqual(late.scene.cues.map(c=>+(late.start+c.at).toFixed(2)),[2171.97,2174.15,2178.91]);
+ const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+ const exact={type:'passage',start:1518,end:1522,scene:{}};
+ const more=refineR042Hunger(source,[stale,exact]);
+ assert.ok(more.includes(exact));assert.ok(!more.some(x=>x.id==='R042-PLANNING-149913'));
 });

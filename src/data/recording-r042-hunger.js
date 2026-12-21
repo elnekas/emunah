@@ -182,6 +182,15 @@ const horseDetails={
 };
 const horseVisual={...horseCanonical,id:'R042-HORSE-CARE',order:['rider_route','horse_power'],labels:horseCanonical.labels.filter(x=>horseDetails[x.id]).map(x=>({...x,detail:horseDetails[x.id]}))};
 const horseCues=[[1583.10,'rider_route'],[1596.44,'horse_power']];
+const planningRange={start:1499.13,end:1550.39};
+const planningHeading='Prever el hambre sin dejar que decida';
+const planningDetails={
+ hunger_signal:{es:'El antojo de comer apunta a una necesidad real de alimento.',en:'The urge to eat points to a real need for nourishment.'},
+ junction:{es:'La señal de hambre no dice qué comida elegir ni si es kosher.',en:'The hunger signal does not tell you which food to choose or whether it is kosher.'},
+ directed_response:{es:'Puedes prever esa necesidad y preparar una manera de comer de acuerdo con tus compromisos.',en:'You can plan for the need and prepare a way to eat that fits your commitments.'}
+};
+const planningVisual={...canonical,id:'R042-HUNGER-PLANNING',labels:canonical.labels.map(x=>({...x,detail:planningDetails[x.id]}))};
+const planningCues=[[1505.85,'hunger_signal'],[1518.21,'junction'],[1534.55,'directed_response']];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -235,6 +244,12 @@ export function refineR042Hunger(sourceKey,rows){
     ...horseRange,source,key:'A09',lesson:'A09',language:'es',id:'R042-HORSE-158030',ordinal:7,
     type:'mapped',isFilm:true,heading:horseHeading,scene:{heading:horseHeading,explanatory:horseVisual,
       clip:{duration_seconds:horseRange.end-horseRange.start},cues:makeCues(horseCues,horseVisual,horseRange.start)}
+  });
+  // Earlier distinct A09 §6 appearance. Do not copy cues from the late reprise.
+  if(!refined.some(row=>row.start<planningRange.end && row.end>planningRange.start)) additions.push({
+    ...planningRange,source,key:'A09',lesson:'A09',language:'es',id:'R042-PLANNING-149913',ordinal:6,
+    type:'mapped',isFilm:true,heading:planningHeading,scene:{heading:planningHeading,explanatory:planningVisual,
+      clip:{duration_seconds:planningRange.end-planningRange.start},cues:makeCues(planningCues,planningVisual,planningRange.start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }
