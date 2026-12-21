@@ -16,6 +16,7 @@ const COPY = {
     ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
     text: 'What the text says', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
     sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License', original: 'Edition source', credit: 'Hebrew text via Sefaria; formatting adapted.',
+    kinds: { torah: 'Torah text', commentary: 'Commentary', work: 'Source work', by: (name) => 'Work by ' + name, anchor: 'On' },
     empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
     noEvidence: 'Not enough evidence to attribute this answer.',
     restricted: 'Sign in with a site admin account to use this pilot.',
@@ -30,6 +31,7 @@ const COPY = {
     ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
     text: 'Lo que dice el texto', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
     sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia', original: 'Origen de la edición', credit: 'Texto hebreo vía Sefaria; se adaptó el formato.',
+    kinds: { torah: 'Texto de la Torá', commentary: 'Comentario', work: 'Obra citada', by: (name) => 'Obra de ' + name, anchor: 'Sobre' },
     empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
     noEvidence: 'No hay suficiente evidencia para atribuir esta respuesta.',
     restricted: 'Inicia sesión con una cuenta de administrador para usar este piloto.',
@@ -44,6 +46,7 @@ const COPY = {
     ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
     text: 'מה כתוב במקור', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
     sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון', original: 'מקור המהדורה', credit: 'הטקסט העברי מספריא; העיצוב הותאם לתצוגה.',
+    kinds: { torah: 'פסוק מהתורה', commentary: 'פירוש', work: 'חיבור מצוטט', by: (name) => 'חיבור מאת ' + name, anchor: 'על' },
     empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
     noEvidence: 'אין די ראיות במקורות כדי לייחס את התשובה הזאת.',
     restricted: 'כדי להשתמש בפיילוט, יש להתחבר בחשבון מנהל האתר.',
@@ -118,7 +121,8 @@ export function pilotErrorKey(error) {
   return [401, 403].includes(code) ? 'restricted' : 'error';
 }
 
-function SourceDrawer({ sources, t }) {
+export function SourceDrawer({ sources, lang = 'en' }) {
+  const t = COPY[lang] || COPY.en;
   if (!sources.length) return null;
   return (
     <details className="oks-sources">
@@ -127,8 +131,21 @@ function SourceDrawer({ sources, t }) {
         const url = safeSourceUrl(s.url);
         const editionLink = safeCreditUrl(s.versionSource);
         const licenseLink = safeCreditUrl(s.licenseUrl, true);
+        const rawAuthor = typeof s.author === 'string' ? s.author.trim() : '';
+        const authorId = rawAuthor.toLowerCase();
+        const author = Object.hasOwn(t.names, authorId) ? t.names[authorId] : rawAuthor;
+        const byline = s.kind === 'torah' ? t.kinds.torah
+          : s.kind === 'commentary' ? [t.kinds.commentary, author].filter(Boolean).join(' · ')
+          : s.kind === 'work' ? (author ? t.kinds.by(author) : t.kinds.work) : null;
+        const anchor = s.kind === 'commentary' && typeof s.baseRef === 'string' ? s.baseRef.trim() : '';
         return (
           <article className="oks-source" key={s.id || index}>
+            {(byline || anchor) && (
+              <div className="oks-provenance">
+                {byline && <span className="oks-kind">{byline}</span>}
+                {anchor && <span>{t.kinds.anchor} <bdi>{anchor}</bdi></span>}
+              </div>
+            )}
             {url
               ? <a href={url} target="_blank" rel="noreferrer" dir="auto">{s.ref}</a>
               : <strong dir="auto">{s.ref}</strong>}
@@ -258,7 +275,7 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
               {answer.status === 'no_evidence' && <p className="oks-insufficient">{t.noEvidence}</p>}
               {answer.explanation && <><h3>{role === 'mefaresh' ? t.commentary : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
               {answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
-              <SourceDrawer sources={answer.sources} t={t} />
+              <SourceDrawer sources={answer.sources} lang={lang} />
             </div>
           </div>
         ))}
