@@ -5,13 +5,13 @@ const RASHI = ["Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silb
 const source = (id, ref, slug, work, parsha, [version, license], licenseUrl = null) =>
   ({ id, ref, slug, work, parsha, version, license, licenseUrl });
 export const PILOT = {
-  avraham: { name: 'Avraham', role: 'character', start: 3, lens: 'The Olam Katan profile reads Avraham through chesed, active emunah, and courage to leave inherited scripts. This is the course lens, not a direct textual statement of his internal motives.',
+  avraham: { name: 'Avraham', role: 'character', start: 2, lens: 'The Olam Katan profile reads Avraham through chesed, active emunah, and courage to leave inherited scripts. This is the course lens, not a direct textual statement of his internal motives.',
     sources: [
       source('av1','Genesis 12:1','Genesis.12.1','Genesis',3,TANAKH),
       source('av2','Genesis 18:23-25','Genesis.18.23-25','Genesis',4,TANAKH),
       source('av3','Genesis 18:1-5','Genesis.18.1-5','Genesis',4,TANAKH),
     ] },
-  yosef: { name: 'Yosef', role: 'character', start: 9, lens: 'Yosef individually: Yesod, integrity in exile, and holding an inner vision through reversal. Do not borrow the associated Yehudah/Malchut profile or say the Torah records inner thoughts it does not record.',
+  yosef: { name: 'Yosef', role: 'character', start: 7, lens: 'Yosef individually: Yesod, integrity in exile, and holding an inner vision through reversal. Do not borrow the associated Yehudah/Malchut profile or say the Torah records inner thoughts it does not record.',
     sources: [
       source('yo1','Genesis 37:5-8','Genesis.37.5-8','Genesis',9,TANAKH),
       source('yo2','Genesis 45:4-8','Genesis.45.4-8','Genesis',11,TANAKH),
@@ -90,7 +90,10 @@ export async function lookup(s, fetcher) {
   const hebrew = flatten(edition.text).map(cleanText).filter(Boolean).join('\n');
   if (!/[\u05d0-\u05ea]/.test(hebrew) || hebrew.length > 3400) return null;
   const versionSource = typeof edition.versionSource === 'string' && /^https?:\/\//i.test(edition.versionSource) ? edition.versionSource : null;
-  return {id:s.id,ref:s.ref,work:s.work,kind:s.kind ?? (['Genesis','Exodus','Leviticus','Numbers','Deuteronomy'].includes(s.work)?'torah':'commentary'),author:s.author ?? null,baseRef:s.baseRef ?? null,hebrew,url:'https://www.sefaria.org/'+s.slug,
+  const torah = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy'].includes(s.work);
+  const authoredWork = s.work.startsWith('Mishneh Torah') || s.work.startsWith('Derekh Hashem');
+  const author = s.author ?? (s.work.startsWith('Mishneh Torah') ? 'Rambam' : s.work.startsWith('Derekh Hashem') ? 'Ramchal' : s.work.startsWith('Rashi on ') ? 'Rashi' : null);
+  return {id:s.id,ref:s.ref,work:s.work,kind:s.kind ?? (torah ? 'torah' : authoredWork ? 'work' : 'commentary'),author,baseRef:s.baseRef ?? null,hebrew,url:'https://www.sefaria.org/'+s.slug,
     version:edition.versionTitle,license:edition.license,
     licenseUrl:s.licenseUrl ?? (edition.license === 'CC-BY-SA' ? 'https://creativecommons.org/licenses/by-sa/4.0/' :
       edition.license === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : null),versionSource};

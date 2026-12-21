@@ -30,8 +30,8 @@ const nOf = (c,v)=>c*1000+v;
 function inArc(persona,ref,parshaId) {
  const e=episode(ref); if(!e || (parshaId!==null && e>parshaId))return false;
  const [bk,cs]=ref.split(' '),[c,v]=cs.split(':').map(Number), n=nOf(c,v);
- if(persona==='avraham')return bk==='Genesis' && [[12001,14124],[15001,25011]].some(([a,b])=>n>=a&&n<=b) && !(c===14 && v<=12);
- if(persona==='yosef')return bk==='Genesis' && ((c===37&&v>=2)||c>=39&&c<=50);
+ if(persona==='avraham')return bk==='Genesis' && [[11026,11032],[12001,14024],[15001,25011]].some(([a,b])=>n>=a&&n<=b) && !(c===14 && v<=12);
+ if(persona==='yosef')return bk==='Genesis' && ((c===30&&(v===23||v===24))||(c===33&&(v===2||v===7))||(c===37&&v>=2)||c>=39&&c<=50);
  if(persona==='moshe')return bk!=='Genesis'&&(bk!=='Exodus'||c>=2) && (bk!=='Deuteronomy'||c<34||v<=7);
  return false;
 }
@@ -96,10 +96,10 @@ export async function discoverSources(input={},opts={}) {
  let remote=[];
  if(terms.length) {try{remote=await search(fetcher,p,parshaId,terms.map(k=>DISCOVERY_TERMS[k]).join(' '));}catch{/* an unavailable index is not evidence */}}
  let off=[];
- if(terms.length&&remote.length<4) {
+ if((terms.length||typeof input.localQuery==='string'&&input.localQuery.trim())&&remote.length<4) {
   try{
    const finder=opts.offlineFind || (await import('./wide-index.js')).offlineFind;
-   const rows=await finder({personaId:p,query:terms.map(k=>DISCOVERY_TERMS[k]).join(' '),terms:terms.map(k=>DISCOVERY_TERMS[k]),limit:8});
+   const rows=await finder({personaId:p,query:typeof input.localQuery==='string'?input.localQuery.slice(0,1200):terms.map(k=>DISCOVERY_TERMS[k]).join(' '),terms:terms.map(k=>DISCOVERY_TERMS[k]),limit:8});
    off=(Array.isArray(rows)?rows:[]).map(x=>admit(p,parshaId,x?.ref,'sefaria-export')).filter(Boolean);
   }catch{/* fail closed; no substitute from another author */}
  }
