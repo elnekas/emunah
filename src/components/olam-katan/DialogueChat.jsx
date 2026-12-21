@@ -5,7 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
 import LedgerSources from '@/components/olam-katan/LedgerSources';
 import {
-  selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages,
+  selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages, offeredLedgerIds,
 } from '@/lib/olam-katan-ledger-citations';
 import {
   DIALOGUE_COPY,
@@ -15,7 +15,9 @@ import {
   getStarterPrompts,
 } from '@/lib/olam-katan-dialogue';
 
-import { loadRamchalCorpus, expandRamchalShelf, selectRamchalSources } from '@/lib/olam-katan-ramchal-corpus';
+import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '@/lib/olam-katan-ramchal-corpus';
+
+import {wrapRamchalTurn, readRamchalReply, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
 
 const AGENT_NAME = 'olam_katan_dialogue';
 const EMPTY_SHELF = Object.freeze([]);
@@ -32,6 +34,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const isRamchal = mode === 'mefaresh' && figure.id === 'ramchal';
   const [extended,setExtended] = useState(null);
   const previousOffer = useRef([]);
+  const readingScope=useRef(null);
   useEffect(() => {
     if(!isRamchal)return;
     let current=true;
@@ -55,8 +58,17 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   );
 
   const visibleMessages = useMemo(
-    () => annotateLedgerMessages(messages, ledger),
-    [messages, ledger]
+    () => {
+      if(!isRamchal)return annotateLedgerMessages(messages,ledger);
+      const lookup=new Map(ledger.map(x=>[x.id,x]));
+      let offered=[];
+      return messages.map(msg=>{
+        if(msg.role==='user'){offered=offeredLedgerIds(msg.content).map(id=>lookup.get(id)).filter(Boolean);return msg}
+        const outcome=readRamchalReply(msg.content,offered);
+        return {...msg,content:outcome.text,ledgerSources:outcome.sources};
+      });
+    },
+    [messages, ledger,isRamchal]
   );
 
   useEffect(() => {
@@ -109,16 +121,15 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         const docs=await loadRamchalCorpus();
         if(docs.length){selectionShelf=expandRamchalShelf(seed,docs);setExtended(docs);}
       }
-      const corpusHits=isRamchal && selectionShelf!==seed ? selectRamchalSources(selectionShelf,clean,previousOffer.current) : [];
-      const shelf=corpusHits.length ? corpusHits : selectLedgerSources(seed,{mode,figure,parsha,question:clean});
-      const payloadContent = wrapLedgerCitationTurn({
-        grounding: !sentFirstRef.current ? groundingText : '',
-        message: clean,
-        sources: shelf,
-      }) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean);
+      const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,readingScope.current) : null;
+      const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope?.stem || turn?.scope || null};
+      const payloadContent = isRamchal ? wrapRamchalTurn(args) :
+        (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
       setMessages((prev) => [...prev, { role: 'user', content: clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
+      if(turn)readingScope.current=turn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
@@ -281,6 +292,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
                     <div className="okd-markdown">
                       <ReactMarkdown>{display}</ReactMarkdown>
                     </div>
+                     {isRamchal && <small className="okd-ramchal-provenance">{ramchalBadge(msg.ledgerSources,lang)}</small>}
                     <LedgerSources sources={msg.ledgerSources} lang={lang} />
                   </>
                 )}

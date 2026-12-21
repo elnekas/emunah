@@ -1,3 +1,5 @@
+import {resolveRamchalScope,rowsInScope} from './olam-katan-ramchal-scope.js';
+import {dhChapters} from './olam-katan-dh-chapters.js';
 // Local-only corpus for the Beit Midrash Ramchal chat; no external calls on chat turns.
 const BASE='/olam-katan/ramchal/';
 const aliases={
@@ -13,6 +15,7 @@ const aliases={
 };
 const normalize=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[’'"״׳]/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const ignored=new Set(normalize('the and have your from where what which can could should for how are you tell talk does when that why help about with would learn want know need say says explain personal hashem ramchal hebrew this these those me what please like que cual como con para una por porque del los las mis son tengo sobre dice puede puedo quiero que aprender cuando quien puedo como por favor esta este esto eso aqui usted mucho me mi libro capitulo chapter verse please explain source about than very been had sin embargo tengo cuando como que por los las hay mas mis sus que אני איך למה של את על אני מה האם לי האם כשאני היא הוא מהם אני רוצה לדעת אפשר שלי אמר אמרת אתה נא לפי בשביל').split(' '));
+for(const term of normalize('did do was were has had personally yourself really actually said tell give there would about into made much very maybe cuándo quién era durante recuerda כאשר היית האם פעם אמר לי').split(' '))ignored.add(term);
 const glossary=[
  'humility humble humility modestia humildad humilde ענווה ענוה עניו',
  'flattery flatterers flattered praise adulacion halago halagos aduladores lisonja חנופה חניפות חנף שבח',
@@ -160,9 +163,31 @@ export function selectRamchalSources(entries,question,previous=[]){
   }
   if(work&&numbered&&s.ref.endsWith(' '+numbered[1]+':'+numbered[2]))value+=350;
   if(normref&&(' '+q+' ').includes(' '+normref+' '))value+=400;
-  if(touched||value||work)ranked.push({s,value});
+  if((touched>0 && value>=2.5) || (work && (chapter||numbered) && value>0))ranked.push({s,value});
  }
  ranked.sort((a,b)=>b.value-a.value||a.s.fragment-b.s.fragment||0);
  return pack(ranked.map(r=>r.s));
+}
+
+
+export function selectScopedRamchalTurn(entries,question,previous=[],prior=null){
+ const scope=resolveRamchalScope(question,prior);
+ const eligible=rowsInScope(entries,scope);
+ let sources=[];
+ const q=normalize(question);
+ if(eligible.length && !/\b(?:did you (?:ever )?(?:visit|meet|invent|marry|attend)|where were you born|when were you born|as a child|your childhood|tu infancia|visitaste|inventaste|conociste personalmente)\b|האם (?:ביקרת|המצאת|פגשת)|בילדותך/u.test(q)){
+   if(scope&&(scope.chapter!=null||scope.part!=null||scope.intro||scope.paragraph!=null)){
+     // For a chapter overview, use the chapter itself rather than ranking words in its title.
+     // The author's recap at DH I:1 §7 names all six matters, even on phones' small turn budgets.
+     const overview=scope.stem===dhChapters[0][0]&&scope.paragraph==null
+       ?[...eligible.filter(s=>s.ref===scope.stem+' 7'),...eligible.filter(s=>s.ref!==scope.stem+' 7')]:eligible;
+     const withoutLabels=q.replace(/(?:dere[cjkh]+ hashem|mes+il+at [yi]esharim|דרך (?:השם|ה)|מסילת ישרים|פרק|ראשון|השני|capitulo|chapter|first|second|part|parte)/gu,' ');
+     const meaningful=terms(withoutLabels).filter(t=>!ignored.has(t)&&/[a-zא-ת]/.test(t));
+     const overviewQ=meaningful.length<=1||/\b(?:chapter|capitulo|section|seccion|what is it about|go deeper|tell me more|explain that)\b|(?:הפרק|פרק |להרחיב)/u.test(q)&&!/\b(?:why|because|difference|mean by|why does|por que)\b|מדוע|למה/u.test(q);
+     const ranked=overviewQ?[]:selectRamchalSources(eligible,question,previous);
+     sources=ranked.length?ranked:pack(overview);
+   } else sources=selectRamchalSources(eligible,question,previous);
+ }
+ return {scope,sources};
 }
 
