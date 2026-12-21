@@ -16,6 +16,7 @@ const COPY = {
     ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
     text: 'What the text says', readings: 'Text and commentary', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
     sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License', original: 'Edition source', credit: 'Hebrew text via Sefaria; formatting adapted.',
+    voiceNote: 'In character · First-person interpretation, not a quotation', lineSources: 'Show sources for this line',
     kinds: { torah: 'Torah text', commentary: 'Commentary', work: 'Source work', by: (name) => 'Work by ' + name, anchor: 'On' },
     empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
     noEvidence: 'Not enough evidence to attribute this answer.',
@@ -31,6 +32,7 @@ const COPY = {
     ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
     text: 'Lo que dice el texto', readings: 'Texto y comentario', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
     sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia', original: 'Origen de la edición', credit: 'Texto hebreo vía Sefaria; se adaptó el formato.',
+    voiceNote: 'En personaje · Interpretación en primera persona, no es una cita', lineSources: 'Ver las fuentes de esta frase',
     kinds: { torah: 'Texto de la Torá', commentary: 'Comentario', work: 'Obra citada', by: (name) => 'Obra de ' + name, anchor: 'Sobre' },
     empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
     noEvidence: 'No hay suficiente evidencia para atribuir esta respuesta.',
@@ -46,6 +48,7 @@ const COPY = {
     ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
     text: 'מה כתוב במקור', readings: 'פסוקים ופירושים', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
     sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון', original: 'מקור המהדורה', credit: 'הטקסט העברי מספריא; העיצוב הותאם לתצוגה.',
+    voiceNote: 'בקול הדמות · פרשנות בגוף ראשון, לא ציטוט', lineSources: 'פתיחת המקורות למשפט הזה',
     kinds: { torah: 'פסוק מהתורה', commentary: 'פירוש', work: 'חיבור מצוטט', by: (name) => 'חיבור מאת ' + name, anchor: 'על' },
     empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
     noEvidence: 'אין די ראיות במקורות כדי לייחס את התשובה הזאת.',
@@ -100,11 +103,11 @@ function safeCreditUrl(input, license = false) {
 }
 
 export async function requestSefariaReply({ personaId, parshaId, lang, question, turns }) {
-  const history = turns.slice(-3).map(({ question, answer }) => ({
-    question: question.slice(0, 500),
-    ...(answer?.status === 'answered' && answer.sources?.length
-      ? { explanation: answer.explanation.slice(0, 500) } : {}),
-  }));
+  const history = turns.slice(-3).map(({ question, answer }) => {
+    const vetted = answer?.status === 'answered' && answer.sources?.length
+      ? answer.explanation.trim() || (answer.lines || []).map((line) => line.text).join(' ') : '';
+    return { question: question.slice(0, 500), ...(vetted ? { explanation: vetted.slice(0, 500) } : {}) };
+  });
   const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
   const data = envelope?.data ?? envelope;
   if (!['answered', 'no_evidence'].includes(data?.status)
@@ -113,6 +116,15 @@ export async function requestSefariaReply({ personaId, parshaId, lang, question,
     || !Array.isArray(data.sources)
     || data.sources.some((source) => !source || typeof source.ref !== 'string')
     || (data.status === 'answered' && data.sources.length === 0)) throw new Error('Invalid sourced reply');
+  if (data.lines !== undefined) {
+    const exactSourceIds = new Set(data.sources.filter((s) => typeof s.id === 'string' && s.id && typeof s.hebrew === 'string' && s.hebrew.trim()).map((s) => s.id));
+    if (!Array.isArray(data.lines)
+      || (data.lines.length > 0 && (data.status !== 'answered' || roleFor(personaId) !== 'character'))
+      || data.lines.some((line) => !line || typeof line.text !== 'string' || !line.text.trim()
+        || !Array.isArray(line.sourceIds) || line.sourceIds.length === 0
+        || new Set(line.sourceIds).size !== line.sourceIds.length
+        || line.sourceIds.some((id) => !exactSourceIds.has(id)))) throw new Error('Invalid sourced dialogue lines');
+  }
   return data;
 }
 
@@ -121,13 +133,8 @@ export function pilotErrorKey(error) {
   return [401, 403].includes(code) ? 'restricted' : 'error';
 }
 
-export function SourceDrawer({ sources, lang = 'en' }) {
-  const t = COPY[lang] || COPY.en;
-  if (!sources.length) return null;
-  return (
-    <details className="oks-sources">
-      <summary><BookOpen size={14} aria-hidden="true" /> {t.sources} ({sources.length})</summary>
-      {sources.map((s, index) => {
+function SourceCards({ sources, t }) {
+  return <>{sources.map((s, index) => {
         const url = safeSourceUrl(s.url);
         const editionLink = safeCreditUrl(s.versionSource);
         const licenseLink = safeCreditUrl(s.licenseUrl, true);
@@ -160,8 +167,42 @@ export function SourceDrawer({ sources, lang = 'en' }) {
             </div>
           </article>
         );
-      })}
+  })}</>;
+}
+
+export function SourceDrawer({ sources, lang = 'en' }) {
+  const t = COPY[lang] || COPY.en;
+  if (!sources.length) return null;
+  return (
+    <details className="oks-sources">
+      <summary><BookOpen size={14} aria-hidden="true" /> {t.sources} ({sources.length})</summary>
+      <SourceCards sources={sources} t={t} />
     </details>
+  );
+}
+
+export function CharacterLines({ lines, sources, lang = 'en' }) {
+  if (!lines?.length) return null;
+  const t = COPY[lang] || COPY.en;
+  const byId = new Map(sources.map((s) => [s.id, s]));
+  return (
+    <div className="oks-character-lines">
+      <p className="oks-voice-note">{t.voiceNote}</p>
+      {lines.map(({ text, sourceIds }, index) => (
+        <details key={index} className="oks-line">
+          <summary>
+            <span dir="auto">{text}</span>
+            <span className="oks-line-trigger">
+              <BookOpen size={14} aria-hidden="true" />
+              <span className="oks-source-label">{t.lineSources}</span>
+            </span>
+          </summary>
+          <div className="oks-line-evidence">
+            <SourceCards sources={sourceIds.map((id) => byId.get(id)).filter(Boolean)} t={t} />
+          </div>
+        </details>
+      ))}
+    </div>
   );
 }
 
@@ -273,7 +314,9 @@ export default function SefariaPilot({ catalog, initialPersona, initialRole, ini
             <p className="oks-question" dir="auto">{question}</p>
             <div className="oks-answer">
               {answer.status === 'no_evidence' && <p className="oks-insufficient">{t.noEvidence}</p>}
-              {answer.explanation && <><h3>{role === 'mefaresh' ? t.commentary : answer.sources.some((s) => s.kind === 'commentary') ? t.readings : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
+              {role === 'character' &&
+                <CharacterLines lines={answer.lines} sources={answer.sources} lang={lang} />}
+              {answer.explanation && !(role === 'character' && answer.lines?.length) && <><h3>{role === 'mefaresh' ? t.commentary : answer.sources.some((s) => s.kind === 'commentary') ? t.readings : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
               {answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
               <SourceDrawer sources={answer.sources} lang={lang} />
             </div>
