@@ -105,6 +105,74 @@ const workVisual={
   ]
 };
 const workCues=[[1093.7,"laid_stone"],[1118.14,"opening"],[1130.94,"foundation"],[1153.18,"laid_stone"],[1165.41,"foundation"]];
+const examRange={start:1258.64,end:1315.09};
+const examHeading="La misma nota, una experiencia distinta";
+const examVisual={
+  "id": "R042-SAME-GRADE-DIFFERENT-WORK",
+  "variant": "imported",
+  "url": "/visuals/source-watch/R042-SAME-GRADE-DIFFERENT-WORK.svg",
+  "order": [
+    "copied",
+    "earned",
+    "care",
+    "difference"
+  ],
+  "es": {
+    "title": "La misma nota, una experiencia distinta",
+    "alt": "Dos exámenes muestran un diez. Uno tiene un papel copiado debajo; el otro descansa sobre hojas de práctica. El cariño del padre alcanza a los dos."
+  },
+  "en": {
+    "title": "The same grade, a different experience",
+    "alt": "Two exams show a ten. One lies on a copied slip and the other on practice pages. The father cares for both children."
+  },
+  "labels": [
+    {
+      "id": "copied",
+      "x_pct": 26,
+      "y_pct": 52,
+      "es": "El diez copiado",
+      "en": "The ten obtained by cheating",
+      "detail": {
+        "es": "Uno de los hermanos obtuvo un diez copiando. La nota no dice cómo llegó a ella.",
+        "en": "One brother got a ten by cheating. The grade does not tell you how he got there."
+      }
+    },
+    {
+      "id": "earned",
+      "x_pct": 73,
+      "y_pct": 52,
+      "es": "El diez ganado con esfuerzo",
+      "en": "The ten earned through effort",
+      "detail": {
+        "es": "El otro obtuvo la misma nota mediante su propio esfuerzo. Pasó por un proceso distinto.",
+        "en": "The other got the same grade through his own effort. He went through a different process."
+      }
+    },
+    {
+      "id": "care",
+      "x_pct": 50,
+      "y_pct": 14,
+      "es": "El cariño no desaparece",
+      "en": "Care does not disappear",
+      "detail": {
+        "es": "El padre sabe lo que pasó y aun así puede darle algo al hijo que copió, porque lo quiere.",
+        "en": "The father knows what happened and can still give something to the child who cheated, because he loves him."
+      }
+    },
+    {
+      "id": "difference",
+      "x_pct": 50,
+      "y_pct": 77,
+      "es": "El regalo no sustituye lo vivido",
+      "en": "The gift does not replace the experience",
+      "detail": {
+        "es": "Incluso si el regalo fuera igual, eso no haría iguales las dos experiencias.",
+        "en": "Even if the gift were the same, it would not make the two experiences the same."
+      }
+    }
+  ]
+};
+const examCues=[[1264.48,"copied"],[1267.46,"earned"],[1282.17,"care"],[1288.79,"difference"],[1306.55,"earned"]];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -146,6 +214,12 @@ export function refineR042Hunger(sourceKey,rows){
     ...workRange,source,key:'A15',lesson:'A15',language:'es',id:'R042-WORK-108948',
     type:'mapped',isFilm:true,heading:workHeading,scene:{heading:workHeading,explanatory:workVisual,
       clip:{duration_seconds:workRange.end-workRange.start},cues:makeCues(workCues,workVisual,workRange.start)}
+  });
+  // A08 §7 related application; the example is not the canonical lesson's recording.
+  if(!refined.some(row=>row.start<examRange.end && row.end>examRange.start)) additions.push({
+    ...examRange,source,key:'A08',lesson:'A08',language:'es',id:'R042-EXAM-125864',
+    type:'mapped',isFilm:true,heading:examHeading,scene:{heading:examHeading,explanatory:examVisual,
+      clip:{duration_seconds:examRange.end-examRange.start},cues:makeCues(examCues,examVisual,examRange.start)}
   });
   return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }

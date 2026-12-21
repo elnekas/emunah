@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -87,4 +87,19 @@ test('R042 separates chosen effort from mercy on the original clock without over
  const conflicting=refineR042Hunger(source,[stale,exact]);
  assert.ok(conflicting.includes(exact)); assert.ok(!conflicting.some(x=>x.id==='R042-WORK-108948'));
  assert.ok(conflicting.some(x=>x.id==='R042-DINNER-89592'));
+});
+
+test('R042 exam illustration describes equal grades, not equal prizes',()=>{
+ const rows=sourceIntervals(source,new Map()), row=intervalAt(rows,1270);
+ assert.equal(row.scene.explanatory.url,"/visuals/source-watch/R042-SAME-GRADE-DIFFERENT-WORK.svg");
+ assert.equal(row.lesson,'A08'); assert.equal(row.ordinal,undefined);
+ assert.equal(intervalAt(rows,1258.63),null); assert.equal(intervalAt(rows,1315.09),null);
+ const active=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+ assert.deepEqual([1259,1265,1268,1283,1289,1307].map(active),[undefined,'copied','earned','care','difference','earned']);
+ assert.match(row.scene.explanatory.labels[3].detail.es,/si el regalo fuera igual/);
+ const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+ const exact={type:'passage',start:1260,end:1270,scene:{}};
+ const result=refineR042Hunger(source,[stale,exact]);
+ assert.ok(result.includes(exact)); assert.ok(!result.some(x=>x.id==='R042-EXAM-125864'));
+ assert.ok(result.some(x=>x.id==='R042-WORK-108948'));
 });
