@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "moshe-pleads-after-hardship",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 5:22-23",
+      "hebrew": "וישב משה אל יהוה ויאמר אדני למה הרעתה לעם הזה למה זה שלחתני\nומאז באתי אל פרעה לדבר בשמך הרע לעם הזה והצל לא הצלת את עמך",
+      "url": "https://www.sefaria.org/Exodus.5.22-23",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "returning to Hashem",
+        "worse after speaking",
+        "anguish",
+        "empeorar",
+        "למה הרעתה"
+      ]
+    },
+    {
+      "id": "moshe-sea-reassurance",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 14:13-15",
+      "hebrew": "ויאמר משה אל העם אל תיראו התיצבו וראו את ישועת יהוה אשר יעשה לכם היום כי אשר ראיתם את מצרים היום לא תסיפו לראתם עוד עד עולם\nיהוה ילחם לכם ואתם תחרישון\nויאמר יהוה אל משה מה תצעק אלי דבר אל בני ישראל ויסעו",
+      "url": "https://www.sefaria.org/Exodus.14.13-15",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "fear at sea",
+        "standing firm",
+        "move forward",
+        "miedo",
+        "ויסעו"
+      ]
+    },
+    {
+      "id": "rashi-moshe-action-at-sea",
+      "personaIds": [
+        "moshe",
+        "rashi"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Exodus 14:15:1",
+      "hebrew": "מה תצעק אלי. לִמְּדָנוּ שֶׁהָיָה מֹשֶׁה עוֹמֵד וּמִתְפַּלֵּל, אָמַר לוֹ הַקָּבָּ\"ה, לֹא עֵת עַתָּה לְהַאֲרִיךְ בִּתְפִלָּה, שֶׁיִּשְׂרָאֵל נְתוּנִין בְּצָרָה (מכילתא). דָּ\"אַ – מַה תִּצְעַק אֵלָי, עָלַי הַדָּבָר תָּלוּי וְלֹא עָלֶיךָ, כְּמוֹ שֶׁנֶּאֱמַר לְהַלָּן \"עַל בָּנַי וְעַל פֹּעַל יָדַי תְּצַוֻּנִי\" (ישעיהו מ\"ה):",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.14.15.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "prayer and action",
+        "time to move",
+        "sea crossing",
+        "rezar y actuar",
+        "עת תפילה"
+      ]
+    },
+    {
+      "id": "moshe-hands-supported",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 17:11-12",
+      "hebrew": "והיה כאשר ירים משה ידו וגבר ישראל וכאשר יניח ידו וגבר עמלק\nוידי משה כבדים ויקחו אבן וישימו תחתיו וישב עליה ואהרן וחור תמכו בידיו מזה אחד ומזה אחד ויהי ידיו אמונה עד בא השמש",
+      "url": "https://www.sefaria.org/Exodus.17.11-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "hands raised",
+        "needing support",
+        "Aharon and Hur",
+        "apoyo",
+        "ידיו"
+      ]
+    },
+    {
+      "id": "moshe-heeds-yitro",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        17
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 18:24-26",
+      "hebrew": "וישמע משה לקול חתנו ויעש כל אשר אמר\nויבחר משה אנשי חיל מכל ישראל ויתן אתם ראשים על העם שרי אלפים שרי מאות שרי חמשים ושרי עשרת\nושפטו את העם בכל עת את הדבר הקשה יביאון אל משה וכל הדבר הקטן ישפוטו הם",
+      "url": "https://www.sefaria.org/Exodus.18.24-26",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "listening to advice",
+        "judges",
+        "delegation",
+        "escuchar consejo",
+        "וישמע משה"
+      ]
+    },
+    {
+      "id": "moshe-stands-with-people",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        21
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 32:31-32",
+      "hebrew": "וישב משה אל יהוה ויאמר אנא חטא העם הזה חטאה גדלה ויעשו להם אלהי זהב\nועתה אם תשא חטאתם ואם אין מחני נא מספרך אשר כתבת",
+      "url": "https://www.sefaria.org/Exodus.32.31-32",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "golden calf",
+        "solidarity",
+        "forgiveness",
+        "becerro de oro",
+        "מחני",
+        "what matters",
+        "taking responsibility",
+        "responsabilidad"
+      ]
+    },
+    {
+      "id": "moshe-unaware-of-radiance",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        21
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 34:29-30",
+      "hebrew": "ויהי ברדת משה מהר סיני ושני לחת העדת ביד משה ברדתו מן ההר ומשה לא ידע כי קרן עור פניו בדברו אתו\nוירא אהרן וכל בני ישראל את משה והנה קרן עור פניו וייראו מגשת אליו",
+      "url": "https://www.sefaria.org/Exodus.34.29-30",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "radiant face",
+        "unaware",
+        "second tablets",
+        "rostro radiante",
+        "קרן עור"
+      ]
+    },
+    {
+      "id": "moshe-burden-too-heavy",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 11:11-14",
+      "hebrew": "ויאמר משה אל יהוה למה הרעת לעבדך ולמה לא מצתי חן בעיניך לשום את משא כל העם הזה עלי\nהאנכי הריתי את כל העם הזה אם אנכי ילדתיהו כי תאמר אלי שאהו בחיקך כאשר ישא האמן את הינק על האדמה אשר נשבעת לאבתיו\nמאין לי בשר לתת לכל העם הזה כי יבכו עלי לאמר תנה לנו בשר ונאכלה\nלא אוכל אנכי לבדי לשאת את כל העם הזה כי כבד ממני",
+      "url": "https://www.sefaria.org/Numbers.11.11-14",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "shared responsibility",
+        "overwhelm",
+        "heavy burden",
+        "sobrecarga",
+        "לא אוכל אנכי לבדי"
+      ]
+    },
+    {
+      "id": "moshe-shares-leadership",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 11:16-17",
+      "hebrew": "ויאמר יהוה אל משה אספה לי שבעים איש מזקני ישראל אשר ידעת כי הם זקני העם ושטריו ולקחת אתם אל אהל מועד והתיצבו שם עמך\nוירדתי ודברתי עמך שם ואצלתי מן הרוח אשר עליך ושמתי עליהם ונשאו אתך במשא העם ולא תשא אתה לבדך",
+      "url": "https://www.sefaria.org/Numbers.11.16-17",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "seventy elders",
+        "sharing burden",
+        "spirit",
+        "setenta ancianos",
+        "ונשאו אתך"
+      ]
+    },
+    {
+      "id": "moshe-welcomes-prophets",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 11:28-29",
+      "hebrew": "ויען יהושע בן נון משרת משה מבחריו ויאמר אדני משה כלאם\nויאמר לו משה המקנא אתה לי ומי יתן כל עם יהוה נביאים כי יתן יהוה את רוחו עליהם",
+      "url": "https://www.sefaria.org/Numbers.11.28-29",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Eldad and Medad",
+        "jealousy",
+        "prophecy for all",
+        "celos",
+        "המקנא אתה לי"
+      ]
+    },
+    {
+      "id": "sforno-moshe-independent-prophecy",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Numbers 11:29:1",
+      "hebrew": "כִּי יִתֵּן ה׳ אֶת רוּחוֹ עֲלֵיהֶם. בִּלְתִּי אֲצִילוּת מֵאִתִּי.",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.11.29.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "prophecy not dependent on Moshe",
+        "divine spirit",
+        "no rivalry",
+        "profecía",
+        "רוחו עליהם"
+      ]
+    },
+    {
+      "id": "rashi-moshe-humble-patient",
+      "personaIds": [
+        "moshe",
+        "rashi"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Numbers 12:3:1",
+      "hebrew": "ענו. שָׁפָל וְסַבְלָן:",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.3.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "humility",
+        "patience",
+        "meekness",
+        "paciencia",
+        "סבלן"
+      ]
+    },
+    {
+      "id": "ramban-moshe-does-not-retaliate",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Numbers 12:3:1",
+      "hebrew": "וְטַעַם וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד – לְהַגִּיד כִּי הַשֵּׁם קִנֵּא לוֹ בַּעֲבוּר עַנְוְתָנוּתוֹ, כִּי הוּא לֹא יַעֲנֶה עַל רִיב לְעוֹלָם, אַף אִם יָדַע. וְר״א מְפָרֵשׁ לֵאמֹר כִּי הוּא לֹא הָיָה מְבַקֵּשׁ גְּדֻלָּה עַל שׁוּם אָדָם, וְלֹא יִתְגָּאֶה בְּמַעֲלָתוֹ כְּלָל, אַף כִּי עַל אֶחָיו, וְהֵם חוֹטְאִים שֶׁמְּדַבְּרִים עָלָיו חִנָּם. אֲבָל בְּסִפְרֵי (בהעלתך ק) רַבִּי נָתָן אוֹמֵר: אַף בְּפָנָיו שֶׁל מֹשֶׁה דִּבְּרוּ בּוֹ, שֶׁנֶּאֱמַר ״וַיִּשְׁמַע ה' וְהָאִישׁ מֹשֶׁה עָנָיו מְאֹד״, אֶלָּא שֶׁכָּבַשׁ מֹשֶׁה עַל הַדָּבָר. יַזְכִּיר עַנְוְתָנוּתוֹ שֶׁסָּבַל וְלֹא עָנָם, וְהַשֵּׁם קִנֵּא לוֹ:",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers.12.3.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "humility",
+        "not answering an insult",
+        "restraint",
+        "contención",
+        "כבש משה"
+      ]
+    },
+    {
+      "id": "moshe-prays-for-miriam",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 12:13",
+      "hebrew": "ויצעק משה אל יהוה לאמר אל נא רפא נא לה",
+      "url": "https://www.sefaria.org/Numbers.12.13",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "sister",
+        "healing",
+        "prayer for Miriam",
+        "sanación",
+        "רפא נא"
+      ]
+    },
+    {
+      "id": "rashi-moshe-prayer-for-sister",
+      "personaIds": [
+        "moshe",
+        "rashi"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Numbers 12:13:3",
+      "hebrew": "רפא נא לה. מִפְּנֵי מָה לֹא הֶאֱרִיךְ מֹשֶׁה בִּתְפִלָּה? שֶׁלֹּא יִהְיוּ יִשְׂרָאֵל אוֹמְרִים, אֲחוֹתוֹ עוֹמֶדֶת בְּצָרָה וְהוּא עוֹמֵד וּמַרְבֶּה בִתְפִלָּה (ספרי) (דָּ\"אַ, שֶׁלֹּא יֹאמְרוּ יִשְׂרָאֵל, בִּשְׁבִיל אֲחוֹתוֹ הוּא מַאֲרִיךְ בִּתְפִלָּה אֲבָל בִּשְׁבִילֵנוּ אֵינוֹ מַאֲרִיךְ בִּתְפִלָּה):",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.13.3",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "short prayer",
+        "Miriam",
+        "compassion",
+        "oración breve",
+        "תפלה קצרה"
+      ]
+    },
+    {
+      "id": "moshe-seeks-mercy-after-spies",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        37
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 14:17-20",
+      "hebrew": "ועתה יגדל נא כח אדני כאשר דברת לאמר\nיהוה ארך אפים ורב חסד נשא עון ופשע ונקה לא ינקה פקד עון אבות על בנים על שלשים ועל רבעים\nסלח נא לעון העם הזה כגדל חסדך וכאשר נשאתה לעם הזה ממצרים ועד הנה\nויאמר יהוה סלחתי כדברך",
+      "url": "https://www.sefaria.org/Numbers.14.17-20",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "mercy",
+        "plea after spies",
+        "forgive the people",
+        "perdón",
+        "סלח נא"
+      ]
+    },
+    {
+      "id": "moshe-commissions-yehoshua",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        41
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 27:22-23",
+      "hebrew": "ויעש משה כאשר צוה יהוה אתו ויקח את יהושע ויעמדהו לפני אלעזר הכהן ולפני כל העדה\nויסמך את ידיו עליו ויצוהו כאשר דבר יהוה ביד משה",
+      "url": "https://www.sefaria.org/Numbers.27.22-23",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "commissioning Joshua",
+        "laying on both hands",
+        "public succession",
+        "sucesión",
+        "ויסמך את ידיו"
+      ]
+    },
+    {
+      "id": "rashi-moshe-successor-temperaments",
+      "personaIds": [
+        "moshe",
+        "rashi"
+      ],
+      "parshaIds": [
+        41
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Numbers 27:18:3",
+      "hebrew": "אשר רוח בו. כַּאֲשֶׁר שָׁאַלְתָּ, שֶׁיּוּכַל לַהֲלֹךְ כְּנֶגֶד רוּחוֹ שֶׁל כָּל אֶחָד וְאֶחָד (ספרי):",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.27.18.3",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "leadership",
+        "each person's disposition",
+        "choosing Joshua",
+        "temperamento",
+        "רוחו של כל אחד"
+      ]
+    },
+    {
+      "id": "rashi-moshe-generous-handoff",
+      "personaIds": [
+        "moshe",
+        "rashi"
+      ],
+      "parshaIds": [
+        41
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Numbers 27:23:1",
+      "hebrew": "ויסמך את ידיו. בְּעַיִן יָפָה, יוֹתֵר וְיוֹתֵר מִמַּה שֶּׁנִּצְטַוָּה, שֶׁהַקָּבָּ\"ה אָמַר לוֹ \"וְסָמַכְתָּ אֶת יָדְךָ\", וְהוּא עָשָׂה בִּשְׁתֵּי יָדָיו, וַעֲשָׂאוֹ כִכְלִי מָלֵא וְגָדוּשׁ, וּמִלְּאוֹ חָכְמָתוֹ בְּעַיִן יָפָה (שם):",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.27.23.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "leadership transition",
+        "generosity",
+        "both hands",
+        "entrega generosa",
+        "שתי ידיו"
+      ]
+    },
+    {
+      "id": "moshe-pleads-to-cross",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        45
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Deuteronomy 3:23-27",
+      "hebrew": "ואתחנן אל יהוה בעת ההוא לאמר\nאדני יהוה אתה החלות להראות את עבדך את גדלך ואת ידך החזקה אשר מי אל בשמים ובארץ אשר יעשה כמעשיך וכגבורתך\nאעברה נא ואראה את הארץ הטובה אשר בעבר הירדן ההר הטוב הזה והלבנון\nויתעבר יהוה בי למענכם ולא שמע אלי ויאמר יהוה אלי רב לך אל תוסף דבר אלי עוד בדבר הזה\nעלה ראש הפסגה ושא עיניך ימה וצפנה ותימנה ומזרחה וראה בעיניך כי לא תעבר את הירדן הזה",
+      "url": "https://www.sefaria.org/Deuteronomy.3.23-27",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "cannot cross Jordan",
+        "limits",
+        "yearning for land",
+        "anhelo",
+        "אעברה נא",
+        "unfulfilled hope",
+        "disappointment",
+        "límite",
+        "כיסופים"
+      ]
+    },
+    {
+      "id": "moshe-strengthens-successor",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        52
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Deuteronomy 31:7-8",
+      "hebrew": "ויקרא משה ליהושע ויאמר אליו לעיני כל ישראל חזק ואמץ כי אתה תבוא את העם הזה אל הארץ אשר נשבע יהוה לאבתם לתת להם ואתה תנחילנה אותם\nויהוה הוא ההלך לפניך הוא יהיה עמך לא ירפך ולא יעזבך לא תירא ולא תחת",
+      "url": "https://www.sefaria.org/Deuteronomy.31.7-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "encouraging Joshua",
+        "courage",
+        "succession",
+        "ánimo",
+        "חזק ואמץ",
+        "letting go",
+        "supporting the next leader",
+        "dar confianza"
+      ]
+    },
+    {
+      "id": "moshe-final-testimony",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        54
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Deuteronomy 34:10-12",
+      "hebrew": "ולא קם נביא עוד בישראל כמשה אשר ידעו יהוה פנים אל פנים\nלכל האתות והמופתים אשר שלחו יהוה לעשות בארץ מצרים לפרעה ולכל עבדיו ולכל ארצו\nולכל היד החזקה ולכל המורא הגדול אשר עשה משה לעיני כל ישראל",
+      "url": "https://www.sefaria.org/Deuteronomy.34.10-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Torah narrator's assessment",
+        "retrospective not self-rating",
+        "legacy",
+        "legado",
+        "פנים אל פנים",
+        "legacy after death",
+        "achievement",
+        "testimonio de la Torá",
+        "מורשת"
+      ]
+    }
+  ]
+}
