@@ -1,0 +1,76 @@
+
+.oks-pilot, .oks-pilot * { box-sizing: border-box; }
+.oks-pilot {
+  --oks-gold: #f4cc77;
+  --oks-muted: #d0c4dc;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 52rem);
+  min-width: 0;
+  min-height: 0;
+  flex: 1;
+  margin-inline: auto;
+  padding: clamp(.625rem, 2vw, 1.25rem);
+  color: #f6eee2;
+  background: radial-gradient(ellipse at 25% 0, #332954 0, #1c1730 42%, #121020 100%);
+  overflow: auto;
+  font-family: var(--font-body, inherit);
+}
+.oks-top { display: flex; gap: .65rem; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; }
+.oks-top p, .oks-auth-note { color: var(--oks-muted); font-size: .77rem; line-height: 1.45; margin: .3rem 0 .5rem; }
+.oks-badge { display: flex; gap: .4rem; align-items: center; color: var(--oks-gold); font-size: .75rem; font-weight: 700; line-height: 1.3; letter-spacing: .035em; }
+.oks-quiet, .oks-roster button, .oks-context select {
+  color: inherit; background: #302741; border: 1px solid #5e5169; border-radius: .55rem; font: inherit;
+}
+.oks-quiet { padding: .45rem .65rem; min-height: 2.25rem; cursor: pointer; }
+.oks-voices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+.oks-voices fieldset { min-inline-size: 0; margin: 0; padding: .4rem; border: 1px solid #5e5169; border-radius: .6rem; }
+.oks-voices legend { padding-inline: .3rem; font-size: .72rem; color: var(--oks-gold); }
+.oks-roster { display: flex; gap: .3rem; flex-wrap: wrap; }
+.oks-roster button { padding: .4rem .6rem; min-height: 2.25rem; cursor: pointer; font-size: .82rem; }
+.oks-roster button[aria-pressed="true"] { color: #201429; background: var(--oks-gold); border-color: var(--oks-gold); font-weight: 650; }
+.oks-pilot :focus-visible { outline: .15rem solid #f9d58b; outline-offset: .17rem; }
+.oks-context { display: flex; align-items: end; flex-wrap: wrap; gap: .55rem; margin: .6rem 0; }
+.oks-context label { display: grid; gap: .15rem; color: var(--oks-muted); font-size: .72rem; min-width: 0; }
+.oks-context select { max-width: 100%; min-height: 2.25rem; padding-inline: .45rem; color: #f6eee2; }
+.oks-speaker { display: flex; align-items: center; gap: .6rem; border-block: 1px solid #5e5169; padding: .45rem 0; }
+.oks-speaker img { object-fit: cover; border-radius: .55rem; background: #4b3b5c; }
+.oks-speaker > svg { color: var(--oks-gold); padding: .25rem; border: 1px solid #5e5169; border-radius: .55rem; }
+.oks-speaker-kicker { font-size: .72rem; color: var(--oks-muted); }
+.oks-speaker h2 { color: var(--oks-gold); margin: 0; font-size: 1.2rem; line-height: 1.25; font-family: var(--font-heading, inherit); }
+.oks-transcript { flex: 1 1 11rem; min-height: 6rem; overflow: auto; padding: .5rem 0; }
+.oks-empty { margin: .4rem; color: var(--oks-muted); font-size: .84rem; }
+.oks-turn { display: grid; gap: .42rem; margin-block-end: .65rem; min-width: 0; }
+.oks-question, .oks-answer {
+  padding: .65rem .8rem; margin: 0; line-height: 1.48; font-size: .9rem; border: 1px solid #504363;
+  border-radius: .65rem; max-width: 100%; overflow-wrap: anywhere; white-space: pre-wrap;
+}
+.oks-question { justify-self: end; background: #3f3052; }
+.oks-answer { background: #242037; }
+.oks-answer h3 { color: var(--oks-gold); font-size: .75rem; margin: .55rem 0 .2rem; }
+.oks-answer h3:first-child, .oks-answer p { margin: 0; }
+.oks-answer p.oks-insufficient { color: #ffd88d; font-weight: 650; font-size: .82rem; }
+.oks-sources { margin-block-start: .65rem; border-block-start: 1px solid #504363; padding-block-start: .4rem; }
+.oks-sources summary { color: var(--oks-gold); cursor: pointer; min-height: 2rem; }
+.oks-sources summary svg { display: inline; vertical-align: middle; }
+.oks-source { border-inline-start: 2px solid #8f714c; padding-inline-start: .6rem; margin-block: .6rem; }
+.oks-source a { color: #f9d58b; text-decoration: underline; }
+.oks-source blockquote { margin: .3rem 0; color: #faeee2; }
+.oks-edition { font-size: .7rem; color: var(--oks-muted); }
+.oks-error { color: #ffdca1; margin: .4rem; font-size: .85rem; }
+.oks-form { display: flex; align-items: stretch; gap: .5rem; }
+.oks-form textarea {
+  flex: 1; min-width: 0; background: #201b32; border: 1px solid #736280; border-radius: .6rem;
+  padding: .45rem .6rem; color: inherit; font: inherit; font-size: 1rem; resize: vertical;
+}
+.oks-form button {
+  display: grid; place-items: center; min-width: 2.65rem; border-radius: .55rem; border: 0;
+  background: var(--oks-gold); color: #201429; cursor: pointer;
+}
+.oks-form button:disabled { color: #b7aaae; background: #3e3549; cursor: default; }
+.oks-auth-note { margin-block-end: 0; }
+@media (max-width: 420px) {
+  .oks-voices { display: flex; flex-wrap: wrap; }
+  .oks-voices fieldset { flex: 1 1 12rem; }
+  .oks-pilot { padding: .55rem; }
+}
