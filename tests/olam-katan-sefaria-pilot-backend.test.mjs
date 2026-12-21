@@ -94,3 +94,55 @@ test('a source outage does not masquerade as textual uncertainty', async () => {
     invoke:async()=>assert.fail('must not use the model on outage')
   }),/Sefaria passages unavailable/);
 });
+
+test('broader Rashi evidence can drive an answer even though that reference is absent from the original pilot', async () => {
+  const hit={ref:'Rashi on Genesis 22:12:1',slug:'Rashi_on_Genesis.22.12.1',work:'Rashi on Genesis',author:'Rashi',kind:'work'};
+  assert.ok(!PILOT.rashi.sources.some(s=>s.ref===hit.ref));
+  const responses=[];
+  const q=sanitizeInput({personaId:'rashi',lang:'en',parshaId:4,question:'How do you explain Hashem saying that now He knows?'});
+  const result=await answerPilot(q,{
+    fetcher:async (url,opts)=>{
+      if(url.pathname.endsWith(hit.slug)){
+        assert.equal(url.searchParams.get('version'),'hebrew');
+        return new Response(JSON.stringify({ref:hit.ref,versions:[{versionTitle:'Licensed edition',license:'Public Domain',language:'he',text:'מעתה יש לי מה להשיב'}]}));
+      }
+      return api(url,opts);
+    },
+    discover:async (args)=>{
+      assert.deepEqual(Object.keys(args).sort(),['parshaId','personaId','refs','terms']);
+      assert.equal(args.personaId,'rashi');
+      assert.deepEqual(args.refs,['Genesis 22:12']);
+      return [hit];
+    },vocabulary:{test:'נסיון'},
+    invoke:async payload=>{
+      responses.push(payload);
+      if(responses.length===1) return {terms:['test'],refs:['Genesis 22:12']};
+      if(responses.length===2) {
+        assert.match(payload.prompt,/Rashi on Genesis 22:12:1/);
+        return {status:'answered',explanation:'Rashi describes what this act now makes possible to answer.',reflection:'',sourceIds:['wide0']};
+      }
+      return {approved:true};
+    },
+  });
+  assert.equal(result.status,'answered');
+  assert.equal(result.sources[0].ref,hit.ref);
+  assert.equal(result.sources[0].author,'Rashi');
+  assert.equal(result.sources[0].kind,'work');
+  assert.equal(responses.length,3);
+});
+
+test('broad edition selection bypasses unknown and noncommercial text instead of relabeling', async () => {
+  const s={id:'d0',ref:'Sforno on Exodus 2:11:1',slug:'Sforno_on_Exodus.2.11.1',work:'Sforno on Exodus',personaId:'moshe',author:'Sforno',kind:'commentary',baseRef:'Exodus 2:11'};
+  const versions=[
+    {versionTitle:'Noncommercial edition',license:'CC-BY-NC',language:'he',text:'טקסט אחר'},
+    {versionTitle:'Public edition',license:'CC0',language:'he',text:'וירא בסבלותם'},
+  ];
+  const fetcher=async()=>new Response(JSON.stringify({ref:s.ref,versions}));
+  const out=await lookup(s,fetcher);
+  assert.equal(out.hebrew,'וירא בסבלותם');
+  assert.equal(out.version,'Public edition');
+  assert.equal(out.kind,'commentary');
+  assert.equal(out.baseRef,'Exodus 2:11');
+  versions.pop();
+  assert.equal(await lookup(s,fetcher),null);
+});
