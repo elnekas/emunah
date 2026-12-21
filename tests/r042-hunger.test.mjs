@@ -7,7 +7,7 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
@@ -54,4 +54,21 @@ test('R042 gives the anonymous-versus-known comparison its exact A08 art, not a 
   const withExisting=refineR042Hunger(source,[old,existing]);
   assert.ok(withExisting.includes(existing));
   assert.ok(!withExisting.some(x=>x.id==='R042-GIVING-56920'));
+});
+
+test('R042 dinner illustration remains separate from the giving and prayer discussions',()=>{
+ const rows=sourceIntervals(source,new Map());
+ const row=intervalAt(rows,930);
+ assert.equal(row.scene.explanatory.url,'/visuals/source-watch/R042-RECEIVING-WITHOUT-PRETENDING.svg');
+ assert.equal(row.lesson,'A15');
+ assert.equal(row.ordinal,undefined);
+ const active=(at)=>row.scene.explanatory.labels[recordingVisualAt(row,at-row.start).highlight]?.id;
+ assert.deepEqual([active(898),active(920),active(930)],['screen','known','bowl']);
+ assert.equal(intervalAt(rows,700),null);
+ assert.equal(intervalAt(rows,961.02),null);
+ const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
+ const exact={type:'passage',start:900,end:910,scene:{}};
+ const conflicting=refineR042Hunger(source,[stale,exact]);
+ assert.ok(conflicting.includes(exact));assert.ok(!conflicting.some(r=>r.id==='R042-DINNER-89592'));
+ assert.ok(conflicting.some(r=>r.id==='R042-GIVING-56920'));
 });

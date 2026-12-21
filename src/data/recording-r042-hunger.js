@@ -35,6 +35,20 @@ const givingVisual={...givingCanonical,id:'R042-GIVING-DIGNITY',labels:givingCan
   ...(label.id==='known_care'?{en:'When the giver is known',es:'Cuando se sabe quién dio el regalo'}:{}),detail:givingWording[label.id]}))};
 const givingCues=[[569.20,'anonymous_dignity'],[603.34,'known_care']];
 
+const dinnerRange={start:895.92,end:961.02};
+const dinnerHeading='Recibir sin tener que aparentar';
+const dinnerVisual={
+  id:'R042-RECEIVING-WITHOUT-PRETENDING',variant:'imported',url:'/visuals/source-watch/R042-RECEIVING-WITHOUT-PRETENDING.svg',
+  order:['screen','known','bowl'],
+  es:{title:dinnerHeading,alt:'Una pantalla separa a dos personas. Al otro lado, un padre le sirve la cena a su hijo sin nada que ocultar.'},
+  en:{title:'Receiving without needing to pretend',alt:'A screen separates two people. On the other side, a parent serves their child dinner with nothing to hide.'},
+  labels:[
+    {id:'screen',x_pct:30,y_pct:48,es:'Tener algo que ocultar',en:'Something to hide',detail:{es:'Frente a un desconocido, admitir que necesitamos ayuda puede darnos vergüenza.',en:'With a stranger, admitting that we need help can feel embarrassing.'}},
+    {id:'known',x_pct:73,y_pct:31,es:'Ser conocido de verdad',en:'Being truly known',detail:{es:'Cuando alguien te conoce y te da por amor, no tienes que aparentar que lo mereces.',en:'When someone knows you and gives out of love, you don’t have to pretend you earned it.'}},
+    {id:'bowl',x_pct:74,y_pct:54,es:'La cena sigue en la mesa',en:'Dinner is still on the table',detail:{es:'El padre le sirve la cena a su hijo aunque no haya hecho nada para ganársela.',en:'The parent serves the child dinner even when the child hasn’t done anything to earn it.'}}
+  ]
+};
+const dinnerCues=[[895.92,'screen'],[919.35,'known'],[927.91,'bowl']];
 export function refineR042Hunger(sourceKey,rows){
   if(sourceKey!==source) return rows;
   const stale={type:'topic',lesson:'A08',language:'es',heading:'Aceptar un don sin perder dignidad',start:326.86,end:385.16};
@@ -59,9 +73,17 @@ export function refineR042Hunger(sourceKey,rows){
     ];
   });
   // Exact source intervals always win; never overlay another editor's timing.
-  if(!rows.some(row=>matches(row,stale)) || refined.some(row=>row.start<tzedakahRange.end && row.end>tzedakahRange.start)) return refined;
-  return [...refined,{...tzedakahRange,source,key:'A08',lesson:'A08',language:'es',id:'R042-GIVING-56920',
+  if(!rows.some(row=>matches(row,stale))) return refined;
+  const additions=[];
+  if(!refined.some(row=>row.start<tzedakahRange.end && row.end>tzedakahRange.start)) additions.push({
+    ...tzedakahRange,source,key:'A08',lesson:'A08',language:'es',id:'R042-GIVING-56920',
     type:'mapped',isFilm:true,heading:tzedakahHeading,scene:{heading:tzedakahHeading,explanatory:givingVisual,
       clip:{duration_seconds:tzedakahRange.end-tzedakahRange.start},cues:makeCues(givingCues,givingVisual,tzedakahRange.start)}
-  }].sort((a,b)=>a.start-b.start);
+  });
+  if(!refined.some(row=>row.start<dinnerRange.end && row.end>dinnerRange.start)) additions.push({
+    ...dinnerRange,source,key:'A15',lesson:'A15',language:'es',id:'R042-DINNER-89592',
+    type:'mapped',isFilm:true,heading:dinnerHeading,scene:{heading:dinnerHeading,explanatory:dinnerVisual,
+      clip:{duration_seconds:dinnerRange.end-dinnerRange.start},cues:makeCues(dinnerCues,dinnerVisual,dinnerRange.start)}
+  });
+  return additions.length?[...refined,...additions].sort((a,b)=>a.start-b.start):refined;
 }
