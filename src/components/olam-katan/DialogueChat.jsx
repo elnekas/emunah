@@ -3,6 +3,10 @@ import ReactMarkdown from 'react-markdown';
 import { Send, Loader2, ArrowLeft, BookOpen, ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
+import LedgerSources from '@/components/olam-katan/LedgerSources';
+import {
+  loadLedgerSources, ledgerForPersona, selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages,
+} from '@/lib/olam-katan-ledger-citations';
 import {
   DIALOGUE_COPY,
   buildGroundingPayload,
@@ -21,6 +25,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
+  const [ledger, setLedger] = useState([]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
@@ -33,6 +38,17 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const starters = useMemo(
     () => getStarterPrompts(mode, figure, parsha, lang),
     [mode, figure, parsha, lang]
+  );
+
+  useEffect(() => {
+    let active = true;
+    loadLedgerSources().then((rows) => { if (active) setLedger(rows); });
+    return () => { active = false; };
+  }, []);
+
+  const visibleMessages = useMemo(
+    () => annotateLedgerMessages(messages, ledgerForPersona(ledger, { mode, figure })),
+    [messages, ledger, mode, figure]
   );
 
   useEffect(() => {
@@ -80,9 +96,12 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         setConversation(conv);
       }
 
-      const payloadContent = !sentFirstRef.current
-        ? wrapFirstUserMessage(groundingText, clean)
-        : clean;
+      const shelf = selectLedgerSources(ledger, { mode, figure, parsha, question: clean });
+      const payloadContent = wrapLedgerCitationTurn({
+        grounding: !sentFirstRef.current ? groundingText : '',
+        message: clean,
+        sources: shelf,
+      }) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean);
 
       setMessages((prev) => [...prev, { role: 'user', content: clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
@@ -228,7 +247,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
           </div>
         )}
 
-        {messages.map((msg, idx) => {
+        {visibleMessages.map((msg, idx) => {
           const isUser = msg.role === 'user';
           const display = isUser ? extractDisplayMessage(msg.content) : msg.content;
           if (!display) return null;
@@ -243,9 +262,12 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
                 {isUser ? (
                   <p>{display}</p>
                 ) : (
-                  <div className="okd-markdown">
-                    <ReactMarkdown>{display}</ReactMarkdown>
-                  </div>
+                  <>
+                    <div className="okd-markdown">
+                      <ReactMarkdown>{display}</ReactMarkdown>
+                    </div>
+                    <LedgerSources sources={msg.ledgerSources} lang={lang} />
+                  </>
                 )}
               </div>
             </div>
