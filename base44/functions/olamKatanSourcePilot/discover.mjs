@@ -11,7 +11,8 @@ const isStory = p => ['avraham','yosef','moshe'].includes(p);
 const SOURCES = new Map(Object.entries(CATALOG).flatMap(([work,[p,path,sections]]) =>
   Object.entries(sections).map(([section,depth])=>[section,{work,p,path,depth}])));
 const OWNERS = {rashi:'Rashi',rambam:'Rambam',ramchal:'Ramchal'};
-const exactVerse = v => typeof v === 'string' && /^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy) [1-9]\d?:[1-9]\d{0,2}$/.test(v);
+const VERSES = {"Genesis":[31,25,24,26,32,22,24,22,29,32,32,20,18,24,21,16,27,33,38,18,34,24,20,67,34,35,46,22,35,43,54,33,20,31,29,43,36,30,23,23,57,38,34,34,28,34,31,22,33,26],"Exodus":[22,25,22,31,23,30,29,28,35,29,10,51,22,31,27,36,16,27,25,23,37,30,33,18,40,37,21,43,46,38,18,35,23,35,35,38,29,31,43,38],"Leviticus":[17,16,17,35,26,23,38,36,24,20,47,8,59,57,33,34,16,30,37,27,24,33,44,23,55,46,34],"Numbers":[54,34,51,49,31,27,89,26,23,36,35,16,33,45,41,35,28,32,22,29,35,41,30,25,18,65,23,31,39,17,54,42,56,29,34,13],"Deuteronomy":[46,37,29,49,30,25,26,20,29,22,32,31,19,29,23,22,20,22,21,20,23,29,26,22,19,19,26,69,28,20,30,52,29,12]};
+const exactVerse = v => { const m=typeof v==='string' && /^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy) ([1-9]\d?):([1-9]\d{0,2})$/.exec(v); return !!m && Number(m[3]) <= (VERSES[m[1]][Number(m[2])-1] || 0); };
 const slug = r => r.replace(/ ([1-9]\d*[ab]?(?::\d+)*)$/,(_,ns)=>'.'+ns.replaceAll(':','.')).replaceAll(' ','_');
 const ends = [
  [[6,8],[11,32],[17,27],[22,24],[25,18],[28,9],[32,3],[36,43],[40,23],[44,17],[47,27],[50,26]],
@@ -50,7 +51,7 @@ function admit(personaId,parshaId,r,source,path=null) {
  if(!row || (path!==null&&path!==row.path))return null;
  const story=isStory(personaId);
  if(story ? !(row.p==='torah'&&inArc(personaId,r,parshaId)) : row.p!==personaId)return null;
- return {ref:r,slug:slug(r),work:row.work,personaId,kind:story?'torah':personaId==='rashi'?'commentary':'authored',author:OWNERS[personaId]||null,baseRef:story?r:null,source};
+ return {ref:r,slug:slug(r),work:row.work,personaId,kind:story?'torah':personaId==='rashi'?'commentary':'authored',author:OWNERS[personaId]||null,baseRef:story?r:row.p==='rashi'&&BOOKS.includes(row.work.slice(9))?row.work.slice(9)+' '+row.parts.slice(0,2).join(':'):null,source};
 }
 async function readJSON(fetcher,url,opts) {
  const response=await fetcher(url,{headers:{accept:'application/json',...(opts?.method==='POST'?{'Content-Type':'application/json'}:{})},redirect:'error',signal:AbortSignal.timeout(5600),...opts});
@@ -112,7 +113,7 @@ export async function discoverSources(input={},opts={}) {
  // Interleave Torah and later commentary so one relationship does not fill all slots.
  if(isStory(p)){
   const results=[], comments=groups.flat();
-  for(const a of anchors.slice(0,3)){results.push(a);const x=comments.find(c=>c.baseRef===a.ref);if(x)results.push(x);}
+  for(const [i,a] of anchors.slice(0,3).entries()){results.push(a);const found=comments.filter(c=>c.baseRef===a.ref);results.push(...found.slice(0,i===0&&bases.includes(a.ref)?2:1));}
   for(let i=1;i<4;i++)for(const group of groups){if(group[i])results.push(group[i]);}
   return orderedAndLimited([...results,...anchors,...comments],16);
  }

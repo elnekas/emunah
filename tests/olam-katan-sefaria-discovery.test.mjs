@@ -39,3 +39,8 @@ test('unknown terms do not cause remote calls and no arbitrary URLs are accepted
  assert.equal(calls,0);assert(Object.keys(DISCOVERY_TERMS).length>100);
 });
 
+test('two distinct direct readings precede other material for explicitly named anchor; out-of-book numbers are rejected',async()=>{
+ const fetcher=async u=>{const m=/Genesis\.(\d+)\.(\d+)\?/.exec(String(u));const b='Genesis '+m[1]+':'+m[2];return obj([link('Sforno',b),link('Ramban',b),link('Rashi',b)]);};
+ const out=await discoverSources({personaId:'yosef',parshaId:10,refs:['Genesis 42:9','Genesis 42:10','Genesis 42:99']},{fetcher,offlineFind:noOffline});
+ assert.deepEqual(out.slice(0,3).map(x=>x.ref),['Genesis 42:9','Rashi on Genesis 42:9:1','Ramban on Genesis 42:9:1']);assert(!out.some(x=>x.ref.includes(':99')));
+});
