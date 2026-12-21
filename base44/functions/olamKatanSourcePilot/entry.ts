@@ -27,6 +27,7 @@ export default async function (req: Request) {
   budget.used++;
   pace.set(user.id, budget);
   try {
+    console.info('olam-katan-source-pilot: request accepted');
     const reply = await answerPilot(input, {
       fetcher: libraryFetch,
       discover: discoverSources,
