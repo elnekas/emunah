@@ -83,3 +83,23 @@
   .source-watch-screen [data-asset="R041-INDEPENDENCE"] .imported-diagram-legend button{min-height:1.8rem}
   .source-watch-screen [data-asset="R041-INDEPENDENCE"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}
 }
+
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"]{padding:.32rem}
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"] .imported-diagram-canvas{max-width:11.5rem}
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"] .imported-diagram-legend{gap:.1rem .25rem;margin-top:.2rem}
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"] .imported-diagram-legend button{min-height:1.8rem}
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}}
+
+@media (max-width:300px) and (max-height:640px){
+  .source-watch-screen [data-asset="R042-GIVING-DIGNITY"] .imported-diagram-canvas{max-width:10.25rem}}
+
+@media (max-width:360px) and (max-height:640px){
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"], .source-watch-screen [data-asset="R045-REALITY-CHECK"], .source-watch-screen [data-asset="R045-FIT-FILTER"]{padding:.32rem}
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"] .imported-diagram-canvas, .source-watch-screen [data-asset="R045-REALITY-CHECK"] .imported-diagram-canvas, .source-watch-screen [data-asset="R045-FIT-FILTER"] .imported-diagram-canvas{max-width:11.5rem}
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"] .imported-diagram-legend, .source-watch-screen [data-asset="R045-REALITY-CHECK"] .imported-diagram-legend, .source-watch-screen [data-asset="R045-FIT-FILTER"] .imported-diagram-legend{gap:.1rem .25rem;margin-top:.2rem}
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"] .imported-diagram-legend button, .source-watch-screen [data-asset="R045-REALITY-CHECK"] .imported-diagram-legend button, .source-watch-screen [data-asset="R045-FIT-FILTER"] .imported-diagram-legend button{min-height:1.8rem}
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"] figcaption, .source-watch-screen [data-asset="R045-REALITY-CHECK"] figcaption, .source-watch-screen [data-asset="R045-FIT-FILTER"] figcaption{margin-top:.2rem;padding-top:.25rem;min-height:0}}
+
+@media (max-width:300px) and (max-height:640px){
+  .source-watch-screen [data-asset="R045-NEED-AND-SHORTCUT"] .imported-diagram-canvas, .source-watch-screen [data-asset="R045-REALITY-CHECK"] .imported-diagram-canvas, .source-watch-screen [data-asset="R045-FIT-FILTER"] .imported-diagram-canvas{max-width:10.25rem}}
