@@ -98,7 +98,11 @@ book=dict(id='daat',title=data['title'],license=data['license'],licenseUrl=data[
 rows=[]
 for x in data['sections']:
  fragment=0
+ paras=[]
  for para in x['paragraphs']:
+  if not re.search('[א-ת]',para) and paras:paras[-1]+=' '+para
+  else:paras.append(para)
+ for para in paras:
   for piece in pieces(para):
    fragment+=1
    rows.append([0,str(x['section']),fragment,piece,[]])
