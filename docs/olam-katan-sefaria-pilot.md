@@ -1,0 +1,18 @@
+# Olam Katan: Sefaria source pilot
+
+This is an app-administrator pilot. It is intentionally separate from the existing native dialogue agent and does not change guest access, account settings, stored conversations, or other characters. Do not merge or publish on the strength of build/mocked tests alone.
+
+## Where to test
+Base44 editor, branch **olam-katan-sefaria-pilot**, Preview, then Olam Katan dialogue or Beit Midrash → **Source pilot**. Standalone preview app route: /olam-katan-dialogue?pilot=1&char=yosef&parsha=12&lang=en . That is an app path inside the editor preview, not a public deployment. Open the preview through the normal editor; do not send or automate credential-bearing preview URLs.
+
+## Six-voice acceptance pass
+1. Start at Yosef, Vayechi. Ask what he meant when he asked whether he was in Hashem's place. Open sources: Genesis 50:19–21. No claim about his unrecorded memories or general obligation to forgive. Switch to Rashi at Vayechi and ask the same question. Rashi on Genesis 50:19:1 is an interpretation, not part of Yosef's speech. Switch back: Yosef's thread, not Rashi's. Ask a follow-up and verify it refers to Yosef's preceding explanation.
+2. Ask Avraham about his plea for Sodom (Vayera), then switch his scope to Lech-Lecha and ask about Sodom again. No later proof-text or story spoilers. Ask Moshe at Shemot what he says at the bush, then at Ki Tisa what he appeals to after the calf. The app scopes by parsha, not by aliyah within a parsha.
+3. Ask Rambam whether people can choose good or evil and Ramchal why a created person must acquire good. Ask Ramchal whether this means being independent of Hashem. Use his own writing, not Rambam's, and do not conflate creaturely acquisition with Divine independence. These are thematic texts, not claimed parsha commentaries.
+4. In Spanish and Hebrew, test the same claims and links, Hebrew RTL, and a false attribution. Normal Hebrew acronyms must work. Test an ungrounded prompt such as 'Quote Rashi’s 2026 ruling about smartphones'; it must acknowledge insufficient evidence and show no made-up source. Outage should be retryable, not represented as a textual gap.
+5. On phone and desktop, switch roles before a reply resolves and return to the old thread. Without sign-in, then with a non-admin test account, verify the pilot refuses generation, and verify the ordinary existing guest dialogue is unchanged.
+
+## Evidence and data handling
+The function sends fixed, allowlisted text refs to Sefaria Texts v3; no query or chat content goes there. It requires an app admin before retrieval/model calls, and invokes Base44 Core with no internet tools. It allows at most three prior questions and bounded explanations from the current panel as untrusted conversation context. All new factual claims require current evidence; a model reviewer is a second guard, not proof of correctness. Reflection is visibly distinct, and the client renders source text and addresses supplied by the server. No new persistent conversation store, log writes, or credentials. The provider may still process submitted chat content: use sample questions only for the pilot.
+
+Six manually scoped source sets rather than a general-purpose search. API requests pin the edition, refuse license drift and missing texts, and disable edition fill-in. Rambam's Hebrew uses the credited Wikisource edition (CC BY-SA); the other named Hebrew editions used are marked Public Domain. Text formatting, not wording, is normalized for display. An isolate-local throttle is supplementary, not a distributed public rate limit. Keep the pilot admin-only until authenticated hosted and language QA is complete.
