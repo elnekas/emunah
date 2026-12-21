@@ -189,7 +189,7 @@ test('Avraham answers the exact greatest-achievement question from verified Tora
           if(!u.pathname.endsWith('Genesis.12.1-4')) return api(u,opts);
           assert.equal(u.searchParams.get('version'),'hebrew|Tanach with Text Only');
           return new Response(JSON.stringify({ref:'Genesis 12:1-4',versions:[
-            {versionTitle:'Tanach with Text Only',language:'he',license:'Public Domain',text:'לך לך מארצך וילך אברם כאשר דבר אליו השם'},
+            {versionTitle:'Tanach with Text Only',language:'he',license:'Public Domain',text:['לך לך מארצך','ואעשך לגוי גדול','ואברכה מברכיך','וילך אברם כאשר דבר אליו השם']},
           ]}));
         },
         invoke:async ({prompt})=>{
@@ -222,4 +222,13 @@ test('no off-topic or early-timeline milestone fallback, and no claim without th
     fetcher:async (u,o)=>u.pathname.endsWith('Genesis.12.1-4') ? new Response('',{status:404}) : api(u,o),
     invoke:async()=>({status:'no_evidence'}),
   })).status,'no_evidence');
+});
+
+test('a partial start verse alone cannot ground the departure actually happening', async () => {
+  const s={id:'av-departure',ref:'Genesis 12:1-4',slug:'Genesis.12.1-4',work:'Genesis',
+    version:'Tanach with Text Only',license:'Public Domain'};
+  const fetched=await lookup(s,async()=>new Response(JSON.stringify({ref:s.ref,versions:[{
+    versionTitle:s.version,license:s.license,language:'he',text:['לך לך','','','']
+  }]})));
+  assert.equal(fetched,null);
 });

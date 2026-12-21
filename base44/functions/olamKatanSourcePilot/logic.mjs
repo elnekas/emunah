@@ -109,7 +109,13 @@ export async function lookup(s, fetcher) {
     return /[\u05d0-\u05ea]/.test(text) && text.length <= 3400;
   });
   if (!edition) return null;
-  const hebrew = flatten(edition.text).map(cleanText).filter(Boolean).join('\n');
+  const segments=flatten(edition.text).map(cleanText);
+  if(s.id==='av-departure'){
+    const unpointed=(v='')=>v.normalize('NFD').replace(/\p{M}/gu,'').replace(/[^א-ת]+/gu,' ').trim();
+    if(segments.length!==4 || !unpointed(segments[0]).includes('לך לך') ||
+       !unpointed(segments[3]).includes('וילך אברם')) return null;
+  }
+  const hebrew = segments.filter(Boolean).join('\n');
   if (!/[\u05d0-\u05ea]/.test(hebrew) || hebrew.length > 3400) return null;
   const versionSource = typeof edition.versionSource === 'string' && /^https?:\/\//i.test(edition.versionSource) ? edition.versionSource : null;
   const torah = TORAH_WORKS.has(s.work);
