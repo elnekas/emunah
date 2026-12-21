@@ -1,0 +1,245 @@
+import React, { useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import { BookOpen, Send, UserRound } from 'lucide-react';
+import { base44 } from '@/api/base44Client';
+import styles from './sefaria-pilot.css?inline';
+
+const GROUPS = [
+  { role: 'character', ids: ['avraham', 'yosef', 'moshe'] },
+  { role: 'mefaresh', ids: ['rambam', 'ramchal', 'rashi'] },
+];
+const COPY = {
+  en: {
+    entry: 'Try the Sefaria pilot', title: 'In conversation', badge: 'Olam Katan · Private pilot',
+    character: 'Torah characters', mefaresh: 'Beit Midrash', context: 'Parsha', all: 'All relevant sources',
+    language: 'Language', close: 'Back to regular chat', note: 'Switch voices freely. Each voice keeps its own conversation for this parsha and language while this panel is open.',
+    authNote: 'This pilot is for site admins. Regular chat is unchanged.',
+    ask: 'Ask a question', send: 'Send question', pending: 'Opening the sources…',
+    text: 'What the text says', commentary: 'What the commentator teaches', reflect: 'Olam Katan reflection',
+    sources: 'Open sources', exact: 'Source text in Hebrew', edition: 'Edition', license: 'License',
+    empty: 'Ask a question about the story, a passage, or a situation you’re facing.',
+    noEvidence: 'Not enough evidence to attribute this answer.',
+    restricted: 'Sign in with a site admin account to use this pilot.',
+    error: 'I couldn’t get a sourced reply just now. Your question is still here; try again.',
+    names: { avraham: 'Avraham', yosef: 'Yosef', moshe: 'Moshe', rambam: 'Rambam', ramchal: 'Ramchal', rashi: 'Rashi' },
+  },
+  es: {
+    entry: 'Probar el piloto de Sefaria', title: 'En conversación', badge: 'Olam Katán · Piloto privado',
+    character: 'Personajes de la Torá', mefaresh: 'Beit Midrash', context: 'Parashá', all: 'Todas las fuentes pertinentes',
+    language: 'Idioma', close: 'Volver al chat habitual', note: 'Cambia de voz cuando quieras. Cada voz conserva su propia conversación para esta parashá y este idioma mientras el panel esté abierto.',
+    authNote: 'Este piloto es para administradores. El chat habitual no cambia.',
+    ask: 'Haz una pregunta', send: 'Enviar pregunta', pending: 'Abriendo las fuentes…',
+    text: 'Lo que dice el texto', commentary: 'Lo que enseña el comentarista', reflect: 'Reflexión de Olam Katán',
+    sources: 'Ver fuentes', exact: 'Texto de la fuente en hebreo', edition: 'Edición', license: 'Licencia',
+    empty: 'Pregunta por el relato, por un pasaje o por una situación que estés viviendo.',
+    noEvidence: 'No hay suficiente evidencia para atribuir esta respuesta.',
+    restricted: 'Inicia sesión con una cuenta de administrador para usar este piloto.',
+    error: 'No pude obtener una respuesta con fuentes. Tu pregunta sigue aquí; inténtalo de nuevo.',
+    names: { avraham: 'Avraham', yosef: 'Yosef', moshe: 'Moshé', rambam: 'Rambam', ramchal: 'Ramjal', rashi: 'Rashi' },
+  },
+  he: {
+    entry: 'נסו את הפיילוט עם ספריא', title: 'בשיחה עם', badge: 'עולם קטן · פיילוט פרטי',
+    character: 'דמויות מהתורה', mefaresh: 'בית המדרש', context: 'פרשה', all: 'כל המקורות הרלוונטיים',
+    language: 'שפה', close: 'חזרה לשיחה הרגילה', note: 'אפשר לעבור בין הדמויות בכל רגע. כל שיחה נשמרת בנפרד לפי הדמות, הפרשה והשפה, כל עוד החלון פתוח.',
+    authNote: 'הפיילוט מיועד למנהלי האתר. השיחה הרגילה לא השתנתה.',
+    ask: 'שאלו שאלה', send: 'שליחת שאלה', pending: 'פותח את המקורות…',
+    text: 'מה כתוב במקור', commentary: 'מה מלמד המפרש', reflect: 'הרהור מעולם קטן',
+    sources: 'פתיחת מקורות', exact: 'לשון המקור בעברית', edition: 'מהדורה', license: 'רישיון',
+    empty: 'אפשר לשאול על הסיפור, על פסוק או על מצב שאתם מתמודדים איתו.',
+    noEvidence: 'אין די ראיות במקורות כדי לייחס את התשובה הזאת.',
+    restricted: 'כדי להשתמש בפיילוט, יש להתחבר בחשבון מנהל האתר.',
+    error: 'לא הצלחתי לקבל תשובה עם מקורות. השאלה עדיין כאן, ואפשר לנסות שוב.',
+    names: { avraham: 'אברהם', yosef: 'יוסף', moshe: 'משה', rambam: 'רמב״ם', ramchal: 'רמח״ל', rashi: 'רש״י' },
+  },
+};
+const LEVELS = Object.keys(COPY);
+const EMPTY = Object.freeze({ turns: [], draft: '', pending: null, error: null });
+
+export const pilotEntryLabel = (lang) => (COPY[lang] || COPY.en).entry;
+const roleFor = (id) => GROUPS.find(({ ids }) => ids.includes(id))?.role;
+export const pilotThreadKey = (id, parshaId, lang) =>
+  JSON.stringify([roleFor(id), id, parshaId || null, lang]);
+
+export function pilotState(state, { key, type, text, request, answer, error }) {
+  const thread = state[key] || EMPTY;
+  let next;
+  if (type === 'draft') next = { ...thread, draft: text };
+  else if (type === 'start' && !thread.pending) next = { ...thread, pending: { request, question: text }, draft: '', error: null };
+  else if (!thread.pending || thread.pending.request !== request) return state;
+  else if (type === 'reply') next = {
+    ...thread, pending: null,
+    turns: [...thread.turns, { question: thread.pending.question, answer }],
+  };
+  else if (type === 'fail') next = { ...thread, pending: null, error, draft: thread.draft || thread.pending.question };
+  else return state;
+  return { ...state, [key]: next };
+}
+
+export function safeSourceUrl(input) {
+  try {
+    const url = new URL(input);
+    return url.protocol === 'https:' && ['sefaria.org', 'www.sefaria.org'].includes(url.hostname)
+      && !url.username && !url.password && !url.port
+      ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function SourceDrawer({ sources, t }) {
+  if (!sources.length) return null;
+  return (
+    <details className="oks-sources">
+      <summary><BookOpen size={14} aria-hidden="true" /> {t.sources} ({sources.length})</summary>
+      {sources.map((s, index) => {
+        const url = safeSourceUrl(s.url);
+        return (
+          <article className="oks-source" key={s.id || index}>
+            {url
+              ? <a href={url} target="_blank" rel="noreferrer" dir="auto">{s.ref}</a>
+              : <strong dir="auto">{s.ref}</strong>}
+            {s.hebrew && <blockquote aria-label={t.exact} lang="he" dir="rtl">{s.hebrew}</blockquote>}
+            <div className="oks-edition" dir="auto">
+              {[s.work, s.version && t.edition + ': ' + s.version, s.license && t.license + ': ' + s.license].filter(Boolean).join(' · ')}
+            </div>
+          </article>
+        );
+      })}
+    </details>
+  );
+}
+
+export default function SefariaPilot({ catalog, initialPersona, initialRole, initialParshaId, initialLang, onClose }) {
+  const [personaId, setPersona] = useState(() => roleFor(initialPersona)
+    ? initialPersona : initialRole === 'mefaresh' ? 'rashi' : 'avraham');
+  const [lang, setLang] = useState(LEVELS.includes(initialLang) ? initialLang : 'en');
+  const [parshaId, setParshaId] = useState(() => catalog.parshiyot.some((p) => p.id === initialParshaId) ? initialParshaId : null);
+  const [threads, dispatch] = useReducer(pilotState, {});
+  const requestSequence = useRef(0);
+  const inFlight = useRef(new Set());
+  const scroll = useRef(null);
+  const mounted = useRef(false);
+  const t = COPY[lang];
+  const role = roleFor(personaId);
+  const key = pilotThreadKey(personaId, parshaId, lang);
+  const thread = threads[key] || EMPTY;
+  const personas = useMemo(() => Object.fromEntries(
+    [...catalog.characters, ...catalog.mefarshim].map((item) => [item.id, item])
+  ), [catalog]);
+  const active = personas[personaId];
+
+  useEffect(() => {
+    mounted.current = true;
+    return () => { mounted.current = false; };
+  }, []);
+
+  useEffect(() => {
+    if (scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight;
+  }, [key, thread.turns.length, thread.pending, thread.error]);
+
+  async function submit(event) {
+    event.preventDefault();
+    const question = thread.draft.trim();
+    if (!question || question.length > 1000 || inFlight.current.has(key)) return;
+    const request = ++requestSequence.current;
+    const history = thread.turns.slice(-4).map((turn) => ({ question: turn.question }));
+    inFlight.current.add(key);
+    dispatch({ key, type: 'start', text: question, request });
+    try {
+      const envelope = await base44.functions.invoke('olamKatanSourcePilot', { personaId, parshaId, lang, question, history });
+      const data = envelope?.data ?? envelope;
+      if (!['answered', 'no_evidence'].includes(data?.status)
+        || typeof data.explanation !== 'string'
+        || typeof data.reflection !== 'string'
+        || !Array.isArray(data.sources)) throw new Error('Invalid sourced reply');
+      if (mounted.current) dispatch({ key, type: 'reply', request, answer: data });
+    } catch (e) {
+      const code = Number(e?.response?.status ?? e?.status ?? e?.statusCode);
+      if (mounted.current) dispatch({ key, type: 'fail', request, error: [401, 403].includes(code) ? 'restricted' : 'error' });
+    } finally {
+      inFlight.current.delete(key);
+    }
+  }
+
+  return (
+    <section className="oks-pilot" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'} aria-label={t.badge}>
+      <style>{styles}</style>
+      <header className="oks-top">
+        <div>
+          <div className="oks-badge"><BookOpen size={15} aria-hidden="true" /> {t.badge}</div>
+          <p>{t.note}</p>
+        </div>
+        <button className="oks-quiet" type="button" onClick={onClose}>{t.close}</button>
+      </header>
+
+      <div className="oks-voices">
+        {GROUPS.map(({ role: group, ids }) => (
+          <fieldset key={group}>
+            <legend>{t[group]}</legend>
+            <div className="oks-roster">
+              {ids.map((id) => (
+                <button type="button" key={id} aria-pressed={personaId === id} onClick={() => setPersona(id)}>
+                  {t.names[id]}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+      </div>
+
+      <div className="oks-context">
+        <label>{t.context}
+          <select value={parshaId || ''} onChange={(e) => setParshaId(Number(e.target.value) || null)}>
+            <option value="">{t.all}</option>
+            {catalog.parshiyot.map((p) => <option key={p.id} value={p.id}>{lang === 'he' ? p.hebrew || p.name : p.name}</option>)}
+          </select>
+        </label>
+        <label>{t.language}
+          <select value={lang} onChange={(e) => setLang(e.target.value)}>
+            <option value="en">English</option><option value="es">Español</option><option value="he">עברית</option>
+          </select>
+        </label>
+      </div>
+
+      <div className="oks-speaker">
+        {active?.portraitUrl
+          ? <img src={active.portraitUrl} alt="" width="44" height="44" />
+          : <UserRound size={38} aria-hidden="true" />}
+        <div>
+          <div className="oks-speaker-kicker">{t.title} · {t[role]}</div>
+          <h2>{t.names[personaId]}</h2>
+        </div>
+      </div>
+
+      <div className="oks-transcript" ref={scroll} role="log" aria-live="polite" aria-label={t.names[personaId]}>
+        {!thread.turns.length && !thread.pending && <p className="oks-empty">{t.empty}</p>}
+        {thread.turns.map(({ question, answer }, index) => (
+          <div key={index} className="oks-turn">
+            <p className="oks-question" dir="auto">{question}</p>
+            <div className="oks-answer">
+              {answer.status === 'no_evidence' && <p className="oks-insufficient">{t.noEvidence}</p>}
+              {answer.explanation && <><h3>{role === 'mefaresh' ? t.commentary : t.text}</h3><p dir="auto">{answer.explanation}</p></>}
+              {answer.reflection && <><h3>{t.reflect}</h3><p dir="auto">{answer.reflection}</p></>}
+              <SourceDrawer sources={answer.sources} t={t} />
+            </div>
+          </div>
+        ))}
+        {thread.pending && (
+          <div className="oks-turn">
+            <p className="oks-question" dir="auto">{thread.pending.question}</p>
+            <p className="oks-empty">{t.pending}</p>
+          </div>
+        )}
+        {thread.error && <p role="alert" className="oks-error">{t[thread.error]}</p>}
+      </div>
+
+      <form className="oks-form" onSubmit={submit}>
+        <textarea aria-label={t.ask} placeholder={t.ask} maxLength={1000} rows={2}
+          value={thread.draft} onChange={(e) => dispatch({ key, type: 'draft', text: e.target.value })} dir="auto" />
+        <button type="submit" aria-label={t.send} disabled={!thread.draft.trim() || !!thread.pending}>
+          <Send size={17} aria-hidden="true" />
+        </button>
+      </form>
+      <p className="oks-auth-note">{t.authNote}</p>
+    </section>
+  );
+}
