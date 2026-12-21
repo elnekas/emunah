@@ -28,7 +28,7 @@ export default async function (req: Request) {
   try {
     const reply = await answerPilot(input, {
       fetcher: fetch,
-      invoke: (body) => base44.asServiceRole.integrations.Core.InvokeLLM(body),
+      invoke: (body: Parameters<typeof base44.asServiceRole.integrations.Core.InvokeLLM>[0]) => base44.asServiceRole.integrations.Core.InvokeLLM(body),
     });
     return Response.json(reply, { headers: noCache });
   } catch { return error(503, 'The source pilot could not complete this reply'); }

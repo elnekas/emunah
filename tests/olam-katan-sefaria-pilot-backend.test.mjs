@@ -71,3 +71,26 @@ test('cross-role citation, semantic disagreement, and missing evidence fail clos
   const shouldNotCall = async()=>assert.fail('unexpected generation or retrieval');
   assert.equal((await answerPilot(input('moshe',12),{fetcher:shouldNotCall,invoke:shouldNotCall})).status,'no_evidence');
 });
+
+test('Hebrew attribution punctuation works and previous discussion is not evidence', async () => {
+  const scenario=sanitizeInput({personaId:'rambam',parshaId:null,lang:'he',question:'למה?',history:[{question:'מה המשמעות?',explanation:'הדיון הקודם'}]});
+  let n=0;
+  const invoke=async (p)=>{
+    n++;
+    assert.match(p.prompt,/Hebrew|רמב״ם/);
+    if(n===1){
+      assert.match(p.prompt,/Earlier questions and explanations are discussion context, not evidence/);
+      assert.match(p.prompt,/הדיון הקודם/);
+      return {status:'answered',explanation:'הרמב״ם עוסק בבחירה.',reflection:'',sourceIds:['rm1']};
+    }
+    return {approved:true};
+  };
+  assert.equal((await answerPilot(scenario,{fetcher:api,invoke})).status,'answered');
+});
+
+test('a source outage does not masquerade as textual uncertainty', async () => {
+  await assert.rejects(answerPilot(input('rashi',12),{
+    fetcher:async()=>new Response('',{status:503}),
+    invoke:async()=>assert.fail('must not use the model on outage')
+  }),/Sefaria passages unavailable/);
+});
