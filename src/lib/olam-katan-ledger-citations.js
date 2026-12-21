@@ -33,10 +33,15 @@ export function parseLedgerSources(doc) {
 }
 export function loadLedgerSources() {
   if(!ledgerPromise) {
-    ledgerPromise=fetch(LEDGER_PATH,{signal:AbortSignal.timeout(1800)}).then(r=>{ if(!r.ok)throw new Error('Ledger not available');return r.json(); }).then(parseLedgerSources).catch(()=>{
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),1800);
+    ledgerPromise=Promise.resolve().then(()=>fetch(LEDGER_PATH,{signal:controller.signal})).then(r=>{
+      if(!r.ok)throw new Error('Ledger not available');
+      return r.json();
+    }).then(parseLedgerSources).catch(()=>{
       ledgerPromise=null;
       return [];
-    });
+    }).finally(()=>clearTimeout(timeout));
   }
   return ledgerPromise;
 }
