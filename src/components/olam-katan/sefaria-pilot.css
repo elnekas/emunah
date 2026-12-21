@@ -55,6 +55,8 @@
 .oks-sources summary svg { display: inline; vertical-align: middle; }
 .oks-source { border-inline-start: 2px solid #8f714c; padding-inline-start: .6rem; margin-block: .6rem; }
 .oks-source a { color: #f9d58b; text-decoration: underline; }
+.oks-provenance { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .45rem; margin-block-end: .25rem; color: var(--oks-muted); font-size: .7rem; line-height: 1.35; }
+.oks-kind { border: 1px solid #745f64; border-radius: 1rem; padding: .1rem .4rem; color: var(--oks-gold); background: #35304a; font-weight: 650; }
 .oks-source blockquote { margin: .3rem 0; color: #faeee2; }
 .oks-edition { font-size: .7rem; color: var(--oks-muted); }
 .oks-error { color: #ffdca1; margin: .4rem; font-size: .85rem; }
