@@ -21,7 +21,7 @@ test('character evidence is a verse and the actual distinct anchored commentator
 });
 test('early appearance and exact cutoff across all books; related commentary cannot evade cutoff',async()=>{
  const o={fetcher:async()=>obj([]),offlineFind:noOffline};
- for(const [p,parsha,ref,ok] of [['avraham',2,'Genesis 11:26',true],['avraham',1,'Genesis 11:26',false],['yosef',7,'Genesis 30:24',true],['yosef',6,'Genesis 30:24',false],['yosef',8,'Genesis 33:2',true],['yosef',8,'Genesis 33:7',true],['moshe',13,'Exodus 6:1',true],['moshe',13,'Exodus 6:2',false],['avraham',12,'Genesis 50:19',false],['moshe',53,'Deuteronomy 34:2',false]])assert.equal((await discoverSources({personaId:p,parshaId:parsha,refs:[ref] },o)).length>0,ok,ref);
+ for(const [p,parsha,ref,ok] of [['avraham',2,'Genesis 11:26',true],['avraham',1,'Genesis 11:26',false],['yosef',7,'Genesis 30:24',true],['yosef',6,'Genesis 30:24',false],['yosef',8,'Genesis 33:2',true],['yosef',8,'Genesis 33:7',true],['moshe',13,'Exodus 6:1',true],['moshe',13,'Exodus 6:2',false],['avraham',12,'Genesis 50:19',false],['moshe',53,'Deuteronomy 34:2',false],['moshe',53,'Deuteronomy 34:8',false],['moshe',54,'Deuteronomy 34:12',true]])assert.equal((await discoverSources({personaId:p,parshaId:parsha,refs:[ref] },o)).length>0,ok,ref);
  assert.deepEqual(await discoverSources({personaId:'yosef',parshaId:9,refs:['Rashi on Genesis 42:9:1','Psalms 1:1']},o),[]);
 });
 test('offline fallback retains exact same author gate, not raw remote questions; accepts only a canonical segment',async()=>{

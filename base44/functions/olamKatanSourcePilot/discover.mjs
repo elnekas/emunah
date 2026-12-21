@@ -33,7 +33,7 @@ function inArc(persona,ref,parshaId) {
  const [bk,cs]=ref.split(' '),[c,v]=cs.split(':').map(Number), n=nOf(c,v);
  if(persona==='avraham')return bk==='Genesis' && [[11026,11032],[12001,14024],[15001,25011]].some(([a,b])=>n>=a&&n<=b) && !(c===14 && v<=12);
  if(persona==='yosef')return bk==='Genesis' && ((c===30&&(v===23||v===24))||(c===33&&(v===2||v===7))||(c===37&&v>=2)||c>=39&&c<=50);
- if(persona==='moshe')return bk!=='Genesis'&&(bk!=='Exodus'||c>=2) && (bk!=='Deuteronomy'||c<34||v<=7);
+ if(persona==='moshe')return bk!=='Genesis'&&(bk!=='Exodus'||c>=2);
  return false;
 }
 const baseOf=(work,parts)=>BOOKS.includes(work)?work+' '+parts.slice(0,2).join(':'):null;
@@ -51,7 +51,7 @@ function admit(personaId,parshaId,r,source,path=null) {
  if(!row || (path!==null&&path!==row.path))return null;
  const story=isStory(personaId);
  if(story ? !(row.p==='torah'&&inArc(personaId,r,parshaId)) : row.p!==personaId)return null;
- return {ref:r,slug:slug(r),work:row.work,personaId,kind:story?'torah':personaId==='rashi'?'commentary':'work',author:OWNERS[personaId]||null,baseRef:story?r:row.p==='rashi'&&BOOKS.includes(row.work.slice(9))?row.work.slice(9)+' '+row.parts.slice(0,2).join(':'):null,source};
+ return {ref:r,slug:slug(r),work:row.work,personaId,kind:story?'torah':personaId==='rashi'?'commentary':'work',author:OWNERS[personaId]||null,baseRef:story?r:row.p==='rashi'&&BOOKS.includes(row.work.slice(9))?row.work.slice(9)+' '+row.parts.slice(0,2).join(':'):null,source,...(personaId==='moshe'&&/^Deuteronomy 34:(8|9|10|11|12)$/.test(r)?{narratorContext:true}:{})};
 }
 async function readJSON(fetcher,url,opts) {
  const response=await fetcher(url,{headers:{accept:'application/json',...(opts?.method==='POST'?{'Content-Type':'application/json'}:{})},redirect:'error',signal:AbortSignal.timeout(5600),...opts});
