@@ -2,7 +2,12 @@ const ID = /^[a-z0-9][a-z0-9-]{3,59}$/;
 const SAFE_LICENSES = new Set(['Public Domain','CC0','CC-BY-SA']);
 const KINDS = new Set(['torah','commentary','work']);
 const CHARACTER_IDS=new Set(['avraham','yosef','moshe']);
-const LEDGER_PATH='/olam-katan/ledger-source-citations.json';
+const LEDGER_PATHS=[
+  '/olam-katan/ledger-source-citations.json',
+  '/olam-katan/ledger-source-citations-ancestral.json',
+  '/olam-katan/ledger-source-citations-moshe.json',
+  '/olam-katan/ledger-source-citations-teachers.json',
+];
 const CAP=6;
 const MAX_HEBREW_CHARS_PER_TURN=6500;
 let ledgerPromise = null;
@@ -31,17 +36,44 @@ export function parseLedgerSources(doc) {
   }
   return out;
 }
+export function mergeLedgerSources(documents) {
+  // Stable IDs from earlier shelves win so existing chat annotations stay valid.
+  const byId=new Map();
+  const byExact=new Map();
+  for(const document of documents) for(const s of parseLedgerSources(document)) {
+    if(byId.has(s.id)) continue;
+    const key=JSON.stringify([s.ref,s.version,s.hebrew]);
+    const old=byExact.get(key);
+    if(old) {
+      old.personaIds=[...new Set([...old.personaIds,...s.personaIds])];
+      old.parshaIds=[...new Set([...old.parshaIds,...s.parshaIds])];
+      old.keywords=[...new Set([...(old.keywords??[]),...(s.keywords??[])])];
+      byId.set(s.id,old);
+      continue;
+    }
+    const row={...s};
+    byId.set(s.id,row);
+    byExact.set(key,row);
+  }
+  return [...byExact.values()];
+}
+
+async function readShelf(path) {
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),1800);
+  try {
+    const r=await fetch(path,{signal:controller.signal});
+    return r.ok?await r.json():null;
+  } catch { return null; }
+  finally { clearTimeout(timer); }
+}
 export function loadLedgerSources() {
   if(!ledgerPromise) {
-    const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),1800);
-    ledgerPromise=Promise.resolve().then(()=>fetch(LEDGER_PATH,{signal:controller.signal})).then(r=>{
-      if(!r.ok)throw new Error('Ledger not available');
-      return r.json();
-    }).then(parseLedgerSources).catch(()=>{
-      ledgerPromise=null;
-      return [];
-    }).finally(()=>clearTimeout(timeout));
+    ledgerPromise=Promise.all(LEDGER_PATHS.map(readShelf)).then(documents=>{
+      const shelf=mergeLedgerSources(documents);
+      if(!shelf.length)ledgerPromise=null;
+      return shelf;
+    });
   }
   return ledgerPromise;
 }

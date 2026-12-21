@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {
   parseLedgerSources, ledgerForPersona, selectLedgerSources, wrapLedgerCitationTurn,
-  offeredLedgerIds, readLedgerCitationReply, annotateLedgerMessages,
+  offeredLedgerIds, readLedgerCitationReply, annotateLedgerMessages, mergeLedgerSources,
 } from '../src/lib/olam-katan-ledger-citations.js';
 import {buildGroundingPayload, extractDisplayMessage, loadDialogueCatalog, resolveMefaresh} from '../src/lib/olam-katan-dialogue.js';
 const catalog=JSON.parse(readFileSync(new URL('../public/olam-katan/dialogue-catalog.json',import.meta.url)));
@@ -75,7 +75,11 @@ test('local profile load offers six voices without per-turn asset or Sefaria req
   try{
     const c=await loadDialogueCatalog();
     assert.equal(await loadDialogueCatalog(),c);
-    assert.deepEqual(seen.sort(),['/olam-katan/dialogue-catalog.json','/olam-katan/ledger-source-citations.json']);
+    assert.deepEqual(seen.sort(),[
+      '/olam-katan/dialogue-catalog.json','/olam-katan/ledger-source-citations-ancestral.json',
+      '/olam-katan/ledger-source-citations-moshe.json','/olam-katan/ledger-source-citations-teachers.json',
+      '/olam-katan/ledger-source-citations.json',
+    ]);
     for(const id of ['rambam','rashi','ramchal']){
       const p=resolveMefaresh(c,id);
       assert.ok(p?.citationShelf?.length,id);
@@ -85,6 +89,16 @@ test('local profile load offers six voices without per-turn asset or Sefaria req
     const rashi=resolveMefaresh(c,'rashi');
     const rows=selectLedgerSources(ledger,{figure:rashi,mode:'mefaresh',question:'Why does the Torah describe gossip as walking?'});
     assert.equal(rows[0].ref,'Rashi on Leviticus 19:16:1');
-    assert.equal(seen.length,2);
+    assert.equal(seen.length,5);
   }finally{globalThis.fetch=before;}
+});
+
+test('independent shelves merge shared passages without changing existing citation IDs',()=>{
+  const base=ledger.find(s=>s.id==='avraham-departure');
+  const extra={...base,id:'another-departure-id',personaIds:['yosef'],parshaIds:[5],keywords:['cross reference']};
+  const result=mergeLedgerSources([{version:1,entries:[base]},{version:1,entries:[extra]}]);
+  assert.equal(result.length,1);
+  assert.equal(result[0].id,base.id);
+  assert.deepEqual(result[0].personaIds,[...base.personaIds,'yosef']);
+  assert.ok(result[0].keywords.includes('cross reference'));
 });
