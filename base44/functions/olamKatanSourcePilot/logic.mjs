@@ -68,7 +68,8 @@ export async function lookup(s, fetcher) {
   else {
     if (s.personaId === 'rambam') request.searchParams.append('version','hebrew|Wikisource Mishneh Torah');
     if (s.personaId === 'rambam') request.searchParams.append('version','hebrew|Wikisource Mishneh Torah - Hebrew');
-    request.searchParams.append('version','all');
+    request.searchParams.append('version','hebrew');
+    if (s.personaId === 'ramchal' || s.personaId === 'rambam') request.searchParams.append('version','hebrew|all');
   }
   request.searchParams.set('return_format','text_only');
   request.searchParams.set('fill_in_missing_segments','0');
