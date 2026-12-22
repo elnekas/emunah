@@ -1,0 +1,50 @@
+# Olam Katan animation — recovery and continuation handoff
+
+**Status: 22 December 2026, 13:42 Jerusalem.** This is a reproducible work register for Emunah contributors, not a claim that the animation is deployed. Start at [COORDINATION.md](../COORDINATION.md). The native [Olam Katan](https://ani-mamin.base44.app/olam-katan/index.html) is the only current Atlas implementation.
+
+## Product requirements
+
+- Animate the characters on the actual existing 3D parsha/aliyah stages, adapting scenery/props only where choreography needs it. The earlier video capture is a prototype, not the intended experience.
+- Keep the Adam → Olam → stage/character zooms, illustrated Reader, Insights and original character chat. User can tap actual artwork. Keep the camera, click targets and navigation; don't add another standalone Atlas or overlay video.
+- Preserve native visual style (rounded 3/4 isometric artwork, canonically appropriate costume, stable feet/pivots, full bodies, no floating head tags). Flat usable props are fine. Walk/idle/gestures/sit/sleep or riding and scene-specific actions as appropriate.
+- All narration follows sourced Torah narrative, with any interpretive material separately sourced. Use Hashem; do not invent dialogue or commentary. Spoken narration EN/ES (KittenTTS 2 Pico) and HE (BlueV3); prebaked audio is the timing controller, not frame counts. Pause, scrub, replay and language switch must preserve the correct beat. Preserve the existing ambience/music setting and mobile layout.
+- Keep separate counts for actor costume variants, persons, props, and mefarshim. Existing sprites: **36/36 original native costume variants, 38 packed atlases/303 frames including camel and sheaf props**. 618/618 native actor placement resolutions across 378 aliyah states verified in offline checks. 2,619 texture/anchor/action checks in the initial pack. Levi, Gad and Asher gait still need polish; Dan walk refinement produced separately and needs integration recheck. 33 Reader entries lack dedicated art (including composite entries); backlog distinguishes them and commentators. Don't regenerate existing sprites or pretend all 54 portions are choreographed.
+- Independent review before release. Real iPhone interaction and audio playback are still outstanding. No public animation release yet.
+
+## Current production baseline (do not overwrite)
+
+Main Base44 app: Emunah / Ani Mamin. Published [main](https://ani-mamin.base44.app) at checkpoint `6b2a60c6fc9204138df17519`, commit `2a88a4604034ac07b99f9d09a646551ac1a117a5`, 13:37 Jerusalem. The new weekly entry uses browser civil date and Israel/Diaspora setting, preserves explicit links, handles holidays and doubled portions. 125 tests and build passed; exact public runtime assets verified; public entry resolves Vayechi this week. It is separate from animation. Native chat citation fixes and the existing Emunah Watch production data must remain intact.
+
+Working branch: **Base44 `olam-native-stage-animation`**, created from that exact checkpoint. It is private and not merged. Scope Vayeshev first (parsha 9, first aliyah stage, Genesis 37:5–8); public baseline deep link: https://ani-mamin.base44.app/olam-katan/index.html?inside=1&entry=parsha%3A9 . Native floor/scenery remain; replace young Yosef's existing in-scene cutout rather than displaying a separate demo. Existing Three runtime entry files are `public/olam-katan/runtime/open.js`, `part-6NYE7JF7.js`, `part-4MVUQFOT.js`. Avoid modifying generated chunks broadly: check exact original hash/anchor, add a small explicit adapter and protect original rendering when no animation is active.
+
+## Pilot media transfer — completed, private staging only
+
+The media-only ZIP was uploaded to the app media library with user approval. Public course asset: [Olam-Katan-Vayeshev-media.zip](https://media.base44.com/files/public/6a538c6ad7d66ed159a69707/25374b72acfd8fd705ae67dfab671742_Olam-Katan-Vayeshev-media.zip).
+
+- Archive 795,108 bytes; SHA256 `ab23b2b51c97d667894caf6309bb04b588c9f62815b681a50160264f8bdfb668`.
+- Exactly five files below; ZIP CRC, SHA, size, safe regular-file paths and signatures verified. Extracted into **private working branch** at `public/olam-katan/assets/animation/vayeshev/`, not yet wired to main. A contributor should check whether these files already exist and match before importing again; do not duplicate the media asset.
+
+| Relative filename | bytes | SHA-256 |
+|---|---:|---|
+| yosef-coat.webp | 76600 | 023f87e6c83734ee39759ad6c7f3a7b70ff06d0452194f84dd3e0fb59db495b6 |
+| dream-sheaf.webp | 137712 | c5e742e3785cf63002f9c3e759b5a5df6bca3cc575e7d8e17b7305f1bb37fcc7 |
+| audio/en-pilot-narration.mp3 | 167372 | 7bd9e10107096aff529e22381037481cf675fcfedd6e5148d8d011dc0cbc979f |
+| audio/es-pilot-narration.mp3 | 205964 | 8f0e23eb9d34230265a9d220e72ba5dd0a9e81444fdee8135592b469aaa100fc |
+| audio/he-pilot-narration.mp3 | 206828 | af537d1b40af5f79c12335b4a84c6770fb214bc4abb9b835cba009fc4e1787b3 |
+
+Narration pilot lengths EN 13.87s, ES 17.07s, HE ~17.14s; all existing MP3s contain audio. Subject: dream sheaves rising and bowing, not a historical scene in a field outside the dream. English video demo decoded AAC at -16.4 LUFS and was delivered separately as an MP4; standalone MP3s and stereo version also delivered after iPhone playback appeared silent. Do not mistake the silent full-cast motion rehearsal for a narrated scene.
+
+## Build and verification workflow
+
+1. Check branch current head and `git status --short`; preserve unrelated newer changes, including weekly landing. Check exact changed paths. Use one writer and publisher; do not export sign-in tokens, credentials or private links.
+2. Complete the native renderer adapter, choreography/timing manifest, and visible in-stage play/pause/seek controller. Native Vayeshev stage has Yaakov and young Yosef's coat, existing scenery; do not blend dream props into non-dream scenes at other aliyot. Verify integration uses only native scene graph and actual sprite atlases. Release assets, code, and tests together or not at all. The code patch is being assembled separately and is not yet applied as of this handoff.
+3. Execute `node --test tests/*.test.mjs` and `npm run build` against a scratch copy of the branch before integrating exact files. Check sprite atlas bounds/alpha/feet, actual Three constructor, per-language audio timing, stage exit/reset, no fetch every frame, and all native entry/zoom/Reader/chat regression tests.
+4. Open ordinary Base44 editor preview for the branch. No signed preview link or account credential export. If preview cannot be independently tested, mark it pending; don't claim released. Owner test on iPhone: enter Vayeshev; play EN, ES and HE; pause mid-bow; tap Yosef; open and close Insights; resume; scrub back; verify stable feet, no narration drift, camera/scene stability, and that selecting another stage resets/cleans up the animation. Test Reader fallback and explicit parsha/character routes. Branch preview is not production.
+5. After authorized release verify current main merge diff against latest main and public actual playback; update this handoff with checkpoint, commit, exact scene coverage and what's left. If unavailable, preserve working branch and notes; choose another independent task instead of rolling back unrelated work.
+
+## Recovery and next steps
+
+- Native-stage adapter/cue team is working now. Next handoff should include exact file list, script command, keys/timestep and test result. No more standalone movie design.
+- Complete Vayeshev in-world pilot first, then scene-by-scene cover the rest of the actual aliyot; prioritize current weekly parsha once pilot is verified. Continue missing art separately by claim. Do not mark a scene complete merely from having actors.
+- Broader cast-pack (38 atlases) is offline/packaged, and task owner should archive actual reusable textures and manifests in Git or a stable approved project asset store before wider rollout. Keep source and media provenance, rights and audio model attribution. The five-file pilot archive is independently recoverable now.
+- The existing weekly-entry feature is already live. No changes to chat/local corpus or other courses are needed for this animation lane.
