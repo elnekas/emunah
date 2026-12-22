@@ -1,0 +1,11 @@
+{
+  "nativeBaseline": "e4617df2e02b744315af78e72cfcd1d8b1beaa118f86e7e1751ccb132aef60fa",
+  "nativePatched": "132b9431b6a36428403ddfbf9036cdda56c7a37af1d9bfa60b7c284829af90e3",
+  "newFiles": {
+    "public/olam-katan/assets/animation/vayeshev/manifest.json": "b75d9068e6de12a7f5bb77447278af908b297d7889f6e43fb009291d378a87e4",
+    "public/olam-katan/runtime/native-sprite-binder.js": "377cc68ebb022e4d26eb1d47522463eead9aa4f3f72cce6dae96998351a48699",
+    "public/olam-katan/runtime/native-sprite-stage.js": "2d001937a5f399a7b588fb134eaf4121d19431ea7c6bbd9bad61e11bb193813f",
+    "public/olam-katan/runtime/native-vayeshev-director.js": "3ef035b5575bea5db81a97814e07ec483970631705f9f1972faa7b93e9149b90"
+  },
+  "guardedInstaller": "ed4fa6454249d0c1b05144b3fec0362012b2241d28ae8503ef819e9976a68176"
+}

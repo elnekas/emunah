@@ -1,0 +1,27 @@
+{
+  "file": "Olam-Katan-Vayeshev-media.zip",
+  "bytes": 795108,
+  "sha256": "ab23b2b51c97d667894caf6309bb04b588c9f62815b681a50160264f8bdfb668",
+  "files": {
+    "yosef-coat.webp": {
+      "bytes": 76600,
+      "sha256": "023f87e6c83734ee39759ad6c7f3a7b70ff06d0452194f84dd3e0fb59db495b6"
+    },
+    "dream-sheaf.webp": {
+      "bytes": 137712,
+      "sha256": "c5e742e3785cf63002f9c3e759b5a5df6bca3cc575e7d8e17b7305f1bb37fcc7"
+    },
+    "audio/en-pilot-narration.mp3": {
+      "bytes": 167372,
+      "sha256": "7bd9e10107096aff529e22381037481cf675fcfedd6e5148d8d011dc0cbc979f"
+    },
+    "audio/es-pilot-narration.mp3": {
+      "bytes": 205964,
+      "sha256": "8f0e23eb9d34230265a9d220e72ba5dd0a9e81444fdee8135592b469aaa100fc"
+    },
+    "audio/he-pilot-narration.mp3": {
+      "bytes": 206828,
+      "sha256": "af537d1b40af5f79c12335b4a84c6770fb214bc4abb9b835cba009fc4e1787b3"
+    }
+  }
+}
