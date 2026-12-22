@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+<title id="title">Returning to reliable care</title>
+<desc id="desc">An open pasture and a stocked stable are connected by an open path. A horse can wander; the return path leads back to food prepared in the stable.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#edddbd"/></linearGradient>
+ <linearGradient id="field" x2="0" y2="1"><stop stop-color="#c8d1a7"/><stop offset="1" stop-color="#a4ad83"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#dfb580"/><stop offset="1" stop-color="#a56e49"/></linearGradient>
+ <marker id="go" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path fill="#9f916c" d="M0 0 10 5 0 10z"/></marker>
+ <marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path fill="#a67b3c" d="M0 0 10 5 0 10z"/></marker>
+</defs>
+<rect x="4" y="4" width="412" height="292" rx="22" fill="url(#paper)" stroke="#c9ae85"/>
+<circle cx="73" cy="49" r="19" fill="#e0bd73" opacity=".82"/>
+<path d="M15 143Q49 119 87 127t77 13q39-10 67-27t82 13q49-8 92 3v137H15z" fill="url(#field)" stroke="#9ca684" stroke-width=".8"/>
+<path d="M15 187Q91 154 168 180t144 11q54-17 93-1v76H15z" fill="#afbc93" opacity=".66"/>
+<path d="M285 199c-58 45-128 48-190 11" fill="none" stroke="#f8f0d8" stroke-width="19" stroke-linecap="round"/>
+<path d="M96 210c50 31 122 37 191-8" fill="none" stroke="#a67b3c" stroke-width="5.5" stroke-linecap="round" marker-end="url(#back)"/>
+<path d="M291 172C230 139 163 138 112 157" fill="none" stroke="#fbf2d9" stroke-width="15" stroke-linecap="round"/>
+<path d="M291 172C230 139 163 138 112 157" fill="none" stroke="#9f916c" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#go)"/>
+<!-- Open stable, with hay visible and no gate closing the doorway. -->
+<g stroke="#765038" stroke-width="2.2" stroke-linejoin="round">
+ <path fill="#d8aa74" d="M260 100l59-46 63 46v76H260z"/>
+ <path fill="#7f6750" d="M251 102l68-54 72 54-11 8-61-45-59 45z"/>
+ <path fill="url(#wood)" d="M267 110h106v65H267z"/>
+ <path fill="#715a40" d="M296 123q21-11 43 0v52h-43z"/>
+ <path d="M272 123h24m43 0h28m-95 16h24m43 0h28m-95 16h24m43 0h28" stroke="#a77b55" fill="none"/>
+ <path d="M296 174h43" stroke="#f1d6ae" stroke-width="2"/>
+ <path d="M310 158q8-10 17-2l7 12h-33z" fill="#dfba59" stroke="#a58038"/>
+ <path d="M306 165l18-7m-12 8 19-1m-19-8 4 10m8-9 5 11" stroke="#f7d988" stroke-width="1.5" fill="none"/>
+ <path d="M337 182h35m-29-13v24m24-24v24m-23-5h29" fill="none" stroke="#99704d" stroke-linecap="round"/>
+</g>
+<!-- Full-body horse, side-on walking stance. -->
+<g transform="translate(28 87)" stroke="#754c35" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M38 52q-10 10-21 13l-3 22q-2 4-8 3l4-29q8-18 23-22" fill="#8e6040"/>
+ <path d="M36 68l-9 34h8l14-29m36-5 13 30h8L94 65" fill="#936442"/>
+ <path d="M36 35q18-12 41-2 10-10 15-21l11-9 14 2 12 16-3 8-18-1-9 29q-3 20-23 24-22 4-40-4Q21 62 36 35z" fill="url(#wood)"/>
+ <path d="M92 16q-5 3-12 19l12 9m4-25-3-12 8 4m5-3 4-7 3 8" fill="#9d6f4a"/>
+ <path d="M46 75l-4 30 10 0 12-28M87 75l-1 29h9l6-32" fill="#ce986a"/>
+ <path d="M43 103h10m33 0h9" stroke="#6d5749" stroke-width="3"/>
+ <circle cx="114" cy="20" r="1.7" fill="#46382f" stroke="none"/>
+ <path d="M119 28h8m-79 12q16-6 30 2" fill="none" stroke="#ebc898" stroke-width="1.5"/>
+</g>
+<g stroke="#87976e" stroke-width="1.5" fill="none" stroke-linecap="round">
+ <path d="M33 249l-1-11m1 8 6-9m-6 7-7-5M164 254l-2-13m2 10 7-7m-5 7-7-4M380 233l1-12m0 9 7-6m-7 4-6-6M175 120l-2-8m2 6 4-5"/>
+</g>
+</svg>

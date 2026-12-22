@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+<title id="title">More than one way to meet a genuine need</title>
+<desc id="desc">Two starting points, rest and connection, have paths to concrete options: coffee with friends, time in a park, or reading. Connection is not presented as interchangeable with being alone.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#ecdabb"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#cbd3a5"/><stop offset="1" stop-color="#9aac86"/></linearGradient>
+ <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#aa8242" d="M0 0l10 5-10 5z"/></marker>
+ <marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#748997" d="M0 0l10 5-10 5z"/></marker>
+</defs>
+<rect x="4" y="4" width="412" height="292" rx="22" fill="url(#paper)" stroke="#c9ad82"/>
+<path d="M17 188q46-20 98-3t100-12 102 9q47-7 86 5v86H17z" fill="url(#green)" opacity=".7"/>
+<!-- Two needs, represented by an open sunlit window and conversation. -->
+<g transform="translate(124 22)" stroke="#8a6846" stroke-width="2.2" stroke-linejoin="round">
+ <path d="M0 6h59v51H0z" fill="#d0b48f"/>
+ <path d="M7 12h45v39H7z" fill="#f3ddb3"/>
+ <circle cx="37" cy="23" r="8" stroke="none" fill="#d5aa5a"/>
+ <path d="M7 42q11-12 23-2t22-4v15H7z" fill="#a7b38a" stroke="none"/>
+ <path d="M7 12v39m45-39v39M29 12v39M7 32h45" fill="none"/>
+ <path d="M1 5l-18 8v38l18 5m57-51 18 8v38l-18 5" fill="#f1e2c5"/>
+ <path d="M-17 55v5m93-5v5" fill="none"/>
+</g>
+<g transform="translate(291 30)" stroke="#795d46" stroke-width="2" stroke-linejoin="round">
+ <path d="M-9 49q0-22 17-22t17 22z" fill="#daa96b"/>
+ <path d="M21 49q0-22 16-22t18 22z" fill="#93a9b1"/>
+ <circle cx="8" cy="17" r="10" fill="#e4b68b"/>
+ <circle cx="38" cy="17" r="10" fill="#e4b68b"/>
+ <path d="M2 10q5-9 14 0m16-3q7-7 15 2" stroke="#86654b" stroke-width="3.5" fill="none"/>
+ <path d="M12-7q11-5 23 0v8L25 6l1-5H12z" fill="#fff2d6" stroke="#a18563" stroke-width="1.2"/>
+</g>
+<!-- Multiple ways to take a break, with connection as a separate path. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M153 91C151 111 88 106 74 165M153 91q5 45 54 74M153 91c8 26 111 24 174 74" stroke="#fdf3df" stroke-width="12"/>
+ <path d="M153 91C151 111 88 106 74 165M153 91q5 45 54 74M153 91c8 26 111 24 174 74" stroke="#aa8242" stroke-width="3.6" marker-end="url(#gold)"/>
+ <path d="M311 87C286 118 158 116 84 163" stroke="#fdf3df" stroke-width="10"/>
+ <path d="M311 87C286 118 158 116 84 163" stroke="#748997" stroke-width="3.6" marker-end="url(#blue)"/>
+</g>
+<!-- Cafe scene: face-to-face conversation. -->
+<g transform="translate(28 178)" stroke="#77583f" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M0 70h96" stroke="#947c5b" stroke-width="1.4"/>
+ <path d="M12 41v28m73-28v28" fill="none"/>
+ <path d="M3 45h17v6H3m65-6h20v6H68" fill="#b48a5c"/>
+ <circle cx="17" cy="12" r="8" fill="#e6b88f"/>
+ <circle cx="76" cy="12" r="8" fill="#e6b88f"/>
+ <path d="M13 5q5-5 11 2m46-1q7-5 14 1" stroke="#825d48" stroke-width="3" fill="none"/>
+ <path d="M9 42l-1-13q2-10 13-9l10 15-9 5 8 23H19l-7-19" fill="#a6a67b"/>
+ <path d="M82 42l1-13q-2-10-13-9L60 35l9 5-8 23h11l7-19" fill="#c78a66"/>
+ <path d="M24 31l11 3m34-3-11 3" fill="none"/>
+ <path d="M32 41h30m-15 0v28m-10 0h20" stroke-width="3" fill="none"/>
+ <path d="M36 31h8v10h-8zM51 31h8v10h-8z" fill="#f6e3c6"/>
+</g>
+<!-- Park scene. -->
+<g transform="translate(164 176)" stroke="#785f43" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M77 71h-82" stroke="#947c5b" stroke-width="1.4"/>
+ <path d="M17 60V19m0 18-11-8m11 5 12-9" stroke="#987049" stroke-width="4" fill="none"/>
+ <path d="M4 37q-16-2-13-14 3-9 13-10Q5-3 17-1q15-1 17 14 13 1 15 12 3 9-12 12z" fill="#94aa78" stroke="#83966f"/>
+ <path d="M29 42h50v10H29zM35 55h44v8H35z" fill="#ad865a"/>
+ <path d="M36 63v8m38-8v8m-39-29v13" fill="none"/>
+</g>
+<!-- Reading scene, book open on a table beside a chair. -->
+<g transform="translate(295 185)" stroke="#77583f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M0 62h97" stroke="#947c5b" stroke-width="1.4"/>
+ <path d="M18 27h70v10H18z" fill="#b38a5f"/>
+ <path d="M24 37l-4 27m61-27 4 27" fill="none"/>
+ <path d="M24 21q19-6 31 1 14-9 31-3l3 9q-18-4-34 0-15-6-35-2z" fill="#fff2d6"/>
+ <path d="M55 22v6m-25-5 16 1m19-1 14-2" stroke="#b79c70" stroke-width="1.2" fill="none"/>
+ <path d="M5 2h11v37H5zM5 38h19v7H5zM6 45v18m16-18v18" fill="#d9b78a"/>
+</g>
+</svg>

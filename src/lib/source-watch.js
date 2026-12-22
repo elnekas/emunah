@@ -1,3 +1,4 @@
+import { refineR042CareApplications } from '../data/recording-r042-care-applications.js';
 import { refineR045Reality } from '../data/recording-r045-reality.js';
 import { refineR042Hunger } from '../data/recording-r042-hunger.js';
 import { refineR041Independence } from '../data/recording-r041-independence.js';
@@ -95,7 +96,7 @@ export function sourceIntervals(sourceKey, lessons) {
     ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
   }));
   const aligned = refineR041Independence(sourceKey, refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, intervals)));
-  return refineR045Reality(sourceKey, refineR042Hunger(sourceKey, aligned));
+  return refineR042CareApplications(sourceKey, refineR045Reality(sourceKey, refineR042Hunger(sourceKey, aligned)));
 }
 
 export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {
