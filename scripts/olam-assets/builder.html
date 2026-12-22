@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olam Katan · Character & prop workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f7;color:#213650;font:14px/1.45 system-ui,sans-serif}header,main{max-width:1240px;margin:auto;padding:18px}header,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1,h2,p{margin:0}h1{font:600 25px Georgia,serif}h2{font-size:16px}small,label,#status{font-size:12px;color:#50657a}main{display:grid;grid-template-columns:1fr 1.36fr 1fr;gap:14px;padding-top:0;align-items:start}section{background:white;border:1px solid #d8e0e9;border-radius:16px;padding:16px;min-width:0;display:grid;gap:12px}button,select,input,summary,.upload{font:inherit;border-radius:8px;padding:8px;border:1px solid #ced9e3;min-width:0;max-width:100%;background:white;color:inherit}select,input{width:100%}button,summary,.upload{cursor:pointer;font-weight:550}button:hover,.upload:hover,button.on{background:#e5f0fb;border-color:#5b93bd}button.primary{background:#20578b;color:white;border-color:#20578b}.row>*{flex:1 1 auto}.row input,.row select{width:35%}label{display:block}label input{display:block}input[type=range]{padding:0;accent-color:#256296}.upload{font-size:14px;color:#213650;text-align:center}#gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;max-height:385px;overflow:auto}#gallery button{font-size:11px;overflow-wrap:anywhere;padding:4px}#gallery img{display:block;width:100%;height:64px;object-fit:contain}canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:move;border-radius:10px;background:repeating-conic-gradient(#e0e7ef 0 25%,#f3f6fa 0 50%) 0 0/26px 26px}#cues{max-height:166px;overflow:auto}#cues button{font-size:12px;padding:5px;margin:2px;overflow-wrap:anywhere;text-align:left}#notes{font-size:13px;max-height:115px;overflow:auto}#status{min-height:2em;overflow-wrap:anywhere}#strip{display:flex;gap:5px;overflow:auto}#strip button{font-size:11px;flex:none}#strip img{width:46px;height:46px;display:block;margin:auto}hr{border:0;border-top:1px solid #dde5ee;width:100%;margin:0}textarea{width:100%;min-height:115px;font:13px/1.4 system-ui}button:disabled{opacity:.5;cursor:default}#tag{color:#286886;letter-spacing:.12em;font-weight:700;font-size:11px}details>div{margin-top:8px}#palette{display:flex;gap:6px;align-items:center}#palette input{padding:2px;width:45px;height:34px}
+@media(max-width:900px){main{grid-template-columns:1fr 1.2fr}section:last-child{grid-column:1/-1}}
+@media(max-width:620px){main{grid-template-columns:1fr;padding:10px}header{padding:14px}section:nth-child(2){grid-row:1}#gallery{max-height:210px}h1{font-size:21px}}
+</style>
+<header><div><div id="tag">OLAM KATAN</div><h1>Character &amp; prop workshop</h1></div><div class="row"><label class="upload">Open project<input hidden type="file" id="open" accept=".json"></label><button id="save">Save project</button></div></header>
+<main>
+<section><h2>Stage book</h2>
+<div class="row"><select id="book" aria-label="Parsha"></select><select id="aliyah" aria-label="Aliyah"></select></div>
+<select id="beat" aria-label="Story beat"></select><div id="notes"></div><div id="cues"></div>
+<small>Choose a name to find matching art. A dot marks an exact library match.</small>
+<details><summary>Art brief</summary><div><textarea id="brief" readonly aria-label="Art brief"></textarea><button id="copy">Copy brief</button></div></details>
+<hr><h2>Original artwork</h2>
+<div class="row"><select id="filter" aria-label="Library type"><option value="">All</option><option value="actors">Characters</option><option value="props">Props</option></select><input id="search" type="search" placeholder="Find art"></div>
+<div id="gallery"></div><small>Tap artwork to add a layer to the current pose.</small>
+<label class="upload">Import transparent artwork<input id="upload" hidden type="file" multiple accept="image/png,image/webp"></label>
+</section>
+<section><div class="row"><select id="kind" aria-label="Asset type"><option value="actors">Character</option><option value="props">Prop</option></select><input id="name" aria-label="Asset ID" placeholder="Asset ID"></div>
+<canvas id="stage" width="512" height="512" aria-label="Pose canvas"></canvas>
+<small>Drag the selected layer. The blue cross marks the pivot. Guides stay out of exports.</small>
+<div class="row"><input id="pose" aria-label="Pose name"><button id="duplicate">+ Pose</button><button id="remove">Delete pose</button></div>
+<div id="strip"></div>
+<div class="row"><button id="play">▶ Animate</button><label>Speed <input id="rate" type="range" min="1" max="12" value="3"></label><button id="clear">New asset</button></div>
+<div class="row"><button id="png">Pose PNG</button><button class="primary" id="export">Export sprite ZIP</button></div>
+<div role="status" id="status"></div>
+</section>
+<section><h2>Layers</h2><select id="layer" aria-label="Selected layer"></select>
+<div class="row"><button id="down">Lower</button><button id="up">Raise</button><button id="delete">Remove</button></div>
+<label>Size<input type="range" id="size" min="5" max="250"></label>
+<label>Rotation<input type="range" id="angle" min="-180" max="180"></label>
+<div class="row"><button id="flip">Flip</button><button id="fit">Fit artwork</button></div>
+<label>Trim top label<input type="range" id="trim" min="0" max="50" step=".01"></label>
+<label>Shift colour<input type="range" id="hue" min="-180" max="180"></label>
+<hr><h2>Anchor</h2>
+<div class="row"><label>Pivot X<input id="px" type="number" min="0" max="256" value="128"></label><label>Pivot Y<input id="py" type="number" min="0" max="256" value="238"></label></div>
+<div class="row"><button id="feet">Feet</button><button id="middle">Centre</button></div>
+<details open><summary>How to build</summary><div>Start with a character or prop. Native name labels are trimmed automatically. Set Trim to zero to restore one. Add layers, then duplicate the pose and move individual parts. Give each pose a unique name. For entirely new artwork, use the scene brief and import a transparent PNG or WebP. Save your project before closing.</div></details>
+</section></main>
+<script>
+const catalog=/*CATALOG*/null;
+</script><script src="editor.js"></script></html>

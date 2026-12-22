@@ -1,5 +1,7 @@
 # Olam Katan stage books
 
+[Character and prop workshop](../../../scripts/olam-assets/README.md) · Build sprites from the native artwork and these stage cues.
+
 Each folder contains seven numbered aliyah files. Start with the reader, then open the relevant aliyah JSON for its script and staging cues. The [island ledger](../ISLAND-LEDGER.md) tracks the separate work of building and testing each island.
 
 | Parsha | Reading copies | Story beats |
