@@ -3,6 +3,10 @@ import ReactMarkdown from 'react-markdown';
 import { Send, Loader2, ArrowLeft, BookOpen, ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
+import LedgerSources from '@/components/olam-katan/LedgerSources';
+import {
+  selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages, offeredLedgerIds,
+} from '@/lib/olam-katan-ledger-citations';
 import {
   DIALOGUE_COPY,
   buildGroundingPayload,
@@ -11,7 +15,12 @@ import {
   getStarterPrompts,
 } from '@/lib/olam-katan-dialogue';
 
+import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '@/lib/olam-katan-ramchal-corpus';
+
+import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
+
 const AGENT_NAME = 'olam_katan_dialogue';
+const EMPTY_SHELF = Object.freeze([]);
 
 export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline = false, onSelectMember, onEnd }) {
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
@@ -21,6 +30,19 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(null);
   const [showGrounding, setShowGrounding] = useState(false);
+  const seed = figure.citationShelf || EMPTY_SHELF;
+  const isRamchal = mode === 'mefaresh' && figure.id === 'ramchal';
+  const [extended,setExtended] = useState(null);
+  const previousOffer = useRef([]);
+  const readingScope=useRef(null);
+  useEffect(() => {
+    if(!isRamchal)return;
+    let current=true;
+    loadRamchalCorpus().then(rows=>{if(current)setExtended(rows)});
+    return ()=>{current=false};
+  },[isRamchal]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : seed,[seed,extended,isRamchal]);
+  const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
@@ -33,6 +55,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const starters = useMemo(
     () => getStarterPrompts(mode, figure, parsha, lang),
     [mode, figure, parsha, lang]
+  );
+
+  const visibleMessages = useMemo(
+    () => {
+      if(!isRamchal)return annotateLedgerMessages(messages,ledger);
+      const lookup=new Map(ledger.map(x=>[x.id,x]));
+      let offered=[];
+      return messages.map(msg=>{
+        if(msg.role==='user'){offered=offeredLedgerIds(msg.content).map(id=>lookup.get(id)).filter(Boolean);return msg}
+        const outcome=readRamchalReply(msg.content,offered);
+        return {...msg,content:outcome.text,ledgerSources:outcome.sources};
+      });
+    },
+    [messages, ledger,isRamchal]
   );
 
   useEffect(() => {
@@ -80,12 +116,22 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         setConversation(conv);
       }
 
-      const payloadContent = !sentFirstRef.current
-        ? wrapFirstUserMessage(groundingText, clean)
-        : clean;
+      let selectionShelf=ledger;
+      if(isRamchal && !extended){
+        const docs=await loadRamchalCorpus();
+        if(docs.length){selectionShelf=expandRamchalShelf(seed,docs);setExtended(docs);}
+      }
+      const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
+      const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
+      const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
+      const payloadContent = isRamchal ? wrapRamchalTurn(args) :
+        (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      setMessages((prev) => [...prev, { role: 'user', content: clean }]);
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
+      if(turn)readingScope.current=turn.scope;
+      previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
       const updated = await base44.agents.getConversation(conv.id);
@@ -188,7 +234,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
               <div className="okd-grounding-meta">
                 <span>{figure.era}</span>
                 <span>·</span>
-                <span>{figure.citationCount} {figure.citationCount === 1 ? t.citation : t.citations}</span>
+                <span>{isRamchal&&bookCount ? (lang==='es'?bookCount+' obras disponibles':lang==='he'?bookCount+' חיבורים זמינים':bookCount+' works available') : <>{figure.citationCount} {figure.citationCount === 1 ? t.citation : t.citations}</>}</span>
               </div>
               {figure.atlasExcerpts?.length > 0 && (
                 <div className="okd-grounding-excerpt">
@@ -228,7 +274,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
           </div>
         )}
 
-        {messages.map((msg, idx) => {
+        {visibleMessages.map((msg, idx) => {
           const isUser = msg.role === 'user';
           const display = isUser ? extractDisplayMessage(msg.content) : msg.content;
           if (!display) return null;
@@ -243,9 +289,13 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
                 {isUser ? (
                   <p>{display}</p>
                 ) : (
-                  <div className="okd-markdown">
-                    <ReactMarkdown>{display}</ReactMarkdown>
-                  </div>
+                  <>
+                    <div className="okd-markdown">
+                      <ReactMarkdown>{display}</ReactMarkdown>
+                    </div>
+                     {isRamchal && <small className="okd-ramchal-provenance">{ramchalBadge(msg.ledgerSources,lang)}</small>}
+                    <LedgerSources sources={msg.ledgerSources} lang={lang} />
+                  </>
                 )}
               </div>
             </div>

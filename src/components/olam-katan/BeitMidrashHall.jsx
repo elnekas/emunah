@@ -42,7 +42,7 @@ function MefareshCard({ mefaresh, parsha, lang, onSelect }) {
             </span>
           )}
           <span className="okd-badge-count">
-            {mefaresh.citationCount} {mefaresh.citationCount === 1 ? t.citation : t.citations}
+            {mefaresh.id==='ramchal' ? (lang==='es'?'Estudia sus obras':lang==='he'?'לימוד מתוך כתביו':'Explore his works') : <>{mefaresh.citationCount} {mefaresh.citationCount === 1 ? t.citation : t.citations}</>}
           </span>
         </div>
       </div>

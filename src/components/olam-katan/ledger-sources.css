@@ -1,0 +1,16 @@
+.okd-ledger-sources{margin-block:.3rem .05rem;max-inline-size:100%;font:inherit;color:inherit;overflow-wrap:anywhere}
+.okd-ledger-sources summary{display:inline-flex;align-items:center;gap:.4em;min-height:44px;padding:0 .2em;color:inherit;cursor:pointer;list-style:none;font-size:.88em}
+.okd-ledger-sources summary::-webkit-details-marker{display:none}
+.okd-ledger-sources summary:focus-visible,.okd-ledger-sources a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
+.okd-ls-chevron{display:inline-block;transform-origin:50% 55%}
+.okd-ledger-sources:dir(rtl) .okd-ls-chevron{transform:rotate(180deg)}
+.okd-ledger-sources[open] .okd-ls-chevron{transform:rotate(90deg)}
+.okd-ls-count{font-variant-numeric:tabular-nums;opacity:.8}
+.okd-ledger-sources ul{list-style:none;margin:.15em 0 .6em;padding:0;display:grid;gap:1em}
+.okd-ledger-sources li{border-inline-start:2px solid #a78a53;padding:.15em 0 .2em .8em;padding-inline: .8em 0;min-width:0}
+.okd-ledger-sources blockquote{font:1.13em/1.65 'Crimson Pro',Georgia,serif;text-align:start;margin:.35em 0 .4em;white-space:pre-line;overflow-wrap:anywhere;color:inherit}
+.okd-ledger-sources a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+.okd-ledger-sources footer,.okd-ls-meta{font-size:.84em;line-height:1.5}
+.okd-ledger-sources footer{display:flex;flex-wrap:wrap;gap:.15em .8em;margin-top:.35em}
+
+.okd-ls-guide{margin:.1em 0 .7em;font-size:.88em;line-height:1.45}

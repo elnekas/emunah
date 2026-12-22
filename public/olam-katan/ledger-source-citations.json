@@ -1,0 +1,1361 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "avraham-departure",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 12:1-4",
+      "hebrew": "ויאמר יהוה אל אברם לך לך מארצך וממולדתך ומבית אביך אל הארץ אשר אראך\nואעשך לגוי גדול ואברכך ואגדלה שמך והיה ברכה\nואברכה מברכיך ומקללך אאר ונברכו בך כל משפחת האדמה\nוילך אברם כאשר דבר אליו יהוה וילך אתו לוט ואברם בן חמש שנים ושבעים שנה בצאתו מחרן",
+      "url": "https://www.sefaria.org/Genesis.12.1-4",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "leaving home",
+        "calling",
+        "courage",
+        "journey",
+        "leaving",
+        "faith",
+        "camino",
+        "salir",
+        "אמונה",
+        "לך לך"
+      ]
+    },
+    {
+      "id": "avraham-egypt",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 12:10-16",
+      "hebrew": "ויהי רעב בארץ וירד אברם מצרימה לגור שם כי כבד הרעב בארץ\nויהי כאשר הקריב לבוא מצרימה ויאמר אל שרי אשתו הנה נא ידעתי כי אשה יפת מראה את\nוהיה כי יראו אתך המצרים ואמרו אשתו זאת והרגו אתי ואתך יחיו\nאמרי נא אחתי את למען ייטב לי בעבורך וחיתה נפשי בגללך\nויהי כבוא אברם מצרימה ויראו המצרים את האשה כי יפה הוא מאד\nויראו אתה שרי פרעה ויהללו אתה אל פרעה ותקח האשה בית פרעה\nולאברם היטיב בעבורה ויהי לו צאן ובקר וחמרים ועבדים ושפחת ואתנת וגמלים",
+      "url": "https://www.sefaria.org/Genesis.12.10-16",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "famine",
+        "Egypt",
+        "Sarai",
+        "fear",
+        "mistake",
+        "regret",
+        "hambre",
+        "Egipto",
+        "error",
+        "מצרים",
+        "רעב"
+      ]
+    },
+    {
+      "id": "ramban-avraham-egypt",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 12:10:1",
+      "hebrew": "וַיְהִי רָעָב בָּאָרֶץ הִנֵּה אַבְרָהָם יָרַד לְמִצְרַיִם מִפְּנֵי הָרָעָב לָגוּר שָׁם לְהַחֲיוֹת נַפְשׁוֹ בִּימֵי הַבַּצֹּרֶת, וְהַמִּצְרִים עָשְׁקוּ אוֹתוֹ חִנָּם לָקַחַת אֶת אִשְׁתּוֹ, והקב\"ה נָקָם נִקְמָתָם בִּנְגָעִים גְּדוֹלִים וְהוֹצִיאוֹ מִשָּׁם בַּמִּקְנֶה בַּכֶּסֶף וּבַזָּהָב, וְגַם צִוָּה עָלָיו פַּרְעֹה אֲנָשִׁים לְשַׁלְּחָם. וְרָמַז אֵלָיו כִּי בָּנָיו יֵרְדוּ מִצְרַיִם מִפְּנֵי הָרָעָב לָגוּר שָׁם בָּאָרֶץ, וְהַמִּצְרִים יָרֵעוּ לָהֶם וְיִקְחוּ מֵהֶם הַנָּשִׁים, כַּאֲשֶׁר אָמַר (שמות א כב) \"וְכָל הַבַּת תְּחַיּוּן\", וְהקב\"ה יִנְקֹם נִקְמָתָם בִּנְגָעִים גְּדוֹלִים עַד שֶׁיּוֹצִיאֵם בְּכֶסֶף וְזָהָב וְצֹאן וּבָקָר מִקְנֶה כָּבֵד מְאֹד, וְהֶחֱזִיקוּ בָּהֶם לְשַׁלְּחָם מִן הָאָרֶץ, לֹא נָפַל דָּבָר מִכֹּל מְאֹרַע הָאָב שֶׁלֹּא יִהְיֶה בַּבָּנִים. וְהָעִנְיָן הַזֶּה פֵּרְשׁוּהוּ בִּבְרֵאשִׁית רַבָּה (בראשית רבה מ':ו'), רַבִּי פִּנְחָס בְּשֵׁם רַבִּי אוֹשַׁעְיָא אָמַר, אָמַר הקב\"ה לְאַבְרָהָם צֵא וּכְבֹשׁ אֶת הַדֶּרֶךְ לִפְנֵי בָּנֶיךָ, וְאַתָּה מוֹצֵא כָּל מָה שֶׁכָּתוּב בְּאַבְרָהָם כָּתוּב בְּבָנָיו, בְּאַבְרָהָם כָּתוּב \"וַיְהִי רָעָב בָּאָרֶץ\", בְּיִשְׂרָאֵל כְּתִיב (בראשית מ\"ה:ו') \"כִּי זֶה שְׁנָתַיִם הָרָעָב בְּקֶרֶב הָאָרֶץ\". וְדַע כִּי אַבְרָהָם אָבִינוּ חָטָא חֵטְא גָּדוֹל בִּשְׁגָגָה שֶׁהֵבִיא אִשְׁתּוֹ הַצַּדֶּקֶת בְּמִכְשׁוֹל עָוֹן מִפְּנֵי פַּחְדּוֹ פֶּן יַהַרְגוּהוּ, וְהָיָה לוֹ לִבְטֹחַ בַּשֵּׁם שֶׁיַּצִּיל אֹתוֹ וְאֶת אִשְׁתּוֹ וְאֶת כָּל אֲשֶׁר לוֹ, כִּי יֵשׁ בֵּאלֹהִים כֹּחַ לַעֲזֹר וּלְהַצִּיל. גַּם יְצִיאָתוֹ מִן הָאָרֶץ שֶׁנִּצְטַוָּה עָלֶיהָ בַּתְּחִלָּה מִפְּנֵי הָרָעָב עָוֹן אֲשֶׁר חֵטְא, כִּי הָאֱלֹהִים בְּרָעָב יִפְדֶנּוּ מִמָּוֶת. וְעַל הַמַּעֲשֶׂה הַזֶּה נִגְזַר עַל זַרְעוֹ הַגָּלוּת בְּאֶרֶץ מִצְרַיִם בְּיַד פַּרְעֹה, בִּמְקוֹם הַמִּשְׁפָּט שָׁמָּה הָרֶשַׁע וְהַחֵטְא:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.12.10.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "Sarai",
+        "Egypt",
+        "fear",
+        "moral criticism",
+        "regret",
+        "error",
+        "Egipto",
+        "רמב״ן",
+        "מצרים"
+      ]
+    },
+    {
+      "id": "avraham-separation",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 13:8-9",
+      "hebrew": "ויאמר אברם אל לוט אל נא תהי מריבה ביני וביניך ובין רעי ובין רעיך כי אנשים אחים אנחנו\nהלא כל הארץ לפניך הפרד נא מעלי אם השמאל ואימנה ואם הימין ואשמאילה",
+      "url": "https://www.sefaria.org/Genesis.13.8-9",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Lot",
+        "family conflict",
+        "peace",
+        "argument",
+        "conflicto familiar",
+        "paz",
+        "לוט",
+        "שלום"
+      ]
+    },
+    {
+      "id": "avraham-covenant",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 15:5-6",
+      "hebrew": "ויוצא אתו החוצה ויאמר הבט נא השמימה וספר הכוכבים אם תוכל לספר אתם ויאמר לו כה יהיה זרעך\nוהאמן ביהוה ויחשבה לו צדקה",
+      "url": "https://www.sefaria.org/Genesis.15.5-6",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "stars",
+        "offspring",
+        "trust",
+        "promise",
+        "confianza",
+        "estrellas",
+        "ברית",
+        "אמונה"
+      ]
+    },
+    {
+      "id": "avraham-hospitality",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 18:1-5",
+      "hebrew": "וירא אליו יהוה באלני ממרא והוא ישב פתח האהל כחם היום\nוישא עיניו וירא והנה שלשה אנשים נצבים עליו וירא וירץ לקראתם מפתח האהל וישתחו ארצה\nויאמר אדני אם נא מצאתי חן בעיניך אל נא תעבר מעל עבדך\nיקח נא מעט מים ורחצו רגליכם והשענו תחת העץ\nואקחה פת לחם וסעדו לבכם אחר תעברו כי על כן עברתם על עבדכם ויאמרו כן תעשה כאשר דברת",
+      "url": "https://www.sefaria.org/Genesis.18.1-5",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "guests",
+        "hospitality",
+        "kindness",
+        "chesed",
+        "visitors",
+        "hospitalidad",
+        "bondad",
+        "חסד",
+        "אורחים"
+      ]
+    },
+    {
+      "id": "avraham-household",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 18:18-19",
+      "hebrew": "ואברהם היו יהיה לגוי גדול ועצום ונברכו בו כל גויי הארץ\nכי ידעתיו למען אשר יצוה את בניו ואת ביתו אחריו ושמרו דרך יהוה לעשות צדקה ומשפט למען הביא יהוה על אברהם את אשר דבר עליו",
+      "url": "https://www.sefaria.org/Genesis.18.18-19",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "children",
+        "legacy",
+        "household",
+        "justice",
+        "righteousness",
+        "achievement",
+        "educación",
+        "legado",
+        "צדקה",
+        "משפט"
+      ]
+    },
+    {
+      "id": "avraham-justice",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 18:23-25",
+      "hebrew": "ויגש אברהם ויאמר האף תספה צדיק עם רשע\nאולי יש חמשים צדיקם בתוך העיר האף תספה ולא תשא למקום למען חמשים הצדיקם אשר בקרבה\nחללה לך מעשת כדבר הזה להמית צדיק עם רשע והיה כצדיק כרשע חללה לך השפט כל הארץ לא יעשה משפט",
+      "url": "https://www.sefaria.org/Genesis.18.23-25",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Sodom",
+        "pleading",
+        "justice",
+        "righteous",
+        "protest",
+        "Sodoma",
+        "justicia",
+        "סדום",
+        "צדיק"
+      ]
+    },
+    {
+      "id": "avraham-binding",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 22:1-3",
+      "hebrew": "ויהי אחר הדברים האלה והאלהים נסה את אברהם ויאמר אליו אברהם ויאמר הנני\nויאמר קח נא את בנך את יחידך אשר אהבת את יצחק ולך לך אל ארץ המריה והעלהו שם לעלה על אחד ההרים אשר אמר אליך\nוישכם אברהם בבקר ויחבש את חמרו ויקח את שני נעריו אתו ואת יצחק בנו ויבקע עצי עלה ויקם וילך אל המקום אשר אמר לו האלהים",
+      "url": "https://www.sefaria.org/Genesis.22.1-3",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "test",
+        "binding",
+        "Akedah",
+        "Isaac",
+        "obedience",
+        "prueba",
+        "עקדה",
+        "ניסיון"
+      ]
+    },
+    {
+      "id": "avraham-stop",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 22:11-13",
+      "hebrew": "ויקרא אליו מלאך יהוה מן השמים ויאמר אברהם אברהם ויאמר הנני\nויאמר אל תשלח ידך אל הנער ואל תעש לו מאומה כי עתה ידעתי כי ירא אלהים אתה ולא חשכת את בנך את יחידך ממני\nוישא אברהם את עיניו וירא והנה איל אחר נאחז בסבך בקרניו וילך אברהם ויקח את האיל ויעלהו לעלה תחת בנו",
+      "url": "https://www.sefaria.org/Genesis.22.11-13",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Akedah",
+        "Isaac",
+        "ram",
+        "restraint",
+        "binding",
+        "carnero",
+        "עקדה",
+        "איל"
+      ]
+    },
+    {
+      "id": "ramban-avraham-test",
+      "personaIds": [
+        "avraham"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 22:1:1",
+      "hebrew": "וְהָאֱלֹקִים נִסָּה אֶת אַבְרָהָם עִנְיַן הַנִּסָּיוֹן הוּא לְדַעְתִּי בַּעֲבוּר הֱיוֹת מַעֲשֵׂה הָאָדָם רְשׁוּת מֻחְלֶטֶת בְּיָדוֹ, אִם יִרְצֶה יַעֲשֶׂה וְאִם לֹא יִרְצֶה לֹא יַעֲשֶׂה, יִקָּרֵא \"נִסָּיוֹן\" מִצַּד הַמְּנֻסֶּה, אֲבָל הַמְּנַסֶּה יִתְבָּרַךְ יְצַוֶּה בּוֹ לְהוֹצִיא הַדָּבָר מִן הַכֹּחַ אֶל הַפֹּעַל, לִהְיוֹת לוֹ שְׂכַר מַעֲשֶׂה טוֹב, לֹא שְׂכַר לֵב טוֹב בִּלְבַד. דַּע כִּי הַשֵּׁם צַדִּיק יִבְחָן (תהלים י\"א:ה'), כְּשֶׁהוּא יוֹדֵעַ בְּצַדִּיק שֶׁיַּעֲשֶׂה רְצוֹנוֹ וְחָפֵץ לְהַצְדִּיקוֹ יְצַוֶּה אוֹתוֹ בְּנִסָּיוֹן, וְלֹא יִבְחַן אֶת הָרְשָׁעִים אֲשֶׁר לֹא יִשְׁמְעוּ. וְהִנֵּה כָּל הַנִּסְיוֹנוֹת שֶׁבַּתּוֹרָה לְטוֹבַת הַמְּנֻסֶּה:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.22.1.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "test",
+        "choice",
+        "potential",
+        "action",
+        "Akedah",
+        "prueba",
+        "potencial",
+        "נסיון",
+        "מעשה"
+      ]
+    },
+    {
+      "id": "yosef-first-dreams",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 37:5-8",
+      "hebrew": "ויחלם יוסף חלום ויגד לאחיו ויוספו עוד שנא אתו\nויאמר אליהם שמעו נא החלום הזה אשר חלמתי\nוהנה אנחנו מאלמים אלמים בתוך השדה והנה קמה אלמתי וגם נצבה והנה תסבינה אלמתיכם ותשתחוין לאלמתי\nויאמרו לו אחיו המלך תמלך עלינו אם משול תמשל בנו ויוספו עוד שנא אתו על חלמתיו ועל דבריו",
+      "url": "https://www.sefaria.org/Genesis.37.5-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "brothers",
+        "dreams",
+        "sheaves",
+        "envy",
+        "hermanos",
+        "sueños",
+        "חלומות",
+        "אחים"
+      ]
+    },
+    {
+      "id": "yosef-integrity",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        9
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 39:7-9",
+      "hebrew": "ויהי אחר הדברים האלה ותשא אשת אדניו את עיניה אל יוסף ותאמר שכבה עמי\nוימאן ויאמר אל אשת אדניו הן אדני לא ידע אתי מה בבית וכל אשר יש לו נתן בידי\nאיננו גדול בבית הזה ממני ולא חשך ממני מאומה כי אם אותך באשר את אשתו ואיך אעשה הרעה הגדלה הזאת וחטאתי לאלהים",
+      "url": "https://www.sefaria.org/Genesis.39.7-9",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "integrity",
+        "trust",
+        "temptation",
+        "Potiphar",
+        "confianza",
+        "tentación",
+        "יושר",
+        "פוטיפר"
+      ]
+    },
+    {
+      "id": "yosef-interpretation",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 41:15-16",
+      "hebrew": "ויאמר פרעה אל יוסף חלום חלמתי ופתר אין אתו ואני שמעתי עליך לאמר תשמע חלום לפתר אתו\nויען יוסף את פרעה לאמר בלעדי אלהים יענה את שלום פרעה",
+      "url": "https://www.sefaria.org/Genesis.41.15-16",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Pharaoh",
+        "dreams",
+        "humility",
+        "interpretation",
+        "Faraón",
+        "humildad",
+        "פתרון",
+        "פרעה"
+      ]
+    },
+    {
+      "id": "yosef-famine-plan",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 41:33-36",
+      "hebrew": "ועתה ירא פרעה איש נבון וחכם וישיתהו על ארץ מצרים\nיעשה פרעה ויפקד פקדים על הארץ וחמש את ארץ מצרים בשבע שני השבע\nויקבצו את כל אכל השנים הטבת הבאת האלה ויצברו בר תחת יד פרעה אכל בערים ושמרו\nוהיה האכל לפקדון לארץ לשבע שני הרעב אשר תהיין בארץ מצרים ולא תכרת הארץ ברעב",
+      "url": "https://www.sefaria.org/Genesis.41.33-36",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "famine",
+        "planning",
+        "grain",
+        "leadership",
+        "hambre",
+        "preparación",
+        "רעב",
+        "תבואה"
+      ]
+    },
+    {
+      "id": "yosef-dreams-remembered",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 42:9",
+      "hebrew": "ויזכר יוסף את החלמות אשר חלם להם ויאמר אלהם מרגלים אתם לראות את ערות הארץ באתם",
+      "url": "https://www.sefaria.org/Genesis.42.9",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "dreams",
+        "brothers",
+        "bowing",
+        "recognition",
+        "hermanos",
+        "sueños",
+        "חלומות",
+        "אחים"
+      ]
+    },
+    {
+      "id": "rashi-yosef-dreams",
+      "personaIds": [
+        "rashi",
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 42:9:1",
+      "hebrew": "אשר חלם להם. עֲלֵיהֶם; וְיָדַע שֶׁנִּתְקַיְּמוּ שֶׁהֲרֵי הִשְׁתַּחֲווּ לוֹ:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.42.9.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "dreams",
+        "fulfilled",
+        "bowing",
+        "brothers",
+        "sueños",
+        "cumplimiento",
+        "חלומות",
+        "השתחוו"
+      ]
+    },
+    {
+      "id": "ramban-yosef-dreams",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        10
+      ],
+      "kind": "commentary",
+      "author": "Ramban",
+      "ref": "Ramban on Genesis 42:9:1",
+      "hebrew": "וַיִּזְכֹּר יוֹסֵף אֵת הַחֲלֹמוֹת אֲשֶׁר חָלַם לָהֶם עֲלֵיהֶם וְיָדַע שֶׁנִּתְקַיְּמוּ, שֶׁהֲרֵי הִשְׁתַּחֲווּ לוֹ, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית מ\"ב:ט'). וּלְפִי דַּעְתִּי שֶׁהַדָּבָר בְּהֵפֶךְ, כִּי יֹאמַר הַכָּתוּב כִּי בִּרְאוֹת יוֹסֵף אֶת אֶחָיו מִשְׁתַּחֲוִים לוֹ, זָכַר כָּל הַחֲלֹמוֹת אֲשֶׁר חָלַם לָהֶם, וְיָדַע שֶׁלֹּא נִתְקַיֵּם אֶחָד מֵהֶם בַּפַּעַם הַזֹּאת, כִּי יוֹדֵעַ בְּפִתְרוֹנָם כִּי כָל אֶחָיו יִשְׁתַּחֲווּ לוֹ בַּתְּחִלָּה מִן הַחֲלוֹם הָרִאשׁוֹן \"וְהִנֵּה אֲנַחְנוּ מְאַלְּמִים אֲלֻמִּים\", כִּי \"אֲנַחְנוּ\" יִרְמֹז לְכָל אֶחָיו אַחַד עָשָׂר, וּפַעַם שֵׁנִית יִשְׁתַּחֲווּ לוֹ הַשֶּׁמֶשׁ וְהַיָּרֵחַ וְאַחַד עָשָׂר כּוֹכָבִים מִן הַחֲלוֹם הַשֵּׁנִי. וְכֵיוָן שֶׁלֹּא רָאָה בִּנְיָמִן עִמָּהֶם, חָשַׁב זֹאת הַתַּחְבּוּלָה שֶׁיַּעֲלִיל עֲלֵיהֶם כְּדֵי שֶׁיָּבִיאוּ גַּם בִּנְיָמִין אָחִיו אֵלָיו, לְקַיֵּם הַחֲלוֹם הָרִאשׁוֹן תְּחִלָּה, וְעַל כֵּן לֹא רָצָה לְהַגִּיד לָהֶם אֲנִי יוֹסֵף אֲחִיכֶם וְלֵאמֹר מַהֲרוּ וַעֲלוּ אֶל אָבִי וְיִשְׁלַח הָעֲגָלוֹת כַּאֲשֶׁר עָשָׂה עִמָּהֶם בַּפַּעַם הַשְּׁנִיָּה, כִּי הָיָה אָבִיו בָּא מִיָּד בְּלֹא סָפֵק. וְאַחֲרֵי שֶׁנִּתְקַיֵּם הַחֲלוֹם הָרִאשׁוֹן, הִגִּיד לָהֶם, לְקַיֵּם הַחֲלוֹם הַשֵּׁנִי. וְלוּלֵי כֵן הָיָה יוֹסֵף חוֹטֵא חֵטְא גָּדוֹל לְצַעֵר אֶת אָבִיו וּלְהַעֲמִידוֹ יָמִים רַבִּים בִּשְׁכוֹל וְאֵבֶל עַל שִׁמְעוֹן וְעָלָיו. וְאַף אִם הָיָה רְצוֹנוֹ לְצַעֵר אֶת אֶחָיו קְצָת, אֵיךְ לֹא יַחְמֹל עַל שֵׂיבַת אָבִיו. אֲבָל אֶת הַכֹּל עָשָׂה יָפֶה בְעִתּוֹ לְקַיֵּם הַחֲלוֹמוֹת, כִּי יָדַע שֶׁיִּתְקַיְּמוּ בֶּאֱמֶת. גַּם הָעִנְיָן הַשֵּׁנִי שֶׁעָשָׂה לָהֶם בַּגָּבִיעַ, לֹא שֶׁתִּהְיֶה כַּוָּנָתוֹ לְצַעֲרָם, אֲבָל חָשַׁד אוּלַי יֵשׁ לָהֶם שִׂנְאָה בְּבִנְיָמִין, שֶׁיְּקַנְאוּ אוֹתוֹ בְּאַהֲבַת אֲבִיהֶם כְּקִנְאָתָם בּוֹ, אוֹ שֶׁמָּא הִרְגִּישׁ בִּנְיָמִין שֶׁהָיָה יָדָם בְּיוֹסֵף וְנוֹלְדָה בֵּינֵיהֶם קְטָטָה וְשִׂנְאָה, וְעַל כֵּן לֹא רָצָה שֶׁיֵּלֵךְ עִמָּהֶם בִּנְיָמִן אוּלַי יִשְׁלְחוּ בּוֹ יָדָם עַד בָּדְקוֹ אוֹתָם בְּאַהֲבָתוֹ. וְלָזֶה נִתְכַּוְּנוּ בּוֹ רַבּוֹתֵינוּ בִּבְרֵאשִׁית רַבָּה (בראשית רבה צ\"ג:ט'), אָמַר רַבִּי חִיָּא בר' אַבָּא, כָּל הַדְּבָרִים שֶׁאַתָּה קוֹרֵא שֶׁדִּבֵּר יְהוּדָה בִּפְנֵי אֶחָיו עַד שֶׁאַתָּה מַגִּיעַ \"וְלֹא יָכֹל יוֹסֵף לְהִתְאַפֵּק\", הָיָה בּוֹ פִּיּוּס לְיוֹסֵף, פִּיּוּס לְאֶחָיו, פִּיּוּס לְבִנְיָמִין, פִּיּוּס לְיוֹסֵף – רְאֵה הֵיאַךְ נוֹתֵן נַפְשׁוֹ עַל בָּנֶיהָ שֶׁל רָחֵל וְכוּ'. וְכֵן אֲנִי אוֹמֵר שֶׁכָּל הָעִנְיָנִים הָאֵלֶּה הָיוּ בְּיוֹסֵף, מֵחָכְמָתוֹ בְּפִתְרוֹן הַחֲלוֹמוֹת, כִּי יֵשׁ לִתְמֹהַּ, אַחַר שֶׁעָמַד יוֹסֵף בְּמִצְרַיִם יָמִים רַבִּים וְהָיָה פָּקִיד וְנָגִיד בְּבֵית שַׂר גָּדוֹל בְּמִצְרַיִם, אֵיךְ לֹא שָׁלַח כְּתָב אֶחָד לְאָבִיו לְהוֹדִיעוֹ וּלְנַחֲמוֹ, כִּי מִצְרַיִם קָרוֹב לְחֶבְרוֹן כְּשִׁשָּׁה יָמִים, וְאִלּוּ הָיָה מַהֲלַךְ שָׁנָה הָיָה רָאוּי לְהוֹדִיעוֹ לִכְבוֹד אָבִיו, וְיֵקַר פִּדְיוֹן נַפְשׁוֹ וְיִפְדֶנּוּ בְּרוֹב מָמוֹן. אֲבָל הָיָה רוֹאֶה כִּי הִשְׁתַּחֲוָיַת אֶחָיו לוֹ וְגַם אָבִיו וְכָל זַרְעוֹ אִתּוֹ אִי אֶפְשָׁר לִהְיוֹת בְּאַרְצָם, וְהָיָה מְקַוֶּה לִהְיוֹתוֹ שָׁם בְּמִצְרַיִם בִּרְאוֹתוֹ הַצְלָחָתוֹ הַגְּדוֹלָה שָׁם, וְכָל שֶׁכֵּן אַחֲרֵי שֶׁשָּׁמַע חֲלוֹם פַּרְעֹה, שֶׁנִּתְבָּרֵר לוֹ כִּי יָבֹאוּ כֻּלָּם שָׁמָּה וְיִתְקַיְּמוּ כָּל חֲלֹמֹתָיו:",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.42.9.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Ramban",
+        "Rashi",
+        "disagreement",
+        "Binyamin",
+        "brothers",
+        "dreams",
+        "interpretación",
+        "Benjamín",
+        "חלומות",
+        "בנימין"
+      ]
+    },
+    {
+      "id": "yosef-privacy",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        11
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 45:1-2",
+      "hebrew": "ולא יכל יוסף להתאפק לכל הנצבים עליו ויקרא הוציאו כל איש מעלי ולא עמד איש אתו בהתודע יוסף אל אחיו\nויתן את קלו בבכי וישמעו מצרים וישמע בית פרעה",
+      "url": "https://www.sefaria.org/Genesis.45.1-2",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "privacy",
+        "tears",
+        "reunion",
+        "brothers",
+        "privacidad",
+        "llanto",
+        "אחים",
+        "בכי"
+      ]
+    },
+    {
+      "id": "rashi-yosef-privacy",
+      "personaIds": [
+        "rashi",
+        "yosef"
+      ],
+      "parshaIds": [
+        11
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 45:1:1",
+      "hebrew": "ולא יכל יוסף להתאפק לכל הנצבים. לֹא הָיָה יָכוֹל לִסְבֹּל שֶׁיִּהְיוּ מִצְרִים נִצָּבִים עָלָיו וְשׁוֹמְעִין שֶׁאֶחָיו מִתְבַּיְּשִׁין בְּהִוָּדְעוֹ לָהֶם:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.45.1.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "privacy",
+        "humiliation",
+        "brothers",
+        "vergüenza",
+        "privacidad",
+        "בושה",
+        "אחים"
+      ]
+    },
+    {
+      "id": "yosef-reunion",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        11
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 45:4-8",
+      "hebrew": "ויאמר יוסף אל אחיו גשו נא אלי ויגשו ויאמר אני יוסף אחיכם אשר מכרתם אתי מצרימה\nועתה אל תעצבו ואל יחר בעיניכם כי מכרתם אתי הנה כי למחיה שלחני אלהים לפניכם\nכי זה שנתים הרעב בקרב הארץ ועוד חמש שנים אשר אין חריש וקציר\nוישלחני אלהים לפניכם לשום לכם שארית בארץ ולהחיות לכם לפליטה גדלה\nועתה לא אתם שלחתם אתי הנה כי האלהים וישימני לאב לפרעה ולאדון לכל ביתו ומשל בכל ארץ מצרים",
+      "url": "https://www.sefaria.org/Genesis.45.4-8",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "reconciliation",
+        "sale",
+        "saving lives",
+        "purpose",
+        "regret",
+        "reconciliación",
+        "venta",
+        "מחיה",
+        "אחים"
+      ]
+    },
+    {
+      "id": "yosef-no-revenge",
+      "personaIds": [
+        "yosef"
+      ],
+      "parshaIds": [
+        12
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 50:19-21",
+      "hebrew": "ויאמר אלהם יוסף אל תיראו כי התחת אלהים אני\nואתם חשבתם עלי רעה אלהים חשבה לטבה למען עשה כיום הזה להחית עם רב\nועתה אל תיראו אנכי אכלכל אתכם ואת טפכם וינחם אותם וידבר על לבם",
+      "url": "https://www.sefaria.org/Genesis.50.19-21",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "forgiveness",
+        "revenge",
+        "comfort",
+        "providence",
+        "family",
+        "perdón",
+        "venganza",
+        "נקמה",
+        "נחמה"
+      ]
+    },
+    {
+      "id": "rashi-yosef-revenge",
+      "personaIds": [
+        "rashi",
+        "yosef"
+      ],
+      "parshaIds": [
+        12
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 50:19:1",
+      "hebrew": "כי התחת אלהים אני. שֶׁמָּא בִּמְקוֹמוֹ אֲנִי? בִּתְמִיהָ, אִם הָיִיתִי רוֹצֶה לְהָרַע לָכֶם, כְּלוּם אֲנִי יָכוֹל? וַהֲלֹא אַתֶּם כֻּלְּכֶם חֲשַׁבְתֶּם עָלַי רָעָה, וְהַקָּדוֹשׁ בָּרוּךְ הוּא חֲשָׁבָהּ לְטוֹבָה וְהֵיאַךְ אֲנִי לְבַדִּי יָכוֹל לְהָרַע לָכֶם?",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.50.19.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "revenge",
+        "providence",
+        "authority",
+        "forgiveness",
+        "venganza",
+        "perdón",
+        "נקמה",
+        "טובה"
+      ]
+    },
+    {
+      "id": "moshe-suffering",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 2:11-12",
+      "hebrew": "ויהי בימים ההם ויגדל משה ויצא אל אחיו וירא בסבלתם וירא איש מצרי מכה איש עברי מאחיו\nויפן כה וכה וירא כי אין איש ויך את המצרי ויטמנהו בחול",
+      "url": "https://www.sefaria.org/Exodus.2.11-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "suffering",
+        "brothers",
+        "injustice",
+        "slave",
+        "compassion",
+        "esclavitud",
+        "compasión",
+        "סבל",
+        "אחים"
+      ]
+    },
+    {
+      "id": "sforno-moshe-suffering",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "commentary",
+      "author": "Sforno",
+      "ref": "Sforno on Exodus 2:11:1",
+      "hebrew": "וַיַּרְא בְּסִבְלֹתָם. נָתַן לִבּוֹ לִרְאוֹת בָּעֳנִי אֶחָיו:",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus.2.11.1",
+      "version": "Sefaria Vocalized Edition",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "versionSource": "https://www.sefaria.org/",
+      "keywords": [
+        "Sforno",
+        "notice",
+        "attention",
+        "compassion",
+        "suffering",
+        "atención",
+        "compasión",
+        "לב",
+        "סבל"
+      ]
+    },
+    {
+      "id": "moshe-calling",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 3:11-12",
+      "hebrew": "ויאמר משה אל האלהים מי אנכי כי אלך אל פרעה וכי אוציא את בני ישראל ממצרים\nויאמר כי אהיה עמך וזה לך האות כי אנכי שלחתיך בהוציאך את העם ממצרים תעבדון את האלהים על ההר הזה",
+      "url": "https://www.sefaria.org/Exodus.3.11-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "burning bush",
+        "calling",
+        "who am I",
+        "humility",
+        "zarza",
+        "humildad",
+        "סנה",
+        "מי אנכי"
+      ]
+    },
+    {
+      "id": "moshe-speech",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 4:10-12",
+      "hebrew": "ויאמר משה אל יהוה בי אדני לא איש דברים אנכי גם מתמול גם משלשם גם מאז דברך אל עבדך כי כבד פה וכבד לשון אנכי\nויאמר יהוה אליו מי שם פה לאדם או מי ישום אלם או חרש או פקח או עור הלא אנכי יהוה\nועתה לך ואנכי אהיה עם פיך והוריתיך אשר תדבר",
+      "url": "https://www.sefaria.org/Exodus.4.10-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "speech",
+        "difficulty",
+        "speaking",
+        "leadership",
+        "habla",
+        "voz",
+        "כבד פה",
+        "דיבור"
+      ]
+    },
+    {
+      "id": "moshe-delegation",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        17
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 18:17-23",
+      "hebrew": "ויאמר חתן משה אליו לא טוב הדבר אשר אתה עשה\nנבל תבל גם אתה גם העם הזה אשר עמך כי כבד ממך הדבר לא תוכל עשהו לבדך\nעתה שמע בקלי איעצך ויהי אלהים עמך היה אתה לעם מול האלהים והבאת אתה את הדברים אל האלהים\nוהזהרתה אתהם את החקים ואת התורת והודעת להם את הדרך ילכו בה ואת המעשה אשר יעשון\nואתה תחזה מכל העם אנשי חיל יראי אלהים אנשי אמת שנאי בצע ושמת עלהם שרי אלפים שרי מאות שרי חמשים ושרי עשרת\nושפטו את העם בכל עת והיה כל הדבר הגדל יביאו אליך וכל הדבר הקטן ישפטו הם והקל מעליך ונשאו אתך\nאם את הדבר הזה תעשה וצוך אלהים ויכלת עמד וגם כל העם הזה על מקמו יבא בשלום",
+      "url": "https://www.sefaria.org/Exodus.18.17-23",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Yitro",
+        "Jethro",
+        "delegation",
+        "judges",
+        "burden",
+        "advice",
+        "delegación",
+        "יתרו",
+        "שופטים"
+      ]
+    },
+    {
+      "id": "moshe-pleading",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        21
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Exodus 32:11-14",
+      "hebrew": "ויחל משה את פני יהוה אלהיו ויאמר למה יהוה יחרה אפך בעמך אשר הוצאת מארץ מצרים בכח גדול וביד חזקה\nלמה יאמרו מצרים לאמר ברעה הוציאם להרג אתם בהרים ולכלתם מעל פני האדמה שוב מחרון אפך והנחם על הרעה לעמך\nזכר לאברהם ליצחק ולישראל עבדיך אשר נשבעת להם בך ותדבר אלהם ארבה את זרעכם ככוכבי השמים וכל הארץ הזאת אשר אמרתי אתן לזרעכם ונחלו לעלם\nוינחם יהוה על הרעה אשר דבר לעשות לעמו",
+      "url": "https://www.sefaria.org/Exodus.32.11-14",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "golden calf",
+        "mercy",
+        "covenant",
+        "pleading",
+        "defense",
+        "becerro",
+        "misericordia",
+        "עגל",
+        "ברית"
+      ]
+    },
+    {
+      "id": "moshe-humility",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 12:3",
+      "hebrew": "והאיש משה ענו [עניו] מאד מכל האדם אשר על פני האדמה",
+      "url": "https://www.sefaria.org/Numbers.12.3",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "humble",
+        "humility",
+        "Miriam",
+        "narrator",
+        "humildad",
+        "ענווה",
+        "ענו"
+      ]
+    },
+    {
+      "id": "moshe-rock",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        39
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 20:10-12",
+      "hebrew": "ויקהלו משה ואהרן את הקהל אל פני הסלע ויאמר להם שמעו נא המרים המן הסלע הזה נוציא לכם מים\nוירם משה את ידו ויך את הסלע במטהו פעמים ויצאו מים רבים ותשת העדה ובעירם\nויאמר יהוה אל משה ואל אהרן יען לא האמנתם בי להקדישני לעיני בני ישראל לכן לא תביאו את הקהל הזה אל הארץ אשר נתתי להם",
+      "url": "https://www.sefaria.org/Numbers.20.10-12",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "rock",
+        "water",
+        "Meribah",
+        "regret",
+        "consequence",
+        "roca",
+        "agua",
+        "סלע",
+        "מריבה"
+      ]
+    },
+    {
+      "id": "moshe-succession",
+      "personaIds": [
+        "moshe"
+      ],
+      "parshaIds": [
+        41
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Numbers 27:15-18",
+      "hebrew": "וידבר משה אל יהוה לאמר\nיפקד יהוה אלהי הרוחת לכל בשר איש על העדה\nאשר יצא לפניהם ואשר יבא לפניהם ואשר יוציאם ואשר יביאם ולא תהיה עדת יהוה כצאן אשר אין להם רעה\nויאמר יהוה אל משה קח לך את יהושע בן נון איש אשר רוח בו וסמכת את ידך עליו",
+      "url": "https://www.sefaria.org/Numbers.27.15-18",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "succession",
+        "Joshua",
+        "leadership",
+        "shepherd",
+        "sucesión",
+        "Josué",
+        "יהושע",
+        "רועה"
+      ]
+    },
+    {
+      "id": "rashi-adam-question",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        1
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 3:9:1",
+      "hebrew": "איכה. יוֹדֵעַ הָיָה הֵיכָן הוּא אֶלָּא לִכָּנֵס עִמּוֹ בִּדְבָרִים, שֶׁלֹּא יְהֵא נִבְהָל לְהָשִׁיב אִם יַעֲנִישֵׁהוּ פִּתְאוֹם (בראשית רבה), וְכֵן בְּקַיִן אָמַר לוֹ אֵי הֶבֶל אָחִיךָ (בראשית ד), וְכֵן בְּבִלְעָם מִי הָאֲנָשִׁים הָאֵלֶּה עִמָּךְ (במדבר כ\"ב), לִכָּנֵס עִמָּהֶם בִּדְבָרִים, וְכֵן בְּחִזְקִיָּה בִּשְׁלוּחֵי מְרֹאדַךְ בַּלְאֲדָן:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.3.9.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Adam",
+        "conversation",
+        "question",
+        "where are you",
+        "pregunta",
+        "diálogo",
+        "איכה",
+        "אדם"
+      ]
+    },
+    {
+      "id": "rashi-avraham-leave",
+      "personaIds": [
+        "rashi",
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 12:1:1",
+      "hebrew": "לך לך. לַהֲנָאָתְךָ וּלְטוֹבָתְךָ, שָׁם אֶעֶשְׂךָ לְגוֹי גָדוֹל, כָּאן אִי אַתָּה זוֹכֶה לְבָנִים, וְעוֹד שֶׁאוֹדִיעַ טִבְעֲךָ בָּעוֹלָם:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.12.1.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "leave",
+        "calling",
+        "benefit",
+        "journey",
+        "salir",
+        "beneficio",
+        "לך לך",
+        "טובה"
+      ]
+    },
+    {
+      "id": "rashi-moshe-burden",
+      "personaIds": [
+        "rashi",
+        "moshe"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Exodus 2:11:2",
+      "hebrew": "וירא בסבלתם. נָתַן עֵינָיו וְלִבּוֹ לִהְיוֹת מֵצֵר עֲלֵיהֶם (שמות רבה א'):",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.2.11.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "suffering",
+        "compassion",
+        "attention",
+        "compasión",
+        "סבל",
+        "לב"
+      ]
+    },
+    {
+      "id": "rashi-rebuke",
+      "personaIds": [
+        "rashi",
+        "moshe"
+      ],
+      "parshaIds": [
+        44
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Deuteronomy 1:1:1",
+      "hebrew": "אלה הדברים. לְפִי שֶׁהֵן דִּבְרֵי תוֹכָחוֹת וּמָנָה כָאן כָּל הַמְּקוֹמוֹת שֶׁהִכְעִיסוּ לִפְנֵי הַמָּקוֹם בָּהֶן, לְפִיכָךְ סָתַם אֶת הַדְּבָרִים וְהִזְכִּירָם בְּרֶמֶז מִפְּנֵי כְבוֹדָן שֶׁל יִשְׂרָאֵל (עי' ספרי):",
+      "url": "https://www.sefaria.org/Rashi_on_Deuteronomy.1.1.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "rebuke",
+        "dignity",
+        "allusion",
+        "people",
+        "reproche",
+        "dignidad",
+        "תוכחה",
+        "כבוד"
+      ]
+    },
+    {
+      "id": "rambam-free-choice",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Repentance 5:1",
+      "hebrew": "רשות לכל אדם נתונה: אם רצה להטות עצמו לדרך טובה ולהיות צדיק - הרשות בידו, ואם רצה להטות עצמו לדרך רעה ולהיות רשע - הרשות בידו.הוא שכתוב בתורה: \"הן האדם היה כאחד ממנו לדעת טוב ורע\", כלומר: הן מין זה של אדם היה יחיד בעולם ואין מין שני דומה לו בזה הענין, שיהא הוא מעצמו בדעתו ובמחשבתו יודע הטוב והרע ועושה כל מה שהוא חפץ, ואין מי שיעכב בידו מלעשות הטוב או הרע. וכיון שכן הוא \"פן ישלח ידו\".",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.5.1",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "free will",
+        "choice",
+        "responsibility",
+        "change",
+        "libertad",
+        "elección",
+        "בחירה",
+        "רשות"
+      ]
+    },
+    {
+      "id": "rambam-repentance",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Repentance 2:2",
+      "hebrew": "ומה היא התשובה? הוא שיעזוב החוטא חטאו, ויסירו ממחשבתו, ויגמור בלבו שלא יעשהו עוד, שנאמר: \"יעזוב רשע דרכו ואיש אוון מחשבותיו\" (ישעיהו נה, ז). וכן יתנחם על שעבר, שנאמר: \"כי אחרי שובי נחמתי\" (ירמיהו לא, יט), ויעיד עליו יודע תעלומות שלא ישוב לזה החטא לעולם, שנאמר: \"ולא נאמר עוד אלהינו למעשה ידינו\" (הושע יד, ד). וצריך להתודות בשפתיו ולומר עניינות אלו שגמר בלבו.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.2",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "repentance",
+        "confession",
+        "regret",
+        "change",
+        "teshuvah",
+        "arrepentimiento",
+        "תשובה",
+        "וידוי"
+      ]
+    },
+    {
+      "id": "rambam-repair",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "hebrew": "אין התשובה ולא יום הכפורים מכפרין אלא על עבירות שבין אדם למקום, כגון מי שאכל דבר אסור או בעל בעילה אסורה וכיוצא בהן.אבל עבירות שבין אדם לחבירו, כגון החובל את חבירו או המקלל חבירו או גוזלו וכיוצא בהן, אינו נמחל לו לעולם, עד שיתן לחבירו מה שהוא חייב לו וירצהו.אף על פי שהחזיר לו ממון שהוא חייב לו, צריך לרצותו ולשאול ממנו שימחול לו. אפילו לא הקניט את חבירו אלא בדברים, צריך לפייסו ולפגע בו עד שימחול לו.לא רצה חבירו למחול לו, מביא לו שורה של שלשה בני אדם מריעיו ופוגעין בו ומבקשין ממנו. לא נתרצה להן, מביא לו שניה ושלישית. לא רצה, מניחו והולך לו וזה שלא מחל, הוא החוטא. ואם היה רבו, הולך ובא אפילו אלף פעמים עד שימחול לו.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.9",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "apology",
+        "forgiveness",
+        "repair",
+        "interpersonal",
+        "Yom Kippur",
+        "perdón",
+        "reparar",
+        "פיוס",
+        "סליחה"
+      ]
+    },
+    {
+      "id": "rambam-balance",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Human Dispositions 1:4",
+      "hebrew": "הדרך הישרה היא מדה בינונית שבכל דעה ודעה מכל הדעות שיש לו לאדם והיא הדעה שהיא רחוקה משתי הקצוות ריחוק שוה ואינה קרובה לא לזו ולא לזו לפיכך צוו חכמים הראשונים שיהא אדם שם דעותיו תמיד ומשער אותם ומכוין אותם בדרך האמצעית כדי שיהא שלם בגופו כיצד לא יהא בעל חמה נוח לכעוס ולא כמת שאינו מרגיש אלא בינוני לא יכעוס אלא על דבר גדול שראוי לכעוס עליו כדי שלא יעשה כיוצא בו פעם אחרת וכן לא יתאוה אלא לדברים שהגוף צריך להן ואי אפשר להיות בזולתן כענין שנאמר צדיק אוכל לשובע נפשו וכן לא יהיה עמל בעסקו אלא להשיג דבר שצריך לו לחיי שעה כענין שנאמר טוב מעט לצדיק ולא יקפוץ ידו ביותר ולא יפזר ממונו אלא נותן צדקה כפי מסת ידו ומלוה כראוי למי שצריך ולא יהא מהולל ושוחק ולא עצב ואונן אלא שמח כל ימיו בנחת בסבר פנים יפות וכן שאר דעותיו ודרך זו היא דרך החכמים כל אדם שדעותיו דעות בינונית ממוצעות נקרא חכם.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.1.4",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "dispositions",
+        "character",
+        "mean",
+        "habits",
+        "balance",
+        "equilibrio",
+        "carácter",
+        "מידות",
+        "דרך האמצע"
+      ]
+    },
+    {
+      "id": "rambam-resentment",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "hebrew": "כשיחטא איש לאיש לא ישטמנו וישתוק כמו שנאמר ברשעים ולא דבר אבשלום את אמנון מאומה למרע ועד טוב כי שנא אבשלום את אמנון אלא מצוה עליו להודיעו ולומר לו למה עשית לי כך וכך ולמה חטאת לי בדבר פלוני שנאמר הוכח תוכיח את עמיתך ואם חזר ובקש ממנו למחול לו צריך למחול ולא יהא המוחל אכזרי שנאמר ויתפלל אברהם אל האלהים.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.6.6",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "resentment",
+        "honest conversation",
+        "conflict",
+        "hatred",
+        "hablar",
+        "rencor",
+        "תוכחה",
+        "שנאה"
+      ]
+    },
+    {
+      "id": "rambam-study",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Torah Study 3:1",
+      "hebrew": "בשלשה כתרים נכתרו ישראל כתר תורה וכתר כהונה וכתר מלכות כתר כהונה זכה בו אהרן שנאמר והיתה לו ולזרעו אחריו ברית כהנת עולם כתר מלכות זכה בו דוד שנאמר זרעו לעולם יהיה וכסאו כשמש נגדי כתר תורה הרי מונח ועומד ומוכן לכל ישראל שנאמר תורה צוה לנו משה מורשה קהלת יעקב כל מי שירצה יבא ויטול שמא תאמר שאותם הכתרים גדולים מכתר תורה הרי הוא אומר בי מלכים ימלוכו ורוזנים יחוקקו צדק בי שרים ישורו הא למדת שכתר תורה גדול משניהם.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Torah_Study.3.1",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Torah study",
+        "crown",
+        "heritage",
+        "estudio",
+        "corona",
+        "כתר תורה",
+        "תלמוד"
+      ]
+    },
+    {
+      "id": "ramchal-purpose",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Derekh Hashem, Part One, On the Purpose of Creation 1",
+      "hebrew": "התכלית בבריאה: הנה התכלית בבריאה היה להטיב מטובו ית׳‎ לזולתו והנה תראה כי הוא לבדו ית״ש השלימות האמיתי המשולל מכל החסרונות ואין שלימות אחר כמוהו כלל. ונמצא שכל שלימות שידומה חוץ משלימותו ית׳‎ הנה איננו שלימות אמיתי אלא יקרא שלימות בערך אל ענין חסר ממנו אך השלימות בהחלט אינו אלא שלימותו ית׳‎ וע״כ בהיות חפצו ית׳‎ להטיב לזולתו לא יספיק לו בהיותו מטיב קצת טוב אלא בהיותו מטיב תכלית הטוב שאפשר לברואים שיקבלו ובהיותו הוא לבדו ית׳‎ הטוב האמיתי לא יסתפק חפצו הטוב אלא בהיותו מהנה לזולתו בטוב ההוא עצמו שהוא בו ית׳‎ מצד עצמו שהוא הטוב השלם והאמיתי. והנה מצד אחר הטוב הזה א״א שימצא אלא בו ע״כ גזרה חכמתו שמציאות ההטבה האמיתית הזאת יהיה במה שיותן מקום לברואים לשיתדבקו בו ית׳‎ באותו השיעור שאפשר להם שיתדבקו ואז נמצא שמה מצד עצמם א״א שיתוארו בשלימות כשלימותו ית׳‎ הנה מצד התדבקם בו יגיע להם באותו השיעור שאפשר ליתאר בשלימות ההוא ית׳‎ מצד היותם מתדבקים בו וימצאו נהנים בטובה האמיתית ההיא בערך שאפשר להם ליהנות בה ונמצא היות כונתו ית״ש בבריאה שברא לברוא מי שיהיה נהנה בטובו ית׳‎ באותו הדרך שאפשר שיהנה בו:",
+      "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_the_Purpose_of_Creation.1",
+      "version": "Handwritten Manuscript EH 47 C 32. 1896",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://etshaimmanuscripts.nl/eh_47_c_32/",
+      "keywords": [
+        "creation",
+        "purpose",
+        "goodness",
+        "benefit",
+        "creación",
+        "bondad",
+        "תכלית",
+        "הטבה"
+      ]
+    },
+    {
+      "id": "ramchal-acquired-good",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Derekh Hashem, Part One, On the Purpose of Creation 2",
+      "hebrew": "ענין השלימות והחסרונות וקנית השלימות: ואולם גזרה חכמתו שלהיות הטוב שלם ראוי שיהיה הנהנה בו בעל הטוב ההוא פי׳‎ מי שיקנה הטוב בעצמו ולא מי שיתלוה לו הטוב בדרך מקרה ותראה שזה נקרא קצת התדמות בשיעור שאפשר אל שלימותו ית׳‎ כי הנה הוא ית״ש שלם בעצמו ולא במקרה אלא מצד אמתת ענינו מוכרח בו השלימות ומשוללים ממנו החסרונות בהכרח ואולם זה א״א שימצא בזולתו שיהיה אמתתו מכרחת לו השלימות ומעדרת ממנו החסרונות אך להתדמות לזה במקצת צריך שלפחות יהיה הוא הקונה השלימות שאין אמתת ענינו מכריח לו ויהיה הוא מעדיר מעצמו החסרונות שהיו אפשריים בו וע״כ גזר וסידר שיבראו עניני שלימות ועניני חסרון ותברא בריה שיהיה בה האפשרות לשני הענינים בשוה ויותנו לבריה הזאת אמצעיים שעל ידם תקנה לעצמה את השלימיות ותעדיר ממנה את החסרונות ואז יקרא שנתדמית במה שהיה אפשר לה לבוראה ותהיה ראויה לידבק בו וליהנות בטובו:",
+      "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_the_Purpose_of_Creation.2",
+      "version": "Handwritten Manuscript EH 47 C 32. 1896",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://etshaimmanuscripts.nl/eh_47_c_32/",
+      "keywords": [
+        "acquired good",
+        "resemblance",
+        "choice",
+        "perfection",
+        "gift",
+        "effort",
+        "esfuerzo",
+        "semejanza",
+        "קנין",
+        "שלמות"
+      ]
+    },
+    {
+      "id": "ramchal-purpose-life",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 1:1",
+      "hebrew": "יסוד החסידות ושרש העבודה התמימה הוא שיתברר ויתאמת אצל האדם מה חובתו בעולמו ולמה צריך שישים מבטו ומגמתו בכל אשר הוא עמל כל ימי חייו.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.1.1",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "purpose",
+        "vocation",
+        "aim",
+        "duty",
+        "propósito",
+        "deber",
+        "חובה",
+        "תכלית"
+      ]
+    },
+    {
+      "id": "ramchal-watchfulness",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 2:1",
+      "hebrew": "הנה ענין הזהירות הוא שיהיה האדם נזהר במעשיו ובעניניו, כלומר, מתבונן ומפקח על מעשיו ודרכיו, הטובים הם אם לא, לבלתי עזוב נפשו לסכנת האבדון חס וחלילה ולא ילך במהלך הרגלו כעור באפלה.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.2.1",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "watchfulness",
+        "habits",
+        "attention",
+        "reflection",
+        "atención",
+        "vigilancia",
+        "זהירות",
+        "הרגל"
+      ]
+    },
+    {
+      "id": "ramchal-enthusiasm",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 7:20",
+      "hebrew": "ואמנם, התבונן עוד, שכמו שהזריזות הוא תולדת ההתלהטות הפנימי, כן מן הזריזות יולד ההתלהטות. והיינו, כי מי שמרגיש עצמו במעשה המצוה כמו שהוא ממהר תנועתו החיצונה, כן הנה הוא גורם שתבער בו תנועתו הפנימית כמו כן, והחשק והחפץ יתגבר בו וילך. אך אם יתנהג בכבדות בתנועת איבריו, גם תנועת רוחו תשקע ותכבה. וזה דבר שהנסיון יעידהו.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.7.20",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "zeal",
+        "enthusiasm",
+        "action",
+        "motivation",
+        "habits",
+        "entusiasmo",
+        "motivación",
+        "זריזות",
+        "התלהטות"
+      ]
+    },
+    {
+      "id": "rashi-gossip",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        30
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Leviticus 19:16:1",
+      "hebrew": "לא תלך רכיל. אֲנִי אוֹמֵר עַל שֵׁם שֶׁכָּל מְשַׁלְּחֵי מְדָנִים וּמְסַפְּרֵי לָשׁוֹן הָרַע הוֹלְכִים בְּבָתֵּי רֵעֵיהֶם לְרַגֵּל מַה יִּרְאוּ רָע, אוֹ מַה יִּשְׁמְעוּ רָע, לְסַפֵּר בַּשּׁוּק, נִקְרָאִים הוֹלְכֵי רָכִיל — הוֹלְכֵי רְגִילָה, אשפיי\"מנט בְּלַעַז. וּרְאָיָה לִדְבָרַי, שֶׁלֹּא מָצִינוּ רְכִילוּת שֶׁאֵין כָּתוּב בִּלְשׁוֹן הֲלִיכָה, לֹא תֵלֵךְ רָכִיל, הֹלְכֵי רָכִיל נְחֹשֶׁת וּבַרְזֶל (ירמיהו ו'), וּשְׁאָר לָשׁוֹן הָרַע אֵין כָּתוּב בּוֹ הֲלִיכָה, מְלָשְׁנִי בַסֵּתֶר רֵעֵהוּ (תהילים ק\"א), לָשׁוֹן רְמִיָּה (שם ק\"כ), לָשׁוֹן מְדַבֶּרֶת גְּדֹלוֹת (שם י\"ב); לְכָךְ אֲנִי אוֹמֵר שֶׁהַלָּשׁוֹן הוֹלֵךְ וּמְרַגֵּל, שֶׁהַכַּ\"ף נֶחֱלֶפֶת בְּגִימֶ\"ל, שֶׁכָּל הָאוֹתִיּוֹת שֶׁמּוֹצָאֵיהֶם מִמָּקוֹם אֶחָד מִתְחַלְּפוֹת זוֹ בָזוֹ, בֵּי\"ת בְּפֵ\"א וְגִימֶ\"ל בְּכַ\"ף וְקוֹ\"ף, וְנוּ\"ן בְּלָמֶ\"ד, וְזַיִ\"ן בְּצָדִ\"י, וְכֵן וַיְרַגֵּל בְּעַבְדְּךָ (שמואל ב י\"ט) — רִגֵּל בְּמִרְמָה לֵאמֹר עָלַי רָעָה, וְכֵן לֹא רָגַל עַל לְשֹׁנוֹ (תהילים ט\"ו), וְכֵן רוֹכֵל — הַסּוֹחֵר וּמְרַגֵּל אַחַר כָּל סְחוֹרָה, וְכֵן הַמּוֹכֵר בְּשָׂמִים לְהִתְקַשֵּׁט בָּהֶם הַנָּשִׁים, עַל שֵׁם שֶׁמְּחַזֵּר תָּמִיד בָּעֲיָרוֹת, נִקְרָא רוֹכֵל לְשׁוֹן רוֹגֵל; לָא תֵיכוּל קוּרְצִין כְּמוֹ וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא (דניאל ג׳:ח׳), אָכַל בֵּיהּ קוּרְצָא בֵּי מַלְכָּא (ברכות נ\"ח:); נִרְאֶה בְעֵינַי שֶׁהָיָה מִשְׁפָּטָם לֶאֱכֹל בְּבֵית הַמְקַבֵּל דִּבְרֵיהֶם שׁוּם הַלְעָטָה, וְהוּא גְמַר חִזּוּק שֶׁדְּבָרָיו מְקֻיָּמִים וְיַעֲמִידֵם עַל הָאֱמֶת, וְאוֹתָהּ הַלְעָטָה נִקְרֵאת אֲכִילַת קוּרְצִין, לְשׁוֹן קוֹרֵץ בְּעֵינָיו (משלי ו'), שֶׁכֵּן דֶּרֶךְ כָּל הוֹלְכֵי רָכִיל לִקְרֹץ בְּעֵינֵיהֶם וְלִרְמֹז דִּבְרֵי רְכִילוּתָן, שֶׁלֹּא יָבִינוּ שְׁאָר הַשּׁוֹמְעִים:",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.19.16.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "gossip",
+        "peddler",
+        "walking",
+        "speech",
+        "lashon hara",
+        "rumores",
+        "chisme",
+        "רכיל",
+        "לשון הרע"
+      ]
+    }
+  ]
+}

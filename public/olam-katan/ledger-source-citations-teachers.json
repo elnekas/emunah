@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "rashi-deeds-as-legacy",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        2
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 6:9:1",
+      "hebrew": "אלה תולדת נח נח איש צדיק. הוֹאִיל וְהִזְכִּירוֹ סִפֵּר בְּשִׁבְחוֹ, שֶׁנֶּאֱמַר זֵכֶר צַדִּיק לִבְרָכָה (משלי י'). דָּבָר אַחֵר לִמֶּדְךָ שֶׁעִקַּר תּוֹלְדוֹתֵיהֶם שֶׁל צַדִּיקִים מַעֲשִׂים טוֹבִים:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.6.9.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "legacy",
+        "achievement",
+        "Noach",
+        "righteous deeds",
+        "children",
+        "legado",
+        "logro",
+        "buenas obras",
+        "hijos",
+        "מעשים טובים",
+        "תולדות",
+        "נח"
+      ]
+    },
+    {
+      "id": "rashi-present-deeds",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 21:17:2",
+      "hebrew": "באשר הוא שם. לְפִי מַעֲשִׂים שֶׁהוּא עוֹשֶׂה עַכְשָׁו הוּא נִדּוֹן, וְלֹא לְפִי מַה שֶּׁהוּא עָתִיד לַעֲשׂוֹת (ראש השנה ט\"ז), לְפִי שֶׁהָיוּ מַלְאֲכֵי הַשָּׁרֵת מְקַטְרְגִים וְאוֹמְרִים רִבּוֹנו שֶׁל עוֹלָם, מִי שֶׁעָתִיד זַרְעוֹ לְהָמִית בָּנֶיךָ בַּצָּמָא אַתָּה מַעֲלֶה לוֹ בְּאֵר, וְהוּא מְשִׁיבָם עַכְשָׁו מַה הוּא, צַדִּיק אוֹ רָשָׁע? אָמְרוּ לוֹ צַדִּיק, אָמַר לָהֶם לְפִי מַעֲשָׂיו שֶׁל עַכְשָׁו אֲנִי דָנוֹ, וְזֶהוּ בַּאֲשֶׁר הוּא שָׁם. וְהֵיכָן הֵמִית אֶת יִשְׂרָאֵל בַּצָּמָא? כְּשֶׁהֶגְלָם נְבוּכַדְנֶצַּר, שֶׁנֶּאֱמַר מַשָּׂא בַּעְרָב וְגוֹ' לִקְרַאת צָמֵא הֵתָיוּ מָיִם וְגוֹ' (ישעיהו כ\"א), כְּשֶׁהָיוּ מוֹלִיכִין אוֹתָם אֵצֶל עַרְבִיִּים, הָיוּ יִשְׂרָאֵל אוֹמְרִים לְשׁוֹבֵיהֶם בְּבַקָּשָׁה מִכֶּם הוֹלִיכוּנוּ אֵצֶל בְּנֵי דוֹדֵנוּ יִשְׁמָעֵאל וִירַחֲמוּ עָלֵינוּ, שֶׁנֶּאֱמַר אֹרְחוֹת דְּדָנִים (שם) – אַל תִּקְרֵי דְּדָנִים אֶלָּא דּוֹדִים – וְאֵלּוּ יוֹצְאִים לִקְרָאתָם וּמְבִיאִין לָהֶם בָּשָׂר וְדָג מָלוּחַ וְנוֹדוֹת נְפוּחִים, כִּסְבוּרִים יִשְׂרָאֵל שֶׁהֵם מְלֵאִים מַיִם, וּכְשֶׁמַּכְנִיסוֹ לְתוֹךְ פִּיו וּפוֹתְחוֹ, הָרוּחַ נִכְנֶסֶת בְּגוּפוֹ וּמֵת:",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.21.17.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Ishmael",
+        "judgment",
+        "mercy",
+        "present deeds",
+        "future actions",
+        "juicio",
+        "misericordia",
+        "acciones presentes",
+        "ישמעאל",
+        "באשר הוא שם",
+        "מעשים"
+      ]
+    },
+    {
+      "id": "rashi-presence-leaves-mark",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 28:10:2",
+      "hebrew": "ויצא. לֹא הָיָה צָרִיךְ לִכְתֹּב אֶלָּא וַיֵּלֶךְ יַעֲקֹב חָרָנָה, וְלָמָּה הִזְכִּיר יְצִיאָתוֹ? אֶלָּא מַגִּיד שֶׁיְּצִיאַת צַדִּיק מִן הַמָּקוֹם עוֹשָׂה רֹשֶׁם, שֶׁבִּזְמַן שֶׁהַצַּדִּיק בָּעִיר, הוּא הוֹדָהּ הוּא זִיוָהּ הוּא הֲדָרָהּ; יָצָא מִשָּׁם, פָּנָה הוֹדָהּ פָּנָה זִיוָהּ פָּנָה הֲדָרָהּ. וְכֵן וַתֵּצֵא מִן הַמָּקוֹם הָאָמוּר בְּנָעֳמִי וְרוּת (רות א'):",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.28.10.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Yaakov",
+        "community",
+        "leaving home",
+        "influence",
+        "presence",
+        "comunidad",
+        "influencia",
+        "partida",
+        "יעקב",
+        "יציאת צדיק",
+        "רושם"
+      ]
+    },
+    {
+      "id": "rashi-yaakov-two-fears",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        8
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Genesis 32:8:1",
+      "hebrew": "ויירא ויצר. וַיִּירָא שֶׁמָּא יֵהָרֵג, וַיֵּצֶר לוֹ אִם יַהֲרֹג הוּא אֶת אֲחֵרִים (בראשית רבה ותנחומא):",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.32.8.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Yaakov",
+        "Esav",
+        "fear",
+        "distress",
+        "confrontation",
+        "killing",
+        "miedo",
+        "angustia",
+        "conflicto",
+        "יעקב",
+        "עשו",
+        "ויירא",
+        "ויצר"
+      ]
+    },
+    {
+      "id": "rashi-one-heart-at-sinai",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        17
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Exodus 19:2:2",
+      "hebrew": "ויחן שם ישראל. כְּאִישׁ אֶחָד בְּלֵב אֶחָד, אֲבָל שְׁאָר כָּל הַחֲנִיּוֹת בְּתַרְעוֹמוֹת וּבְמַחֲלֹקֶת:",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.19.2.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "Sinai",
+        "unity",
+        "one heart",
+        "community",
+        "quarrel",
+        "unidad",
+        "un corazón",
+        "comunidad",
+        "אחדות",
+        "לב אחד",
+        "מחלוקת"
+      ]
+    },
+    {
+      "id": "rashi-service-from-love",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        45
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Deuteronomy 6:5:1",
+      "hebrew": "ואהבת. עֲשֵׂה דְּבָרָיו מֵאַהֲבָה, אֵינוֹ דוֹמֶה הָעוֹשֶׂה מֵאַהֲבָה לָעוֹשֶׂה מִיִּרְאָה, הָעוֹשֶׂה אֵצֶל רַבּוֹ מִיִּרְאָה, כְּשֶׁהוּא מַטְרִיחַ עָלָיו מַנִּיחוֹ וְהוֹלֵךְ לוֹ (שם):",
+      "url": "https://www.sefaria.org/Rashi_on_Deuteronomy.6.5.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "love",
+        "fear",
+        "motivation",
+        "service",
+        "Shema",
+        "amor",
+        "temor",
+        "motivación",
+        "אהבה",
+        "יראה",
+        "ואהבת"
+      ]
+    },
+    {
+      "id": "rashi-love-your-neighbor",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [
+        30
+      ],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Leviticus 19:18:2",
+      "hebrew": "ואהבת לרעך כמוך. אָמַר רַבִּי עֲקִיבָא זֶה כְּלָל גָּדוֹל בַּתּוֹרָה (ספרא):",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.19.18.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "keywords": [
+        "Rashi",
+        "neighbor",
+        "love",
+        "Rabbi Akiva",
+        "principle",
+        "community",
+        "prójimo",
+        "amor",
+        "principio",
+        "ואהבת לרעך כמוך",
+        "כלל גדול",
+        "רבי עקיבא"
+      ]
+    },
+    {
+      "id": "rashi-reasoning-in-study",
+      "personaIds": [
+        "rashi"
+      ],
+      "parshaIds": [],
+      "kind": "commentary",
+      "author": "Rashi",
+      "ref": "Rashi on Berakhot 5a:3:3",
+      "hebrew": "זה גמרא – סברת טעמי המשניות שממנו יוצאה הוראה. אבל המורים הוראה מן המשנה נקראו מבלי העולם במס' סוטה (דף כב.):",
+      "url": "https://www.sefaria.org/Rashi_on_Berakhot.5a.3.3",
+      "version": "Vilna Edition",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001300957",
+      "keywords": [
+        "Rashi",
+        "Gemara",
+        "Mishnah",
+        "reasoning",
+        "study",
+        "teaching",
+        "ruling",
+        "Guemará",
+        "Mishná",
+        "razonamiento",
+        "estudio",
+        "גמרא",
+        "משנה",
+        "סברה",
+        "הוראה"
+      ]
+    },
+    {
+      "id": "rambam-sustaining-independence",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Gifts to the Poor 10:7",
+      "hebrew": "שמנה מעלות יש בצדקה זו למעלה מזו מעלה גדולה שאין למעלה ממנה זה המחזיק ביד ישראל שמך ונותן לו מתנה או הלואה או עושה עמו שותפות או ממציא לו מלאכה כדי לחזק את ידו עד שלא יצטרך לבריות לשאול ועל זה נאמר והחזקת בו גר ותושב וחי עמך כלומר החזק בו עד שלא יפול ויצטרך.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Gifts_to_the_Poor.10.7",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "charity",
+        "poverty",
+        "independence",
+        "dignity",
+        "employment",
+        "partnership",
+        "loan",
+        "caridad",
+        "dignidad",
+        "independencia",
+        "empleo",
+        "צדקה",
+        "שותפות",
+        "הלוואה"
+      ]
+    },
+    {
+      "id": "rambam-change-when-tested",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "hebrew": "אי זו היא תשובה גמורה? זה שבא לידו דבר שעבר בו, ואפשר בידו לעשותו, ופירש ולא עשה מפני התשובה, לא מיראה ולא מכשלון כח. כיצד? הרי שבא על אשה בעבירה, ולאחר זמן נתייחד עמה, והוא עומד באהבתו בה ובכח גופו, ובמדינה שעבר בה, ופירש ולא עבר, זהו בעל תשובה גמורה. הוא ששלמה אמר: \"וזכור את בוראיך בימי בחורותיך\" (קהלת יב, א). ואם לא שב אלא בימי זקנותו, ובעת שאי אפשר לו לעשות מה שהיה עושה, אף על פי שאינה תשובה מעולה, מועלת היא לו ובעל תשובה הוא. אפילו עבר כל ימיו, ועשה תשובה ביום מיתתו ומת בתשובתו, כל עונותיו נמחלין, שנאמר: \"עד אשר לא תחשך השמש והאור והירח והכוכבים ושבו העבים אחר הגשם\" (קהלת יב, ב) שהוא יום המיתה, מכלל שאם זכר בוראו ושב קודם שימות, נסלח לו.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.1",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "teshuvah",
+        "repentance",
+        "change",
+        "regret",
+        "same situation",
+        "temptation",
+        "arrepentimiento",
+        "cambio",
+        "tentación",
+        "תשובה גמורה",
+        "חרטה",
+        "ניסיון"
+      ]
+    },
+    {
+      "id": "rambam-shofar-awakening",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Repentance 3:4",
+      "hebrew": "אע\"פ שתקיעת שופר בראש השנה גזירת הכתוב, רמז יש בו, כלומר עורו ישינים משנתכם ונרדמים הקיצו מתרדמתכם וחפשו במעשיכם וחזרו בתשובה וזכרו בוראכם. אלו השוכחים את האמת בהבלי הזמן, ושוגים כל שנתם בהבל וריק אשר לא יועיל ולא יציל, הביטו לנפשותיכם והטיבו דרכיכם ומעלליכם. ויעזוב כל אחד מכם דרכו הרעה, ומחשבתו אשר לא טובה.לפיכך צריך כל אדם שיראה עצמו כל השנה כולה כאילו חציו זכאי וחציו חייב. וכן כל העולם חציו זכאי וחציו חייב.חטא חטא אחד, הרי הכריע את עצמו ואת כל העולם כולו לכף חובה וגרם לו השחתה. עשה מצוה אחת, הרי הכריע את עצמו ואת כל העולם כולו לכף זכות וגרם לו ולהם תשועה והצלה, שנאמר: \"וצדיק יסוד עולם\" (משלי י, כה). זה שצדק הכריע את כל העולם לזכות והצילו.ומפני ענין זה, נהגו כל בית ישראל להרבות בצדקה ובמעשים טובים ולעסוק במצות מראש השנה ועד יוה\"כ יתר מכל השנה.ונהגו כולם לקום בלילה בעשרה ימים אלו ולהתפלל בבתי כנסיות בדברי תחנונים ובכיבושין עד שיאור היום.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "shofar",
+        "awakening",
+        "Rosh Hashanah",
+        "self-examination",
+        "one deed",
+        "despertar",
+        "reflexión",
+        "acto",
+        "שופר",
+        "ראש השנה",
+        "תשובה"
+      ]
+    },
+    {
+      "id": "rambam-contemplation-and-awe",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Foundations of the Torah 2:2",
+      "hebrew": "והיאך היא הדרך לאהבתו ויראתו בשעה שיתבונן האדם במעשיו וברואיו הנפלאים הגדולים ויראה מהן חכמתו שאין לה ערך ולא קץ מיד הוא אוהב ומשבח ומפאר ומתאוה תאוה גדולה לידע השם הגדול כמו שאמר דוד צמאה נפשי לאלהים לאל חי וכשמחשב בדברים האלו עצמן מיד הוא נרתע לאחוריו ויפחד ויודע שהוא בריה קטנה שפלה אפלה עומדת בדעת קלה מעוטה לפני תמים דעות כמו שאמר דוד כי אראה שמיך מעשה אצבעותיך מה אנוש כי תזכרנו ולפי הדברים האלו אני מבאר כללים גדולים ממעשה רבון העולמים כדי שיהיו פתח למבין לאהוב את השם כמו שאמרו חכמים בענין אהבה שמתוך כך אתה מכיר את מי שאמר והיה העולם.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.2.2",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "nature",
+        "creation",
+        "wonder",
+        "awe",
+        "love of Hashem",
+        "contemplation",
+        "naturaleza",
+        "creación",
+        "asombro",
+        "יראה",
+        "אהבה",
+        "התבוננות"
+      ]
+    },
+    {
+      "id": "rambam-set-time-for-study",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Torah Study 1:8",
+      "hebrew": "כל איש מישראל חייב בתלמוד תורה בין עני בין עשיר בין שלם בגופו בין בעל יסורין בין בחור בין שהיה זקן גדול שתשש כחו אפילו היה עני המתפרנס מן הצדקה ומחזר על הפתחים ואפילו בעל אשה ובנים חייב לקבוע לו זמן לתלמוד תורה ביום ובלילה שנאמר והגית בו יומם ולילה.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Torah_Study.1.8",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "learning",
+        "busy schedule",
+        "old age",
+        "poverty",
+        "daily study",
+        "estudio diario",
+        "horario",
+        "pobreza",
+        "תלמוד תורה",
+        "קביעות",
+        "יום ולילה"
+      ]
+    },
+    {
+      "id": "rambam-humility-and-anger",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Human Dispositions 2:3",
+      "hebrew": "ויש דעות שאסור לו לאדם לנהוג בהן בבינונית אלא יתרחק מן הקצה האחד עד הקצה האחר והוא גובה לב שאין דרך הטובה שיהיה אדם עניו בלבד אלא שיהיה שפל רוח ותהיה רוחו נמוכה למאד ולפיכך נאמר במשה רבינו ענו מאד ולא נאמר ענו בלבד ולפיכך צוו חכמים מאד מאד הוי שפל רוח ועוד אמרו שכל המגביה לבו כפר בעיקר שנאמר ורם לבבך ושכחת את ה' אלקיך ועוד אמרו בשמתא מאן דאית ביה גסות הרוח ואפילו מקצתה וכן הכעס מדה רעה היא עד למאד וראוי לאדם שיתרחק ממנה עד הקצה האחר וילמד עצמו שלא יכעוס ואפילו על דבר שראוי לכעוס עליו ואם רצה להטיל אימה על בניו ובני ביתו או על הציבור אם היה פרנס ורצה לכעוס עליהן כדי שיחזרו למוטב יראה עצמו בפניהם שהוא כועס כדי לייסרם ותהיה דעתו מיושבת בינו לבין עצמו כאדם שהוא מדמה כועס בשעת כעסו והוא אינו כועס אמרו חכמים הראשונים כל הכועס כאילו עובד עבודת כוכבים ואמרו שכל הכועס אם חכם הוא חכמתו מסתלקת ממנו ואם נביא הוא נבואתו מסתלקת ממנו ובעלי כעס אין חייהם חיים לפיכך צוו להתרחק מן הכעס עד שינהיג עצמו שלא ירגיש אפילו לדברים המכעיסים וזו היא הדרך הטובה ודרך הצדיקים הן עלובין ואינן עולבין שומעים חרפתם ואינם משיבין עושין מאהבה ושמחים ביסורים ועליהם הכתוב אומר ואוהביו כצאת השמש בגבורתו.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.2.3",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "humility",
+        "pride",
+        "anger",
+        "Moshe",
+        "temperament",
+        "humildad",
+        "orgullo",
+        "ira",
+        "ענווה",
+        "כעס",
+        "גאוה"
+      ]
+    },
+    {
+      "id": "rambam-shabbat-within-means",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Sabbath 30:7",
+      "hebrew": "איזהו עונג זהו שאמרו חכמים שצריך לתקן תבשיל שמן ביותר ומשקה מבושם לשבת הכל לפי ממונו של אדם. וכל המרבה בהוצאת שבת ובתיקון מאכלים רבים וטובים הרי זה משובח. ואם אין ידו משגת אפילו לא עשה אלא שלק וכיוצא בו משום כבוד שבת הרי זה עונג שבת. ואינו חייב להצר לעצמו ולשאול מאחרים כדי להרבות במאכל בשבת. אמרו חכמים הראשונים עשה שבתך חול ואל תצטרך לבריות.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Sabbath.30.7",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%A9%D7%91%D7%AA_%D7%90",
+      "keywords": [
+        "Rambam",
+        "Shabbat",
+        "delight",
+        "food",
+        "limited means",
+        "honor",
+        "debt",
+        "Shabat",
+        "deleite",
+        "recursos",
+        "שבת",
+        "עונג",
+        "כבוד"
+      ]
+    },
+    {
+      "id": "rambam-speech-of-scholar",
+      "personaIds": [
+        "rambam"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Human Dispositions 5:7",
+      "hebrew": "תלמיד חכם לא יהא צועק וצווח בשעת דבורו כבהמות וחיות ולא יגביה קולו ביותר אלא דבורו בנחת עם כל הבריות וכשידבר בנחת יזהר שלא יתרחק עד שיראה כדברי גסי הרוח ומקדים שלום לכל האדם כדי שתהא רוחן נוחה הימנו ודן את כל האדם לכף זכות מספר בשבח חבירו ולא בגנותו כלל אוהב שלום ורודף שלום אם רואה שדבריו מועילים ונשמעים אומר ואם לאו שותק כיצד לא ירצה חבירו בשעת כעסו ולא ישאל לו על נדרו בשעה שנדר עד שתתקרר דעתו וינוח ולא ינחמנו בשעה שמתו מוטל לפניו מפני שהוא בהול עד שיקברהו וכן כל כיוצא באלו ולא יראה לחבירו בשעת קלקלתו אלא יעלים עיניו ממנו ולא ישנה בדבורו ולא יוסיף ולא יגרע אלא בדברי שלום וכיוצא בהן כללו של דבר אינו מדבר אלא בדברי חכמה או בגמילות חסדים וכיוצא בהן ולא יספר עם אשה בשוק ואפילו היא אשתו או אחותו או בתו.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.5.7",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Rambam",
+        "speaking gently",
+        "listening",
+        "judging favorably",
+        "peace",
+        "greeting",
+        "hablar con calma",
+        "paz",
+        "juzgar favorablemente",
+        "דיבור בנחת",
+        "לכף זכות",
+        "שלום"
+      ]
+    },
+    {
+      "id": "ramchal-examining-the-fabric",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 3:10",
+      "hebrew": "והרי זה כממשמש בבגד לבחון הטוב וחזק הוא או חלש ובלוי כן ימשמש במעשיו לבחון תכונתם בתכלית ההבחנה עד שישאר זך ונקי.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.3.10",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "Ramchal",
+        "watchfulness",
+        "self-examination",
+        "conduct",
+        "fabric",
+        "inspection",
+        "vigilancia",
+        "examen personal",
+        "tela",
+        "זהירות",
+        "משמוש",
+        "בחינת המעשים"
+      ]
+    },
+    {
+      "id": "ramchal-obstacles-to-attention",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 5:2",
+      "hebrew": "האחד הוא הטפול והטרדה העולמית, השני, השחוק והלצון, השלישי החברה הרעה. ונדבר בהם אחד לאחד.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.5.2",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "Ramchal",
+        "distraction",
+        "busyness",
+        "mockery",
+        "bad company",
+        "watchfulness",
+        "distracción",
+        "burla",
+        "malas compañías",
+        "טרדה",
+        "לצון",
+        "חברה רעה"
+      ]
+    },
+    {
+      "id": "ramchal-avoiding-and-doing",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 6:1",
+      "hebrew": "אחר הזהירות יבוא הזריזות, כי הזהירות סובב על ה\"לא תעשה\" והזריזות על ה\"עשה\", והיינו (תהילים לד טו): סור מרע ועשה טוב.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.6.1",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "Ramchal",
+        "initiative",
+        "zeal",
+        "watchfulness",
+        "doing good",
+        "avoiding harm",
+        "iniciativa",
+        "diligencia",
+        "hacer el bien",
+        "זריזות",
+        "זהירות",
+        "עשה טוב"
+      ]
+    },
+    {
+      "id": "ramchal-purity-of-intention",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 16:1",
+      "hebrew": "הטהרה היא תיקון הלב והמחשבות. וזה הלשון מצאנוהו אצל דוד שאמר (תהלים נא:יב): לב טהור ברא לי אלקים.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.16.1",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "Ramchal",
+        "purity",
+        "intention",
+        "heart",
+        "thoughts",
+        "purifying motives",
+        "pureza",
+        "intención",
+        "corazón",
+        "טהרה",
+        "לב",
+        "מחשבות"
+      ]
+    },
+    {
+      "id": "ramchal-carrying-a-burden",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Mesillat Yesharim 19:5",
+      "hebrew": "בגוף, שיהיה משתדל לעזור כל אדם במה שיוכל ויקל משאם מעליהם, והוא מה ששנינו (אבות פ\"ו): ונושא בעול עם חבירו ואם מגיע לחבירו איזה נזק בגופו, והוא יוכל למנוע אותו או להסירו, יטרח כדי לעשותו.",
+      "url": "https://www.sefaria.org/Mesillat_Yesharim.19.5",
+      "version": "Shechem Messilat Yesharim",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.shechem.org/torah/mesyesh/hindex.htm",
+      "keywords": [
+        "Ramchal",
+        "compassion",
+        "helping others",
+        "carrying burdens",
+        "preventing harm",
+        "compasión",
+        "ayuda",
+        "carga",
+        "חסידות",
+        "נושא בעול",
+        "נזק"
+      ]
+    },
+    {
+      "id": "ramchal-owning-our-choices",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Derekh Hashem, Part One, On Mankind 1",
+      "hebrew": "בחירת האדם: כבר זכרנו היות האדם אותה הבריה הנבראת לידבק בו ית׳‎ והיא המוטלת בין השלימות והחסרונות והיכולת בידו לקנות השלימות. ואולם צריך שיהיה זה בבחירותו ורצונו כי אלו היה מוכרח במעשיו להיות בוחר עכ״פ בשלימות לא היה נקרא באמת בעל שלימותו כי איננו בעליו כיון שהוכרח מאחר לקנות והמקנהו הוא בעל שלימותו ולא היתה הכונה העליונה מתקיימת. ע״כ הוכרח שיונח הדבר לבחירתו שתהיה נטיתו שקולה לב׳‎ הצדדין ולא מוכרחת לא׳‎ מהם ויהיה בו כח הבחירה לבחור בדעת ובחפץ באיזה מהם שירצה והיכולת ג״כ בידו לקנות איזה מהם שירצה ע״כ נברא האדם ביצ״ט ויצ״ר והבחירה בידו להטות עצמו לצד שהוא רוצה:",
+      "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_Mankind.1",
+      "version": "Handwritten Manuscript EH 47 C 32. 1896",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://etshaimmanuscripts.nl/eh_47_c_32/",
+      "keywords": [
+        "Ramchal",
+        "free will",
+        "independence",
+        "choice",
+        "perfection",
+        "agency",
+        "achievement",
+        "libre albedrío",
+        "independencia",
+        "elección",
+        "בחירה",
+        "שלמות",
+        "רצון"
+      ]
+    },
+    {
+      "id": "ramchal-body-and-soul",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Derekh Hashem, Part One, On Human Responsibility 2",
+      "hebrew": "תכונת האדם בעוה״ז: בבחינת האדם עצמו הנה כבר זכרנו איך הוא מורכב א׳‎ שנתרכבו בו ב׳‎ הפכים דהיינו הנשמה והגוף ואולם הנה אנחנו רואים בעינינו שהחומריות ראשוניי בו ותולדותיו חזקות בו מאד כי הנה מיד אחר לידתו כמעט כלו חמרי ואין השכל פועל בו אלא מעט. וכפי התגדלו ילך השכל הלוך וחזק בכל א׳‎ כפי ענינו ועכ״פ לא יסור החומריות ממשול בו ומהטות אותו אל ענינו אלא שאם יגדל בחכמה וילמד בה ויתחזק בדרכיה הנה יתאמץ לכבוש את טבעו ולא ישלח רסן תאוותיו מידו ויתעצם ללכת בהליכות השכל ואולם תוכיות הענינים האלה שאנו רואים הנה הוא שבמציאות החומר ועצמותו נמצא העכירות והחשך בטבע והוא מציאות רחוק מאד והפכי למה שהוא הענין באמת לקרבים אל האל ית׳‎ ומתדבקים בקדושתו והנשמה עצמה אעפ״י שבעצמה היא זכה ועליונה הנה בהכנסה בגוף החומרי והסתבכה בו נמצאת גרושה ודחויה מענינה הטבעי אל ענין הפכי לו וכבושה בו בכח מכריח לא תוכל לצאת ממנו אלא א״כ תתאמץ בכח חזק מן הכח המכריחה ובהיות שגזר האדון ב״ה שהרכבה זו של גוף האדם ונשמתו לא תפרד מעולם. (פי׳‎ כי פירוד המיתה אינו אלא דבר לפי שעה עד תחית המתים אך אח״כ צריכה לשוב לגוף ושניהם יתקיימו יחד לנצח נצחים) הנה מוכרח שתשתדל הנשמה ותתחזק ותהיה הולכת ומחלשת את כח חשך החומריות עד שישאר הגוף בלתי חשוך ואז יוכל להתעלות הוא עמה וליאור באור העליון תחת מה שהיתה מתחשכת ונשפלת היא עמו בתחלה. ואולם האדם בעה״ז הוא במצב א׳‎ שהחומר חזק בו וכמ״ש ובהיות החומר עכור וחשוך נמצא האדם בחשך גדול ורחוק מאד ממה שראוי לו שיהיה ליהיות מתדבק בו ית׳‎ ואמנם בזה צריך שישים השתדלותו לחזק את נשמתו נגד כח חמרו ולהיטיב את מצבו להעלות עצמו עילוי עד השיעור הראוי לו:",
+      "url": "https://www.sefaria.org/Derekh_Hashem,_Part_One,_On_Human_Responsibility.2",
+      "version": "Handwritten Manuscript EH 47 C 32. 1896",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://etshaimmanuscripts.nl/eh_47_c_32/",
+      "keywords": [
+        "Ramchal",
+        "body",
+        "soul",
+        "wisdom",
+        "desire",
+        "growth",
+        "body and soul",
+        "cuerpo",
+        "alma",
+        "crecimiento",
+        "גוף",
+        "נשמה",
+        "חכמה"
+      ]
+    },
+    {
+      "id": "ramchal-prayer-and-approach",
+      "personaIds": [
+        "ramchal"
+      ],
+      "parshaIds": [],
+      "kind": "work",
+      "author": "Ramchal",
+      "ref": "Derekh Hashem, Part Four, On Prayer 1",
+      "hebrew": "ענין התפלה: ענין התפלה הוא כי הנה מן הסדרים שסידרה החכמה העליונה הוא שלהיות הנבראים מקבלים שפע ממנו ית׳‎ צריך שיתעוררו הם אליו ויתקרבו לו ויבקשו פניו וכפי התעוררותם לו כן ימשך אליהם שפע. ואם לא יתעוררו לא ימשך להם. והנה האדון ב״ה חפץ ורוצה שתרבה טובת ברואיו בכל זמניהם והכין להם עבודה זו דבר יום ביומו שעל ידה ימשך להם שפע ההצלחה והברכה כפי מה שהם צריכים לפי מצבם זה בזה העולם:",
+      "url": "https://www.sefaria.org/Derekh_Hashem,_Part_Four,_On_Prayer.1",
+      "version": "Handwritten Manuscript EH 47 C 32. 1896",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://etshaimmanuscripts.nl/eh_47_c_32/",
+      "keywords": [
+        "Ramchal",
+        "prayer",
+        "request",
+        "closeness",
+        "blessing",
+        "initiative",
+        "plegaria",
+        "oración",
+        "cercanía",
+        "תפילה",
+        "שפע",
+        "בקשה"
+      ]
+    },
+    {
+      "id": "rambam-avraham-discovery-and-teaching",
+      "personaIds": [
+        "rambam",
+        "avraham"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "work",
+      "author": "Rambam",
+      "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 1:3",
+      "hebrew": "כיון שנגמל איתן זה התחיל לשוטט בדעתו והוא קטן והתחיל לחשוב ביום ובלילה והיה תמיה היאך אפשר שיהיה הגלגל הזה נוהג תמיד ולא יהיה לו מנהיג ומי יסבב אותו כי אי אפשר שיסבב את עצמו ולא היה לו מלמד ולא מודיע דבר אלא מושקע באור כשדים בין עובדי כוכבים הטפשים ואביו ואמו וכל העם עובדי כוכבים והוא עובד עמהם ולבו משוטט ומבין עד שהשיג דרך האמת והבין קו הצדק מתבונתו הנכונה וידע שיש שם אלוה אחד והוא מנהיג הגלגל והוא ברא הכל ואין בכל הנמצא אלוה חוץ ממנו וידע שכל העולם טועים ודבר שגרם להם לטעות זה שעובדים את הכוכבים ואת הצורות עד שאבד האמת מדעתם ובן ארבעים שנה הכיר אברהם את בוראו כיון שהכיר וידע התחיל להשיב תשובות על בני אור כשדים ולערוך דין עמהם ולומר שאין זו דרך האמת שאתם הולכים בה ושיבר הצלמים והתחיל להודיע לעם שאין ראוי לעבוד אלא לאלוה העולם ולו ראוי להשתחוות ולהקריב ולנסך כדי שיכירוהו כל הברואים הבאים וראוי לאבד ולשבר כל הצורות כדי שלא יטעו בהן כל העם כמו אלו שהם מדמים שאין שם אלוה אלא אלו:כיון שגבר עליהם בראיותיו בקש המלך להורגו ונעשה לו נס ויצא לחרן והתחיל לעמוד ולקרוא בקול גדול לכל העולם ולהודיעם שיש שם אלוה אחד לכל העולם ולו ראוי לעבוד והיה מהלך וקורא ומקבץ העם מעיר לעיר ומממלכה לממלכה עד שהגיע לארץ כנען והוא קורא שנאמר ויקרא שם בשם ה' אל עולם וכיון שהיו העם מתקבצין אליו ושואלין לו על דבריו היה מודיע לכל אחד ואחד כפי דעתו עד שיחזירהו לדרך האמת עד שנתקבצו אליו אלפים ורבבות והם אנשי בית אברהם ושתל בלבם העיקר הגדול הזה וחבר בו ספרים והודיעו ליצחק בנו וישב יצחק מלמד ומזהיר ויצחק הודיע ליעקב ומינהו ללמד וישב מלמד ומחזיק כל הנלוים אליו ויעקב אבינו למד בניו כולם והבדיל לוי ומינהו ראש והושיבו בישבה ללמד דרך השם ולשמור מצות אברהם וצוה את בניו שלא יפסיקו מבני לוי ממונה אחר ממונה כדי שלא תשכח הלמוד והיה הדבר הולך ומתגבר בבני יעקב ובנלוים עליהם ונעשית בעולם אומה שהיא יודעת את ה' עד שארכו הימים לישראל במצרים וחזרו ללמוד מעשיהן ולעבוד כוכבים כמותן חוץ משבט לוי שעמד במצות אבות ומעולם לא עבד שבט לוי עבודת כוכבים וכמעט קט היה העיקר ששתל אברהם נעקר וחוזרין בני יעקב לטעות העולם ותעיותן ומאהבת ה' אותנו ומשמרו את השבועה לאברהם אבינו עשה משה רבינו רבן של כל הנביאים ושלחו כיון שנתנבא משה רבינו ובחר ה' ישראל לנחלה הכתירן במצות והודיעם דרך עבודתו ומה יהיה משפט עבודת כוכבים וכל הטועים אחריה.",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Foreign_Worship_and_Customs_of_the_Nations.1.3",
+      "version": "Wikisource Mishneh Torah",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "versionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+      "keywords": [
+        "Avraham",
+        "Abraham",
+        "Rambam",
+        "finding Hashem",
+        "achievement",
+        "reasoning",
+        "teaching",
+        "monotheism",
+        "idolatry",
+        "passing on faith",
+        "razonamiento",
+        "enseñar",
+        "legado",
+        "monoteísmo",
+        "אמונה",
+        "אברהם",
+        "אחדות השם",
+        "הוראה",
+        "עבודה זרה"
+      ]
+    }
+  ]
+}
