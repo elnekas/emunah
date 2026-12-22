@@ -35,9 +35,9 @@ const text={
  es:{label:'Lectura de la Torá',automatic:'Automática',israel:'Israel',diaspora:'Diáspora (Jutz laAretz)',thisWeek:'Este Shabat',nextWeek:'Lectura festiva este Shabat · próxima parashá semanal',portion:'Empezar por',date:'Fecha de lectura',unavailable:'Lectura semanal no disponible; explora la Torá',source:'Calendario: Hebcal'},
  he:{label:'קריאת התורה',automatic:'אוטומטי',israel:'ארץ ישראל',diaspora:'חוץ לארץ',thisWeek:'השבת',nextWeek:'קריאת חג השבת · הפרשה השבועית הבאה',portion:'להתחיל בפרשת',date:'תאריך הקריאה',unavailable:'הפרשה השבועית אינה זמינה; ניתן לחקור את התורה',source:'לוח: Hebcal'}
 };
-export function setupWeeklyGate({doc=document,storage=localStorage,clock=()=>new Date(),zone=Intl.DateTimeFormat().resolvedOptions().timeZone}={}) {
+export function setupWeeklyGate({doc=document,storage,clock=()=>new Date(),zone=Intl.DateTimeFormat().resolvedOptions().timeZone}={}) {
  const region=doc.getElementById('ok-reading-region'), label=doc.getElementById('ok-region-label'), summary=doc.getElementById('ok-week-summary'), select=doc.getElementById('ok-week-portion'), selectLabel=doc.getElementById('ok-week-portion-label'), attribution=doc.getElementById('ok-week-source');
- let saved='auto';try{saved=validRegion(storage.getItem(regionKey))}catch{}
+ let saved='auto';try{storage??=globalThis.localStorage;saved=validRegion(storage.getItem(regionKey))}catch{}
  region.value=saved;let lang='en',reading=null;
  function refresh(language=lang){
   lang=text[language]?language:'en'; const t=text[lang]; const selection=validRegion(region.value);

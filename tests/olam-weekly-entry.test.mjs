@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {weeklyReading,effectiveRegion,selectWeeklyEntry} from '../public/olam-katan/runtime/weekly-parsha.js';
+import {weeklyReading,effectiveRegion,selectWeeklyEntry,setupWeeklyGate} from '../public/olam-katan/runtime/weekly-parsha.js';
 import {worldTarget} from '../public/olam-katan/runtime/part-ETE24EHO.js';
 import {start,schedule} from '../public/olam-katan/runtime/weekly-parsha-data.js';
 import {readFileSync} from 'node:fs';
@@ -46,4 +46,12 @@ test('real welcome path resolves weekly selection before the 3D launch and retai
  assert.match(html,/open.js\?v=weekly1/);assert.match(boot,/let y=weeklyGate.entry\(s\(\)\);/);
  assert.match(boot,/!s\(\).searchParams.has\("entry"\)/);
  assert.ok(boot.indexOf('weeklyGate.entry(s())')<boot.indexOf('await import("./part-6NYE7JF7.js'));
+});
+
+test('blocked browser storage cannot break the welcome boot',()=>{
+ const region={value:'',addEventListener(){}},doc={getElementById:id=>id==='ok-reading-region'?region:{}};
+ const previous=Object.getOwnPropertyDescriptor(globalThis,'localStorage');
+ Object.defineProperty(globalThis,'localStorage',{configurable:true,get(){throw new Error('Storage blocked')}});
+ try{assert.doesNotThrow(()=>setupWeeklyGate({doc,zone:'Asia/Jerusalem'}));assert.equal(region.value,'auto')}
+ finally{if(previous)Object.defineProperty(globalThis,'localStorage',previous);else delete globalThis.localStorage}
 });
