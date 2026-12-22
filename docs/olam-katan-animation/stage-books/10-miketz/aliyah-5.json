@@ -1,0 +1,189 @@
+{
+  "aliyah": 5,
+  "index": 4,
+  "refs": "42:19–43:15",
+  "title": {
+    "en": "From guilt to responsibility",
+    "es": "De la culpa a la responsabilidad",
+    "he": "מאשמה לערבות"
+  },
+  "native": {
+    "num": 5,
+    "verses": "42:19–43:15",
+    "gapId": 3,
+    "pshat": "Brothers admit guilt (\"Truly we are guilty regarding our brother\"); Yosef turns aside to weep and detains Shimon; brothers find silver returned in sacks; Yaakov rejects Reuven’s pledge (\"kill my two sons\") but accepts Yehudah’s personal surety (Anochi e’ervenu), releasing Binyamin under El Shaddai’s mercy.",
+    "olamKatan": "(See Gap #3) Contrast Reuven’s reactive, boundary-violating guilt (Bereishit Rabbah 91:9) with Yehudah’s mature Arevut (Bava Batra 173b; Makkot 11b; Ohr HaChaim 43:9) and Yaakov’s surrender of traumatized control to El Shaddai (Rashi / Ramban 43:14).",
+    "tier": "kaved",
+    "motor": "Ta’avah (Desire)",
+    "need": "Inner Space (HaMakom HaPnimi)",
+    "phase": "Phase 2: Containment & Vessel-Building",
+    "tags": [
+      "Kinah",
+      "Ahava",
+      "Teshuvah",
+      "ChomatHaHagana",
+      "Emunah"
+    ],
+    "sources": [
+      "Bereishit Rabbah",
+      "Rashi",
+      "Ramban",
+      "Ohr HaChaim",
+      "Makkot",
+      "Bava Batra"
+    ],
+    "locator": "source/native-and-assets.json → exactNativeParsha.aliyot[num=5], nativeLocalizedAliyot[num=5]"
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.42.19-38",
+    "https://www.sefaria.org/Genesis.43.1-15"
+  ],
+  "sourceCheck": "All 35 consecutive verses in Genesis 42:19–38 and 43:1–15 checked against Sefaria Miqra according to the Masorah, Hebrew. Native EN/ES/HE inner ledger separately verified. Original paraphrases.",
+  "beats": [
+    {
+      "id": "test",
+      "refs": "Genesis 42:19–20",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yosef_viceroy",
+        "brothers-ten"
+      ],
+      "props": [
+        "grain-sacks"
+      ],
+      "action": "Yosef announces conditions. Only ten brothers here; Binyamin still home. One brother is to stay, no return shown yet.",
+      "en": "Yosef sets a test. One brother must stay behind; the others may bring grain home and return with their youngest brother to prove their account.",
+      "es": "Yosef pone una condición: uno se quedará allí. Los demás podrán llevar grano a casa y regresar con su hermano menor para demostrar que dicen verdad.",
+      "he": "יוסף מציע מבחן: אחד יישאר במצרים. השאר ייקחו תבואה הביתה וישובו עם אחיהם הצעיר."
+    },
+    {
+      "id": "guilt",
+      "refs": "Genesis 42:21–24",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yosef_viceroy",
+        "shimon",
+        "reuven",
+        "brothers-eight",
+        "interpreter-candidate"
+      ],
+      "props": [],
+      "action": "Brothers converse among themselves. A neutral unnamed interpreter may stand between them if appropriate art exists; oral explanation is sufficient. Yosef turns aside to weep, returns; Shimon is visibly detained/bound per verse 24 using restrained held pose and no detailed restraints or handling. No invented exchange.",
+      "en": "The brothers admit they ignored Yosef’s pleas. Reuven recalls his warning. With an interpreter between them, they do not realize Yosef understands. He turns aside to weep, then has Shimon bound before their eyes.",
+      "es": "Los hermanos admiten que desoyeron las súplicas de Yosef. Reuvén recuerda su advertencia. Como hay un intérprete, ignoran que Yosef los entiende. Él se aparta para llorar y luego hace atar a Shimón ante ellos.",
+      "he": "האחים מודים שהתעלמו מתחנוני יוסף. ראובן מזכיר את אזהרתו. המתורגמן עומד ביניהם, והם אינם יודעים שיוסף מבין. יוסף פונה הצידה ובוכה, ואז אוסר את שמעון לעיניהם."
+    },
+    {
+      "id": "silver-road",
+      "refs": "Genesis 42:25–28",
+      "setting": "canaan-egypt-lodging",
+      "cast": [
+        "brothers-nine"
+      ],
+      "props": [
+        "grain-sacks",
+        "silver-bundle",
+        "donkey-candidate"
+      ],
+      "action": "Narration conveys loading donkeys and travel; show established cargo on donkey only if matching actual artwork available, no invented load cycle. At lodging discover one unnamed brother’s open sack; no named finder, no duplicated actors or asserted route. No silver cup.",
+      "en": "Yosef has their sacks filled and silver secretly returned. They load their donkeys and leave. At a lodging place one brother finds his payment in his sack; they tremble, wondering what Hashem has done.",
+      "es": "Yosef manda llenar los sacos y devolverles la plata en secreto. Cargan sus asnos y parten. En una posada, uno descubre su pago dentro del saco; tiemblan, preguntándose qué les ha hecho Hashem.",
+      "he": "יוסף מצווה למלא את השקים ולהחזיר את הכסף בסתר. הם מעמיסים על חמוריהם. במקום הלינה אחד האחים מגלה את כספו בשק, והם נחרדים: מה עשה להם השם?"
+    },
+    {
+      "id": "report",
+      "refs": "Genesis 42:29–35",
+      "setting": "canaan-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "binyamin",
+        "brothers-nine"
+      ],
+      "props": [
+        "grain-sacks",
+        "silver-bundle"
+      ],
+      "action": "Nine brothers report to Yaakov; Binyamin already home, Shimon stays in Egypt. Brief silver bundles revealed at home; not literal flashback of interrogation.",
+      "en": "They tell Yaakov about their encounter and the demand to bring their youngest brother. When they empty their sacks and discover their payments, both they and their father become afraid.",
+      "es": "Le cuentan a Yaakov la exigencia de llevar al hermano menor. Al vaciar los sacos, descubren la plata de todos; ellos y su padre sienten temor.",
+      "he": "הם מספרים ליעקב על הקורות אותם ועל הדרישה להביא את אחיהם הצעיר. בבית הם מרוקנים את השקים ומגלים את כספי כולם. גם אביהם נבהל."
+    },
+    {
+      "id": "refusal",
+      "refs": "Genesis 42:36–38",
+      "setting": "canaan-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "reuven",
+        "binyamin"
+      ],
+      "props": [],
+      "action": "Hold adult Reuven speaking, Yaakov refusing; no sons depicted, violent pledge described rather than dramatized. Neither Binyamin nor anyone else leaves in this beat.",
+      "en": "Yaakov feels bereaved of Yosef and Shimon. Reuven offers the lives of his two sons as his pledge to return Binyamin, but Yaakov refuses to let Binyamin go.",
+      "es": "Yaakov lamenta haber perdido a Yosef y a Shimón. Reuvén ofrece la vida de sus dos hijos como garantía de traer de vuelta a Binyamín, pero Yaakov se niega a dejarlo partir.",
+      "he": "יעקב מתאבל על אובדן יוסף ושמעון. ראובן מציע את חיי שני בניו כערובה להשבת בנימין, אך יעקב מסרב לשלחו."
+    },
+    {
+      "id": "surety",
+      "refs": "Genesis 43:1–10",
+      "setting": "canaan-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yehudah",
+        "binyamin"
+      ],
+      "props": [],
+      "action": "Time pass signified by cut rather than repeated goods. Yehudah takes personal responsibility; no oath ceremony, no invented handshake.",
+      "en": "The famine worsens and their grain runs out. Yehudah tells Yaakov they cannot return without Binyamin. He personally accepts responsibility for bringing his brother back.",
+      "es": "El hambre se agrava y se acaba el grano. Yehudá recuerda a Yaakov que sin Binyamín no pueden regresar. Él mismo responde por traerlo de vuelta.",
+      "he": "הרעב מכביד והתבואה אוזלת. יהודה מזכיר ליעקב שלא יוכלו לשוב בלי בנימין, ומקבל על עצמו אחריות להשבת אחיו בשלום."
+    },
+    {
+      "id": "consent",
+      "refs": "Genesis 43:11–14",
+      "setting": "canaan-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "binyamin",
+        "brothers-nine"
+      ],
+      "props": [
+        "gifts-candidate",
+        "silver-bundle",
+        "grain-sacks"
+      ],
+      "action": "Yaakov authorizes gifts, double payment and Binyamin’s journey. Father remains here; do not stage departure until next cue. No literal divine image.",
+      "en": "Yaakov agrees. He sends gifts, double silver and Binyamin, asking Hashem to grant them mercy before the ruler.",
+      "es": "Yaakov accede. Envía regalos, doble plata y a Binyamín, pidiendo a Hashem que les conceda misericordia ante el gobernante.",
+      "he": "יעקב מסכים. הוא שולח מנחה, כסף משנה ואת בנימין, ומבקש מהשם שייתן להם רחמים לפני האיש."
+    },
+    {
+      "id": "arrival",
+      "refs": "Genesis 43:15",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "binyamin",
+        "brothers-nine",
+        "yosef_viceroy"
+      ],
+      "props": [
+        "gifts-candidate",
+        "silver-bundle"
+      ],
+      "action": "Use travel established orally or an offscreen geography cut; ten travelers stand before Yosef. Father remains in Canaan. No exact route, no Shimon until A6 release.",
+      "en": "They set out and arrive before Yosef in Egypt.",
+      "es": "Parten y llegan ante Yosef en Egipto.",
+      "he": "הם יורדים למצרים ומתייצבים לפני יוסף."
+    }
+  ],
+  "inner": {
+    "en": "The course contrasts Reuven’s reactive guilt, pledging lives that are not his to offer, with Yehudah’s mature arevut, personal responsibility. Yaakov’s release of Binyamin illustrates trusting Hashem when fear after loss drives the need to control.",
+    "es": "El curso contrasta la culpa reactiva de Reuvén, que ofrece vidas que no le corresponde ofrecer, con la arevut madura de Yehudá, su responsabilidad personal. Cuando Yaakov deja ir a Binyamín, el curso ve la confianza en Hashem frente al deseo de controlar nacido del temor tras la pérdida.",
+    "he": "הקורס מבחין בין אשמתו הבהולה של ראובן, המציע את חייהם של אחרים, לבין הערבות הבשלה של יהודה המקבל עליו אחריות אישית. שליחת בנימין מבטאת בקריאה זו את המעבר מן הרצון לשלוט מתוך פחד בעקבות אובדן אל הביטחון בהשם."
+  },
+  "notes": [
+    "Timed narrative original paraphrases. Optional untimed inner track only, derived from verified native ES/HE as well as EN and not a claim to quote cited commentaries verbatim.",
+    "A5 native ledger gap #3 comparison is interpretation. No enacted threatened killing of children, detailed restraints, or slaughter. A6 no physical capture, no silver cup discovery, private crying, embrace, revelations or banquet before A7.",
+    "Named group excludes explicitly named brothers and respects count at each beat. Binyamin is adult youngest brother; no exact age asserted. Props marked candidate require actual artwork and QA; no exact historical geography. A5 consent and arrival split into separate cues to ensure Yaakov stays in Canaan and never appears in Egypt."
+  ]
+}

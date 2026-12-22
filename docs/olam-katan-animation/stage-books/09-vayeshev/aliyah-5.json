@@ -1,0 +1,187 @@
+{
+  "aliyah": 5,
+  "index": 4,
+  "refs": "Genesis 39:1-6",
+  "native": {
+    "peshat": "Yosef brought down to Potiphar’s house; \"Hashem was with Yosef\" and made everything in his hand succeed; Potiphar places his entire estate in Yosef’s charge; Yosef is described as \"handsome in form and appearance.\"",
+    "inner": "Even stripped of status and home, staying anchored in conscious Divine presence (Hashem itto) transforms exile from humiliation into quiet mastery—demonstrating HaMakom HaPnimi (carrying one’s inner home everywhere, Binyan HaAdam).",
+    "locator": {
+      "file": "olam-expanded-ledger/part-6WPW2R7B.js",
+      "sha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 9,
+      "aliyahNum": 5,
+      "zeroBasedIndex": 4,
+      "verses": "39:1–6",
+      "gapId": 2
+    },
+    "sourceVerified": "Sefaria Genesis 39:1-6, Miqra according to the Masorah Hebrew, independently read all six verses; original narration paraphrase.",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 4,
+      "verses": "39:1–6",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.39.1-6",
+    "https://www.sefaria.org/Genesis.39.1",
+    "https://www.sefaria.org/Genesis.39.2-3",
+    "https://www.sefaria.org/Genesis.39.4-5",
+    "https://www.sefaria.org/Genesis.39.6"
+  ],
+  "beats": [
+    {
+      "id": "arrival",
+      "refs": "Genesis 39:1",
+      "setting": {
+        "name": "Egypt, Potiphar’s estate entrance",
+        "availability": "New scene art required if native Vayeshev background cannot represent an Egyptian estate; use generic illustrative estate, not palace."
+      },
+      "cast": [
+        {
+          "id": "yosef_servant",
+          "availability": "New exact-identity young Yosef in simple unornamented household servant garment; neither coat nor viceroy."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Named character not found in native mobile actor atlases; new Egyptian official design needed; must not use Pharaoh or general Egyptian avatar as if verified Potiphar."
+        },
+        {
+          "id": "ishmaelites_group",
+          "availability": "Generic merchant figures needed; no individual names."
+        }
+      ],
+      "props": [
+        {
+          "id": "estate_entry",
+          "availability": "New flat architectural entrance; no claimed archaeology."
+        }
+      ],
+      "action": "Hold introduction on estate with merchant group at entry, Potiphar receives Yosef; avoid invented silver exchange amount, handover paperwork, chains or dialogue. Yosef remains grounded, no forced walking. After narration, hold the contrast of the lone Yosef against the unfamiliar estate entrance for 2.5 seconds.",
+      "en": "The Torah returns to Yosef. The Ishmaelites have brought him down to Egypt, where Potiphar, an Egyptian officer of Pharaoh, purchases him from their hands. Yosef is now a servant in an Egyptian household, far from his father's home and his brothers.",
+      "es": "La Torá vuelve a Yosef. Los ismaelitas lo han llevado a Egipto, donde Potifar, un funcionario egipcio del faraón, lo compra de sus manos. Yosef se encuentra ahora al servicio de una casa egipcia, lejos de la casa de su padre y de sus hermanos.",
+      "he": "התורה חוזרת ליוסף. הישמעאלים הורידו אותו למצרים, ושם פוטיפר, שר מצרי של פרעה, קונה אותו מידיהם. יוסף משרת עכשיו בבית מצרי, הרחק מבית אביו ומאחיו.",
+      "holdAfterSeconds": 2.5
+    },
+    {
+      "id": "success",
+      "refs": "Genesis 39:2-3",
+      "setting": {
+        "name": "Potiphar’s household courtyard",
+        "availability": "New or adapted stage art required."
+      },
+      "cast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant, as above."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style new actor."
+        }
+      ],
+      "props": [
+        {
+          "id": "household_goods",
+          "availability": "Optional new generic illustrative storage vessels; verse does not identify actual tasks."
+        }
+      ],
+      "action": "Hold attentive Yosef near household entrance; Potiphar observes from separate position; emphasize work by gesture and camera, no invented individual task as historical event or personification of Hashem. Hold Potiphar observing Yosef for 1.5 seconds; no facial assumption of suspicion or surprise.",
+      "en": "Yet in the house of his Egyptian master, Hashem is with Yosef, and Yosef succeeds in his work. Potiphar himself notices that Hashem is with him, and that everything he does prospers in his hands. The change in Yosef's circumstances has not extinguished that blessing.",
+      "es": "Sin embargo, en casa de su amo egipcio, Hashem está con Yosef, y a Yosef le va bien en su trabajo. El propio Potifar advierte que Hashem está con él y que prospera todo lo que hace. El cambio de circunstancias no ha apagado esa bendición.",
+      "he": "אך בבית אדוניו המצרי, השם נמצא עם יוסף ויוסף מצליח במעשיו. פוטיפר עצמו רואה שהשם איתו, ושכל מה שיוסף עושה מצליח בידו. שינוי נסיבות חייו של יוסף לא ביטל את הברכה הזאת.",
+      "holdAfterSeconds": 1.5
+    },
+    {
+      "id": "responsibility",
+      "refs": "Genesis 39:4-5",
+      "setting": {
+        "name": "Potiphar’s household and fields",
+        "availability": "Both estate and generic fields needed, distinct spatial areas."
+      },
+      "cast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style actor."
+        }
+      ],
+      "props": [
+        {
+          "id": "field_crop",
+          "availability": "Existing dream-sheaf unsuitable as literal field crop; new plain agricultural scenery needed."
+        }
+      ],
+      "action": "Potiphar gesture toward estate, Yosef listens; slow camera reveals fields and house in same space, not claim a literal transfer of keys or specific agricultural intervention. Hold the wider composition for 3 seconds after narration so viewers can distinguish house and field as two domains of responsibility.",
+      "en": "Yosef finds favor with Potiphar and serves him directly. Then his role widens: he is put in charge of the household, and everything Potiphar owns is entrusted to him. From the time of that appointment, Hashem's blessing reaches both the Egyptian's home and his fields because of Yosef.",
+      "es": "Yosef gana el favor de Potifar y lo sirve personalmente. Luego su responsabilidad se amplía: queda a cargo de la casa y de todo lo que posee Potifar. Desde el momento de ese nombramiento, la bendición de Hashem llega tanto a la casa del egipcio como a sus campos, por causa de Yosef.",
+      "he": "יוסף מוצא חן בעיני פוטיפר ומשרת אותו בעצמו. אחר כך אחריותו מתרחבת: הוא מופקד על ביתו של פוטיפר ועל כל מה שיש לו. מרגע המינוי מתארת התורה כיצד ברכת השם שורה על בית המצרי וגם על שדותיו בגלל יוסף.",
+      "holdAfterSeconds": 3
+    },
+    {
+      "id": "trust",
+      "refs": "Genesis 39:6",
+      "setting": {
+        "name": "Estate courtyard with meal table in background",
+        "availability": "Same courtyard; optional table prop."
+      },
+      "cast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style actor."
+        }
+      ],
+      "props": [
+        {
+          "id": "bread",
+          "availability": "Optional new simple bread prop, no need to illustrate ambiguous restriction literally."
+        }
+      ],
+      "action": "Let Potiphar settle back with household under Yosef's oversight; frame Yosef, with existing distinctive young face preserved. Don't depict wife's approach or infer motive from appearance; next aliyah starts with her. End with 2-second framed hold on Yosef before transitioning to the next aliyah; no anticipatory reenactment.",
+      "en": "Potiphar leaves all his possessions in Yosef's hands. He no longer concerns himself with anything there, except the bread he eats. The passage closes by turning our attention to Yosef himself: he is handsome in form and appearance.",
+      "es": "Potifar deja todos sus bienes en manos de Yosef. Ya no se ocupa de nada allí, salvo del pan que come. El pasaje termina dirigiendo nuestra atención al propio Yosef: es hermoso de figura y de aspecto.",
+      "he": "פוטיפר משאיר את כל רכושו בידי יוסף. הוא אינו מתעסק עוד בדבר שם, מלבד הלחם שהוא אוכל. העלייה הזאת מסתיימת בהפניית המבט אל יוסף עצמו: הוא יפה תואר ויפה מראה.",
+      "holdAfterSeconds": 2
+    }
+  ],
+  "inner": {
+    "lane": "Separate clearly labeled Olam Katan interpretation, not verse text nor attributed to historical Yosef; optional narrator coda.",
+    "en": "On the inner level, Yosef illustrates carrying one's inner home into exile. Even after losing status and security, conscious connection to Hashem can become a foundation for quiet responsibility.",
+    "es": "En el plano interior, Yosef ilustra cómo llevar la propia casa interior al exilio. Incluso después de perder posición y seguridad, la conexión consciente con Hashem puede sostener una responsabilidad serena.",
+    "he": "במישור הפנימי, יוסף מדגים כיצד אפשר לשאת את הבית הפנימי גם לגלות. אפילו לאחר אובדן המעמד והביטחון, קשר מודע עם השם יכול להפוך ליסוד של אחריות שקטה.",
+    "attribution": "Native Olam Katan educational framework: HaMakom HaPnimi (Binyan HaAdam; exact book locator not established)."
+  },
+  "unresolved": [
+    "Generate unornamented young Yosef household-servant costume from verified young Yosef native reference, replacing ornamental tunic but preserving exact identity; viceroy costume would be anachronistic before 41:42.",
+    "Create native-style Potiphar distinct from Pharaoh and generic Egyptian characters; merchant group from appropriate grounded references if required. No voice for historical figures (narrator only).",
+    "Estate courtyard, rural fields and optional plain household storage assets are not verified existing native stage assets. New scenery should be illustrative, not framed as accurate reconstruction.",
+    "Bread phrase (39:6) is ambiguous in commentary; keep plain Torah wording, do not dramatize interpretation. Wife not introduced until 39:7.",
+    "Narration and visual holds estimated from the measured A1 voices; A5 timing estimate is not rendered or verified. Inner coda is separate and excluded from timed peshat narrative."
+  ],
+  "timingEstimate": {
+    "basis": "Extrapolate from measured A1 voices EN 193 words/72.2s, ES 202/70.3s, HE 151/77.8s; not actual audio render. Preserve explicit visual holds independent of narration. Inner coda separate and excluded from estimate.",
+    "words": {
+      "en": 173,
+      "es": 181,
+      "he": 126
+    },
+    "visualHoldSeconds": 9.0,
+    "estimatedTotalSeconds": {
+      "en": 73.7,
+      "es": 72.0,
+      "he": 73.9
+    }
+  },
+  "title": {
+    "en": "In the house of Potiphar",
+    "es": "En casa de Potifar",
+    "he": "בבית פוטיפר"
+  }
+}

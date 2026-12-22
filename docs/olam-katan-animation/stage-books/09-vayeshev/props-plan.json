@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "status": "planning only; no generated or verified new art claimed",
+  "sourcePlanSHA256": {
+    "aliyah-2.json": "aab8fa58fc870ea6785e70f0a8e43f7813cd01c9d0aff33fbcba878fc32c36cb",
+    "aliyah-3.json": "98a1b5ee9f4953367f332bb21808b4688789ac1fe9eb6fe256951bc5fc66c766",
+    "aliyah-4.json": "5c48d40382d2c117a70876a5f993a7a11b3b5540a11077cebf7be1ef056f2a91",
+    "aliyah-5.json": "61c9d8be12b5a54f3305e3dd32132f119908a902bd5ca61fc853dcdcc10efbb1",
+    "aliyah-6.json": "557116f4d18dee3fc090cc7c1c8f23f072cd10080c6c868a691a3c74911f43b0",
+    "aliyah-7.json": "a65db8b1fbb2f3d979737528f4f591a0cb468332275e3772dedd883872f4d8eb"
+  },
+  "sources": [
+    "https://www.sefaria.org/Genesis.37.12-36",
+    "https://www.sefaria.org/Genesis.38.1-30",
+    "https://www.sefaria.org/Genesis.39.1-23",
+    "https://www.sefaria.org/Genesis.40.1-23"
+  ],
+  "sourceReview": "Reviewed supplied six verified aliyah plans plus Sefaria Hebrew 37:23–36, 38:12–30, 40:9–22 independently for exact objects/counts. A5 independently verified previously.",
+  "priorities": {
+    "0": "Narratively necessary; first generate/verify exact identity and continuity (pit, coat pair, pledge trio, garment, and countable dreams).",
+    "1": "Context or supporting actor/prop; generate after core objects; render as appropriate with scope constraints.",
+    "2": "Optional scenic/wardrobe details; omit instead of claiming uncertain material."
+  },
+  "falseFallbackExclusions": {
+    "A2": "Native stage lists detached ketonet passthrough, not evidence it was carried separately in A2; reject detached visible prop until stripping.",
+    "A3": "Native coat candidate may be reused if exact match; remove worn coat after strip. No well/water, no precious gem tokens or enslavement transaction beyond text.",
+    "A4": "Native silver_cup assigned by regex fallback, do not use in pledge scene. No Moshe mateh, baby_basket, or Yehudah cord substituted for Zerach thread.",
+    "A5": "Native props empty; no invented sacred vessels, no literal dream sheaves in fields.",
+    "A6": "Native props empty; plain garment is not ornamented coat or royal robe; no sacred table or modern prison props.",
+    "A7": "Native props empty; no Miketz silver_cup, Moshe baby_basket, divine tree or actual dream objects in prison. No explicit punishment imagery."
+  },
+  "assets": {
+    "canaan_hills": {
+      "kind": "environment",
+      "availability": "existing A1 scenic band can be reused; household and specific additional sectors still need dressing",
+      "priority": 0,
+      "source": "Genesis 37:12-22",
+      "limits": "Use same palette; distinguish Shechem and Dotan by sequence and labels, not unsupported archaeology.",
+      "a1Asset": "scenery/canaan-hills.webp",
+      "sha256": "060fea93d9a30f8a6354c1ebb559a20e9fd2cdb7222994ef8de72e3d0f4ee7d4"
+    },
+    "sheep": {
+      "kind": "creature",
+      "availability": "existing A1 four-pose grazing sheep atlas; reuse after contextual staging check",
+      "priority": 1,
+      "source": "Genesis 37:12; 38:12",
+      "limits": "Generic flock reused; count unspecified; A4 sheep shearing unpictured unless art developed.",
+      "a1Asset": "scenery/sheep.webp",
+      "sha256": "63c1ba4462a95a77f8c8ade06fd18c4d0bbff131f675516fea756587b53623bf"
+    },
+    "dry_pit": {
+      "kind": "environment",
+      "availability": "native dream-pit stage geometry candidate; inspect before reuse",
+      "priority": 0,
+      "source": "Genesis 37:20,22,24,28-29",
+      "limits": "Dry, no water; never well with water, no visible injury. Reuse identical pit from proposal to empty return. Do not conflate prison."
+    },
+    "ketonet_clean": {
+      "kind": "prop",
+      "availability": "native URL candidate; check visual identity against worn coat, shape, transparency",
+      "priority": 0,
+      "source": "Genesis 37:23; 37:32",
+      "limits": "Same recognizable coat as earlier Yosef; remove from body in A3; no duplicate worn coat left on Yosef.",
+      "candidate": "https://ani-mamin.base44.app/olam-katan/assets/props/ketonet_pasim.png"
+    },
+    "ketonet_stained": {
+      "kind": "prop",
+      "availability": "new matched variant of ketonet_clean",
+      "priority": 0,
+      "source": "Genesis 37:31-33",
+      "limits": "Same geometry and markings; small discreet stain only, no bloody animal imagery, no gore. Same coat persists to recognition."
+    },
+    "bread": {
+      "kind": "prop",
+      "availability": "new generic, reusable",
+      "priority": 2,
+      "source": "Genesis 37:25; 39:6",
+      "limits": "Simple bread, no precise recipe; optional symbolic food in 39:6; not proof of commentary."
+    },
+    "camel": {
+      "kind": "creature",
+      "availability": "existing packed atlas, reuse static idle unless walk QA passes",
+      "priority": 1,
+      "source": "Genesis 37:25,28",
+      "limits": "No number specified. Atlas walk has two frames, no verified continuous stride; never claim Yosef rides camel.",
+      "local": "../olam-sprite-production/dist/mobile/atlases/camel/atlas.webp",
+      "sha256": "a52e78de31ff6c9f22c885a2d335b835251e93d879b5d189df053c8da0b60d36",
+      "actions": [
+        "idle",
+        "walk candidate"
+      ]
+    },
+    "aromatic_cargo": {
+      "kind": "prop",
+      "availability": "new, compatible with camel atlas",
+      "priority": 1,
+      "source": "Genesis 37:25",
+      "limits": "Sealed illustrative pouches, no exact container or modern branding; three commodities named but number of pouches unspecified."
+    },
+    "silver_piece": {
+      "kind": "prop",
+      "availability": "new countable neutral silver piece sprite",
+      "priority": 0,
+      "source": "Genesis 37:28",
+      "limits": "Twenty pieces/units of silver; not twenty historical minted coins. If showing a group, instantiate count-exact 20 as schematic; optional count label; no exact seller attribution."
+    },
+    "yaakov_sackcloth": {
+      "kind": "wardrobe",
+      "availability": "new same-identity Yaakov waist garment variant",
+      "priority": 1,
+      "source": "Genesis 37:34",
+      "limits": "Sackcloth at waist, not entirely changed identity; separate from torn garment and no gratuitous grief staging."
+    },
+    "reuven_torn_garment": {
+      "kind": "wardrobe",
+      "availability": "new matched garment tear variant or implied offscreen",
+      "priority": 2,
+      "source": "Genesis 37:29",
+      "limits": "Keep identity, no bodily injury depiction."
+    },
+    "egypt_estate_entry": {
+      "kind": "environment",
+      "availability": "new, shared A3 exit/A5 entry/A6 courtyard doorway",
+      "priority": 0,
+      "source": "Genesis 37:36;39:1",
+      "limits": "Illustrative household threshold, not palace or proved archaeology; separate cutscene crossing."
+    },
+    "family_home": {
+      "kind": "environment",
+      "availability": "new or inspect and reuse existing generic home",
+      "priority": 2,
+      "source": "Genesis 38:1-11",
+      "limits": "Generic domestic stage, no guessed historic structure."
+    },
+    "widow_garment": {
+      "kind": "wardrobe",
+      "availability": "new consistent Tamar variant",
+      "priority": 0,
+      "source": "Genesis 38:11,14,19",
+      "limits": "Same verified-style Tamar identity across widow, veiled, widow-restored poses; not a symbol imposed on other women."
+    },
+    "tamar_veil": {
+      "kind": "wardrobe",
+      "availability": "new matching face-covering variant",
+      "priority": 0,
+      "source": "Genesis 38:14-15,19",
+      "limits": "Conceals face, neutral clothing, no sexual staging."
+    },
+    "yehudah_signet": {
+      "kind": "prop",
+      "availability": "new distinct small seal design",
+      "priority": 0,
+      "source": "Genesis 38:18,25-26",
+      "limits": "One signet; same design from first transfer to recognition. No historical seal impression claimed; do not use Miketz silver cup."
+    },
+    "yehudah_cord": {
+      "kind": "prop",
+      "availability": "new matched cord",
+      "priority": 0,
+      "source": "Genesis 38:18,25-26",
+      "limits": "One cord/cord assembly, distinct from newborn crimson thread. Exactly three pledge IDs with staff and signet; no extra object."
+    },
+    "yehudah_staff": {
+      "kind": "prop",
+      "availability": "new ordinary wooden staff distinct from sacred staff",
+      "priority": 0,
+      "source": "Genesis 38:18,25-26",
+      "limits": "One staff, same silhouette throughout; never use Moshe mateh or named miracle staff."
+    },
+    "kid_goat": {
+      "kind": "creature",
+      "availability": "new, neutral separate young goat",
+      "priority": 1,
+      "source": "Genesis 38:17,20",
+      "limits": "One kid promised in v17; not physically exchanged then. Present when Hirah searches; distinct from slain goat in A3, which stays offscreen."
+    },
+    "crimson_thread": {
+      "kind": "prop",
+      "availability": "new small red thread",
+      "priority": 0,
+      "source": "Genesis 38:28,30",
+      "limits": "One thread around Zerach’s hand only; not Yehudah cord, never on Peretz."
+    },
+    "neutral_swaddle": {
+      "kind": "prop",
+      "availability": "new reusable plain swaddle",
+      "priority": 1,
+      "source": "Genesis 38:27-30",
+      "limits": "Exactly two infant bundles, distinct but modest; one for Peretz, another Zerach with thread; not Moshe basket."
+    },
+    "estate_courtyard": {
+      "kind": "environment",
+      "availability": "new or adapt estate_entry",
+      "priority": 0,
+      "source": "Genesis 39:2-6;39:7-13",
+      "limits": "Continuous household geometry, no claim specific room layout."
+    },
+    "household_goods": {
+      "kind": "prop",
+      "availability": "new modular generic storage vessels (optional)",
+      "priority": 2,
+      "source": "Genesis 39:3-5",
+      "limits": "Decorative context only, no specific tasks or trade attributed to Yosef."
+    },
+    "estate_fields": {
+      "kind": "environment",
+      "availability": "new fields/scenery",
+      "priority": 1,
+      "source": "Genesis 39:5",
+      "limits": "House and field distinct domains. No dream-sheaf as ordinary crop; plant types unspecified."
+    },
+    "household_table": {
+      "kind": "prop",
+      "availability": "new generic reusable table",
+      "priority": 2,
+      "source": "Genesis 39:6-13;39:22",
+      "limits": "Illustrative context, not Mishkan shulchan or claimed work assignment."
+    },
+    "plain_garment": {
+      "kind": "prop",
+      "availability": "new detached matched servant outer garment",
+      "priority": 0,
+      "source": "Genesis 39:12-18",
+      "limits": "Same physical garment for grasp, left behind, report to household and Potiphar. Not ketonet pasim or viceroy robe; preserve modest underlayer. No sexual or coercive enactment."
+    },
+    "household_doorway": {
+      "kind": "environment",
+      "availability": "reuse estate geometry with doorway variant",
+      "priority": 0,
+      "source": "Genesis 39:12-13",
+      "limits": "Source mentions flight outside, not doorway design; illustrative exit for cut not physically obstructed."
+    },
+    "prison_doorway": {
+      "kind": "environment",
+      "availability": "new prison stage, shared A6 and A7",
+      "priority": 0,
+      "source": "Genesis 39:20-23;40:1-4",
+      "limits": "Royal prisoners held, not modern steel bars, torture implements or dry pit. No exact architecture claim."
+    },
+    "vine_three_branches": {
+      "kind": "prop",
+      "availability": "new staged vine with exactly 3 branching segments",
+      "priority": 0,
+      "source": "Genesis 40:9-12",
+      "limits": "Three branches, growth and ripening; distinguish from grape cluster, not Etz HaChaim/Etz HaDaat."
+    },
+    "grape_cluster": {
+      "kind": "prop",
+      "availability": "native grapes candidate, inspect suitability",
+      "priority": 1,
+      "source": "Genesis 40:10-11",
+      "limits": "Grapes explicitly named, cluster number unspecified. Native Eshkol may be group on pole; use only plain cluster if visually suitable.",
+      "candidate": "https://ani-mamin.base44.app/olam-katan/assets/props/grapes.png"
+    },
+    "pharaoh_cup": {
+      "kind": "prop",
+      "availability": "new single distinct Egyptian serving cup",
+      "priority": 0,
+      "source": "Genesis 40:11,13,21",
+      "limits": "One cup per relevant frame; same cup dream then restoration. Never use Miketz silver_cup; no cups in prison narrative outside separate dream/recollection."
+    },
+    "baker_basket": {
+      "kind": "prop",
+      "availability": "new stackable open basket with separate UV/anchor",
+      "priority": 0,
+      "source": "Genesis 40:16-18",
+      "limits": "Exactly three baskets stacked on baker’s head, baked goods in highest basket only. Not baby_basket; interpret basket shape neutrally."
+    },
+    "baked_food": {
+      "kind": "prop",
+      "availability": "new modest baked-food grouping",
+      "priority": 1,
+      "source": "Genesis 40:17",
+      "limits": "Uppermost basket only; no count asserted; generic food, not ground bread as if exact recipe."
+    },
+    "bird": {
+      "kind": "creature",
+      "availability": "new generic bird silhouette (non-graphic)",
+      "priority": 1,
+      "source": "Genesis 40:17,19",
+      "limits": "One or handful illustrative (number unspecified); eating food in dream, not physical suffering; do not animate violence or human remains."
+    },
+    "feast_table": {
+      "kind": "prop",
+      "availability": "reuse generic household_table geometry with separate feast cloth/staging",
+      "priority": 2,
+      "source": "Genesis 40:20-21",
+      "limits": "Royal feast; no exact menu, no birthday cake/candles or ritual-table conflation."
+    }
+  },
+  "beats": [
+    {
+      "aliyah": 2,
+      "beat": "send",
+      "refs": "Genesis 37:12–13",
+      "uses": [
+        {
+          "id": "sheep",
+          "action": "flock in pasture"
+        },
+        {
+          "id": "canaan_hills",
+          "action": "establish"
+        }
+      ],
+      "originalRequestedProps": [
+        "sheep",
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "journey",
+      "refs": "Genesis 37:14",
+      "uses": [
+        {
+          "id": "canaan_hills",
+          "action": "travel panorama"
+        }
+      ],
+      "originalRequestedProps": [
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "lost",
+      "refs": "Genesis 37:15–16",
+      "uses": [
+        {
+          "id": "canaan_hills",
+          "action": "hold field"
+        }
+      ],
+      "originalRequestedProps": [
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "dotan",
+      "refs": "Genesis 37:17",
+      "uses": [
+        {
+          "id": "canaan_hills",
+          "action": "Dotan location shift"
+        },
+        {
+          "id": "sheep",
+          "action": "optional flock"
+        }
+      ],
+      "originalRequestedProps": [
+        "canaan-hills",
+        "sheep (reuse; optional)"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "distance",
+      "refs": "Genesis 37:18–19",
+      "uses": [
+        {
+          "id": "canaan_hills",
+          "action": "distance establish"
+        }
+      ],
+      "originalRequestedProps": [
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "plot",
+      "refs": "Genesis 37:20",
+      "uses": [
+        {
+          "id": "dry_pit",
+          "action": "reveal as proposed location"
+        },
+        {
+          "id": "canaan_hills",
+          "action": "hold"
+        }
+      ],
+      "originalRequestedProps": [
+        "pit (verify native geometry or make empty asset)",
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "reuven",
+      "refs": "Genesis 37:21",
+      "uses": [
+        {
+          "id": "dry_pit",
+          "action": "hold proposed site"
+        },
+        {
+          "id": "canaan_hills",
+          "action": "hold"
+        }
+      ],
+      "originalRequestedProps": [
+        "pit",
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 2,
+      "beat": "intention",
+      "refs": "Genesis 37:22",
+      "uses": [
+        {
+          "id": "dry_pit",
+          "action": "hold empty"
+        },
+        {
+          "id": "canaan_hills",
+          "action": "hold"
+        }
+      ],
+      "originalRequestedProps": [
+        "pit",
+        "canaan-hills"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "stripped-and-cast",
+      "refs": "Genesis 37:23–24",
+      "uses": [
+        {
+          "id": "ketonet_clean",
+          "action": "detached after strip",
+          "count": 1
+        },
+        {
+          "id": "dry_pit",
+          "action": "receive offscreen, no impact depiction"
+        }
+      ],
+      "originalRequestedProps": [
+        "dry-pit",
+        "ketonet_pasim (detached coat)"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "caravan",
+      "refs": "Genesis 37:25",
+      "uses": [
+        {
+          "id": "bread",
+          "action": "meal"
+        },
+        {
+          "id": "camel",
+          "action": "idle caravan"
+        },
+        {
+          "id": "aromatic_cargo",
+          "action": "carried sealed"
+        }
+      ],
+      "originalRequestedProps": [
+        "bread",
+        "camel",
+        "sealed aromatic resin cargo"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "yehudahs-proposal",
+      "refs": "Genesis 37:26–27",
+      "uses": [],
+      "originalRequestedProps": []
+    },
+    {
+      "aliyah": 3,
+      "beat": "sale",
+      "refs": "Genesis 37:28",
+      "uses": [
+        {
+          "id": "dry_pit",
+          "action": "empty after removal"
+        },
+        {
+          "id": "silver_piece",
+          "action": "symbolic counted transaction",
+          "count": 20
+        },
+        {
+          "id": "camel",
+          "action": "idle caravan"
+        },
+        {
+          "id": "aromatic_cargo",
+          "action": "carried sealed"
+        }
+      ],
+      "originalRequestedProps": [
+        "dry-pit",
+        "twenty silver pieces as symbolic transaction group",
+        "camel",
+        "aromatic cargo"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "reuven-returns",
+      "refs": "Genesis 37:29–30",
+      "uses": [
+        {
+          "id": "dry_pit",
+          "action": "empty again"
+        },
+        {
+          "id": "reuven_torn_garment",
+          "action": "implied tear or matched variant"
+        }
+      ],
+      "originalRequestedProps": [
+        "dry-pit"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "coat-as-evidence",
+      "refs": "Genesis 37:31–33",
+      "uses": [
+        {
+          "id": "ketonet_stained",
+          "action": "single presented coat, discreet stain",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "ketonet_pasim (detached, discreetly red stained)"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "yaakov-mourns",
+      "refs": "Genesis 37:34–35",
+      "uses": [
+        {
+          "id": "yaakov_sackcloth",
+          "action": "wear at waist"
+        }
+      ],
+      "originalRequestedProps": [
+        "sackcloth garment"
+      ]
+    },
+    {
+      "aliyah": 3,
+      "beat": "egypt",
+      "refs": "Genesis 37:36",
+      "uses": [
+        {
+          "id": "egypt_estate_entry",
+          "action": "establish"
+        }
+      ],
+      "originalRequestedProps": [
+        "simple Egyptian architectural threshold"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "descent",
+      "refs": "Genesis 38:1–6",
+      "uses": [
+        {
+          "id": "family_home",
+          "action": "three positions in family tableau, not props"
+        }
+      ],
+      "originalRequestedProps": [
+        "unadorned family-home setting",
+        "three separate family positions"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "widowhood",
+      "refs": "Genesis 38:7–11",
+      "uses": [
+        {
+          "id": "family_home",
+          "action": "empty position signifies absence"
+        },
+        {
+          "id": "widow_garment",
+          "action": "wear"
+        }
+      ],
+      "originalRequestedProps": [
+        "empty place in family tableau",
+        "widow’s garment"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "enaim",
+      "refs": "Genesis 38:12–18",
+      "uses": [
+        {
+          "id": "sheep",
+          "action": "distant symbolic flock"
+        },
+        {
+          "id": "tamar_veil",
+          "action": "wear"
+        },
+        {
+          "id": "yehudah_signet",
+          "action": "transfer",
+          "count": 1
+        },
+        {
+          "id": "yehudah_cord",
+          "action": "transfer",
+          "count": 1
+        },
+        {
+          "id": "yehudah_staff",
+          "action": "transfer",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "sheep in distance",
+        "face-covering veil",
+        "signet",
+        "cord",
+        "wooden staff",
+        "kid/goat (promised, not yet exchanged)"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "pledges-remain",
+      "refs": "Genesis 38:19–23",
+      "uses": [
+        {
+          "id": "widow_garment",
+          "action": "restored wear"
+        },
+        {
+          "id": "yehudah_signet",
+          "action": "retained",
+          "count": 1
+        },
+        {
+          "id": "yehudah_cord",
+          "action": "retained",
+          "count": 1
+        },
+        {
+          "id": "yehudah_staff",
+          "action": "retained",
+          "count": 1
+        },
+        {
+          "id": "kid_goat",
+          "action": "Hirah brings, not handed over",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "signet, cord and staff remain with Tamar",
+        "kid/goat accompanied by Hirah"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "recognize",
+      "refs": "Genesis 38:24–25",
+      "uses": [
+        {
+          "id": "yehudah_signet",
+          "action": "same item revealed",
+          "count": 1
+        },
+        {
+          "id": "yehudah_cord",
+          "action": "same item revealed",
+          "count": 1
+        },
+        {
+          "id": "yehudah_staff",
+          "action": "same item revealed",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "exact same signet",
+        "exact same cord",
+        "exact same staff"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "admission",
+      "refs": "Genesis 38:26",
+      "uses": [
+        {
+          "id": "yehudah_signet",
+          "action": "recognition",
+          "count": 1
+        },
+        {
+          "id": "yehudah_cord",
+          "action": "recognition",
+          "count": 1
+        },
+        {
+          "id": "yehudah_staff",
+          "action": "recognition",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "same signet, cord, staff"
+      ]
+    },
+    {
+      "aliyah": 4,
+      "beat": "twins",
+      "refs": "Genesis 38:27–30",
+      "uses": [
+        {
+          "id": "neutral_swaddle",
+          "action": "two distinct bundles",
+          "count": 2
+        },
+        {
+          "id": "crimson_thread",
+          "action": "Zerach only",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "single crimson thread on Zerach only",
+        "two distinct neutral swaddles"
+      ]
+    },
+    {
+      "aliyah": 5,
+      "beat": "arrival",
+      "refs": "Genesis 39:1",
+      "uses": [
+        {
+          "id": "egypt_estate_entry",
+          "action": "establish"
+        }
+      ],
+      "originalRequestedProps": [
+        {
+          "id": "estate_entry",
+          "availability": "New flat architectural entrance; no claimed archaeology."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "beat": "success",
+      "refs": "Genesis 39:2-3",
+      "uses": [
+        {
+          "id": "estate_courtyard",
+          "action": "hold"
+        },
+        {
+          "id": "household_goods",
+          "action": "optional"
+        }
+      ],
+      "originalRequestedProps": [
+        {
+          "id": "household_goods",
+          "availability": "Optional new generic illustrative storage vessels; verse does not identify actual tasks."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "beat": "responsibility",
+      "refs": "Genesis 39:4-5",
+      "uses": [
+        {
+          "id": "estate_courtyard",
+          "action": "wide house reveal"
+        },
+        {
+          "id": "estate_fields",
+          "action": "wide field reveal"
+        }
+      ],
+      "originalRequestedProps": [
+        {
+          "id": "field_crop",
+          "availability": "Existing dream-sheaf unsuitable as literal field crop; new plain agricultural scenery needed."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "beat": "trust",
+      "refs": "Genesis 39:6",
+      "uses": [
+        {
+          "id": "household_table",
+          "action": "optional"
+        },
+        {
+          "id": "bread",
+          "action": "optional symbolic bread"
+        }
+      ],
+      "originalRequestedProps": [
+        {
+          "id": "bread",
+          "availability": "Optional new simple bread prop, no need to illustrate ambiguous restriction literally."
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "trust-refused",
+      "refs": "Genesis 39:7–9",
+      "uses": [
+        {
+          "id": "estate_courtyard",
+          "action": "hold"
+        },
+        {
+          "id": "household_table",
+          "action": "optional"
+        }
+      ],
+      "originalRequestedProps": [
+        "neutral household courtyard/table"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "daily-pressure",
+      "refs": "Genesis 39:10–11",
+      "uses": [
+        {
+          "id": "estate_courtyard",
+          "action": "hold"
+        },
+        {
+          "id": "household_table",
+          "action": "optional same furniture"
+        }
+      ],
+      "originalRequestedProps": [
+        "same household work surface"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "garment-escape",
+      "refs": "Genesis 39:12–13",
+      "uses": [
+        {
+          "id": "plain_garment",
+          "action": "left behind",
+          "count": 1
+        },
+        {
+          "id": "household_doorway",
+          "action": "exit cut"
+        }
+      ],
+      "originalRequestedProps": [
+        "plain detachable outer garment",
+        "doorway"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "false-household-account",
+      "refs": "Genesis 39:14–16",
+      "uses": [
+        {
+          "id": "plain_garment",
+          "action": "same garment in her possession",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "same detached garment"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "master-hears",
+      "refs": "Genesis 39:17–19",
+      "uses": [
+        {
+          "id": "plain_garment",
+          "action": "same garment displayed",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "same detached garment"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "royal-prison",
+      "refs": "Genesis 39:20–21",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "establish"
+        }
+      ],
+      "originalRequestedProps": [
+        "stone prison doorway symbolic"
+      ]
+    },
+    {
+      "aliyah": 6,
+      "beat": "prison-trust",
+      "refs": "Genesis 39:22–23",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "same stage"
+        },
+        {
+          "id": "household_table",
+          "action": "reuse optional generic table"
+        }
+      ],
+      "originalRequestedProps": [
+        "same stone prison doorway",
+        "symbolic work table if needed"
+      ]
+    },
+    {
+      "aliyah": 7,
+      "beat": "custody",
+      "refs": "Genesis 40:1–4",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "same stage"
+        }
+      ],
+      "originalRequestedProps": []
+    },
+    {
+      "aliyah": 7,
+      "beat": "faces",
+      "refs": "Genesis 40:5–8",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "same stage"
+        }
+      ],
+      "originalRequestedProps": []
+    },
+    {
+      "aliyah": 7,
+      "beat": "vine",
+      "refs": "Genesis 40:9–11",
+      "uses": [
+        {
+          "id": "vine_three_branches",
+          "action": "dream only, three branches",
+          "count": 3
+        },
+        {
+          "id": "grape_cluster",
+          "action": "dream growth and juice"
+        },
+        {
+          "id": "pharaoh_cup",
+          "action": "dream cup",
+          "count": 1
+        }
+      ],
+      "originalRequestedProps": [
+        "vine:three-branches",
+        "grape-cluster",
+        "royal-serving-cup"
+      ]
+    },
+    {
+      "aliyah": 7,
+      "beat": "remember-me",
+      "refs": "Genesis 40:12–15",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "return from dream"
+        }
+      ],
+      "originalRequestedProps": []
+    },
+    {
+      "aliyah": 7,
+      "beat": "baskets",
+      "refs": "Genesis 40:16–19",
+      "uses": [
+        {
+          "id": "baker_basket",
+          "action": "dream stacked on head, 3 baskets",
+          "count": 3
+        },
+        {
+          "id": "baked_food",
+          "action": "dream top basket only"
+        },
+        {
+          "id": "bird",
+          "action": "dream eats baked food"
+        }
+      ],
+      "originalRequestedProps": [
+        "basket-stack:three",
+        "assorted-baked-food",
+        "birds"
+      ]
+    },
+    {
+      "aliyah": 7,
+      "beat": "birthday",
+      "refs": "Genesis 40:20–22",
+      "uses": [
+        {
+          "id": "pharaoh_cup",
+          "action": "restored serving action, same design",
+          "count": 1
+        },
+        {
+          "id": "feast_table",
+          "action": "royal feast"
+        }
+      ],
+      "originalRequestedProps": [
+        "royal-serving-cup",
+        "feast-table"
+      ]
+    },
+    {
+      "aliyah": 7,
+      "beat": "forgotten",
+      "refs": "Genesis 40:23",
+      "uses": [
+        {
+          "id": "prison_doorway",
+          "action": "return to prison"
+        }
+      ],
+      "originalRequestedProps": []
+    }
+  ],
+  "counts": {
+    "aliyot": 6,
+    "beats": 41,
+    "mappedUses": 78,
+    "uniqueAssetFamilies": 35,
+    "reusedPackedAtlases": 2,
+    "nativeStaticCandidatesAwaitVisualQA": 2,
+    "existingSceneryBands": 1
+  },
+  "rules": [
+    "IDs denote art asset families, not proof of historically accurate forms. Source relationships drive props; scenic composition may be illustrative only.",
+    "One physical asset instance preserves identity across shots; actions are separate use records, not duplicate assets. Distinguish prop art from actual live runtime selection.",
+    "Exact counts: twenty silver units (schematic if shown); one signet + one cord + one staff, reused without additions; two swaddles and one thread on Zerach; three vine branches, single cup, three baskets and baked food on top only.",
+    "No actual animal slaughter, torture, executions, sexual enactment, or graphic body imagery. Narrator and offscreen/camera/empty positions only.",
+    "A4 kid is promised in Enaim; it is not physically shown there. Hirah brings kid later.",
+    "Only create scoped assets after verified native references and visual review; clean cutouts with stable pivots, avoid fake walking. No remote edits."
+  ]
+}

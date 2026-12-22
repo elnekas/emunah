@@ -1,0 +1,227 @@
+{
+  "portion": "Vayeshev",
+  "parshaId": 9,
+  "aliyot": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "verified": "Native data + canonical verse range + staged visual requirements + independent textual review; NOT recorded/implemented/device-tested. No code/assets uploaded to public project.",
+  "distinctVerses": 101,
+  "beats": 41,
+  "localizations": 123,
+  "measuredA1Seconds": {
+    "en": 72.205102,
+    "es": 70.260091,
+    "he": 77.757166
+  },
+  "estimatedFullParshaMinutesIncludingActualA1": {
+    "en": 8.4,
+    "es": 8.0,
+    "he": 8.8
+  },
+  "rows": [
+    {
+      "aliyah": 2,
+      "ref": "Genesis 37:12–22",
+      "beats": 8,
+      "verses": 11,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "aab8fa58fc870ea6785e70f0a8e43f7813cd01c9d0aff33fbcba878fc32c36cb",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 205,
+          "secondsEstimate": 76.0,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 11.7
+        },
+        "es": {
+          "words": 206,
+          "secondsEstimate": 71.4,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 14.0
+        },
+        "he": {
+          "words": 147,
+          "secondsEstimate": 76.0,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 9.7
+        }
+      }
+    },
+    {
+      "aliyah": 3,
+      "ref": "Genesis 37:23–36",
+      "beats": 8,
+      "verses": 14,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "98a1b5ee9f4953367f332bb21808b4688789ac1fe9eb6fe256951bc5fc66c766",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 187,
+          "secondsEstimate": 70.3,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 11.7
+        },
+        "es": {
+          "words": 192,
+          "secondsEstimate": 67.5,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 14.0
+        },
+        "he": {
+          "words": 133,
+          "secondsEstimate": 69.6,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 9.7
+        }
+      }
+    },
+    {
+      "aliyah": 4,
+      "ref": "Genesis 38:1–30",
+      "beats": 7,
+      "verses": 30,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "5c48d40382d2c117a70876a5f993a7a11b3b5540a11077cebf7be1ef056f2a91",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 205,
+          "secondsEstimate": 74.8,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 10.5
+        },
+        "es": {
+          "words": 221,
+          "secondsEstimate": 74.0,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 12.5
+        },
+        "he": {
+          "words": 165,
+          "secondsEstimate": 83.2,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 8.8
+        }
+      }
+    },
+    {
+      "aliyah": 5,
+      "ref": "Genesis 39:1-6",
+      "beats": 4,
+      "verses": 6,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "61c9d8be12b5a54f3305e3dd32132f119908a902bd5ca61fc853dcdcc10efbb1",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 173,
+          "secondsEstimate": 63.2,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 9.0
+        },
+        "es": {
+          "words": 181,
+          "secondsEstimate": 59.4,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 9.0
+        },
+        "he": {
+          "words": 126,
+          "secondsEstimate": 65.7,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 9.0
+        }
+      }
+    },
+    {
+      "aliyah": 6,
+      "ref": "Genesis 39:7–23",
+      "beats": 7,
+      "verses": 17,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "557116f4d18dee3fc090cc7c1c8f23f072cd10080c6c868a691a3c74911f43b0",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 192,
+          "secondsEstimate": 70.7,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 10.5
+        },
+        "es": {
+          "words": 202,
+          "secondsEstimate": 68.7,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 12.5
+        },
+        "he": {
+          "words": 153,
+          "secondsEstimate": 77.7,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 8.8
+        }
+      }
+    },
+    {
+      "aliyah": 7,
+      "ref": "Genesis 40:1–23",
+      "beats": 7,
+      "verses": 23,
+      "languages": [
+        "en",
+        "es",
+        "he"
+      ],
+      "sha256": "a65db8b1fbb2f3d979737528f4f591a0cb468332275e3772dedd883872f4d8eb",
+      "durationStatus": "estimate only; no recording or clocks",
+      "langs": {
+        "en": {
+          "words": 203,
+          "secondsEstimate": 74.2,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 10.5
+        },
+        "es": {
+          "words": 197,
+          "secondsEstimate": 67.4,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 12.5
+        },
+        "he": {
+          "words": 155,
+          "secondsEstimate": 78.6,
+          "source": "A1 actual speech-only words/minute; separate visual holds; not measured audio",
+          "estimatedHolds": 8.8
+        }
+      }
+    }
+  ]
+}

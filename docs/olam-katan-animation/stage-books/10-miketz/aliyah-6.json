@@ -1,0 +1,145 @@
+{
+  "aliyah": 6,
+  "index": 5,
+  "refs": "43:16–29",
+  "title": {
+    "en": "Entering with honesty",
+    "es": "Entrar con honestidad",
+    "he": "נכנסים בכנות"
+  },
+  "native": {
+    "num": 6,
+    "verses": "43:16–29",
+    "pshat": "Brothers return with Binyamin, gifts, and double silver; brought to Yosef’s palace (fearing a trap); steward reassures them and releases Shimon; Yosef asks after their aged father and blesses Binyamin (\"May God be gracious to you, my son\").",
+    "olamKatan": "Entering the palace of fear with total transparency (declaring the returned silver upfront) replaces old fraternal deceit with honest vulnerability, preparing the heart for reunion.",
+    "tier": "lev",
+    "motor": "Kin’ah (Envy)",
+    "need": "Unconditional Love (Ahava)",
+    "phase": "Phase 1: Confrontation & Clarification",
+    "tags": [
+      "Kinah",
+      "Teshuvah"
+    ],
+    "sources": [
+      "Classical Chumash & Olam Katan Synthesis"
+    ],
+    "locator": "source/native-and-assets.json → exactNativeParsha.aliyot[num=6], nativeLocalizedAliyot[num=6]"
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.43.16-29"
+  ],
+  "sourceCheck": "All 14 consecutive verses of Genesis 43:16–29 checked against Sefaria Miqra according to the Masorah, Hebrew. Native EN/ES/HE inner ledger separately verified. Original paraphrases.",
+  "beats": [
+    {
+      "id": "meal-order",
+      "refs": "Genesis 43:16–17",
+      "setting": "egypt-yosef-house-entrance",
+      "cast": [
+        "yosef_viceroy",
+        "binyamin",
+        "brothers-nine",
+        "steward-candidate"
+      ],
+      "props": [],
+      "action": "Yosef sees Binyamin and sends household steward to escort all ten arrivals. Meal preparation conveyed through narration only; no animal slaughter or banquet served yet.",
+      "en": "When Yosef sees Binyamin with the other brothers, he tells the man in charge of his house to bring them inside and prepare a meal. They are to eat with him at noon.",
+      "es": "Al ver a Binyamín con los otros hermanos, Yosef ordena al encargado de su casa que los lleve adentro y prepare la comida. Comerán con él al mediodía.",
+      "he": "כאשר יוסף רואה את בנימין עם שאר האחים, הוא מצווה על האיש הממונה על ביתו להכניסם ולהכין סעודה. בצהריים הם יאכלו עמו."
+    },
+    {
+      "id": "fear",
+      "refs": "Genesis 43:18",
+      "setting": "egypt-yosef-house-entrance",
+      "cast": [
+        "binyamin",
+        "brothers-nine",
+        "steward-candidate"
+      ],
+      "props": [],
+      "action": "Group hesitates at threshold. Fear is Torah-reported; no actual arrest, threats, armed guards or donkey seizure.",
+      "en": "The invitation frightens them. They fear that Yosef is bringing them there because the silver had reappeared in their sacks. Perhaps he will seize them as servants and take their donkeys.",
+      "es": "La invitación los asusta. Temen que los lleven allí por la plata que había reaparecido en los sacos. Piensan que podrían quedarse como esclavos y perder sus asnos.",
+      "he": "ההזמנה מעוררת בהם פחד. הם חוששים שמביאים אותם לשם בגלל הכסף שהופיע בשקיהם, ושייקחו אותם לעבדים ואת חמוריהם."
+    },
+    {
+      "id": "disclosure",
+      "refs": "Genesis 43:19–22",
+      "setting": "egypt-yosef-house-entrance",
+      "cast": [
+        "binyamin",
+        "brothers-nine",
+        "steward-candidate"
+      ],
+      "props": [
+        "silver-bundle"
+      ],
+      "action": "Brothers explain at entrance, point to silver bundles. Recount prior roadside discovery from their perspective; no repeat of actual road scene.",
+      "en": "At the entrance they tell the steward exactly what happened. They found their payment in their sacks on the way home, have brought it back and have brought other silver to buy food.",
+      "es": "En la entrada le cuentan al encargado lo sucedido. Encontraron el pago en los sacos durante el viaje de regreso; ahora lo traen de vuelta junto con otra plata para comprar alimentos.",
+      "he": "בפתח הבית הם מספרים לממונה מה אירע. בדרך חזרה מצאו את כספם בשקיהם, וכעת השיבו אותו והביאו כסף נוסף לקנות אוכל."
+    },
+    {
+      "id": "reassurance",
+      "refs": "Genesis 43:23–24",
+      "setting": "egypt-yosef-house-receiving",
+      "cast": [
+        "binyamin",
+        "brothers-nine",
+        "shimon",
+        "steward-candidate"
+      ],
+      "props": [
+        "water-vessel-candidate",
+        "fodder-candidate"
+      ],
+      "action": "Steward reassures, then Shimon joins, eleven brothers after release. Water and fodder conveyed modestly; no invented ritual or exact location. Donkeys remain outside or offscreen.",
+      "en": "The steward reassures them: their payment reached him, and Hashem has placed treasure in their sacks. He brings Shimon out to them, offers water for their feet and gives fodder to their donkeys.",
+      "es": "El encargado los tranquiliza: el pago había llegado a sus manos, y Hashem había puesto un tesoro en sus sacos. Les devuelve a Shimón y les da agua para los pies y forraje para sus asnos.",
+      "he": "הממונה מרגיע אותם: כספם הגיע אליו, והשם נתן להם מטמון בשקיהם. הוא מוציא אליהם את שמעון, נותן להם מים לרגליהם ומספוא לחמוריהם."
+    },
+    {
+      "id": "gifts",
+      "refs": "Genesis 43:25–26",
+      "setting": "egypt-yosef-house-receiving",
+      "cast": [
+        "yosef_viceroy",
+        "binyamin",
+        "shimon",
+        "brothers-nine"
+      ],
+      "props": [
+        "gifts-candidate"
+      ],
+      "action": "Arrange gifts; Yosef returns home and brothers bow. Eleven only; no Pharaoh, no banquet food yet. If actual bow pose absent hold respectful low pose, no fabricated contortion.",
+      "en": "They prepare their gifts, having heard they will eat there. When Yosef comes home, they bring him the gifts and bow down before him.",
+      "es": "Preparan sus regalos al saber que comerán allí. Cuando Yosef vuelve a casa, se los presentan y se inclinan ante él.",
+      "he": "הם מכינים את המנחה לאחר ששמעו שיאכלו שם. כאשר יוסף בא הביתה הם מביאים לו את המנחה ומשתחווים לפניו."
+    },
+    {
+      "id": "father-and-binyamin",
+      "refs": "Genesis 43:27–29",
+      "setting": "egypt-yosef-house-receiving",
+      "cast": [
+        "yosef_viceroy",
+        "binyamin",
+        "shimon",
+        "brothers-nine"
+      ],
+      "props": [],
+      "action": "Yosef asks about aged father; group bows again in response if authentic pose exists, then he addresses adult Binyamin. Neutral open palm if needed, no crossed-hand blessing, hug, tears or identity disclosure until their exact future beats.",
+      "en": "Yosef asks how their elderly father is and whether he still lives. They say he is well and bow again. Yosef then sees Binyamin, his mother’s son, and asks Hashem to grant him grace.",
+      "es": "Yosef pregunta cómo está su padre anciano y si sigue vivo. Le responden que está bien y vuelven a inclinarse. Entonces ve a Binyamín, hijo de su misma madre, y pide a Hashem que le conceda gracia.",
+      "he": "יוסף שואל לשלום אביהם הזקן ואם הוא עדיין חי. הם משיבים ששלום לו ומשתחווים שוב. אז הוא רואה את בנימין בן אמו ומבקש מהשם שיחון אותו."
+    }
+  ],
+  "inner": {
+    "en": "The course reads their entry into the feared house as a change from concealment to honest vulnerability. Instead of hiding the returned silver, the brothers openly acknowledge it. This prepares the heart for reunion.",
+    "es": "El curso lee la entrada en la casa temida como un paso del ocultamiento a la vulnerabilidad honesta. En vez de esconder la plata devuelta, los hermanos hablan de ella abiertamente. Así preparan el corazón para el reencuentro.",
+    "he": "הקורס קורא את הכניסה לבית שמפחיד את האחים כמעבר מהסתרה לנכונות להיחשף בכנות. במקום להסתיר את הכסף שהושב, הם מספרים עליו בגלוי. כך הלב מתכונן לאיחוד."
+  },
+  "notes": [
+    "Timed narrative original paraphrases. Optional untimed inner track only, derived from verified native ES/HE as well as EN and not a claim to quote cited commentaries verbatim.",
+    "A5 native ledger gap #3 comparison is interpretation. No enacted threatened killing of children, detailed restraints, or slaughter. A6 no physical capture, no silver cup discovery, private crying, embrace, revelations or banquet before A7.",
+    "Named group excludes explicitly named brothers and respects count at each beat. Binyamin is adult youngest brother; no exact age asserted. Props marked candidate require actual artwork and QA; no exact historical geography. A5 departure spans two settings: Yaakov stays in Canaan, conceal/mask him before Egypt."
+  ]
+}

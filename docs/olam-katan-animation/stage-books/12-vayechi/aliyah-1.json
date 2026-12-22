@@ -1,0 +1,173 @@
+{
+  "aliyah": 1,
+  "index": 0,
+  "refs": "47:28–48:9",
+  "title": {
+    "en": "A promise beyond Egypt",
+    "es": "Una promesa más allá de Egipto",
+    "he": "הבטחה מעבר למצרים"
+  },
+  "native": {
+    "num": 1,
+    "verses": "47:28–48:9",
+    "pshat": "Yaakov lives 17 final years in Egypt (age 147); makes Yosef swear to bury him in Machpelah; falls ill; Yosef brings Menashe and Ephraim; Yaakov elevates Ephraim and Menashe to full tribal status alongside Reuven and Shimon, recalling Rachel’s burial on the road to Ephrat.",
+    "olamKatan": "Vayechi (\"And he lived\") is a parsha setumah (closed portion) directly joined to Vayigash: Yaakov’s best years occurred inside Egypt because living aligned with Divine Truth creates inner Geulah inside external Galut (Sfat Emet).",
+    "tier": "lev",
+    "motor": "Kavod (Honor)",
+    "need": "Unconditional Love (Ahava)",
+    "phase": "Phase 2: Containment & Vessel-Building",
+    "tags": [],
+    "sources": [
+      "Sfat Emet"
+    ],
+    "locator": "native-and-assets.json → exactNativeParsha.aliyot[num=1], frozen native core 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.47.28-31",
+    "https://www.sefaria.org/Genesis.48.1-9"
+  ],
+  "sourceCheck": "Hebrew source texts Genesis 47:28–31, 48:1–9, 48:10–16 verified verse-by-verse through Sefaria, Miqra according to the Masorah; original paraphrase, not borrowed translations. Inner interpretation separate.",
+  "beats": [
+    {
+      "id": "years",
+      "refs": "Genesis 47:28",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Quiet opening at illustrative family home in Egypt, aged Yaakov in recognizable native design; no exact house claim.",
+      "en": "Yaakov lived seventeen years in Egypt, and the years of his life totaled one hundred and forty-seven.",
+      "es": "Yaakov vivió diecisiete años en Egipto, y los años de su vida sumaron ciento cuarenta y siete.",
+      "he": "יעקב חי במצרים שבע עשרה שנה. כל ימי חייו היו מאה ארבעים ושבע שנים."
+    },
+    {
+      "id": "oath",
+      "refs": "Genesis 47:29–31",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Yaakov requests and Yosef acknowledges. Modest noncontact oath posture; bow at bed-head if genuine pose exists. No future funeral action.",
+      "en": "As his death approached, Yaakov called Yosef. He asked Yosef to bury him with his ancestors, not in Egypt. Yosef swore to fulfill his request, and Yaakov bowed at the head of his bed.",
+      "es": "Al acercarse su muerte, Yaakov llamó a Yosef. Le pidió que lo sacara de Egipto y lo enterrara con sus padres. Yosef juró cumplir su petición, y Yaakov se inclinó a la cabecera de la cama.",
+      "he": "כשהתקרבו ימיו לסופם, קרא יעקב לבנו יוסף. הוא ביקש ממנו שלא יקבור אותו במצרים, אלא שיוציא אותו משם ויקבור אותו עם אבותיו. יוסף נשבע למלא את בקשתו, ויעקב השתחווה בראש המיטה."
+    },
+    {
+      "id": "illness",
+      "refs": "Genesis 48:1–2",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Later, Yosef arrives with distinct older sons; Yaakov strengthens himself and sits on bed. No exact age assumption.",
+      "en": "Later, Yosef heard his father was ill and brought Menashe and Ephraim. When Yaakov heard that Yosef had come, he gathered his strength and sat up.",
+      "es": "Más tarde, Yosef supo que su padre estaba enfermo y llevó consigo a Menashe y Efraim. Al oír que Yosef había llegado, Yaakov reunió sus fuerzas y se sentó.",
+      "he": "לאחר מכן שמע יוסף שאביו חולה, והביא עמו את מנשה ואפרים. כששמע יעקב שיוסף הגיע, התחזק וישב על המיטה."
+    },
+    {
+      "id": "promise",
+      "refs": "Genesis 48:3–4",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Present family listening tableau, recollection in narration only. No visual representation of Hashem or literal Divine-appearance flashback.",
+      "en": "Yaakov recalled Hashem’s blessing at Luz in Canaan: his descendants would multiply into peoples, and the land would be their lasting inheritance.",
+      "es": "Yaakov recordó la bendición de Hashem en Luz, en Canaán: sus descendientes se multiplicarían hasta formar pueblos, y la tierra sería su herencia permanente.",
+      "he": "יעקב נזכר בברכת השם בלוז שבארץ כנען: זרעו יתרבה ויהיה לקהל עמים, והארץ תהיה נחלה לזרעו לעולם."
+    },
+    {
+      "id": "inheritance",
+      "refs": "Genesis 48:5–6",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Both sons visible as distinct identities, Yaakov includes both. No crossed hands, deed, map or future land distribution enacted.",
+      "en": "He counted Ephraim and Menashe as his own sons, like Reuven and Shimon. Any later children of Yosef would inherit under their brothers’ names.",
+      "es": "Contó a Efraim y Menashe como hijos suyos, igual que a Reuven y Shimón. Si Yosef tenía más hijos, heredarían bajo los nombres de sus hermanos.",
+      "he": "כעת קיבל יעקב את אפרים ומנשה כבניו, כמו ראובן ושמעון. צאצאיו האחרים של יוסף, אם יהיו, ייקראו על שם אחיהם בנחלתם."
+    },
+    {
+      "id": "rachel",
+      "refs": "Genesis 48:7",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Recollection in present home; no dramatized death or claim of exact tomb architecture.",
+      "en": "He recalled Rachel’s death and burial on the road to Ephrat, which is Bethlehem.",
+      "es": "Recordó la muerte de Rajel y cómo la enterró junto al camino a Efrat, es decir, Belén.",
+      "he": "יעקב הזכיר את מות רחל ואת קבורתה בדרך אפרת, היא בית לחם."
+    },
+    {
+      "id": "bring-bless",
+      "refs": "Genesis 48:8–9",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Yaakov asks who the sons are; Yosef indicates them. End on invitation, before any kiss or placement.",
+      "en": "Yaakov asked who Yosef’s sons were. Yosef said they were the sons Hashem had given him in Egypt, and Yaakov asked to bring them near for a blessing.",
+      "es": "Yaakov preguntó quiénes eran aquellos dos. Yosef dijo que eran los hijos que Hashem le había dado en Egipto, y Yaakov pidió que se los acercara para bendecirlos.",
+      "he": "יעקב הבחין בבני יוסף ושאל מי הם. יוסף השיב שאלו הבנים שנתן לו השם במצרים, ויעקב ביקש לקרב אותם כדי לברכם."
+    }
+  ],
+  "inner": {
+    "en": "The native ledger reads the closed opening of Vayechi, joined directly to Vayigash, as an inner image: living aligned with Divine truth does not depend on outward comfort. In the Sfat Emet framework, Yaakov’s final years inside Egypt exemplify the possibility of inner Geulah within external Galut. The lev can preserve Ahava and dignity within limitation. This is an interpretive inner-world track, not a Torah assertion that those years were objectively his best.",
+    "es": "El registro lee el comienzo cerrado de Vayejí, unido directamente a Vayigash, como una imagen interior: vivir conforme a la verdad de Hashem no depende de la comodidad exterior. En la lectura del Sfat Emet, los últimos años de Yaakov en Egipto expresan la posibilidad de una Gueulá interior dentro del Galut exterior. El lev puede preservar el amor y la dignidad dentro de la limitación. Es una interpretación, no una afirmación narrativa de la Torá sobre sus mejores años.",
+    "he": "לפי הקריאה הפנימית שבמפת הלימוד, פתיחת ויחי הסתומה והצמודה לוויגש מבטאת חיים שאינם תלויים בנוחות חיצונית. במסגרת לימוד השפת אמת, שנותיו האחרונות של יעקב במצרים מבטאות אפשרות לגאולה פנימית בתוך גלות חיצונית. הלב יכול לשמור על אהבה וכבוד בתוך המגבלות. זוהי קריאה פרשנית ולא קביעה של הכתוב שאלו היו שנותיו הטובות ביותר."
+  },
+  "notes": [
+    "Native scope parsha 12, aliyah index 0, Genesis 47:28–48:9. No A2 embrace or hand crossing; no later funeral.",
+    "47:29–31 names ancestral burial place, not Machpelah explicitly; native peshat supplies Machpelah, confirmed later 49:29–32. Narrative uses ancestral burial only. Verse mentions oath hand beneath thigh; modest noncontact staging accepted, no invented ritual or close-up.",
+    "48:3–4 recalled appearance at Luz; no depiction or personification of Hashem. 48:8 Yaakov sees/asks who; diminishing sight is explicitly A2 v.10.",
+    "Egypt family dwelling location is contextual, not reconstruction. Prior 47:27 Goshen context is not precise house evidence. Existing A2 low-bed, Yaakov, viceroy Yosef and distinct grandsons usable only with neutral age-consistent poses; no exact son ages, no little-child lap depiction.",
+    "Native lev, motor Kavod, need Ahava, containment/vessel-building. Native attribution Sfat Emet without specific discourse locator; do not fabricate citation or literal quote. Inner track separate and optional."
+  ],
+  "targetDurationSeconds": [
+    60,
+    85
+  ],
+  "durationStatus": "Estimated whole-aliyah target; no new media or measured whole-track clocks.",
+  "wordCounts": {
+    "en": 165,
+    "es": 177,
+    "he": 135
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "aliyah": 6,
+  "index": 5,
+  "parshaId": 12,
+  "refs": "Genesis 49:27–50:20",
+  "title": {
+    "en": "Yaakov’s burial and Yosef’s answer",
+    "es": "La sepultura de Yaakov y la respuesta de Yosef",
+    "he": "קבורת יעקב ותשובתו של יוסף"
+  },
+  "native": {
+    "peshat": "Binyamin (\"ravenous wolf\"); summary \"each man according to his own blessing\"; Yaakov dies, embalmed, mourned, and buried by his sons in Machpelah; fearing Yosef’s belated vengeance, brothers convey a deathbed plea from Yaakov; Yosef weeps: \"Fear not—am I in place of Hashem (Hatachat Elokim ani)? You intended evil, Hashem intended it for good.\"",
+    "inner": "Hatachat Elokim ani completes Sefer Bereishit’s entire arc—answering the Eden serpent’s temptation (\"you shall be like Hashem,\" Gen 3:5) with Yosef’s mature humility: abandoning dominance in favor of brotherly reconciliation.",
+    "locator": {
+      "source": "native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 12,
+      "aliyahNum": 6,
+      "zeroBasedIndex": 5,
+      "nativeVerseBounds": "49:27–50:20"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.49.27-33",
+    "https://www.sefaria.org/Genesis.50.1-14",
+    "https://www.sefaria.org/Genesis.50.15-20",
+    "https://www.sefaria.org/Genesis.3.5"
+  ],
+  "beats": [
+    {
+      "id": "binyamin-twelve",
+      "refs": "Genesis 49:27-28",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "yosef",
+        "binyamin"
+      ],
+      "props": [
+        "symbolic-wolf"
+      ],
+      "action": "Focus Binyamin, optional still wolf emblem as a metaphor only; then gather sons across staggered groups or pan, not 13 unreadable simultaneous miniatures. Exactly twelve sons in collective roster, no Ephraim/Menashe counted here.",
+      "en": "Yaakov compares Binyamin to a wolf taking prey in the morning and dividing spoil at evening. All twelve tribes receive individual blessings.",
+      "es": "Yaakov compara a Binyamín con un lobo que toma presa por la mañana y reparte el botín al atardecer. Cada tribu recibe su bendición.",
+      "he": "יעקב ממשיל את בנימין לזאב הטורף בבוקר ובערב מחלק שלל. שנים עשר השבטים מקבלים מאביהם ברכות, כל אחד כברכתו.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "burial-command",
+      "refs": "Genesis 49:29-33",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "yosef",
+        "binyamin"
+      ],
+      "props": [
+        "bed-couch"
+      ],
+      "action": "Same bedside. Narrate Machpelah as commanded destination, not a flashback of those ancestors physically in room; optional quiet framed cave vignette. Yaakov draws feet onto bed; respectful cut with no literal depiction of corpse, no invented last words.",
+      "en": "Yaakov instructs his sons to bury him with his ancestors in Machpelah, in Canaan, where Avraham, Sarah, Yitzchak, Rivkah and Leah were buried. Then he dies.",
+      "es": "Yaakov pide sepultura con sus antepasados en Majpelá, Canaán, donde yacen Avraham, Sara, Yitzjak, Rivká y Leá. Recoge sus pies sobre la cama y muere.",
+      "he": "יעקב מצווה להיקבר במכפלה בארץ כנען, לצד אברהם ושרה, יצחק ורבקה ולאה. הוא אוסף רגליו אל המיטה ונפטר.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "mourning",
+      "refs": "Genesis 50:1-3",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yosef"
+      ],
+      "props": [],
+      "action": "Quiet Yosef grief pose beside now offscreen father, no embalming depiction or corpse. Restrained passage-of-time captions, no invented ritual practice.",
+      "en": "Yosef weeps for his father and kisses him. His physicians embalm Yaakov over forty days, and Egypt mourns for seventy.",
+      "es": "Yosef llora sobre su padre y lo besa. Los médicos lo embalsaman durante cuarenta días; Egipto guarda duelo por setenta.",
+      "he": "יוסף בוכה על אביו ונושק לו. הרופאים חונטים אותו ארבעים יום, ומצרים בוכה עליו שבעים יום.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "permission",
+      "refs": "Genesis 50:4-6",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "yosef",
+        "pharaoh"
+      ],
+      "props": [],
+      "action": "Two separate cuts: Yosef addresses household intermediaries (abstract offscreen; do not imply direct conversation); Pharaoh gives permission separately. No invented oath/letter.",
+      "en": "Through Pharaoh’s household, Yosef seeks permission to honor his burial oath and return. Pharaoh agrees.",
+      "es": "Mediante la casa del faraón, Yosef pide permiso para cumplir su juramento de sepultar a su padre y regresar. El faraón acepta.",
+      "he": "יוסף פונה דרך בית פרעה: הוא מבקש רשות לקיים את שבועתו לקבור את אביו בכנען, ואחר כך לשוב למצרים. פרעה מסכים.",
+      "holdAfterSeconds": 0.5
+    },
+    {
+      "id": "journey-burial",
+      "refs": "Genesis 50:7-14",
+      "setting": "egypt-to-machpelah-procession",
+      "cast": [
+        "yosef",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "yosef",
+        "binyamin"
+      ],
+      "props": [
+        "funeral-procession",
+        "chariot-horse-symbol",
+        "machpelah-cave"
+      ],
+      "action": "Wide geographic transition Egypt->Goren HaAtad->Canaan (no invented route map). Royal elders/household and chariots/riders in generic background silhouettes if verified art, no exact numbers. Children/flocks stay Goshen. Cave unmarked, same earlier family burial-site style. No exposed body, ritual reconstruction, modern coffin claim or all sons crowded in one row. Return to Egypt.",
+      "en": "The sons and Egyptian elders travel together, accompanied by chariots and riders. The little ones and livestock remain in Goshen. After seven days of mourning at Goren HaAtad beyond the Jordan, the local Canaanites call it Avel Mitzrayim. The sons bury Yaakov at Machpelah and return to Egypt.",
+      "es": "Los hijos y ancianos egipcios viajan con carros y jinetes. Niños y ganado quedan en Góshen. Tras siete días de duelo en Góren HaAtad, al otro lado del Jordán, los cananeos llaman al lugar Avel Mitzráyim. Los hijos sepultan a Yaakov en Majpelá y regresan a Egipto.",
+      "he": "הבנים וזקני מצרים יוצאים עם רכב ופרשים. הטף והצאן והבקר נשארים בגושן. לאחר שבעה ימי אבל בגורן האטד שבעבר הירדן, הכנענים מכנים את המקום אָבֵל מצרים. הבנים קוברים את יעקב במכפלה ושבים למצרים.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "brothers-plea",
+      "refs": "Genesis 50:15-18",
+      "setting": "egypt-yosef-house",
+      "cast": [
+        "yosef",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "binyamin"
+      ],
+      "props": [],
+      "action": "Brothers fear; hold their message as reported claim about father, do not stage Yaakov saying it. Yosef weeps; bowing as pleaded service only, subdued. No replay of sale or revenge.",
+      "en": "The brothers now fear revenge. They send Yosef a plea for forgiveness in their father’s name. Yosef weeps; they fall before him, offering themselves as servants.",
+      "es": "Los hermanos temen venganza. En nombre de su padre, piden perdón a Yosef, quien llora. Se postran ante él y se ofrecen como siervos.",
+      "he": "האחים חוששים מנקמה ומבקשים מיוסף סליחה בשם אביהם. יוסף בוכה; הם נופלים לפניו ומציעים להיות לו לעבדים.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "intentions",
+      "refs": "Genesis 50:19-20",
+      "setting": "egypt-yosef-house",
+      "cast": [
+        "yosef",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "binyamin"
+      ],
+      "props": [],
+      "action": "Hold adult Yosef and family response. Contrast intentions verbally; no divine figure or invented supernatural imagery, no premature v21 promise to sustain them.",
+      "en": "Yosef tells them not to fear: he is not in Hashem’s place. They intended harm, but Hashem intended good through it, to keep many people alive.",
+      "es": "Yosef les dice que no teman: no ocupa el lugar de Hashem. Ellos quisieron dañarlo, pero la intención de Hashem fue hacer el bien y preservar muchas vidas.",
+      "he": "יוסף אומר להם שלא יפחדו: האם הוא במקום השם? הם חשבו עליו רעה, אך השם חשב אותה לטובה, כדי להחיות עם רב.",
+      "holdAfterSeconds": 1.1
+    }
+  ],
+  "inner": {
+    "en": "The course reads Yosef’s refusal to take Hashem’s place as the opposite of the serpent’s invitation in Eden to become like divine beings. Power no longer means control or dominance. Yosef acknowledges the harm and relinquishes revenge, turning the power he has into an opportunity for reconciliation. This is an Olam Katan synthesis, not an explicit cross-reference spoken by Yosef.",
+    "es": "El curso lee la negativa de Yosef a ocupar el lugar de Hashem como el reverso de la invitación de la serpiente en Edén a ser como seres divinos. El poder deja de significar control o dominio. Yosef reconoce el daño y renuncia a la venganza, convirtiendo su poder en una oportunidad de reconciliación. Es una síntesis de Olam Katan, no una referencia explícita en boca de Yosef.",
+    "he": "הקורס קורא את סירובו של יוסף לעמוד במקום השם כהיפוכה של הזמנת הנחש בגן עדן להיות כאלוהים. כוח אינו הופך לשליטה בזולת. יוסף מכיר ברעה שנעשתה לו ומוותר על הנקמה, והופך את כוחו להזדמנות לפיוס. זוהי סינתזה של עולם קטן, ולא הפניה מפורשת שאמר יוסף."
+  },
+  "notes": [
+    "Exact Hebrew peshat checked Sefaria Miqra according to the Masorah 49:27–33, 50:1–14, 50:15–20. Serpent comparison checked 3:5; clearly framework synthesis. Distinguish 40 days of embalming from 70 days of mourning, not additive duration; Canaan interim Goren HaAtad mourning 7 days; v14 return is before plea. The brothers report the father’s plea; do not present the father as having actually delivered an independently attested scene. End at 50:20; v21 sustenance/comfort belongs to A7.",
+    "Native role IDs refer to existing stage character identities; maintain old father and adult Yosef viceroy, no early striped coat. Binyamin grown, not A2/A3 young Yosef. Treat named 12 sons as collective; no literal wolf attack, embalming/violent detail, invented funeral path, pharaoh direct mediation or flashback of father’s alleged instruction."
+  ],
+  "timingEstimate": {
+    "words": {
+      "en": 173,
+      "es": 173,
+      "he": 131
+    },
+    "holds": 5.1,
+    "estimateSeconds": {
+      "en": 69.8,
+      "es": 65.3,
+      "he": 72.6
+    },
+    "basis": "Extrapolated Vayeshev verified A1 voice rates, not timed Vayechi TTS, separate inner coda excluded."
+  }
+}

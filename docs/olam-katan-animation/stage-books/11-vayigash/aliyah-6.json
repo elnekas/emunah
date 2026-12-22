@@ -1,0 +1,155 @@
+{
+  "aliyah": 6,
+  "index": 5,
+  "parshaId": 11,
+  "refs": "Genesis 46:28–47:10",
+  "title": {
+    "en": "Reunion in Goshen and the royal audience",
+    "es": "Reencuentro en Góshen y audiencia real",
+    "he": "המפגש בגושן והעמידה לפני פרעה"
+  },
+  "native": {
+    "peshat": "Yaakov sends Yehudah ahead to Goshen; Yosef harnesses his chariot and weeps on Yaakov’s neck; five brothers presented to Pharaoh as shepherds; Yosef presents Yaakov, who blesses Pharaoh twice and calls his 130 years \"few and evil.\"",
+    "inner": "Yaakov blesses Pharaoh on entering and leaving (Rashi 47:7, 47:10; Ramban 47:7)—specifically that the Nile rise to Pharaoh’s feet, a blessing Pharaoh’s future hubris will twist into self-deifying arrogance.",
+    "locator": {
+      "source": "native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 11,
+      "aliyahNum": 6,
+      "zeroBasedIndex": 5,
+      "nativeVerseBounds": "46:28–47:10"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.46.28-34",
+    "https://www.sefaria.org/Genesis.47.1-10",
+    "https://www.sefaria.org/Rashi_on_Genesis.47.7",
+    "https://www.sefaria.org/Rashi_on_Genesis.47.10",
+    "https://www.sefaria.org/Ramban_on_Genesis.47.7",
+    "https://www.sefaria.org/Ezekiel.29.3"
+  ],
+  "beats": [
+    {
+      "id": "yehudah-ahead",
+      "refs": "Genesis 46:28",
+      "setting": "egypt-goshen-arrival",
+      "cast": [
+        "yaakov",
+        "yehudah",
+        "family-travel-ensemble"
+      ],
+      "props": [
+        "pharaoh-wagons"
+      ],
+      "action": "Same A5 caravan, Yehudah ahead to Yosef to direct arrival in Goshen. No claim of literal academy founding in peshat, no exact route or northward coordinates.",
+      "en": "Yaakov sends Yehudah ahead to Yosef, to direct the family toward Goshen. The family then reaches the region of Goshen.",
+      "es": "Yaakov envía a Yehudá por delante, a Yosef, para orientar a la familia hacia Góshen. La familia llega a la región de Góshen.",
+      "he": "יעקב שולח את יהודה לפניו אל יוסף, להורות לפניו גושנה. המשפחה מגיעה לארץ גושן.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "reunion",
+      "refs": "Genesis 46:29-30",
+      "setting": "egypt-goshen-arrival",
+      "cast": [
+        "yaakov",
+        "yosef"
+      ],
+      "props": [
+        "yosef-chariot"
+      ],
+      "action": "Adult Yosef Egyptian viceroy costume, no coat. Cut from harnessed chariot to reunion held pose, if verified embrace asset only; Yosef falls on father’s neck and weeps. Yaakov speaks paraphrased by narrator, no invented mutual crying or Shema act. Chariot unspecified exact form/number of horses, no precise travel direction.",
+      "en": "Yosef harnesses his chariot and goes up to meet his father. He appears before Yaakov, falls upon his neck and weeps for a long time. Yaakov says he can die now that he has seen Yosef alive.",
+      "es": "Yosef prepara su carro y sale al encuentro de su padre. Al verlo, se abraza a su cuello y llora largamente. Yaakov dice que ya puede morir, pues ha visto a Yosef vivo.",
+      "he": "יוסף רותם את מרכבתו ועולה לקראת אביו. הוא נראה אליו, נופל על צוואריו ובוכה עליו עוד. יעקב אומר שכעת יוכל למות, אחרי שראה את פני יוסף והוא עודנו חי.",
+      "holdAfterSeconds": 1.2
+    },
+    {
+      "id": "shepherds",
+      "refs": "Genesis 46:31-34",
+      "setting": "egypt-goshen-family",
+      "cast": [
+        "yosef",
+        "family-elders"
+      ],
+      "props": [
+        "livestock-herd"
+      ],
+      "action": "Yosef instructs brothers to report ancestral and present livestock occupation so they dwell in Goshen. Narrator describes Egyptians’ abhorrence of sheep-herders as verse’s characterization, no mocking stereotypes, no invented meeting before v47:1.",
+      "en": "Yosef prepares his brothers for Pharaoh’s questions. They should explain that their family has always kept livestock. The Torah says this will allow them to live in Goshen, since sheep herders are abhorrent to Egypt.",
+      "es": "Yosef prepara a sus hermanos para las preguntas del faraón: han de explicar que siempre han criado ganado. Podrán así vivir en Góshen, pues la Torá dice que los pastores de ovejas resultan abominables para Egipto.",
+      "he": "יוסף מכין את אחיו לשאלות פרעה. עליהם לספר שאבותיהם והם עצמם אנשי מקנה. כך ישבו בגושן, מפני שהתורה אומרת שכל רועה צאן הוא תועבת מצרים.",
+      "holdAfterSeconds": 0.5
+    },
+    {
+      "id": "five-brothers",
+      "refs": "Genesis 47:1-4",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "yosef",
+        "pharaoh",
+        "five-brothers-unnamed"
+      ],
+      "props": [],
+      "action": "Exactly five brothers in audience, not all eleven or named arbitrary identities; source text does not identify which five. Generic differentiated figures from actual sibling roster only if explicitly unlabeled illustrative, no contemporary Egyptian stereotypes. Yosef reports arrivals; Pharaoh asks occupation, brothers explain no pasture in Canaan and request Goshen.",
+      "en": "Yosef reports that his father and brothers have arrived with their flocks and herds and are in Goshen. He presents five of his brothers to Pharaoh. They explain that famine has left no pasture in Canaan for their flocks, and ask to stay in Goshen.",
+      "es": "Yosef anuncia al faraón que su padre y sus hermanos han llegado con su ganado y están en Góshen. Le presenta a cinco hermanos. Le explican que son pastores y que la hambruna ha dejado a Canaán sin pastos, y le piden vivir en Góshen.",
+      "he": "יוסף מודיע לפרעה שאביו ואחיו הגיעו עם צאנם ובקרם והם יושבים בגושן. הוא מציג חמישה מאחיו. הם מספרים שהם רועי צאן, שאין מרעה בכנען בגלל הרעב, ומבקשים לשבת בגושן.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "pharaoh-consent",
+      "refs": "Genesis 47:5-6",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [],
+      "action": "King addresses Yosef. Do not depict transfer of land or actual appointment in this beat, only conditional appointment of capable men. Settlement and sustenance begin A7.",
+      "en": "Pharaoh grants them the best land, in Goshen, and suggests that capable men among them supervise his own livestock.",
+      "es": "El faraón les concede la mejor tierra, en Góshen, y propone que los hombres capaces supervisen también su propio ganado.",
+      "he": "פרעה נותן להם את מיטב הארץ, בארץ גושן, ומציע שאנשי חיל מביניהם יהיו שרים על מקנהו.",
+      "holdAfterSeconds": 0.5
+    },
+    {
+      "id": "yaakov-blessings",
+      "refs": "Genesis 47:7-10",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "yaakov",
+        "yosef",
+        "pharaoh"
+      ],
+      "props": [],
+      "action": "Separate audience after five brothers. Yaakov gives blessing/greeting on entry and blessing when leaving. Adult elder Yaakov at stated 130 years, use grounded native upright pose or held stance, no invented crossed hands or bow. No river rising in peshat. Stop before settlement v11.",
+      "en": "Yosef brings Yaakov before Pharaoh. Yaakov blesses him, answers that his years of wandering are one hundred and thirty, few and difficult compared with his ancestors, then blesses Pharaoh again and leaves.",
+      "es": "Yosef presenta a Yaakov ante el faraón. Yaakov lo bendice y responde que sus años de peregrinación son ciento treinta, pocos y difíciles comparados con los de sus antepasados. Vuelve a bendecir al faraón y sale.",
+      "he": "יוסף מעמיד את יעקב לפני פרעה. יעקב מברך אותו ועונה שימי מגוריו מאה ושלושים שנה, מעט ורעים לעומת שנות אבותיו. שוב מברך את פרעה ויוצא מלפניו.",
+      "holdAfterSeconds": 1.2
+    }
+  ],
+  "inner": {
+    "en": "Rashi understands Yaakov’s entrance as a greeting, while Ramban reads it as a true blessing. Rashi on his departure and Ramban cite the tradition that Yaakov blessed the Nile to rise toward Pharaoh. In Olam Katan this prompts a reflection: a gift can be received with humility, or mistaken for one’s own absolute power. Compare the boast of a later Pharaoh in Ezekiel 29:3; that is a thematic contrast, not the same ruler or a narrated event in this aliyah.",
+    "es": "Rashí entiende la entrada de Yaakov como un saludo; Rambán, como una verdadera bendición. Al comentar su despedida, Rashí y también Rambán traen la tradición de que Yaakov bendijo al Nilo para que subiera hacia el faraón. Olam Katan plantea una reflexión: un don puede recibirse con humildad o confundirse con un poder propio absoluto. Compárese la jactancia de un faraón posterior en Ezequiel 29:3; es un contraste temático, no el mismo soberano ni un acontecimiento narrado aquí.",
+    "he": "רש״י מפרש את ברכת הכניסה של יעקב כשאילת שלום, ואילו רמב״ן מפרשה כברכה ממש. רש״י על ברכת הפרידה ורמב״ן מביאים מסורת שלפיה יעקב בירך שיעלה הנילוס לקראת פרעה. עולם קטן מציע התבוננות: אפשר לקבל מתנה בענווה, או לטעות ולראות בה כוח עצמאי מוחלט. השוו להתפארותו של פרעה מאוחר ביחזקאל כ״ט:ג׳; זהו ניגוד רעיוני, לא אותו מלך ולא אירוע המסופר בעלייה הזאת."
+  },
+  "notes": [
+    "Sefaria Hebrew verified 46:28–47:10. Five anonymous brothers at Pharaoh’s audience exactly; no source-based naming of the five, no conflation with separate Yaakov audience or A7 settlement. Yosef weeps on Yaakov’s neck, no invented reciprocated embrace or Shema narrative. Text states he goes up to meet his father; no compass direction or precise map.",
+    "Rashi 47:7 treats entrance as greeting, Rashi 47:10 cites Nile blessing, Ramban 47:7 explicitly dissents on greeting and cites Nile tradition as blessing. Ezekiel 29:3 is later Pharaoh, related thematic reading only. Native peshat ends at 47:10. No river scene presented as factual peshat or subsequent appointment as completed."
+  ],
+  "timingEstimate": {
+    "words": {
+      "en": 171,
+      "es": 175,
+      "he": 127
+    },
+    "holds": 4.8,
+    "estimateSeconds": {
+      "en": 68.8,
+      "es": 65.7,
+      "he": 70.2
+    },
+    "basis": "Extrapolated measured Vayeshev A1 voice rates; no actual rendered audio; separate inner excluded."
+  }
+}

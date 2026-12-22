@@ -1,0 +1,46 @@
+{
+  "status": "Preproduction only. No source code, runtime media or preview authorization included.",
+  "uniqueBeatsAllThreeRegistries": 41,
+  "fullAlignment": [
+    "native verse boundaries",
+    "ordered contiguous verse coverage per script",
+    "cast beat and exact source-file hashes",
+    "prop beat and exact source-file hashes",
+    "setting beat and exact source-file hashes",
+    "language presence",
+    "reduced duplication against the actual first-aliyah assets"
+  ],
+  "families": 8,
+  "sectors": 17,
+  "cast": {
+    "beatSelectors": 41,
+    "demandRows": 104,
+    "canonicalPeopleOrNamedOffices": 30,
+    "wardrobeOrIllustrationSlots": 38,
+    "collectives": 6,
+    "nativeStaticWithProducedSheet": 13,
+    "newCoreOrMinimalDesignSlots": 14,
+    "optionalNewDesignSlots": 1,
+    "symbolicOnlySlots": 6,
+    "narrationOnlySlots": 3,
+    "nativeReaderActorLinkedPeople": 14,
+    "uniqueExactSourceAliases": 58,
+    "sourceCastMappings": 98,
+    "existingA1TwoPoseCostumeNeedsAdditionalActions": 1
+  },
+  "props": {
+    "aliyot": 6,
+    "beats": 41,
+    "mappedUses": 78,
+    "uniqueAssetFamilies": 35,
+    "reusedPackedAtlases": 2,
+    "nativeStaticCandidatesAwaitVisualQA": 2,
+    "existingSceneryBands": 1
+  },
+  "unrendered": [
+    "all new actors, actions, scenery and props",
+    "all six narrated movies",
+    "all trilingual narration clocks and actual footage"
+  ],
+  "actualDeviceStatus": "awaiting feedback on separate A1 private preview; not tested for the remaining six"
+}

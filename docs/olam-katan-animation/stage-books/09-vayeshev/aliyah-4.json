@@ -1,0 +1,182 @@
+{
+  "aliyah": 4,
+  "index": 3,
+  "refs": "Genesis 38:1–30",
+  "native": {
+    "peshat": "Yehudah descends (vayered) to Adullam; sons Er and Onan die; Yehudah withholds Shelah from Tamar; Tamar veils herself at Enaim, takes Yehudah’s signet, cord, and staff; sentenced to burn, she discreetly sends the pledges; Yehudah confesses \"Tzadkah mimeni\"; twins Peretz and Zerach born.",
+    "inner": "(See Gap #2) Tamar’s fearless yet non-shaming initiative (Sotah 10b; Zohar) awakens binah ba-lev (\"an understanding heart,\" Mei HaShiloach) and transforms Yehudah through public confession (Tzadkah mimeni, Rabbi Tzadok HaKohen; Sotah 7b), birthing the Messianic lineage.",
+    "locator": "olam-expanded-ledger/part-6WPW2R7B.js, parsha id 9 (Vayeshev), aliyot[3], num 4; displayed title Tamar & Tzadkah Mimeni; gapId 2 (Tamar’s Initiative and Yosef’s Garment and Prison)",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 3,
+      "verses": "38:1–30",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.38.1-30",
+    "https://www.sefaria.org/Sotah.10b.6-11",
+    "https://www.sefaria.org/Sotah.7b.7-12",
+    "https://www.sefaria.org/Ruth.4.18-22"
+  ],
+  "beats": [
+    {
+      "id": "descent",
+      "refs": "Genesis 38:1–6",
+      "setting": "Adullam, family-home establishing miniature set; setting illustration, not reconstruction.",
+      "cast": [
+        "Yehudah (existing native standard character, not symbolic tribe variant)",
+        "Hirah (new provisional design)",
+        "Yehudah’s unnamed wife, daughter of Shua (new provisional design if shown)",
+        "Er, Onan and Shelah (distinct symbolic family portraits; new)",
+        "Tamar (new provisional adult design)"
+      ],
+      "props": [
+        "unadorned family-home setting",
+        "three separate family positions"
+      ],
+      "action": "Transition from the brothers to Yehudah’s new family; gradual change in tableau indicates passage of time. Present the sons by name and Er’s marriage to Tamar; no invented likenesses or precise ages.",
+      "en": "Yehudah left his brothers and went down to Adullam, where he began a family. He had three sons, Er, Onan and Shelah. Er married Tamar.",
+      "es": "Yehudá se apartó de sus hermanos y descendió a Adulam, donde formó una familia. Tuvo tres hijos: Er, Onán y Shelá. Er se casó con Tamar.",
+      "he": "יהודה נפרד מאחיו וירד לעדולם, שם הקים משפחה. נולדו לו שלושה בנים, ער, אונן ושלה. ער נשא את תמר."
+    },
+    {
+      "id": "widowhood",
+      "refs": "Genesis 38:7–11",
+      "setting": "Family home and Tamar’s father’s house; dignified, subdued staging.",
+      "cast": [
+        "Yehudah (existing)",
+        "Er and Onan (new provisional adult presentations)",
+        "Tamar (new widow clothing)",
+        "Shelah (distinct new depiction, age progression only by narration)"
+      ],
+      "props": [
+        "empty place in family tableau",
+        "widow’s garment"
+      ],
+      "action": "Show Er and Onan as distinct family places, then quiet absence; Tamar returns to her father’s home. Never show sexual acts, means of death, or suggest that Tamar caused their deaths.",
+      "en": "Er did wrong in Hashem’s eyes, and Hashem took his life. Onan knowingly prevented offspring who would carry his brother’s line; Hashem took his life too. Fearing for Shelah, Yehudah sent Tamar back to her father’s house.",
+      "es": "Er obró mal ante Hashem, y Hashem le quitó la vida. Onán impidió deliberadamente que naciera descendencia para su hermano; Hashem también le quitó la vida. Por temor a perder a Shelá, Yehudá envió a Tamar a casa de su padre.",
+      "he": "ער עשה רע בעיני השם, והשם המית אותו. אונן מנע בכוונה את הקמת זרע לאחיו, וגם הוא מת בידי השם. יהודה חשש לגורלו של שלה ושלח את תמר לבית אביה."
+    },
+    {
+      "id": "enaim",
+      "refs": "Genesis 38:12–18",
+      "setting": "Entrance of Enaim, road toward the sheep-shearing site at Timnah. No fixed geographical map implied.",
+      "cast": [
+        "Yehudah (existing)",
+        "Hirah (new, optional at road establishing beat)",
+        "Tamar (new variant: modest face-covering veil, same underlying character)"
+      ],
+      "props": [
+        "sheep in distance",
+        "face-covering veil",
+        "signet",
+        "cord",
+        "wooden staff",
+        "kid/goat (promised, not yet exchanged)"
+      ],
+      "action": "Yehudah’s wife has died; fade to journey. Tamar sits veiled at roadside. Yehudah does not recognize her; show a respectful, non-graphic exchange of pledged objects, not intimacy or suggestive body language. Keep goats separate: promise only.",
+      "en": "After his wife died, Yehudah traveled to Timnah. Shelah had grown up, yet Tamar had not been given to him. Veiled at Enaim, she was unrecognized by Yehudah. She received his signet, cord and staff as pledges for a promised kid, and conceived by him.",
+      "es": "Tras morir su esposa, Yehudá viajó a Timná. Shelá ya había crecido, pero Tamar aún no se había casado con él. Tamar se cubrió con un velo en Enaim y Yehudá no la reconoció. Ella recibió su sello, cordón y bastón como garantía de un cabrito prometido, y quedó embarazada de él.",
+      "he": "לאחר מות אשתו יצא יהודה לתמנה. שלה כבר גדל, ותמר עדיין לא ניתנה לו לאישה. היא התכסתה בצעיף בפתח עיניים, ויהודה לא זיהה אותה. היא קיבלה את חותמו, פתילו ומטהו כעירבון לגדי שהבטיח, והרתה לו."
+    },
+    {
+      "id": "pledges-remain",
+      "refs": "Genesis 38:19–23",
+      "setting": "Tamar’s home, followed by the same roadside entrance at Enaim.",
+      "cast": [
+        "Tamar (widow clothing restored)",
+        "Hirah (new)",
+        "Yehudah (existing)"
+      ],
+      "props": [
+        "signet, cord and staff remain with Tamar",
+        "kid/goat accompanied by Hirah"
+      ],
+      "action": "Tamar puts aside the veil and resumes widow’s garment. Hirah arrives with goat but finds her absent. No exchange occurs. Return to Yehudah’s quiet acceptance of retaining the pledges.",
+      "en": "Tamar returned to her widow’s clothes. Yehudah sent the promised kid with Hirah, who could not find her. The pledges stayed with Tamar.",
+      "es": "Tamar volvió a ponerse sus ropas de viuda. Yehudá envió el cabrito con Jirá, quien no la encontró. Los objetos que había dejado como garantía quedaron con Tamar.",
+      "he": "תמר חזרה לבגדי אלמנותה. יהודה שלח את גדי העיזים ביד חירה, שלא הצליח למצוא אותה. העירבון נשאר אצל תמר."
+    },
+    {
+      "id": "recognize",
+      "refs": "Genesis 38:24–25",
+      "setting": "Quiet household/judgment communication; do not invent a court architecture or crowd.",
+      "cast": [
+        "Tamar (widow garments)",
+        "Yehudah (existing)",
+        "unnamed messenger (new only if needed; recipient contact may be represented by objects)"
+      ],
+      "props": [
+        "exact same signet",
+        "exact same cord",
+        "exact same staff"
+      ],
+      "action": "Three months pass via restrained time transition. Narration reports the order to burn her; do not depict fire, a sentence mechanism, injury, or threatening crowd. Tamar sends the identified objects to Yehudah without publicly naming him. Close, clear view of the three unchanged tokens.",
+      "en": "About three months later, Yehudah learned that Tamar was pregnant and ordered her burned. She sent him his three pledges, asking him to recognize their owner.",
+      "es": "Unos tres meses después, Yehudá supo que Tamar estaba embarazada y ordenó quemarla. Ella le envió los tres objetos y le pidió que reconociera a su dueño.",
+      "he": "לאחר כשלושה חודשים נודע ליהודה שתמר הרה, והוא ציווה לשרוף אותה. היא שלחה אליו את שלושת החפצים וביקשה שיכיר למי הם שייכים."
+    },
+    {
+      "id": "admission",
+      "refs": "Genesis 38:26",
+      "setting": "Same neutral judgment/household zone, now focused on Yehudah and tokens.",
+      "cast": [
+        "Yehudah (existing, needs restrained recognition and acknowledgment pose)",
+        "Tamar (new, no triumph or humiliation gesture)"
+      ],
+      "props": [
+        "same signet, cord, staff"
+      ],
+      "action": "Yehudah recognizes the objects, acknowledges his responsibility, and admits that withholding Shelah was wrong. No invented dialogue or courtroom reaction. Keep source wording visible as a short text aid; inner reading separate.",
+      "en": "Yehudah recognized them. Tzadkah mimeni: he acknowledged that she was more in the right than he, because he had withheld Shelah from her.",
+      "es": "Yehudá reconoció los objetos. Tzadká mimeni: admitió que ella tenía más razón que él, porque no le había dado a Shelá.",
+      "he": "יהודה הכיר בחפצים ואמר: צדקה ממני. הוא הכיר בכך שתמר צדקה יותר ממנו, משום שלא נתן לה את שלה בנו."
+    },
+    {
+      "id": "twins",
+      "refs": "Genesis 38:27–30",
+      "setting": "Quiet birth announcement represented symbolically by two swaddles and a crimson thread; no depiction of childbirth.",
+      "cast": [
+        "Tamar (new, optional seated)",
+        "Peretz (new symbolic infant swaddle)",
+        "Zerach (new separate symbolic infant swaddle)",
+        "unnamed midwife (not required as actor)"
+      ],
+      "props": [
+        "single crimson thread on Zerach only",
+        "two distinct neutral swaddles"
+      ],
+      "action": "Narrate the marked hand and its withdrawal; show crimson thread in close-up without any labor anatomy. Reveal the unmarked Peretz swaddle first, then Zerach with the thread. They are twins, not identical designs. No infant anatomy, no graphic birth.",
+      "en": "When the twins were born, a hand appeared first and was marked with crimson thread, then withdrew. Peretz was born first; Zerach followed, wearing the thread.",
+      "es": "Al nacer los gemelos, apareció primero una mano que fue marcada con hilo rojo, pero se retiró. Péretz nació primero; después nació Zéraj, con el hilo.",
+      "he": "כשנולדו התאומים, יצאה תחילה יד שנקשר עליה חוט שני, והיא שבה פנימה. פרץ נולד ראשון, ואחריו זרח שעל ידו החוט."
+    }
+  ],
+  "inner": {
+    "source": [
+      "Native gap #2 and aliyah 4 inner ledger: courage without public shaming, binah ba-lev, taking responsibility, Messianic lineage",
+      "Sotah 10b:6–11: Tamar does not expose Yehudah by name; Yehudah's admission sanctifies Hashem's name publicly; rabbinic reading distinct from biblical narration",
+      "Sotah 7b:7–12: Yehudah's confession praised in relation to kingship and saving Tamar; specific context prevents treating public confession as a universal policy",
+      "Ruth 4:18–22: explicit genealogy from Peretz to David"
+    ],
+    "en": "The course sees Tamar as initiative joined to dignity, and Yehudah as the capacity to stop defending the self long enough to acknowledge a wrong. Sotah 10b reads Tamar’s restraint as a refusal to humiliate another person in public; Sotah 7b praises Yehudah’s admission in this particular situation. From Peretz’s line comes David (Ruth 4:18–22). The course connects this to binah ba-lev and the emergence of malchut. This is interpretive commentary, not an invented description of their thoughts. It is not advice to remain silent when safety or justice requires speaking.",
+    "es": "En la lectura interior de este curso, Tamar representa una iniciativa que conserva la dignidad, y Yehudá la capacidad de abandonar la defensa del propio ego y reconocer una falta. Sotaj 10b destaca que Tamar evitó humillar públicamente a otra persona; Sotaj 7b elogia la admisión de Yehudá en esta situación particular. De la línea de Péretz desciende David (Rut 4:18–22). El curso relaciona esto con biná ba-lev y el surgimiento de maljut. Es una interpretación, no una descripción inventada de sus pensamientos. No es un consejo para callar cuando la seguridad o la justicia exigen hablar.",
+    "he": "בקריאה הפנימית של הקורס, תמר מייצגת יוזמה השומרת על כבוד האדם, ויהודה מייצג את היכולת לוותר על ההתגוננות ולהודות באמת. בסוטה י ע״ב חז״ל לומדים מתמר שלא להלבין פני אדם ברבים, ובסוטה ז ע״ב משבחים את הודאת יהודה במצב המסוים הזה. מפרץ יצאה שושלת דוד (רות ד, יח–כב). הקורס קושר זאת לבינה שבלב ולהתהוות המלכות. זוהי קריאה פרשנית, ולא תיאור מומצא של מחשבות הדמויות. אין בה הוראה לשתוק כאשר נדרשת אמירה למען בטיחות או צדק."
+  },
+  "unresolved": [
+    "Native standard Yehudah resolves to ./assets/cast/yehudah.png and existing idle/gesture/walking draft atlas; crossing family-story age progression not provided. The alternate yehudah_tribe design is an emblematic tribe avatar and must not substitute for this character.",
+    "No individual native cast IDs/assets for Tamar, Er, Onan, Shelah, Hirah, wife of Yehudah, Peretz, Zerach, midwife, or messenger were found in runtime Iw/Ft/Mv. New independent approved designs needed for actual speaking/foreground actors; use respectful neutral vignettes when undocumented appearances; no clones standing in for historical individuals.",
+    "Native aliyah 4 flat prop currently silver_cup at index 3 is a poor source match. Do not reuse it as seal or claim the cup appears in this episode. Generate distinct signet, cord, staff, kid goat, modest veil/widow wardrobe and swaddles if needed. Existing generic staff/sheep and terrain may be visually adapted only after reference/identity verification.",
+    "The precise local source citations for the ledger’s Mei HaShiloach Vayeshev binah ba-lev, Zohar, and Rabbi Tzadok HaKohen kingship readings are not located in the native locator. Preserve them as native ledger attribution pending exact work/section verification; do not turn them into verbatim quotations. Sotah 10b and 7b and Ruth genealogy were directly checked.",
+    "Do not render death, sexual acts, sexualized poses, threatened burning, or childbirth anatomy. Genesis 38:26's final phrase is not narrated because peshat/commentary readings differ (Sotah 10b:12); do not silently assert either reading. No literal dates, precise ages, furniture forms, costume claims, or invented courtroom scene.",
+    "Provisional 60–85 second narration target; actual voice duration, pronunciation and source-aware rendering must be verified before publication.",
+    "38:26b has traditional interpretive differences concerning the subsequent relationship; do not assert either reading or stage it in the concluding montage. Consult the verse itself in the source view."
+  ],
+  "title": {
+    "en": "Tamar asks Yehudah to recognize his pledges",
+    "es": "Tamar y los objetos que reconoce Yehudá",
+    "he": "תמר מבקשת מיהודה להכיר את העירבון"
+  }
+}

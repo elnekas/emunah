@@ -1,0 +1,220 @@
+{
+  "aliyah": 3,
+  "index": 2,
+  "refs": "Genesis 37:23–36",
+  "native": {
+    "peshat": "Brothers strip Yosef’s ketonet pasim, throw him into a dry pit; Yehudah proposes selling him to a spice-bearing Yishmaelite caravan (20 pieces of silver); Reuven returns, finds the pit empty, and tears his clothes; brothers dip tunic in goat’s blood; Yaakov refuses comfort; Yosef sold to Potiphar.",
+    "inner": "Banishing the inner dreamer into Mitzrayim (automatic limitation) while presenting a bloodied mask to conscience (Emuna); yet the caravan carries sweet spices rather than foul tar—a subtle clue of hidden Divine love inside suffering (Rashi / YUTorah).",
+    "locator": "olam-expanded-ledger/part-6WPW2R7B.js native export g.find(p=>p.id===9).aliyot[2], num=3, verses=37:23–36; tier kaved, motor Kin’ah (Envy), need Inner Space, Phase 2: Containment & Vessel-Building",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 2,
+      "verses": "37:23–36",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.37.23-36",
+    "https://www.sefaria.org/Rashi_on_Genesis.37.25.2"
+  ],
+  "sourceCheck": "Retrieved and reviewed Hebrew Torah 37:23–36 and English JPS for corroboration via Sefaria get_text; also Rashi on 37:25 Hebrew and Rosenbaum/Silbermann. All narration below is original paraphrase of the verses or explicitly identified related interpretation, not a quotation. Preserve verse 28 grammatical uncertainty and verse 36 seller wording.",
+  "title": {
+    "en": "The pit and the road to Egypt",
+    "es": "El pozo y el camino a Egipto",
+    "he": "הבור והדרך למצרים"
+  },
+  "beats": [
+    {
+      "id": "stripped-and-cast",
+      "refs": "Genesis 37:23–24",
+      "setting": "Dothan, dry pit on Canaan native stage; no water inside pit.",
+      "cast": [
+        "yosef_coat",
+        "yosef_plain (required costume for after removal)",
+        "brothers (illustrative subset, not identified attackers)"
+      ],
+      "props": [
+        "dry-pit",
+        "ketonet_pasim (detached coat)"
+      ],
+      "action": "Establish Yosef opposite the group; cut or animate an actual garment removal only with matched clothed poses (never undress or expose him). A detached coat appears, plain-clothed Yosef is lowered out of view toward the pit. Use height and perspective rather than showing a violent fall or physical struggle; no snakes, no water or blood.",
+      "en": "When Yosef reached his brothers, they took away his special coat and cast him into a pit. It was empty, without water.",
+      "es": "Cuando Yosef llegó a donde estaban sus hermanos, le quitaron su túnica especial y lo echaron a un pozo. Estaba vacío, sin agua.",
+      "he": "כאשר יוסף הגיע אל אחיו, הם הפשיטו ממנו את כתונת הפסים והשליכו אותו לבור. הבור היה ריק, ולא היו בו מים."
+    },
+    {
+      "id": "caravan",
+      "refs": "Genesis 37:25",
+      "setting": "Dothan, meal area and distant road from Gilad toward Egypt.",
+      "cast": [
+        "brothers (illustrative seated group)",
+        "Yishmaelite caravan travellers (unnamed)"
+      ],
+      "props": [
+        "bread",
+        "camel",
+        "sealed aromatic resin cargo"
+      ],
+      "action": "Sit some brothers by a simple meal; a separate caravan approaches at distance with visibly laden camels. Show cargo as tied bundles or jars, not specific unverified botanical plants.",
+      "en": "As the brothers sat down to eat, they saw an Ishmaelite caravan from Gilad. Its camels carried fragrant goods on the road to Egypt.",
+      "es": "Mientras los hermanos se sentaban a comer, vieron una caravana de ismaelitas que venía de Guilad. Sus camellos llevaban mercancías aromáticas rumbo a Egipto.",
+      "he": "האחים ישבו לאכול וראו שיירת ישמעאלים הבאה מגלעד. גמליה נשאו בשמים ויצאו בדרכם למצרים."
+    },
+    {
+      "id": "yehudahs-proposal",
+      "refs": "Genesis 37:26–27",
+      "setting": "At the meal area near pit, caravan beyond.",
+      "cast": [
+        "yehudah",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Yehudah's canonical neutral speaking gesture; others listen, then acknowledge. No weapons, cheering, or invented dialogue.",
+      "en": "Yehudah urged his brothers not to kill Yosef, but to sell him, reminding them that he was their own brother. They accepted his proposal.",
+      "es": "Yehudá propuso a sus hermanos que no mataran a Yosef, sino que lo vendieran, recordándoles que era su propio hermano. Ellos aceptaron su propuesta.",
+      "he": "יהודה הציע לאחיו שלא יהרגו את יוסף אלא ימכרו אותו, והזכיר שהוא אחיהם, בשרם. האחים קיבלו את הצעתו."
+    },
+    {
+      "id": "sale",
+      "refs": "Genesis 37:28",
+      "setting": "Pit, trade route and distant caravan.",
+      "cast": [
+        "yosef_plain",
+        "unnamed passing Midianite traders",
+        "unnamed Yishmaelite caravan"
+      ],
+      "props": [
+        "dry-pit",
+        "twenty silver pieces as symbolic transaction group",
+        "camel",
+        "aromatic cargo"
+      ],
+      "action": "Show the previously occupied pit, then Yosef already above ground beside the departing caravan. Cut to a symbolic silver exchange with no identifying hands. Do not depict a named brother, trader or ethnic group explicitly pulling him out or accepting the payment; the verse's subject is debated. Do not depict restraints, dragging or a physical handover beyond what is textually clear.",
+      "en": "Midianite traders passed by. Yosef was raised out of the pit and sold to the Ishmaelites for twenty pieces of silver. He was taken to Egypt.",
+      "es": "Pasaron unos comerciantes midianitas. Yosef fue sacado del pozo y vendido a los ismaelitas por veinte piezas de plata. Se lo llevaron a Egipto.",
+      "he": "עברו סוחרים מדיינים. יוסף הועלה מן הבור ונמכר לישמעאלים בעשרים כסף. הוא הובא למצרים."
+    },
+    {
+      "id": "reuven-returns",
+      "refs": "Genesis 37:29–30",
+      "setting": "Dothan pit, then brothers.",
+      "cast": [
+        "reuven",
+        "brothers"
+      ],
+      "props": [
+        "dry-pit"
+      ],
+      "action": "Reuven reaches empty pit and registers alarm; a dignified garment-tear pose may be represented only by new art matched to his costume. Then he returns to the group. No implication that he observed the sale.",
+      "en": "Reuven returned to the pit and found Yosef gone. He tore his clothes in distress, then went back to his brothers, uncertain what to do.",
+      "es": "Reuvén volvió al pozo y descubrió que Yosef ya no estaba. Rasgó sus vestiduras angustiado y regresó a sus hermanos, sin saber qué hacer.",
+      "he": "ראובן חזר אל הבור וגילה שיוסף איננו. הוא קרע את בגדיו בצער וחזר אל אחיו כשהוא תוהה מה יעשה."
+    },
+    {
+      "id": "coat-as-evidence",
+      "refs": "Genesis 37:31–33",
+      "setting": "Dothan, dissolve to Yaakov's household.",
+      "cast": [
+        "brothers (unnamed as individuals in presentation)",
+        "yaakov"
+      ],
+      "props": [
+        "ketonet_pasim (detached, discreetly red stained)"
+      ],
+      "action": "Use a restrained symbolic transition from clean coat to stained coat. Do not depict slaughter, wounds or gore; no predator appears. At home, Yaakov recognizes the coat and recoils. The animal attack is Yaakov's mistaken inference, not narrator-confirmed fact.",
+      "en": "The brothers stained Yosef’s coat with a goat’s blood and sent it to their father. Yaakov recognized it and concluded that a wild animal had killed his son.",
+      "es": "Los hermanos mancharon la túnica de Yosef con sangre de un cabrito y se la enviaron a su padre. Yaakov la reconoció y creyó que una fiera había matado a su hijo.",
+      "he": "האחים טבלו את כתונת יוסף בדם שעיר עיזים ושלחו אותה לאביהם. יעקב הכיר את הכתונת וחשב שחיה רעה טרפה את בנו."
+    },
+    {
+      "id": "yaakov-mourns",
+      "refs": "Genesis 37:34–35",
+      "setting": "Yaakov's household, subdued light.",
+      "cast": [
+        "yaakov_mourning (required pose/garment)",
+        "sons and daughters (unnamed family group)"
+      ],
+      "props": [
+        "sackcloth garment"
+      ],
+      "action": "Torn garment and visible sackcloth in a dignified mourning pose; family nearby tries to console without identifying specific unnamed daughters or asserting exact words. Hold the quiet scene.",
+      "en": "Yaakov tore his clothing, wore sackcloth and grieved for many days. His sons and daughters tried to comfort him, but he refused to be comforted.",
+      "es": "Yaakov rasgó sus vestiduras, se vistió de cilicio y guardó duelo durante muchos días. Sus hijos e hijas intentaron consolarlo, pero él rechazó el consuelo.",
+      "he": "יעקב קרע את שמלותיו, לבש שק והתאבל ימים רבים. בניו ובנותיו ניסו לנחמו, אך הוא סירב להתנחם."
+    },
+    {
+      "id": "egypt",
+      "refs": "Genesis 37:36",
+      "setting": "Egyptian arrival, simple official's property threshold.",
+      "cast": [
+        "yosef_plain",
+        "potiphar (new distinct official design)"
+      ],
+      "props": [
+        "simple Egyptian architectural threshold"
+      ],
+      "action": "Close on Yosef at an Egyptian threshold; no viceroy clothes, palace enthronement, imprisonment or Potiphar's wife (later aliyot). Potiphar is an officer of Pharaoh; avoid identifying his precise role from an uncertain term. Do not assign buyer/seller action to specifically named individual beyond Potiphar as recipient.",
+      "en": "Meanwhile, Yosef was sold in Egypt to Potiphar, an officer in Pharaoh’s service.",
+      "es": "Mientras tanto, Yosef fue vendido en Egipto a Potifar, un alto funcionario al servicio del faraón.",
+      "he": "ובינתיים נמכר יוסף במצרים לפוטיפר, איש חצרו של פרעה."
+    }
+  ],
+  "inner": {
+    "placement": "Separate optional Olam Katan reflection panel or clearly signposted ending; not interchangeable with the Torah account. Native inner mapping and verified Rashi commentary; no YUTorah-specific attribution without a named text.",
+    "en": "The course reads the pit and exile as the suppression of the inner dreamer and the stained coat as a mask shown to conscience. Rashi notices the fragrant caravan: even amid suffering, a small mercy accompanied Yosef. This does not diminish the harm he endured.",
+    "es": "El marco de Emuná interpreta el pozo y el exilio como la supresión del soñador interior, y la túnica manchada como una máscara ante la conciencia. Rashi destaca la carga aromática de la caravana: aun en el sufrimiento, Yosef recibió un pequeño gesto de misericordia. Esto no minimiza el daño que padeció.",
+    "he": "במסגרת אמונה, הבור והגלות מבטאים את דחיקת החולם הפנימי, והכתונת המוכתמת היא מסכה המוצגת בפני המצפון. רש״י מדגיש את מטען הבשמים: גם בתוך הסבל, יוסף זכה לחסד קטן. אין בכך כדי להמעיט בפגיעה שסבל.",
+    "sources": [
+      "Native Emuna ledger (interpretive framework)",
+      "https://www.sefaria.org/Rashi_on_Genesis.37.25.2"
+    ],
+    "visual": "Optional abstract diagram: kinah constricts inner aspiration; misleading outward presentation distances conscience; discreet visual light around aromatic bundles signifies Rashi's mercy interpretation, not a claim of miraculous visible light."
+  },
+  "assetReuse": {
+    "cast": {
+      "reuse": [
+        "existing young Yosef striped coat only during opening",
+        "prop-free brother variants; Yehudah/Reuven canonical gestures; Yaakov canonical identity"
+      ],
+      "required": [
+        "young Yosef same identity in modest plain garment after stripping (not viceroy costume)",
+        "Reuven garment-tear pose or held torn-costume variant",
+        "Yaakov torn clothing and sackcloth mourning pose",
+        "Potiphar distinct native-style adult official, not Pharaoh or viceroy",
+        "anonymous caravan travellers and family-group representation only if needed"
+      ]
+    },
+    "settings": {
+      "reuse": [
+        "native Canaan/Dothan stage plinth and actual pit when allowed by aliyah",
+        "A1 Canaan hillside imagery as illustrative backdrop",
+        "native Egypt architectural palette from later stages only as visual reference"
+      ],
+      "required": [
+        "focused dry-pit depth composition, not prior A1 hidden pit",
+        "caravan road and understated home/Egyptian threshold if existing native stage cannot coherently supply them"
+      ]
+    },
+    "props": {
+      "reuse": [
+        "native detached ketonet_pasim image (clean state)",
+        "existing camel art from Rivkah pack as style-consistent caravan mount",
+        "native pit geometry; retain only if visibly dry"
+      ],
+      "required": [
+        "red-stained detached coat variant without gore",
+        "bread/meal grouping",
+        "camel saddlebags/tied aromatic jars and bundles",
+        "symbolic group of twenty silver pieces, no Roman-style dated mint",
+        "sackcloth on Yaakov's mourning costume"
+      ]
+    }
+  },
+  "unresolved": [
+    "Genesis 37:28 uses plural verbs without a clearly named subject for pulling and selling Yosef. Rashi and other commentators differ. Passive narration and non-identifying transaction visual preserve the ambiguity; do not invent a particular brother's handoff.",
+    "Hebrew verse 36 names Medanites; some English versions render Midianites. Since the exact groups' relationship is interpretively complex, narration uses the passive voice and does not collapse them into a single identity.",
+    "Genesis 37:25 lists three aromatic substances with debated botanical identification; cargo sacks/jars only. Rashi's teaching is a source-related interpretation, not an event attributed directly to the verse.",
+    "Yaakov's predator inference is not an actual event to visualize. No literal wild animal or attack. Non-graphic stained fabric rather than animal slaughter.",
+    "No final audio durations or artwork asserted. Narration estimated at ~65–85 seconds with natural delivery and meaningful holds; actual measured locale cues must be produced and reviewed later. Optional inner separate."
+  ]
+}

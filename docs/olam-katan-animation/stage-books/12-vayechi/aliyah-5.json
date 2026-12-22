@@ -1,0 +1,136 @@
+{
+  "aliyah": 5,
+  "index": 4,
+  "parshaId": 12,
+  "refs": "Genesis 49:19–26",
+  "title": {
+    "en": "Distinct blessings, resilient Yosef",
+    "es": "Bendiciones distintas, la firmeza de Yosef",
+    "he": "ברכות שונות ועמידתו האיתנה של יוסף"
+  },
+  "native": {
+    "peshat": "Blessings continue: Gad (raided yet raiding back), Asher (rich bread/royal delicacies), Naftali (swift hind giving eloquent words), and Yosef (ben porat—fruitful vine by a spring, attacked by archers yet \"his bow abode firm\", showered with blessings of heaven, deep, breasts, and womb).",
+    "inner": "Maps specialized soul-faculties (Sefer Yetzirah ch. 5): Asher = refined nourishment, Naftali = expressive joy, Yosef = resilient Yesod whose covenantal fidelity under Potiphar’s wife (Sotah 36b) sustains the entire organism.",
+    "locator": {
+      "source": "native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 12,
+      "aliyahNum": 5,
+      "zeroBasedIndex": 4,
+      "nativeVerseBounds": "49:19–26"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.49.19-26",
+    "https://www.sefaria.org/Sefer_Yetzirah.5",
+    "https://www.sefaria.org/Sotah.36b"
+  ],
+  "beats": [
+    {
+      "id": "gad",
+      "refs": "Genesis 49:19",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "gad"
+      ],
+      "props": [],
+      "action": "Continue the same bedside group from A4; focus Gad listening. No literal military action, invented soldier costume, or historical campaign. Blessing is poetic.",
+      "en": "Yaakov continues addressing his sons. His words to Gad play on the name Gad and the sound of a band of raiders. A band will raid him, but he in turn will raid at their heels.",
+      "es": "Yaakov sigue dirigiéndose a sus hijos. Sus palabras para Gad juegan con el sonido de su nombre y el de una tropa que lo ataca. Una tropa lo asaltará, pero él responderá persiguiendo sus huellas.",
+      "he": "יעקב ממשיך לפנות אל בניו. בדבריו לגד הוא משחק בלשון בשמו של גד ובמילה גדוד. גדוד יפשוט עליו, אך גם הוא יפשוט בעקבותיו.",
+      "holdAfterSeconds": 1.5
+    },
+    {
+      "id": "asher",
+      "refs": "Genesis 49:20",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "asher"
+      ],
+      "props": [
+        "symbolic-rich-bread"
+      ],
+      "action": "Shift focus to Asher; modest bread vignette separately identified as blessing imagery, not a meal served now. No native Mishkan table.",
+      "en": "For Asher, the words turn from struggle to nourishment. His bread will be rich, and he will provide delicacies fit for a king.",
+      "es": "Para Asher, las palabras pasan de la lucha al alimento. Su pan será abundante y sustancioso, y él proporcionará manjares dignos de un rey.",
+      "he": "אצל אשר עוברים הדברים מן המאבק אל המזון. לחמו יהיה עשיר ומשובח, והוא ייתן מטעמים הראויים לשולחנו של מלך.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "naftali",
+      "refs": "Genesis 49:21",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "naftali"
+      ],
+      "props": [
+        "symbolic-hind"
+      ],
+      "action": "Keep father and son in the room, separate stylized hind illustration as the language of blessing. Not a real animal in the room or enacted hunt.",
+      "en": "Naftali is compared to a hind released into freedom. His blessing also speaks of beautiful words. Yaakov gives each son a different image in this sequence of blessings.",
+      "es": "Naftalí es comparado con una cierva que corre en libertad. Su bendición también habla de palabras hermosas. En esta sucesión de bendiciones, Yaakov dedica a cada hijo una imagen diferente.",
+      "he": "נפתלי נמשל לאיילה ששולחה לחופשי. ברכתו מדברת גם על אמרי שפר, על מילים יפות. ברצף הברכות הזה יעקב מעניק לכל אחד מבניו דימוי שונה.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "yosef-resilience",
+      "refs": "Genesis 49:22-24",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "yosef"
+      ],
+      "props": [
+        "symbolic-fruitful-branch-by-spring"
+      ],
+      "action": "Yosef adult viceroy, no striped coat; metaphor overlay: fruitful branch near spring and beyond wall. Speak of hostility and steady bow, but no literal weapons, shooting, attacker or flashback battle. Keep metaphor separate.",
+      "en": "Then Yaakov speaks to Yosef, using words often read as a fruitful branch by a spring, reaching beyond a wall. Though archers have bitterly opposed him, his bow remains steady and his arms strong. His strength comes through the Mighty One of Yaakov.",
+      "es": "Luego Yaakov le habla a Yosef con palabras que suelen entenderse como la imagen de una rama fecunda junto a un manantial, que se extiende por encima de un muro. Aunque los arqueros se ensañan con él, su arco permanece firme y sus brazos fuertes. Su fuerza viene del Poderoso de Yaakov.",
+      "he": "אחר כך יעקב פונה ליוסף. הוא קורא לו בן פורת עלי עין. לפי אחד הפירושים זהו דימוי לענף פורה ליד מעיין, שענפיו משתרגים מעל לחומה. בעלי חיצים מיררו את חייו ושנאו אותו, אך קשתו נותרה איתנה וזרועותיו חזקות. כוחו מידי אביר יעקב.",
+      "holdAfterSeconds": 1.5
+    },
+    {
+      "id": "yosef-blessing",
+      "refs": "Genesis 49:25-26",
+      "setting": "egypt-yaakov-bedside",
+      "cast": [
+        "yaakov",
+        "yosef"
+      ],
+      "props": [
+        "symbolic-heaven-deep-horizon"
+      ],
+      "action": "Close on father with Yosef. Layer nonfigurative sky/deep and hills, flourishing-growth motif if desired. No imagery of anatomy, no personification of Hashem. Rest before A6.",
+      "en": "Yaakov calls on Hashem to help Yosef and bless him with blessings of heaven above, of the deep below, and of nurturing and birth. The blessings surpass those of his ancestors and extend to the lasting hills, resting on Yosef, set apart among his brothers.",
+      "es": "Yaakov invoca a Hashem para que ayude a Yosef y le dé bendiciones del cielo de arriba, del abismo de abajo, de la crianza y del nacimiento. Las bendiciones superan las de sus antepasados y llegan hasta las colinas perdurables, para reposar sobre Yosef, distinguido entre sus hermanos.",
+      "he": "יעקב מבקש מהשם לעזור ליוסף ולתת לו את ברכות השמים ממעל, את ברכות התהום מתחת, ואת ברכות ההולדה וההנקה. ברכות האב גוברות על ברכות אבותיו ומגיעות עד גבעות עולם, לחול על ראשו של יוסף, הנבדל בין אחיו.",
+      "holdAfterSeconds": 2
+    }
+  ],
+  "inner": {
+    "en": "In the Olam Katan framework, the blessings point to different soul faculties. Asher represents refined nourishment, Naftali joyful expression, and Yosef resilient Yesod: fidelity to the covenant even under pressure. Sefer Yetzirah discusses twelve faculties; Sotah 36b connects Yosef’s steadfast bow to his moral trial in Egypt. The specific mapping is the course’s application.",
+    "es": "En el marco de Olam Katan, las bendiciones apuntan a diversas facultades del alma. Asher representa el alimento refinado; Naftalí, la expresión gozosa; Yosef, un Yesod firme: fidelidad al pacto aun bajo presión. Sefer Yetzirá habla de doce facultades y Sotá 36b relaciona el arco firme de Yosef con su prueba moral en Egipto. La correspondencia concreta es una aplicación del curso.",
+    "he": "במסגרת עולם קטן, הברכות מצביעות על כוחות נפש שונים. אשר מייצג הזנה מעודנת, נפתלי ביטוי מתוך שמחה, ויוסף יסוד איתן: נאמנות לברית גם בשעת ניסיון. ספר יצירה עוסק בשנים עשר כוחות, וסוטה לו ע״ב מקשרת את קשתו האיתנה של יוסף לניסיונו במצרים. המיפוי המפורט הוא יישום של הקורס."
+  },
+  "notes": [
+    "Exact Hebrew peshat checked Sefaria Miqra according to the Masorah 49:19–26. Gad wordplay and ben porat translated as cautious poetic paraphrase, not literal reconstruction. Sefer Yetzirah Warsaw 1884 chapter 5 checked: twelve faculties, not explicit named tribe mappings. Sotah 36b checked: directly connects 49:24 to Yosef’s moral trial, not literal battle.",
+    "Native A5 shownCast only Yosef; no native bedside group fallback or banners as physical blessing. Use existing actor sprites for Yaakov/Gad/Asher/Naftali/Yosef viceroy; neutral custody or Vayeshev props irrelevant. Symbols are optional nonliteral educational overlays and never portray historical battles, stalking or heavenly figures."
+  ],
+  "timingEstimate": {
+    "words": {
+      "en": 172,
+      "es": 183,
+      "he": 143
+    },
+    "holds": 7.0,
+    "estimateSeconds": {
+      "en": 71.3,
+      "es": 70.7,
+      "he": 80.7
+    },
+    "basis": "Extrapolated Vayeshev verified A1 voice rates, not timed Vayechi TTS, separate inner coda excluded."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Optional reading, Vayigash aliyah 2",
+  "scope": "Nine source records in the separately reviewed Yehudah candidate shelf pertain to these Genesis 44 verses. This small concordance is not a new source pack or a merger into the live chat. Each entry is a later commentator’s distinct reading; none is spoken as Yehudah’s words or grounds for new actions.",
+  "parentShelfSHA256": "7eafed34a7efcb508f9070233f13017b65c9c79bf693674f1a0c5872eac970fb",
+  "refs": [
+    {
+      "id": "comm-rashi-on-genesis-44-31-1",
+      "ref": "Rashi on Genesis 44:31:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.44.31.1",
+      "author": "Rashi",
+      "kind": "commentary",
+      "reviewNote": "Clarifies that it is his father who would die of distress in Yehudah’s warning.",
+      "verseRef": "Genesis 44:31",
+      "license": "Public Domain",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934"
+    },
+    {
+      "id": "comm-ramban-on-genesis-44-32-1",
+      "ref": "Ramban on Genesis 44:32:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.44.32.1",
+      "author": "Ramban",
+      "kind": "commentary",
+      "reviewNote": "Links father’s trust in Yehudah’s guarantee to his plea to remain instead of Binyamin.",
+      "verseRef": "Genesis 44:32",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    },
+    {
+      "id": "comm-rashi-on-genesis-44-32-1",
+      "ref": "Rashi on Genesis 44:32:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.44.32.1",
+      "author": "Rashi",
+      "kind": "commentary",
+      "reviewNote": "Explains why he intervenes more than his brothers: his exceptional personal undertaking.",
+      "verseRef": "Genesis 44:32",
+      "license": "Public Domain",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934"
+    },
+    {
+      "id": "comm-sforno-on-genesis-44-32-1",
+      "ref": "Sforno on Genesis 44:32:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.44.32.1",
+      "author": "Sforno",
+      "kind": "commentary",
+      "reviewNote": "Father would infer definite loss if Yehudah could not keep his undertaking.",
+      "verseRef": "Genesis 44:32",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    },
+    {
+      "id": "comm-rashi-on-genesis-44-33-1",
+      "ref": "Rashi on Genesis 44:33:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.44.33.1",
+      "author": "Rashi",
+      "kind": "commentary",
+      "reviewNote": "Reads the offer as presenting himself as more suited to service; not evidence of the boy’s age or capabilities.",
+      "verseRef": "Genesis 44:33",
+      "license": "Public Domain",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934"
+    },
+    {
+      "id": "comm-sforno-on-genesis-44-33-1",
+      "ref": "Sforno on Genesis 44:33:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.44.33.1",
+      "author": "Sforno",
+      "kind": "commentary",
+      "reviewNote": "Connects the offer directly with the earlier promise to his father.",
+      "verseRef": "Genesis 44:33",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    },
+    {
+      "id": "comm-or-hachaim-on-genesis-44-34-2",
+      "ref": "Or HaChaim on Genesis 44:34:2",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.44.34.2",
+      "author": "Or HaChaim",
+      "kind": "commentary",
+      "reviewNote": "Reads the final plea as a second concern beyond the pledge: danger to his father.",
+      "verseRef": "Genesis 44:34",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    },
+    {
+      "id": "comm-ramban-on-genesis-44-34-1",
+      "ref": "Ramban on Genesis 44:34:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.44.34.1",
+      "author": "Ramban",
+      "kind": "commentary",
+      "reviewNote": "Reads the preference to remain in bondage rather than witness his father’s sorrow; addresses suspicion of evasion.",
+      "verseRef": "Genesis 44:34",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    },
+    {
+      "id": "comm-sforno-on-genesis-44-34-1",
+      "ref": "Sforno on Genesis 44:34:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.44.34.1",
+      "author": "Sforno",
+      "kind": "commentary",
+      "reviewNote": "Reads his willingness to suffer rather than witness his father’s distress.",
+      "verseRef": "Genesis 44:34",
+      "license": "CC0",
+      "version": "Sefaria Vocalized Edition"
+    }
+  ]
+}

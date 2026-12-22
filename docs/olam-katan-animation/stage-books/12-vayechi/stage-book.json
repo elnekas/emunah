@@ -1,0 +1,126 @@
+{
+  "scope": "Private source-locked story planning (not 7 films, recorded narration, or implemented game).",
+  "parsha": 12,
+  "aliyot": 7,
+  "languageVersions": 21,
+  "totalVerses": 85,
+  "beatCount": 45,
+  "stageDataFile": "native-and-assets.json",
+  "sourceAndContentHashByAliyah": [
+    {
+      "aliyah": 1,
+      "verseRange": "47:28–48:9",
+      "title": {
+        "en": "A promise beyond Egypt",
+        "es": "Una promesa más allá de Egipto",
+        "he": "הבטחה מעבר למצרים"
+      },
+      "beats": 7,
+      "contentSHA256": "275c1f294be084f311b7496d20ded23313594663da9941c845d9d53659ec6b6a",
+      "estimateSec": {
+        "en": 62.2,
+        "es": 62.0,
+        "he": 71.0
+      }
+    },
+    {
+      "aliyah": 2,
+      "verseRange": "48:10–16",
+      "title": {
+        "en": "The blessing with crossed hands",
+        "es": "La bendición con las manos cruzadas",
+        "he": "הברכה בידיים מצטלבות"
+      },
+      "beats": 9,
+      "contentSHA256": "1eef5581ab3ed859bade3c006fd22753c2d0029f696d0967233252559b48ffa7",
+      "estimateSec": {
+        "en": 62.0,
+        "es": 64.0,
+        "he": 67.9
+      }
+    },
+    {
+      "aliyah": 3,
+      "verseRange": "48:17–22",
+      "title": {
+        "en": "Yosef objects; Yaakov confirms the blessing",
+        "es": "Yosef objeta; Yaakov confirma la bendición",
+        "he": "יוסף מתנגד ויעקב מאשר את הברכה"
+      },
+      "beats": 5,
+      "contentSHA256": "f5e28d31c4dcdf7b9e4576a5a39c7c0df9f9c0c5db4069eecc77c0d5b00f0ad8",
+      "estimateSec": {
+        "en": 63.6,
+        "es": 62.0,
+        "he": 71.9
+      }
+    },
+    {
+      "aliyah": 4,
+      "verseRange": "49:1–18",
+      "title": {
+        "en": "Yaakov's words to his sons: strengths and responsibilities",
+        "es": "Las palabras de Yaakov a sus hijos: fortalezas y responsabilidades",
+        "he": "דברי יעקב לבניו: כוחות ואחריות"
+      },
+      "beats": 7,
+      "contentSHA256": "c6a3d700b15ccbd7e9ac095687743b3c18b636296522a70a1ae1213f0ed20322",
+      "estimateSec": {
+        "en": 62.0,
+        "es": 62.0,
+        "he": 75.1
+      }
+    },
+    {
+      "aliyah": 5,
+      "verseRange": "49:19–26",
+      "title": {
+        "en": "Distinct blessings, resilient Yosef",
+        "es": "Bendiciones distintas, la firmeza de Yosef",
+        "he": "ברכות שונות ועמידתו האיתנה של יוסף"
+      },
+      "beats": 5,
+      "contentSHA256": "df1525ba98bf93fd4ce4c337db548ca692d5d461afce01ee8c77156db412c0cc",
+      "estimateSec": {
+        "en": 63.6,
+        "es": 62.0,
+        "he": 73.7
+      }
+    },
+    {
+      "aliyah": 6,
+      "verseRange": "49:27–50:20",
+      "title": {
+        "en": "Yaakov’s burial and Yosef’s answer",
+        "es": "La sepultura de Yaakov y la respuesta de Yosef",
+        "he": "קבורת יעקב ותשובתו של יוסף"
+      },
+      "beats": 7,
+      "contentSHA256": "ac3d77ac4bf531cf5e1fa6cd23eb396f918281e6b9d1341c8af0f9cc3fb8cd10",
+      "estimateSec": {
+        "en": 68.0,
+        "es": 63.6,
+        "he": 76.1
+      }
+    },
+    {
+      "aliyah": 7,
+      "verseRange": "50:21–26",
+      "title": {
+        "en": "A promise the family will carry",
+        "es": "Una promesa que la familia llevará consigo",
+        "he": "שבועה שתלווה את המשפחה"
+      },
+      "beats": 5,
+      "contentSHA256": "f74622bbdcee6bfce35b1c6d2ceb5ef4f02800f16dc379c7ca9ac2dc47824259",
+      "estimateSec": {
+        "en": 65.8,
+        "es": 64.8,
+        "he": 76.9
+      }
+    }
+  ],
+  "referenceEngineSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "sourceAudit": "qa/",
+  "unmeasuredTrackCount": 21
+}

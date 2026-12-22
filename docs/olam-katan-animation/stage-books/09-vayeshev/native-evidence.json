@@ -1,0 +1,145 @@
+{
+  "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "selector": "g.find(p=>p.id===9).aliyot; Ya/ib/kb",
+  "name": "Vayeshev",
+  "native": [
+    {
+      "num": 1,
+      "index": 0,
+      "verses": "37:1–11",
+      "pshat": "Yaakov settles (vayeshev) in Canaan; 17-year-old Yosef brings bad reports on his brothers; Yaakov favors him with a ketonet pasim (ornamented tunic); brothers hate him; Yosef recounts two dreams (11 sheaves bowing; sun, moon, and 11 stars bowing); brothers envy him, Yaakov \"guards the matter.\"",
+      "olamKatan": "When the righteous seek premature ease (vayeshev), trials awaken growth (Rashi / Shem MiShmuel); Yosef = the bright, limitless \"dreamer\" inside adolescence whose grandiose visions threaten the other eleven pragmatic faculties of the psyche (Emuna; Rashi on na’ar; Sfat Emet).",
+      "cast": [
+        [
+          "yaakov",
+          "./assets/cast/yaakov.png"
+        ],
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ]
+      ],
+      "props": [
+        [
+          null,
+          "./assets/props/ketonet_pasim.png"
+        ]
+      ]
+    },
+    {
+      "num": 2,
+      "index": 1,
+      "verses": "37:12–22",
+      "pshat": "Brothers pasture sheep in Shechem; Yaakov sends Yosef to check their welfare; a mysterious \"man\" directs him to Dotan; brothers plot to kill \"this master of dreams\"; Reuven intervenes—\"shed no blood, cast him into this pit\"—intending to rescue him later.",
+      "olamKatan": "The psyche’s pragmatic parts conspire to silence its vulnerable dreamer out of fear of exposure (\"what will become of his dreams?\", Emuna); Reuven’s half-measure (the pit instead of direct confrontation) shows well-meaning but incomplete leadership.",
+      "cast": [
+        [
+          "yaakov",
+          "./assets/cast/yaakov.png"
+        ],
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ]
+      ],
+      "props": [
+        [
+          null,
+          "./assets/props/ketonet_pasim.png"
+        ]
+      ]
+    },
+    {
+      "num": 3,
+      "index": 2,
+      "verses": "37:23–36",
+      "pshat": "Brothers strip Yosef’s ketonet pasim, throw him into a dry pit; Yehudah proposes selling him to a spice-bearing Yishmaelite caravan (20 pieces of silver); Reuven returns, finds the pit empty, and tears his clothes; brothers dip tunic in goat’s blood; Yaakov refuses comfort; Yosef sold to Potiphar.",
+      "olamKatan": "Banishing the inner dreamer into Mitzrayim (automatic limitation) while presenting a bloodied mask to conscience (Emuna); yet the caravan carries sweet spices rather than foul tar—a subtle clue of hidden Divine love inside suffering (Rashi / YUTorah).",
+      "cast": [
+        [
+          "yaakov",
+          "./assets/cast/yaakov.png"
+        ],
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ],
+        [
+          "yehudah",
+          "./assets/cast/yehudah.png"
+        ]
+      ],
+      "props": [
+        [
+          null,
+          "./assets/props/ketonet_pasim.png"
+        ]
+      ]
+    },
+    {
+      "num": 4,
+      "index": 3,
+      "verses": "38:1–30",
+      "pshat": "Yehudah descends (vayered) to Adullam; sons Er and Onan die; Yehudah withholds Shelah from Tamar; Tamar veils herself at Enaim, takes Yehudah’s signet, cord, and staff; sentenced to burn, she discreetly sends the pledges; Yehudah confesses \"Tzadkah mimeni\"; twins Peretz and Zerach born.",
+      "olamKatan": "(See Gap #2) Tamar’s fearless yet non-shaming initiative (Sotah 10b; Zohar) awakens binah ba-lev (\"an understanding heart,\" Mei HaShiloach) and transforms Yehudah through public confession (Tzadkah mimeni, Rabbi Tzadok HaKohen; Sotah 7b), birthing the Messianic lineage.",
+      "cast": [
+        [
+          "yehudah",
+          "./assets/cast/yehudah.png"
+        ]
+      ],
+      "props": [
+        [
+          null,
+          "./assets/props/silver_cup.png"
+        ]
+      ]
+    },
+    {
+      "num": 5,
+      "index": 4,
+      "verses": "39:1–6",
+      "pshat": "Yosef brought down to Potiphar’s house; \"Hashem was with Yosef\" and made everything in his hand succeed; Potiphar places his entire estate in Yosef’s charge; Yosef is described as \"handsome in form and appearance.\"",
+      "olamKatan": "Even stripped of status and home, staying anchored in conscious Divine presence (Hashem itto) transforms exile from humiliation into quiet mastery—demonstrating HaMakom HaPnimi (carrying one’s inner home everywhere, Binyan HaAdam).",
+      "cast": [
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ]
+      ],
+      "props": []
+    },
+    {
+      "num": 6,
+      "index": 5,
+      "verses": "39:7–23",
+      "pshat": "Potiphar’s wife propositions Yosef daily; he refuses (\"How could I sin against God?\"); on a festival day she grabs his garment (bigdo); he leaves the garment and flees outside; she frames him; Potiphar casts him into royal prison (Beit HaSohar), where the warden soon puts him in charge.",
+      "olamKatan": "(See Gap #2) Juxtaposed to Tamar (Bereishit Rabbah 85:1); seeing Yaakov’s image, Yosef masters Yesod (Sotah 36b; Bereishit Rabbah 87:7; Rambam Issurei Biah 22:21), willingly forfeiting his outer garment/reputation to protect inner covenantal truth.",
+      "cast": [
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ]
+      ],
+      "props": []
+    },
+    {
+      "num": 7,
+      "index": 6,
+      "verses": "40:1–23",
+      "pshat": "Pharaoh’s Chief Butler and Chief Baker imprisoned; Yosef notices their dejected faces (\"Why are your faces sad today?\"); interprets both dreams (vine/cup -> restoration; three baskets/birds -> hanging); pleads \"Remember me\"; Butler forgets him.",
+      "olamKatan": "Yosef’s empathetic attention to fellow prisoners’ faces shows growth beyond youthful self-absorption; yet relying on the Butler (Rashi 40:23) delays release two years to refine pure bitachon and strip away residual hubris.",
+      "cast": [
+        [
+          "pharaoh",
+          "./assets/cast/pharaoh.png"
+        ],
+        [
+          "yosef",
+          "./assets/cast/yosef_coat.png"
+        ]
+      ],
+      "props": []
+    }
+  ]
+}

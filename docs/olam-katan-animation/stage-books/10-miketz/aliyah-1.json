@@ -1,0 +1,130 @@
+{
+  "aliyah": 1,
+  "index": 0,
+  "parshaId": 10,
+  "refs": "Genesis 41:1–14",
+  "title": {
+    "en": "Pharaoh’s dreams and Yosef’s summons",
+    "es": "Los sueños del faraón y la llamada a Yosef",
+    "he": "חלומות פרעה וקריאתו ליוסף"
+  },
+  "native": {
+    "peshat": "\"At the end (miketz) of two years\" Pharaoh dreams by the Nile of 7 fat cows devoured by 7 gaunt cows, and 7 full grain-ears swallowed by 7 scorched ears; magicians fail to satisfy him; Butler remembers the Hebrew youth; Yosef is rushed from the pit, shaved, and dressed.",
+    "inner": "Miketz = Hashem sets a fixed end to spiritual obscurity (Sfat Emet); Pharaoh stands over his river-god while Hashem stands over Yaakov (Midrash / Talmud); lean devouring fat reflects kelipah’s pattern of decline and uncontained opposites (Likkutei Sichot).",
+    "locator": {
+      "source": "source/native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 10,
+      "aliyahNum": 1,
+      "zeroBasedIndex": 0,
+      "nativeVerseBounds": "41:1–14"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.41.1-14",
+    "https://www.sefaria.org/Bereshit_Rabbah.89.1",
+    "https://www.sefaria.org/Bereshit_Rabbah.89.4",
+    "https://www.sefaria.org/Genesis.28.13"
+  ],
+  "beats": [
+    {
+      "id": "river-dream",
+      "refs": "Genesis 41:1–4",
+      "setting": "dream-nile-bank",
+      "cast": [
+        "pharaoh"
+      ],
+      "props": [
+        "dream-healthy-cow",
+        "dream-gaunt-cow",
+        "nile-bank"
+      ],
+      "action": "Explicit dream tableau only. Pharaoh standing at Nile bank (no literal deity, no historical river event). Seven healthy cows emerge and graze, then seven gaunt cows emerge alongside. Use 7 distinct tokens per group, no eighth cow. Absorption by abstract fade and count transition, never show animal consumption or gore. Wake cut.",
+      "en": "Two years have passed. Pharaoh dreams he is standing by the Nile. Seven healthy cows emerge from the river and graze. Seven gaunt cows follow, standing beside them on the bank. The thin cows devour the healthy ones, and Pharaoh wakes.",
+      "es": "Han pasado dos años. El faraón sueña que está junto al Nilo. Siete vacas robustas salen del río y pastan. Otras siete, muy flacas, salen después y se ponen a su lado en la orilla. Devoran a las primeras, y el faraón despierta.",
+      "he": "עברו שנתיים. פרעה חולם שהוא עומד ליד היאור. שבע פרות בריאות עולות מן הנהר ורועות באחו. אחריהן עולות שבע פרות רזות ועומדות לידן על שפת היאור. הפרות הרזות אוכלות את הבריאות, ופרעה מתעורר.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "grain-dream",
+      "refs": "Genesis 41:5–7",
+      "setting": "dream-grain-field",
+      "cast": [
+        "pharaoh"
+      ],
+      "props": [
+        "dream-seven-full-ears-one-stalk",
+        "dream-scorched-ears"
+      ],
+      "action": "Pharaoh falls asleep again then separate grain dream, full ears all seven on ONE stalk (new counted asset), seven thin scorched ears grow behind; use fade-through/dissolve to show swallowed full ears without fanciful mouths. No physical famine yet. Wake cut.",
+      "en": "He sleeps again. In his second dream, seven full, good ears of grain grow on one stalk. Seven thin ears, blasted by the east wind, grow after them and swallow the full ears. Pharaoh wakes a second time.",
+      "es": "Vuelve a dormirse. En el segundo sueño, siete espigas llenas y buenas crecen en un solo tallo. Después brotan siete espigas delgadas, castigadas por el viento del este, que se tragan a las primeras. El faraón despierta de nuevo.",
+      "he": "הוא נרדם שוב. בחלומו השני עולות שבע שיבולים מלאות וטובות בקנה אחד. אחריהן צומחות שבע שיבולים דקות ושדופות ברוח הקדים, והן בולעות את השיבולים הטובות. פרעה מתעורר בשנית.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "unanswered",
+      "refs": "Genesis 41:8",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "egyptian-wise-men-unnamed"
+      ],
+      "props": [],
+      "action": "Morning court scene, visibly perturbed king with quiet counselors, identities not assigned, no precise count, divinatory apparatus, imagined interpretations or period-specific ritual. Dream props absent in real court.",
+      "en": "In the morning he is troubled. He summons Egypt’s magicians and wise men and recounts his dreams, but none can interpret them for him.",
+      "es": "Por la mañana está inquieto. Convoca a los magos y sabios de Egipto y les cuenta sus sueños, pero ninguno logra interpretárselos.",
+      "he": "בבוקר רוחו נפעמת. פרעה קורא לחרטומי מצרים ולחכמיה ומספר להם את חלומותיו, אך אין מי שפותר אותם לפרעה.",
+      "holdAfterSeconds": 0.7
+    },
+    {
+      "id": "cupbearer-remembers",
+      "refs": "Genesis 41:9–13",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "chief-cupbearer"
+      ],
+      "props": [],
+      "action": "Use restored-service cupbearer from A7, no cups necessary. His account is narrator paraphrase; if showing memory, separate past prison tableau using established custody sprites only, not literal dream repeated, no depiction of hanging or blame not stated.",
+      "en": "The chief cupbearer now recalls his own offenses. In prison he and the chief baker dreamed on the same night. A young Hebrew servant interpreted both dreams, and each interpretation came true. The cupbearer returned to service; the baker was executed.",
+      "es": "El jefe de los coperos recuerda entonces sus propias faltas. En prisión, él y el jefe de los panaderos soñaron la misma noche. Un joven siervo hebreo interpretó ambos sueños, y cada interpretación se cumplió. El copero fue restituido; el panadero fue ejecutado.",
+      "he": "שר המשקים מזכיר כעת את חטאיו. בבית הסוהר חלמו הוא ושר האופים בלילה אחד. נער עברי, עבד לשר הטבחים, פתר לכל אחד את חלומו, ופתרונותיו התקיימו. שר המשקים הושב על כנו ושר האופים הוצא להורג.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "summons",
+      "refs": "Genesis 41:14",
+      "setting": "egypt-prison-to-court",
+      "cast": [
+        "yosef",
+        "pharaoh"
+      ],
+      "props": [
+        "prison-doorway"
+      ],
+      "action": "Reuse Vayeshev royal prison set. Narrator reports he is hurried from pit, shaved and changes clothes, tasteful cut from verified prison garment to newly plain court-ready Yosef; no visible shaving blade or exact style imposed, no ceremonial viceroy ring/chain/robes/chariot until A3. End when he enters Pharaoh’s presence, not interpretation.",
+      "en": "Pharaoh sends for Yosef. He is hurried out of prison, shaves and changes his clothes, and comes before Pharaoh.",
+      "es": "El faraón manda llamar a Yosef. Lo sacan apresuradamente de la prisión; se afeita, cambia de ropa y comparece ante el faraón.",
+      "he": "פרעה שולח לקרוא ליוסף. ממהרים להוציאו מן הבור, הוא מתגלח ומחליף את שמלותיו, ואז בא לפני פרעה.",
+      "holdAfterSeconds": 1.7
+    }
+  ],
+  "inner": {
+    "en": "Bereishit Rabbah reads Miketz as the end Hashem sets to Yosef’s darkness: when his allotted time is over, Pharaoh dreams (89:1). Rabbi Yochanan contrasts Pharaoh standing over the Nile with Hashem standing over Yaakov in the ladder dream (89:4; Genesis 28:13). In the Olam Katan interpretation, the thin swallowing the full becomes a symbol of unchecked depletion.",
+    "es": "Bereshit Rabá lee Miketz como el límite que Hashem fija a la oscuridad de Yosef: al terminar su plazo, el faraón sueña (89:1). Rabí Yojanán contrasta al faraón sobre el Nilo con Hashem sobre Yaakov en el sueño de la escalera (89:4; Génesis 28:13). En Olam Katan, lo flaco que absorbe lo abundante simboliza el desgaste sin límite.",
+    "he": "בראשית רבה קורא את מקץ כקץ שקבע השם לאפלת יוסף: כשהגיע הקץ, פרעה חולם (פ״ט:א). רבי יוחנן מציב מול פרעה העומד על היאור את השם הניצב על יעקב בחלום הסולם (פ״ט:ד; בראשית כ״ח:י״ג). בעולם קטן בליעת השובע בידי הרזות מסמלת הידלדלות שאינה מרוסנת."
+  },
+  "notes": [
+    "Native exact 41:1–14 checked against Hebrew Miqra according to the Masorah via Sefaria. Pharaoh dream cattle exact 7 healthy + 7 gaunt; grain seven full on one stalk + seven thin; no graphic consuming. Pharaoh wakes twice. Cupbearer is the already-produced Vayeshev actor, not new identity; account notes both men dreamed same night, no baker death imagery.",
+    "End after Yosef summoned/shaves/changes attire and appears, before v15. Plain court-ready variant of actual earlier Yosef required, never viceroy costume until A3. Native source uses later viceroy fallback; do not accept it. Bereishit Rabbah 89:1 and 89:4 exact source verified; Sfat Emet/Likkutei Sichot specific citations not verified. No deity depiction."
+  ],
+  "innerEditorialNotes": {
+    "workingSynthesis": {
+      "en": "Bereishit Rabbah reads Miketz as the end Hashem sets to Yosef’s darkness: when his allotted time is over, Pharaoh dreams (89:1). Rabbi Yochanan contrasts Pharaoh standing over the Nile with Hashem standing over Yaakov in the ladder dream (89:4; Genesis 28:13). In the Olam Katan interpretation, the thin swallowing the full becomes a symbol of unchecked depletion. The native ledger connects that application with Sfat Emet and Likkutei Sichot; exact work-location references for those specific formulations are not established here.",
+      "es": "Bereshit Rabá lee Miketz como el límite que Hashem fija a la oscuridad de Yosef: al terminar su plazo, el faraón sueña (89:1). Rabí Yojanán contrasta al faraón sobre el Nilo con Hashem sobre Yaakov en el sueño de la escalera (89:4; Génesis 28:13). En Olam Katan, lo flaco que absorbe lo abundante simboliza el desgaste sin límite. El registro relaciona esta aplicación con Sfat Emet y Likutei Sijot; no se han localizado aquí las referencias exactas de esas formulaciones.",
+      "he": "בראשית רבה קורא את מקץ כקץ שקבע השם לאפלת יוסף: כשהגיע הקץ, פרעה חולם (פ״ט:א). רבי יוחנן מציב מול פרעה העומד על היאור את השם הניצב על יעקב בחלום הסולם (פ״ט:ד; בראשית כ״ח:י״ג). בעולם קטן בליעת השובע בידי הרזות מסמלת הידלדלות שאינה מרוסנת. הרשומה קושרת יישום זה לשפת אמת וללקוטי שיחות; המקומות המדויקים לניסוחים אלה טרם אומתו כאן."
+    },
+    "visiblePolicy": "Exact classical locators retained when verified; other connections identified as course applications. No research-tracker jargon in reader."
+  }
+}

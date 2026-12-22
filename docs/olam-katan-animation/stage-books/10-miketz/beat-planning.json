@@ -1,0 +1,824 @@
+{
+  "status": "Planning without rendered audio.",
+  "tracks": [
+    {
+      "aliyah": 1,
+      "locale": "en",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "river-dream",
+          "words": 41,
+          "wordsFraction": 0.2515
+        },
+        {
+          "id": "grain-dream",
+          "words": 38,
+          "wordsFraction": 0.2331
+        },
+        {
+          "id": "unanswered",
+          "words": 24,
+          "wordsFraction": 0.1472
+        },
+        {
+          "id": "cupbearer-remembers",
+          "words": 41,
+          "wordsFraction": 0.2515
+        },
+        {
+          "id": "summons",
+          "words": 19,
+          "wordsFraction": 0.1166
+        }
+      ]
+    },
+    {
+      "aliyah": 1,
+      "locale": "es",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "river-dream",
+          "words": 43,
+          "wordsFraction": 0.2544
+        },
+        {
+          "id": "grain-dream",
+          "words": 39,
+          "wordsFraction": 0.2308
+        },
+        {
+          "id": "unanswered",
+          "words": 22,
+          "wordsFraction": 0.1302
+        },
+        {
+          "id": "cupbearer-remembers",
+          "words": 43,
+          "wordsFraction": 0.2544
+        },
+        {
+          "id": "summons",
+          "words": 22,
+          "wordsFraction": 0.1302
+        }
+      ]
+    },
+    {
+      "aliyah": 1,
+      "locale": "he",
+      "estimatedSeconds": 67.3,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "river-dream",
+          "words": 33,
+          "wordsFraction": 0.2519
+        },
+        {
+          "id": "grain-dream",
+          "words": 28,
+          "wordsFraction": 0.2137
+        },
+        {
+          "id": "unanswered",
+          "words": 18,
+          "wordsFraction": 0.1374
+        },
+        {
+          "id": "cupbearer-remembers",
+          "words": 35,
+          "wordsFraction": 0.2672
+        },
+        {
+          "id": "summons",
+          "words": 17,
+          "wordsFraction": 0.1298
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "en",
+      "estimatedSeconds": 71.9,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "biladai",
+          "words": 29,
+          "wordsFraction": 0.1465
+        },
+        {
+          "id": "retells",
+          "words": 39,
+          "wordsFraction": 0.197
+        },
+        {
+          "id": "one-dream",
+          "words": 40,
+          "wordsFraction": 0.202
+        },
+        {
+          "id": "double-confirmation",
+          "words": 35,
+          "wordsFraction": 0.1768
+        },
+        {
+          "id": "reserve-proposal",
+          "words": 32,
+          "wordsFraction": 0.1616
+        },
+        {
+          "id": "recognition",
+          "words": 23,
+          "wordsFraction": 0.1162
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "es",
+      "estimatedSeconds": 66.1,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "biladai",
+          "words": 31,
+          "wordsFraction": 0.1535
+        },
+        {
+          "id": "retells",
+          "words": 34,
+          "wordsFraction": 0.1683
+        },
+        {
+          "id": "one-dream",
+          "words": 40,
+          "wordsFraction": 0.198
+        },
+        {
+          "id": "double-confirmation",
+          "words": 34,
+          "wordsFraction": 0.1683
+        },
+        {
+          "id": "reserve-proposal",
+          "words": 35,
+          "wordsFraction": 0.1733
+        },
+        {
+          "id": "recognition",
+          "words": 28,
+          "wordsFraction": 0.1386
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "he",
+      "estimatedSeconds": 75.1,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "biladai",
+          "words": 21,
+          "wordsFraction": 0.1438
+        },
+        {
+          "id": "retells",
+          "words": 31,
+          "wordsFraction": 0.2123
+        },
+        {
+          "id": "one-dream",
+          "words": 30,
+          "wordsFraction": 0.2055
+        },
+        {
+          "id": "double-confirmation",
+          "words": 24,
+          "wordsFraction": 0.1644
+        },
+        {
+          "id": "reserve-proposal",
+          "words": 22,
+          "wordsFraction": 0.1507
+        },
+        {
+          "id": "recognition",
+          "words": 18,
+          "wordsFraction": 0.1233
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "en",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "appointment",
+          "words": 29,
+          "wordsFraction": 0.1768
+        },
+        {
+          "id": "insignia",
+          "words": 34,
+          "wordsFraction": 0.2073
+        },
+        {
+          "id": "name-family",
+          "words": 30,
+          "wordsFraction": 0.1829
+        },
+        {
+          "id": "plenty",
+          "words": 31,
+          "wordsFraction": 0.189
+        },
+        {
+          "id": "menashe-ephraim",
+          "words": 40,
+          "wordsFraction": 0.2439
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "es",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "appointment",
+          "words": 34,
+          "wordsFraction": 0.1848
+        },
+        {
+          "id": "insignia",
+          "words": 39,
+          "wordsFraction": 0.212
+        },
+        {
+          "id": "name-family",
+          "words": 33,
+          "wordsFraction": 0.1793
+        },
+        {
+          "id": "plenty",
+          "words": 36,
+          "wordsFraction": 0.1957
+        },
+        {
+          "id": "menashe-ephraim",
+          "words": 42,
+          "wordsFraction": 0.2283
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "he",
+      "estimatedSeconds": 70.5,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "appointment",
+          "words": 26,
+          "wordsFraction": 0.1884
+        },
+        {
+          "id": "insignia",
+          "words": 27,
+          "wordsFraction": 0.1957
+        },
+        {
+          "id": "name-family",
+          "words": 27,
+          "wordsFraction": 0.1957
+        },
+        {
+          "id": "plenty",
+          "words": 29,
+          "wordsFraction": 0.2101
+        },
+        {
+          "id": "menashe-ephraim",
+          "words": 29,
+          "wordsFraction": 0.2101
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "en",
+      "estimatedSeconds": 64.2,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "famine-begins",
+          "words": 35,
+          "wordsFraction": 0.2011
+        },
+        {
+          "id": "ten-brothers-depart",
+          "words": 29,
+          "wordsFraction": 0.1667
+        },
+        {
+          "id": "bow-and-recognition",
+          "words": 35,
+          "wordsFraction": 0.2011
+        },
+        {
+          "id": "brothers-explain",
+          "words": 24,
+          "wordsFraction": 0.1379
+        },
+        {
+          "id": "first-test",
+          "words": 30,
+          "wordsFraction": 0.1724
+        },
+        {
+          "id": "day-three",
+          "words": 21,
+          "wordsFraction": 0.1207
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "es",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "famine-begins",
+          "words": 35,
+          "wordsFraction": 0.2035
+        },
+        {
+          "id": "ten-brothers-depart",
+          "words": 28,
+          "wordsFraction": 0.1628
+        },
+        {
+          "id": "bow-and-recognition",
+          "words": 37,
+          "wordsFraction": 0.2151
+        },
+        {
+          "id": "brothers-explain",
+          "words": 24,
+          "wordsFraction": 0.1395
+        },
+        {
+          "id": "first-test",
+          "words": 30,
+          "wordsFraction": 0.1744
+        },
+        {
+          "id": "day-three",
+          "words": 18,
+          "wordsFraction": 0.1047
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "he",
+      "estimatedSeconds": 72.8,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "famine-begins",
+          "words": 27,
+          "wordsFraction": 0.1915
+        },
+        {
+          "id": "ten-brothers-depart",
+          "words": 21,
+          "wordsFraction": 0.1489
+        },
+        {
+          "id": "bow-and-recognition",
+          "words": 31,
+          "wordsFraction": 0.2199
+        },
+        {
+          "id": "brothers-explain",
+          "words": 20,
+          "wordsFraction": 0.1418
+        },
+        {
+          "id": "first-test",
+          "words": 24,
+          "wordsFraction": 0.1702
+        },
+        {
+          "id": "day-three",
+          "words": 18,
+          "wordsFraction": 0.1277
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "en",
+      "estimatedSeconds": 75.4,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "test",
+          "words": 25,
+          "wordsFraction": 0.1232
+        },
+        {
+          "id": "guilt",
+          "words": 34,
+          "wordsFraction": 0.1675
+        },
+        {
+          "id": "silver-road",
+          "words": 34,
+          "wordsFraction": 0.1675
+        },
+        {
+          "id": "report",
+          "words": 30,
+          "wordsFraction": 0.1478
+        },
+        {
+          "id": "refusal",
+          "words": 28,
+          "wordsFraction": 0.1379
+        },
+        {
+          "id": "surety",
+          "words": 25,
+          "wordsFraction": 0.1232
+        },
+        {
+          "id": "consent",
+          "words": 18,
+          "wordsFraction": 0.0887
+        },
+        {
+          "id": "arrival",
+          "words": 9,
+          "wordsFraction": 0.0443
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "es",
+      "estimatedSeconds": 68.5,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "test",
+          "words": 26,
+          "wordsFraction": 0.1275
+        },
+        {
+          "id": "guilt",
+          "words": 35,
+          "wordsFraction": 0.1716
+        },
+        {
+          "id": "silver-road",
+          "words": 33,
+          "wordsFraction": 0.1618
+        },
+        {
+          "id": "report",
+          "words": 26,
+          "wordsFraction": 0.1275
+        },
+        {
+          "id": "refusal",
+          "words": 32,
+          "wordsFraction": 0.1569
+        },
+        {
+          "id": "surety",
+          "words": 26,
+          "wordsFraction": 0.1275
+        },
+        {
+          "id": "consent",
+          "words": 19,
+          "wordsFraction": 0.0931
+        },
+        {
+          "id": "arrival",
+          "words": 7,
+          "wordsFraction": 0.0343
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "he",
+      "estimatedSeconds": 79.3,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "test",
+          "words": 14,
+          "wordsFraction": 0.0927
+        },
+        {
+          "id": "guilt",
+          "words": 26,
+          "wordsFraction": 0.1722
+        },
+        {
+          "id": "silver-road",
+          "words": 27,
+          "wordsFraction": 0.1788
+        },
+        {
+          "id": "report",
+          "words": 24,
+          "wordsFraction": 0.1589
+        },
+        {
+          "id": "refusal",
+          "words": 19,
+          "wordsFraction": 0.1258
+        },
+        {
+          "id": "surety",
+          "words": 19,
+          "wordsFraction": 0.1258
+        },
+        {
+          "id": "consent",
+          "words": 16,
+          "wordsFraction": 0.106
+        },
+        {
+          "id": "arrival",
+          "words": 6,
+          "wordsFraction": 0.0397
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "en",
+      "estimatedSeconds": 68.7,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "meal-order",
+          "words": 33,
+          "wordsFraction": 0.1755
+        },
+        {
+          "id": "fear",
+          "words": 31,
+          "wordsFraction": 0.1649
+        },
+        {
+          "id": "disclosure",
+          "words": 33,
+          "wordsFraction": 0.1755
+        },
+        {
+          "id": "reassurance",
+          "words": 33,
+          "wordsFraction": 0.1755
+        },
+        {
+          "id": "gifts",
+          "words": 24,
+          "wordsFraction": 0.1277
+        },
+        {
+          "id": "father-and-binyamin",
+          "words": 34,
+          "wordsFraction": 0.1809
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "es",
+      "estimatedSeconds": 62.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "meal-order",
+          "words": 28,
+          "wordsFraction": 0.1538
+        },
+        {
+          "id": "fear",
+          "words": 28,
+          "wordsFraction": 0.1538
+        },
+        {
+          "id": "disclosure",
+          "words": 32,
+          "wordsFraction": 0.1758
+        },
+        {
+          "id": "reassurance",
+          "words": 36,
+          "wordsFraction": 0.1978
+        },
+        {
+          "id": "gifts",
+          "words": 21,
+          "wordsFraction": 0.1154
+        },
+        {
+          "id": "father-and-binyamin",
+          "words": 37,
+          "wordsFraction": 0.2033
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "he",
+      "estimatedSeconds": 66.9,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "meal-order",
+          "words": 22,
+          "wordsFraction": 0.1719
+        },
+        {
+          "id": "fear",
+          "words": 18,
+          "wordsFraction": 0.1406
+        },
+        {
+          "id": "disclosure",
+          "words": 21,
+          "wordsFraction": 0.1641
+        },
+        {
+          "id": "reassurance",
+          "words": 22,
+          "wordsFraction": 0.1719
+        },
+        {
+          "id": "gifts",
+          "words": 19,
+          "wordsFraction": 0.1484
+        },
+        {
+          "id": "father-and-binyamin",
+          "words": 26,
+          "wordsFraction": 0.2031
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "en",
+      "estimatedSeconds": 79.0,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "compose-before-meal",
+          "words": 32,
+          "wordsFraction": 0.1455
+        },
+        {
+          "id": "brothers-in-order",
+          "words": 30,
+          "wordsFraction": 0.1364
+        },
+        {
+          "id": "cup-at-sack-mouth",
+          "words": 38,
+          "wordsFraction": 0.1727
+        },
+        {
+          "id": "challenge-on-road",
+          "words": 47,
+          "wordsFraction": 0.2136
+        },
+        {
+          "id": "search-and-return",
+          "words": 30,
+          "wordsFraction": 0.1364
+        },
+        {
+          "id": "only-he-will-stay",
+          "words": 43,
+          "wordsFraction": 0.1955
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "es",
+      "estimatedSeconds": 80.7,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "compose-before-meal",
+          "words": 37,
+          "wordsFraction": 0.1462
+        },
+        {
+          "id": "brothers-in-order",
+          "words": 35,
+          "wordsFraction": 0.1383
+        },
+        {
+          "id": "cup-at-sack-mouth",
+          "words": 50,
+          "wordsFraction": 0.1976
+        },
+        {
+          "id": "challenge-on-road",
+          "words": 46,
+          "wordsFraction": 0.1818
+        },
+        {
+          "id": "search-and-return",
+          "words": 37,
+          "wordsFraction": 0.1462
+        },
+        {
+          "id": "only-he-will-stay",
+          "words": 48,
+          "wordsFraction": 0.1897
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "he",
+      "estimatedSeconds": 84.3,
+      "verifiedAudioStartSec": null,
+      "beatTimingBasis": "Relative script weight only. Timecode must be measured from later real localized narration.",
+      "beats": [
+        {
+          "id": "compose-before-meal",
+          "words": 25,
+          "wordsFraction": 0.1506
+        },
+        {
+          "id": "brothers-in-order",
+          "words": 28,
+          "wordsFraction": 0.1687
+        },
+        {
+          "id": "cup-at-sack-mouth",
+          "words": 31,
+          "wordsFraction": 0.1867
+        },
+        {
+          "id": "challenge-on-road",
+          "words": 29,
+          "wordsFraction": 0.1747
+        },
+        {
+          "id": "search-and-return",
+          "words": 22,
+          "wordsFraction": 0.1325
+        },
+        {
+          "id": "only-he-will-stay",
+          "words": 31,
+          "wordsFraction": 0.1867
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "aliyah": 5,
+  "index": 4,
+  "parshaId": 11,
+  "refs": "Genesis 45:28–46:27",
+  "title": {
+    "en": "Seventy souls descend to Egypt",
+    "es": "Setenta almas descienden a Egipto",
+    "he": "שבעים נפש יורדות למצרים"
+  },
+  "native": {
+    "peshat": "Yaakov journeys via Be’er Sheva, offering sacrifices; Hashem assures him in night visions (\"Fear not to go down to Egypt... I will go down with you and surely bring you up\"); census of the seventy souls (shiv’im nefesh) entering Egypt.",
+    "inner": "Shiv’im nefesh = the intact inner sanctuary (p’nim/sod, gematria 70) carried into exile (Rav Moshe Shapira): exile tests whether our private inner core stays whole or spills outward (galut = exposure).",
+    "locator": {
+      "source": "native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 11,
+      "aliyahNum": 5,
+      "zeroBasedIndex": 4,
+      "nativeVerseBounds": "45:28–46:27"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.45.28",
+    "https://www.sefaria.org/Genesis.46.1-7",
+    "https://www.sefaria.org/Genesis.46.8-27"
+  ],
+  "beats": [
+    {
+      "id": "decision",
+      "refs": "Genesis 45:28",
+      "setting": "canaan-yaakov-home",
+      "cast": [
+        "yaakov",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "binyamin"
+      ],
+      "props": [
+        "pharaoh-wagons"
+      ],
+      "action": "Resume A4 wagons as existing same objects, no second announcement, Yaakov reflects relief. Family present broadly; no precision count of brothers on screen. Distinguish adult Yosef still Egypt.",
+      "en": "Israel is satisfied that Yosef is alive. He resolves to see him before he dies.",
+      "es": "Israel declara que le basta con que Yosef viva. Decide verlo antes de morir.",
+      "he": "ישראל אומר שדי לו בכך שיוסף בנו עדיין חי. הוא מחליט ללכת לראות אותו לפני מותו.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "beersheva",
+      "refs": "Genesis 46:1",
+      "setting": "canaan-beersheva-waypoint",
+      "cast": [
+        "yaakov",
+        "family-travel-ensemble"
+      ],
+      "props": [
+        "pharaoh-wagons",
+        "canaan-altar"
+      ],
+      "action": "Cut to named stop Be’er Sheva, broad regional landscape, no exact modern site. Altar illustrative; offer sacrifice via narrator and unobtrusive altar, no slaughter or gore.",
+      "en": "Yaakov sets out with all he possesses. At Be’er Sheva he offers sacrifices to Hashem, whom his father Yitzchak served.",
+      "es": "Yaakov parte con todo lo que posee. En Beer Sheva ofrece sacrificios a Hashem, a quien servía su padre Yitzjak.",
+      "he": "יעקב יוצא לדרך עם כל אשר לו. בבאר שבע הוא עוצר ומקריב זבחים להשם, אלוהי אביו יצחק.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "night-promise",
+      "refs": "Genesis 46:2-4",
+      "setting": "canaan-beersheva-night",
+      "cast": [
+        "yaakov"
+      ],
+      "props": [],
+      "action": "Same location at night, Yaakov awake or resting alive. Narrator paraphrase only, no physical figure or voice of Hashem, no glowing divine entity; no future event rendered as occurring.",
+      "en": "In visions of the night, Hashem calls Yaakov twice by name and assures him that he need not fear going down to Egypt. There he will become a great nation; Hashem will go down with him and bring him up, and Yosef will place his hand on his eyes.",
+      "es": "En visiones nocturnas, Hashem llama dos veces a Yaakov por su nombre. Le asegura que no tema descender a Egipto: allí hará de él una gran nación. Descenderá con él y lo hará subir; Yosef pondrá su mano sobre sus ojos.",
+      "he": "במראות הלילה השם קורא ליעקב בשמו פעמיים. הוא מבטיח לו שאל יפחד לרדת מצרימה: שם יהיה לגוי גדול. השם ירד עמו ויעלה אותו, ויוסף ישים ידו על עיניו.",
+      "holdAfterSeconds": 1.5
+    },
+    {
+      "id": "caravan",
+      "refs": "Genesis 46:5-7",
+      "setting": "canaan-to-egypt-travel",
+      "cast": [
+        "yaakov",
+        "family-travel-ensemble"
+      ],
+      "props": [
+        "pharaoh-wagons",
+        "livestock-herd",
+        "household-bundles"
+      ],
+      "action": "Reuse A4 wagon. Children, wives, possessions and animals in background as broad family caravan, no count of vehicles, no precisely plotted route, no Egyptian reunion yet. Do not imply walking motion by static cutout.",
+      "en": "From Be’er Sheva the family continues in Pharaoh’s wagons, carrying Yaakov, their wives and children. Their livestock, possessions and descendants come with them to Egypt.",
+      "es": "Desde Beer Sheva la familia sigue en los carros enviados por el faraón, llevando a Yaakov, las esposas y los niños. Viajan a Egipto con sus rebaños, pertenencias y descendientes.",
+      "he": "מבאר שבע ממשיכה המשפחה בעגלות ששלח פרעה. הבנים נושאים בהן את יעקב, את הנשים ואת הטף. המקנה, הרכוש וכל צאצאיו באים עמו למצרים.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "families",
+      "refs": "Genesis 46:8-25",
+      "setting": "family-census-overlay",
+      "cast": [
+        "yaakov",
+        "reuven",
+        "shimon",
+        "levi",
+        "yehudah",
+        "dan",
+        "naftali",
+        "gad",
+        "asher",
+        "yissachar",
+        "zevulun",
+        "binyamin"
+      ],
+      "props": [
+        "family-branches-census"
+      ],
+      "action": "Use nonphysical census chart with names grouped by maternal line, not giant literal crowd. Four label groups counts Leah 33, Zilpah 16, Rachel 14, Bilhah 7; named Dinah and Serach on chart; Er/Onan memorial reference only (died in Canaan). Yosef and his two sons are already Egypt; deceased Rachel not in caravan; family-line labels not proof mothers physically present. Names for further children in optional source reader, not invented portraits. Genesis 46:20 names Asenat daughter of Poti Phera, priest of On, as mother of Yosef's sons; distinct spelling/person, no Potiphar-family portrait substitution. No speculative maternal portraits.",
+      "en": "The Torah now records the families by name, grouping descendants under Leah, Zilpah, Rachel and Bilhah. Dinah and Serach are named; Er and Onan are recorded as having died in Canaan. Binyamin himself is listed with ten sons.",
+      "es": "La Torá registra ahora a las familias por nombre y agrupa a los descendientes de Leá, Zilpá, Rajel y Bilhá. Nombra a Diná y Séraj, y recuerda que Er y Onán murieron en Canaán. El propio Binyamín figura con diez hijos.",
+      "he": "התורה מונה כעת את המשפחות בשמותיהן לפי לאה, זלפה, רחל ובלהה. דינה ושרח מוזכרות בשמן; ער ואונן נזכרים כמי שמתו בארץ כנען. לבנימין עצמו נמנים עשרה בנים.",
+      "holdAfterSeconds": 1.5
+    },
+    {
+      "id": "sixty-six-seventy",
+      "refs": "Genesis 46:26-27",
+      "setting": "family-census-overlay",
+      "cast": [],
+      "props": [
+        "census-66-and-70"
+      ],
+      "action": "Two distinct textual counts: sixty-six descendants travelling with Yaakov, excluding sons’ wives; seventy entire house of Yaakov. Visually mark Yosef and two sons born Egypt as already there. Do not show 70 travelers, claim simplistic 66+3 or add speculative pregnancy/name. No reunion until A6.",
+      "en": "Sixty-six descendants are counted as coming with Yaakov, excluding his sons’ wives. The Torah also notes Yosef’s two sons born in Egypt, and gives seventy as the entire household’s count.",
+      "es": "Sesenta y seis descendientes llegan con Yaakov, sin contar a las esposas de sus hijos. La Torá menciona además a los dos hijos de Yosef nacidos en Egipto y cuenta setenta personas en total en la casa de Yaakov.",
+      "he": "שישים ושש נפשות מצאצאי יעקב נמנות בבואן עמו, מלבד נשות בניו. התורה מזכירה גם את שני בני יוסף שנולדו במצרים ומוסרת שמניין בית יעקב כולו שבעים נפש.",
+      "holdAfterSeconds": 2
+    }
+  ],
+  "inner": {
+    "en": "The course links seventy souls with the word sod, hidden or inner counsel, whose Hebrew letters total seventy. The family census becomes an image of carrying an intact inner sanctuary into exile. This is a course interpretation associated in the ledger with Rav Moshe Shapira; an exact published locator remains to be established.",
+    "es": "El curso vincula las setenta almas con sod, secreto o consejo interior, cuyas letras hebreas suman setenta. El censo familiar se convierte en imagen de un santuario interior que permanece íntegro en el exilio. Esta es una lectura del curso asociada en el registro a Rav Moshe Shapira; falta localizar su fuente publicada exacta.",
+    "he": "הקורס מקשר את שבעים הנפשות למילה סוד, שגימטריית אותיותיה שבעים. מניין המשפחה הופך לדימוי של מקדש פנימי שלם שנושאים לגלות. זו קריאה של הקורס המיוחסת ברשומה לרב משה שפירא; מקורה המודפס המדויק עדיין לא אותר."
+  },
+  "notes": [
+    "Sefaria Hebrew Miqra according to the Masorah verified exact 45:28–46:27. 46:15,18,22,25 maternal-line totals 33/16/14/7; Er/Onan dead, named Dinah/Serach, Menashe/Ephraim born Egypt. Distinguish 66 travelling descendants excluding sons’ wives vs 70 house of Yaakov; no simplified arithmetic or speculative names.",
+    "No deity depiction or anthropomorphic vision; use narrator. No literal sacrifice slaughter or geographic route claim. Census overlay distinct from physical caravan. Only gematria sod=70 verified mathematically; pnim is not seventy, fixed attribution to Rav Moshe Shapira remains unverified published locus."
+  ],
+  "timingEstimate": {
+    "words": {
+      "en": 170,
+      "es": 174,
+      "he": 133
+    },
+    "holds": 8.0,
+    "estimateSeconds": {
+      "en": 71.6,
+      "es": 68.6,
+      "he": 76.5
+    },
+    "basis": "Extrapolated measured Vayeshev A1 voice rates; no actual rendered audio; separate inner excluded."
+  }
+}

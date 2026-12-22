@@ -1,0 +1,30 @@
+{
+  "sourceId": "PAR-R067",
+  "originalDateUTC": "2026-12-16T13:11:15Z",
+  "status": "private ASR-based candidate; not published, not audible QA",
+  "sourceHash": "58d8638c7677d3ecdca2787b2373fb76e99fec825957af254b62c115cdb955f0",
+  "officialOriginalDurationSeconds": 2230.037333,
+  "language": "es",
+  "isSynthetic": false,
+  "includedAudioOrTranscript": false,
+  "usage": "A separate teacher-led Watch experience; teacher ASR timestamps are not a film clock, a full-aliyah narrator, or a claim that an earlier attribution was spoken verbatim. Never accidentally overlay a synthetic narrator on the authentic class.",
+  "examples": [
+    {
+      "time": 815.69,
+      "topic": "Yehuda accepts responsibility for Binyamin"
+    },
+    {
+      "time": 879.5,
+      "topic": "Yosef reveals his identity"
+    },
+    {
+      "time": 1236.48,
+      "topic": "Yosef sees earlier events as enabling protection/provision"
+    },
+    {
+      "time": 1254.78,
+      "topic": "Goshen as temporary protected space in exile; internal sanctuary interpretation"
+    }
+  ],
+  "watchIntervals": 27
+}

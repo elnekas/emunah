@@ -1,0 +1,133 @@
+{
+  "aliyah": 7,
+  "title": {
+    "en": "One cup, eleven brothers",
+    "es": "Una copa y once hermanos",
+    "he": "גביע אחד, אחד עשר אחים"
+  },
+  "beats": [
+    {
+      "id": "compose-before-meal",
+      "refs": "Genesis 43:30–32",
+      "setting": "yosef-house-and-side-room",
+      "cast": [
+        "yosef_viceroy",
+        "brothers",
+        "egyptian-diners"
+      ],
+      "props": [
+        "basin",
+        "meal"
+      ],
+      "action": "Move from closed private chamber back to three distinct dining groups. No embrace or identity disclosure.",
+      "en": "Overcome at the sight of Binyamin, Yosef leaves to weep where no one can see. He washes his face and calls for the meal. Yosef, his brothers and the Egyptians eat separately.",
+      "es": "Al ver a Binyamín, Yosef tiene que retirarse a llorar a solas. Se lava la cara, sale y manda servir la comida. Yosef come por su lado; sus hermanos y los egipcios también comen en grupos separados.",
+      "he": "בראותו את בנימין, יוסף ממהר לחדר ובוכה שם לבדו. הוא רוחץ את פניו וחוזר להורות על הגשת הארוחה. יוסף אוכל בנפרד, וכך גם אחיו והמצרים."
+    },
+    {
+      "id": "brothers-in-order",
+      "refs": "Genesis 43:33–34",
+      "setting": "yosef-house-meal",
+      "cast": [
+        "yosef_viceroy",
+        "brothers",
+        "binyamin-adult"
+      ],
+      "props": [
+        "meal"
+      ],
+      "action": "Use the same brothers in order; show one single receiving gesture for the largest portion. Do not duplicate the diners or imply that they identify him.",
+      "en": "The brothers look at one another in astonishment: they are seated in order of age. Binyamin receives five times the share of any other brother. They drink freely with Yosef.",
+      "es": "Los hermanos se miran, asombrados: están sentados por orden de edad. De la mesa de Yosef llega una porción para cada uno, pero la de Binyamín es cinco veces mayor. Beben sin reservas con Yosef.",
+      "he": "האחים מביטים איש ברעהו בתמיהה: הם יושבים לפי סדר לידתם. יוסף שולח להם מנות, ולבנימין מנה גדולה פי חמישה משל כל אח אחר. הם שותים לשוכרה עם יוסף."
+    },
+    {
+      "id": "cup-at-sack-mouth",
+      "refs": "Genesis 44:1–3",
+      "setting": "household-store",
+      "cast": [
+        "yosef_viceroy",
+        "house-steward",
+        "brothers"
+      ],
+      "props": [
+        "grain-sacks",
+        "silver-by-weight",
+        "yosef-silver-goblet",
+        "donkey"
+      ],
+      "action": "Steward places it at the opening of the youngest’s sack as instructed; no theft. Show the dawn departure only after this.",
+      "en": "Before they leave, Yosef has his steward fill their sacks with food and return each man’s silver. In the youngest brother’s sack the steward also places Yosef’s silver cup. At dawn the brothers set out with their donkeys.",
+      "es": "Antes de que partan, Yosef manda al encargado de su casa que llene los costales de comida y devuelva a cada uno su dinero. En la boca del costal del hermano menor, el encargado pone además la copa de plata de Yosef. Al amanecer, los hermanos salen con sus burros.",
+      "he": "יוסף מורה לאחראי על ביתו למלא את השקים באוכל ולהחזיר לכל אחד את כספו. בפתח האמתחת של האח הצעיר הוא מניח את גביע הכסף של יוסף. בבוקר יוצאים האחים עם חמוריהם."
+    },
+    {
+      "id": "challenge-on-road",
+      "refs": "Genesis 44:4–10",
+      "setting": "egypt-city-road",
+      "cast": [
+        "house-steward",
+        "brothers",
+        "binyamin-adult"
+      ],
+      "props": [
+        "donkey",
+        "grain-sacks"
+      ],
+      "action": "Follow on foot or use editing; no invented horses. Unseen cup while charges are disputed; divination is alleged, never visualized.",
+      "en": "Just outside the city, the steward catches up and accuses them. They had returned the earlier silver. Why steal now? They propose death for whoever is found with it and slavery for the rest. The steward says only the man with the cup will become a slave.",
+      "es": "Apenas salen de la ciudad, el encargado los alcanza y los acusa. Los hermanos recuerdan que devolvieron el dinero y proponen: morirá aquel en cuyo poder aparezca la copa y los demás serán esclavos. El encargado reduce la pena: sólo será esclavo quien tenga la copa.",
+      "he": "ליד העיר משיג אותם האיש ומאשים אותם. הם מזכירים שהשיבו את הכסף ומציעים שמי שהגביע יימצא אצלו ימות והיתר יהיו לעבדים. האיש מצמצם: רק מי שהגביע אצלו יהיה לעבד."
+    },
+    {
+      "id": "search-and-return",
+      "refs": "Genesis 44:11–13",
+      "setting": "egypt-city-road",
+      "cast": [
+        "house-steward",
+        "brothers",
+        "binyamin-adult"
+      ],
+      "props": [
+        "grain-sacks",
+        "yosef-silver-goblet",
+        "donkey"
+      ],
+      "action": "Search in descending age order; grief gesture at clothing; the collective returns, not just the youngest.",
+      "en": "The search goes from oldest to youngest. The cup is in Binyamin’s sack. They tear their clothes. They load their donkeys again and go back together, without leaving Binyamin behind.",
+      "es": "Abren los costales. El encargado busca desde el mayor hasta el menor, y encuentra la copa en el de Binyamín. Los hermanos se rasgan la ropa, vuelven a cargar sus burros y regresan todos a la ciudad.",
+      "he": "האיש מחפש באמתחות, מן הבכור ועד הצעיר. הגביע נמצא אצל בנימין. האחים קורעים את בגדיהם, מעמיסים שוב על חמוריהם וחוזרים כולם העירה."
+    },
+    {
+      "id": "only-he-will-stay",
+      "refs": "Genesis 44:14–17",
+      "setting": "yosef-house-hearing",
+      "cast": [
+        "yosef_viceroy",
+        "yehudah",
+        "brothers",
+        "binyamin-adult"
+      ],
+      "props": [
+        "yosef-silver-goblet"
+      ],
+      "action": "Hold Yehudah beside his brothers, not substituting for Binyamin yet. Do not show anyone leaving or revealing Yosef.",
+      "en": "They fall before Yosef. Yehudah says that Hashem has laid bare their guilt and offers all of them as slaves. Yosef refuses: only the one found with the cup will stay as a slave. The others may return in peace to their father.",
+      "es": "Ya ante Yosef, todos se postran. Yehudá dice que Hashem ha puesto de manifiesto su culpa y ofrece que todos se queden como esclavos. Yosef no acepta. Sólo se quedará como esclavo aquel en cuyo costal apareció la copa. Los demás pueden volver en paz con su padre.",
+      "he": "בבית יוסף הם נופלים לפניו. יהודה אומר שהשם מצא את עוונם, ומציע שכולם יהיו לעבדים. יוסף אינו מסכים: רק מי שהגביע נמצא אצלו יישאר לעבד, והשאר רשאים לשוב בשלום אל אביהם."
+    }
+  ],
+  "inner": {
+    "en": "The course reads this as a test of what has changed since Yosef’s sale. Once again a son of Rachel is singled out for favor and then faces separation. Will his brothers let him be taken this time? Their return together matters. The Torah leaves Yehudah’s personal offer for the next parsha.",
+    "es": "El curso lee esta escena a la luz de la venta de Yosef. Otro hijo de Rajel recibe un trato especial y ahora corre el peligro de quedarse solo. ¿Lo dejarán atrás sus hermanos? Esta vez todos regresan con él. La oferta personal de Yehudá pertenece ya a la siguiente parashá.",
+    "he": "בקריאה הפנימית של הקורס, המבחן מזכיר את מכירת יוסף: שוב בן של רחל זוכה ליחס מיוחד ושוב הוא עומד להילקח מאחיו. האם הפעם ישאירו אותו מאחור? בינתיים כולם חוזרים איתו. ההצעה האישית של יהודה תבוא רק בפרשה הבאה."
+  },
+  "sourceVerification": {
+    "source": "Genesis 43:30–34; 44:1–17. Original trilingual paraphrases independently aligned to Miqra according to the Masorah. Native parsha 10 aliyah 7 olamKatan cites Rambam, Hilkhot Teshuvah 2:1 as an analogy for encountering earlier conditions; Rambam does not there assert Yosef’s motivation.",
+    "url": "https://www.sefaria.org/Genesis.43.30-44.17"
+  },
+  "notes": [
+    "Silver cup as drinking/divination in the accusation (44:5,15) does not establish an actual magical scene. The brothers propose death (44:9), but the steward restricts the penalty (44:10); neither is enacted.",
+    "All return with Binyamin. Yehudah offers the entire group as slaves here (44:16), not himself as substitute until Vayigash 44:33."
+  ]
+}

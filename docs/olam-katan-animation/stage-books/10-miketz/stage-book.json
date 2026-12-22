@@ -1,0 +1,135 @@
+{
+  "scope": "Private source-locked story planning (not 7 films, recorded narration, or implemented game).",
+  "parsha": 10,
+  "aliyot": 7,
+  "languageVersions": 21,
+  "totalVerses": 146,
+  "beatCount": 42,
+  "stageDataFile": "source/native-and-assets.json",
+  "sourceAndContentHashByAliyah": [
+    {
+      "aliyah": 1,
+      "verseRange": "41:1–14",
+      "title": {
+        "en": "Pharaoh’s dreams and Yosef’s summons",
+        "es": "Los sueños del faraón y la llamada a Yosef",
+        "he": "חלומות פרעה וקריאתו ליוסף"
+      },
+      "beats": 5,
+      "contentSHA256": "922770e3725da42d35ec6020ce671f7608c39b8a12dd1fb59e87b31fc052be47",
+      "estimateSec": {
+        "en": 62.0,
+        "es": 62.0,
+        "he": 67.3
+      }
+    },
+    {
+      "aliyah": 2,
+      "verseRange": "41:15–38",
+      "title": {
+        "en": "One dream, fourteen years, a plan",
+        "es": "Un sueño, catorce años, un plan",
+        "he": "חלום אחד, ארבע עשרה שנה ותוכנית"
+      },
+      "beats": 6,
+      "contentSHA256": "19f02970bf9bcc052e62e995be7ccd155f082e2e48656c5d7b44b67f60b35b38",
+      "estimateSec": {
+        "en": 71.9,
+        "es": 66.1,
+        "he": 75.1
+      }
+    },
+    {
+      "aliyah": 3,
+      "verseRange": "41:39–52",
+      "title": {
+        "en": "Yosef rises to responsibility",
+        "es": "Yosef asume la responsabilidad de Egipto",
+        "he": "יוסף מקבל אחריות על מצרים"
+      },
+      "beats": 5,
+      "contentSHA256": "127da03bab4988f2b4ebc457a253de03bcbfe2248e719d3b21a4ceccea28cfec",
+      "estimateSec": {
+        "en": 62.0,
+        "es": 62.0,
+        "he": 70.5
+      }
+    },
+    {
+      "aliyah": 4,
+      "verseRange": "41:53–42:18",
+      "title": {
+        "en": "Famine brings the brothers to Yosef",
+        "es": "El hambre conduce a los hermanos ante Yosef",
+        "he": "הרעב מביא את האחים לפני יוסף"
+      },
+      "beats": 6,
+      "contentSHA256": "db97eae8d8524e498501ac96dea791fbb57d73e6eae5442be733a04ee5e4a83e",
+      "estimateSec": {
+        "en": 64.2,
+        "es": 62.0,
+        "he": 72.8
+      }
+    },
+    {
+      "aliyah": 5,
+      "verseRange": "42:19–43:15",
+      "title": {
+        "en": "From guilt to responsibility",
+        "es": "De la culpa a la responsabilidad",
+        "he": "מאשמה לערבות"
+      },
+      "beats": 8,
+      "contentSHA256": "f624ff5b1508ee0c3ce058a82a83c2abb3d12c66c4e7eb1df0274684339a3b4b",
+      "estimateSec": {
+        "en": 75.4,
+        "es": 68.5,
+        "he": 79.3
+      }
+    },
+    {
+      "aliyah": 6,
+      "verseRange": "43:16–29",
+      "title": {
+        "en": "Entering with honesty",
+        "es": "Entrar con honestidad",
+        "he": "נכנסים בכנות"
+      },
+      "beats": 6,
+      "contentSHA256": "6facb31db60f13687ed0e6a5b1367f6f3f32ff5d0f560f1efb7ac32c82c01460",
+      "estimateSec": {
+        "en": 68.7,
+        "es": 62.0,
+        "he": 66.9
+      }
+    },
+    {
+      "aliyah": 7,
+      "verseRange": "43:30–44:17",
+      "title": {
+        "en": "One cup, eleven brothers",
+        "es": "Una copa y once hermanos",
+        "he": "גביע אחד, אחד עשר אחים"
+      },
+      "beats": 6,
+      "contentSHA256": "79944393860c0abd2d994ce5c92affc27855325e9f7b8b8e26f28bef1228acd5",
+      "estimateSec": {
+        "en": 79.0,
+        "es": 80.7,
+        "he": 84.3
+      }
+    }
+  ],
+  "referenceEngineSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "sourceAudit": "qa/",
+  "unmeasuredTrackCount": 21,
+  "distinctPlannedNativeSectors": 16,
+  "castAndPropInventoryRecords": 29,
+  "estimatedSecondsByLanguage": {
+    "en": 483.2,
+    "es": 463.3,
+    "he": 516.2
+  },
+  "actualAudioRenders": 0,
+  "actualSceneIntegrations": 0
+}

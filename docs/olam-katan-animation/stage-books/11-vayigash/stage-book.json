@@ -1,0 +1,136 @@
+{
+  "scope": "Private source-locked story planning (not 7 films, recorded narration, or implemented game).",
+  "parsha": 11,
+  "aliyot": 7,
+  "languageVersions": 21,
+  "totalVerses": 106,
+  "beatCount": 42,
+  "stageDataFile": "native-and-assets.json",
+  "sourceAndContentHashByAliyah": [
+    {
+      "aliyah": 1,
+      "verseRange": "44:18–30",
+      "title": {
+        "en": "Yehudah draws near",
+        "es": "Yehudá se acerca",
+        "he": "יהודה ניגש"
+      },
+      "beats": 6,
+      "contentSHA256": "c09bfdfefd1f3057462def2dfaf420acf0f31de510c8650354cf300d5ca77a6a",
+      "estimateSec": {
+        "en": 65.8,
+        "es": 62.9,
+        "he": 73.7
+      }
+    },
+    {
+      "aliyah": 2,
+      "verseRange": "44:31–45:7",
+      "title": {
+        "en": "Responsibility and revelation",
+        "es": "Responsabilidad y revelación",
+        "he": "אחריות והתגלות"
+      },
+      "beats": 6,
+      "contentSHA256": "372f99ed0a3f35fe7bff411d5835fdb03f07c0a6a182f8db8e22af577a1bdec7",
+      "estimateSec": {
+        "en": 71.9,
+        "es": 66.3,
+        "he": 76.9
+      }
+    },
+    {
+      "aliyah": 3,
+      "verseRange": "45:8–18",
+      "title": {
+        "en": "From recognition to reunion",
+        "es": "Del reconocimiento al reencuentro",
+        "he": "מההכרה אל חידוש האחווה"
+      },
+      "beats": 6,
+      "contentSHA256": "33e2e818357418f1f074dce664d896787d51d93a3ab071ecbbf8ceb8ed220143",
+      "estimateSec": {
+        "en": 62.6,
+        "es": 62.0,
+        "he": 69.6
+      }
+    },
+    {
+      "aliyah": 4,
+      "verseRange": "45:19–27",
+      "title": {
+        "en": "The wagons that revive Yaakov",
+        "es": "Los carros que reaniman a Yaakov",
+        "he": "העגלות המחיות את רוח יעקב"
+      },
+      "beats": 6,
+      "contentSHA256": "aebd36dece65c5411c77e1953f7c2920f108dc5147f1cc8c1e5076768322e597",
+      "estimateSec": {
+        "en": 63.5,
+        "es": 62.0,
+        "he": 65.9
+      }
+    },
+    {
+      "aliyah": 5,
+      "verseRange": "45:28–46:27",
+      "title": {
+        "en": "Seventy souls descend to Egypt",
+        "es": "Setenta almas descienden a Egipto",
+        "he": "שבעים נפש יורדות למצרים"
+      },
+      "beats": 6,
+      "contentSHA256": "710dbca92b9524cfd5af6668e274bbbdbda804d34aa23ea8d42ab0010e906f9a",
+      "estimateSec": {
+        "en": 65.2,
+        "es": 62.0,
+        "he": 71.4
+      }
+    },
+    {
+      "aliyah": 6,
+      "verseRange": "46:28–47:10",
+      "title": {
+        "en": "Reunion in Goshen and the royal audience",
+        "es": "Reencuentro en Góshen y audiencia real",
+        "he": "המפגש בגושן והעמידה לפני פרעה"
+      },
+      "beats": 6,
+      "contentSHA256": "cafa9bd67f9d76efc38e406d5044284e1d130af3b2ca79649d0392f6096ae569",
+      "estimateSec": {
+        "en": 68.7,
+        "es": 63.5,
+        "he": 71.9
+      }
+    },
+    {
+      "aliyah": 7,
+      "verseRange": "47:11–27",
+      "title": {
+        "en": "A fifth for Pharaoh",
+        "es": "Una quinta parte para el faraón",
+        "he": "חמישית לפרעה"
+      },
+      "beats": 6,
+      "contentSHA256": "6dfe2c73bc65262c713855de915bcde357b015c6d8098a77bc1a1e28f5e921fe",
+      "estimateSec": {
+        "en": 75.1,
+        "es": 77.2,
+        "he": 80.2
+      }
+    }
+  ],
+  "referenceEngineSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "sourceAudit": "qa/",
+  "unmeasuredTrackCount": 21,
+  "distinctPlannedNativeSectors": 11,
+  "castAndPropInventoryRecords": 24,
+  "fullParshaEstimatedSecondsByLanguage": {
+    "en": 472.8,
+    "es": 455.9,
+    "he": 509.6
+  },
+  "actualAudioRenders": 0,
+  "actualSceneIntegrations": 0,
+  "narratorIsNotTeacherRecording": true
+}

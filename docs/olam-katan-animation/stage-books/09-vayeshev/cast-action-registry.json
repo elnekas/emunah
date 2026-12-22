@@ -1,0 +1,4211 @@
+{
+  "schemaVersion": 1,
+  "scope": "Vayeshev (parsha id 9), aliyot 2–7 prep only",
+  "status": "production planning registry; no new artwork, renderer changes or publication",
+  "counts": {
+    "beatSelectors": 41,
+    "demandRows": 104,
+    "canonicalPeopleOrNamedOffices": 30,
+    "wardrobeOrIllustrationSlots": 38,
+    "collectives": 6,
+    "nativeStaticWithProducedSheet": 13,
+    "newCoreOrMinimalDesignSlots": 14,
+    "optionalNewDesignSlots": 1,
+    "symbolicOnlySlots": 6,
+    "narrationOnlySlots": 3,
+    "nativeReaderActorLinkedPeople": 14,
+    "uniqueExactSourceAliases": 58,
+    "sourceCastMappings": 98,
+    "existingA1TwoPoseCostumeNeedsAdditionalActions": 1
+  },
+  "sourceSha256": {
+    "olam-vayeshev-prep/aliyah-2.json": "aab8fa58fc870ea6785e70f0a8e43f7813cd01c9d0aff33fbcba878fc32c36cb",
+    "olam-vayeshev-prep/aliyah-3.json": "98a1b5ee9f4953367f332bb21808b4688789ac1fe9eb6fe256951bc5fc66c766",
+    "olam-vayeshev-prep/aliyah-4.json": "5c48d40382d2c117a70876a5f993a7a11b3b5540a11077cebf7be1ef056f2a91",
+    "olam-vayeshev-prep/aliyah-5.json": "61c9d8be12b5a54f3305e3dd32132f119908a902bd5ca61fc853dcdcc10efbb1",
+    "olam-vayeshev-prep/aliyah-6.json": "557116f4d18dee3fc090cc7c1c8f23f072cd10080c6c868a691a3c74911f43b0",
+    "olam-vayeshev-prep/aliyah-7.json": "a65db8b1fbb2f3d979737528f4f591a0cb468332275e3772dedd883872f4d8eb",
+    "olam-sprite-production/dist/production/manifest.json": "39130587e6865289546e44cc5c9232ec9f88a5037bb935d64a28a15c73365d6a",
+    "olam-vayeshev-cinematic/media/manifest.json": "3c825115fa5c575ee85ce1697517d02865b47aeb0b6f3c71bf364b59092eef91",
+    "olam-expanded-ledger/part-6WPW2R7B.js": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+    "olam-expanded-ledger/part-ZL2CTAW2.js": "a735e6b9f0688aa9573046a200d3835d8631010781a70b34445ae4993c4a8d27"
+  },
+  "normalizationRules": [
+    "All selectors are 9:<one-based aliyah>:<exact prep beatId>. sourceCast preserves original prose; demands use canonical wardrobe/group IDs. Beat refs are inherited from prep source files.",
+    "Reader routes are linked only for confirmed actor IDs. Reader record presence does not prove native stage artwork exists (Tamar). No invented chat routes.",
+    "Existing atlas actions are provisional technical inventory only. Generic gestures do not prove specific semantic gestures, hand-offs, mourning, receiving objects, or motion quality. Exact source actions may instead be conveyed by narration and cuts.",
+    "Yosef identity persists across coat, plain, household, underlayer, prison; reuse matching plain garment only when continuity permits, never viceroy or tribe costume here.",
+    "Pharaoh in Genesis is distinct dramatic persona from Pharaoh in Exodus even if generic native royal art reused; Potiphar, warden and court officers remain distinct.",
+    "A4 family and twins can use dignified symbolic vignettes rather than every new character full sprite. No graphic portrayals or invented precise physical appearance.",
+    "Representative brothers and caravan groups are deliberately not assigned named actions unsupported by verse. Preserve ambiguity on Midianite/Yishmaelite transaction."
+  ],
+  "aliases": {
+    "yaakov": "yaakov:standard",
+    "Yaakov": "yaakov:standard",
+    "yaakov_mourning": "yaakov:mourning",
+    "yosef_coat": "yosef:coat",
+    "yosef_plain": "yosef:plain-canaan",
+    "yosef_servant": "yosef:egypt-household",
+    "yosef-household": "yosef:egypt-household",
+    "yosef-prison": "yosef:egypt-prison",
+    "yosef:egypt-prison": "yosef:egypt-prison",
+    "yehudah": "yehudah:standard",
+    "Yehudah": "yehudah:standard",
+    "reuven": "reuven:standard",
+    "field-man": "field-man:plain",
+    "potiphar": "potiphar:egypt-official",
+    "potiphar-wife": "potiphar-wife:household",
+    "prison-warden": "prison-warden:office",
+    "chief-cupbearer": "chief-cupbearer:court-prison",
+    "chief-baker": "chief-baker:court-prison",
+    "pharaoh:patriarchal-egypt": "pharaoh-patriarchal-egypt:royal",
+    "Hirah": "hirah:plain",
+    "Tamar (new provisional adult design)": "tamar:adult",
+    "Tamar (new widow clothing)": "tamar:widow",
+    "Tamar (new variant: modest face-covering veil, same underlying character)": "tamar:veiled",
+    "Tamar (widow clothing restored)": "tamar:widow",
+    "Tamar (widow garments)": "tamar:widow",
+    "Tamar (new, no triumph or humiliation gesture)": "tamar:widow",
+    "Tamar (new, optional seated)": "tamar:widow",
+    "Peretz": "peretz:swaddle",
+    "Zerach": "zerach:swaddle",
+    "ishmaelites_group": "group:ishmaelite-caravan",
+    "brothers": "group:brothers-shepherds",
+    "household-members": "group:household-members",
+    "prisoners-neutral-crowd": "group:prisoners-neutral",
+    "sons and daughters": "group:yaakov-family",
+    "unnamed passing Midianite traders": "group:midianite-traders"
+  },
+  "characters": {
+    "yosef": {
+      "name": "Yosef",
+      "readerId": "actor:yosef",
+      "readerActorExists": true,
+      "notes": "One character throughout; preserve face/hair/scale. Viceroy and tribe variants exist but are forbidden in Genesis 37–40 because they anticipate later events.",
+      "wardrobes": {
+        "coat": {
+          "id": "yosef:coat",
+          "label": "Young Yosef with ketonet pasim",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "yosef_coat",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/yosef_coat.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/yosef_coat/atlas.json",
+          "producedActions": [
+            "walk",
+            "idle",
+            "gesture",
+            "sit",
+            "sleep"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/yosef_coat.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture",
+              "sit",
+              "tell",
+              "pasture-idle",
+              "pasture-speak"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A2 until stripped in 37:23. Existing walking candidate not production-motion proof.",
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:journey",
+            "9:2:lost",
+            "9:2:send",
+            "9:3:stripped-and-cast"
+          ],
+          "demandActions": [
+            "distant-idle",
+            "gesture",
+            "idle",
+            "listen",
+            "planted-cut",
+            "walk"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "walk"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "distant-idle",
+            "planted-cut"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        },
+        "plain-canaan": {
+          "id": "yosef:plain-canaan",
+          "label": "Young Yosef in modest underlying Canaan garment",
+          "assetKind": "individual",
+          "availability": "existing A1 plain costume reference plus two posed frames; additional performance actions not yet drawn",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": "actors/yosef_coat.webp",
+          "identityReference": "yosef:coat",
+          "priority": "core",
+          "notes": "A1 actually contains plain frames #9 and #10. Reuse them for planted scenic shots or as costume reference; do not claim a real walk, lowering or merchant handoff action from them. New dedicated renderer mapping is required.",
+          "beatSelectors": [
+            "9:3:egypt",
+            "9:3:sale",
+            "9:3:stripped-and-cast"
+          ],
+          "demandActions": [
+            "distant-travel",
+            "idle",
+            "lowered-out-of-view"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "distant-travel",
+            "idle",
+            "lowered-out-of-view"
+          ],
+          "a1TextureSHA256": "a9673e4d3b47b8e667d0782325c4c6f0712bfc1de9d96556dc33d9209526de46",
+          "existingA1Frames": [
+            "pasture-idle",
+            "pasture-speak"
+          ]
+        },
+        "egypt-household": {
+          "id": "yosef:egypt-household",
+          "label": "Yosef in unornamented household-servant attire",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "yosef:coat",
+          "priority": "core",
+          "notes": "A5 and A6 household; separate modest removable outer textile layer where required; keep face/hair unchanged.",
+          "beatSelectors": [
+            "9:5:arrival",
+            "9:5:responsibility",
+            "9:5:success",
+            "9:5:trust",
+            "9:6:daily-pressure",
+            "9:6:garment-escape",
+            "9:6:trust-refused"
+          ],
+          "demandActions": [
+            "attentive-gesture",
+            "idle",
+            "listen",
+            "refusal-gesture"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "attentive-gesture",
+            "idle",
+            "listen",
+            "refusal-gesture"
+          ]
+        },
+        "egypt-household-underlayer": {
+          "id": "yosef:egypt-household-underlayer",
+          "label": "Yosef fully clothed in underlying household tunic",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "yosef:egypt-household",
+          "priority": "core",
+          "notes": "A6 garment escape only; use same matching underlying base in household design to avoid unnecessary variant duplication; retained garment is NOT ketonet pasim.",
+          "beatSelectors": [
+            "9:6:garment-escape"
+          ],
+          "demandActions": [
+            "planted-cut",
+            "walk"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "planted-cut",
+            "walk"
+          ]
+        },
+        "egypt-prison": {
+          "id": "yosef:egypt-prison",
+          "label": "Yosef in modest prison-era simple clothes",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "yosef:egypt-household-underlayer",
+          "priority": "core",
+          "notes": "A6–7 continuity. Costume change not asserted by source; reuse compatible plain underlayer if visually suitable instead of inventing a uniform/shackles.",
+          "beatSelectors": [
+            "9:6:prison-trust",
+            "9:6:royal-prison",
+            "9:7:custody",
+            "9:7:faces",
+            "9:7:forgotten",
+            "9:7:remember-me"
+          ],
+          "demandActions": [
+            "attentive-gesture",
+            "gesture",
+            "idle",
+            "listen",
+            "question-gesture",
+            "quiet-idle",
+            "receive",
+            "sit",
+            "walk"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "attentive-gesture",
+            "gesture",
+            "idle",
+            "listen",
+            "question-gesture",
+            "quiet-idle",
+            "receive",
+            "sit",
+            "walk"
+          ]
+        }
+      }
+    },
+    "yaakov": {
+      "name": "Yaakov",
+      "readerId": "actor:yaakov",
+      "readerActorExists": true,
+      "notes": "",
+      "wardrobes": {
+        "standard": {
+          "id": "yaakov:standard",
+          "label": "Native Yaakov standard",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "yaakov",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/yaakov.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/yaakov/atlas.json",
+          "producedActions": [
+            "idle",
+            "walk",
+            "gesture",
+            "sit",
+            "sitGesture",
+            "sleep",
+            "rise"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/yaakov.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture",
+              "sit"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "beatSelectors": [
+            "9:2:journey",
+            "9:2:send",
+            "9:3:coat-as-evidence"
+          ],
+          "demandActions": [
+            "gesture",
+            "recognition",
+            "restrained-recoil"
+          ],
+          "genericExistingActionMatches": [
+            "gesture"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "recognition",
+            "restrained-recoil"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        },
+        "mourning": {
+          "id": "yaakov:mourning",
+          "label": "Yaakov mourning",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "yaakov:standard",
+          "priority": "core",
+          "notes": "A3 torn garment and sackcloth, same figure. Need dignified seated mourning pose; do not stage injury.",
+          "beatSelectors": [
+            "9:3:yaakov-mourns"
+          ],
+          "demandActions": [
+            "seated-mourning"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "seated-mourning"
+          ]
+        }
+      }
+    },
+    "yehudah": {
+      "name": "Yehudah",
+      "readerId": "actor:yehudah",
+      "readerActorExists": true,
+      "notes": "Use standard narrative variant, not lion-emblem symbolic tribe avatar.",
+      "wardrobes": {
+        "standard": {
+          "id": "yehudah:standard",
+          "label": "Native Yehudah standard",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "yehudah",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/yehudah.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/yehudah/atlas.json",
+          "producedActions": [
+            "walk",
+            "idle",
+            "gesture",
+            "seated",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/yehudah.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture",
+              "sit"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "beatSelectors": [
+            "9:3:yehudahs-proposal",
+            "9:4:admission",
+            "9:4:descent",
+            "9:4:enaim",
+            "9:4:pledges-remain",
+            "9:4:recognize",
+            "9:4:widowhood"
+          ],
+          "demandActions": [
+            "acknowledgment",
+            "gesture",
+            "idle",
+            "listen",
+            "recognition",
+            "walk"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "walk"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "acknowledgment",
+            "recognition"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "reuven": {
+      "name": "Reuven",
+      "readerId": "actor:reuven",
+      "readerActorExists": true,
+      "notes": "Named intervention and return in A2–3. Native tribe roster art may carry symbolic prop; prefer existing A1 neutral action sheet for narrative.",
+      "wardrobes": {
+        "standard": {
+          "id": "reuven:standard",
+          "label": "Reuven neutral narrative",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "reuven",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/reuven.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/reuven/atlas.json",
+          "producedActions": [
+            "walk",
+            "idle",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/reuven.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "beatSelectors": [
+            "9:2:intention",
+            "9:2:reuven",
+            "9:3:reuven-returns"
+          ],
+          "demandActions": [
+            "alarm",
+            "gesture",
+            "listen",
+            "open-palm-stop",
+            "point",
+            "walk"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "listen",
+            "walk"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "alarm",
+            "open-palm-stop",
+            "point"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        },
+        "garment-torn": {
+          "id": "reuven:garment-torn",
+          "label": "Reuven with torn garment",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "reuven:standard",
+          "priority": "optional",
+          "notes": "Optional special pose for 37:29; prefer narrator + dignified cut to empty pit if not visually feasible.",
+          "beatSelectors": [
+            "9:3:reuven-returns"
+          ],
+          "demandActions": [
+            "idle",
+            "restrained-distress"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "idle",
+            "restrained-distress"
+          ]
+        }
+      }
+    },
+    "shimon": {
+      "name": "Shimon",
+      "readerId": "actor:shimon",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "shimon:standard",
+          "label": "Shimon existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "shimon",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/shimon.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/shimon/atlas.json",
+          "producedActions": [
+            "walk",
+            "idle",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/shimon.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "levi": {
+      "name": "Levi",
+      "readerId": "actor:levi",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "levi:standard",
+          "label": "Levi existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "levi",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/levi.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/levi/atlas.json",
+          "producedActions": [
+            "walk-candidate",
+            "idle",
+            "gesture",
+            "seated",
+            "listening"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/levi.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ]
+        }
+      }
+    },
+    "dan": {
+      "name": "Dan",
+      "readerId": "actor:dan",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "dan:standard",
+          "label": "Dan existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "dan",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/dan.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/dan/atlas.json",
+          "producedActions": [
+            "walk-candidate",
+            "idle",
+            "gesture",
+            "seated",
+            "listening"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/dan.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ]
+        }
+      }
+    },
+    "naftali": {
+      "name": "Naftali",
+      "readerId": "actor:naftali",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "naftali:standard",
+          "label": "Naftali existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "naftali",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/naftali.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/naftali/atlas.json",
+          "producedActions": [
+            "idle",
+            "walk",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/naftali.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture",
+              "sit"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "gad": {
+      "name": "Gad",
+      "readerId": "actor:gad",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "gad:standard",
+          "label": "Gad existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "gad",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/gad.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/gad/atlas.json",
+          "producedActions": [
+            "walk-candidate",
+            "idle",
+            "gesture",
+            "seated",
+            "listening"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/gad.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ]
+        }
+      }
+    },
+    "asher": {
+      "name": "Asher",
+      "readerId": "actor:asher",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "asher:standard",
+          "label": "Asher existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "asher",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/asher.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/asher/atlas.json",
+          "producedActions": [
+            "walk-candidate",
+            "idle",
+            "gesture",
+            "seated",
+            "listening"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/asher.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ]
+        }
+      }
+    },
+    "yissachar": {
+      "name": "Yissachar",
+      "readerId": "actor:yissachar",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "yissachar:standard",
+          "label": "Yissachar existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "yissachar",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/yissachar.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/yissachar/atlas.json",
+          "producedActions": [
+            "idle",
+            "walk",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/yissachar.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "zevulun": {
+      "name": "Zevulun",
+      "readerId": "actor:zevulun",
+      "readerActorExists": true,
+      "notes": "Representative anonymous brother group members only; no named assignment of culpability. Prefer A1 neutral supplements; emblematic static native props not literal event objects.",
+      "wardrobes": {
+        "standard": {
+          "id": "zevulun:standard",
+          "label": "Zevulun existing narrative representation",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "zevulun",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/zevulun.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/zevulun/atlas.json",
+          "producedActions": [
+            "idle",
+            "walk",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": {
+            "atlas": "olam-vayeshev-cinematic/media/actors/zevulun.webp",
+            "actions": [
+              "idle",
+              "listen",
+              "gesture"
+            ]
+          },
+          "identityReference": null,
+          "priority": "core",
+          "notes": "",
+          "representativeGroupDemand": true,
+          "beatSelectors": [
+            "9:2:distance",
+            "9:2:dotan",
+            "9:2:intention",
+            "9:2:plot",
+            "9:2:reuven",
+            "9:2:send",
+            "9:3:caravan",
+            "9:3:coat-as-evidence",
+            "9:3:reuven-returns",
+            "9:3:stripped-and-cast",
+            "9:3:yehudahs-proposal"
+          ],
+          "demandActions": [
+            "gesture",
+            "idle",
+            "listen",
+            "notice",
+            "sit",
+            "subdued-gesture"
+          ],
+          "genericExistingActionMatches": [
+            "gesture",
+            "idle",
+            "listen",
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "notice",
+            "subdued-gesture"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "field-man": {
+      "name": "Unidentified man in the field",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Genesis 37:15–17; unnamed source character, no angel identification or halo.",
+      "wardrobes": {
+        "plain": {
+          "id": "field-man:plain",
+          "label": "Simple adult traveler",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "Question and direction gesture; not a substituted native sage or patriarch.",
+          "beatSelectors": [
+            "9:2:dotan",
+            "9:2:lost"
+          ],
+          "demandActions": [
+            "gesture",
+            "listen",
+            "point-direction",
+            "walk"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "gesture",
+            "listen",
+            "point-direction",
+            "walk"
+          ]
+        }
+      }
+    },
+    "potiphar": {
+      "name": "Potiphar",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Named officer of Pharaoh in 37:36/39:1; not Pharaoh, not native art, no exact office extension or foreign military stereotype.",
+      "wardrobes": {
+        "egypt-official": {
+          "id": "potiphar:egypt-official",
+          "label": "Egyptian household master",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "Shared A3 arrival, A5 stewardship and A6 hearing accusation. Distinct actual character design needed; no royal regalia.",
+          "beatSelectors": [
+            "9:3:egypt",
+            "9:5:arrival",
+            "9:5:responsibility",
+            "9:5:success",
+            "9:5:trust",
+            "9:6:master-hears"
+          ],
+          "demandActions": [
+            "gesture-indicate-estate",
+            "idle",
+            "listen",
+            "observe",
+            "receive",
+            "restrained-displeasure",
+            "sit"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "gesture-indicate-estate",
+            "idle",
+            "listen",
+            "observe",
+            "receive",
+            "restrained-displeasure",
+            "sit"
+          ]
+        }
+      }
+    },
+    "potiphar-wife": {
+      "name": "Potiphar’s unnamed wife",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "No script name supplied. Preserve dignified fully clothed design; no sexualized staging or caricature.",
+      "wardrobes": {
+        "household": {
+          "id": "potiphar-wife:household",
+          "label": "Distinct Egyptian household adult",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A6 pressure/refusal, garment retained, accusation. Neutral gesture and listening; no touching bodies.",
+          "beatSelectors": [
+            "9:6:daily-pressure",
+            "9:6:false-household-account",
+            "9:6:garment-escape",
+            "9:6:master-hears",
+            "9:6:trust-refused"
+          ],
+          "demandActions": [
+            "gesture",
+            "ordinary-gesture",
+            "ordinary-open-hand",
+            "retain-separate-garment",
+            "show-garment"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "gesture",
+            "ordinary-gesture",
+            "ordinary-open-hand",
+            "retain-separate-garment",
+            "show-garment"
+          ]
+        }
+      }
+    },
+    "prison-warden": {
+      "name": "Prison warden",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Genesis 39:21–23 officer, distinct from Potiphar/captain and Pharaoh.",
+      "wardrobes": {
+        "office": {
+          "id": "prison-warden:office",
+          "label": "Plain prison official",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A6 receiving Yosef, entrusting oversight; no weapon or invented uniform.",
+          "beatSelectors": [
+            "9:6:prison-trust",
+            "9:6:royal-prison"
+          ],
+          "demandActions": [
+            "gesture",
+            "receive"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "gesture",
+            "receive"
+          ]
+        }
+      }
+    },
+    "captain-of-guard": {
+      "name": "Captain of the guard (office in Genesis 40:4)",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Narrator references the office, not explicitly named in 40:4. Potiphar is described with this title elsewhere; do not explicitly identify or add another named man in A7.",
+      "wardrobes": {
+        "office": {
+          "id": "captain-of-guard:office",
+          "label": "Offscreen assignment only",
+          "assetKind": "offscreen-role",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "narration-only",
+          "notes": "No new cast sheet required if office assignment conveyed by narration.",
+          "beatSelectors": [
+            "9:7:custody"
+          ],
+          "demandActions": [],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": []
+        }
+      }
+    },
+    "chief-cupbearer": {
+      "name": "Chief cupbearer",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Named by office, not personal name; distinguish from baker, warden and king.",
+      "wardrobes": {
+        "court-prison": {
+          "id": "chief-cupbearer:court-prison",
+          "label": "Cupbearer, prison and return to office",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A7 continuity; same person in prison and restoration. A court garment overlay optional only if useful; no asserted uniform. Cup handling action and dream role.",
+          "beatSelectors": [
+            "9:7:birthday",
+            "9:7:custody",
+            "9:7:faces",
+            "9:7:remember-me",
+            "9:7:vine"
+          ],
+          "demandActions": [
+            "dream-cup-offer",
+            "idle",
+            "listen",
+            "offer-cup",
+            "troubled-idle"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "dream-cup-offer",
+            "idle",
+            "listen",
+            "offer-cup",
+            "troubled-idle"
+          ]
+        }
+      }
+    },
+    "chief-baker": {
+      "name": "Chief baker",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Named by office, not personal name; no invented crime, no graphic death.",
+      "wardrobes": {
+        "court-prison": {
+          "id": "chief-baker:court-prison",
+          "label": "Baker, prison and dream",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A7 attentive/troubled, symbolic dream baskets; keep execution offscreen.",
+          "beatSelectors": [
+            "9:7:baskets",
+            "9:7:custody",
+            "9:7:faces"
+          ],
+          "demandActions": [
+            "dream-baskets",
+            "idle",
+            "listen",
+            "troubled-idle"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "dream-baskets",
+            "idle",
+            "listen",
+            "troubled-idle"
+          ]
+        }
+      }
+    },
+    "pharaoh-patriarchal-egypt": {
+      "name": "Pharaoh during Yosef’s story",
+      "readerId": "actor:pharaoh",
+      "readerActorExists": true,
+      "notes": "This is the Genesis dramatic persona, distinct from later Exodus Pharaoh. Shared generic native royal artwork may be reused theatrically, not a verified portrait or claim of identical historical individual.",
+      "wardrobes": {
+        "royal": {
+          "id": "pharaoh-patriarchal-egypt:royal",
+          "label": "Native Pharaoh royal design",
+          "assetKind": "individual",
+          "availability": "native-static-and-produced-provisional-sheet",
+          "nativeVariant": "pharaoh",
+          "nativeStaticUrl": "https://ani-mamin.base44.app/olam-katan/assets/cast/pharaoh.png",
+          "producedSheet": "olam-sprite-production/dist/production/atlases/pharaoh/atlas.json",
+          "producedActions": [
+            "walk",
+            "idle",
+            "gesture",
+            "sit",
+            "listen"
+          ],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "Only A7 dream explicitly framed and royal birthday. No Potiphar substitution.",
+          "beatSelectors": [
+            "9:7:birthday",
+            "9:7:vine"
+          ],
+          "demandActions": [
+            "dream-hand-receive",
+            "receive-cup",
+            "sit"
+          ],
+          "genericExistingActionMatches": [
+            "sit"
+          ],
+          "needsPoseOrStoryboardDecision": [
+            "dream-hand-receive",
+            "receive-cup"
+          ],
+          "motionStatus": "provisional action sheet; no runtime gait release claim"
+        }
+      }
+    },
+    "tamar": {
+      "name": "Tamar",
+      "readerId": "actor:tamar",
+      "readerActorExists": true,
+      "notes": "Reader actor exists; genuinely distinct native stage artwork does not. Same identity across widow/veil; do not substitute Rachel/Rivkah or other existing women.",
+      "wardrobes": {
+        "adult": {
+          "id": "tamar:adult",
+          "label": "Modest adult Tamar base",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "core",
+          "notes": "A4 marriage/family and aftermath; exact face or dress not specified.",
+          "beatSelectors": [
+            "9:4:descent"
+          ],
+          "demandActions": [
+            "idle"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "idle"
+          ]
+        },
+        "widow": {
+          "id": "tamar:widow",
+          "label": "Modest widow garments",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "tamar:adult",
+          "priority": "core",
+          "notes": "A4 widowhood and after returning from Enaim; same underlying face/body.",
+          "beatSelectors": [
+            "9:4:admission",
+            "9:4:pledges-remain",
+            "9:4:recognize",
+            "9:4:twins",
+            "9:4:widowhood"
+          ],
+          "demandActions": [
+            "dignified-idle",
+            "idle",
+            "send-token",
+            "sit",
+            "walk"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "dignified-idle",
+            "idle",
+            "send-token",
+            "sit",
+            "walk"
+          ]
+        },
+        "veiled": {
+          "id": "tamar:veiled",
+          "label": "Face-covered seated roadside variant",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": "tamar:widow",
+          "priority": "core",
+          "notes": "A4 Enaim; maintain dignity and visible garment exchange only. Explicitly concealed face.",
+          "beatSelectors": [
+            "9:4:enaim"
+          ],
+          "demandActions": [
+            "exchange-object",
+            "sit"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "exchange-object",
+            "sit"
+          ]
+        }
+      }
+    },
+    "hirah": {
+      "name": "Hirah the Adullamite",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Named companion and messenger for kid; distinct from anonymous field man.",
+      "wardrobes": {
+        "plain": {
+          "id": "hirah:plain",
+          "label": "Adult companion in Canaan",
+          "assetKind": "individual",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "minimal",
+          "notes": "May be simple distance/silhouette travel and goat-search pose; omit if narration-only rather than forge an existing identity.",
+          "beatSelectors": [
+            "9:4:descent",
+            "9:4:enaim",
+            "9:4:pledges-remain"
+          ],
+          "demandActions": [
+            "distant-idle",
+            "idle",
+            "search",
+            "walk"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "distant-idle",
+            "idle",
+            "search",
+            "walk"
+          ]
+        }
+      }
+    },
+    "wife-of-yehudah": {
+      "name": "Unnamed daughter of Shua, Yehudah’s wife",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Do not give personal name or imply identity beyond source.",
+      "wardrobes": {
+        "family": {
+          "id": "wife-of-yehudah:family",
+          "label": "Family portrait silhouette only",
+          "assetKind": "family-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "A4 family establishment optional; death offscreen.",
+          "beatSelectors": [
+            "9:4:descent"
+          ],
+          "demandActions": [
+            "portrait"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "portrait"
+          ]
+        }
+      }
+    },
+    "er": {
+      "name": "Er",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Distinct sons; no precise ages/appearance asserted. Do not animate sexual acts or death.",
+      "wardrobes": {
+        "family": {
+          "id": "er:family",
+          "label": "Family-position portrait or neutral silhouette",
+          "assetKind": "family-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "A4 present by name, then absence for Er/Onan; Shelah grows up via narration, no unneeded adult walk sheet.",
+          "beatSelectors": [
+            "9:4:descent",
+            "9:4:widowhood"
+          ],
+          "demandActions": [
+            "portrait",
+            "portrait-absence"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "portrait",
+            "portrait-absence"
+          ]
+        }
+      }
+    },
+    "onan": {
+      "name": "Onan",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Distinct sons; no precise ages/appearance asserted. Do not animate sexual acts or death.",
+      "wardrobes": {
+        "family": {
+          "id": "onan:family",
+          "label": "Family-position portrait or neutral silhouette",
+          "assetKind": "family-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "A4 present by name, then absence for Er/Onan; Shelah grows up via narration, no unneeded adult walk sheet.",
+          "beatSelectors": [
+            "9:4:descent",
+            "9:4:widowhood"
+          ],
+          "demandActions": [
+            "portrait",
+            "portrait-absence"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "portrait",
+            "portrait-absence"
+          ]
+        }
+      }
+    },
+    "shelah": {
+      "name": "Shelah",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Distinct sons; no precise ages/appearance asserted. Do not animate sexual acts or death.",
+      "wardrobes": {
+        "family": {
+          "id": "shelah:family",
+          "label": "Family-position portrait or neutral silhouette",
+          "assetKind": "family-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "A4 present by name, then absence for Er/Onan; Shelah grows up via narration, no unneeded adult walk sheet.",
+          "beatSelectors": [
+            "9:4:descent",
+            "9:4:widowhood"
+          ],
+          "demandActions": [
+            "portrait"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "portrait"
+          ]
+        }
+      }
+    },
+    "peretz": {
+      "name": "Peretz",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Infant twin; not an adult actor sheet.",
+      "wardrobes": {
+        "swaddle": {
+          "id": "peretz:swaddle",
+          "label": "Distinct closed infant swaddle symbol",
+          "assetKind": "prop-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "Unmarked, first born",
+          "beatSelectors": [
+            "9:4:twins"
+          ],
+          "demandActions": [
+            "reveal"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "reveal"
+          ]
+        }
+      }
+    },
+    "zerach": {
+      "name": "Zerach",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Infant twin; not an adult actor sheet.",
+      "wardrobes": {
+        "swaddle": {
+          "id": "zerach:swaddle",
+          "label": "Distinct closed infant swaddle symbol",
+          "assetKind": "prop-vignette",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "symbolic-only",
+          "notes": "Crimson thread only on Zerach, follows Peretz; no birth anatomy",
+          "beatSelectors": [
+            "9:4:twins"
+          ],
+          "demandActions": [
+            "reveal-after"
+          ],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": [
+            "reveal-after"
+          ]
+        }
+      }
+    },
+    "unnamed-messenger": {
+      "name": "Unnamed messenger",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Tamar sends tokens; object-centered cut avoids an unnecessary actor.",
+      "wardrobes": {
+        "offscreen": {
+          "id": "unnamed-messenger:offscreen",
+          "label": "Offscreen/narration only",
+          "assetKind": "offscreen-role",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "narration-only",
+          "notes": "Tamar sends tokens; object-centered cut avoids an unnecessary actor.",
+          "beatSelectors": [
+            "9:4:recognize"
+          ],
+          "demandActions": [],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": []
+        }
+      }
+    },
+    "unnamed-midwife": {
+      "name": "Unnamed midwife",
+      "readerId": null,
+      "readerActorExists": false,
+      "notes": "Crimson thread narrated, no childbirth depiction; actor not required.",
+      "wardrobes": {
+        "offscreen": {
+          "id": "unnamed-midwife:offscreen",
+          "label": "Offscreen/narration only",
+          "assetKind": "offscreen-role",
+          "availability": "new-design-or-wardrobe-needed",
+          "nativeVariant": null,
+          "nativeStaticUrl": null,
+          "producedSheet": null,
+          "producedActions": [],
+          "a1CinematicSheet": null,
+          "identityReference": null,
+          "priority": "narration-only",
+          "notes": "Crimson thread narrated, no childbirth depiction; actor not required.",
+          "beatSelectors": [
+            "9:4:twins"
+          ],
+          "demandActions": [],
+          "genericExistingActionMatches": [],
+          "needsPoseOrStoryboardDecision": []
+        }
+      }
+    }
+  },
+  "collectives": {
+    "brothers-shepherds": {
+      "id": "group:brothers-shepherds",
+      "sourceAliases": [
+        "brothers",
+        "brothers (representative native shepherd group; no Binyamin, no speaker attribution)",
+        "brothers (native representative group)",
+        "brothers (illustrative subset, not identified attackers)",
+        "brothers (group only; do not choose an alleged individual instigator)"
+      ],
+      "reuse": "A1 native-style neutral acting sheets",
+      "memberWardrobes": [
+        "reuven:standard",
+        "shimon:standard",
+        "levi:standard",
+        "yehudah:standard",
+        "dan:standard",
+        "naftali:standard",
+        "gad:standard",
+        "asher:standard",
+        "yissachar:standard",
+        "zevulun:standard"
+      ],
+      "availability": "reusable-representative-group",
+      "notes": "Source scene subset only; no Yosef or Binyamin among plotting shepherds. No particular brother selected as unidentified assailant/instigator. Separate Reuven/Yehudah named actor only where verses specify.",
+      "beatSelectors": [
+        "9:2:distance",
+        "9:2:dotan",
+        "9:2:intention",
+        "9:2:plot",
+        "9:2:reuven",
+        "9:2:send",
+        "9:3:caravan",
+        "9:3:coat-as-evidence",
+        "9:3:reuven-returns",
+        "9:3:stripped-and-cast",
+        "9:3:yehudahs-proposal"
+      ],
+      "demandActions": [
+        "gesture",
+        "idle",
+        "listen",
+        "notice",
+        "sit",
+        "subdued-gesture"
+      ]
+    },
+    "ishmaelite-caravan": {
+      "id": "group:ishmaelite-caravan",
+      "sourceAliases": [
+        "Yishmaelite caravan travellers (unnamed)",
+        "unnamed Yishmaelite caravan",
+        "ishmaelites_group"
+      ],
+      "availability": "new-neutral-group-or-distant-silhouettes",
+      "notes": "A3 and A5 shared caravan identity, no named members; camels available as produced provisional prop sheet. Distinguish from Midianite group where text distinguishes; do not fix disputed transaction grammar.",
+      "beatSelectors": [
+        "9:3:caravan",
+        "9:3:sale",
+        "9:5:arrival"
+      ],
+      "demandActions": [
+        "distant-idle",
+        "distant-travel"
+      ]
+    },
+    "midianite-traders": {
+      "id": "group:midianite-traders",
+      "sourceAliases": [
+        "unnamed passing Midianite traders"
+      ],
+      "availability": "new-neutral-group-or-distant-silhouettes",
+      "notes": "Unidentified passing traders, not specific perpetrators; if ambiguity better show only symbolized transaction.",
+      "beatSelectors": [
+        "9:3:sale"
+      ],
+      "demandActions": [
+        "distant-idle"
+      ]
+    },
+    "yaakov-family": {
+      "id": "group:yaakov-family",
+      "sourceAliases": [
+        "sons and daughters (unnamed family group)"
+      ],
+      "availability": "generic-silhouette-or-available-actors-unattributed",
+      "notes": "A3 attempts to console; avoid naming daughters or inferring Dinah identity from her availability.",
+      "beatSelectors": [
+        "9:3:yaakov-mourns"
+      ],
+      "demandActions": [
+        "console",
+        "listen"
+      ]
+    },
+    "household-members": {
+      "id": "group:household-members",
+      "sourceAliases": [
+        "household-members"
+      ],
+      "availability": "new-neutral-crowd-or-offscreen",
+      "notes": "A6 hear wife’s false account; do not depict alleged event or assign individual identity.",
+      "beatSelectors": [
+        "9:6:false-household-account"
+      ],
+      "demandActions": [
+        "listen"
+      ]
+    },
+    "prisoners-neutral": {
+      "id": "group:prisoners-neutral",
+      "sourceAliases": [
+        "prisoners-neutral-crowd"
+      ],
+      "availability": "new-neutral-silhouettes-or-few-background-actors",
+      "notes": "A6 prisoner group not A7 named officials yet.",
+      "beatSelectors": [
+        "9:6:prison-trust"
+      ],
+      "demandActions": [
+        "idle",
+        "listen"
+      ]
+    }
+  },
+  "beats": [
+    {
+      "selector": "9:2:send",
+      "aliyah": 2,
+      "beatId": "send",
+      "refs": "Genesis 37:12–13",
+      "sourceCast": [
+        "brothers (representative native shepherd group; no Binyamin, no speaker attribution)",
+        "yaakov",
+        "yosef_coat"
+      ],
+      "demands": [
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle",
+            "listen"
+          ],
+          "priority": "background",
+          "note": ""
+        },
+        {
+          "id": "yaakov:standard",
+          "actions": [
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "gesture",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "brothers (representative native shepherd group; no Binyamin, no speaker attribution)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        },
+        {
+          "sourceAlias": "yaakov",
+          "canonicalIds": [
+            "yaakov:standard"
+          ]
+        },
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:journey",
+      "aliyah": 2,
+      "beatId": "journey",
+      "refs": "Genesis 37:14",
+      "sourceCast": [
+        "yaakov",
+        "yosef_coat"
+      ],
+      "demands": [
+        {
+          "id": "yaakov:standard",
+          "actions": [
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "walk",
+            "planted-cut"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yaakov",
+          "canonicalIds": [
+            "yaakov:standard"
+          ]
+        },
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:lost",
+      "aliyah": 2,
+      "beatId": "lost",
+      "refs": "Genesis 37:15–16",
+      "sourceCast": [
+        "yosef_coat",
+        "field-man (required, unidentified human)"
+      ],
+      "demands": [
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "idle",
+            "gesture",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "field-man:plain",
+          "actions": [
+            "gesture",
+            "listen",
+            "walk"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        },
+        {
+          "sourceAlias": "field-man (required, unidentified human)",
+          "canonicalIds": [
+            "field-man:plain"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:dotan",
+      "aliyah": 2,
+      "beatId": "dotan",
+      "refs": "Genesis 37:17",
+      "sourceCast": [
+        "field-man",
+        "yosef_coat",
+        "brothers (native representative group)"
+      ],
+      "demands": [
+        {
+          "id": "field-man:plain",
+          "actions": [
+            "point-direction"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "walk",
+            "planted-cut"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle"
+          ],
+          "priority": "background",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "field-man",
+          "canonicalIds": [
+            "field-man:plain"
+          ]
+        },
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        },
+        {
+          "sourceAlias": "brothers (native representative group)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:distance",
+      "aliyah": 2,
+      "beatId": "distance",
+      "refs": "Genesis 37:18–19",
+      "sourceCast": [
+        "yosef_coat",
+        "brothers (anonymous representative native group; Reuven may be visible but not an attributed plot speaker)"
+      ],
+      "demands": [
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "distant-idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "notice",
+            "subdued-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        },
+        {
+          "sourceAlias": "brothers (anonymous representative native group; Reuven may be visible but not an attributed plot speaker)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:plot",
+      "aliyah": 2,
+      "beatId": "plot",
+      "refs": "Genesis 37:20",
+      "sourceCast": [
+        "brothers (group only; do not choose an alleged individual instigator)"
+      ],
+      "demands": [
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "gesture",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "brothers (group only; do not choose an alleged individual instigator)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:reuven",
+      "aliyah": 2,
+      "beatId": "reuven",
+      "refs": "Genesis 37:21",
+      "sourceCast": [
+        "reuven",
+        "brothers (representative group)"
+      ],
+      "demands": [
+        {
+          "id": "reuven:standard",
+          "actions": [
+            "open-palm-stop",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "reuven",
+          "canonicalIds": [
+            "reuven:standard"
+          ]
+        },
+        {
+          "sourceAlias": "brothers (representative group)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:2:intention",
+      "aliyah": 2,
+      "beatId": "intention",
+      "refs": "Genesis 37:22",
+      "sourceCast": [
+        "reuven",
+        "brothers (representative group)",
+        "yosef_coat (distant only)"
+      ],
+      "demands": [
+        {
+          "id": "reuven:standard",
+          "actions": [
+            "point",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle"
+          ],
+          "priority": "background",
+          "note": ""
+        },
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "distant-idle"
+          ],
+          "priority": "background",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "reuven",
+          "canonicalIds": [
+            "reuven:standard"
+          ]
+        },
+        {
+          "sourceAlias": "brothers (representative group)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        },
+        {
+          "sourceAlias": "yosef_coat (distant only)",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:stripped-and-cast",
+      "aliyah": 3,
+      "beatId": "stripped-and-cast",
+      "refs": "Genesis 37:23–24",
+      "sourceCast": [
+        "yosef_coat",
+        "yosef_plain (required costume for after removal)",
+        "brothers (illustrative subset, not identified attackers)"
+      ],
+      "demands": [
+        {
+          "id": "yosef:coat",
+          "actions": [
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:plain-canaan",
+          "actions": [
+            "idle",
+            "lowered-out-of-view"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle"
+          ],
+          "priority": "background",
+          "note": "No assault reenactment"
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_coat",
+          "canonicalIds": [
+            "yosef:coat"
+          ]
+        },
+        {
+          "sourceAlias": "yosef_plain (required costume for after removal)",
+          "canonicalIds": [
+            "yosef:plain-canaan"
+          ]
+        },
+        {
+          "sourceAlias": "brothers (illustrative subset, not identified attackers)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:caravan",
+      "aliyah": 3,
+      "beatId": "caravan",
+      "refs": "Genesis 37:25",
+      "sourceCast": [
+        "brothers (illustrative seated group)",
+        "Yishmaelite caravan travellers (unnamed)"
+      ],
+      "demands": [
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "sit",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:ishmaelite-caravan",
+          "actions": [
+            "distant-travel"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "brothers (illustrative seated group)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        },
+        {
+          "sourceAlias": "Yishmaelite caravan travellers (unnamed)",
+          "canonicalIds": [
+            "group:ishmaelite-caravan"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:yehudahs-proposal",
+      "aliyah": 3,
+      "beatId": "yehudahs-proposal",
+      "refs": "Genesis 37:26–27",
+      "sourceCast": [
+        "yehudah",
+        "brothers"
+      ],
+      "demands": [
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yehudah",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "brothers",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:sale",
+      "aliyah": 3,
+      "beatId": "sale",
+      "refs": "Genesis 37:28",
+      "sourceCast": [
+        "yosef_plain",
+        "unnamed passing Midianite traders",
+        "unnamed Yishmaelite caravan"
+      ],
+      "demands": [
+        {
+          "id": "yosef:plain-canaan",
+          "actions": [
+            "idle",
+            "distant-travel"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:midianite-traders",
+          "actions": [
+            "distant-idle"
+          ],
+          "priority": "optional",
+          "note": ""
+        },
+        {
+          "id": "group:ishmaelite-caravan",
+          "actions": [
+            "distant-travel"
+          ],
+          "priority": "optional",
+          "note": "Transaction by tokens and cuts, no named human seller"
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_plain",
+          "canonicalIds": [
+            "yosef:plain-canaan"
+          ]
+        },
+        {
+          "sourceAlias": "unnamed passing Midianite traders",
+          "canonicalIds": [
+            "group:midianite-traders"
+          ]
+        },
+        {
+          "sourceAlias": "unnamed Yishmaelite caravan",
+          "canonicalIds": [
+            "group:ishmaelite-caravan"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:reuven-returns",
+      "aliyah": 3,
+      "beatId": "reuven-returns",
+      "refs": "Genesis 37:29–30",
+      "sourceCast": [
+        "reuven",
+        "brothers"
+      ],
+      "demands": [
+        {
+          "id": "reuven:standard",
+          "actions": [
+            "walk",
+            "alarm",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "reuven:garment-torn",
+          "actions": [
+            "idle",
+            "restrained-distress"
+          ],
+          "priority": "optional",
+          "note": ""
+        },
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "reuven",
+          "canonicalIds": [
+            "reuven:standard",
+            "reuven:garment-torn"
+          ]
+        },
+        {
+          "sourceAlias": "brothers",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:coat-as-evidence",
+      "aliyah": 3,
+      "beatId": "coat-as-evidence",
+      "refs": "Genesis 37:31–33",
+      "sourceCast": [
+        "brothers (unnamed as individuals in presentation)",
+        "yaakov"
+      ],
+      "demands": [
+        {
+          "id": "group:brothers-shepherds",
+          "actions": [
+            "idle"
+          ],
+          "priority": "background",
+          "note": ""
+        },
+        {
+          "id": "yaakov:standard",
+          "actions": [
+            "recognition",
+            "restrained-recoil"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "brothers (unnamed as individuals in presentation)",
+          "canonicalIds": [
+            "group:brothers-shepherds"
+          ]
+        },
+        {
+          "sourceAlias": "yaakov",
+          "canonicalIds": [
+            "yaakov:standard"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:yaakov-mourns",
+      "aliyah": 3,
+      "beatId": "yaakov-mourns",
+      "refs": "Genesis 37:34–35",
+      "sourceCast": [
+        "yaakov_mourning (required pose/garment)",
+        "sons and daughters (unnamed family group)"
+      ],
+      "demands": [
+        {
+          "id": "yaakov:mourning",
+          "actions": [
+            "seated-mourning"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:yaakov-family",
+          "actions": [
+            "listen",
+            "console"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yaakov_mourning (required pose/garment)",
+          "canonicalIds": [
+            "yaakov:mourning"
+          ]
+        },
+        {
+          "sourceAlias": "sons and daughters (unnamed family group)",
+          "canonicalIds": [
+            "group:yaakov-family"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:3:egypt",
+      "aliyah": 3,
+      "beatId": "egypt",
+      "refs": "Genesis 37:36",
+      "sourceCast": [
+        "yosef_plain",
+        "potiphar (new distinct official design)"
+      ],
+      "demands": [
+        {
+          "id": "yosef:plain-canaan",
+          "actions": [
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "idle",
+            "receive"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_plain",
+          "canonicalIds": [
+            "yosef:plain-canaan"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar (new distinct official design)",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:descent",
+      "aliyah": 4,
+      "beatId": "descent",
+      "refs": "Genesis 38:1–6",
+      "sourceCast": [
+        "Yehudah (existing native standard character, not symbolic tribe variant)",
+        "Hirah (new provisional design)",
+        "Yehudah’s unnamed wife, daughter of Shua (new provisional design if shown)",
+        "Er, Onan and Shelah (distinct symbolic family portraits; new)",
+        "Tamar (new provisional adult design)"
+      ],
+      "demands": [
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "idle",
+            "walk"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "hirah:plain",
+          "actions": [
+            "idle"
+          ],
+          "priority": "optional",
+          "note": ""
+        },
+        {
+          "id": "wife-of-yehudah:family",
+          "actions": [
+            "portrait"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "er:family",
+          "actions": [
+            "portrait"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "onan:family",
+          "actions": [
+            "portrait"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "shelah:family",
+          "actions": [
+            "portrait"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "tamar:adult",
+          "actions": [
+            "idle"
+          ],
+          "priority": "optional",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Yehudah (existing native standard character, not symbolic tribe variant)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "Hirah (new provisional design)",
+          "canonicalIds": [
+            "hirah:plain"
+          ]
+        },
+        {
+          "sourceAlias": "Yehudah’s unnamed wife, daughter of Shua (new provisional design if shown)",
+          "canonicalIds": [
+            "wife-of-yehudah:family"
+          ]
+        },
+        {
+          "sourceAlias": "Er, Onan and Shelah (distinct symbolic family portraits; new)",
+          "canonicalIds": [
+            "er:family",
+            "onan:family",
+            "shelah:family"
+          ]
+        },
+        {
+          "sourceAlias": "Tamar (new provisional adult design)",
+          "canonicalIds": [
+            "tamar:adult"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:widowhood",
+      "aliyah": 4,
+      "beatId": "widowhood",
+      "refs": "Genesis 38:7–11",
+      "sourceCast": [
+        "Yehudah (existing)",
+        "Er and Onan (new provisional adult presentations)",
+        "Tamar (new widow clothing)",
+        "Shelah (distinct new depiction, age progression only by narration)"
+      ],
+      "demands": [
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "gesture",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "er:family",
+          "actions": [
+            "portrait-absence"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "onan:family",
+          "actions": [
+            "portrait-absence"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "tamar:widow",
+          "actions": [
+            "idle",
+            "walk"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "shelah:family",
+          "actions": [
+            "portrait"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Yehudah (existing)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "Er and Onan (new provisional adult presentations)",
+          "canonicalIds": [
+            "er:family",
+            "onan:family"
+          ]
+        },
+        {
+          "sourceAlias": "Tamar (new widow clothing)",
+          "canonicalIds": [
+            "tamar:widow"
+          ]
+        },
+        {
+          "sourceAlias": "Shelah (distinct new depiction, age progression only by narration)",
+          "canonicalIds": [
+            "shelah:family"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:enaim",
+      "aliyah": 4,
+      "beatId": "enaim",
+      "refs": "Genesis 38:12–18",
+      "sourceCast": [
+        "Yehudah (existing)",
+        "Hirah (new, optional at road establishing beat)",
+        "Tamar (new variant: modest face-covering veil, same underlying character)"
+      ],
+      "demands": [
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "walk",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "hirah:plain",
+          "actions": [
+            "distant-idle"
+          ],
+          "priority": "optional",
+          "note": ""
+        },
+        {
+          "id": "tamar:veiled",
+          "actions": [
+            "sit",
+            "exchange-object"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Yehudah (existing)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "Hirah (new, optional at road establishing beat)",
+          "canonicalIds": [
+            "hirah:plain"
+          ]
+        },
+        {
+          "sourceAlias": "Tamar (new variant: modest face-covering veil, same underlying character)",
+          "canonicalIds": [
+            "tamar:veiled"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:pledges-remain",
+      "aliyah": 4,
+      "beatId": "pledges-remain",
+      "refs": "Genesis 38:19–23",
+      "sourceCast": [
+        "Tamar (widow clothing restored)",
+        "Hirah (new)",
+        "Yehudah (existing)"
+      ],
+      "demands": [
+        {
+          "id": "tamar:widow",
+          "actions": [
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "hirah:plain",
+          "actions": [
+            "walk",
+            "search"
+          ],
+          "priority": "minimal",
+          "note": ""
+        },
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "listen",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Tamar (widow clothing restored)",
+          "canonicalIds": [
+            "tamar:widow"
+          ]
+        },
+        {
+          "sourceAlias": "Hirah (new)",
+          "canonicalIds": [
+            "hirah:plain"
+          ]
+        },
+        {
+          "sourceAlias": "Yehudah (existing)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:recognize",
+      "aliyah": 4,
+      "beatId": "recognize",
+      "refs": "Genesis 38:24–25",
+      "sourceCast": [
+        "Tamar (widow garments)",
+        "Yehudah (existing)",
+        "unnamed messenger (new only if needed; recipient contact may be represented by objects)"
+      ],
+      "demands": [
+        {
+          "id": "tamar:widow",
+          "actions": [
+            "idle",
+            "send-token"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "recognition"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "unnamed-messenger:offscreen",
+          "actions": [],
+          "priority": "narration-only",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Tamar (widow garments)",
+          "canonicalIds": [
+            "tamar:widow"
+          ]
+        },
+        {
+          "sourceAlias": "Yehudah (existing)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "unnamed messenger (new only if needed; recipient contact may be represented by objects)",
+          "canonicalIds": [
+            "unnamed-messenger:offscreen"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:admission",
+      "aliyah": 4,
+      "beatId": "admission",
+      "refs": "Genesis 38:26",
+      "sourceCast": [
+        "Yehudah (existing, needs restrained recognition and acknowledgment pose)",
+        "Tamar (new, no triumph or humiliation gesture)"
+      ],
+      "demands": [
+        {
+          "id": "yehudah:standard",
+          "actions": [
+            "recognition",
+            "acknowledgment"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "tamar:widow",
+          "actions": [
+            "dignified-idle"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Yehudah (existing, needs restrained recognition and acknowledgment pose)",
+          "canonicalIds": [
+            "yehudah:standard"
+          ]
+        },
+        {
+          "sourceAlias": "Tamar (new, no triumph or humiliation gesture)",
+          "canonicalIds": [
+            "tamar:widow"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:4:twins",
+      "aliyah": 4,
+      "beatId": "twins",
+      "refs": "Genesis 38:27–30",
+      "sourceCast": [
+        "Tamar (new, optional seated)",
+        "Peretz (new symbolic infant swaddle)",
+        "Zerach (new separate symbolic infant swaddle)",
+        "unnamed midwife (not required as actor)"
+      ],
+      "demands": [
+        {
+          "id": "tamar:widow",
+          "actions": [
+            "sit"
+          ],
+          "priority": "optional",
+          "note": ""
+        },
+        {
+          "id": "peretz:swaddle",
+          "actions": [
+            "reveal"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "zerach:swaddle",
+          "actions": [
+            "reveal-after"
+          ],
+          "priority": "symbolic",
+          "note": ""
+        },
+        {
+          "id": "unnamed-midwife:offscreen",
+          "actions": [],
+          "priority": "narration-only",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "Tamar (new, optional seated)",
+          "canonicalIds": [
+            "tamar:widow"
+          ]
+        },
+        {
+          "sourceAlias": "Peretz (new symbolic infant swaddle)",
+          "canonicalIds": [
+            "peretz:swaddle"
+          ]
+        },
+        {
+          "sourceAlias": "Zerach (new separate symbolic infant swaddle)",
+          "canonicalIds": [
+            "zerach:swaddle"
+          ]
+        },
+        {
+          "sourceAlias": "unnamed midwife (not required as actor)",
+          "canonicalIds": [
+            "unnamed-midwife:offscreen"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:5:arrival",
+      "aliyah": 5,
+      "beatId": "arrival",
+      "refs": "Genesis 39:1",
+      "sourceCast": [
+        {
+          "id": "yosef_servant",
+          "availability": "New exact-identity young Yosef in simple unornamented household servant garment; neither coat nor viceroy."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Named character not found in native mobile actor atlases; new Egyptian official design needed; must not use Pharaoh or general Egyptian avatar as if verified Potiphar."
+        },
+        {
+          "id": "ishmaelites_group",
+          "availability": "Generic merchant figures needed; no individual names."
+        }
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "idle",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "receive",
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:ishmaelite-caravan",
+          "actions": [
+            "distant-idle"
+          ],
+          "priority": "background",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_servant",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        },
+        {
+          "sourceAlias": "ishmaelites_group",
+          "canonicalIds": [
+            "group:ishmaelite-caravan"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:5:success",
+      "aliyah": 5,
+      "beatId": "success",
+      "refs": "Genesis 39:2-3",
+      "sourceCast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant, as above."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style new actor."
+        }
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "idle",
+            "attentive-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "observe"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_servant",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:5:responsibility",
+      "aliyah": 5,
+      "beatId": "responsibility",
+      "refs": "Genesis 39:4-5",
+      "sourceCast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style actor."
+        }
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "gesture-indicate-estate"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_servant",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:5:trust",
+      "aliyah": 5,
+      "beatId": "trust",
+      "refs": "Genesis 39:6",
+      "sourceCast": [
+        {
+          "id": "yosef_servant",
+          "availability": "Needs servant variant."
+        },
+        {
+          "id": "potiphar",
+          "availability": "Needs native-style actor."
+        }
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "idle",
+            "attentive-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "sit",
+            "observe"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef_servant",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:trust-refused",
+      "aliyah": 6,
+      "beatId": "trust-refused",
+      "refs": "Genesis 39:7–9",
+      "sourceCast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "listen",
+            "refusal-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar-wife:household",
+          "actions": [
+            "ordinary-open-hand"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef-household",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar-wife",
+          "canonicalIds": [
+            "potiphar-wife:household"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:daily-pressure",
+      "aliyah": 6,
+      "beatId": "daily-pressure",
+      "refs": "Genesis 39:10–11",
+      "sourceCast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "idle",
+            "refusal-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar-wife:household",
+          "actions": [
+            "ordinary-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef-household",
+          "canonicalIds": [
+            "yosef:egypt-household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar-wife",
+          "canonicalIds": [
+            "potiphar-wife:household"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:garment-escape",
+      "aliyah": 6,
+      "beatId": "garment-escape",
+      "refs": "Genesis 39:12–13",
+      "sourceCast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-household",
+          "actions": [
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:egypt-household-underlayer",
+          "actions": [
+            "walk",
+            "planted-cut"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar-wife:household",
+          "actions": [
+            "retain-separate-garment"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef-household",
+          "canonicalIds": [
+            "yosef:egypt-household",
+            "yosef:egypt-household-underlayer"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar-wife",
+          "canonicalIds": [
+            "potiphar-wife:household"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:false-household-account",
+      "aliyah": 6,
+      "beatId": "false-household-account",
+      "refs": "Genesis 39:14–16",
+      "sourceCast": [
+        "potiphar-wife",
+        "household-members"
+      ],
+      "demands": [
+        {
+          "id": "potiphar-wife:household",
+          "actions": [
+            "show-garment",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:household-members",
+          "actions": [
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "potiphar-wife",
+          "canonicalIds": [
+            "potiphar-wife:household"
+          ]
+        },
+        {
+          "sourceAlias": "household-members",
+          "canonicalIds": [
+            "group:household-members"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:master-hears",
+      "aliyah": 6,
+      "beatId": "master-hears",
+      "refs": "Genesis 39:17–19",
+      "sourceCast": [
+        "potiphar-wife",
+        "potiphar"
+      ],
+      "demands": [
+        {
+          "id": "potiphar-wife:household",
+          "actions": [
+            "show-garment",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "potiphar:egypt-official",
+          "actions": [
+            "listen",
+            "restrained-displeasure"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "potiphar-wife",
+          "canonicalIds": [
+            "potiphar-wife:household"
+          ]
+        },
+        {
+          "sourceAlias": "potiphar",
+          "canonicalIds": [
+            "potiphar:egypt-official"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:royal-prison",
+      "aliyah": 6,
+      "beatId": "royal-prison",
+      "refs": "Genesis 39:20–21",
+      "sourceCast": [
+        "yosef-prison",
+        "prison-warden"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "idle",
+            "walk"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "prison-warden:office",
+          "actions": [
+            "receive",
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        },
+        {
+          "sourceAlias": "prison-warden",
+          "canonicalIds": [
+            "prison-warden:office"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:6:prison-trust",
+      "aliyah": 6,
+      "beatId": "prison-trust",
+      "refs": "Genesis 39:22–23",
+      "sourceCast": [
+        "yosef-prison",
+        "prison-warden",
+        "prisoners-neutral-crowd"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "attentive-gesture",
+            "idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "prison-warden:office",
+          "actions": [
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "group:prisoners-neutral",
+          "actions": [
+            "idle",
+            "listen"
+          ],
+          "priority": "background",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        },
+        {
+          "sourceAlias": "prison-warden",
+          "canonicalIds": [
+            "prison-warden:office"
+          ]
+        },
+        {
+          "sourceAlias": "prisoners-neutral-crowd",
+          "canonicalIds": [
+            "group:prisoners-neutral"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:custody",
+      "aliyah": 7,
+      "beatId": "custody",
+      "refs": "Genesis 40:1–4",
+      "sourceCast": [
+        "chief-cupbearer",
+        "chief-baker",
+        "yosef:egypt-prison"
+      ],
+      "demands": [
+        {
+          "id": "chief-cupbearer:court-prison",
+          "actions": [
+            "idle",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "chief-baker:court-prison",
+          "actions": [
+            "idle",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "receive",
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "captain-of-guard:office",
+          "actions": [],
+          "priority": "narration-only",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "chief-cupbearer",
+          "canonicalIds": [
+            "chief-cupbearer:court-prison"
+          ]
+        },
+        {
+          "sourceAlias": "chief-baker",
+          "canonicalIds": [
+            "chief-baker:court-prison"
+          ]
+        },
+        {
+          "sourceAlias": "yosef:egypt-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": [
+        "captain-of-guard:office"
+      ]
+    },
+    {
+      "selector": "9:7:faces",
+      "aliyah": 7,
+      "beatId": "faces",
+      "refs": "Genesis 40:5–8",
+      "sourceCast": [
+        "chief-cupbearer",
+        "chief-baker",
+        "yosef:egypt-prison"
+      ],
+      "demands": [
+        {
+          "id": "chief-cupbearer:court-prison",
+          "actions": [
+            "troubled-idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "chief-baker:court-prison",
+          "actions": [
+            "troubled-idle"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "listen",
+            "question-gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "chief-cupbearer",
+          "canonicalIds": [
+            "chief-cupbearer:court-prison"
+          ]
+        },
+        {
+          "sourceAlias": "chief-baker",
+          "canonicalIds": [
+            "chief-baker:court-prison"
+          ]
+        },
+        {
+          "sourceAlias": "yosef:egypt-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:vine",
+      "aliyah": 7,
+      "beatId": "vine",
+      "refs": "Genesis 40:9–11",
+      "sourceCast": [
+        "chief-cupbearer",
+        "pharaoh:patriarchal-egypt"
+      ],
+      "demands": [
+        {
+          "id": "chief-cupbearer:court-prison",
+          "actions": [
+            "dream-cup-offer"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "pharaoh-patriarchal-egypt:royal",
+          "actions": [
+            "dream-hand-receive"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "chief-cupbearer",
+          "canonicalIds": [
+            "chief-cupbearer:court-prison"
+          ]
+        },
+        {
+          "sourceAlias": "pharaoh:patriarchal-egypt",
+          "canonicalIds": [
+            "pharaoh-patriarchal-egypt:royal"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:remember-me",
+      "aliyah": 7,
+      "beatId": "remember-me",
+      "refs": "Genesis 40:12–15",
+      "sourceCast": [
+        "yosef:egypt-prison",
+        "chief-cupbearer"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "gesture"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "chief-cupbearer:court-prison",
+          "actions": [
+            "listen"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef:egypt-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        },
+        {
+          "sourceAlias": "chief-cupbearer",
+          "canonicalIds": [
+            "chief-cupbearer:court-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:baskets",
+      "aliyah": 7,
+      "beatId": "baskets",
+      "refs": "Genesis 40:16–19",
+      "sourceCast": [
+        "chief-baker"
+      ],
+      "demands": [
+        {
+          "id": "chief-baker:court-prison",
+          "actions": [
+            "dream-baskets"
+          ],
+          "priority": "optional",
+          "note": "Prefer basket/food/bird objects; no death depiction"
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "chief-baker",
+          "canonicalIds": [
+            "chief-baker:court-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:birthday",
+      "aliyah": 7,
+      "beatId": "birthday",
+      "refs": "Genesis 40:20–22",
+      "sourceCast": [
+        "pharaoh:patriarchal-egypt",
+        "chief-cupbearer"
+      ],
+      "demands": [
+        {
+          "id": "pharaoh-patriarchal-egypt:royal",
+          "actions": [
+            "sit",
+            "receive-cup"
+          ],
+          "priority": "core",
+          "note": ""
+        },
+        {
+          "id": "chief-cupbearer:court-prison",
+          "actions": [
+            "offer-cup"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "pharaoh:patriarchal-egypt",
+          "canonicalIds": [
+            "pharaoh-patriarchal-egypt:royal"
+          ]
+        },
+        {
+          "sourceAlias": "chief-cupbearer",
+          "canonicalIds": [
+            "chief-cupbearer:court-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    },
+    {
+      "selector": "9:7:forgotten",
+      "aliyah": 7,
+      "beatId": "forgotten",
+      "refs": "Genesis 40:23",
+      "sourceCast": [
+        "yosef:egypt-prison"
+      ],
+      "demands": [
+        {
+          "id": "yosef:egypt-prison",
+          "actions": [
+            "quiet-idle",
+            "sit"
+          ],
+          "priority": "core",
+          "note": ""
+        }
+      ],
+      "sourceCastMappings": [
+        {
+          "sourceAlias": "yosef:egypt-prison",
+          "canonicalIds": [
+            "yosef:egypt-prison"
+          ]
+        }
+      ],
+      "plannerAdditionalDemands": []
+    }
+  ],
+  "sourceAliasIndex": {
+    "brothers (representative native shepherd group; no Binyamin, no speaker attribution)": [
+      "group:brothers-shepherds"
+    ],
+    "yaakov": [
+      "yaakov:standard"
+    ],
+    "yosef_coat": [
+      "yosef:coat"
+    ],
+    "field-man (required, unidentified human)": [
+      "field-man:plain"
+    ],
+    "field-man": [
+      "field-man:plain"
+    ],
+    "brothers (native representative group)": [
+      "group:brothers-shepherds"
+    ],
+    "brothers (anonymous representative native group; Reuven may be visible but not an attributed plot speaker)": [
+      "group:brothers-shepherds"
+    ],
+    "brothers (group only; do not choose an alleged individual instigator)": [
+      "group:brothers-shepherds"
+    ],
+    "reuven": [
+      "reuven:garment-torn",
+      "reuven:standard"
+    ],
+    "brothers (representative group)": [
+      "group:brothers-shepherds"
+    ],
+    "yosef_coat (distant only)": [
+      "yosef:coat"
+    ],
+    "yosef_plain (required costume for after removal)": [
+      "yosef:plain-canaan"
+    ],
+    "brothers (illustrative subset, not identified attackers)": [
+      "group:brothers-shepherds"
+    ],
+    "brothers (illustrative seated group)": [
+      "group:brothers-shepherds"
+    ],
+    "Yishmaelite caravan travellers (unnamed)": [
+      "group:ishmaelite-caravan"
+    ],
+    "yehudah": [
+      "yehudah:standard"
+    ],
+    "brothers": [
+      "group:brothers-shepherds"
+    ],
+    "yosef_plain": [
+      "yosef:plain-canaan"
+    ],
+    "unnamed passing Midianite traders": [
+      "group:midianite-traders"
+    ],
+    "unnamed Yishmaelite caravan": [
+      "group:ishmaelite-caravan"
+    ],
+    "brothers (unnamed as individuals in presentation)": [
+      "group:brothers-shepherds"
+    ],
+    "yaakov_mourning (required pose/garment)": [
+      "yaakov:mourning"
+    ],
+    "sons and daughters (unnamed family group)": [
+      "group:yaakov-family"
+    ],
+    "potiphar (new distinct official design)": [
+      "potiphar:egypt-official"
+    ],
+    "Yehudah (existing native standard character, not symbolic tribe variant)": [
+      "yehudah:standard"
+    ],
+    "Hirah (new provisional design)": [
+      "hirah:plain"
+    ],
+    "Yehudah’s unnamed wife, daughter of Shua (new provisional design if shown)": [
+      "wife-of-yehudah:family"
+    ],
+    "Er, Onan and Shelah (distinct symbolic family portraits; new)": [
+      "er:family",
+      "onan:family",
+      "shelah:family"
+    ],
+    "Tamar (new provisional adult design)": [
+      "tamar:adult"
+    ],
+    "Yehudah (existing)": [
+      "yehudah:standard"
+    ],
+    "Er and Onan (new provisional adult presentations)": [
+      "er:family",
+      "onan:family"
+    ],
+    "Tamar (new widow clothing)": [
+      "tamar:widow"
+    ],
+    "Shelah (distinct new depiction, age progression only by narration)": [
+      "shelah:family"
+    ],
+    "Hirah (new, optional at road establishing beat)": [
+      "hirah:plain"
+    ],
+    "Tamar (new variant: modest face-covering veil, same underlying character)": [
+      "tamar:veiled"
+    ],
+    "Tamar (widow clothing restored)": [
+      "tamar:widow"
+    ],
+    "Hirah (new)": [
+      "hirah:plain"
+    ],
+    "Tamar (widow garments)": [
+      "tamar:widow"
+    ],
+    "unnamed messenger (new only if needed; recipient contact may be represented by objects)": [
+      "unnamed-messenger:offscreen"
+    ],
+    "Yehudah (existing, needs restrained recognition and acknowledgment pose)": [
+      "yehudah:standard"
+    ],
+    "Tamar (new, no triumph or humiliation gesture)": [
+      "tamar:widow"
+    ],
+    "Tamar (new, optional seated)": [
+      "tamar:widow"
+    ],
+    "Peretz (new symbolic infant swaddle)": [
+      "peretz:swaddle"
+    ],
+    "Zerach (new separate symbolic infant swaddle)": [
+      "zerach:swaddle"
+    ],
+    "unnamed midwife (not required as actor)": [
+      "unnamed-midwife:offscreen"
+    ],
+    "yosef_servant": [
+      "yosef:egypt-household"
+    ],
+    "potiphar": [
+      "potiphar:egypt-official"
+    ],
+    "ishmaelites_group": [
+      "group:ishmaelite-caravan"
+    ],
+    "yosef-household": [
+      "yosef:egypt-household",
+      "yosef:egypt-household-underlayer"
+    ],
+    "potiphar-wife": [
+      "potiphar-wife:household"
+    ],
+    "household-members": [
+      "group:household-members"
+    ],
+    "yosef-prison": [
+      "yosef:egypt-prison"
+    ],
+    "prison-warden": [
+      "prison-warden:office"
+    ],
+    "prisoners-neutral-crowd": [
+      "group:prisoners-neutral"
+    ],
+    "chief-cupbearer": [
+      "chief-cupbearer:court-prison"
+    ],
+    "chief-baker": [
+      "chief-baker:court-prison"
+    ],
+    "yosef:egypt-prison": [
+      "yosef:egypt-prison"
+    ],
+    "pharaoh:patriarchal-egypt": [
+      "pharaoh-patriarchal-egypt:royal"
+    ]
+  }
+}

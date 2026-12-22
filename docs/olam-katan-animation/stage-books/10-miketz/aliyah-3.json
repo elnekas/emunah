@@ -1,0 +1,119 @@
+{
+  "aliyah": 3,
+  "title": {
+    "en": "Yosef rises to responsibility",
+    "es": "Yosef asume la responsabilidad de Egipto",
+    "he": "יוסף מקבל אחריות על מצרים"
+  },
+  "refs": "Genesis 41:39–52",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.41.39-52"
+  ],
+  "beats": [
+    {
+      "id": "appointment",
+      "refs": "Genesis 41:39–41",
+      "setting": "Continue A2's Egyptian palace audience.",
+      "cast": [
+        "pharaoh-genesis",
+        "yosef-palace"
+      ],
+      "props": [],
+      "action": "Pharaoh recognizes Yosef's wisdom and appoints him. Keep previous audience framing; no crown on Yosef, no invented courtiers speaking, no claim that he becomes Pharaoh.",
+      "en": "Pharaoh recognized that Hashem had revealed these matters to Yosef. No one matched his wisdom. He would govern Pharaoh's household and Egypt's affairs; only Pharaoh's throne remained above him.",
+      "es": "El faraón reconoció que Hashem había revelado esos asuntos a Yosef y nadie igualaba su sabiduría. Yosef dirigiría la casa del faraón y Egipto; solo el trono del faraón quedaría por encima de él.",
+      "he": "פרעה הכיר בכך שהשם הודיע ליוסף את כל זאת, ושאין נבון וחכם כמוהו. יוסף יעמוד בראש בית פרעה וינהל את ענייני מצרים; רק הכיסא יישאר מעליו."
+    },
+    {
+      "id": "insignia",
+      "refs": "Genesis 41:42–43",
+      "setting": "Same palace audience, then separate exterior ceremonial procession.",
+      "cast": [
+        "pharaoh-genesis",
+        "yosef-palace",
+        "yosef-viceroy"
+      ],
+      "props": [
+        "signet-ring",
+        "linen-garment",
+        "gold-chain",
+        "chariot"
+      ],
+      "action": "Show exact tokens as separate prop closeups; match before/after wardrobe through a discreet transition after gifts received. Second chariot distinguished symbolically if no ranked vehicle assets. No fake hand-to-hand ring contact, no chariot ride without seated/rider anchor; Avrech as source word, not imposed disputed translation.",
+      "en": "Pharaoh gave Yosef his own signet ring, fine linen garments and a gold chain. He had him ride in his second chariot, with the cry of Avrech before him, and placed him over Egypt.",
+      "es": "El faraón entregó a Yosef su propio anillo de sello, vestiduras de lino fino y una cadena de oro. Lo hizo montar en su segundo carro, precedido por la proclamación de Avrej, y lo puso al frente de Egipto.",
+      "he": "פרעה נתן ליוסף את טבעתו, הלביש אותו בגדי שש ושם רביד זהב על צווארו. הוא הרכיב אותו במרכבת המשנה, קראו לפניו אברך, והוא הופקד על ארץ מצרים."
+    },
+    {
+      "id": "name-family",
+      "refs": "Genesis 41:44–46",
+      "setting": "Palace office, then private neutral household and travel cut; no specified ceremony.",
+      "cast": [
+        "yosef-viceroy",
+        "pharaoh-genesis",
+        "asenat"
+      ],
+      "props": [],
+      "action": "Pharaoh's authority declaration and Egyptian name narrated; no assumed meaning of Tzafnat Paneach. Show adult Asenat in distinct neutral family portrait only if approved; don't imply actual wedding details. Yosef age 30 stated, travel by cut without invented route.",
+      "en": "Pharaoh confirmed that Egypt would act under Yosef's authority. He named him Tzafnat Paneach and gave him Asenat, daughter of Poti Phera, priest of On, as wife. Yosef was thirty.",
+      "es": "El faraón confirmó que Egipto actuaría bajo la autoridad de Yosef. Lo llamó Tzafnat Paneaj y le dio por esposa a Asenat, hija de Poti Fera, sacerdote de On. Yosef tenía treinta años.",
+      "he": "פרעה אישר את סמכותו של יוסף, קרא לו צפנת פענח ונתן לו לאישה את אסנת בת פוטי פרע, כהן און. יוסף היה בן שלושים בעמדו לפני פרעה."
+    },
+    {
+      "id": "plenty",
+      "refs": "Genesis 41:46–49",
+      "setting": "Egyptian fields, cities and granary; distinct depth layers for land, local harvested grain and storehouse.",
+      "cast": [
+        "yosef-viceroy",
+        "egyptian-grain-workers"
+      ],
+      "props": [
+        "grain",
+        "granary",
+        "grain-bundle"
+      ],
+      "action": "Show progression from travel to productive fields and collection in cities; actual crop storage implied by grounded sacks/bins or cutaways. Do not invent exact tax policies, quantities or future famine yet. No repeated visual of dream ears from A1.",
+      "en": "Yosef traveled throughout the country. During seven abundant years the land yielded great harvests. He collected food from the fields around each city and stored it there, accumulating grain beyond measure.",
+      "es": "Yosef recorrió el país. Durante siete años de abundancia, la tierra produjo cosechas generosas. Reunió alimentos de los campos cercanos a cada ciudad y los almacenó allí, hasta acumular una cantidad de grano imposible de medir.",
+      "he": "יוסף עבר בכל ארץ מצרים. בשבע שנות השובע הניבה הארץ יבול רב. הוא קיבץ את אוכל השדות שסביב כל עיר ואגר אותו בתוכה, עד שריבוי הבר היה בלי מספר."
+    },
+    {
+      "id": "menashe-ephraim",
+      "refs": "Genesis 41:50–52",
+      "setting": "Private household before famine; two separate symbolic newborn swaddles, not Vayechi adult versions.",
+      "cast": [
+        "yosef-viceroy",
+        "asenat",
+        "menashe-infant",
+        "ephraim-infant"
+      ],
+      "props": [
+        "two-separate-swaddles"
+      ],
+      "action": "Show two distinct non-graphic symbolic family introductions, older Menashe first and Ephraim second. These are separate sons born before famine, not twins; do not assert exact ages, dates, delivery or later blessing. No invented child features. Narrate meanings as Yosef's own stated names, no permanence claim that he forgot his father.",
+      "en": "Before the famine, Asenat bore two sons. Yosef called the first Menashe, saying Hashem had made him forget his toil and father's household. He named the younger Ephraim, for Hashem had made him fruitful in the land of his affliction.",
+      "es": "Antes de comenzar el hambre, Asenat tuvo dos hijos. Yosef llamó al primero Menashé, porque Hashem le había hecho olvidar su sufrimiento y la casa paterna. Llamó al menor Efraím, porque Hashem le había dado fruto en la tierra de su aflicción.",
+      "he": "לפני בוא הרעב ילדה אסנת ליוסף שני בנים. לבכור קרא מנשה, כי השם השכיח ממנו את עמלו ואת בית אביו; ולצעיר קרא אפרים, כי השם הפרה אותו בארץ עוניו."
+    }
+  ],
+  "inner": {
+    "en": "The course understands Yosef as Yesod, a channel of material and spiritual nourishment that retains its identity in exile. It reads Menashe and Ephraim as complementary movements: loosening the grip of old pain and being able to create and flourish despite hardship.",
+    "es": "El curso entiende a Yosef como yesod, un canal de sustento material y espiritual que conserva su identidad en el exilio. Menashé y Efraím representan dos movimientos complementarios: liberarse del dominio del dolor pasado y poder crear y dar fruto aun en la dificultad.",
+    "he": "הקורס רואה ביוסף את מידת היסוד, צינור לשפע רוחני וגשמי השומר על זהותו בגלות. מנשה ואפרים מבטאים שתי תנועות משלימות: להיחלץ מאחיזת הכאב בעבר, ולהיות מסוגל ליצור ולפרוח גם בתוך קושי."
+  },
+  "notes": [
+    "Native parsha 10 aliyah index 2 exact Genesis 41:39–52. Native EN, ES and HE strings inspected from part-6WPW2R7B.js and part-ZKZIAVCP.js. Complete Genesis 41:39–52 verified directly in Sefaria English and Hebrew, no external speech invented.",
+    "Asenat is daughter of Poti Phera priest of On, not to be equated with Potiphar from Vayeshev without separately attributed commentary. Existing actor identities/wardrobe availability are production dependencies; do not reuse a different existing woman or Ephraim/Menashe adults.",
+    "The ring, linen, gold chain, chariot are exact source objects; specific insignia design unknown. Maintain exact viceroy wardrobe through A4 and later episodes.",
+    "Menashe name includes all toil and father's house. Ephraim name includes fruitfulness in land of affliction. Inner interpretation distinct; precise Sfat Emet or Kabbalistic chapter locator pending.",
+    "No claim of literal seven years passing on screen without a time transition. No fabricated royal title translation for Tzafnat Paneach or Avrech."
+  ],
+  "innerEditorialNotes": {
+    "workingSynthesis": {
+      "en": "Optional Olam Katan reading: the course understands Yosef as Yesod, a channel of material and spiritual nourishment that retains its identity in exile. It reads Menashe and Ephraim as complementary movements: loosening the grip of old pain and being able to create and flourish despite hardship. This is the course's psychological synthesis associated with Sfat Emet and Kabbalistic commentary, not a historical claim about the sons' thoughts or a requirement to forget one's family or trauma.",
+      "es": "Lectura opcional de Olam Katan: el curso entiende a Yosef como yesod, un canal de sustento material y espiritual que conserva su identidad en el exilio. Menashé y Efraím representan dos movimientos complementarios: liberarse del dominio del dolor pasado y poder crear y dar fruto aun en la dificultad. Es una síntesis psicológica del curso asociada con Sefat Emet y el comentario cabalístico, no una afirmación histórica sobre los pensamientos de los hijos ni una exigencia de olvidar a la familia o el sufrimiento.",
+      "he": "קריאת עולם קטן לבחירה: הקורס רואה ביוסף את מידת היסוד, צינור לשפע רוחני וגשמי השומר על זהותו בגלות. מנשה ואפרים מבטאים שתי תנועות משלימות: להיחלץ מאחיזת הכאב בעבר, ולהיות מסוגל ליצור ולפרוח גם בתוך קושי. זו סינתזה נפשית של הקורס, הקשורה לקריאת שפת אמת והפרשנות הקבלית, לא קביעה היסטורית על מחשבות הבנים ולא דרישה לשכוח את המשפחה או את הטראומה."
+    },
+    "visiblePolicy": "Exact classical locators retained when verified; other connections identified as course applications. No research-tracker jargon in reader."
+  }
+}

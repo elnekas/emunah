@@ -1,0 +1,139 @@
+{
+  "note": "Use only where exact wording and boundaries match. These are existing four-beat CLIP timings, never timings for full aliyah 2. Do not rerecord or change the old audition. Original SHA references are for the audio profile, not stage code.",
+  "aliyah": 2,
+  "sourceRange": [
+    "Genesis 48:13",
+    "Genesis 48:14"
+  ],
+  "perLocale": {
+    "en": {
+      "track": "tracks/en-vayechi.mp3",
+      "sha256": "3ff4165be9da34885fe8c91cd5235f66db0f1f0f590d2115019fbe5042324131",
+      "duration": 19.170045,
+      "beats": [
+        {
+          "oldBeat": "approach",
+          "caption": "Yosef brings his sons to his father, Yaakov, for a blessing.",
+          "startSeconds": 0.0,
+          "endSeconds": 3.755011,
+          "matchedScriptBeats": [
+            "approach"
+          ]
+        },
+        {
+          "oldBeat": "places",
+          "caption": "Menashe, the firstborn, stands on Yaakov’s right; Ephraim on his left.",
+          "startSeconds": 3.955011,
+          "endSeconds": 8.570023,
+          "matchedScriptBeats": [
+            "places"
+          ]
+        },
+        {
+          "oldBeat": "reach",
+          "caption": "Yaakov reaches across. His right hand rests on Ephraim’s head.",
+          "startSeconds": 8.770023,
+          "endSeconds": 12.655034,
+          "matchedScriptBeats": [
+            "reach"
+          ]
+        },
+        {
+          "oldBeat": "cross-hold",
+          "caption": "His left hand rests on Menashe’s head. The brothers have stayed in place; it is Yaakov’s hands that cross.",
+          "startSeconds": 12.855034,
+          "endSeconds": 19.170045,
+          "matchedScriptBeats": [
+            "cross-hold"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "track": "tracks/es-vayechi.mp3",
+      "sha256": "9a19f1aa28867deaa1d69ba3015042a30c28831a013142f4c4bb00c1f243371d",
+      "duration": 18.620045,
+      "beats": [
+        {
+          "oldBeat": "approach",
+          "caption": "Yosef acerca a sus hijos a su padre, Yaakov, para que los bendiga.",
+          "startSeconds": 0.0,
+          "endSeconds": 3.385011,
+          "matchedScriptBeats": [
+            "approach"
+          ]
+        },
+        {
+          "oldBeat": "places",
+          "caption": "Menashe, el primogénito, queda a la derecha de Yaakov; Efraim, a su izquierda.",
+          "startSeconds": 3.585011,
+          "endSeconds": 7.770023,
+          "matchedScriptBeats": [
+            "places"
+          ]
+        },
+        {
+          "oldBeat": "reach",
+          "caption": "Yaakov extiende el brazo derecho y apoya la mano sobre la cabeza de Efraim.",
+          "startSeconds": 7.970023,
+          "endSeconds": 11.805034,
+          "matchedScriptBeats": [
+            "reach"
+          ]
+        },
+        {
+          "oldBeat": "cross-hold",
+          "caption": "Su mano izquierda descansa sobre la cabeza de Menashe. Los hermanos no han cambiado de lugar: son las manos de Yaakov las que se cruzan.",
+          "startSeconds": 12.005034,
+          "endSeconds": 18.620045,
+          "matchedScriptBeats": [
+            "cross-hold"
+          ]
+        }
+      ]
+    },
+    "he": {
+      "track": "tracks/he-vayechi.mp3",
+      "sha256": "027f108c61bb9005c2334aef4c0942895606259325eb5dd066fbecad93ae5fd1",
+      "duration": 21.512472,
+      "beats": [
+        {
+          "oldBeat": "approach",
+          "caption": "יוסף מקרב את בניו אל יעקב אביו כדי שיברך אותם.",
+          "startSeconds": 0.0,
+          "endSeconds": 3.965011,
+          "matchedScriptBeats": [
+            "approach"
+          ]
+        },
+        {
+          "oldBeat": "places",
+          "caption": "מנשה הבכור ניצב לימינו של יעקב, ואפרים לשמאלו.",
+          "startSeconds": 4.165011,
+          "endSeconds": 8.620023,
+          "matchedScriptBeats": [
+            "places"
+          ]
+        },
+        {
+          "oldBeat": "reach",
+          "caption": "יעקב מושיט את יד ימינו ומניח אותה על ראש אפרים.",
+          "startSeconds": 8.820023,
+          "endSeconds": 13.70746,
+          "matchedScriptBeats": [
+            "reach"
+          ]
+        },
+        {
+          "oldBeat": "cross-hold",
+          "caption": "יד שמאלו מונחת על ראש מנשה. האחים נשארים במקומם; ידיו של יעקב הן שמצטלבות.",
+          "startSeconds": 13.90746,
+          "endSeconds": 21.512472,
+          "matchedScriptBeats": [
+            "cross-hold"
+          ]
+        }
+      ]
+    }
+  }
+}

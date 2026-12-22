@@ -1,0 +1,123 @@
+{
+  "aliyah": 4,
+  "title": {
+    "en": "Famine brings the brothers to Yosef",
+    "es": "El hambre conduce a los hermanos ante Yosef",
+    "he": "הרעב מביא את האחים לפני יוסף"
+  },
+  "refs": "Genesis 41:53–42:18",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.41.53-57",
+    "https://www.sefaria.org/Genesis.42.1-18"
+  ],
+  "beats": [
+    {
+      "id": "famine-begins",
+      "refs": "Genesis 41:53–57",
+      "setting": "Same A3 Egyptian fields and granaries now during famine; separate Egyptian palace address and grain distribution.",
+      "cast": [
+        "pharaoh-genesis",
+        "yosef-viceroy",
+        "grain-buyers"
+      ],
+      "props": [
+        "granary",
+        "grain-sacks"
+      ],
+      "action": "Fade from abundant fields to muted dry terrain; Pharaoh directs requesters to Yosef. Show regulated access and grain sales as quiet exchange, not crowd panic; don't assert later Vayigash land tax or exact rates. No geographic global map.",
+      "en": "Seven years of plenty ended, and famine began as Yosef foretold. When Egyptians asked for food, Pharaoh directed them to Yosef. He opened the stores and sold grain to Egyptians and visitors from other lands.",
+      "es": "Terminaron los siete años de abundancia y comenzó el hambre, como Yosef había anunciado. El faraón mandó a quienes pedían alimento acudir a Yosef. Él abrió las reservas y vendió grano a egipcios y extranjeros.",
+      "he": "שבע שנות השובע הסתיימו והרעב החל כפי שאמר יוסף. המצרים ביקשו לחם, ופרעה הפנה אותם אל יוסף. יוסף פתח את האוצרות ומכר בר גם לבאים מארצות אחרות."
+    },
+    {
+      "id": "ten-brothers-depart",
+      "refs": "Genesis 42:1–5",
+      "setting": "Cut to Yaakov's Canaan household; then Egypt journey as independent location cut.",
+      "cast": [
+        "yaakov",
+        "binyamin",
+        "ten-brothers-excluding-binyamin-and-yosef"
+      ],
+      "props": [],
+      "action": "Yaakov directs ten sons to Egypt to buy grain; Binyamin remains beside him, not a child (native plain-gray adult approved candidate when available). No invented road map, no exact animals unless source-backed, no inclusion of Binyamin in the journey.",
+      "en": "In Canaan, Yaakov learned that grain was available in Egypt and sent ten sons there to buy food. He kept Binyamin at home, fearing that disaster might befall him.",
+      "es": "En Canaán, Yaakov supo que había grano en Egipto y envió a diez hijos a comprar alimentos. Dejó a Binyamín en casa, temiendo que le ocurriera alguna desgracia.",
+      "he": "בכנען שמע יעקב שיש שבר במצרים ושלח את עשרת בניו לקנות מזון. בנימין נשאר בבית, מפני שיעקב חשש שיקרה לו אסון."
+    },
+    {
+      "id": "bow-and-recognition",
+      "refs": "Genesis 42:6–9",
+      "setting": "Egyptian grain authority audience zone continuity from A3; clear separation between adult authority and visitors.",
+      "cast": [
+        "yosef-viceroy",
+        "ten-brothers-excluding-binyamin-and-yosef"
+      ],
+      "props": [],
+      "action": "Brothers bow to Yosef; if no proper reviewed bow frames, use source-respectful cutaway/emphasis rather than lying flat or sprite overlap. Yosef sees and recognizes them, they do not recognize him. Brief dream-memory impression only as his remembered dream, not actual new vision. No Binyamin; no dream conclusion assumed.",
+      "en": "The brothers bowed to Yosef. He recognized them; they did not recognize him. He spoke harshly, asked their origin and recalled his dreams. They came from Canaan for food, but Yosef accused them of spying.",
+      "es": "Los hermanos se inclinaron ante Yosef. Él los reconoció, pero ellos a él no. Les habló con dureza, preguntó de dónde venían y recordó sus sueños. Venían de Canaán por alimento, pero los acusó de ser espías.",
+      "he": "האחים השתחוו לפני יוסף. הוא הכיר אותם והם לא הכירו אותו. יוסף דיבר אליהם קשות ושאל מאין באו. הם השיבו שבאו מכנען לשבור אוכל; יוסף זכר את חלומותיו והאשים אותם בריגול."
+    },
+    {
+      "id": "brothers-explain",
+      "refs": "Genesis 42:10–13",
+      "setting": "Same audience, focus on brothers and Yosef's reaction.",
+      "cast": [
+        "yosef-viceroy",
+        "ten-brothers-excluding-binyamin-and-yosef"
+      ],
+      "props": [],
+      "action": "Brothers answer via restrained gestures; no named spokesman asserted. Twelve family members referenced verbally: absent Yosef and youngest with father. Yosef reiterates allegation; no agreement yet.",
+      "en": "They denied it: twelve brothers, sons of one man in Canaan. The youngest was with their father, they explained, and one brother was gone.",
+      "es": "Negaron ser espías: eran doce hermanos, hijos de un hombre de Canaán. El menor estaba con su padre, explicaron, y uno ya no estaba.",
+      "he": "הם הכחישו את ההאשמה וסיפרו שהם שנים עשר אחים, בני איש אחד בכנען. הצעיר נמצא עם אביהם, אמרו, והאחד איננו."
+    },
+    {
+      "id": "first-test",
+      "refs": "Genesis 42:14–17",
+      "setting": "Same audience then neutral secured enclosure, visibly distinct from A3 public granary.",
+      "cast": [
+        "yosef-viceroy",
+        "ten-brothers-excluding-binyamin-and-yosef"
+      ],
+      "props": [],
+      "action": "Yosef declares initial test: one travels to retrieve youngest; remaining brothers held. Cut to quiet detention of all for three days; no restraints, abuse, invented threatening guards or selected Shimon yet. No early departure shown.",
+      "en": "Yosef insisted on a test of their testimony: one would be sent to bring their youngest brother, while the others remained in custody. He held them together for three days.",
+      "es": "Yosef insistió en poner a prueba la veracidad de sus palabras: uno debía traer al hermano menor, mientras los demás permanecían detenidos. Los retuvo a todos juntos durante tres días.",
+      "he": "יוסף דרש לבחון את דבריהם: אחד יישלח להביא את אחיהם הצעיר, ואילו השאר יישארו אסורים. הוא אסף את כולם אל משמר למשך שלושה ימים."
+    },
+    {
+      "id": "day-three",
+      "refs": "Genesis 42:18",
+      "setting": "Return to audience or neutral encounter near confinement, focus on Yosef's announcement.",
+      "cast": [
+        "yosef-viceroy",
+        "ten-brothers-excluding-binyamin-and-yosef"
+      ],
+      "props": [],
+      "action": "Third day: Yosef begins addressing them, promises conditional life and says he fears Hashem. Stop at verse 18; revised test/provision and Shimon detention are A5, no anticipation or release now.",
+      "en": "On the third day Yosef spoke again: there was a way for them to act and live, because he feared Hashem.",
+      "es": "Al tercer día, Yosef les habló de nuevo: podían actuar y seguir viviendo, porque él temía a Hashem.",
+      "he": "ביום השלישי חזר יוסף לדבר אליהם. הוא אמר שיש דבר שיוכלו לעשות ולחיות, מפני שהוא ירא את השם."
+    }
+  ],
+  "inner": {
+    "en": "Yosef recognizes his brothers. What keeps them from recognizing him? The course reads the famine as a crisis that brings them face to face with someone they had cast out. They would not expect to find holiness in someone who administers Egypt’s grain. Read this way, the tests ahead open a possibility of return and repair; the Torah does not tell us here exactly what Yosef intended. A crisis in our own lives can also bring us face to face with a part of ourselves we once rejected.",
+    "es": "Yosef reconoce a sus hermanos. ¿Qué les impide reconocerlo a él? El curso ve en el hambre una crisis que los enfrenta con aquel a quien habían excluido. No esperarían encontrar la santidad en quien administra el grano de Egipto. Desde esta lectura, las pruebas que siguen abren la posibilidad de volver y reparar. La Torá no revela aquí la intención exacta de Yosef. También en nuestra vida, una crisis puede ponernos frente a una parte de nosotros mismos que habíamos rechazado.",
+    "he": "יוסף מכיר את אחיו. מה מונע מהם להכיר אותו? בקריאת הקורס, הרעב מפגיש אותם מחדש עם מי שדחו. קשה להם לדמיין קדושה דווקא במי שממונה על התבואה במצרים. בקריאה הזאת המבחנים שיבואו פותחים פתח לתשובה ולתיקון; התורה אינה מפרשת כאן בדיוק מה הייתה כוונתו של יוסף. גם בחיינו משבר עשוי להפגיש אותנו עם חלק בתוכנו שפעם דחינו."
+  },
+  "notes": [
+    "Native parsha 10 aliyah index 3 exact Genesis 41:53–42:18. Native EN/ES/HE strings inspected. Peshat order corrected to first test before three-day detention, then verse 18 opening statement; no revised conditions from verses 19–20. Complete Genesis 41:53–57 and 42:1–18 directly verified through Sefaria English and Hebrew.",
+    "Exactly ten brothers present (Reuven, Shimon, Levi, Yehudah, Dan, Naftali, Gad, Asher, Yissachar, Zevulun). Yosef distinct viceroy, Binyamin remains home. Adult individual actors, no symbolic tribe emblem when plain literal variants exist. No invented spokesperson.",
+    "The dreams are remembered, not conclusively fulfilled here: Binyamin absent. Rashi and Ramban disagree on how to understand fulfillment, so do not claim a literal vision or fulfillment in the peshat.",
+    "The native Likkutei Sichot citation lacks precise section; keep as course reading pending source locator. Not proof of Yosef's exact intention or actionable advice to manipulate people."
+  ],
+  "innerEditorialNotes": {
+    "workingSynthesis": {
+      "en": "Optional Olam Katan reading: the course sees famine as a crisis that forces separated aspects of the self to face what they once excluded. Its Likkutei Sichot reading connects the brothers' failure to recognize Yosef with a difficulty imagining holiness within material power. The course reads the tests as opening a path to teshuvah and repair, rather than vengeance. This is a retrospective interpretive lens, not an explicit statement of Yosef's motive in verses 42:6–18 or a defense of manipulating another person.",
+      "es": "Lectura opcional de Olam Katan: el curso entiende el hambre como una crisis que lleva a las partes separadas de la persona a afrontar lo que habían excluido. Su lectura de Likutei Sijot relaciona la falta de reconocimiento de Yosef con la dificultad de imaginar santidad dentro del poder material. El curso interpreta las pruebas como un camino hacia la teshuvá y la reparación, más que hacia la venganza. Es una lectura retrospectiva, no una declaración explícita del motivo de Yosef en 42:6–18 ni una justificación de manipular a otros.",
+      "he": "קריאת עולם קטן לבחירה: הקורס רואה ברעב משבר המחייב את חלקי הנפש שנפרדו לפגוש את מה שהדחיקו. לפי קריאת הקורס בליקוטי שיחות, אי הכרת יוסף קשורה לקושי לדמיין קדושה בתוך כוח חומרי. הקורס מפרש את המבחנים כפתח לתשובה ולתיקון ולא כנקמה. זהו מבט פרשני בדיעבד, לא גילוי מפורש של כוונת יוסף בפסוקים מב, ו–יח ולא הצדקה למניפולציה באחרים."
+    },
+    "visiblePolicy": "Exact classical locators retained when verified; other connections identified as course applications. No research-tracker jargon in reader."
+  }
+}

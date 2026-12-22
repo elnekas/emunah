@@ -1,0 +1,324 @@
+{
+  "scope": "Reference/coverage and estimate only; actual narration/ASR/runtime not tested. Film range assumes 1\u20132s holds per beat and 2\u20134s start/end; actual acting cadence must be designed.",
+  "totalUniqueVerses": 146,
+  "totalBeats": 42,
+  "aliyot": [
+    {
+      "aliyah": 1,
+      "sha256": "922770e3725da42d35ec6020ce671f7608c39b8a12dd1fb59e87b31fc052be47",
+      "beats": 5,
+      "uniqueVerses": 14,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 163,
+          "speechEstimateSec": 52.5,
+          "speechRateLowHighSec": [
+            48.6,
+            58.6
+          ],
+          "illustrativeFilmEstimateSec": [
+            59.5,
+            66.5
+          ]
+        },
+        "es": {
+          "words": 169,
+          "speechEstimateSec": 48.4,
+          "speechRateLowHighSec": [
+            42.0,
+            51.7
+          ],
+          "illustrativeFilmEstimateSec": [
+            55.4,
+            62.4
+          ]
+        },
+        "he": {
+          "words": 131,
+          "speechEstimateSec": 60.1,
+          "speechRateLowHighSec": [
+            52.9,
+            67.7
+          ],
+          "illustrativeFilmEstimateSec": [
+            67.1,
+            74.1
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 2,
+      "sha256": "19f02970bf9bcc052e62e995be7ccd155f082e2e48656c5d7b44b67f60b35b38",
+      "beats": 6,
+      "uniqueVerses": 24,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 198,
+          "speechEstimateSec": 63.8,
+          "speechRateLowHighSec": [
+            59.1,
+            71.2
+          ],
+          "illustrativeFilmEstimateSec": [
+            71.8,
+            79.8
+          ]
+        },
+        "es": {
+          "words": 202,
+          "speechEstimateSec": 57.9,
+          "speechRateLowHighSec": [
+            50.1,
+            61.8
+          ],
+          "illustrativeFilmEstimateSec": [
+            65.9,
+            73.9
+          ]
+        },
+        "he": {
+          "words": 146,
+          "speechEstimateSec": 67.0,
+          "speechRateLowHighSec": [
+            59.0,
+            75.5
+          ],
+          "illustrativeFilmEstimateSec": [
+            75.0,
+            83.0
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 3,
+      "sha256": "127da03bab4988f2b4ebc457a253de03bcbfe2248e719d3b21a4ceccea28cfec",
+      "beats": 5,
+      "uniqueVerses": 14,
+      "duplicates": {
+        "41:46": 2
+      },
+      "timing": {
+        "en": {
+          "words": 164,
+          "speechEstimateSec": 52.8,
+          "speechRateLowHighSec": [
+            48.9,
+            59.0
+          ],
+          "illustrativeFilmEstimateSec": [
+            59.8,
+            66.8
+          ]
+        },
+        "es": {
+          "words": 184,
+          "speechEstimateSec": 52.7,
+          "speechRateLowHighSec": [
+            45.7,
+            56.3
+          ],
+          "illustrativeFilmEstimateSec": [
+            59.7,
+            66.7
+          ]
+        },
+        "he": {
+          "words": 138,
+          "speechEstimateSec": 63.3,
+          "speechRateLowHighSec": [
+            55.8,
+            71.3
+          ],
+          "illustrativeFilmEstimateSec": [
+            70.3,
+            77.3
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 4,
+      "sha256": "db97eae8d8524e498501ac96dea791fbb57d73e6eae5442be733a04ee5e4a83e",
+      "beats": 6,
+      "uniqueVerses": 23,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 174,
+          "speechEstimateSec": 56.0,
+          "speechRateLowHighSec": [
+            51.9,
+            62.6
+          ],
+          "illustrativeFilmEstimateSec": [
+            64.0,
+            72.0
+          ]
+        },
+        "es": {
+          "words": 172,
+          "speechEstimateSec": 49.3,
+          "speechRateLowHighSec": [
+            42.7,
+            52.6
+          ],
+          "illustrativeFilmEstimateSec": [
+            57.3,
+            65.3
+          ]
+        },
+        "he": {
+          "words": 141,
+          "speechEstimateSec": 64.7,
+          "speechRateLowHighSec": [
+            57.0,
+            72.9
+          ],
+          "illustrativeFilmEstimateSec": [
+            72.7,
+            80.7
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 5,
+      "sha256": "f624ff5b1508ee0c3ce058a82a83c2abb3d12c66c4e7eb1df0274684339a3b4b",
+      "beats": 8,
+      "uniqueVerses": 35,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 203,
+          "speechEstimateSec": 65.4,
+          "speechRateLowHighSec": [
+            60.6,
+            73.0
+          ],
+          "illustrativeFilmEstimateSec": [
+            75.4,
+            85.4
+          ]
+        },
+        "es": {
+          "words": 204,
+          "speechEstimateSec": 58.5,
+          "speechRateLowHighSec": [
+            50.6,
+            62.4
+          ],
+          "illustrativeFilmEstimateSec": [
+            68.5,
+            78.5
+          ]
+        },
+        "he": {
+          "words": 151,
+          "speechEstimateSec": 69.3,
+          "speechRateLowHighSec": [
+            61.0,
+            78.0
+          ],
+          "illustrativeFilmEstimateSec": [
+            79.3,
+            89.3
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 6,
+      "sha256": "6facb31db60f13687ed0e6a5b1367f6f3f32ff5d0f560f1efb7ac32c82c01460",
+      "beats": 6,
+      "uniqueVerses": 14,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 188,
+          "speechEstimateSec": 60.5,
+          "speechRateLowHighSec": [
+            56.1,
+            67.6
+          ],
+          "illustrativeFilmEstimateSec": [
+            68.5,
+            76.5
+          ]
+        },
+        "es": {
+          "words": 182,
+          "speechEstimateSec": 52.2,
+          "speechRateLowHighSec": [
+            45.2,
+            55.7
+          ],
+          "illustrativeFilmEstimateSec": [
+            60.2,
+            68.2
+          ]
+        },
+        "he": {
+          "words": 128,
+          "speechEstimateSec": 58.7,
+          "speechRateLowHighSec": [
+            51.7,
+            66.1
+          ],
+          "illustrativeFilmEstimateSec": [
+            66.7,
+            74.7
+          ]
+        }
+      }
+    },
+    {
+      "aliyah": 7,
+      "sha256": "79944393860c0abd2d994ce5c92affc27855325e9f7b8b8e26f28bef1228acd5",
+      "beats": 6,
+      "uniqueVerses": 22,
+      "duplicates": {},
+      "timing": {
+        "en": {
+          "words": 220,
+          "speechEstimateSec": 70.9,
+          "speechRateLowHighSec": [
+            65.6,
+            79.1
+          ],
+          "illustrativeFilmEstimateSec": [
+            78.9,
+            86.9
+          ]
+        },
+        "es": {
+          "words": 253,
+          "speechEstimateSec": 72.5,
+          "speechRateLowHighSec": [
+            62.8,
+            77.4
+          ],
+          "illustrativeFilmEstimateSec": [
+            80.5,
+            88.5
+          ]
+        },
+        "he": {
+          "words": 166,
+          "speechEstimateSec": 76.1,
+          "speechRateLowHighSec": [
+            67.1,
+            85.8
+          ],
+          "illustrativeFilmEstimateSec": [
+            84.1,
+            92.1
+          ]
+        }
+      }
+    }
+  ]
+}

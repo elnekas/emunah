@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "vayechi-crossed-hands-a2",
+  "native": {
+    "parsha": 12,
+    "aliyah": 2,
+    "zeroBasedAliyah": 1
+  },
+  "sourceCoverage": [
+    "Genesis 48:13",
+    "Genesis 48:14"
+  ],
+  "contextRefs": [
+    "Genesis 48:9",
+    "Genesis 48:15–16"
+  ],
+  "clock": "Decoded sample timeline, sample 0 at media currentTime=0; seconds derived as sample/sampleRate. Keep neighboring semantic beat/fraction on locale swap.",
+  "sampleRate": 44100,
+  "gapSamples": 8820,
+  "gapSeconds": 0.2,
+  "locales": {
+    "en": {
+      "language": "en",
+      "voice": "KittenTTS 2 Pico / Eleanor",
+      "file": "tracks/en-vayechi.mp3",
+      "sha256": "3ff4165be9da34885fe8c91cd5235f66db0f1f0f590d2115019fbe5042324131",
+      "bytes": 269269,
+      "durationSamples": 845399,
+      "duration": 19.170045,
+      "container": "MP3 / MPEG-1 Layer III, stereo dual-mono, 44.1 kHz, 112 kbps; includes Xing gapless duration metadata",
+      "level": {
+        "mixGainDb": -3.54,
+        "mp3Decoded": {
+          "integratedLUFS": -17.45,
+          "truePeakDbTP": -6.23,
+          "rangeLU": 1.6
+        }
+      },
+      "beats": [
+        {
+          "id": "approach",
+          "ref": "Genesis 48:13",
+          "caption": "Yosef brings his sons to his father, Yaakov, for a blessing.",
+          "startSample": 0,
+          "endSample": 165596,
+          "start": 0.0,
+          "end": 3.755011,
+          "approxSpeechOnset": 0.085011,
+          "approxSpeechOffset": 3.635011,
+          "rawLeadingTrimSamplesAt44100": 10363,
+          "rawTrailingTrimSamplesAt44100": 2646,
+          "rawWavSHA256": "6161341e8a9a9715b8ea35c83e2761e83ee39c752ecb0be85e79604baad2c827"
+        },
+        {
+          "id": "places",
+          "ref": "Genesis 48:13",
+          "caption": "Menashe, the firstborn, stands on Yaakov’s right; Ephraim on his left.",
+          "startSample": 174416,
+          "endSample": 377938,
+          "start": 3.955011,
+          "end": 8.570023,
+          "approxSpeechOnset": 4.040023,
+          "approxSpeechOffset": 8.450023,
+          "rawLeadingTrimSamplesAt44100": 9922,
+          "rawTrailingTrimSamplesAt44100": 441,
+          "rawWavSHA256": "a39f3f08fd20df6a04738c4d16568b8a3dd0c92b3c5a946cb2259a9c12dba664"
+        },
+        {
+          "id": "reach",
+          "ref": "Genesis 48:14",
+          "caption": "Yaakov reaches across. His right hand rests on Ephraim’s head.",
+          "startSample": 386758,
+          "endSample": 558087,
+          "start": 8.770023,
+          "end": 12.655034,
+          "approxSpeechOnset": 8.855034,
+          "approxSpeechOffset": 12.535034,
+          "rawLeadingTrimSamplesAt44100": 9040,
+          "rawTrailingTrimSamplesAt44100": 441,
+          "rawWavSHA256": "145c8aabb14efb694145aea74b20bfae19ccdb4be4bf1065c67be0a29d7ba049"
+        },
+        {
+          "id": "cross-hold",
+          "ref": "Genesis 48:14",
+          "caption": "His left hand rests on Menashe’s head. The brothers have stayed in place; it is Yaakov’s hands that cross.",
+          "startSample": 566907,
+          "endSample": 845399,
+          "start": 12.855034,
+          "end": 19.170045,
+          "approxSpeechOnset": 12.940045,
+          "approxSpeechOffset": 19.050045,
+          "rawLeadingTrimSamplesAt44100": 10363,
+          "rawTrailingTrimSamplesAt44100": 2205,
+          "rawWavSHA256": "9fb86844ac151ee1c644cb3a0f56e2f73300a4ec3553d1a6f937300ce14ca96d"
+        }
+      ]
+    },
+    "es": {
+      "language": "es",
+      "voice": "KittenTTS 2 Pico / Pablo",
+      "file": "tracks/es-vayechi.mp3",
+      "sha256": "9a19f1aa28867deaa1d69ba3015042a30c28831a013142f4c4bb00c1f243371d",
+      "bytes": 261596,
+      "durationSamples": 821144,
+      "duration": 18.620045,
+      "container": "MP3 / MPEG-1 Layer III, stereo dual-mono, 44.1 kHz, 112 kbps; includes Xing gapless duration metadata",
+      "level": {
+        "mixGainDb": -3.39,
+        "mp3Decoded": {
+          "integratedLUFS": -18.02,
+          "truePeakDbTP": -4.22,
+          "rangeLU": 1.7
+        }
+      },
+      "beats": [
+        {
+          "id": "approach",
+          "ref": "Genesis 48:13",
+          "caption": "Yosef acerca a sus hijos a su padre, Yaakov, para que los bendiga.",
+          "startSample": 0,
+          "endSample": 149279,
+          "start": 0.0,
+          "end": 3.385011,
+          "approxSpeechOnset": 0.085011,
+          "approxSpeechOffset": 3.265011,
+          "rawLeadingTrimSamplesAt44100": 11245,
+          "rawTrailingTrimSamplesAt44100": 13671,
+          "rawWavSHA256": "f2f08e21881cdbdc58a86b075e24fad9f2eb0828e95c57e1c76e9f43fa448bc3"
+        },
+        {
+          "id": "places",
+          "ref": "Genesis 48:13",
+          "caption": "Menashe, el primogénito, queda a la derecha de Yaakov; Efraim, a su izquierda.",
+          "startSample": 158099,
+          "endSample": 342658,
+          "start": 3.585011,
+          "end": 7.770023,
+          "approxSpeechOnset": 3.670023,
+          "approxSpeechOffset": 7.650023,
+          "rawLeadingTrimSamplesAt44100": 10804,
+          "rawTrailingTrimSamplesAt44100": 13010,
+          "rawWavSHA256": "9c80d81a8a3c6b9cb049c4514c6ffe280a9d7b03541e5b52130e78727bb0d52b"
+        },
+        {
+          "id": "reach",
+          "ref": "Genesis 48:14",
+          "caption": "Yaakov extiende el brazo derecho y apoya la mano sobre la cabeza de Efraim.",
+          "startSample": 351478,
+          "endSample": 520602,
+          "start": 7.970023,
+          "end": 11.805034,
+          "approxSpeechOnset": 8.055034,
+          "approxSpeechOffset": 11.685034,
+          "rawLeadingTrimSamplesAt44100": 11245,
+          "rawTrailingTrimSamplesAt44100": 13671,
+          "rawWavSHA256": "522bc0acbaeb97fd71512d653fe625b10e841c1200afa81229741bd3d677bfaa"
+        },
+        {
+          "id": "cross-hold",
+          "ref": "Genesis 48:14",
+          "caption": "Su mano izquierda descansa sobre la cabeza de Menashe. Los hermanos no han cambiado de lugar: son las manos de Yaakov las que se cruzan.",
+          "startSample": 529422,
+          "endSample": 821144,
+          "start": 12.005034,
+          "end": 18.620045,
+          "approxSpeechOnset": 12.090045,
+          "approxSpeechOffset": 18.500045,
+          "rawLeadingTrimSamplesAt44100": 11245,
+          "rawTrailingTrimSamplesAt44100": 14553,
+          "rawWavSHA256": "abbfff2f9e9b644ce412be2fb928d57c01b893d7b07a70cb900db4fa27670d4b"
+        }
+      ]
+    },
+    "he": {
+      "language": "he",
+      "voice": "BlueV3 / David",
+      "file": "tracks/he-vayechi.mp3",
+      "sha256": "027f108c61bb9005c2334aef4c0942895606259325eb5dd066fbecad93ae5fd1",
+      "bytes": 302204,
+      "durationSamples": 948700,
+      "duration": 21.512472,
+      "container": "MP3 / MPEG-1 Layer III, stereo dual-mono, 44.1 kHz, 112 kbps; includes Xing gapless duration metadata",
+      "level": {
+        "mixGainDb": -3.36,
+        "mp3Decoded": {
+          "integratedLUFS": -17.51,
+          "truePeakDbTP": -4.19,
+          "rangeLU": 3.7
+        }
+      },
+      "beats": [
+        {
+          "id": "approach",
+          "ref": "Genesis 48:13",
+          "caption": "יוסף מקרב את בניו אל יעקב אביו כדי שיברך אותם.",
+          "startSample": 0,
+          "endSample": 174857,
+          "start": 0.0,
+          "end": 3.965011,
+          "approxSpeechOnset": 0.085011,
+          "approxSpeechOffset": 3.845011,
+          "rawLeadingTrimSamplesAt44100": 1984,
+          "rawTrailingTrimSamplesAt44100": 13623,
+          "rawWavSHA256": "44c8b7d6ad9810f432765dfb5378274d017e7d60dde3e501f0085450dc01424c"
+        },
+        {
+          "id": "places",
+          "ref": "Genesis 48:13",
+          "caption": "מנשה הבכור ניצב לימינו של יעקב, ואפרים לשמאלו.",
+          "startSample": 183677,
+          "endSample": 380143,
+          "start": 4.165011,
+          "end": 8.620023,
+          "approxSpeechOnset": 4.250023,
+          "approxSpeechOffset": 8.500023,
+          "rawLeadingTrimSamplesAt44100": 220,
+          "rawTrailingTrimSamplesAt44100": 9138,
+          "rawWavSHA256": "647048f37eb74b409bcb8b90d73f03440da92936f7979154cdd996bfd1522b23"
+        },
+        {
+          "id": "reach",
+          "ref": "Genesis 48:14",
+          "caption": "יעקב מושיט את יד ימינו ומניח אותה על ראש אפרים.",
+          "startSample": 388963,
+          "endSample": 604499,
+          "start": 8.820023,
+          "end": 13.70746,
+          "approxSpeechOnset": 8.880023,
+          "approxSpeechOffset": 13.660023,
+          "rawLeadingTrimSamplesAt44100": 0,
+          "rawTrailingTrimSamplesAt44100": 0,
+          "rawWavSHA256": "283f2225628a0ff0fecc65df40a0e0cbcd315f2991a66a260bb39d2732056dbe"
+        },
+        {
+          "id": "cross-hold",
+          "ref": "Genesis 48:14",
+          "caption": "יד שמאלו מונחת על ראש מנשה. האחים נשארים במקומם; ידיו של יעקב הן שמצטלבות.",
+          "startSample": 613319,
+          "endSample": 948700,
+          "start": 13.90746,
+          "end": 21.512472,
+          "approxSpeechOnset": 13.992472,
+          "approxSpeechOffset": 21.392472,
+          "rawLeadingTrimSamplesAt44100": 661,
+          "rawTrailingTrimSamplesAt44100": 6288,
+          "rawWavSHA256": "1d5d9696eb41f3bcb7bd6776b2d3b4925e81b8367681d0f58fe56282d07593de"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "aliyah": 2,
+  "index": 1,
+  "refs": "Genesis 37:12–22",
+  "title": {
+    "en": "Seeking his brothers: Reuven intervenes",
+    "es": "En busca de sus hermanos: Reuven interviene",
+    "he": "בחיפוש אחר האחים: ראובן מתערב"
+  },
+  "native": {
+    "parshaId": 9,
+    "parsha": "Vayeshev",
+    "ledgerLocator": "olam-expanded-ledger/part-6WPW2R7B.js → Vayeshev (parsha id 9), aliyot[num=2], fields verses, pshat, olamKatan",
+    "verses": "37:12–22",
+    "pshat": "Brothers pasture sheep in Shechem; Yaakov sends Yosef to check their welfare; a mysterious \"man\" directs him to Dotan; brothers plot to kill \"this master of dreams\"; Reuven intervenes—\"shed no blood, cast him into this pit\"—intending to rescue him later.",
+    "olamKatan": "The psyche’s pragmatic parts conspire to silence its vulnerable dreamer out of fear of exposure (\"what will become of his dreams?\", Emuna); Reuven’s half-measure (the pit instead of direct confrontation) shows well-meaning but incomplete leadership.",
+    "stageRegistryLocator": "olam-sprite-production/roster/native-roster.json → stages[parshaId=9, aliyah=2]",
+    "nativeShownCast": [
+      {
+        "actorId": "yaakov",
+        "art": "https://ani-mamin.base44.app/olam-katan/assets/cast/yaakov.png"
+      },
+      {
+        "actorId": "yosef",
+        "art": "https://ani-mamin.base44.app/olam-katan/assets/cast/yosef_coat.png"
+      }
+    ],
+    "nativeShownProps": [
+      {
+        "id": "ketonet_pasim",
+        "art": "https://ani-mamin.base44.app/olam-katan/assets/props/ketonet_pasim.png",
+        "use": "Existing visual marker is not a newly presented tunic in this aliyah. Hide during cinematic if it competes with clothed Yosef; preserve/restore original state."
+      }
+    ],
+    "scope": "Only parsha 9, aliyah index 1, in native stage mode; no autoplay or weekly default override. A1 native overlay is a separate scope.",
+    "ledgerQuoteVerified": true,
+    "peshat": "Brothers pasture sheep in Shechem; Yaakov sends Yosef to check their welfare; a mysterious \"man\" directs him to Dotan; brothers plot to kill \"this master of dreams\"; Reuven intervenes—\"shed no blood, cast him into this pit\"—intending to rescue him later.",
+    "inner": "The psyche’s pragmatic parts conspire to silence its vulnerable dreamer out of fear of exposure (\"what will become of his dreams?\", Emuna); Reuven’s half-measure (the pit instead of direct confrontation) shows well-meaning but incomplete leadership.",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 1,
+      "verses": "37:12–22",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.37.12-22",
+    "https://www.sefaria.org/Genesis.37.12-14",
+    "https://www.sefaria.org/Genesis.37.15-17",
+    "https://www.sefaria.org/Genesis.37.18-20",
+    "https://www.sefaria.org/Genesis.37.21-22"
+  ],
+  "sourceVerification": {
+    "method": "Retrieved Genesis 37:12-22 from Sefaria source-text connector; eleven Hebrew verses, Miqra according to the Masorah edition. Checked every narrative beat against the Hebrew. The script is original third-person paraphrase, not borrowed English or Spanish translations.",
+    "boundaries": "The anonymous איש remains unnamed; no angelic identity in narrator or art. Reuven's intention to return Yosef to his father is stated explicitly in v.22; an actual throw, stripped tunic, pit emptiness, caravan and sale occur in the following aliyah (37:23 onward) and must not appear. The wild animal is the brothers' proposed false account, not an actual event shown.",
+    "transcriptWordCounts": {
+      "en": 205,
+      "es": 206,
+      "he": 147
+    }
+  },
+  "target": {
+    "durationSeconds": [
+      60,
+      85
+    ],
+    "note": "Initial estimate from narration lengths, not measured audio. Use native voices and exact per-language sample clocks with short visual acting holds. Do not fill time with invented plot details."
+  },
+  "assetRegistry": {
+    "confirmed": {
+      "yaakov": "Native olive tunic and striped headwrap. A1 merged asset actions idle, gesture, sit.",
+      "yosef_coat": "Native young coat variant, not viceroy or smiling tribe icon. A1 merged actions idle, listen, gesture, sit, tell; existing normalized full walk sheet is provisional, verify alternate-leg support before travel shots. Coat remains worn for all A2.",
+      "reuven": "Native cast identity, neutral handheld-prop-free A1 merged variant, gesture/listen/idle.",
+      "brothers": "Confirmed A1 merged characters shimon, levi, yehudah, dan, naftali, gad, asher, yissachar, zevulun. Stage representative anonymous group, not named narrators or individual attribution; Reuven only individually named by Torah here. Binyamin not used.",
+      "sheep": "A1 authored grazing atlas, existing alert/lower/graze/chew frames, source-neutral flock.",
+      "canaan-hills": "A1 approved transparent theatrical hillside scenery, reused as nonliteral Canaan visual atmosphere; no claim of exact Shechem/Dotan terrain."
+    },
+    "requiredOrVerify": {
+      "field-man": "Scene-only figure, adult neutral plain garment, full body anonymous human. No named character sprite reused, halo/wings or fantastical light. Needs front/three-quarter idle, gentle question/indicating gesture, listen. No invented biographical profile or chat route.",
+      "pit": "A pit is explicitly the proposed location in 37:20,22. A native Vayeshev stage pit geometry is known on A1 terrain, but A2 instance/topology, exact visual appropriateness and reversibility must be independently verified. If unavailable create simple empty unornamented source-neutral pit/rim prop; never depict Yosef inside this aliyah.",
+      "path": "Confirm terrain route space for short walk. If coat walk remains provisional, use clearly indicated match cuts between Hebron, Shechem and Dotan rather than sliding static poses. No cartographic coordinates or invented exact path."
+    }
+  },
+  "beats": [
+    {
+      "id": "send",
+      "refs": "Genesis 37:12–13",
+      "setting": "Waking Canaan; brief flock shot in Shechem, then father and son in Hebron. Two locations connected by a cut, not one implied meeting.",
+      "cast": [
+        "brothers (representative native shepherd group; no Binyamin, no speaker attribution)",
+        "yaakov",
+        "yosef_coat"
+      ],
+      "props": [
+        "sheep",
+        "canaan-hills"
+      ],
+      "action": "Show grazing sheep near a small grouping of brothers, then cut to Yaakov gently beckoning and Yosef responding with a ready gesture. Do not give characters generated lip-synced dialogue.",
+      "en": "Yosef’s brothers went to pasture their father’s flock in Shechem. Yaakov told Yosef he would send him to his brothers, and Yosef was ready to go.",
+      "es": "Los hermanos de Yosef fueron a pastorear el rebaño de su padre en Shejem. Yaakov le dijo a Yosef que lo enviaría con ellos, y Yosef estuvo dispuesto a ir.",
+      "he": "אחי יוסף הלכו לרעות את צאן אביהם בשכם. יעקב אמר ליוסף שהוא שולח אותו אל אחיו, ויוסף היה מוכן לצאת."
+    },
+    {
+      "id": "journey",
+      "refs": "Genesis 37:14",
+      "setting": "Hebron valley → Shechem; separate journey locations, not an asserted geographic route.",
+      "cast": [
+        "yaakov",
+        "yosef_coat"
+      ],
+      "props": [
+        "canaan-hills"
+      ],
+      "action": "Father gestures toward the horizon. Cut to Yosef alone on a path; use real walk-cycle if validated, otherwise dissolve/cut between planted poses and separate landmarks instead of moving a static portrait.",
+      "en": "His father asked him to see how his brothers and the flock were doing and bring him news. Yosef left the valley of Hebron and arrived in Shechem.",
+      "es": "Su padre le pidió que averiguara cómo estaban sus hermanos y el rebaño, y que regresara con noticias. Yosef salió del valle de Hebrón y llegó a Shejem.",
+      "he": "אביו ביקש ממנו לבדוק מה שלום אחיו ומה שלום הצאן ולשוב עם תשובה. יוסף יצא מעמק חברון והגיע לשכם."
+    },
+    {
+      "id": "lost",
+      "refs": "Genesis 37:15–16",
+      "setting": "A field near Shechem; open, empty ground with no brothers in view.",
+      "cast": [
+        "yosef_coat",
+        "field-man (required, unidentified human)"
+      ],
+      "props": [
+        "canaan-hills"
+      ],
+      "action": "Yosef looks around and pauses. A plain adult approaches in a reverse shot. He makes a questioning gesture; Yosef responds. Body movement, not invented expression or supernatural effect.",
+      "en": "A man found Yosef wandering in a field and asked what he was looking for. Yosef said he was seeking his brothers and asked where they were pasturing.",
+      "es": "Un hombre encontró a Yosef deambulando por el campo y le preguntó qué buscaba. Yosef respondió que buscaba a sus hermanos y preguntó dónde estaban pastoreando.",
+      "he": "איש מצא את יוסף תועה בשדה ושאל מה הוא מחפש. יוסף השיב שהוא מחפש את אחיו ושאל היכן הם רועים."
+    },
+    {
+      "id": "dotan",
+      "refs": "Genesis 37:17",
+      "setting": "Field near Shechem → distinct Dotan pastoral sector.",
+      "cast": [
+        "field-man",
+        "yosef_coat",
+        "brothers (native representative group)"
+      ],
+      "props": [
+        "canaan-hills",
+        "sheep (reuse; optional)"
+      ],
+      "action": "Anonymous man gently indicates a direction; a travel cut brings Yosef to view of group in Dotan. No halos, mark of angel identity, invented landscape geography or actual meeting yet.",
+      "en": "The man said he had heard them planning to go to Dotan. Yosef followed his brothers and found them there.",
+      "es": "El hombre le dijo que había oído que pensaban ir a Dotán. Yosef siguió en busca de sus hermanos y los encontró allí.",
+      "he": "האיש סיפר ששמע אותם אומרים שילכו לדותן. יוסף הלך בעקבות אחיו ומצא אותם שם."
+    },
+    {
+      "id": "distance",
+      "refs": "Genesis 37:18–19",
+      "setting": "Dotan; clear depth separation between approaching Yosef and brothers.",
+      "cast": [
+        "yosef_coat",
+        "brothers (anonymous representative native group; Reuven may be visible but not an attributed plot speaker)"
+      ],
+      "props": [
+        "canaan-hills"
+      ],
+      "action": "Shot of brothers noticing a distant silhouette; countershot of Yosef well away. Return to group exchanging subdued hostile gestures, not an action attack.",
+      "en": "His brothers saw him from a distance. Before he reached them, they plotted to kill him and identified him as the dreamer who was coming.",
+      "es": "Sus hermanos lo vieron desde lejos. Antes de que se acercara, conspiraron para matarlo y lo señalaron como el soñador que se aproximaba.",
+      "he": "אחיו ראו אותו מרחוק. לפני שהתקרב אליהם הם התנכלו לו להמיתו, וקראו לו בעל החלומות שמתקרב."
+    },
+    {
+      "id": "plot",
+      "refs": "Genesis 37:20",
+      "setting": "Dotan dry terrain; empty pit visible aside group.",
+      "cast": [
+        "brothers (group only; do not choose an alleged individual instigator)"
+      ],
+      "props": [
+        "pit (verify native geometry or make empty asset)",
+        "canaan-hills"
+      ],
+      "action": "Cut to the empty pit while group gestures toward it. No assault, fall, weapons, gore or animal attack. Their threatened false report remains narrator context only; no staged flash-forward.",
+      "en": "They proposed killing him, throwing him into a pit, and claiming a wild animal had devoured him. They wondered what would become of his dreams.",
+      "es": "Propusieron matarlo, arrojarlo a un pozo y decir que una fiera lo había devorado. Se preguntaban qué sería de sus sueños.",
+      "he": "הם הציעו להרוג אותו, להשליך אותו לבור ולספר שחיה רעה אכלה אותו. הם שאלו מה יהיה מחלומותיו."
+    },
+    {
+      "id": "reuven",
+      "refs": "Genesis 37:21",
+      "setting": "Dotan; Reuven steps into a distinct foreground framing.",
+      "cast": [
+        "reuven",
+        "brothers (representative group)"
+      ],
+      "props": [
+        "pit",
+        "canaan-hills"
+      ],
+      "action": "Reuven faces the group with a clear nonviolent open-palm stopping gesture. Hold for his objection. No fabricated shouting, attack, touching Yosef or claims of which sibling was persuaded.",
+      "en": "Reuven heard the plan and intervened to save Yosef from their hands. He urged his brothers not to take his life.",
+      "es": "Reuven oyó el plan e intervino para salvar a Yosef de sus manos. Les pidió a sus hermanos que no le quitaran la vida.",
+      "he": "ראובן שמע את התוכנית והתערב כדי להציל את יוסף מידיהם. הוא ביקש מאחיו לא להמית אותו."
+    },
+    {
+      "id": "intention",
+      "refs": "Genesis 37:22",
+      "setting": "Dotan; Reuven, group and still-empty pit; final unacted pause.",
+      "cast": [
+        "reuven",
+        "brothers (representative group)",
+        "yosef_coat (distant only)"
+      ],
+      "props": [
+        "pit",
+        "canaan-hills"
+      ],
+      "action": "Reuven indicates the still-empty pit with restrained gesture. End on his thoughtful separation from group; Yosef remains unharmed at a distance. Narrator explains his stated intention from v.22. Do not show rescue, a fall, stripping, sale or later pit contents.",
+      "en": "He told them not to shed blood, but to put Yosef into the pit without laying a hand on him. Reuven intended to rescue Yosef later and return him to his father.",
+      "es": "Les dijo que no derramaran sangre, sino que metieran a Yosef en el pozo sin ponerle la mano encima. Reuven tenía la intención de rescatarlo después y devolverlo a su padre.",
+      "he": "הוא אמר להם שלא ישפכו דם, אלא ישליכו את יוסף לבור בלי להרים עליו יד. ראובן התכוון להציל אותו אחר כך ולהשיב אותו אל אביו."
+    }
+  ],
+  "inner": {
+    "presentation": "Separate existing Insights/inner-Adam track ONLY; this is a teaching-framework interpretation from the native ledger, not spoken by the Torah narrator or presented as the characters' historical inner thoughts. No additional commentary citation inferred.",
+    "ledgerLocator": "Native Vayeshev aliyah 2 olamKatan field (quoted above); Emuna framework attribution there.",
+    "en": "Within the Emuna framework, Yosef stands for the vulnerable dreamer, while the pragmatic powers of the psyche fear what his vision might expose. Reuven tries to protect him, but offers a partial solution instead of directly confronting the group's direction. Reflect on when practical caution suppresses possibility, and when helpful intentions need courageous, complete action.",
+    "es": "En el marco de Emuna, Yosef representa al soñador vulnerable, mientras que las facultades pragmáticas de la psique temen lo que su visión podría revelar. Reuven intenta protegerlo, pero ofrece una solución parcial en lugar de afrontar directamente el rumbo del grupo. Podemos reflexionar sobre cuándo la prudencia práctica apaga una posibilidad y cuándo una buena intención necesita una acción más completa y valiente.",
+    "he": "במסגרת הלימוד של אמונה, יוסף מייצג את החולם הפגיע שבאדם, ואילו הכוחות המעשיים בנפש חוששים ממה שחזונו עלול לחשוף. ראובן מנסה להגן עליו, אך מציע פתרון חלקי במקום להתעמת ישירות עם הכיוון של הקבוצה. אפשר להתבונן מתי זהירות מעשית משתיקה אפשרות, ומתי כוונה טובה זקוקה לפעולה אמיצה ושלמה יותר."
+  },
+  "unresolved": [
+    "Generate anonymous field-man full-body art; the verse names no identity. Do not reuse any named cast actor or offer fabricated character chat. If artwork unavailable, use only the narrator with planted Yosef and off-screen gesture; disclose missing figure rather than mislabel another actor.",
+    "Verify A2 actual native terrain and pit geometry/visibility via runtime; A1 mask/restore function was explicitly scoped to aliyah index 0 and MUST NOT be blindly reused. Ensure only relevant native terrain and art retained, not unrelated Egypt or neighboring-stage content.",
+    "Verify full-body coat gait visually (existing four-pose preview not final gait). Do not slide static sprites across long travel. Short travel cuts are acceptable while true gait is under refinement.",
+    "Choose neutral representative brother group from A1 assets without assigning specific plot speech to named individuals except Reuven. Explicitly avoid Binyamin, viceroy Yosef, wild animal depiction and future-event assets.",
+    "Generate and independently review three-language audio, precise decoded cue/visual clocks, portrait camera fit, pause/seek/locale-switch/return and failure restoration; no rendering, deployment or live testing was performed for this prep."
+  ]
+}

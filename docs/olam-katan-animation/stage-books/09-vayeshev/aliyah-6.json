@@ -1,0 +1,200 @@
+{
+  "aliyah": 6,
+  "index": 5,
+  "refs": "Genesis 39:7–23",
+  "native": {
+    "peshat": "Potiphar’s wife propositions Yosef daily; he refuses (\"How could I sin against God?\"); on a festival day she grabs his garment (bigdo); he leaves the garment and flees outside; she frames him; Potiphar casts him into royal prison (Beit HaSohar), where the warden soon puts him in charge.",
+    "inner": "(See Gap #2) Juxtaposed to Tamar (Bereishit Rabbah 85:1); seeing Yaakov’s image, Yosef masters Yesod (Sotah 36b; Bereishit Rabbah 87:7; Rambam Issurei Biah 22:21), willingly forfeiting his outer garment/reputation to protect inner covenantal truth.",
+    "locator": "Existing native core part-6WPW2R7B.js SHA256 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef, export g.find(p=>p.id===9).aliyot[5], Ya/ib/kb actual native selection. Exact range 39:7–23; gapId 2; tier kaved, motor Ta'avah, need HaMakom HaPnimi, phase Confrontation & Clarification.",
+    "correction": "Native peshat calls the day a festival, but 39:11 only states that one day Yosef entered to work with no one else from household present. Festival is separate rabbinic interpretation. Native prior citation Bereishit Rabbah 85:1 should be corrected to the juxtaposition in 85:2. Do not alter native ledger here. Native selector only Yosef in inappropriate Vayeshev multicolor coat; stripped earlier at Genesis 37:23. Neither later Egyptian viceroy nor tribal wardrobe fits.",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 5,
+      "verses": "39:7–23",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.39.7-23",
+    "https://www.sefaria.org/Genesis.39.7-9",
+    "https://www.sefaria.org/Genesis.39.10-11",
+    "https://www.sefaria.org/Genesis.39.12-13",
+    "https://www.sefaria.org/Genesis.39.14-16",
+    "https://www.sefaria.org/Genesis.39.17-19",
+    "https://www.sefaria.org/Genesis.39.20-21",
+    "https://www.sefaria.org/Genesis.39.22-23"
+  ],
+  "beats": [
+    {
+      "id": "trust-refused",
+      "refs": "Genesis 39:7–9",
+      "setting": "Egypt — Potiphar's household",
+      "cast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "props": [
+        "neutral household courtyard/table"
+      ],
+      "action": "Two separated fully clothed figures; wife makes request with ordinary open-hand gesture, Yosef answers/refuses. No contact or sexualized action. Yosef's reference art must be new Egyptian household-servant costume, neither rainbow coat nor later royal regalia.",
+      "en": "Potiphar's wife asked Yosef to lie with her. He refused. His master had entrusted him with the household. He would not betray that trust or sin against Hashem.",
+      "es": "La esposa de Potifar le pidió a Yosef que se acostara con ella. Él se negó. Su amo le había confiado la casa. No traicionaría esa confianza ni pecaría contra Hashem.",
+      "he": "אשת פוטיפר ביקשה מיוסף לשכב איתה, והוא סירב. אדוניו הפקיד בידיו את ניהול הבית. הוא לא רצה לבגוד באמון הזה ולחטוא להשם."
+    },
+    {
+      "id": "daily-pressure",
+      "refs": "Genesis 39:10–11",
+      "setting": "Egypt — same household, one day otherwise empty",
+      "cast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "props": [
+        "same household work surface"
+      ],
+      "action": "Repeated pressure represented restrained ordinary gestures, then a clear empty work space. No festival depicted, no invented cause for absence; don't make crowd depart on unsupported details.",
+      "en": "Day after day she pressed him, but he would not agree. One day he came into the house to work, and none of the household members were inside.",
+      "es": "Día tras día insistía, pero él no accedía. Un día Yosef entró en la casa para trabajar, cuando no había allí nadie más del personal de la casa.",
+      "he": "יום אחר יום היא המשיכה להפציר בו, אך יוסף לא נענה לה. יום אחד הגיע לבית כדי לעשות את עבודתו, ואיש מאנשי הבית לא היה שם."
+    },
+    {
+      "id": "garment-escape",
+      "refs": "Genesis 39:12–13",
+      "setting": "Egypt — house doorway leading outside",
+      "cast": [
+        "yosef-household",
+        "potiphar-wife"
+      ],
+      "props": [
+        "plain detachable outer garment",
+        "doorway"
+      ],
+      "action": "Cut from her holding the edge of the garment to Yosef leaving outside in a modest underlying tunic; show textile left behind, not explicit undressing, touching bodies or violent action. The garment is NOT the earlier ketonet pasim. No literal later viceroy outfit.",
+      "en": "She caught him by his garment. Yosef left the garment in her hand, escaped her hold and went outside.",
+      "es": "Ella lo sujetó por la ropa. Yosef dejó la prenda en su mano, se apartó de ella y salió de la casa.",
+      "he": "היא תפסה את יוסף בבגדו. הוא השאיר את הבגד בידה, נמלט ממנה ויצא החוצה."
+    },
+    {
+      "id": "false-household-account",
+      "refs": "Genesis 39:14–16",
+      "setting": "Egypt — household, after Yosef departed",
+      "cast": [
+        "potiphar-wife",
+        "household-members"
+      ],
+      "props": [
+        "same detached garment"
+      ],
+      "action": "Wife addresses neutral household group while showing the retained garment. Do not reenact the alleged event or present the false claim as reality. Yosef is absent. Hold garment until master returns; no character caricature.",
+      "en": "She summoned the household and gave a false account, claiming that Yosef had approached her and fled when she cried out. She kept his garment until his master returned.",
+      "es": "Ella llamó a la gente de la casa y dio una versión falsa: aseguró que Yosef se había acercado a ella y había huido al oír sus gritos. Guardó la prenda hasta que volvió su amo.",
+      "he": "היא קראה לאנשי הבית וסיפרה סיפור שקרי: לטענתה יוסף התקרב אליה וברח כשצעקה. את הבגד שמרה אצלה עד שאדונו חזר."
+    },
+    {
+      "id": "master-hears",
+      "refs": "Genesis 39:17–19",
+      "setting": "Egypt — household, master's return",
+      "cast": [
+        "potiphar-wife",
+        "potiphar"
+      ],
+      "props": [
+        "same detached garment"
+      ],
+      "action": "Wife repeats account; master listens and shows displeasure through restrained posture. No invented claim about inner motives, no physical punishment or raised aggressive gesture. Keep role identity distinct from Pharaoh.",
+      "en": "She repeated the accusation to her husband, describing Yosef as the one who had done wrong. When Yosef's master heard her account, he became angry.",
+      "es": "Repitió la acusación ante su marido, haciendo recaer la culpa sobre Yosef. Al escuchar aquella versión, el amo de Yosef se enfureció.",
+      "he": "היא חזרה על ההאשמה בפני בעלה וטענה שיוסף עשה לה עוול. כשאדונו של יוסף שמע את דבריה, הוא כעס מאוד."
+    },
+    {
+      "id": "royal-prison",
+      "refs": "Genesis 39:20–21",
+      "setting": "Egypt — prison holding royal prisoners",
+      "cast": [
+        "yosef-prison",
+        "prison-warden"
+      ],
+      "props": [
+        "stone prison doorway symbolic"
+      ],
+      "action": "Clear transition from house to prison matching verse 20; fully clothed Yosef enters, warden receives him. No shackling, beating, dungeon torture or exact architecture invented. Hashem's presence is narrative, not human avatar or literal emitted beam.",
+      "en": "Yosef was put in the prison where the king's prisoners were held. Even there, Hashem was with him, extended kindness to him, and helped him find favor with the warden.",
+      "es": "Yosef fue encarcelado donde estaban los prisioneros del rey. Incluso allí, Hashem estuvo con él, le mostró bondad e hizo que se ganara el favor del encargado de la prisión.",
+      "he": "יוסף הושם בבית הסוהר שבו הוחזקו אסירי המלך. גם שם השם היה איתו, גמל לו חסד, ונתן לו חן בעיני שר בית הסוהר."
+    },
+    {
+      "id": "prison-trust",
+      "refs": "Genesis 39:22–23",
+      "setting": "Egypt — same royal prison",
+      "cast": [
+        "yosef-prison",
+        "prison-warden",
+        "prisoners-neutral-crowd"
+      ],
+      "props": [
+        "same stone prison doorway",
+        "symbolic work table if needed"
+      ],
+      "action": "Warden entrusts Yosef with oversight; show Yosef calmly attending to ordinary work and neutral group as an illustrative gesture, not a specific task or invented job title. No cupbearer or baker yet (next aliyah 40:1 onward).",
+      "en": "The warden entrusted Yosef with the prisoners and the work done there. He no longer needed to supervise what he had placed in Yosef's hands, because Hashem brought success to what Yosef did.",
+      "es": "El encargado confió a Yosef los prisioneros y el trabajo que allí se realizaba. Ya no necesitaba supervisar lo que había puesto en sus manos, porque Hashem hacía prosperar lo que Yosef realizaba.",
+      "he": "שר בית הסוהר הפקיד בידי יוסף את האסירים ואת העבודה שנעשתה שם. הוא לא היה צריך לפקח על מה שהפקיד בידיו, כי השם נתן הצלחה במעשיו של יוסף."
+    }
+  ],
+  "inner": {
+    "presentation": "Existing separate Insights only, explicitly course synthesis or named commentary, not part of peshat narration. No psychological motive asserted as a fact or modern moral judgment about a whole gender.",
+    "courseApplication": {
+      "en": "The course's Yesod reading distinguishes inner covenantal integrity from external clothing or reputation. Yosef can lose an outer garment and public standing while remaining faithful to his commitments.",
+      "es": "La lectura del curso sobre Yesod distingue la integridad del pacto interior de la ropa y la reputación exterior. Yosef puede perder la prenda y su posición pública sin abandonar sus compromisos.",
+      "he": "קריאת הקורס במידת היסוד מבחינה בין נאמנות לברית שבפנים לבין בגד או מוניטין חיצוני. יוסף מאבד את הבגד ואת מעמדו, אך אינו מוותר על מחויבותו."
+    },
+    "nativeReferences": [
+      {
+        "ref": "Bereishit Rabbah 85:2",
+        "url": "https://www.sefaria.org/Bereishit_Rabbah.85.2",
+        "role": "Verified exact Rabbi Shmuel bar Nachman juxtaposition of Tamar and Potiphar’s wife, attributed commentary with an interpretive account of intentions. Native pointer 85:1 is wrong. Do not equate their actions, excuse false accusations, or encode this as a literal Torah motive."
+      },
+      {
+        "ref": "Bereishit Rabbah 87:7",
+        "url": "https://www.sefaria.org/Bereishit_Rabbah.87.7",
+        "role": "Verified rabbinic alternative readings of the empty household/day, including Nile celebration/theater, and Rav Huna in the name of Rabbi Matna about seeing father’s likeness. Different readings, not literal festival fact in 39:11."
+      },
+      {
+        "ref": "Sotah 36b",
+        "url": "https://www.sefaria.org/Sotah.36b",
+        "role": "Verified alternative work/intent readings, public holiday motif, and father’s likeness at the window in rabbinic expansion. Not literal verse 39:7–23; keep in separate explicitly attributed commentary and no sexualized imagery."
+      },
+      {
+        "ref": "Mishneh Torah, Forbidden Intercourse 22:21",
+        "url": "https://www.sefaria.org/Mishneh_Torah,_Forbidden_Intercourse.22.21",
+        "role": "Verified Rambam’s general advice on avoiding inappropriate situations and directing thought to Torah/wisdom; not commentary quoting what Yosef did."
+      }
+    ]
+  },
+  "unresolved": {
+    "source": "Primary Sefaria Genesis 39:7–23 Hebrew/English checked; all four named inner-source loci separately checked in Hebrew as documented. Narration is original parallel paraphrase in all three languages, not imported edition translation. All Torah verse ranges cover 7–23 once. Details of course-specific Yesod synthesis remain labelled interpretation.",
+    "voiceRuntime": "Estimated 60–85 seconds per locale (192 English/200 Spanish/153 Hebrew words); actual durations after future synthesis. No audio/video in this task. New narrative uses Hashem/ה׳; native peshat evidence preserves original wording solely as archival reference.",
+    "existingAssets": [
+      "Actual current A6 native selector returns only yosef_coat — WRONG for this narrative; do not use it. Existing character registry assets can inform identity style but must not be copied with incorrect costume.",
+      "Native Qt Vayeshev A6 shows coarse later Egypt cube at (.6,1.12,-1.35) for zero-index 4–6, palms/terrain; no named flat props selected by kb at index 5. Avoid pit motif and generic cube as asserted actual architecture.",
+      "Existing Yosef viceroy/tribal/coat assets are distinct variants. None is correct host/prison costume in Chapter 39.",
+      "Existing generic household architecture/neutral scenery may be reused if cleared and not misidentified; earlier ketonet_pasim prop must not be reused for this garment. No existing exact Potiphar, wife, warden, or household/prisoner group verified."
+    ],
+    "requiredAssets": [
+      "One new Egyptian household-period Yosef sprite variant and same-period prison variant or same plain garments if coherent; use separate neutral poses incl refusal, leaving, work and listening, not combat.",
+      "One plain removable outer garment prop and modest underlying layers. No color/shape specified in Torah.",
+      "Distinct unnamed Potiphar's wife and distinct Potiphar, not caricatures or invented faces claimed historical. Distinct unnamed prison keeper; anonymous household and prisoner groups are compose/crowd work, no fabricated named identities.",
+      "Safe household-to-prison environment and doorway; native terrain remains intact where feasible, props authored as illustrative designs only."
+    ],
+    "excluded": [
+      "No explicit sexual dialogue/visual, no undressing, violence or graphic punishment, no racialized caricature.",
+      "No claiming Yosef's later royal status or the cupbearer/baker dreams; those are after this aliyah. No named wife or prison keeper from the verses.",
+      "Do not depict a festival, father's image, or explicit mystical Yesod reading as peshat. Native source 85:1 correction to 85:2 is for future editorial review, not an in-place modification."
+    ]
+  },
+  "title": {
+    "en": "Yosef flees, and is sent to prison",
+    "es": "Yosef huye y termina en prisión",
+    "he": "יוסף נמלט ונשלח לבית הסוהר"
+  }
+}

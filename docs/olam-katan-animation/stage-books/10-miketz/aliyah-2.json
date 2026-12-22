@@ -1,0 +1,149 @@
+{
+  "aliyah": 2,
+  "index": 1,
+  "parshaId": 10,
+  "refs": "Genesis 41:15–38",
+  "title": {
+    "en": "One dream, fourteen years, a plan",
+    "es": "Un sueño, catorce años, un plan",
+    "he": "חלום אחד, ארבע עשרה שנה ותוכנית"
+  },
+  "native": {
+    "peshat": "Pharaoh asks Yosef to interpret; Yosef replies \"Bil’adai—it is not in me; Hashem will answer for Pharaoh’s welfare\"; reveals the two dreams are one (7 years of plenty, 7 of famine) and proposes a strategic grain-storage administrator; Pharaoh recognizes \"a man with the spirit of Hashem in him.\"",
+    "inner": "Bil’adai marks Yosef’s ego-maturation after two prison years; storing grain during plenty = banking spiritual clarity during high days (Mochin d’Gadlut) to survive dry seasons (Sfat Emet Miketz); Yosef bridges contradiction by seeing its unified Divine root (Likkutei Sichot).",
+    "locator": {
+      "source": "source/native-and-assets.json",
+      "nativeCoreSHA256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+      "parshaId": 10,
+      "aliyahNum": 2,
+      "zeroBasedIndex": 1,
+      "nativeVerseBounds": "41:15–38"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.41.15-38",
+    "https://www.sefaria.org/Rashi_on_Genesis.41.34.1"
+  ],
+  "beats": [
+    {
+      "id": "biladai",
+      "refs": "Genesis 41:15–16",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [],
+      "action": "Yosef newly prepared plain court-appropriate clothing after v14, not installed as viceroy. Narrator paraphrases Pharaoh and Yosef, no anthropomorphic Hashem or imagined exact speech beyond verse content.",
+      "en": "Pharaoh tells Yosef that he has heard of his ability to interpret dreams. Yosef replies that the answer does not come from himself: Hashem will answer for Pharaoh’s welfare.",
+      "es": "El faraón dice a Yosef que ha oído de su capacidad para interpretar sueños. Yosef responde que la respuesta no depende de él: Hashem dará respuesta para el bienestar del faraón.",
+      "he": "פרעה אומר ליוסף ששמע עליו שהוא יודע לפתור חלומות. יוסף עונה שהפתרון איננו מכוחו שלו: בלעדי, השם יענה את שלום פרעה.",
+      "holdAfterSeconds": 0.6
+    },
+    {
+      "id": "retells",
+      "refs": "Genesis 41:17–24",
+      "setting": "egypt-royal-court-to-dream-recall",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [
+        "dream-healthy-cow",
+        "dream-gaunt-cow",
+        "dream-seven-full-ears-one-stalk",
+        "dream-scorched-ears"
+      ],
+      "action": "Brief visualized recollection, clearly separated from A1 original dream, exact 7+7 cattle and 7+7 ears, full ears on one stalk. Lean animals unchanged in appearance after swallowing, no literal animal attack or violence; no actual crops in court.",
+      "en": "Pharaoh recounts both dreams. He adds that after the gaunt cows devoured the healthy ones, they looked just as emaciated as before. He repeats the dream of the grain and tells Yosef that the magicians could not explain either.",
+      "es": "El faraón relata ambos sueños. Añade que, tras devorar a las vacas robustas, las flacas seguían igual de demacradas. Cuenta nuevamente el sueño de las espigas y explica que los magos no pudieron interpretarlos.",
+      "he": "פרעה מספר את שני חלומותיו ומוסיף שגם אחרי שבלעו הפרות הרזות את הבריאות, מראיהן נותר רע כמו בתחילה. הוא חוזר על חלום השיבולים ומספר ליוסף שהחרטומים לא ידעו לפרש את החלומות.",
+      "holdAfterSeconds": 1
+    },
+    {
+      "id": "one-dream",
+      "refs": "Genesis 41:25–28",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [
+        "symbolic-years-seven-plus-seven"
+      ],
+      "action": "Show one integrated interpretive timeline: healthy cows/full ears correspond to seven good YEARS (same seven, not fourteen), lean cows/thin ears correspond to seven famine years; labels/graphic symbolic not actual future. Preserve count and unity.",
+      "en": "Yosef explains that the two dreams are one message. The seven healthy cows and seven good ears represent seven years; the seven gaunt cows and thin ears represent seven years of famine. Hashem has shown Pharaoh what is to come.",
+      "es": "Yosef explica que ambos sueños contienen un solo mensaje. Las siete vacas robustas y siete espigas buenas representan siete años; las siete vacas flacas y las espigas delgadas, siete años de hambre. Hashem ha mostrado al faraón lo que sucederá.",
+      "he": "יוסף מסביר ששני החלומות הם חלום אחד. שבע הפרות הטובות ושבע השיבולים הטובות הן שבע שנים; שבע הפרות הרזות והשיבולים הדקות הן שבע שנות רעב. השם הראה לפרעה את העתיד.",
+      "holdAfterSeconds": 0.8
+    },
+    {
+      "id": "double-confirmation",
+      "refs": "Genesis 41:29–32",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [
+        "symbolic-years-seven-plus-seven"
+      ],
+      "action": "Same 14-year symbolic timeline, abundance then famine, no actual suffering/corpses or speculative chronology. Two dreams repeating same matter indicates firmness and haste according to Yosef; no distinct prediction count.",
+      "en": "Seven years of great plenty will be followed by seven years of severe famine, so that abundance will be forgotten. The doubled dream shows that the matter is established by Hashem and will soon happen.",
+      "es": "Siete años de gran abundancia serán seguidos por siete de hambre tan grave que se olvidará la abundancia. La repetición del sueño indica que el asunto está fijado por Hashem y que pronto sucederá.",
+      "he": "יבואו שבע שנות שובע גדול, ואחריהן שבע שנות רעב כבד, עד שיישכח השובע. הישנות החלום פעמיים מלמדת שהדבר נכון מעם השם, והוא ממהר לעשותו.",
+      "holdAfterSeconds": 0.8
+    },
+    {
+      "id": "reserve-proposal",
+      "refs": "Genesis 41:33–36",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef"
+      ],
+      "props": [
+        "symbolic-one-fifth",
+        "symbolic-grain-reserve"
+      ],
+      "action": "Proposal ONLY, no completed warehouses, no official appointment, no viceroy robe or historic Egyptian tax rate beyond 41:34. One-fifth common peshat rendering of vechimesh; annotate alternate read in notes. Depict as one in five grain tokens; warehouse diagram symbolic future, not building physically.",
+      "en": "Yosef advises appointing a wise administrator and officials, collecting a fifth during the good years and storing grain in cities under Pharaoh’s authority. The food will be a reserve against the famine.",
+      "es": "Yosef aconseja nombrar a un administrador sabio y funcionarios, recoger una quinta parte durante los años buenos y almacenar grano en las ciudades bajo la autoridad del faraón. Será una reserva para afrontar el hambre.",
+      "he": "יוסף מציע למנות איש נבון וחכם ופקידים, לקחת חמישית בשנות השובע ולאגור תבואה בערים תחת יד פרעה. המזון ישמש פיקדון לשנות הרעב.",
+      "holdAfterSeconds": 0.9
+    },
+    {
+      "id": "recognition",
+      "refs": "Genesis 41:37–38",
+      "setting": "egypt-royal-court",
+      "cast": [
+        "pharaoh",
+        "yosef",
+        "egyptian-court-servants-unnamed"
+      ],
+      "props": [],
+      "action": "Pharaoh and servants approve proposal; Pharaoh asks about a person with spirit of Hashem in him. No literal depiction of spirit, divine figure, halo or installed Yosef; end before v39 appointment.",
+      "en": "The proposal pleases Pharaoh and his servants. Pharaoh asks whether such a man, in whom is the spirit of Hashem, can be found.",
+      "es": "La propuesta agrada al faraón y a sus siervos. El faraón pregunta si es posible encontrar a un hombre como este, en quien está el espíritu de Hashem.",
+      "he": "ההצעה מוצאת חן בעיני פרעה ובעיני עבדיו. פרעה שואל אם אפשר למצוא איש כזה, אשר רוח השם בו.",
+      "holdAfterSeconds": 0.8
+    }
+  ],
+  "inner": {
+    "en": "In the course framework, Biladai expresses humility: Yosef recognizes the gift without claiming its source as his own. The single message within two contrasting dreams suggests a unified root rather than disconnected events. The proposed grain reserve becomes an analogy for holding on to clarity during times of spiritual abundance so it can sustain one through leaner seasons.",
+    "es": "En el marco del curso, Biladai expresa humildad: Yosef reconoce el don sin atribuirse su origen. El único mensaje dentro de dos sueños opuestos sugiere una raíz unificada y no hechos desconectados. La reserva de grano se convierte en analogía de preservar la claridad en tiempos de abundancia espiritual para sustentar las épocas de escasez.",
+    "he": "במסגרת הקורס, בלעדי מבטא ענווה: יוסף מכיר בכישרונו בלי לייחס לעצמו את מקורו. המסר האחד בשני חלומות מנוגדים מרמז על שורש אחד ולא על אירועים מנותקים. עתודת התבואה היא דימוי לשמירת בהירות בימי שפע רוחני כדי שתסייע בימי מחסור."
+  },
+  "notes": [
+    "Native exact 41:15–38 Hebrew independently verified: Pharaoh adds unchanged gaunt appearance after swallowing at v21; 7 + 7 years, two dreams one meaning, doubling marks firmly determined and imminent. Proposal of appointing wise man, officials, collection and storage is not implemented before A3. One fifth is common peshat rendering of 41:34 vechimesh; do not assert technical fiscal history; alternative “prepare” interpretation not portrayed. Independently verified Sefaria JPS 1917 English Genesis 41:34 (fifth part), and Rashi on Genesis 41:34 (prepare/spur on) in Hebrew: label one-fifth an accepted plain translation, not universal consensus.",
+    "End at v38 recognition, not v39 appointment, ring or regalia. Source identity: Yosef shaven/court-ready same costume as end A1; Pharaoh and generic court servants distinct. No independent physical crops/cattle in court; dreams as recollections and explicit symbolic forecast. No literal Spirit depiction. Inner course applications sourced to narrative verses; precise Sfat Emet and Likkutei Sichot citations unresolved."
+  ],
+  "innerEditorialNotes": {
+    "workingSynthesis": {
+      "en": "In the course framework, Biladai expresses humility: Yosef recognizes the gift without claiming its source as his own. The single message within two contrasting dreams suggests a unified root rather than disconnected events. The proposed grain reserve becomes an analogy for holding on to clarity during times of spiritual abundance so it can sustain one through leaner seasons. These are course applications of Genesis 41:16 and 25–36; the exact Sfat Emet and Likkutei Sichot passages named in the native ledger are not independently located here.",
+      "es": "En el marco del curso, Biladai expresa humildad: Yosef reconoce el don sin atribuirse su origen. El único mensaje dentro de dos sueños opuestos sugiere una raíz unificada y no hechos desconectados. La reserva de grano se convierte en analogía de preservar la claridad en tiempos de abundancia espiritual para sustentar las épocas de escasez. Son aplicaciones didácticas de Génesis 41:16 y 25–36; no se han localizado aquí de forma independiente los pasajes exactos de Sfat Emet y Likutei Sijot citados por el registro.",
+      "he": "במסגרת הקורס, בלעדי מבטא ענווה: יוסף מכיר בכישרונו בלי לייחס לעצמו את מקורו. המסר האחד בשני חלומות מנוגדים מרמז על שורש אחד ולא על אירועים מנותקים. עתודת התבואה היא דימוי לשמירת בהירות בימי שפע רוחני כדי שתסייע בימי מחסור. אלה יישומי הקורס לבראשית מ״א:ט״ז וכ״ה–ל״ו; המקומות המדויקים בשפת אמת ובלקוטי שיחות המוזכרים ברשומה טרם אומתו כאן."
+    },
+    "visiblePolicy": "Exact classical locators retained when verified; other connections identified as course applications. No research-tracker jargon in reader."
+  }
+}

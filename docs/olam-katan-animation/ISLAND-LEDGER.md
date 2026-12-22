@@ -1,6 +1,6 @@
 # Olam Katan island ledger
 
-[Open GitHub checklist](https://github.com/elnekas/emunah/issues/7) · [Rebuild instructions](ISLAND-BUILD.md)
+[Open GitHub checklist](https://github.com/elnekas/emunah/issues/7) · [Rebuild instructions](ISLAND-BUILD.md) · [Stage books](stage-books/README.md)
 
 One issue per parsha. Vayeshev (09) is the reference build. Its status is independent of public release and device sign-off. All other island builds are open. A summary, a miniature, a stand-in set or a rehearsal recording does not close an issue.
 
@@ -16,10 +16,10 @@ Use the [build guide](ISLAND-BUILD.md). When taking an issue, add your name, bra
 | ISLAND-06 | Toldot | Gen 25:19–28:9 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-07 | Vayetzei | Gen 28:10–32:3 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-08 | Vayishlach | Gen 32:4–36:43 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
-| ISLAND-09 | Vayeshev | Gen 37:1–40:23 | REFERENCE | [Reference](ISLAND-BUILD.md) · six sets, seven aliyot. Physical iPhone sign-off pending. |
-| ISLAND-10 | Miketz | Gen 41:1–44:17 | OPEN | Start with Egypt and the camp in Canaan. Verify all seven summaries against the two-setting prototype. |
-| ISLAND-11 | Vayigash | Gen 44:18–47:27 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
-| ISLAND-12 | Vayechi | Gen 47:28–50:26 | OPEN | Reuse [existing preparation](native-vayechi/preproduction-docs.json) and [audio inventory](native-vayechi/audio-recovery-docs.json). Reconcile the settings before building. |
+| ISLAND-09 | Vayeshev | Gen 37:1–40:23 | REFERENCE | [Stage book](stage-books/09-vayeshev/README.md) · [Reference](ISLAND-BUILD.md) · six sets, seven aliyot. Physical iPhone sign-off pending. |
+| ISLAND-10 | Miketz | Gen 41:1–44:17 | OPEN | [Stage book](stage-books/10-miketz/README.md) · Start with Egypt and the camp in Canaan. Verify all seven summaries against the two-setting prototype. |
+| ISLAND-11 | Vayigash | Gen 44:18–47:27 | OPEN | [Stage book](stage-books/11-vayigash/README.md) · Build and test the island from the seven existing aliyah plans. |
+| ISLAND-12 | Vayechi | Gen 47:28–50:26 | OPEN | [Stage book](stage-books/12-vayechi/README.md) · Reuse [existing preparation](native-vayechi/preproduction-docs.json) and [audio inventory](native-vayechi/audio-recovery-docs.json). Reconcile the settings before building. |
 | ISLAND-13 | Shemot | Ex 1:1–6:1 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-14 | Vaera | Ex 6:2–9:35 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-15 | Bo | Ex 10:1–13:16 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |

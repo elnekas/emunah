@@ -1,0 +1,146 @@
+{
+  "aliyah": 2,
+  "index": 1,
+  "refs": "44:31–45:7",
+  "title": {
+    "en": "Responsibility and revelation",
+    "es": "Responsabilidad y revelación",
+    "he": "אחריות והתגלות"
+  },
+  "native": {
+    "num": 2,
+    "verses": "44:31–45:7",
+    "pshat": "Yehudah offers himself as a perpetual slave in Binyamin’s stead (\"How can I go up to my father if the lad is not with me?\"); Yosef clears the room of Egyptians, weeps aloud, proclaims \"Ani Yosef—I am Joseph! Is my father still alive?\"; brothers recoil in stunned silence; Yosef reframes the sale as Divine providence to preserve life.",
+    "olamKatan": "Complete teshuvah: Yehudah—who once suggested selling a brother into slavery—now volunteers for slavery to save Rachel’s son; Yosef clears the room to spare his brothers public shame (Sfat Emet), revealing Ani (Malchut + Yesod unified) and reframing past trauma through compassionate providence.",
+    "tier": "kaved",
+    "motor": "Ta’avah (Desire)",
+    "need": "Inner Space (HaMakom HaPnimi)",
+    "phase": "Phase 2: Containment & Vessel-Building",
+    "tags": [
+      "Hachala",
+      "Kinah",
+      "Ahava",
+      "Teshuvah",
+      "Sefirot"
+    ],
+    "sources": [
+      "Sfat Emet"
+    ],
+    "locator": "native-and-assets.json → exactNativeParsha.aliyot[num=2] (native core SHA256 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef); Spanish source dictionary part-ZKZIAVCP.js matches exact English keys."
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.44.31-34",
+    "https://www.sefaria.org/Genesis.45.1-7"
+  ],
+  "sourceCheck": "Consecutive Hebrew verses verified against Sefaria Miqra according to the Masorah. Original trilingual narration, not quotation or borrowed translation. Existing Spanish native ledger checked against English keys; Hebrew inner wording is a new faithful rendering of the verified English ledger, not a purported verbatim Hebrew native source.",
+  "beats": [
+    {
+      "id": "consequence",
+      "refs": "Genesis 44:31–32",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Continue same stage uninterrupted. Yehudah explains predicted consequences and his prior undertaking; no actual death, oath ritual or flashback.",
+      "en": "Yehudah explains what he fears will happen. If their father sees that Binyamin is absent, he will die in grief. Yehudah himself had pledged to take responsibility for bringing his brother home.",
+      "es": "Yehudá explica lo que teme que suceda. Si su padre ve que Binyamín no está con ellos, morirá de dolor. Él mismo había asumido ante su padre la responsabilidad de traer de vuelta a su hermano.",
+      "he": "יהודה מסביר ממה הוא חושש. אם יראה אביהם שבנימין איננו עמם, הוא ימות מרוב צער. יהודה עצמו כבר ערב בפני אביו לכך שישיב את אחיו הביתה."
+    },
+    {
+      "id": "offer",
+      "refs": "Genesis 44:33–34",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Yehudah steps forward and speaks; Binyamin remains in group. No binding, servitude enacted, kneeling or handshake. Offer is conditional and not yet accepted.",
+      "en": "And now he offers to remain as a slave in Binyamin’s place, so his youngest brother can return with the others. He cannot bear to see the suffering that would meet his father.",
+      "es": "Y ahora se ofrece a quedarse como esclavo en lugar de Binyamín, para que su hermano menor pueda volver con los demás. No soporta la idea de ver el sufrimiento que alcanzaría a su padre.",
+      "he": "ועתה הוא מציע להישאר עבד במקום בנימין, כדי שאחיו הצעיר יוכל לשוב עם השאר. הוא אינו יכול לשאת את המחשבה שיראה את הרעה אשר תמצא את אביו."
+    },
+    {
+      "id": "clear-room",
+      "refs": "Genesis 45:1–2",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers",
+        "egyptian_attendants_candidate"
+      ],
+      "props": [],
+      "action": "Anonymous attendants leave on a side exit; do not use Pharaoh as attendant or make him appear in revelation. Yosef weeps after clearing room; other Egyptians hear outside, not visible witnesses.",
+      "en": "Yosef can no longer hold back. He orders everyone attending him to leave. When he reveals himself, only his brothers are there with him. His weeping is so loud that Egypt and Pharaoh’s household hear of it.",
+      "es": "Yosef ya no puede contenerse. Ordena salir a todos los que lo atienden. Cuando se da a conocer, sólo sus hermanos permanecen con él. Su llanto llega a oídos de los egipcios y de la casa del faraón.",
+      "he": "יוסף כבר אינו יכול להתאפק. הוא מצווה על כל הניצבים עליו לצאת. כשהוא מתוודע לאחיו, אין עמו אדם מלבדם. קול בכיו נשמע במצרים ובבית פרעה."
+    },
+    {
+      "id": "identity",
+      "refs": "Genesis 45:3",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Hold private group composition; Yosef faces brothers, they stop moving. No speculative thoughts, no fall to ground. Explicitly no direct invented character lines.",
+      "en": "He tells his brothers who he is: their brother Yosef. Then he asks whether his father is still alive. His brothers are so stunned that they cannot answer.",
+      "es": "Les revela quién es: su hermano Yosef. Después pregunta si su padre sigue vivo. Sus hermanos están tan desconcertados que no logran responder.",
+      "he": "הוא מגלה לאחיו את זהותו: יוסף. מיד הוא שואל אם אביו עודנו חי. אחיו נבהלים כל כך מפניו עד שאינם מסוגלים להשיב לו."
+    },
+    {
+      "id": "come-near",
+      "refs": "Genesis 45:4–5",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Yosef makes a restrained invitation; the brothers take short steps nearer. No A3 embrace/kiss, no claim they are already fully reconciled.",
+      "en": "Yosef invites them to come closer. He identifies himself as the brother they sold into Egypt. He asks them not to be distressed by that sale: Hashem sent him ahead to sustain life.",
+      "es": "Yosef los invita a acercarse. Se identifica como el hermano que vendieron a Egipto. Les pide que no se aflijan por aquella venta: Hashem lo había enviado delante de ellos para preservar la vida.",
+      "he": "יוסף מזמין אותם להתקרב. הוא מזדהה כאח שאותו מכרו למצרים. הוא מבקש שלא יצטערו על המכירה: השם שלח אותו לפניהם כדי להחיות נפשות."
+    },
+    {
+      "id": "preserve-life",
+      "refs": "Genesis 45:6–7",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Keep room private; minimal group motion as Yosef explains famine. No prediction reenacted as harvest, carts, Goshen or Exodus. Hold on family before A3.",
+      "en": "Two years of famine have already passed, Yosef explains, and five years lie ahead without plowing or harvest. Hashem has sent him before them to preserve their family and keep them alive through the famine.",
+      "es": "Yosef explica que ya han pasado dos años de hambre y faltan cinco años sin arar ni cosechar. Hashem lo ha enviado antes que ellos para preservar a su familia y mantenerla con vida durante el hambre.",
+      "he": "יוסף מסביר שכבר חלפו שנתיים של רעב, ולפניהם עוד חמש שנים בלי חריש וקציר. השם שלח אותו לפניהם כדי להותיר למשפחה שארית בארץ ולהציל את חייהם."
+    }
+  ],
+  "inner": {
+    "en": "The ledger reads Yehudah’s offer as complete teshuvah: the brother who once proposed a sale is now willing to serve in another brother’s place. Yosef’s private revelation protects his brothers from public shame in the course’s reading. Their meeting joins Malchut and Yesod in the word ani, and Yosef finds a compassionate providential meaning in the painful past without denying what happened.",
+    "es": "El curso lee el ofrecimiento de Yehudá como teshuvá completa: quien había propuesto vender a un hermano ahora acepta servir en lugar de otro. En esta lectura, Yosef protege a sus hermanos de la vergüenza pública al revelarse en privado. Su encuentro une maljut y yesod en la palabra aní, y Yosef encuentra en el dolor del pasado un sentido providencial compasivo sin negar lo ocurrido.",
+    "he": "הקורס קורא את הצעת יהודה כתשובה שלמה: מי שהציע בעבר למכור אח, מוכן עתה להיות עבד במקומו של אח אחר. לפי הקריאה שבקורס, יוסף מגלה את עצמו בפרטיות כדי לשמור על אחיו מבושה ברבים. המפגש מחבר מלכות ויסוד במילה אני, ובכאב העבר מתגלה משמעות של השגחה שיש בה חמלה, בלי להכחיש את מה שאירע."
+  },
+  "notes": [
+    "Inner interpretation separate optional untimed track; no attribution to exact commentary chapter because native ledger has author names only. Native author claims preserved verbatim in native field, not extended.",
+    "Native cast is a broad overview; chronology-sensitive stage list intentionally omits Yaakov from present A1 audience and Pharaoh from A2 private revelation. Binyamin depicted as full-height young adult without estimating age. Existing bronze/gold era audience room illustrative, not historical archaeological claim.",
+    "Brothers group expands to actual adult native variant roster if available (excluding Yehudah and Binyamin already represented); do not duplicate named brothers.",
+    "Anonymous Egyptian attendants required briefly at 45:1; candidate asset only, not Pharaoh. Audio may convey attendants leaving offscreen if artwork absent."
+  ]
+}

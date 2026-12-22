@@ -1,0 +1,144 @@
+{
+  "aliyah": 1,
+  "index": 0,
+  "refs": "44:18–30",
+  "title": {
+    "en": "Yehudah draws near",
+    "es": "Yehudá se acerca",
+    "he": "יהודה ניגש"
+  },
+  "native": {
+    "num": 1,
+    "verses": "44:18–30",
+    "pshat": "Vayigash elav Yehudah: Yehudah steps boldly close to Yosef, recounting Yaakov’s bound soul (nafsho keshurah b’nafsho) to Binyamin and the devastating loss of his other son.",
+    "olamKatan": "The cosmic and inner convergence of two kings—Yehudah (Malchut, heart/faith/ba’al teshuvah) and Yosef (Yesod, mind/knowledge/tzaddik, Zohar; Maor VaShemesh; Chassidic synthesis)—uniting courageous devotion with transcendent vision.",
+    "tier": "kaved",
+    "motor": "Ta’avah (Desire)",
+    "need": "Inner Space (HaMakom HaPnimi)",
+    "phase": "Phase 2: Containment & Vessel-Building",
+    "tags": [
+      "Kavod",
+      "Teshuvah",
+      "Emunah",
+      "Sefirot"
+    ],
+    "sources": [
+      "Zohar",
+      "Maor VaShemesh"
+    ],
+    "locator": "native-and-assets.json → exactNativeParsha.aliyot[num=1] (native core SHA256 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef); Spanish source dictionary part-ZKZIAVCP.js matches exact English keys."
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.44.18-30"
+  ],
+  "sourceCheck": "Consecutive Hebrew verses verified against Sefaria Miqra according to the Masorah. Original trilingual narration, not quotation or borrowed translation. Existing Spanish native ledger checked against English keys; Hebrew inner wording is a new faithful rendering of the verified English ledger, not a purported verbatim Hebrew native source.",
+  "beats": [
+    {
+      "id": "approach",
+      "refs": "Genesis 44:18",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Yehudah takes a measured step toward seated/standing Yosef and addresses him respectfully. No raised weapon, throne claim or imputed anger. The native silver cup need not be foregrounded.",
+      "en": "Yehudah approaches Yosef and asks permission to speak to him without provoking his anger. He speaks to a man whose authority is like Pharaoh’s.",
+      "es": "Yehudá se acerca a Yosef y le pide permiso para hablarle sin despertar su ira. El hombre que tiene delante posee una autoridad comparable a la del faraón.",
+      "he": "יהודה ניגש אל יוסף ומבקש לדבר אליו בלי לעורר את כעסו. האיש העומד מולו הוא בעל סמכות הדומה לסמכותו של פרעה."
+    },
+    {
+      "id": "recall-question",
+      "refs": "Genesis 44:19–21",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Remain in the present audience. Yehudah reports the earlier exchange; do not show Yaakov arriving or Yosef interrogating them anew.",
+      "en": "He reminds Yosef of their earlier exchange. They had told him about their aged father and their youngest brother, the only remaining son of his mother. Yosef had insisted on seeing him.",
+      "es": "Le recuerda su conversación anterior. Le habían hablado de su padre anciano y de su hermano menor, el único hijo que le quedaba de su madre. Yosef había insistido en verlo.",
+      "he": "יהודה מזכיר ליוסף את השיחה הקודמת. הם סיפרו לו על אביהם הזקן ועל אחיהם הצעיר, הבן היחיד שנותר לאמו. יוסף דרש שיביאו אותו אליו כדי לראותו."
+    },
+    {
+      "id": "warning",
+      "refs": "Genesis 44:22–23",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Hold on present Yehudah and Binyamin; no child depiction or actual death shown. The stated danger belongs to Yehudah’s recollection of earlier warning.",
+      "en": "They had warned that Binyamin could not leave his father, for such a separation could be fatal. Yet Yosef had made their return conditional on bringing their youngest brother.",
+      "es": "Le habían advertido que Binyamín no podía separarse de su padre, pues esa separación podía ser mortal. Pero Yosef había condicionado su regreso a que trajeran al hermano menor.",
+      "he": "הם הזהירו שבנימין אינו יכול להיפרד מאביו, משום שפרידה כזאת עלולה להביא למוות. אך יוסף התנה את שובם בכך שיביאו את אחיהם הצעיר."
+    },
+    {
+      "id": "food-return",
+      "refs": "Genesis 44:24–26",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Still narrating past. A modest gesture of Yehudah rather than reenacting a second journey; no carts, sacks or new travel on current stage.",
+      "en": "Back home, they had explained this condition to Yaakov. When their father asked them to buy more food, they told him they could not face the Egyptian ruler again without Binyamin.",
+      "es": "Al volver a casa, habían explicado esa condición a Yaakov. Cuando su padre les pidió que compraran más alimento, le dijeron que sin Binyamín no podían volver a presentarse ante el gobernante egipcio.",
+      "he": "כשחזרו לביתם הסבירו ליעקב את התנאי הזה. כאשר ביקש אביהם שיקנו עוד אוכל, אמרו לו שלא יוכלו לשוב ולהתייצב לפני השליט במצרים בלי בנימין."
+    },
+    {
+      "id": "father-loss",
+      "refs": "Genesis 44:27–29",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Maintain only present-day speaking/listening. No literal beast attack, corpse, or apparition of the younger Yosef; the loss is Yaakov’s reported assumption.",
+      "en": "Yehudah recalls his father’s words: of the two sons born to his wife, one had disappeared. Yaakov believed he had been torn apart. Losing the other would bring him to the grave in sorrow.",
+      "es": "Yehudá recuerda las palabras de su padre: de los dos hijos que le había dado su esposa, uno había desaparecido. Yaakov creía que lo habían despedazado. Perder al otro lo llevaría a la tumba en medio del dolor.",
+      "he": "יהודה מזכיר את דברי אביו: משני הבנים שילדה לו אשתו, האחד נעלם. יעקב האמין שנטרף. אם יאבד גם את הבן האחר, ירד אל קברו בצער."
+    },
+    {
+      "id": "bound-souls",
+      "refs": "Genesis 44:30",
+      "setting": "egypt-yosef-audience-room",
+      "cast": [
+        "yehudah",
+        "yosef_viceroy",
+        "binyamin",
+        "brothers"
+      ],
+      "props": [],
+      "action": "Close on Yehudah and adult Binyamin, Yosef listening. A pause holds the unresolved situation; Yaakov is elsewhere. Death prediction begins next aliyah.",
+      "en": "Now Yehudah returns to the situation before them: what would happen if he came back to their father without Binyamin? The father’s very soul is bound to his son’s.",
+      "es": "Ahora Yehudá vuelve a la situación en la que se encuentran: ¿qué pasaría si regresara junto a su padre sin Binyamín? El alma del padre está ligada al alma de su hijo.",
+      "he": "כעת יהודה חוזר אל המצב שבו הם נמצאים: מה יקרה אם ישוב אל אביו בלי בנימין? הרי נפשו של האב קשורה בנפשו של בנו."
+    }
+  ],
+  "inner": {
+    "en": "In the course’s inner reading, Yehudah represents Malchut, the heart, faith and the path of teshuvah. Yosef represents Yesod, the mind, knowledge and the tzaddik. Their approach brings courageous devotion into contact with a vision beyond the immediate situation. This is the ledger’s Chassidic synthesis, not an account of their private psychology.",
+    "es": "En la lectura interior del curso, Yehudá representa maljut: el corazón, la fe y el camino de la teshuvá. Yosef representa yesod: la mente, el conocimiento y el tzadik. Su acercamiento une una entrega valiente con una visión que trasciende la situación inmediata. Es la síntesis jasídica del curso, no una afirmación sobre su psicología privada.",
+    "he": "בקריאה הפנימית של הקורס, יהודה מייצג מלכות: לב, אמונה ודרך התשובה. יוסף מייצג יסוד: שכל, דעת ודמות הצדיק. ההתקרבות ביניהם מאחדת מסירות אמיצה עם ראייה החורגת מן המצב המיידי. זוהי הסינתזה החסידית שבקורס, ולא תיאור של מחשבותיהם הפרטיות."
+  },
+  "notes": [
+    "Inner interpretation separate optional untimed track; no attribution to exact commentary chapter because native ledger has author names only. Native author claims preserved verbatim in native field, not extended.",
+    "Native cast is a broad overview; chronology-sensitive stage list intentionally omits Yaakov from present A1 audience and Pharaoh from A2 private revelation. Binyamin depicted as full-height young adult without estimating age. Existing bronze/gold era audience room illustrative, not historical archaeological claim.",
+    "Brothers group expands to actual adult native variant roster if available (excluding Yehudah and Binyamin already represented); do not duplicate named brothers.",
+    "Previous conversation/Yaakov words remain reported narration, not present action. Silver cup not emphasized because no action with it occurs in these verses."
+  ]
+}

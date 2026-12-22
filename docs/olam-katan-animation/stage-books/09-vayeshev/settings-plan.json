@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "status": "preproduction, scene library only; no scenic graphics, deployment or live tests",
+  "sourceFiles": [
+    {
+      "file": "aliyah-2.json",
+      "sha256": "aab8fa58fc870ea6785e70f0a8e43f7813cd01c9d0aff33fbcba878fc32c36cb",
+      "beats": 8
+    },
+    {
+      "file": "aliyah-3.json",
+      "sha256": "98a1b5ee9f4953367f332bb21808b4688789ac1fe9eb6fe256951bc5fc66c766",
+      "beats": 8
+    },
+    {
+      "file": "aliyah-4.json",
+      "sha256": "5c48d40382d2c117a70876a5f993a7a11b3b5540a11077cebf7be1ef056f2a91",
+      "beats": 7
+    },
+    {
+      "file": "aliyah-5.json",
+      "sha256": "61c9d8be12b5a54f3305e3dd32132f119908a902bd5ca61fc853dcdcc10efbb1",
+      "beats": 4
+    },
+    {
+      "file": "aliyah-6.json",
+      "sha256": "557116f4d18dee3fc090cc7c1c8f23f072cd10080c6c868a691a3c74911f43b0",
+      "beats": 7
+    },
+    {
+      "file": "aliyah-7.json",
+      "sha256": "a65db8b1fbb2f3d979737528f4f591a0cb468332275e3772dedd883872f4d8eb",
+      "beats": 7
+    }
+  ],
+  "reusableSectorFamilies": {
+    "canaan-household": [
+      "canaan-hebron-home"
+    ],
+    "canaan-pasture": [
+      "canaan-shechem-pasture"
+    ],
+    "canaan-dothan": [
+      "canaan-dothan-pasture",
+      "canaan-dothan-pit",
+      "canaan-dothan-trade-road"
+    ],
+    "yehudah-tamar": [
+      "canaan-yehudah-family-home",
+      "canaan-tamar-fathers-home",
+      "canaan-enaim-timnah-road",
+      "canaan-judgment-communication",
+      "canaan-birth-tableau"
+    ],
+    "egypt-potiphar-estate": [
+      "egypt-potiphar-estate-entry",
+      "egypt-potiphar-household",
+      "egypt-potiphar-fields"
+    ],
+    "egypt-royal-prison": [
+      "egypt-royal-prison"
+    ],
+    "egypt-prison-dreams": [
+      "dream-vine-tableau",
+      "dream-baskets-tableau"
+    ],
+    "egypt-royal-estate": [
+      "egypt-pharaoh-birthday-feast"
+    ]
+  },
+  "sectors": {
+    "canaan-hebron-home": {
+      "family": "canaan-household",
+      "label": "Yaakov’s household, Hebron context",
+      "geography": "Valley of Hebron named 37:14; household architecture unspecified.",
+      "scenicArtReuseAndNeeds": "Reuse A1 canaan-hills style and native Yaakov/coat Yosef. Plain reusable household threshold/interior, subdued lighting variant needed.",
+      "persistentPropsAndState": "Worn coat until 37:23; same detached/stained coat and later sackcloth only in A3.",
+      "cameraAndContinuity": "Same home A2 sending and A3 coat/mourning; close two-person and quieter mourning holds; no different house.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-shechem-pasture": {
+      "family": "canaan-pasture",
+      "label": "Shechem pasture and field",
+      "geography": "Shechem named 37:12–17; no precise route or topography.",
+      "scenicArtReuseAndNeeds": "Reuse A1 sheep and canaan-hills; field/footpath clearing variant if native terrain inadequate.",
+      "persistentPropsAndState": "Sheep only where flock is actually represented; anonymous field-man art is an actor dependency.",
+      "cameraAndContinuity": "Flock establishing, quiet open field, question shot, cut to Dothan rather than sliding static pose.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-dothan-pasture": {
+      "family": "canaan-dothan",
+      "label": "Dothan approach clearing",
+      "geography": "Dothan named 37:17; relative group/pit position unspecified.",
+      "scenicArtReuseAndNeeds": "Reuse Canaan depth strips and sheep if appropriate; distinguish dry pasture layout from Shechem.",
+      "persistentPropsAndState": "Pit/caravan hidden until relevant beats.",
+      "cameraAndContinuity": "Separate distant Yosef and brothers; cut to nearby pit sector; no A2 physical attack.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-dothan-pit": {
+      "family": "canaan-dothan",
+      "label": "Pit clearing",
+      "geography": "Wilderness pit 37:22 and dry/no water 37:24; exact form/site unspecified.",
+      "scenicArtReuseAndNeeds": "Verify actual A2/A3 native pit geometry separately; otherwise one reusable unornamented pit/rim with empty state and credible grounded depth.",
+      "persistentPropsAndState": "Same empty pit and rim A2 proposal through A3 return. Coat detach only 37:23. No snakes, fluids, or early fall.",
+      "cameraAndContinuity": "A2 concludes unacted; A3 opens same rim. Framing preserves empty or changed state; non-graphic aftermath.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-dothan-trade-road": {
+      "family": "canaan-dothan",
+      "label": "Meal clearing and caravan road",
+      "geography": "Gilad origin and Egypt destination named 37:25; exact trade path unknown.",
+      "scenicArtReuseAndNeeds": "Reuse adjacent Dothan scene; existing camel candidate after QA. Need distant path, plain meal area, cargo and silver props.",
+      "persistentPropsAndState": "Bread, camel, aromatic cargo and silver group at relevant verses only.",
+      "cameraAndContinuity": "Long road view, tighter meeting/transaction tableau; adjacent pit cut, then distinct Egypt threshold.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-yehudah-family-home": {
+      "family": "yehudah-tamar",
+      "label": "Yehudah family household, Adullam context",
+      "geography": "38:1 names Adullam; family home layouts and exact birth/death locations not specified.",
+      "scenicArtReuseAndNeeds": "Modular Canaan-household style, separate from Yaakov home; plain family threshold/interior and dignified empty-space tableau.",
+      "persistentPropsAndState": "Distinct family actors and widow garment; no invented royal objects.",
+      "cameraAndContinuity": "Separate family story and temporal cuts, not graphic death staging.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-tamar-fathers-home": {
+      "family": "yehudah-tamar",
+      "label": "Tamar’s father’s house",
+      "geography": "38:11 names father’s house, site/layout unknown.",
+      "scenicArtReuseAndNeeds": "Reuse neutral Canaan household modules with own framing; private interior/threshold variant.",
+      "persistentPropsAndState": "Widow garment and exact same retained signet, cord and staff after roadside pledge.",
+      "cameraAndContinuity": "Separate this house from Yehudah’s and road. Respectful discreet tableau, cut when location changes.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-enaim-timnah-road": {
+      "family": "yehudah-tamar",
+      "label": "Entrance of Enaim, Timnah road",
+      "geography": "38:14 identifies Enaim by road to Timnah, no precise map or architecture.",
+      "scenicArtReuseAndNeeds": "Reuse atmospheric Canaan hills and optional sheep; distinct simple road/entrance depth layer.",
+      "persistentPropsAndState": "Same signet, cord and staff, veil; kid/goat only as promised or carried by Hirah, no completed exchange.",
+      "cameraAndContinuity": "Revisit same roadside on failed search; objects and restrained distant poses, no intimacy enactment.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-judgment-communication": {
+      "family": "yehudah-tamar",
+      "label": "Neutral judgment/household communication",
+      "geography": "38:24–26 does not specify courtroom, crowd or architecture.",
+      "scenicArtReuseAndNeeds": "Reuse quiet neutral household staging without asserting which building. No court, throne, fire or execution scene.",
+      "persistentPropsAndState": "Exact same three pledge tokens.",
+      "cameraAndContinuity": "Recognition and admission in same composition; dignified focus on tokens and Yehudah.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "canaan-birth-tableau": {
+      "family": "yehudah-tamar",
+      "label": "Quiet symbolic birth announcement",
+      "geography": "38:27–30 gives sequence, not room or architecture.",
+      "scenicArtReuseAndNeeds": "Reusable quiet plain cloth support and neutral background; no childbirth depiction.",
+      "persistentPropsAndState": "Two distinct swaddles, red thread on Zerach only.",
+      "cameraAndContinuity": "Temporal cut from admission; symbolic sequence, not simultaneous action.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "egypt-potiphar-estate-entry": {
+      "family": "egypt-potiphar-estate",
+      "label": "Egyptian estate threshold",
+      "geography": "Egypt and Potiphar named 37:36,39:1; estate architecture unspecified.",
+      "scenicArtReuseAndNeeds": "New restrained Egypt estate depth layer, nonroyal doorway connected to courtyard/grounded path. No claimed reconstruction.",
+      "persistentPropsAndState": "Plain coatless Yosef garment; detachable outer garment only as story advances.",
+      "cameraAndContinuity": "A3 ends and A5 resumes same threshold after intervening A4, A6 escape uses same doorway; cut on travel.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "egypt-potiphar-household": {
+      "family": "egypt-potiphar-estate",
+      "label": "Potiphar household courtyard/work area",
+      "geography": "39:2–19 household and garment, no precise layout or tasks.",
+      "scenicArtReuseAndNeeds": "Same aesthetic/geometry family as entry. Need neutral courtyard/room/work area; optional storage vessels/table only illustrative.",
+      "persistentPropsAndState": "Same plain detachable garment in A6, then retained for false report and master hears; optional plain bread context.",
+      "cameraAndContinuity": "A5 trust and A6 daily pressure continuous space. Respectful refusal and doorway escape cut, no sexual depiction.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "egypt-potiphar-fields": {
+      "family": "egypt-potiphar-estate",
+      "label": "Estate agricultural property",
+      "geography": "39:5 explicitly house and field, no crop type/terrain.",
+      "scenicArtReuseAndNeeds": "Reuse estate landscape palette, generate/verify plain field layer; glowing dream sheaves unsuitable literal crop.",
+      "persistentPropsAndState": "Optional generic plants, no crop-specific claim.",
+      "cameraAndContinuity": "Brief house-to-field establishing cut, same estate rather than invented travel.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "egypt-royal-prison": {
+      "family": "egypt-royal-prison",
+      "label": "Custody / royal-prison setting",
+      "geography": "39:20 and 40:1–4 confinement with royal prisoners; exact architecture unknown.",
+      "scenicArtReuseAndNeeds": "Required sober stone passage/doorway plus grounded small-group area; optional neutral work table. No sensational chains/torture.",
+      "persistentPropsAndState": "Same prisoner outfit/context and doorway across A6/A7, no dream props until explicit dream cut.",
+      "cameraAndContinuity": "A6 end and A7 opening same prison context; return after dreams and feast. Medium dialogue compositions.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "dream-vine-tableau": {
+      "family": "egypt-prison-dreams",
+      "label": "Cupbearer dream tableau",
+      "geography": "40:9–11 dream, not literal vineyard or geographic place.",
+      "scenicArtReuseAndNeeds": "New restrained dream depth/lighting layer, actual three-branch vine and growth/grape/cup assets; share dream style with basket scene.",
+      "persistentPropsAndState": "Exactly three branches, grapes, royal cup. No actual feast or release shown.",
+      "cameraAndContinuity": "Explicit dream transition, keep props legible, return to original prison for interpretation.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "dream-baskets-tableau": {
+      "family": "egypt-prison-dreams",
+      "label": "Baker dream tableau",
+      "geography": "40:16–19 dream, not actual scene of punishment.",
+      "scenicArtReuseAndNeeds": "Shared dream grammar, distinct basket tableau. Actual three baskets, non-specific baked foods and birds; no graphic predicted fate.",
+      "persistentPropsAndState": "Exactly three baskets, birds consume food in top basket only.",
+      "cameraAndContinuity": "Show stack separated; cut back to prison for interpretation, later actual feast distinct.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    },
+    "egypt-pharaoh-birthday-feast": {
+      "family": "egypt-royal-estate",
+      "label": "Actual royal birthday feast",
+      "geography": "40:20–22 names birthday feast, no precise palace/table layout.",
+      "scenicArtReuseAndNeeds": "Separate plain royal ceremonial room/table set in Olam style. Existing native Pharaoh identity, distinct from Potiphar home; no modern party props.",
+      "persistentPropsAndState": "Royal serving cup and feast table. No graphic execution.",
+      "cameraAndContinuity": "Temporal/from-dreams distinction; feast restoration and narrative consequence, cut back to prison for forgotten Yosef.",
+      "assetStatus": "planned only; scenery reuse/required art identified, no graphics rendered or runtime verified",
+      "nativeScope": "Parsha 9, target A2–A7 verified stage mode only; A1 mask cannot be reused by assumption"
+    }
+  },
+  "beatSettings": [
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "send",
+      "refs": "Genesis 37:12–13",
+      "originalSetting": "Waking Canaan; brief flock shot in Shechem, then father and son in Hebron. Two locations connected by a cut, not one implied meeting.",
+      "sectorSequence": [
+        "canaan-shechem-pasture",
+        "canaan-hebron-home"
+      ],
+      "entry": "canaan-shechem-pasture",
+      "exit": "canaan-hebron-home",
+      "transition": "Flock first, then father sending."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "journey",
+      "refs": "Genesis 37:14",
+      "originalSetting": "Hebron valley → Shechem; separate journey locations, not an asserted geographic route.",
+      "sectorSequence": [
+        "canaan-hebron-home",
+        "canaan-shechem-pasture"
+      ],
+      "entry": "canaan-hebron-home",
+      "exit": "canaan-shechem-pasture",
+      "transition": "Travel cut, no fabricated continuous route."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "lost",
+      "refs": "Genesis 37:15–16",
+      "originalSetting": "A field near Shechem; open, empty ground with no brothers in view.",
+      "sectorSequence": [
+        "canaan-shechem-pasture"
+      ],
+      "entry": "canaan-shechem-pasture",
+      "exit": "canaan-shechem-pasture",
+      "transition": "Empty field and unnamed man."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "dotan",
+      "refs": "Genesis 37:17",
+      "originalSetting": "Field near Shechem → distinct Dotan pastoral sector.",
+      "sectorSequence": [
+        "canaan-shechem-pasture",
+        "canaan-dothan-pasture"
+      ],
+      "entry": "canaan-shechem-pasture",
+      "exit": "canaan-dothan-pasture",
+      "transition": "Directions then separate Dothan establishing."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "distance",
+      "refs": "Genesis 37:18–19",
+      "originalSetting": "Dotan; clear depth separation between approaching Yosef and brothers.",
+      "sectorSequence": [
+        "canaan-dothan-pasture"
+      ],
+      "entry": "canaan-dothan-pasture",
+      "exit": "canaan-dothan-pasture",
+      "transition": "Distant Yosef and hostile group separated."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "plot",
+      "refs": "Genesis 37:20",
+      "originalSetting": "Dotan dry terrain; empty pit visible aside group.",
+      "sectorSequence": [
+        "canaan-dothan-pit"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-pit",
+      "transition": "The still-empty pit is only proposed."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "reuven",
+      "refs": "Genesis 37:21",
+      "originalSetting": "Dotan; Reuven steps into a distinct foreground framing.",
+      "sectorSequence": [
+        "canaan-dothan-pit"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-pit",
+      "transition": "Reuven objection foreground."
+    },
+    {
+      "aliyah": 2,
+      "index": 1,
+      "beatId": "intention",
+      "refs": "Genesis 37:22",
+      "originalSetting": "Dotan; Reuven, group and still-empty pit; final unacted pause.",
+      "sectorSequence": [
+        "canaan-dothan-pit"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-pit",
+      "transition": "Still empty, no A3 action."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "stripped-and-cast",
+      "refs": "Genesis 37:23–24",
+      "originalSetting": "Dothan, dry pit on Canaan native stage; no water inside pit.",
+      "sectorSequence": [
+        "canaan-dothan-pit"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-pit",
+      "transition": "Same rim, ungraphic consequence."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "caravan",
+      "refs": "Genesis 37:25",
+      "originalSetting": "Dothan, meal area and distant road from Gilad toward Egypt.",
+      "sectorSequence": [
+        "canaan-dothan-trade-road"
+      ],
+      "entry": "canaan-dothan-trade-road",
+      "exit": "canaan-dothan-trade-road",
+      "transition": "Meal and distant road."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "yehudahs-proposal",
+      "refs": "Genesis 37:26–27",
+      "originalSetting": "At the meal area near pit, caravan beyond.",
+      "sectorSequence": [
+        "canaan-dothan-trade-road"
+      ],
+      "entry": "canaan-dothan-trade-road",
+      "exit": "canaan-dothan-trade-road",
+      "transition": "Same discussion site."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "sale",
+      "refs": "Genesis 37:28",
+      "originalSetting": "Pit, trade route and distant caravan.",
+      "sectorSequence": [
+        "canaan-dothan-pit",
+        "canaan-dothan-trade-road"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-trade-road",
+      "transition": "Related adjacent pit and road."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "reuven-returns",
+      "refs": "Genesis 37:29–30",
+      "originalSetting": "Dothan pit, then brothers.",
+      "sectorSequence": [
+        "canaan-dothan-pit"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-dothan-pit",
+      "transition": "Same pit now empty."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "coat-as-evidence",
+      "refs": "Genesis 37:31–33",
+      "originalSetting": "Dothan, dissolve to Yaakov's household.",
+      "sectorSequence": [
+        "canaan-dothan-pit",
+        "canaan-hebron-home"
+      ],
+      "entry": "canaan-dothan-pit",
+      "exit": "canaan-hebron-home",
+      "transition": "Same changed coat transmitted to father."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "yaakov-mourns",
+      "refs": "Genesis 37:34–35",
+      "originalSetting": "Yaakov's household, subdued light.",
+      "sectorSequence": [
+        "canaan-hebron-home"
+      ],
+      "entry": "canaan-hebron-home",
+      "exit": "canaan-hebron-home",
+      "transition": "Same home, subdued light."
+    },
+    {
+      "aliyah": 3,
+      "index": 2,
+      "beatId": "egypt",
+      "refs": "Genesis 37:36",
+      "originalSetting": "Egyptian arrival, simple official's property threshold.",
+      "sectorSequence": [
+        "egypt-potiphar-estate-entry"
+      ],
+      "entry": "egypt-potiphar-estate-entry",
+      "exit": "egypt-potiphar-estate-entry",
+      "transition": "Cut to Egypt threshold."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "descent",
+      "refs": "Genesis 38:1–6",
+      "originalSetting": "Adullam, family-home establishing miniature set; setting illustration, not reconstruction.",
+      "sectorSequence": [
+        "canaan-yehudah-family-home"
+      ],
+      "entry": "canaan-yehudah-family-home",
+      "exit": "canaan-yehudah-family-home",
+      "transition": "Distinct Judah family arc."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "widowhood",
+      "refs": "Genesis 38:7–11",
+      "originalSetting": "Family home and Tamar’s father’s house; dignified, subdued staging.",
+      "sectorSequence": [
+        "canaan-yehudah-family-home",
+        "canaan-tamar-fathers-home"
+      ],
+      "entry": "canaan-yehudah-family-home",
+      "exit": "canaan-tamar-fathers-home",
+      "transition": "Separate household and dignified return."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "enaim",
+      "refs": "Genesis 38:12–18",
+      "originalSetting": "Entrance of Enaim, road toward the sheep-shearing site at Timnah. No fixed geographical map implied.",
+      "sectorSequence": [
+        "canaan-enaim-timnah-road"
+      ],
+      "entry": "canaan-enaim-timnah-road",
+      "exit": "canaan-enaim-timnah-road",
+      "transition": "Discreet encounter, pledge focus."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "pledges-remain",
+      "refs": "Genesis 38:19–23",
+      "originalSetting": "Tamar’s home, followed by the same roadside entrance at Enaim.",
+      "sectorSequence": [
+        "canaan-tamar-fathers-home",
+        "canaan-enaim-timnah-road"
+      ],
+      "entry": "canaan-tamar-fathers-home",
+      "exit": "canaan-enaim-timnah-road",
+      "transition": "Tokens retained, same roadside revisited."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "recognize",
+      "refs": "Genesis 38:24–25",
+      "originalSetting": "Quiet household/judgment communication; do not invent a court architecture or crowd.",
+      "sectorSequence": [
+        "canaan-judgment-communication"
+      ],
+      "entry": "canaan-judgment-communication",
+      "exit": "canaan-judgment-communication",
+      "transition": "Unchanged pledge props, nonliteral neutral locale."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "admission",
+      "refs": "Genesis 38:26",
+      "originalSetting": "Same neutral judgment/household zone, now focused on Yehudah and tokens.",
+      "sectorSequence": [
+        "canaan-judgment-communication"
+      ],
+      "entry": "canaan-judgment-communication",
+      "exit": "canaan-judgment-communication",
+      "transition": "Same scene, change focus."
+    },
+    {
+      "aliyah": 4,
+      "index": 3,
+      "beatId": "twins",
+      "refs": "Genesis 38:27–30",
+      "originalSetting": "Quiet birth announcement represented symbolically by two swaddles and a crimson thread; no depiction of childbirth.",
+      "sectorSequence": [
+        "canaan-birth-tableau"
+      ],
+      "entry": "canaan-birth-tableau",
+      "exit": "canaan-birth-tableau",
+      "transition": "Temporal cut to symbolic births."
+    },
+    {
+      "aliyah": 5,
+      "index": 4,
+      "beatId": "arrival",
+      "refs": "Genesis 39:1",
+      "originalSetting": {
+        "name": "Egypt, Potiphar’s estate entrance",
+        "availability": "New scene art required if native Vayeshev background cannot represent an Egyptian estate; use generic illustrative estate, not palace."
+      },
+      "sectorSequence": [
+        "egypt-potiphar-estate-entry"
+      ],
+      "entry": "egypt-potiphar-estate-entry",
+      "exit": "egypt-potiphar-estate-entry",
+      "transition": "Resume A3 closing setting after A4."
+    },
+    {
+      "aliyah": 5,
+      "index": 4,
+      "beatId": "success",
+      "refs": "Genesis 39:2-3",
+      "originalSetting": {
+        "name": "Potiphar’s household courtyard",
+        "availability": "New or adapted stage art required."
+      },
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Enter courtyard."
+    },
+    {
+      "aliyah": 5,
+      "index": 4,
+      "beatId": "responsibility",
+      "refs": "Genesis 39:4-5",
+      "originalSetting": {
+        "name": "Potiphar’s household and fields",
+        "availability": "Both estate and generic fields needed, distinct spatial areas."
+      },
+      "sectorSequence": [
+        "egypt-potiphar-household",
+        "egypt-potiphar-fields"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-fields",
+      "transition": "Same estate, paired field/house views."
+    },
+    {
+      "aliyah": 5,
+      "index": 4,
+      "beatId": "trust",
+      "refs": "Genesis 39:6",
+      "originalSetting": {
+        "name": "Estate courtyard with meal table in background",
+        "availability": "Same courtyard; optional table prop."
+      },
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Return same courtyard."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "trust-refused",
+      "refs": "Genesis 39:7–9",
+      "originalSetting": "Egypt — Potiphar's household",
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Same A5 household."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "daily-pressure",
+      "refs": "Genesis 39:10–11",
+      "originalSetting": "Egypt — same household, one day otherwise empty",
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Temporal progression to empty home."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "garment-escape",
+      "refs": "Genesis 39:12–13",
+      "originalSetting": "Egypt — house doorway leading outside",
+      "sectorSequence": [
+        "egypt-potiphar-household",
+        "egypt-potiphar-estate-entry"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-estate-entry",
+      "transition": "Same doorway, escape cut."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "false-household-account",
+      "refs": "Genesis 39:14–16",
+      "originalSetting": "Egypt — household, after Yosef departed",
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Return interior, unchanged garment."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "master-hears",
+      "refs": "Genesis 39:17–19",
+      "originalSetting": "Egypt — household, master's return",
+      "sectorSequence": [
+        "egypt-potiphar-household"
+      ],
+      "entry": "egypt-potiphar-household",
+      "exit": "egypt-potiphar-household",
+      "transition": "Same garment and courtyard."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "royal-prison",
+      "refs": "Genesis 39:20–21",
+      "originalSetting": "Egypt — prison holding royal prisoners",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Distinct custody setting."
+    },
+    {
+      "aliyah": 6,
+      "index": 5,
+      "beatId": "prison-trust",
+      "refs": "Genesis 39:22–23",
+      "originalSetting": "Egypt — same royal prison",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Same setting through A7."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "custody",
+      "refs": "Genesis 40:1–4",
+      "originalSetting": "egypt-royal-prison",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Continue A6 end."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "faces",
+      "refs": "Genesis 40:5–8",
+      "originalSetting": "egypt-royal-prison",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Stable three-person framing."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "vine",
+      "refs": "Genesis 40:9–11",
+      "originalSetting": "dream-vine-tableau",
+      "sectorSequence": [
+        "dream-vine-tableau"
+      ],
+      "entry": "dream-vine-tableau",
+      "exit": "dream-vine-tableau",
+      "transition": "Explicit dream entrance."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "remember-me",
+      "refs": "Genesis 40:12–15",
+      "originalSetting": "egypt-royal-prison",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Return to same prison."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "baskets",
+      "refs": "Genesis 40:16–19",
+      "originalSetting": "dream-baskets-tableau",
+      "sectorSequence": [
+        "dream-baskets-tableau",
+        "egypt-royal-prison"
+      ],
+      "entry": "dream-baskets-tableau",
+      "exit": "egypt-royal-prison",
+      "transition": "Dream, then prison interpretation."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "birthday",
+      "refs": "Genesis 40:20–22",
+      "originalSetting": "egypt-birthday-feast",
+      "sectorSequence": [
+        "egypt-pharaoh-birthday-feast"
+      ],
+      "entry": "egypt-pharaoh-birthday-feast",
+      "exit": "egypt-pharaoh-birthday-feast",
+      "transition": "Distinct actual feast and temporal cut."
+    },
+    {
+      "aliyah": 7,
+      "index": 6,
+      "beatId": "forgotten",
+      "refs": "Genesis 40:23",
+      "originalSetting": "egypt-royal-prison",
+      "sectorSequence": [
+        "egypt-royal-prison"
+      ],
+      "entry": "egypt-royal-prison",
+      "exit": "egypt-royal-prison",
+      "transition": "Return to same confinement."
+    }
+  ],
+  "crossAliyahContinuity": [
+    {
+      "from": "A2 intention",
+      "to": "A3 stripped-and-cast",
+      "sector": "canaan-dothan-pit",
+      "state": "Same rim and geography, empty in A2; only A3 strips coat and changes state."
+    },
+    {
+      "from": "A2 send/journey",
+      "to": "A3 coat-as-evidence/yaakov-mourns",
+      "sector": "canaan-hebron-home",
+      "state": "Same father household; changed coat and mourning light only after relevant verses."
+    },
+    {
+      "from": "A3 egypt",
+      "to": "A5 arrival",
+      "sector": "egypt-potiphar-estate-entry",
+      "state": "A4 parallel Judah/Tamar arc interrupts narrative; return to same Egyptian entry."
+    },
+    {
+      "from": "A5 trust",
+      "to": "A6 trust-refused through master-hears",
+      "sector": "egypt-potiphar-household",
+      "state": "Stable set, doorway and garment provenance; temporal progression inside same estate."
+    },
+    {
+      "from": "A6 royal-prison/prison-trust",
+      "to": "A7 custody/faces/remember-me/forgotten",
+      "sector": "egypt-royal-prison",
+      "state": "Consistent custody locale, same anchors; recollected/dream/feast tableaux separated and return to prison."
+    }
+  ],
+  "globalCameraAndMasking": [
+    "Geographic labels follow actual named places from source. Sector layouts, hills, architecture and light illustrative, not precise maps or archaeology. No invented dialogue or named actor identities from generic props.",
+    "Use actual existing native terrain/asset art where possible. For every A2–7 target independently verify current parsha 9, aliyah index and native stage/terrain root geometry/signatures before reversible masking. A1’s mask explicitly limited to index 0; no blind copy, broad delete, or wholesale replacement canvas. Mask irrelevant neighboring plinths, mismatched props, labels/effects only when confirmed; borrow visibility and restore exact flags.",
+    "User-initiated native cinematic entry only. Target current sector with portrait-safe shot bounds, ground pivots and depth sorting. Verify actual camera and all active silhouettes/HUD fit on phone. Use bounded easing inside each sector, cuts/transitions for time/place/dream shifts. Never slide still cutouts while pretending walk motion. Preserve current beat/relative fraction across locale changes; seek reconstructs deterministic sector/prop state, pause freezes. On exit, route change, media failure or unsupported viewport restore original terrain/camera/HUD/controls exactly and release media; never change weekly default or native navigation.",
+    "Dream scenes explicitly identified as dreams; visual states do not imply narrator interior psychology or real geography. Keep written Emuna inner-Adam track separate from peshat cinematics."
+  ],
+  "qa": {
+    "expectedBeatCount": 41,
+    "actualBeatCount": 41,
+    "uniqueBeatKeys": 41,
+    "sectorCount": 17,
+    "familyCount": 8,
+    "beatOrderExactlyMatchesSourceFiles": true,
+    "allSectorReferencesResolve": true,
+    "allSectorsUsed": true,
+    "runtimeOrArtTested": false
+  }
+}

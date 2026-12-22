@@ -1,0 +1,149 @@
+{
+  "aliyah": 7,
+  "index": 6,
+  "refs": "Genesis 40:1–23",
+  "title": {
+    "en": "Two dreams behind a prison door",
+    "es": "Dos sueños en la cárcel",
+    "he": "שני חלומות בבית הסוהר"
+  },
+  "native": {
+    "peshat": "Pharaoh’s Chief Butler and Chief Baker imprisoned; Yosef notices their dejected faces (\"Why are your faces sad today?\"); interprets both dreams (vine/cup -> restoration; three baskets/birds -> hanging); pleads \"Remember me\"; Butler forgets him.",
+    "inner": "Yosef’s empathetic attention to fellow prisoners’ faces shows growth beyond youthful self-absorption; yet relying on the Butler (Rashi 40:23) delays release two years to refine pure bitachon and strip away residual hubris.",
+    "locator": "Native Olam Katan core, parsha 9, aliyot[6], before Miketz; stage props []",
+    "locatorExact": {
+      "parshaId": 9,
+      "zeroBasedIndex": 6,
+      "verses": "40:1–23",
+      "coreSha256": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+    }
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.40.1-23",
+    "https://www.sefaria.org/Rashi_on_Genesis.40.23.2"
+  ],
+  "beats": [
+    {
+      "id": "custody",
+      "refs": "Genesis 40:1–4",
+      "setting": "egypt-royal-prison",
+      "cast": [
+        "chief-cupbearer",
+        "chief-baker",
+        "yosef:egypt-prison"
+      ],
+      "props": [],
+      "action": "Open on two distinct court officers being received in the prison; Yosef turns to attend them. The captain assigns him, not Pharaoh or the prison warden. No suggested crime.",
+      "en": "Pharaoh was angry with two officers, his chief cupbearer and his chief baker. They were held in the same prison as Yosef. The captain of the guard put Yosef in charge of attending them.",
+      "es": "El faraón se enojó con su copero mayor y su panadero mayor. Los encerraron en la prisión donde estaba Yosef. El capitán de la guardia le encargó que los atendiera.",
+      "he": "פרעה כעס על שר המשקים ועל שר האופים. הם הושמו במשמר בבית הסוהר שבו היה יוסף כלוא. שר הטבחים הטיל על יוסף לשרת אותם."
+    },
+    {
+      "id": "faces",
+      "refs": "Genesis 40:5–8",
+      "setting": "egypt-royal-prison",
+      "cast": [
+        "chief-cupbearer",
+        "chief-baker",
+        "yosef:egypt-prison"
+      ],
+      "props": [],
+      "action": "Morning, two troubled faces. Yosef pauses beside them and listens. Do not project new prophet visions onto Yosef.",
+      "en": "One morning Yosef noticed how troubled they looked. Both had dreamed that night, but nobody could interpret their dreams. Yosef said interpretations belong to Hashem and invited them to tell him.",
+      "es": "Una mañana Yosef los vio tristes y les preguntó qué les pasaba. Habían soñado esa noche y nadie podía interpretar sus sueños. Yosef quiso escucharlos: las interpretaciones pertenecen a Hashem.",
+      "he": "בבוקר ראה יוסף שפניהם זועפות ושאל מה קרה. שניהם חלמו באותו לילה ולא מצאו פותר. יוסף אמר שפתרון החלומות בא מאת השם וביקש לשמוע את חלומותיהם."
+    },
+    {
+      "id": "vine",
+      "refs": "Genesis 40:9–11",
+      "setting": "dream-vine-tableau",
+      "cast": [
+        "chief-cupbearer",
+        "pharaoh:patriarchal-egypt"
+      ],
+      "props": [
+        "vine:three-branches",
+        "grape-cluster",
+        "royal-serving-cup"
+      ],
+      "action": "Dream only: reveal exactly three branch tips, blossom to fruit, grapes squeezed into cup, cup offered into Pharaoh’s hand. No live wine in prison.",
+      "en": "The cupbearer saw a vine with three branches. Its grapes ripened. He squeezed them into Pharaoh’s cup and placed the cup in Pharaoh’s hand.",
+      "es": "El copero vio una vid con tres ramas. Maduraron las uvas, las exprimió en la copa del faraón y se la puso en la mano.",
+      "he": "שר המשקים ראה גפן ובה שלושה שריגים. הענבים הבשילו. הוא סחט אותם לגביע פרעה ונתן אותו בידו."
+    },
+    {
+      "id": "remember-me",
+      "refs": "Genesis 40:12–15",
+      "setting": "egypt-royal-prison",
+      "cast": [
+        "yosef:egypt-prison",
+        "chief-cupbearer"
+      ],
+      "props": [],
+      "action": "Return to actual prison; distinguish the predicted reinstatement from the later narrated feast. No literal kidnap flashback beyond testimony.",
+      "en": "Three branches meant three days: he would serve again. Yosef asked him to remember him and speak to Pharaoh. He had been taken from the land of the Hebrews and had done nothing here to deserve prison.",
+      "es": "Las tres ramas eran tres días: volvería a su puesto. Yosef le pidió que se acordara de él y hablara con el faraón. Lo habían raptado de su tierra y no había hecho nada para merecer la cárcel.",
+      "he": "יוסף פירש שבעוד שלושה ימים ישוב לתפקידו. הוא ביקש ששר המשקים יזכור אותו ויזכיר אותו לפרעה: הוא נחטף מארץ העברים ולא עשה דבר המצדיק מאסר."
+    },
+    {
+      "id": "baskets",
+      "refs": "Genesis 40:16–19",
+      "setting": "dream-baskets-tableau",
+      "cast": [
+        "chief-baker"
+      ],
+      "props": [
+        "basket-stack:three",
+        "assorted-baked-food",
+        "birds"
+      ],
+      "action": "Only the upper basket visibly has the king’s baked food; present birds in dream, then neutral cut away for sentence. No violence/gore display.",
+      "en": "The baker had seen three baskets on his head. Birds ate Pharaoh’s baked food from the top one. Three baskets also meant three days, but the baker would be put to death.",
+      "es": "El panadero vio tres cestas sobre su cabeza. Las aves comían los panes del faraón de la cesta de arriba. También eran tres días, pero al panadero le esperaba la muerte.",
+      "he": "שר האופים נשא בחלומו שלושה סלים על ראשו. עופות אכלו ממאפי פרעה שבסל העליון. גם כאן שלושת הסלים הם שלושה ימים, אלא ששר האופים יוצא להורג."
+    },
+    {
+      "id": "birthday",
+      "refs": "Genesis 40:20–22",
+      "setting": "egypt-birthday-feast",
+      "cast": [
+        "pharaoh:patriarchal-egypt",
+        "chief-cupbearer"
+      ],
+      "props": [
+        "royal-serving-cup",
+        "feast-table"
+      ],
+      "action": "Transition out of dream to third-day feast; cupbearer returns cup to Pharaoh. Keep baker’s death offscreen. No modern birthday cake or fabricated pardons.",
+      "en": "On the third day Pharaoh held a birthday feast. The cupbearer once again handed him his cup. The baker was put to death, just as Yosef had foretold.",
+      "es": "Al tercer día, el faraón celebró su cumpleaños con un banquete. El copero volvió a servirle la copa, y el panadero fue ejecutado, tal como Yosef había anunciado.",
+      "he": "ביום השלישי ערך פרעה משתה לכבוד יום הולדתו. שר המשקים חזר להגיש לו את הגביע, ואת שר האופים הוציאו להורג, כפי שפתר להם יוסף."
+    },
+    {
+      "id": "forgotten",
+      "refs": "Genesis 40:23",
+      "setting": "egypt-royal-prison",
+      "cast": [
+        "yosef:egypt-prison"
+      ],
+      "props": [],
+      "action": "Empty sightline at prison threshold; hold on Yosef. No invented messenger/letter, royal summons, future garment or release from chapter 41.",
+      "en": "The cupbearer was back in his post, but Yosef was still in prison. The cupbearer forgot him.",
+      "es": "El copero recuperó su puesto, pero se olvidó de Yosef, que seguía en la cárcel.",
+      "he": "שר המשקים חזר לתפקידו, אבל את יוסף הוא שכח. יוסף נשאר בבית הסוהר."
+    }
+  ],
+  "inner": {
+    "track": "Optional insights, never read as peshat. The Torah reports noticing faces and the cupbearer forgetting. Empathy as developmental growth is the course comparison, not a claim about his earlier interior motives. Rashi links two additional years to relying on the cupbearer; the Torah itself resumes after two years in Genesis 41:1 without giving that cause. Do not silently assert the course’s word “hubris” as Rashi’s diagnosis.",
+    "en": "Yosef sees two men troubled by their dreams and asks what is wrong. The course reads that act of noticing as a change from the young man intent on telling his own dreams. Rashi gives a separate reading of the delay: Yosef put his trust in the cupbearer to remember him.",
+    "es": "Yosef advierte la tristeza de dos hombres y se detiene a escucharlos. El curso compara su atención con la del joven que quería contar sus propios sueños. En una lectura distinta, Rashi relaciona la espera de Yosef con haber confiado en que el copero lo recordaría.",
+    "he": "יוסף מבחין במצוקתם של שני אנשים ועוצר לשמוע את חלומותיהם. בקריאת הקורס יש כאן שינוי לעומת הנער שביקש לספר את חלומותיו שלו. רש״י מציע קריאה נוספת: העיכוב בשחרורו קשור לכך שתלה את תקוותו בשר המשקים."
+  },
+  "unresolved": [
+    "All timing is editorial until actual localized synthesis; no new audio/art rendered.",
+    "Native stage defaults to yosef_coat (wrong after sale); third costume matching same face and a modest ordinary garment is required. No striped coat/viceroy regalia.",
+    "No distinct native cupbearer, baker or these prison action sheets. Build two visibly different unlabelled theatrical roles. Pharaoh sprite exists; inspect crown/style and label as stage convention, not specific dynasty or Exodus identity.",
+    "Native grapes reference exists but verify it is not a load-bearing giant cluster (Numbers), no reuse if inappropriate. Build ordinary cup, distinct from Yosef’s silver divining cup in Miketz. Do not use Moshe baby basket for the baker. Three-branch vine, three baskets/food, birds, neutral prison and court dressing needed.",
+    "Genesis 40:19,22 describes the specific death/impalement or hanging more sharply than this general narration; preserve the underlying verses in the source view. No execution staging or gore."
+  ]
+}

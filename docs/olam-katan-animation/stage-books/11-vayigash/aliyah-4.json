@@ -1,0 +1,132 @@
+{
+  "aliyah": 4,
+  "title": {
+    "en": "The wagons that revive Yaakov",
+    "es": "Los carros que reaniman a Yaakov",
+    "he": "העגלות המחיות את רוח יעקב"
+  },
+  "refs": "Genesis 45:19–27",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.45.19-27",
+    "https://www.sefaria.org/Rashi_on_Genesis.45.27",
+    "https://www.sefaria.org/Bereshit_Rabbah.94.3",
+    "https://www.sefaria.org/Mishnah_Sotah.9.6"
+  ],
+  "beats": [
+    {
+      "id": "wagons-authorized",
+      "refs": "Genesis 45:19–20",
+      "setting": "Continue Pharaoh's audience from A3; then transition to Egyptian yard for departure arrangements.",
+      "cast": [
+        "pharaoh-genesis",
+        "yosef"
+      ],
+      "props": [
+        "wagon"
+      ],
+      "action": "This is the first explicit wagon command. Pharaoh directs Yosef; a distinct near-empty wagon yard cut can preview supplies without moving Yaakov or family yet. Wagons have plausible period-neutral form, not precise historical reconstruction.",
+      "en": "Pharaoh instructed Yosef to send wagons from Egypt for the brothers' children, wives and father. They need not regret leaving their belongings behind: the finest of Egypt would be available to them.",
+      "es": "El faraón ordenó a Yosef enviar carros de Egipto para los hijos, las esposas y el padre de sus hermanos. No debían lamentar dejar atrás sus pertenencias: tendrían a su disposición lo mejor de Egipto.",
+      "he": "פרעה הורה ליוסף לשלוח עגלות מארץ מצרים כדי שיהיה אפשר לשאת את טפם, את נשותיהם ואת אביהם. לא היה עליהם לחוס על כליהם שנשארו מאחור, מפני שטוב ארץ מצרים יעמוד לרשותם."
+    },
+    {
+      "id": "provisions-gifts",
+      "refs": "Genesis 45:21–22",
+      "setting": "Egyptian departure yard, same reusable official wagon/cargo art.",
+      "cast": [
+        "yosef",
+        "binyamin",
+        "brothers-of-yosef"
+      ],
+      "props": [
+        "wagon",
+        "food-bundle",
+        "garment-bundle",
+        "silver"
+      ],
+      "action": "Yosef supplies wagons and route provisions. Show changes of garments symbolically and distinct five for Binyamin only if count is visually correct; his 300 silver units narrated, not coins with invented mint marks. No wagon travel yet.",
+      "en": "Yosef supplied the wagons as Pharaoh had commanded, with provisions for the journey. He gave each brother a change of clothes; Binyamin received five changes of clothes and three hundred units of silver.",
+      "es": "Yosef proporcionó los carros conforme al mandato del faraón, junto con provisiones para el camino. Dio una muda de ropa a cada hermano; Binyamín recibió cinco mudas y trescientas unidades de plata.",
+      "he": "יוסף נתן לאחים עגלות כמצוות פרעה וצידה לדרך. לכל אחד נתן חליפת שמלות, ולבנימין העניק חמש חליפות שמלות ושלוש מאות כסף."
+    },
+    {
+      "id": "father-cargo",
+      "refs": "Genesis 45:23",
+      "setting": "Same departure yard, cargo focus.",
+      "cast": [
+        "yosef"
+      ],
+      "props": [
+        "donkey",
+        "cargo-bundle",
+        "grain",
+        "bread"
+      ],
+      "action": "Show representative pack animals and cargo separately from wagon; text specifies ten male and ten female donkeys with different loads, but don't imply shown subset is full count or assert exact breed/harness. Source-grounded grain/bread and unlabeled goods; no exotic invented gifts.",
+      "en": "For his father Yosef sent ten donkeys carrying Egypt's finest goods, and ten she-donkeys loaded with grain, bread and other food for Yaakov's journey.",
+      "es": "Para su padre, Yosef envió diez asnos cargados con lo mejor de Egipto y diez asnas que llevaban grano, pan y otros alimentos para el viaje de Yaakov.",
+      "he": "לאביו שלח יוסף עשרה חמורים נושאים מטוב מצרים ועשר אתונות נושאות בר, לחם ומזון לדרך של יעקב."
+    },
+    {
+      "id": "depart-in-peace",
+      "refs": "Genesis 45:24",
+      "setting": "Departure yard then travel cut to Canaan; no fabricated intermediate route.",
+      "cast": [
+        "yosef",
+        "brothers-of-yosef"
+      ],
+      "props": [
+        "wagon",
+        "cargo-bundle"
+      ],
+      "action": "Yosef sends brothers away, small open-handed farewell; brothers leave toward frame edge on road cut. No conflict shown, and no invented argument. Same wagons later visible to Yaakov.",
+      "en": "As he sent his brothers on their way, Yosef warned them against becoming agitated with one another on the journey.",
+      "es": "Al despedir a sus hermanos, Yosef les advirtió que no se alteraran ni riñeran entre ellos durante el viaje.",
+      "he": "יוסף שילח את אחיו והזהיר אותם שלא ירגזו בדרך."
+    },
+    {
+      "id": "yaakov-disbelieves",
+      "refs": "Genesis 45:25–26",
+      "setting": "Cut to Yaakov's Canaan household, same established Hebron family visual language; not an exact architecture claim.",
+      "cast": [
+        "yaakov",
+        "brothers-of-yosef"
+      ],
+      "props": [
+        "wagon"
+      ],
+      "action": "Arrive in land of Canaan; focus on brothers delivering news and Yaakov stunned/withdrawn. Wagons remain out of his close view until next beat, no imagined fainting, collapse, heart attack or Yaakov's final response from A5.",
+      "en": "The brothers came up from Egypt to Canaan, to their father Yaakov. They told him that Yosef was alive and ruled the land of Egypt. Yaakov was stunned; he could not believe what they were telling him.",
+      "es": "Los hermanos subieron de Egipto a Canaán y llegaron adonde estaba su padre Yaakov. Le anunciaron que Yosef seguía vivo y gobernaba todo Egipto. Yaakov quedó atónito; no podía creer lo que le decían.",
+      "he": "האחים עלו ממצרים ובאו לארץ כנען אל יעקב אביהם. סיפרו לו שיוסף עדיין חי ושהוא מושל בכל ארץ מצרים. לב יעקב פג, משום שלא האמין להם."
+    },
+    {
+      "id": "spirit-revives",
+      "refs": "Genesis 45:27",
+      "setting": "Same Canaan home, open threshold with visible actual wagons in yard; camera returns to Yaakov.",
+      "cast": [
+        "yaakov",
+        "brothers-of-yosef"
+      ],
+      "props": [
+        "wagon"
+      ],
+      "action": "Brothers repeat Yosef's words; reveal the same wagon model and cargo continuity, then Yaakov raises attention and expression quietly brightens. Do not show departure, Be'er Sheva, descent to Egypt, or Yaakov's spoken response, which begins verse 28/A5. Optional interpretation of Eglah Arufah remains separate.",
+      "en": "They recounted to him everything Yosef had said. When Yaakov saw the wagons that his son had sent to carry him, his spirit came alive again.",
+      "es": "Le contaron todo lo que Yosef les había dicho. Cuando Yaakov vio los carros que su hijo había enviado para transportarlo, revivió el espíritu de su padre.",
+      "he": "האחים סיפרו ליעקב את כל הדברים ששמעו מיוסף. כאשר ראה יעקב את העגלות ששלח בנו כדי לשאת אותו מצרימה, חזרה רוחו לחיות."
+    }
+  ],
+  "inner": {
+    "en": "Optional Olam Katan reading: Rashi on Genesis 45:27 reads the wagons (agalot) as a sign of Yosef's last Torah discussion with Yaakov, the eglah arufah. In this reading the wagons tell Yaakov not only that Yosef survives physically, but that his spiritual identity endures. Rashi also interprets the renewed spirit as the return of the Shechinah. The course relates that subject to communal responsibility for travelers, drawing on Mishnah Sotah 9:6, which speaks of food and accompaniment. The verse itself says Yaakov heard Yosef's words and saw the wagons; it does not explicitly describe the earlier lesson.",
+    "es": "Lectura opcional de Olam Katan: Rashi sobre Génesis 45:27 interpreta los carros (agalot) como una señal del último tema de Torá que Yosef estudió con Yaakov, la eglá arufá. Así, los carros anuncian que Yosef no solo sobrevivió físicamente, sino que conservó su identidad espiritual. Rashi también interpreta el espíritu renovado como el retorno de la Shejiná. El curso relaciona ese tema con la responsabilidad comunitaria hacia los viajeros, siguiendo la Mishná Sotaj 9:6, que menciona alimento y acompañamiento. El versículo dice que Yaakov oyó las palabras de Yosef y vio los carros; no describe expresamente aquella lección.",
+    "he": "קריאת עולם קטן לבחירה: רש״י לבראשית מה, כז מפרש את העגלות כסימן שנתן יוסף לפרשת התורה שבה עסק עם יעקב סמוך לפרידתם, עגלה ערופה. לפי קריאה זו העגלות מספרות שלא רק גופו של יוסף חי, אלא גם זהותו הרוחנית נשמרה. רש״י גם מפרש את תחיית רוח יעקב כחזרת השכינה. הקורס קושר את הנושא לאחריות הציבור כלפי עוברי דרכים, בהסתמך על משנה סוטה ט, ו, המזכירה מזון וליווי. הפסוק עצמו מספר שיעקב שמע את דברי יוסף וראה את העגלות, ואינו מתאר במפורש את הלימוד הקודם."
+  },
+  "notes": [
+    "Native Vayigash parsha 11, index 3; exact bounds 45:19–27. Wagons first authorized here; don't stage loading Yaakov or leaving Canaan until A5. Primary Genesis 45:19–27 and both Rashi 45:27 paragraphs and Bereshit Rabbah 94:3 verified in English/Hebrew via Sefaria. Native EN and Spanish strings inspected. Native Hebrew counterparts also inspected in part-ZKZIAVCP.js.",
+    "Verse 22 gives Binyamin five garments and 300 silver units; avoid inventing denomination, exact coin count on screen or jealousy response. Verse 23 gives ten male donkeys and ten she-donkeys; maintain different textual loads; a representative subset is permissible if not treated as literal count.",
+    "The Canaan abode in verse 25 is not a specified address, so existing neutral Canaan house modules are visual continuity only. Agalot sign is rabbinic interpretation not a literal flashback event; no calf/ritual reenactment. Source relation to traveler responsibility is separate from the basic Rashi locator. Other Midrash Rabbah material about marked wagons is not peshat and not staged.",
+    "Exact previous A3 revelation/reunion not repeated; preserve viceroy and adult brothers' identities, wagon and provisions continuity.",
+    "Mishnah Sotah 9:6 verified separately in Hebrew/English as the food and accompaniment source; Rashi 45:27 and Bereshit Rabbah 94:3 provide the wagon/eglah arufah sign. Do not merge them as though Rashi itself articulated that specific responsibility."
+  ]
+}

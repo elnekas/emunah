@@ -1,0 +1,929 @@
+{
+  "status": "Indicative pacing only; derive real frame markers from actual recorded words in this locale, retain meaningful time to see the hands/face/setting. Original class timing may not be substituted.",
+  "perLocale": [
+    {
+      "aliyah": 1,
+      "locale": "en",
+      "filmTargetSec": 65.8,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "approach",
+          "speechWordCount": 24,
+          "speechFraction": 0.1341,
+          "narration": "Yehudah approaches Yosef and asks permission to speak to him without provoking his anger. He speaks to a man whose authority is like Pharaoh’s."
+        },
+        {
+          "id": "recall-question",
+          "speechWordCount": 32,
+          "speechFraction": 0.1788,
+          "narration": "He reminds Yosef of their earlier exchange. They had told him about their aged father and their youngest brother, the only remaining son of his mother. Yosef had insisted on seeing him."
+        },
+        {
+          "id": "warning",
+          "speechWordCount": 29,
+          "speechFraction": 0.162,
+          "narration": "They had warned that Binyamin could not leave his father, for such a separation could be fatal. Yet Yosef had made their return conditional on bringing their youngest brother."
+        },
+        {
+          "id": "food-return",
+          "speechWordCount": 31,
+          "speechFraction": 0.1732,
+          "narration": "Back home, they had explained this condition to Yaakov. When their father asked them to buy more food, they told him they could not face the Egyptian ruler again without Binyamin."
+        },
+        {
+          "id": "father-loss",
+          "speechWordCount": 34,
+          "speechFraction": 0.1899,
+          "narration": "Yehudah recalls his father’s words: of the two sons born to his wife, one had disappeared. Yaakov believed he had been torn apart. Losing the other would bring him to the grave in sorrow."
+        },
+        {
+          "id": "bound-souls",
+          "speechWordCount": 29,
+          "speechFraction": 0.162,
+          "narration": "Now Yehudah returns to the situation before them: what would happen if he came back to their father without Binyamin? The father’s very soul is bound to his son’s."
+        }
+      ]
+    },
+    {
+      "aliyah": 1,
+      "locale": "es",
+      "filmTargetSec": 62.9,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "approach",
+          "speechWordCount": 28,
+          "speechFraction": 0.1466,
+          "narration": "Yehudá se acerca a Yosef y le pide permiso para hablarle sin despertar su ira. El hombre que tiene delante posee una autoridad comparable a la del faraón."
+        },
+        {
+          "id": "recall-question",
+          "speechWordCount": 31,
+          "speechFraction": 0.1623,
+          "narration": "Le recuerda su conversación anterior. Le habían hablado de su padre anciano y de su hermano menor, el único hijo que le quedaba de su madre. Yosef había insistido en verlo."
+        },
+        {
+          "id": "warning",
+          "speechWordCount": 29,
+          "speechFraction": 0.1518,
+          "narration": "Le habían advertido que Binyamín no podía separarse de su padre, pues esa separación podía ser mortal. Pero Yosef había condicionado su regreso a que trajeran al hermano menor."
+        },
+        {
+          "id": "food-return",
+          "speechWordCount": 33,
+          "speechFraction": 0.1728,
+          "narration": "Al volver a casa, habían explicado esa condición a Yaakov. Cuando su padre les pidió que compraran más alimento, le dijeron que sin Binyamín no podían volver a presentarse ante el gobernante egipcio."
+        },
+        {
+          "id": "father-loss",
+          "speechWordCount": 38,
+          "speechFraction": 0.199,
+          "narration": "Yehudá recuerda las palabras de su padre: de los dos hijos que le había dado su esposa, uno había desaparecido. Yaakov creía que lo habían despedazado. Perder al otro lo llevaría a la tumba en medio del dolor."
+        },
+        {
+          "id": "bound-souls",
+          "speechWordCount": 32,
+          "speechFraction": 0.1675,
+          "narration": "Ahora Yehudá vuelve a la situación en la que se encuentran: ¿qué pasaría si regresara junto a su padre sin Binyamín? El alma del padre está ligada al alma de su hijo."
+        }
+      ]
+    },
+    {
+      "aliyah": 1,
+      "locale": "he",
+      "filmTargetSec": 73.7,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "approach",
+          "speechWordCount": 21,
+          "speechFraction": 0.1469,
+          "narration": "יהודה ניגש אל יוסף ומבקש לדבר אליו בלי לעורר את כעסו. האיש העומד מולו הוא בעל סמכות הדומה לסמכותו של פרעה."
+        },
+        {
+          "id": "recall-question",
+          "speechWordCount": 26,
+          "speechFraction": 0.1818,
+          "narration": "יהודה מזכיר ליוסף את השיחה הקודמת. הם סיפרו לו על אביהם הזקן ועל אחיהם הצעיר, הבן היחיד שנותר לאמו. יוסף דרש שיביאו אותו אליו כדי לראותו."
+        },
+        {
+          "id": "warning",
+          "speechWordCount": 23,
+          "speechFraction": 0.1608,
+          "narration": "הם הזהירו שבנימין אינו יכול להיפרד מאביו, משום שפרידה כזאת עלולה להביא למוות. אך יוסף התנה את שובם בכך שיביאו את אחיהם הצעיר."
+        },
+        {
+          "id": "food-return",
+          "speechWordCount": 24,
+          "speechFraction": 0.1678,
+          "narration": "כשחזרו לביתם הסבירו ליעקב את התנאי הזה. כאשר ביקש אביהם שיקנו עוד אוכל, אמרו לו שלא יוכלו לשוב ולהתייצב לפני השליט במצרים בלי בנימין."
+        },
+        {
+          "id": "father-loss",
+          "speechWordCount": 25,
+          "speechFraction": 0.1748,
+          "narration": "יהודה מזכיר את דברי אביו: משני הבנים שילדה לו אשתו, האחד נעלם. יעקב האמין שנטרף. אם יאבד גם את הבן האחר, ירד אל קברו בצער."
+        },
+        {
+          "id": "bound-souls",
+          "speechWordCount": 24,
+          "speechFraction": 0.1678,
+          "narration": "כעת יהודה חוזר אל המצב שבו הם נמצאים: מה יקרה אם ישוב אל אביו בלי בנימין? הרי נפשו של האב קשורה בנפשו של בנו."
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "en",
+      "filmTargetSec": 71.9,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "consequence",
+          "speechWordCount": 32,
+          "speechFraction": 0.1616,
+          "narration": "Yehudah explains what he fears will happen. If their father sees that Binyamin is absent, he will die in grief. Yehudah himself had pledged to take responsibility for bringing his brother home."
+        },
+        {
+          "id": "offer",
+          "speechWordCount": 33,
+          "speechFraction": 0.1667,
+          "narration": "And now he offers to remain as a slave in Binyamin’s place, so his youngest brother can return with the others. He cannot bear to see the suffering that would meet his father."
+        },
+        {
+          "id": "clear-room",
+          "speechWordCount": 37,
+          "speechFraction": 0.1869,
+          "narration": "Yosef can no longer hold back. He orders everyone attending him to leave. When he reveals himself, only his brothers are there with him. His weeping is so loud that Egypt and Pharaoh’s household hear of it."
+        },
+        {
+          "id": "identity",
+          "speechWordCount": 28,
+          "speechFraction": 0.1414,
+          "narration": "He tells his brothers who he is: their brother Yosef. Then he asks whether his father is still alive. His brothers are so stunned that they cannot answer."
+        },
+        {
+          "id": "come-near",
+          "speechWordCount": 33,
+          "speechFraction": 0.1667,
+          "narration": "Yosef invites them to come closer. He identifies himself as the brother they sold into Egypt. He asks them not to be distressed by that sale: Hashem sent him ahead to sustain life."
+        },
+        {
+          "id": "preserve-life",
+          "speechWordCount": 35,
+          "speechFraction": 0.1768,
+          "narration": "Two years of famine have already passed, Yosef explains, and five years lie ahead without plowing or harvest. Hashem has sent him before them to preserve their family and keep them alive through the famine."
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "es",
+      "filmTargetSec": 66.3,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "consequence",
+          "speechWordCount": 36,
+          "speechFraction": 0.1773,
+          "narration": "Yehudá explica lo que teme que suceda. Si su padre ve que Binyamín no está con ellos, morirá de dolor. Él mismo había asumido ante su padre la responsabilidad de traer de vuelta a su hermano."
+        },
+        {
+          "id": "offer",
+          "speechWordCount": 35,
+          "speechFraction": 0.1724,
+          "narration": "Y ahora se ofrece a quedarse como esclavo en lugar de Binyamín, para que su hermano menor pueda volver con los demás. No soporta la idea de ver el sufrimiento que alcanzaría a su padre."
+        },
+        {
+          "id": "clear-room",
+          "speechWordCount": 38,
+          "speechFraction": 0.1872,
+          "narration": "Yosef ya no puede contenerse. Ordena salir a todos los que lo atienden. Cuando se da a conocer, sólo sus hermanos permanecen con él. Su llanto llega a oídos de los egipcios y de la casa del faraón."
+        },
+        {
+          "id": "identity",
+          "speechWordCount": 23,
+          "speechFraction": 0.1133,
+          "narration": "Les revela quién es: su hermano Yosef. Después pregunta si su padre sigue vivo. Sus hermanos están tan desconcertados que no logran responder."
+        },
+        {
+          "id": "come-near",
+          "speechWordCount": 34,
+          "speechFraction": 0.1675,
+          "narration": "Yosef los invita a acercarse. Se identifica como el hermano que vendieron a Egipto. Les pide que no se aflijan por aquella venta: Hashem lo había enviado delante de ellos para preservar la vida."
+        },
+        {
+          "id": "preserve-life",
+          "speechWordCount": 37,
+          "speechFraction": 0.1823,
+          "narration": "Yosef explica que ya han pasado dos años de hambre y faltan cinco años sin arar ni cosechar. Hashem lo ha enviado antes que ellos para preservar a su familia y mantenerla con vida durante el hambre."
+        }
+      ]
+    },
+    {
+      "aliyah": 2,
+      "locale": "he",
+      "filmTargetSec": 76.9,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "consequence",
+          "speechWordCount": 26,
+          "speechFraction": 0.1733,
+          "narration": "יהודה מסביר ממה הוא חושש. אם יראה אביהם שבנימין איננו עמם, הוא ימות מרוב צער. יהודה עצמו כבר ערב בפני אביו לכך שישיב את אחיו הביתה."
+        },
+        {
+          "id": "offer",
+          "speechWordCount": 27,
+          "speechFraction": 0.18,
+          "narration": "ועתה הוא מציע להישאר עבד במקום בנימין, כדי שאחיו הצעיר יוכל לשוב עם השאר. הוא אינו יכול לשאת את המחשבה שיראה את הרעה אשר תמצא את אביו."
+        },
+        {
+          "id": "clear-room",
+          "speechWordCount": 25,
+          "speechFraction": 0.1667,
+          "narration": "יוסף כבר אינו יכול להתאפק. הוא מצווה על כל הניצבים עליו לצאת. כשהוא מתוודע לאחיו, אין עמו אדם מלבדם. קול בכיו נשמע במצרים ובבית פרעה."
+        },
+        {
+          "id": "identity",
+          "speechWordCount": 23,
+          "speechFraction": 0.1533,
+          "narration": "הוא מגלה לאחיו את זהותו: יוסף. מיד הוא שואל אם אביו עודנו חי. אחיו נבהלים כל כך מפניו עד שאינם מסוגלים להשיב לו."
+        },
+        {
+          "id": "come-near",
+          "speechWordCount": 23,
+          "speechFraction": 0.1533,
+          "narration": "יוסף מזמין אותם להתקרב. הוא מזדהה כאח שאותו מכרו למצרים. הוא מבקש שלא יצטערו על המכירה: השם שלח אותו לפניהם כדי להחיות נפשות."
+        },
+        {
+          "id": "preserve-life",
+          "speechWordCount": 26,
+          "speechFraction": 0.1733,
+          "narration": "יוסף מסביר שכבר חלפו שנתיים של רעב, ולפניהם עוד חמש שנים בלי חריש וקציר. השם שלח אותו לפניהם כדי להותיר למשפחה שארית בארץ ולהציל את חייהם."
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "en",
+      "filmTargetSec": 62.6,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "providence",
+          "speechWordCount": 25,
+          "speechFraction": 0.1479,
+          "narration": "Yosef explained that it was Hashem, not the brothers, who had brought him there. He had been given authority over Pharaoh's household and throughout Egypt."
+        },
+        {
+          "id": "invite-goshen",
+          "speechWordCount": 40,
+          "speechFraction": 0.2367,
+          "narration": "He urged them to hurry home and tell their father to come down. In Goshen, Yaakov could live near him with his children, grandchildren and livestock. Five years of famine still lay ahead, and Yosef would provide for the household."
+        },
+        {
+          "id": "witness",
+          "speechWordCount": 34,
+          "speechFraction": 0.2012,
+          "narration": "They, including Binyamin, could see for themselves that Yosef was speaking to them. He asked them to report his standing in Egypt and everything they had witnessed, and to bring their father down quickly."
+        },
+        {
+          "id": "binyamin-embrace",
+          "speechWordCount": 15,
+          "speechFraction": 0.0888,
+          "narration": "Yosef fell on Binyamin's neck and wept; Binyamin wept on his brother's neck as well."
+        },
+        {
+          "id": "brothers-reconciled",
+          "speechWordCount": 18,
+          "speechFraction": 0.1065,
+          "narration": "Then Yosef kissed all his brothers and wept with them. Only afterward did the brothers speak with him."
+        },
+        {
+          "id": "pharaoh-invites",
+          "speechWordCount": 37,
+          "speechFraction": 0.2189,
+          "narration": "News reached Pharaoh and pleased him and his servants. Pharaoh instructed Yosef to have his brothers load their animals, return to Canaan and bring their father and households to Egypt, promising them its finest land and abundance."
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "es",
+      "filmTargetSec": 62.0,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "providence",
+          "speechWordCount": 25,
+          "speechFraction": 0.1404,
+          "narration": "Yosef explicó que había sido Hashem, y no sus hermanos, quien lo condujo allí. Había recibido autoridad sobre la casa del faraón y todo Egipto."
+        },
+        {
+          "id": "invite-goshen",
+          "speechWordCount": 39,
+          "speechFraction": 0.2191,
+          "narration": "Les pidió regresar sin demora e invitar a su padre a bajar a Egipto. En Goshen, Yaakov viviría cerca de él con sus hijos, nietos y ganado. Aún quedaban cinco años de hambre, y Yosef mantendría a la familia."
+        },
+        {
+          "id": "witness",
+          "speechWordCount": 36,
+          "speechFraction": 0.2022,
+          "narration": "Ellos mismos, incluido Binyamín, podían ver que era Yosef quien les hablaba. Les pidió que contaran a su padre la posición que ocupaba en Egipto y todo lo que habían visto, y que lo trajeran pronto."
+        },
+        {
+          "id": "binyamin-embrace",
+          "speechWordCount": 18,
+          "speechFraction": 0.1011,
+          "narration": "Yosef se abrazó al cuello de Binyamín y lloró; Binyamín también lloró sobre el cuello de su hermano."
+        },
+        {
+          "id": "brothers-reconciled",
+          "speechWordCount": 19,
+          "speechFraction": 0.1067,
+          "narration": "Después Yosef besó a todos sus hermanos y lloró junto a ellos. Solo entonces los hermanos hablaron con él."
+        },
+        {
+          "id": "pharaoh-invites",
+          "speechWordCount": 41,
+          "speechFraction": 0.2303,
+          "narration": "La noticia llegó al faraón y agradó a él y a sus servidores. Ordenó a Yosef que los hermanos cargaran sus animales, volvieran a Canaán y trajeran a su padre y sus familias, prometiéndoles lo mejor de Egipto y su abundancia."
+        }
+      ]
+    },
+    {
+      "aliyah": 3,
+      "locale": "he",
+      "filmTargetSec": 69.6,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "providence",
+          "speechWordCount": 20,
+          "speechFraction": 0.1493,
+          "narration": "יוסף הסביר שלא האחים הם ששלחו אותו לשם, אלא השם. הוא קיבל מעמד בבית פרעה ושלטון על כל ארץ מצרים."
+        },
+        {
+          "id": "invite-goshen",
+          "speechWordCount": 30,
+          "speechFraction": 0.2239,
+          "narration": "הוא ביקש מהם למהר אל אביהם ולהזמינו למצרים. בארץ גושן יוכל יעקב לשבת בקרבתו עם בניו, בני בניו וצאנו ובקרו. עוד חמש שנות רעב נותרו, ויוסף יכלכל שם את הבית."
+        },
+        {
+          "id": "witness",
+          "speechWordCount": 23,
+          "speechFraction": 0.1716,
+          "narration": "האחים, ובכללם בנימין, רואים בעצמם שיוסף מדבר אליהם. הוא ביקש שיספרו ליעקב על כבודו במצרים ועל כל אשר ראו, ושימהרו להביא את אביהם."
+        },
+        {
+          "id": "binyamin-embrace",
+          "speechWordCount": 13,
+          "speechFraction": 0.097,
+          "narration": "יוסף נפל על צווארי בנימין אחיו ובכה, ובנימין בכה על צוואריו של יוסף."
+        },
+        {
+          "id": "brothers-reconciled",
+          "speechWordCount": 14,
+          "speechFraction": 0.1045,
+          "narration": "לאחר מכן נשק יוסף לכל אחיו ובכה עליהם. רק אחר כך דיברו אחיו איתו."
+        },
+        {
+          "id": "pharaoh-invites",
+          "speechWordCount": 34,
+          "speechFraction": 0.2537,
+          "narration": "השמועה הגיעה לבית פרעה, ושמחה את פרעה ואת עבדיו. פרעה אמר ליוסף שאחיו יטענו את בהמותיהם, יצאו לכנען ויביאו למצרים את אביהם ואת בתיהם. הוא הבטיח להם את טוב ארץ מצרים ואת חלב הארץ."
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "en",
+      "filmTargetSec": 63.5,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "wagons-authorized",
+          "speechWordCount": 32,
+          "speechFraction": 0.186,
+          "narration": "Pharaoh instructed Yosef to send wagons from Egypt for the brothers' children, wives and father. They need not regret leaving their belongings behind: the finest of Egypt would be available to them."
+        },
+        {
+          "id": "provisions-gifts",
+          "speechWordCount": 33,
+          "speechFraction": 0.1919,
+          "narration": "Yosef supplied the wagons as Pharaoh had commanded, with provisions for the journey. He gave each brother a change of clothes; Binyamin received five changes of clothes and three hundred units of silver."
+        },
+        {
+          "id": "father-cargo",
+          "speechWordCount": 24,
+          "speechFraction": 0.1395,
+          "narration": "For his father Yosef sent ten donkeys carrying Egypt's finest goods, and ten she-donkeys loaded with grain, bread and other food for Yaakov's journey."
+        },
+        {
+          "id": "depart-in-peace",
+          "speechWordCount": 20,
+          "speechFraction": 0.1163,
+          "narration": "As he sent his brothers on their way, Yosef warned them against becoming agitated with one another on the journey."
+        },
+        {
+          "id": "yaakov-disbelieves",
+          "speechWordCount": 37,
+          "speechFraction": 0.2151,
+          "narration": "The brothers came up from Egypt to Canaan, to their father Yaakov. They told him that Yosef was alive and ruled the land of Egypt. Yaakov was stunned; he could not believe what they were telling him."
+        },
+        {
+          "id": "spirit-revives",
+          "speechWordCount": 26,
+          "speechFraction": 0.1512,
+          "narration": "They recounted to him everything Yosef had said. When Yaakov saw the wagons that his son had sent to carry him, his spirit came alive again."
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "es",
+      "filmTargetSec": 62.0,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "wagons-authorized",
+          "speechWordCount": 35,
+          "speechFraction": 0.2,
+          "narration": "El faraón ordenó a Yosef enviar carros de Egipto para los hijos, las esposas y el padre de sus hermanos. No debían lamentar dejar atrás sus pertenencias: tendrían a su disposición lo mejor de Egipto."
+        },
+        {
+          "id": "provisions-gifts",
+          "speechWordCount": 32,
+          "speechFraction": 0.1829,
+          "narration": "Yosef proporcionó los carros conforme al mandato del faraón, junto con provisiones para el camino. Dio una muda de ropa a cada hermano; Binyamín recibió cinco mudas y trescientas unidades de plata."
+        },
+        {
+          "id": "father-cargo",
+          "speechWordCount": 28,
+          "speechFraction": 0.16,
+          "narration": "Para su padre, Yosef envió diez asnos cargados con lo mejor de Egipto y diez asnas que llevaban grano, pan y otros alimentos para el viaje de Yaakov."
+        },
+        {
+          "id": "depart-in-peace",
+          "speechWordCount": 19,
+          "speechFraction": 0.1086,
+          "narration": "Al despedir a sus hermanos, Yosef les advirtió que no se alteraran ni riñeran entre ellos durante el viaje."
+        },
+        {
+          "id": "yaakov-disbelieves",
+          "speechWordCount": 34,
+          "speechFraction": 0.1943,
+          "narration": "Los hermanos subieron de Egipto a Canaán y llegaron adonde estaba su padre Yaakov. Le anunciaron que Yosef seguía vivo y gobernaba todo Egipto. Yaakov quedó atónito; no podía creer lo que le decían."
+        },
+        {
+          "id": "spirit-revives",
+          "speechWordCount": 27,
+          "speechFraction": 0.1543,
+          "narration": "Le contaron todo lo que Yosef les había dicho. Cuando Yaakov vio los carros que su hijo había enviado para transportarlo, revivió el espíritu de su padre."
+        }
+      ]
+    },
+    {
+      "aliyah": 4,
+      "locale": "he",
+      "filmTargetSec": 65.9,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "wagons-authorized",
+          "speechWordCount": 31,
+          "speechFraction": 0.246,
+          "narration": "פרעה הורה ליוסף לשלוח עגלות מארץ מצרים כדי שיהיה אפשר לשאת את טפם, את נשותיהם ואת אביהם. לא היה עליהם לחוס על כליהם שנשארו מאחור, מפני שטוב ארץ מצרים יעמוד לרשותם."
+        },
+        {
+          "id": "provisions-gifts",
+          "speechWordCount": 21,
+          "speechFraction": 0.1667,
+          "narration": "יוסף נתן לאחים עגלות כמצוות פרעה וצידה לדרך. לכל אחד נתן חליפת שמלות, ולבנימין העניק חמש חליפות שמלות ושלוש מאות כסף."
+        },
+        {
+          "id": "father-cargo",
+          "speechWordCount": 17,
+          "speechFraction": 0.1349,
+          "narration": "לאביו שלח יוסף עשרה חמורים נושאים מטוב מצרים ועשר אתונות נושאות בר, לחם ומזון לדרך של יעקב."
+        },
+        {
+          "id": "depart-in-peace",
+          "speechWordCount": 9,
+          "speechFraction": 0.0714,
+          "narration": "יוסף שילח את אחיו והזהיר אותם שלא ירגזו בדרך."
+        },
+        {
+          "id": "yaakov-disbelieves",
+          "speechWordCount": 26,
+          "speechFraction": 0.2063,
+          "narration": "האחים עלו ממצרים ובאו לארץ כנען אל יעקב אביהם. סיפרו לו שיוסף עדיין חי ושהוא מושל בכל ארץ מצרים. לב יעקב פג, משום שלא האמין להם."
+        },
+        {
+          "id": "spirit-revives",
+          "speechWordCount": 22,
+          "speechFraction": 0.1746,
+          "narration": "האחים סיפרו ליעקב את כל הדברים ששמעו מיוסף. כאשר ראה יעקב את העגלות ששלח בנו כדי לשאת אותו מצרימה, חזרה רוחו לחיות."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "en",
+      "filmTargetSec": 65.2,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "decision",
+          "speechWordCount": 15,
+          "speechFraction": 0.0847,
+          "narration": "Israel is satisfied that Yosef is alive. He resolves to see him before he dies."
+        },
+        {
+          "id": "beersheva",
+          "speechWordCount": 20,
+          "speechFraction": 0.113,
+          "narration": "Yaakov sets out with all he possesses. At Be’er Sheva he offers sacrifices to Hashem, whom his father Yitzchak served."
+        },
+        {
+          "id": "night-promise",
+          "speechWordCount": 49,
+          "speechFraction": 0.2768,
+          "narration": "In visions of the night, Hashem calls Yaakov twice by name and assures him that he need not fear going down to Egypt. There he will become a great nation; Hashem will go down with him and bring him up, and Yosef will place his hand on his eyes."
+        },
+        {
+          "id": "caravan",
+          "speechWordCount": 25,
+          "speechFraction": 0.1412,
+          "narration": "From Be’er Sheva the family continues in Pharaoh’s wagons, carrying Yaakov, their wives and children. Their livestock, possessions and descendants come with them to Egypt."
+        },
+        {
+          "id": "families",
+          "speechWordCount": 38,
+          "speechFraction": 0.2147,
+          "narration": "The Torah now records the families by name, grouping descendants under Leah, Zilpah, Rachel and Bilhah. Dinah and Serach are named; Er and Onan are recorded as having died in Canaan. Binyamin himself is listed with ten sons."
+        },
+        {
+          "id": "sixty-six-seventy",
+          "speechWordCount": 30,
+          "speechFraction": 0.1695,
+          "narration": "Sixty-six descendants are counted as coming with Yaakov, excluding his sons’ wives. The Torah also notes Yosef’s two sons born in Egypt, and gives seventy as the entire household’s count."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "es",
+      "filmTargetSec": 62.0,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "decision",
+          "speechWordCount": 14,
+          "speechFraction": 0.0757,
+          "narration": "Israel declara que le basta con que Yosef viva. Decide verlo antes de morir."
+        },
+        {
+          "id": "beersheva",
+          "speechWordCount": 20,
+          "speechFraction": 0.1081,
+          "narration": "Yaakov parte con todo lo que posee. En Beer Sheva ofrece sacrificios a Hashem, a quien servía su padre Yitzjak."
+        },
+        {
+          "id": "night-promise",
+          "speechWordCount": 41,
+          "speechFraction": 0.2216,
+          "narration": "En visiones nocturnas, Hashem llama dos veces a Yaakov por su nombre. Le asegura que no tema descender a Egipto: allí hará de él una gran nación. Descenderá con él y lo hará subir; Yosef pondrá su mano sobre sus ojos."
+        },
+        {
+          "id": "caravan",
+          "speechWordCount": 30,
+          "speechFraction": 0.1622,
+          "narration": "Desde Beer Sheva la familia sigue en los carros enviados por el faraón, llevando a Yaakov, las esposas y los niños. Viajan a Egipto con sus rebaños, pertenencias y descendientes."
+        },
+        {
+          "id": "families",
+          "speechWordCount": 41,
+          "speechFraction": 0.2216,
+          "narration": "La Torá registra ahora a las familias por nombre y agrupa a los descendientes de Leá, Zilpá, Rajel y Bilhá. Nombra a Diná y Séraj, y recuerda que Er y Onán murieron en Canaán. El propio Binyamín figura con diez hijos."
+        },
+        {
+          "id": "sixty-six-seventy",
+          "speechWordCount": 39,
+          "speechFraction": 0.2108,
+          "narration": "Sesenta y seis descendientes llegan con Yaakov, sin contar a las esposas de sus hijos. La Torá menciona además a los dos hijos de Yosef nacidos en Egipto y cuenta setenta personas en total en la casa de Yaakov."
+        }
+      ]
+    },
+    {
+      "aliyah": 5,
+      "locale": "he",
+      "filmTargetSec": 71.4,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "decision",
+          "speechWordCount": 16,
+          "speechFraction": 0.1159,
+          "narration": "ישראל אומר שדי לו בכך שיוסף בנו עדיין חי. הוא מחליט ללכת לראות אותו לפני מותו."
+        },
+        {
+          "id": "beersheva",
+          "speechWordCount": 17,
+          "speechFraction": 0.1232,
+          "narration": "יעקב יוצא לדרך עם כל אשר לו. בבאר שבע הוא עוצר ומקריב זבחים להשם, אלוהי אביו יצחק."
+        },
+        {
+          "id": "night-promise",
+          "speechWordCount": 28,
+          "speechFraction": 0.2029,
+          "narration": "במראות הלילה השם קורא ליעקב בשמו פעמיים. הוא מבטיח לו שאל יפחד לרדת מצרימה: שם יהיה לגוי גדול. השם ירד עמו ויעלה אותו, ויוסף ישים ידו על עיניו."
+        },
+        {
+          "id": "caravan",
+          "speechWordCount": 23,
+          "speechFraction": 0.1667,
+          "narration": "מבאר שבע ממשיכה המשפחה בעגלות ששלח פרעה. הבנים נושאים בהן את יעקב, את הנשים ואת הטף. המקנה, הרכוש וכל צאצאיו באים עמו למצרים."
+        },
+        {
+          "id": "families",
+          "speechWordCount": 27,
+          "speechFraction": 0.1957,
+          "narration": "התורה מונה כעת את המשפחות בשמותיהן לפי לאה, זלפה, רחל ובלהה. דינה ושרח מוזכרות בשמן; ער ואונן נזכרים כמי שמתו בארץ כנען. לבנימין עצמו נמנים עשרה בנים."
+        },
+        {
+          "id": "sixty-six-seventy",
+          "speechWordCount": 27,
+          "speechFraction": 0.1957,
+          "narration": "שישים ושש נפשות מצאצאי יעקב נמנות בבואן עמו, מלבד נשות בניו. התורה מזכירה גם את שני בני יוסף שנולדו במצרים ומוסרת שמניין בית יעקב כולו שבעים נפש."
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "en",
+      "filmTargetSec": 68.7,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "yehudah-ahead",
+          "speechWordCount": 20,
+          "speechFraction": 0.1064,
+          "narration": "Yaakov sends Yehudah ahead to Yosef, to direct the family toward Goshen. The family then reaches the region of Goshen."
+        },
+        {
+          "id": "reunion",
+          "speechWordCount": 37,
+          "speechFraction": 0.1968,
+          "narration": "Yosef harnesses his chariot and goes up to meet his father. He appears before Yaakov, falls upon his neck and weeps for a long time. Yaakov says he can die now that he has seen Yosef alive."
+        },
+        {
+          "id": "shepherds",
+          "speechWordCount": 35,
+          "speechFraction": 0.1862,
+          "narration": "Yosef prepares his brothers for Pharaoh’s questions. They should explain that their family has always kept livestock. The Torah says this will allow them to live in Goshen, since sheep herders are abhorrent to Egypt."
+        },
+        {
+          "id": "five-brothers",
+          "speechWordCount": 45,
+          "speechFraction": 0.2394,
+          "narration": "Yosef reports that his father and brothers have arrived with their flocks and herds and are in Goshen. He presents five of his brothers to Pharaoh. They explain that famine has left no pasture in Canaan for their flocks, and ask to stay in Goshen."
+        },
+        {
+          "id": "pharaoh-consent",
+          "speechWordCount": 19,
+          "speechFraction": 0.1011,
+          "narration": "Pharaoh grants them the best land, in Goshen, and suggests that capable men among them supervise his own livestock."
+        },
+        {
+          "id": "yaakov-blessings",
+          "speechWordCount": 32,
+          "speechFraction": 0.1702,
+          "narration": "Yosef brings Yaakov before Pharaoh. Yaakov blesses him, answers that his years of wandering are one hundred and thirty, few and difficult compared with his ancestors, then blesses Pharaoh again and leaves."
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "es",
+      "filmTargetSec": 63.5,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "yehudah-ahead",
+          "speechWordCount": 23,
+          "speechFraction": 0.1192,
+          "narration": "Yaakov envía a Yehudá por delante, a Yosef, para orientar a la familia hacia Góshen. La familia llega a la región de Góshen."
+        },
+        {
+          "id": "reunion",
+          "speechWordCount": 33,
+          "speechFraction": 0.171,
+          "narration": "Yosef prepara su carro y sale al encuentro de su padre. Al verlo, se abraza a su cuello y llora largamente. Yaakov dice que ya puede morir, pues ha visto a Yosef vivo."
+        },
+        {
+          "id": "shepherds",
+          "speechWordCount": 36,
+          "speechFraction": 0.1865,
+          "narration": "Yosef prepara a sus hermanos para las preguntas del faraón: han de explicar que siempre han criado ganado. Podrán así vivir en Góshen, pues la Torá dice que los pastores de ovejas resultan abominables para Egipto."
+        },
+        {
+          "id": "five-brothers",
+          "speechWordCount": 45,
+          "speechFraction": 0.2332,
+          "narration": "Yosef anuncia al faraón que su padre y sus hermanos han llegado con su ganado y están en Góshen. Le presenta a cinco hermanos. Le explican que son pastores y que la hambruna ha dejado a Canaán sin pastos, y le piden vivir en Góshen."
+        },
+        {
+          "id": "pharaoh-consent",
+          "speechWordCount": 20,
+          "speechFraction": 0.1036,
+          "narration": "El faraón les concede la mejor tierra, en Góshen, y propone que los hombres capaces supervisen también su propio ganado."
+        },
+        {
+          "id": "yaakov-blessings",
+          "speechWordCount": 36,
+          "speechFraction": 0.1865,
+          "narration": "Yosef presenta a Yaakov ante el faraón. Yaakov lo bendice y responde que sus años de peregrinación son ciento treinta, pocos y difíciles comparados con los de sus antepasados. Vuelve a bendecir al faraón y sale."
+        }
+      ]
+    },
+    {
+      "aliyah": 6,
+      "locale": "he",
+      "filmTargetSec": 71.9,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "yehudah-ahead",
+          "speechWordCount": 14,
+          "speechFraction": 0.1007,
+          "narration": "יעקב שולח את יהודה לפניו אל יוסף, להורות לפניו גושנה. המשפחה מגיעה לארץ גושן."
+        },
+        {
+          "id": "reunion",
+          "speechWordCount": 29,
+          "speechFraction": 0.2086,
+          "narration": "יוסף רותם את מרכבתו ועולה לקראת אביו. הוא נראה אליו, נופל על צוואריו ובוכה עליו עוד. יעקב אומר שכעת יוכל למות, אחרי שראה את פני יוסף והוא עודנו חי."
+        },
+        {
+          "id": "shepherds",
+          "speechWordCount": 25,
+          "speechFraction": 0.1799,
+          "narration": "יוסף מכין את אחיו לשאלות פרעה. עליהם לספר שאבותיהם והם עצמם אנשי מקנה. כך ישבו בגושן, מפני שהתורה אומרת שכל רועה צאן הוא תועבת מצרים."
+        },
+        {
+          "id": "five-brothers",
+          "speechWordCount": 29,
+          "speechFraction": 0.2086,
+          "narration": "יוסף מודיע לפרעה שאביו ואחיו הגיעו עם צאנם ובקרם והם יושבים בגושן. הוא מציג חמישה מאחיו. הם מספרים שהם רועי צאן, שאין מרעה בכנען בגלל הרעב, ומבקשים לשבת בגושן."
+        },
+        {
+          "id": "pharaoh-consent",
+          "speechWordCount": 16,
+          "speechFraction": 0.1151,
+          "narration": "פרעה נותן להם את מיטב הארץ, בארץ גושן, ומציע שאנשי חיל מביניהם יהיו שרים על מקנהו."
+        },
+        {
+          "id": "yaakov-blessings",
+          "speechWordCount": 26,
+          "speechFraction": 0.1871,
+          "narration": "יוסף מעמיד את יעקב לפני פרעה. יעקב מברך אותו ועונה שימי מגוריו מאה ושלושים שנה, מעט ורעים לעומת שנות אבותיו. שוב מברך את פרעה ויוצא מלפניו."
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "en",
+      "filmTargetSec": 75.1,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "land-and-bread",
+          "speechWordCount": 33,
+          "speechFraction": 0.1587,
+          "narration": "At Pharaoh’s direction, Yosef settles his father and brothers on some of Egypt’s best land, in the region of Rameses. He provides food for his father’s whole household, down to the smallest children."
+        },
+        {
+          "id": "money-exhausted",
+          "speechWordCount": 40,
+          "speechFraction": 0.1923,
+          "narration": "Beyond their household, Egypt and Canaan are exhausted by famine. People buy grain until their silver is gone. Yosef brings the money into Pharaoh’s house. The Egyptians come back: they still need bread, but have nothing left to pay with."
+        },
+        {
+          "id": "livestock-for-food",
+          "speechWordCount": 21,
+          "speechFraction": 0.101,
+          "narration": "For that year the Egyptians bring their livestock instead: horses, flocks, cattle and donkeys. Yosef supplies them with bread in exchange."
+        },
+        {
+          "id": "land-and-people",
+          "speechWordCount": 45,
+          "speechFraction": 0.2163,
+          "narration": "The following year they have only their land and themselves to offer. They ask Yosef to buy both for Pharaoh and to give them seed. The fields become Pharaoh’s; Yosef moves the population into cities. The priests keep their land because Pharaoh supplies their food."
+        },
+        {
+          "id": "harvest-shares",
+          "speechWordCount": 50,
+          "speechFraction": 0.2404,
+          "narration": "Yosef gives them seed. A fifth of each harvest will go to Pharaoh; the remaining four fifths will feed their families and sow the fields. They say Yosef has saved their lives and that they will be Pharaoh’s servants. The fifth becomes a standing rule, except on the priests’ land."
+        },
+        {
+          "id": "goshen-takes-root",
+          "speechWordCount": 19,
+          "speechFraction": 0.0913,
+          "narration": "The Torah turns back to Israel in Goshen. There the family takes root, has children, and grows very numerous."
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "es",
+      "filmTargetSec": 77.2,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "land-and-bread",
+          "speechWordCount": 46,
+          "speechFraction": 0.1909,
+          "narration": "Por orden del faraón, Yosef establece a su padre y a sus hermanos en una de las mejores tierras de Egipto, en la región de Ramsés. También se encarga de que en la casa de su padre haya pan para todos, hasta para los más pequeños."
+        },
+        {
+          "id": "money-exhausted",
+          "speechWordCount": 43,
+          "speechFraction": 0.1784,
+          "narration": "Fuera de esa casa, Egipto y Canaán se consumen por el hambre. La gente compra grano hasta que se le acaba la plata. Yosef entrega lo recaudado a la casa del faraón. Los egipcios vuelven a pedir pan, ahora sin dinero para pagarlo."
+        },
+        {
+          "id": "livestock-for-food",
+          "speechWordCount": 25,
+          "speechFraction": 0.1037,
+          "narration": "Durante aquel año, la gente de Egipto trae ganado a cambio de comida: caballos, rebaños, vacas y burros. Así consigue el pan con que vivir."
+        },
+        {
+          "id": "land-and-people",
+          "speechWordCount": 55,
+          "speechFraction": 0.2282,
+          "narration": "Al año siguiente sólo les quedan sus tierras y ellos mismos. Piden a Yosef que los adquiera, junto con sus campos, para el faraón, y que les dé semilla. Los campos pasan al faraón y Yosef traslada a la población a las ciudades. Los sacerdotes conservan sus tierras porque el faraón les da su sustento."
+        },
+        {
+          "id": "harvest-shares",
+          "speechWordCount": 50,
+          "speechFraction": 0.2075,
+          "narration": "Yosef les da semilla. Un quinto de cada cosecha será para el faraón; los otros cuatro quintos servirán para sembrar y alimentar a las familias. Reconocen que Yosef les ha salvado la vida y aceptan ser siervos del faraón. El quinto queda fijado por ley, salvo en las tierras sacerdotales."
+        },
+        {
+          "id": "goshen-takes-root",
+          "speechWordCount": 22,
+          "speechFraction": 0.0913,
+          "narration": "La Torá vuelve la mirada a Israel, en Goshen. Allí la familia echa raíces, tiene hijos y crece hasta hacerse muy numerosa."
+        }
+      ]
+    },
+    {
+      "aliyah": 7,
+      "locale": "he",
+      "filmTargetSec": 80.2,
+      "audioClock": null,
+      "beats": [
+        {
+          "id": "land-and-bread",
+          "speechWordCount": 23,
+          "speechFraction": 0.1465,
+          "narration": "במצוות פרעה יוסף מושיב את אביו ואת אחיו בארץ רעמסס, ממיטב אדמת מצרים. הוא דואג ללחם לכל בית אביו, לפי צורכי המשפחה והילדים."
+        },
+        {
+          "id": "money-exhausted",
+          "speechWordCount": 29,
+          "speechFraction": 0.1847,
+          "narration": "בינתיים הרעב מכביד על מצרים ועל כנען. התושבים קונים תבואה עד שכל כספם תם, ויוסף מביא את הכסף לבית פרעה. אנשי מצרים שבים לבקש לחם ואין בידם כסף לשלם."
+        },
+        {
+          "id": "livestock-for-food",
+          "speechWordCount": 20,
+          "speechFraction": 0.1274,
+          "narration": "בשנה ההיא מציעים המצרים את מקניהם במקום כסף. הם מביאים סוסים, צאן, בקר וחמורים. יוסף נותן להם בתמורה לחם למחייתם."
+        },
+        {
+          "id": "land-and-people",
+          "speechWordCount": 38,
+          "speechFraction": 0.242,
+          "narration": "בשנה שאחריה נותרים להם רק גופם ואדמתם. הם מבקשים שיוסף יקנה אותם ואת שדותיהם לפרעה וייתן להם זרע. השדות עוברים לפרעה ויוסף מעביר את התושבים לערים. הכוהנים אינם נאלצים למכור את אדמתם, כי פרעה נותן להם את מזונם."
+        },
+        {
+          "id": "harvest-shares",
+          "speechWordCount": 34,
+          "speechFraction": 0.2166,
+          "narration": "יוסף נותן להם זרע וקובע את החלוקה להבא: חמישית מהיבול לפרעה, וארבע החמישיות הנותרות לזריעה ולמאכל בני הבית. התושבים אומרים שיוסף החיה אותם, ושהם יהיו עבדים לפרעה. החמישית נעשית לחוק קבוע, מלבד באדמת הכוהנים."
+        },
+        {
+          "id": "goshen-takes-root",
+          "speechWordCount": 13,
+          "speechFraction": 0.0828,
+          "narration": "הכתוב חוזר אל ישראל בארץ גושן. בני המשפחה נאחזים בארץ, פרים ורבים מאוד."
+        }
+      ]
+    }
+  ]
+}

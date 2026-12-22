@@ -1,0 +1,379 @@
+stage_key,parsha_id,parsha_name,aliyah,source_range_native,source_summary_in_native,inner_framework_in_native,full_aliyah_film_status,next_gate
+1:1,1,Bereshit,1,Genesis 1:1–2:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:2,1,Bereshit,2,Genesis 2:4–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:3,1,Bereshit,3,Genesis 2:20–3:21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:4,1,Bereshit,4,Genesis 3:22–4:18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:5,1,Bereshit,5,Genesis 4:19–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:6,1,Bereshit,6,Genesis 4:23–5:24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+1:7,1,Bereshit,7,Genesis 5:25–6:8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:1,2,Noach,1,Genesis 6:9–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:2,2,Noach,2,Genesis 7:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:3,2,Noach,3,Genesis 7:17–8:14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:4,2,Noach,4,Genesis 8:15–9:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:5,2,Noach,5,Genesis 9:8–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:6,2,Noach,6,Genesis 9:18–10:32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+2:7,2,Noach,7,Genesis 11:1–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:1,3,Lech-Lecha,1,Genesis 12:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:2,3,Lech-Lecha,2,Genesis 12:14–13:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:3,3,Lech-Lecha,3,Genesis 13:5–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:4,3,Lech-Lecha,4,Genesis 14:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:5,3,Lech-Lecha,5,Genesis 14:21–15:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:6,3,Lech-Lecha,6,Genesis 15:7–17:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+3:7,3,Lech-Lecha,7,Genesis 17:7–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:1,4,Vayera,1,Genesis 18:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:2,4,Vayera,2,Genesis 18:15–33,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:3,4,Vayera,3,Genesis 19:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:4,4,Vayera,4,Genesis 19:21–21:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:5,4,Vayera,5,Genesis 21:5–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:6,4,Vayera,6,Genesis 21:22–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+4:7,4,Vayera,7,Genesis 22:1–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:1,5,Chayei Sarah,1,Genesis 23:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:2,5,Chayei Sarah,2,Genesis 23:17–24:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:3,5,Chayei Sarah,3,Genesis 24:10–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:4,5,Chayei Sarah,4,Genesis 24:27–52,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:5,5,Chayei Sarah,5,Genesis 24:53–67,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:6,5,Chayei Sarah,6,Genesis 25:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+5:7,5,Chayei Sarah,7,Genesis 25:12–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:1,6,Toldot,1,Genesis 25:19–26:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:2,6,Toldot,2,Genesis 26:6–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:3,6,Toldot,3,Genesis 26:13–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:4,6,Toldot,4,Genesis 26:23–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:5,6,Toldot,5,Genesis 26:30–27:27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:6,6,Toldot,6,Genesis 27:28–28:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+6:7,6,Toldot,7,Genesis 28:5–9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:1,7,Vayetzei,1,Genesis 28:10–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:2,7,Vayetzei,2,Genesis 29:1–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:3,7,Vayetzei,3,Genesis 29:18–30:13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:4,7,Vayetzei,4,Genesis 30:14–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:5,7,Vayetzei,5,Genesis 30:28–31:16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:6,7,Vayetzei,6,Genesis 31:17–42,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+7:7,7,Vayetzei,7,Genesis 31:43–32:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:1,8,Vayishlach,1,Genesis 32:4–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:2,8,Vayishlach,2,Genesis 32:14–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:3,8,Vayishlach,3,Genesis 32:31–33:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:4,8,Vayishlach,4,Genesis 33:6–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:5,8,Vayishlach,5,Genesis 34:1–35:11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:6,8,Vayishlach,6,Genesis 35:12–36:19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+8:7,8,Vayishlach,7,Genesis 36:20–43,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+9:1,9,Vayeshev,1,Genesis 37:1–11,true,true,PRIVATE_OWNER_FEEDBACK_PENDING,Owner tests private A1 on device; do not equate tests to approval.
+9:2,9,Vayeshev,2,Genesis 37:12–22,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+9:3,9,Vayeshev,3,Genesis 37:23–36,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+9:4,9,Vayeshev,4,Genesis 38:1–30,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+9:5,9,Vayeshev,5,Genesis 39:1–6,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+9:6,9,Vayeshev,6,Genesis 39:7–23,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+9:7,9,Vayeshev,7,Genesis 40:1–23,true,true,SOURCE_SCRIPT_AND_STAGE_REQUIREMENTS_PREPARED_NO_AUDIO_OR_SCENE,"Make or confirm missing art, independently audition each locale, sync actual native cues; no output or publication yet."
+10:1,10,Miketz,1,Genesis 41:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:2,10,Miketz,2,Genesis 41:15–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:3,10,Miketz,3,Genesis 41:39–52,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:4,10,Miketz,4,Genesis 41:53–42:18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:5,10,Miketz,5,Genesis 42:19–43:15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:6,10,Miketz,6,Genesis 43:16–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+10:7,10,Miketz,7,Genesis 43:30–44:17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:1,11,Vayigash,1,Genesis 44:18–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:2,11,Vayigash,2,Genesis 44:31–45:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:3,11,Vayigash,3,Genesis 45:8–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:4,11,Vayigash,4,Genesis 45:19–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:5,11,Vayigash,5,Genesis 45:28–46:27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:6,11,Vayigash,6,Genesis 46:28–47:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+11:7,11,Vayigash,7,Genesis 47:11–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:1,12,Vayechi,1,Genesis 47:28–48:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:2,12,Vayechi,2,Genesis 48:10–16,true,true,PARTIAL_CUE_PREPRODUCTION_ONLY,Rescope partial blessed-hands cue to full aliyah; HE audition and in-native contact tests
+12:3,12,Vayechi,3,Genesis 48:17–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:4,12,Vayechi,4,Genesis 49:1–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:5,12,Vayechi,5,Genesis 49:19–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:6,12,Vayechi,6,Genesis 49:27–50:20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+12:7,12,Vayechi,7,Genesis 50:21–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:1,13,Shemot,1,Exodus 1:1–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:2,13,Shemot,2,Exodus 1:18–2:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:3,13,Shemot,3,Exodus 2:11–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:4,13,Shemot,4,Exodus 3:1–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:5,13,Shemot,5,Exodus 3:16–4:17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:6,13,Shemot,6,Exodus 4:18–31,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+13:7,13,Shemot,7,Exodus 5:1–6:1,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:1,14,Vaera,1,Exodus 6:2–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:2,14,Vaera,2,Exodus 6:14–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:3,14,Vaera,3,Exodus 6:29–7:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:4,14,Vaera,4,Exodus 7:8–8:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:5,14,Vaera,5,Exodus 8:7–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:6,14,Vaera,6,Exodus 8:19–9:16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+14:7,14,Vaera,7,Exodus 9:17–35,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:1,15,Bo,1,Exodus 10:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:2,15,Bo,2,Exodus 10:12–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:3,15,Bo,3,Exodus 10:24–11:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:4,15,Bo,4,Exodus 11:4–12:20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:5,15,Bo,5,Exodus 12:21–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:6,15,Bo,6,Exodus 12:29–51,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+15:7,15,Bo,7,Exodus 13:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:1,16,Beshalach,1,Exodus 13:17–14:8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:2,16,Beshalach,2,Exodus 14:9–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:3,16,Beshalach,3,Exodus 14:15–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:4,16,Beshalach,4,Exodus 14:26–15:26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:5,16,Beshalach,5,Exodus 15:27–16:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:6,16,Beshalach,6,Exodus 16:11–36,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+16:7,16,Beshalach,7,Exodus 17:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:1,17,Yitro,1,Exodus 18:1–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:2,17,Yitro,2,Exodus 18:13–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:3,17,Yitro,3,Exodus 18:24–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:4,17,Yitro,4,Exodus 19:1–6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:5,17,Yitro,5,Exodus 19:7–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:6,17,Yitro,6,Exodus 19:20–20:14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+17:7,17,Yitro,7,Exodus 20:15–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:1,18,Mishpatim,1,Exodus 21:1–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:2,18,Mishpatim,2,Exodus 21:20–22:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:3,18,Mishpatim,3,Exodus 22:4–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:4,18,Mishpatim,4,Exodus 22:27–23:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:5,18,Mishpatim,5,Exodus 23:6–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:6,18,Mishpatim,6,Exodus 23:20–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+18:7,18,Mishpatim,7,Exodus 23:26–24:18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:1,19,Terumah,1,Exodus 25:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:2,19,Terumah,2,Exodus 25:17–40,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:3,19,Terumah,3,Exodus 26:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:4,19,Terumah,4,Exodus 26:15–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:5,19,Terumah,5,Exodus 26:31–37,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:6,19,Terumah,6,Exodus 27:1–8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+19:7,19,Terumah,7,Exodus 27:9–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:1,20,Tetzaveh,1,Exodus 27:20–28:12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:2,20,Tetzaveh,2,Exodus 28:13–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:3,20,Tetzaveh,3,Exodus 28:31–43,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:4,20,Tetzaveh,4,Exodus 29:1–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:5,20,Tetzaveh,5,Exodus 29:19–37,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:6,20,Tetzaveh,6,Exodus 29:38–46,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+20:7,20,Tetzaveh,7,Exodus 30:1–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:1,21,Ki Tisa,1,Exodus 30:11–31:17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:2,21,Ki Tisa,2,Exodus 31:18–33:11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:3,21,Ki Tisa,3,Exodus 33:12–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:4,21,Ki Tisa,4,Exodus 33:17–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:5,21,Ki Tisa,5,Exodus 34:1–9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:6,21,Ki Tisa,6,Exodus 34:10–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+21:7,21,Ki Tisa,7,Exodus 34:27–35,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:1,22,Vayakhel,1,Exodus 35:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:2,22,Vayakhel,2,Exodus 35:21–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:3,22,Vayakhel,3,Exodus 35:30–36:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:4,22,Vayakhel,4,Exodus 36:8–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:5,22,Vayakhel,5,Exodus 36:20–37:16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:6,22,Vayakhel,6,Exodus 37:17–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+22:7,22,Vayakhel,7,Exodus 38:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:1,23,Pekudei,1,Exodus 38:21–39:1,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:2,23,Pekudei,2,Exodus 39:2–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:3,23,Pekudei,3,Exodus 39:22–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:4,23,Pekudei,4,Exodus 39:33–43,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:5,23,Pekudei,5,Exodus 40:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:6,23,Pekudei,6,Exodus 40:17–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+23:7,23,Pekudei,7,Exodus 40:28–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:1,24,Vayikra,1,Leviticus 1:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:2,24,Vayikra,2,Leviticus 1:14–2:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:3,24,Vayikra,3,Leviticus 2:7–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:4,24,Vayikra,4,Leviticus 3:1–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:5,24,Vayikra,5,Leviticus 4:1–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:6,24,Vayikra,6,Leviticus 4:27–5:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+24:7,24,Vayikra,7,Leviticus 5:11–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:1,25,Tzav,1,Leviticus 6:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:2,25,Tzav,2,Leviticus 6:12–7:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:3,25,Tzav,3,Leviticus 7:11–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:4,25,Tzav,4,Leviticus 8:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:5,25,Tzav,5,Leviticus 8:14–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:6,25,Tzav,6,Leviticus 8:22–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+25:7,25,Tzav,7,Leviticus 8:30–36,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:1,26,Shmini,1,Leviticus 9:1–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:2,26,Shmini,2,Leviticus 9:17–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:3,26,Shmini,3,Leviticus 9:24–10:11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:4,26,Shmini,4,Leviticus 10:12–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:5,26,Shmini,5,Leviticus 10:16–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:6,26,Shmini,6,Leviticus 11:1–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+26:7,26,Shmini,7,Leviticus 11:33–47,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:1,27,Tazria,1,Leviticus 12:1–13:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:2,27,Tazria,2,Leviticus 13:6–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:3,27,Tazria,3,Leviticus 13:18–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:4,27,Tazria,4,Leviticus 13:24–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:5,27,Tazria,5,Leviticus 13:29–39,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:6,27,Tazria,6,Leviticus 13:40–54,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+27:7,27,Tazria,7,Leviticus 13:55–59,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:1,28,Metzora,1,Leviticus 14:1–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:2,28,Metzora,2,Leviticus 14:13–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:3,28,Metzora,3,Leviticus 14:21–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:4,28,Metzora,4,Leviticus 14:33–53,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:5,28,Metzora,5,Leviticus 14:54–15:15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:6,28,Metzora,6,Leviticus 15:16–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+28:7,28,Metzora,7,Leviticus 15:29–33,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:1,29,Achrei Mot,1,Leviticus 16:1–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:2,29,Achrei Mot,2,Leviticus 16:18–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:3,29,Achrei Mot,3,Leviticus 16:25–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:4,29,Achrei Mot,4,Leviticus 17:1–7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:5,29,Achrei Mot,5,Leviticus 17:8–18:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:6,29,Achrei Mot,6,Leviticus 18:6–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+29:7,29,Achrei Mot,7,Leviticus 18:22–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:1,30,Kedoshim,1,Leviticus 19:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:2,30,Kedoshim,2,Leviticus 19:15–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:3,30,Kedoshim,3,Leviticus 19:23–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:4,30,Kedoshim,4,Leviticus 19:33–37,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:5,30,Kedoshim,5,Leviticus 20:1–7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:6,30,Kedoshim,6,Leviticus 20:8–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+30:7,30,Kedoshim,7,Leviticus 20:23–27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:1,31,Emor,1,Leviticus 21:1–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:2,31,Emor,2,Leviticus 21:16–22:16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:3,31,Emor,3,Leviticus 22:17–33,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:4,31,Emor,4,Leviticus 23:1–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:5,31,Emor,5,Leviticus 23:23–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:6,31,Emor,6,Leviticus 23:33–44,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+31:7,31,Emor,7,Leviticus 24:1–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:1,32,Behar,1,Leviticus 25:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:2,32,Behar,2,Leviticus 25:14–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:3,32,Behar,3,Leviticus 25:19–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:4,32,Behar,4,Leviticus 25:25–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:5,32,Behar,5,Leviticus 25:29–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:6,32,Behar,6,Leviticus 25:39–46,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+32:7,32,Behar,7,Leviticus 25:47–26:2,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:1,33,Bechukotai,1,Leviticus 26:3–5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:2,33,Bechukotai,2,Leviticus 26:6–9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:3,33,Bechukotai,3,Leviticus 26:10–46,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:4,33,Bechukotai,4,Leviticus 27:1–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:5,33,Bechukotai,5,Leviticus 27:16–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:6,33,Bechukotai,6,Leviticus 27:22–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+33:7,33,Bechukotai,7,Leviticus 27:29–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:1,34,Bamidbar,1,Numbers 1:1–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:2,34,Bamidbar,2,Numbers 1:20–54,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:3,34,Bamidbar,3,Numbers 2:1–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:4,34,Bamidbar,4,Numbers 3:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:5,34,Bamidbar,5,Numbers 3:14–39,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:6,34,Bamidbar,6,Numbers 3:40–51,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+34:7,34,Bamidbar,7,Numbers 4:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:1,35,Nasso,1,Numbers 4:21–37,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:2,35,Nasso,2,Numbers 4:38–49,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:3,35,Nasso,3,Numbers 5:1–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:4,35,Nasso,4,Numbers 5:11–6:27,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:5,35,Nasso,5,Numbers 7:1–41,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:6,35,Nasso,6,Numbers 7:42–71,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+35:7,35,Nasso,7,Numbers 7:72–89,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:1,36,Beha’alotcha,1,Numbers 8:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:2,36,Beha’alotcha,2,Numbers 8:15–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:3,36,Beha’alotcha,3,Numbers 9:1–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:4,36,Beha’alotcha,4,Numbers 9:15–10:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:5,36,Beha’alotcha,5,Numbers 10:11–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:6,36,Beha’alotcha,6,Numbers 10:35–11:29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+36:7,36,Beha’alotcha,7,Numbers 11:30–12:16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:1,37,Sh’lach,1,Numbers 13:1–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:2,37,Sh’lach,2,Numbers 13:21–14:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:3,37,Sh’lach,3,Numbers 14:8–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:4,37,Sh’lach,4,Numbers 14:26–15:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:5,37,Sh’lach,5,Numbers 15:8–16,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:6,37,Sh’lach,6,Numbers 15:17–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+37:7,37,Sh’lach,7,Numbers 15:27–41,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:1,38,Korach,1,Numbers 16:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:2,38,Korach,2,Numbers 16:14–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:3,38,Korach,3,Numbers 16:20–17:8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:4,38,Korach,4,Numbers 17:9–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:5,38,Korach,5,Numbers 17:16–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:6,38,Korach,6,Numbers 17:25–18:20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+38:7,38,Korach,7,Numbers 18:21–32,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:1,39,Chukat,1,Numbers 19:1–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:2,39,Chukat,2,Numbers 19:18–20:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:3,39,Chukat,3,Numbers 20:7–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:4,39,Chukat,4,Numbers 20:14–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:5,39,Chukat,5,Numbers 20:22–21:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:6,39,Chukat,6,Numbers 21:10–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+39:7,39,Chukat,7,Numbers 21:21–22:1,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:1,40,Balak,1,Numbers 22:2–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:2,40,Balak,2,Numbers 22:13–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:3,40,Balak,3,Numbers 22:21–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:4,40,Balak,4,Numbers 22:39–23:12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:5,40,Balak,5,Numbers 23:13–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:6,40,Balak,6,Numbers 23:27–24:13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+40:7,40,Balak,7,Numbers 24:14–25:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:1,41,Pinchas,1,Numbers 25:10–26:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:2,41,Pinchas,2,Numbers 26:5–51,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:3,41,Pinchas,3,Numbers 26:52–27:5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:4,41,Pinchas,4,Numbers 27:6–23,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:5,41,Pinchas,5,Numbers 28:1–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:6,41,Pinchas,6,Numbers 28:16–29:11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+41:7,41,Pinchas,7,Numbers 29:12–30:1,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:1,42,Matot,1,Numbers 30:2–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:2,42,Matot,2,Numbers 31:1–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:3,42,Matot,3,Numbers 31:13–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:4,42,Matot,4,Numbers 31:25–41,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:5,42,Matot,5,Numbers 31:42–54,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:6,42,Matot,6,Numbers 32:1–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+42:7,42,Matot,7,Numbers 32:20–42,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:1,43,Masei,1,Numbers 33:1–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:2,43,Masei,2,Numbers 33:11–49,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:3,43,Masei,3,Numbers 33:50–34:15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:4,43,Masei,4,Numbers 34:16–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:5,43,Masei,5,Numbers 35:1–8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:6,43,Masei,6,Numbers 35:9–34,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+43:7,43,Masei,7,Numbers 36:1–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:1,44,Devarim,1,Deuteronomy 1:1–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:2,44,Devarim,2,Deuteronomy 1:11–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:3,44,Devarim,3,Deuteronomy 1:22–38,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:4,44,Devarim,4,Deuteronomy 1:39–2:1,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:5,44,Devarim,5,Deuteronomy 2:2–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:6,44,Devarim,6,Deuteronomy 2:31–3:14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+44:7,44,Devarim,7,Deuteronomy 3:15–22,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:1,45,Vaetchanan,1,Deuteronomy 3:23–4:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:2,45,Vaetchanan,2,Deuteronomy 4:5–40,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:3,45,Vaetchanan,3,Deuteronomy 4:41–49,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:4,45,Vaetchanan,4,Deuteronomy 5:1–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:5,45,Vaetchanan,5,Deuteronomy 5:19–6:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:6,45,Vaetchanan,6,Deuteronomy 6:4–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+45:7,45,Vaetchanan,7,Deuteronomy 7:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:1,46,Eikev,1,Deuteronomy 7:12–8:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:2,46,Eikev,2,Deuteronomy 8:11–9:3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:3,46,Eikev,3,Deuteronomy 9:4–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:4,46,Eikev,4,Deuteronomy 10:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:5,46,Eikev,5,Deuteronomy 10:12–11:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:6,46,Eikev,6,Deuteronomy 11:10–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+46:7,46,Eikev,7,Deuteronomy 11:22–25,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:1,47,Re’eh,1,Deuteronomy 11:26–12:10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:2,47,Re’eh,2,Deuteronomy 12:11–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:3,47,Re’eh,3,Deuteronomy 12:29–13:19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:4,47,Re’eh,4,Deuteronomy 14:1–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:5,47,Re’eh,5,Deuteronomy 14:22–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:6,47,Re’eh,6,Deuteronomy 15:1–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+47:7,47,Re’eh,7,Deuteronomy 15:19–16:17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:1,48,Shoftim,1,Deuteronomy 16:18–17:13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:2,48,Shoftim,2,Deuteronomy 17:14–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:3,48,Shoftim,3,Deuteronomy 18:1–5,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:4,48,Shoftim,4,Deuteronomy 18:6–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:5,48,Shoftim,5,Deuteronomy 18:14–19:13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:6,48,Shoftim,6,Deuteronomy 19:14–20:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+48:7,48,Shoftim,7,Deuteronomy 20:10–21:9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:1,49,Ki Teitzei,1,Deuteronomy 21:10–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:2,49,Ki Teitzei,2,Deuteronomy 21:22–22:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:3,49,Ki Teitzei,3,Deuteronomy 22:8–23:7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:4,49,Ki Teitzei,4,Deuteronomy 23:8–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:5,49,Ki Teitzei,5,Deuteronomy 23:25–24:4,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:6,49,Ki Teitzei,6,Deuteronomy 24:5–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+49:7,49,Ki Teitzei,7,Deuteronomy 24:14–25:19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:1,50,Ki Tavo,1,Deuteronomy 26:1–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:2,50,Ki Tavo,2,Deuteronomy 26:12–15,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:3,50,Ki Tavo,3,Deuteronomy 26:16–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:4,50,Ki Tavo,4,Deuteronomy 27:1–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:5,50,Ki Tavo,5,Deuteronomy 27:11–28:6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:6,50,Ki Tavo,6,Deuteronomy 28:7–69,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+50:7,50,Ki Tavo,7,Deuteronomy 29:1–8,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:1,51,Nitzavim,1,Deuteronomy 29:9–11,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:2,51,Nitzavim,2,Deuteronomy 29:12–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:3,51,Nitzavim,3,Deuteronomy 29:15–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:4,51,Nitzavim,4,Deuteronomy 30:1–6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:5,51,Nitzavim,5,Deuteronomy 30:7–10,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:6,51,Nitzavim,6,Deuteronomy 30:11–14,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+51:7,51,Nitzavim,7,Deuteronomy 30:15–20,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:1,52,Vayeilech,1,Deuteronomy 31:1–3,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:2,52,Vayeilech,2,Deuteronomy 31:4–6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:3,52,Vayeilech,3,Deuteronomy 31:7–9,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:4,52,Vayeilech,4,Deuteronomy 31:10–13,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:5,52,Vayeilech,5,Deuteronomy 31:14–19,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:6,52,Vayeilech,6,Deuteronomy 31:20–24,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+52:7,52,Vayeilech,7,Deuteronomy 31:25–30,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:1,53,Ha’azinu,1,Deuteronomy 32:1–6,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:2,53,Ha’azinu,2,Deuteronomy 32:7–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:3,53,Ha’azinu,3,Deuteronomy 32:13–18,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:4,53,Ha’azinu,4,Deuteronomy 32:19–28,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:5,53,Ha’azinu,5,Deuteronomy 32:29–39,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:6,53,Ha’azinu,6,Deuteronomy 32:40–43,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+53:7,53,Ha’azinu,7,Deuteronomy 32:44–52,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:1,54,Vezot Haberakhah,1,Deuteronomy 33:1–7,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:2,54,Vezot Haberakhah,2,Deuteronomy 33:8–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:3,54,Vezot Haberakhah,3,Deuteronomy 33:13–17,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:4,54,Vezot Haberakhah,4,Deuteronomy 33:18–21,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:5,54,Vezot Haberakhah,5,Deuteronomy 33:22–26,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:6,54,Vezot Haberakhah,6,Deuteronomy 33:27–29,true,true,NOT_STARTED,Source/ledger audit then full native storyboard
+54:7,54,Vezot Haberakhah,7,Deuteronomy 34:1–12,true,true,NOT_STARTED,Source/ledger audit then full native storyboard

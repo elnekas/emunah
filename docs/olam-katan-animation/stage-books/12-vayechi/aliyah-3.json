@@ -1,0 +1,110 @@
+{
+  "aliyah": 3,
+  "title": {
+    "en": "Yosef objects; Yaakov confirms the blessing",
+    "es": "Yosef objeta; Yaakov confirma la bendición",
+    "he": "יוסף מתנגד ויעקב מאשר את הברכה"
+  },
+  "refs": "Genesis 48:17–22",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.48.17-22",
+    "https://www.sefaria.org/Rashi_on_Genesis.48.22"
+  ],
+  "beats": [
+    {
+      "id": "yosef-objects",
+      "refs": "Genesis 48:17–18",
+      "setting": "Continuing the exact preceding Aliyah 2 blessing tableau, same room, positions and posture.",
+      "cast": [
+        "yaakov",
+        "yosef",
+        "ephraim",
+        "menashe"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Start with previous crossed-hand contact: Yaakov anatomical right on Ephraim, left on Menashe. Yosef reaches toward his father's right forearm to try to redirect it; do not actually swap palms. If safe new contact pose cannot be generated, show Yosef's separate open-handed objection in a cut, then the unchanged blessing. No mirrored anatomy or forceful struggle.",
+      "en": "Yosef noticed that Yaakov's right hand was on Ephraim's head, rather than on Menashe's. Disturbed by what he saw, he took hold of his father's hand to move it, reminding him that Menashe was the firstborn.",
+      "es": "Yosef vio que la mano derecha de Yaakov descansaba sobre la cabeza de Efraím y no sobre la de Menashé. Le desagradó aquello e intentó mover la mano de su padre, recordándole que Menashé era el primogénito.",
+      "he": "יוסף ראה שיד ימינו של יעקב מונחת על ראש אפרים ולא על ראש מנשה. הדבר לא מצא חן בעיניו. הוא אחז ביד אביו, ביקש להעבירה לראש מנשה והזכיר לו שמנשה הוא הבכור."
+    },
+    {
+      "id": "yaakov-knows",
+      "refs": "Genesis 48:19",
+      "setting": "Same blessing scene, focus on Yaakov's response, sons visible.",
+      "cast": [
+        "yaakov",
+        "yosef",
+        "ephraim",
+        "menashe"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Maintain the crossed pose or cut to a reaction portrait; no swapped hands, no invented struggle. Both grandsons remain distinct adults of comparable scale. No future visions or exact predictions beyond the words.",
+      "en": "But Yaakov refused. He knew exactly what he was doing, and assured Yosef that Menashe too would become a people and attain greatness. Nevertheless, he foretold even greater stature for the younger brother, Ephraim, and the growth of his descendants among the nations.",
+      "es": "Pero Yaakov se negó. Sabía perfectamente lo que estaba haciendo, y aseguró a Yosef que Menashé también llegaría a ser un pueblo y alcanzaría grandeza. Sin embargo, anunció que Efraím, su hermano menor, sería aún mayor, y que su descendencia se extendería entre las naciones.",
+      "he": "יעקב סירב. הוא ידע היטב מה הוא עושה. מנשה יהיה לעם וגם הוא יגדל, הבטיח ליוסף. ובכל זאת, אחיו הצעיר אפרים יגדל ממנו, וזרעו יהיה למלוא הגויים. יעקב לא ביטל את גדולתו של מנשה."
+    },
+    {
+      "id": "bless-both",
+      "refs": "Genesis 48:20",
+      "setting": "Same quiet blessing tableau, both sons held in balanced composition.",
+      "cast": [
+        "yaakov",
+        "ephraim",
+        "menashe",
+        "yosef"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Keep both grandsons visible at equal scale, Ephraim preceding Menashe in verse presentation (not position swap). Simple optional source caption; no crowns, halos or children invented to literalize future generations.",
+      "en": "That day Yaakov gave both brothers a blessing that would become a model for Israel: may Hashem make you like Ephraim and Menashe. He placed Ephraim first, but both grandsons received a place in that blessing.",
+      "es": "Ese día Yaakov los bendijo a los dos con una fórmula que sería un modelo para Israel: que Hashem te haga como Efraím y Menashé. Dio precedencia a Efraím, pero ambos nietos estaban incluidos en la bendición.",
+      "he": "באותו יום בירך יעקב את שניהם בברכה שתשמש את ישראל: ישימך השם כאפרים וכמנשה. הוא הקדים את אפרים למנשה, אך שמות שני הנכדים נשארו יחד בתוך הברכה לדורות."
+    },
+    {
+      "id": "promise-return",
+      "refs": "Genesis 48:21",
+      "setting": "Same room; quiet paternal address to Yosef.",
+      "cast": [
+        "yaakov",
+        "yosef"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Cut from contact to a supported seated Yaakov addressing a standing Yosef. A distant Canaan landscape illustration may fade in as a future promise only, never imply a journey already underway. No death depicted here.",
+      "en": "Yaakov then turned to Yosef. His own life was nearing its end, but he assured him that Hashem would remain with the family and bring them back to the land of their ancestors.",
+      "es": "Después Yaakov se dirigió a Yosef. Su propia vida se acercaba al final, pero le aseguró que Hashem permanecería con la familia y los llevaría de vuelta a la tierra de sus antepasados.",
+      "he": "עתה פנה יעקב ליוסף. חייו מתקרבים לסופם, אך השם יהיה עמם וישיב את בני המשפחה אל ארץ אבותיהם. ההבטחה הזאת נאמרת עוד בהיותם במצרים."
+    },
+    {
+      "id": "extra-portion",
+      "refs": "Genesis 48:22",
+      "setting": "Same room, final quiet address; optional abstract Canaan land marker, not a map of inherited borders.",
+      "cast": [
+        "yaakov",
+        "yosef"
+      ],
+      "props": [],
+      "action": "Hold the family stage. A single extra portion symbol may appear only as a poetic illustration, not physical transfer, combat, territorial map, or historical flashback.",
+      "en": "Finally, Yaakov granted Yosef an additional portion beyond his brothers, using the word Shechem, and described it as taken from the Amorite with his sword and bow.",
+      "es": "Por último, Yaakov concedió a Yosef una porción adicional a la de sus hermanos. Empleó la palabra Shejem y dijo que la había tomado del emorí con su espada y su arco.",
+      "he": "לבסוף העניק יעקב ליוסף חלק נוסף על אחיו, בלשון שכם אחד, ואמר שלקח אותו מיד האמורי בחרבו ובקשתו. זו חתימת דבריו בקטע הזה."
+    }
+  ],
+  "inner": {
+    "en": "Optional Olam Katan reading: the two brothers are raised in Egypt, yet become part of Israel's covenantal continuity. The blessing does not require them to erase their distinct paths. The course emphasizes that one's surroundings need not determine one's deepest identity. Rashi on Genesis 48:22 brings readings of the extra share as the actual city of Shechem or as the firstborn's double share, and also explains the sword and bow as wisdom and prayer. These are interpretations, not events shown on the stage.",
+    "es": "Lectura opcional de Olam Katan: los dos hermanos crecen en Egipto y, sin embargo, forman parte de la continuidad del pacto de Israel. La bendición no exige borrar la singularidad de cada uno. El curso subraya que el entorno no tiene por qué determinar la identidad más profunda. Rashi sobre Génesis 48:22 propone lecturas de la porción adicional como la ciudad de Shejem o como la doble porción del primogénito, y también explica la espada y el arco como sabiduría y oración. Son interpretaciones, no hechos escenificados.",
+    "he": "קריאת עולם קטן לבחירה: שני האחים גדלו במצרים ובכל זאת נכללו בהמשכיות הברית של ישראל. הברכה אינה מוחקת את ייחודו של כל אחד מהם. הקורס מדגיש שאין הסביבה חייבת לקבוע את זהותו העמוקה של האדם. רש״י לבראשית מח, כב מביא פירושים לחלק הנוסף כעיר שכם ממש או כחלקו הכפול של הבכור, ומפרש גם את החרב והקשת כחכמה ותפילה. אלו פירושים ולא אירועים שמוצגים על הבמה."
+  },
+  "notes": [
+    "Verified native parsha 12 aliyah index 2 core SHA256 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef; exact Genesis 48:17–22 checked in English/Hebrew via Sefaria; Rashi 48:22 checked.",
+    "Do not repeat the initial crossing of A2. The attempt to redirect and Yaakov's refusal are the new action. Use existing reviewed cross-contact art and adult sons from Vayechi A2. New Yosef contact/hand reach is not ready; cutaway is safe fallback. A2 contact proof is fixed-front, not native browser verified.",
+    "The wording about sword and bow is source paraphrase only. Do not depict weapons or conflict. Rashi's city and double-share readings are separate optional interpretation.",
+    "No title cards masquerading as scenes. Use native stage movement and accurate actor gestures; captions optional."
+  ]
+}
