@@ -1,0 +1,92 @@
+{
+  "archive": "Olam-Katan-Vayeshev-full-aliyah-media.zip",
+  "bytes": 4547481,
+  "sha256": "ba92850ef02e4b5bb354fda7d67cb25b056f9a5fec3ab27b3a1242789cef7e76",
+  "targetDirectory": "public/olam-katan/assets/animation/vayeshev-cinematic",
+  "files": {
+    "actors/asher.webp": {
+      "size": 54790,
+      "sha256": "99e9ceeb2b08c36d39fcd8f7ffd959e075557d6e9b57c70ee88d862727944fcf"
+    },
+    "actors/dan.webp": {
+      "size": 59200,
+      "sha256": "1e02c4b08bd53c0b7edfc3a91cf83e56bc5768c563977993fdc7599936c5c19d"
+    },
+    "actors/gad.webp": {
+      "size": 55922,
+      "sha256": "aa3c635fdb2c3d8e42a2b2509b389e32c47de0441ca841b00a161a639e513a30"
+    },
+    "actors/levi.webp": {
+      "size": 55210,
+      "sha256": "fd4bfa119cc50789908049262e69994a8fd51b91b060bda05e389c0d7acb69c0"
+    },
+    "actors/naftali.webp": {
+      "size": 77438,
+      "sha256": "f46c265b4f8e869ae63d98f26eac9eb8f9f28d08e57a8c755e6c60385e4f998c"
+    },
+    "actors/reuven.webp": {
+      "size": 56312,
+      "sha256": "6a18dcc8f3a089449b1887ca5a0895df228a8e96cd0a232e7b5a8706e374f621"
+    },
+    "actors/shimon.webp": {
+      "size": 61596,
+      "sha256": "a6c7ee6581a56607f7e5d7348eb30252eac4cc968cda41c1ffbde70ee7d6aa33"
+    },
+    "actors/yaakov.webp": {
+      "size": 64210,
+      "sha256": "8e95538945ac5933b3ad116c129e85c3493e9bdcc97a1bbda23a3d9c57643587"
+    },
+    "actors/yehudah.webp": {
+      "size": 74536,
+      "sha256": "8e0ff8198be9d6ead9670f71444c72c31f1e8279f8db2e21f48726daf455fdc2"
+    },
+    "actors/yissachar.webp": {
+      "size": 60906,
+      "sha256": "900b6995b98292a294ad065aba222e4b4e0a7bf9ed16e2d65dcb62d94434b9e9"
+    },
+    "actors/yosef_coat.webp": {
+      "size": 251094,
+      "sha256": "a9673e4d3b47b8e667d0782325c4c6f0712bfc1de9d96556dc33d9209526de46"
+    },
+    "actors/zevulun.webp": {
+      "size": 62316,
+      "sha256": "3e0d42274ae2ebc34d700d2e0c05200e5400bb013b3ba7aea4b1b702062a50a0"
+    },
+    "props/dream-sheaf.webp": {
+      "size": 137712,
+      "sha256": "c5e742e3785cf63002f9c3e759b5a5df6bca3cc575e7d8e17b7305f1bb37fcc7"
+    },
+    "props/moon.webp": {
+      "size": 14484,
+      "sha256": "fc249350625b053e3a0c4048523c2730f12b5db887eae57bd086cb8359ac4bf4"
+    },
+    "props/star.webp": {
+      "size": 13554,
+      "sha256": "94fc4007e306e163142ec6e887c989276f4d2bb082a1d5061a57d181ce5fa1d7"
+    },
+    "props/sun.webp": {
+      "size": 16700,
+      "sha256": "df46c1b395423e1b388a64f08f407a2b6c32e010f2e9abda0751c90fc48f1c04"
+    },
+    "scenery/canaan-hills.webp": {
+      "size": 223320,
+      "sha256": "060fea93d9a30f8a6354c1ebb559a20e9fd2cdb7222994ef8de72e3d0f4ee7d4"
+    },
+    "scenery/sheep.webp": {
+      "size": 119636,
+      "sha256": "63c1ba4462a95a77f8c8ade06fd18c4d0bbff131f675516fea756587b53623bf"
+    },
+    "tracks/en-vayeshev.mp3": {
+      "size": 1012010,
+      "sha256": "c359a0756ffc4fa428fd83fcc73975b57d419dbb4dc44053ec8112aa4fdc1d83"
+    },
+    "tracks/es-vayeshev.mp3": {
+      "size": 984581,
+      "sha256": "44f269000858f3b9e2937c7f3e891e3d20fae64199ad3800b261b41ac8df1fb9"
+    },
+    "tracks/he-vayeshev.mp3": {
+      "size": 1089552,
+      "sha256": "eef6af9b337ff00c7d61a78e4a3294c1652903e1b7001718dca880a0ab5bee02"
+    }
+  }
+}

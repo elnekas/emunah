@@ -1,0 +1,16 @@
+{
+  "privateBaselineCommit": "dc35365f7c9492bf0586654575e5da8272686b7e",
+  "core": "4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef",
+  "worldPrior": "132b9431b6a36428403ddfbf9036cdda56c7a37af1d9bfa60b7c284829af90e3",
+  "worldFinal": "135ff21503f6790105a328dd16f743c16b647a9411d7e4d50f274c64d60688a2",
+  "hostPrior": "2d001937a5f399a7b588fb134eaf4121d19431ea7c6bbd9bad61e11bb193813f",
+  "files": {
+    "public/olam-katan/runtime/cinematic-mode.js": "ac20a1efa71d8044de6083d6960230d7ede768b7460b13373b90f796062eb72f",
+    "public/olam-katan/runtime/cinematic-native-renderer.js": "49fba22ebfd26a2a71914ed63d4299908600554ecea407cc5e021e4271f6525c",
+    "public/olam-katan/runtime/cinematic-score.js": "e203a0f4978aba6c83720f76f3cf543ba2f8e9706502561068356b1d821dcfae",
+    "public/olam-katan/runtime/cinematic-terrain.js": "58123ee612e0614e64045714ee2de5036fe752c144e869dbe707c0227805f015",
+    "public/olam-katan/runtime/native-sprite-stage.js": "8beec327f926324be7210b6ddb2704a4bf8b46c0278584dcd23fd71444d9b52b",
+    "public/olam-katan/assets/animation/vayeshev-cinematic/manifest.json": "3c825115fa5c575ee85ce1697517d02865b47aeb0b6f3c71bf364b59092eef91"
+  },
+  "sourceMapDigest": "ac886f94518a4c8ec49848f1eae332bda429475ddc30ae274f7de32bdbc3aac8"
+}
