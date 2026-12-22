@@ -8,7 +8,7 @@
   <script type="module" async src="./runtime/dialogue-host.js?v=glass13"></script>
 
   
-  <link rel="stylesheet" href="./runtime/welcome.css?v=glass10" />
+  <link rel="stylesheet" href="./runtime/welcome.css?v=weekly1" />
   <link rel="stylesheet" href="./runtime/mobile-reader.css?v=glass10" data-atlas-mobile="1" />
   <link rel="stylesheet" href="./runtime/dialogue-bridge.css?v=glass11">
 <meta name="description" content="Explore Olam Katan: the Torah narrative and its inner world, in three connected dimensions."></head>
@@ -23,6 +23,14 @@
       <figure><blockquote lang="he" dir="rtl">אסתכל בה באורייתא, וברא עלמא</blockquote><figcaption><span data-ok="q1"></span> <a data-ok="s1" href="https://www.sefaria.org/Zohar,_Terumah.61.635" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
 
       <figure><blockquote lang="he" dir="rtl">אדם הוא עולם קטן</blockquote><figcaption><span data-ok="q2"></span> <a data-ok="s2" href="https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.3.3" target="_blank" rel="noopener noreferrer"></a></figcaption></figure>
+      </div>
+      <div class="ok-weekly" data-no-localize>
+        <p id="ok-week-summary" aria-live="polite"></p>
+        <div class="ok-week-selectors">
+          <label><span id="ok-region-label">Torah reading</span><select id="ok-reading-region"><option value="auto">Automatic</option><option value="israel">Israel</option><option value="diaspora">Diaspora (Chul)</option></select></label>
+          <label id="ok-week-portion-label" hidden><span>Start with</span><select id="ok-week-portion"></select></label>
+        </div>
+        <a id="ok-week-source" href="https://www.hebcal.com/sedrot/" target="_blank" rel="noopener noreferrer">Calendar: Hebcal</a>
       </div>
       <div class="ok-actions">
         <button id="ok-enter" type="button"><span data-ok="enter"></span><span class="ok-arrow" aria-hidden="true">→</span></button>
@@ -413,7 +421,7 @@
     </div>
   </dialog>
 
-  <script type="module" src="./runtime/open.js?v=glass12"></script>
+  <script type="module" src="./runtime/open.js?v=weekly1"></script>
   <script type="module" src="./runtime/character-insights.js?v=glass11"></script>
   <script defer src="./runtime/dialogue-bridge.js?v=glass11"></script>
 </body>

@@ -69,3 +69,12 @@ html[data-ok-screen="boot"] body::before {
   .ok-center blockquote { font-size:1.35rem; margin-bottom:2px; }
   .ok-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
 }
+
+/* Compact, responsive weekly reading selector; does not alter the 3D view. */
+.ok-weekly{display:grid;gap:5px;justify-items:center;max-width:100%;color:var(--muted);margin-block:-8px}
+.ok-weekly p{margin:0;font-weight:550;color:var(--blue);font-size:clamp(13px,2.9vw,16px);text-wrap:balance}
+.ok-week-selectors{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:100%}
+.ok-week-selectors label:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:6px;font:500 12px/1.35 var(--font-ui)}
+.ok-week-selectors select{background:transparent;color:var(--blue);font:inherit;border:1px solid var(--line);padding:3px 5px;min-height:40px;border-radius:9px;max-width:100%}
+.ok-weekly a{font-size:10.5px;color:var(--muted);text-decoration:underline}
+.ok-week-selectors [hidden]{display:none}
