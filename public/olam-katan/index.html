@@ -77,7 +77,6 @@
           <option value="adam">Adam</option>
           <option value="olam">Olam</option>
           <option value="stage">Stage</option>
-          <option value="islands">Islands</option>
           <option value="character" disabled hidden>Character</option>
         </select>
       </div>
@@ -422,24 +421,7 @@
     </div>
   </dialog>
 
-  <template id="island-stage">
-    <link rel="stylesheet" href="./stage/style.css">
-    <div class="shell" data-level="stage" dir="ltr"><main id="world" aria-label="Olam Katan"></main>
-<div id="ui"><header><button id="study" aria-label="Study this parsha">Study</button><nav><button data-go="0">Adam</button><i></i><button data-go="1">Olam</button><i></i><button data-go="2">Stage</button></nav><button id="voices" aria-label="Sound, script and stage"><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></svg></button></header>
-<section id="heading"><div class="small" id="book"></div><h1 id="title">Vayeshev</h1><div id="sub"></div>
-<div id="location" hidden><button aria-label="Previous location" id="backset">‹</button><span id="setname" aria-live="polite"></span><button aria-label="Next location" id="nextset">›</button></div></section>
-<footer>
-<div class="adj"><button id="previous"></button><button id="choose">All parshiyot</button><button id="next"></button></div>
-<div id="steps"></div>
-<div id="actions"><button id="play" class="primary" disabled>Preparing stage…</button><button id="solo" disabled>Aliyah 1 only</button></div>
-<div id="hint"></div>
-</footer></div>
-<div id="captions" dir="auto"></div>
-<div id="pause" hidden><div class="row"><button id="leave">Exit</button><button id="cc">Captions</button><button id="resume" class="primary">Resume</button></div><div id="position" hidden></div><input id="seek" aria-label="Story position" type="range" min="0" step=".02"></div>
-<dialog id="popup"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="content"></div></dialog>
-<div role="status" id="msg"></div></div>
-  </template>
-  <script type="module" src="./runtime/open.js?v=weekly1-islands"></script>
+  <script type="module" src="./runtime/open.js?v=weekly1"></script>
   <script type="module" src="./runtime/character-insights.js?v=glass11"></script>
   <script defer src="./runtime/dialogue-bridge.js?v=glass11"></script>
 </body>
