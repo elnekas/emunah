@@ -1,21 +1,30 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {useIslandStage} from '../public/olam-katan/runtime/island-entry.js';
+import {readFileSync} from 'node:fs';
 import {parshaClock} from '../public/olam-katan/stage/narration.js';
-import {delta,layouts} from '../public/olam-katan/stage/locations.js';
-import {angle,mod,R} from '../public/olam-katan/stage/world.js';
-test('weekly parsha, study links and island deep links stay distinct',()=>{
- const opens=q=>useIslandStage(new URLSearchParams(q));
- for(let id=1;id<=54;id++)assert.ok(opens('entry=parsha:'+id+'&atlas=islands'));
- for(const q of ['entry=item:menorah','entry=actor:yosef','entry=tier:moach','entry=parsha:9&atlas=reader','entry=parsha:9&atlas=study','entry=parsha:9&mefaresh=rashi','entry=parsha:55']) assert.equal(opens(q),false)
+import {delta} from '../public/olam-katan/stage/locations.js';
+import {relativeNode} from '../public/olam-katan/stage/native-stage.js';
+test('the native atlas owns launch, the zoom menu and the stage canvas',()=>{
+ const read=path=>readFileSync(new URL('../public/olam-katan/'+path,import.meta.url),'utf8');
+ const html=read('index.html'),open=read('runtime/open.js');
+ assert.match(open,/launchAtlas/);
+ assert.doesNotMatch(open,/stage\/main|useIslandStage/);
+ assert.doesNotMatch(html,/island-stage|option value="islands"/);
+ for(const id of ['canvas-root','view-picker','stage-dock','btn-toggle-panel','atlas-reader-link'])assert.ok(html.includes('id="'+id+'"'));
 });
-test('ring wraps in both directions and each deck covers one revolution',()=>{
- assert.equal(mod(-1),53);assert.equal(mod(54),0);
- for(let i=0;i<54;i++){
-  assert.ok(Math.abs(delta(angle(i),angle(mod(i+1)))+Math.PI/27)<1e-8);
-  assert.ok(R>0)
- }
- for(const plan of Object.values(layouts))assert.ok(Math.abs(plan.reduce((n,p)=>n+p.width,0)-2*Math.PI)<1e-9)
+test('neighbor projections preserve Olam positions across the 54/1 seam',()=>{
+ const ring=Array.from({length:54},(_,i)=>{
+   const angle=i*Math.PI/27-Math.PI/2;
+   return {angle,x:17.2*Math.cos(angle),z:17.2*Math.sin(angle)}
+ });
+ ring.forEach((node,i)=>{
+  for(const side of [-1,1]){
+   const dest=ring[(i+side+54)%54],p=relativeNode(node,dest);
+   assert.equal(Math.sign(p.x),side);
+   assert.ok(Math.abs(node.x-.215*(Math.sin(node.angle)*p.x+Math.cos(node.angle)*p.z)-dest.x)<1e-8);
+   assert.ok(Math.abs(node.z+.215*(Math.cos(node.angle)*p.x-Math.sin(node.angle)*p.z)-dest.z)<1e-8);
+  }
+ })
 });
 test('one clock selects the next director exactly at a boundary',()=>{
  const takes=Object.fromEntries(Array.from({length:7},(_,k)=>[k+1,{marks:[[0,0],[60,75]]}]));

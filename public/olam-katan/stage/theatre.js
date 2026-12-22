@@ -236,5 +236,5 @@ export function rig(p,kit){
  })
  drops.forEach((g,j)=>{g.visible=f.drops;g.position.set(1.52,1.9-((f.progress*15+j*.33)%1)*1.18,1.28)})
  }
- return {load,paint,deck,get effects(){return !!(birds[0].visible||drops[0].visible)}}
+ return {load,paint,deck,cast:turn,get effects(){return !!(birds[0].visible||drops[0].visible)}}
 }
