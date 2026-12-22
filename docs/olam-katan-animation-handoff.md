@@ -48,3 +48,34 @@ Narration pilot lengths EN 13.87s, ES 17.07s, HE ~17.14s; all existing MP3s cont
 - Complete Vayeshev in-world pilot first, then scene-by-scene cover the rest of the actual aliyot; prioritize current weekly parsha once pilot is verified. Continue missing art separately by claim. Do not mark a scene complete merely from having actors.
 - Broader cast-pack (38 atlases) is offline/packaged, and task owner should archive actual reusable textures and manifests in Git or a stable approved project asset store before wider rollout. Keep source and media provenance, rights and audio model attribution. The five-file pilot archive is independently recoverable now.
 - The existing weekly-entry feature is already live. No changes to chat/local corpus or other courses are needed for this animation lane.
+
+## 13:47 Jerusalem — private native animation integrated
+
+Private Base44 branch `olam-native-stage-animation`: checkpoint `6b2a62f12f294c4f1edcc9f0`, commit `dc35365f7c9492bf0586654575e5da8272686b7e`. Readback confirms exactly the 5 media files, manifest, 3 new native runtime modules, guarded original renderer hook, implementation doc, 4 scripts/locks and app regression test. 126 app tests/build, 21 native-host fixture assertions using real Three geometry, and 303 formation phases with verified obstacle clearance passed. Mobile transport relocation and three-language audio clock tested in fixtures. Actual iPhone interaction/audio and WebGL rendering still need owner verification. Anonymous branch preview returns HTTP 401; owner has ordinary editor-branch preview instructions. **Production unchanged since weekly-entry release; do not publish as a workaround for private preview authentication.**
+
+### Complete cloneable recovery code
+
+[recovery-files.json](olam-katan-animation/native-vayeshev/recovery-files.json) at commit `f9d8cb0227201fea8ed29b7f31f388d9b8c40c93` is the complete portable 14-file UTF-8 recovery kit: exact source text map, native hook installer, media/integrity locks, mobile and rollback instructions, independent tests, roster retrieval instructions. SHA256 `2109f45e73f91baf624f071c824608346b8f216231343074b37e263b12ae9341` (89,244 bytes). Reconstructed from original app source and weekly module, tested twice and verified all 5 media. To recover from the Git checkout:
+
+```sh
+python3 - <<'PY'
+import json, pathlib
+source=pathlib.Path('docs/olam-katan-animation/native-vayeshev/recovery-files.json')
+root=pathlib.Path('native-vayeshev-recovery')
+for name, content in json.loads(source.read_text()).items():
+    rel=pathlib.PurePosixPath(name)
+    assert not rel.is_absolute() and '..' not in rel.parts
+    out=root.joinpath(*rel.parts)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(content, encoding='utf-8')
+PY
+cd native-vayeshev-recovery
+# APP is an existing private Emunah integration checkout; MEDIA_ZIP is the approved archive above.
+node recover-source.mjs "$APP"             # dry-run locked source checks
+node recover-source.mjs "$APP" --apply     # idempotent install
+python3 verify-extract-media.py "$MEDIA_ZIP" "$APP/public/olam-katan/assets/animation/vayeshev"
+node verify-media.mjs "$APP/public/olam-katan/assets/animation/vayeshev" media-lock.json
+node run-regression.mjs "$APP"
+```
+
+If media already exists, verify in place rather than re-extract. Full broader roster pack `Olam-Katan-native-sprite-pack.zip`, 7,671,285 bytes SHA256 `f84458d22be0596bf3691cfd1bf559e47cbe69fed150aaa57aff2508091f0445`, is in the owner's project Library; direct project archive remains a separate task. Preserve current 36 costume variants, do not regenerate them; next chapter begins after the owner tests the actual native scene.
