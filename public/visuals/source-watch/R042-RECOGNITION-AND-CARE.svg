@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+<title id="title">Attention, warmth, and being valued as a person</title>
+<desc id="desc">Two people face each other in a quiet conversation. A line of attentive gaze and an open hand represent care, directed toward the other person's whole self, shown by a warm heart-shaped light in the person's chest. This is a classroom concept illustration, not a portrait or judgment about relationships.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff7e5"/><stop offset="1" stop-color="#ecdbbd"/></linearGradient>
+ <radialGradient id="warm"><stop stop-color="#ffe8ad" stop-opacity=".88"/><stop offset="1" stop-color="#e2b65a" stop-opacity=".03"/></radialGradient>
+ <linearGradient id="teal" x2=".2" y2="1"><stop stop-color="#9fbbb1"/><stop offset="1" stop-color="#557e79"/></linearGradient>
+ <linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#aab8c2"/><stop offset="1" stop-color="#728e9c"/></linearGradient>
+ <linearGradient id="skin" x2=".2" y2="1"><stop stop-color="#e9c6a5"/><stop offset="1" stop-color="#c89571"/></linearGradient>
+</defs>
+<rect x="4" y="4" width="412" height="292" rx="22" fill="url(#paper)" stroke="#c9ad82" stroke-width="1.4"/>
+<!-- A single quiet shared encounter; no stage, nightlife, romance, clothing or individual portrait. -->
+<ellipse cx="210" cy="246" rx="144" ry="14" fill="#a98d64" opacity=".16"/>
+<!-- Listener, leaning slightly toward speaker with open arm. -->
+<g stroke="#68574d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M72 228v-49q0-27 27-33l26-5q31 9 33 40v47z" fill="url(#blue)"/>
+ <path d="M72 181q-8 30 2 48" fill="none" stroke="#6d8895" stroke-width="6"/>
+ <path d="M129 164q24 11 45 35l23 10" fill="none" stroke="#6e8792" stroke-width="16"/>
+ <path d="M180 200q10-6 19-1l11 5-9 12q-8 1-21-9z" fill="url(#skin)"/>
+ <path d="M99 134v13q9 8 21 1l2-18" fill="url(#skin)"/>
+ <path d="M85 117q-7-29 5-43 13-17 37-9 15 5 20 24l-3 8q2 7 5 11l-8 4q-2 22-21 27-24 6-35-22z" fill="url(#skin)"/>
+ <path d="M82 103q-8-22 2-37 13-20 39-15 20 4 26 22l-9 9-12-9q-12 12-35 15l-3 12z" fill="#665343"/>
+ <circle cx="134" cy="96" r="2.2" fill="#5b4c40" stroke="none"/>
+ <path d="M135 119q4 2 7-1" stroke="#805b45" fill="none"/>
+</g>
+<!-- Continuous attention line (not an arrow implying a guaranteed outcome). -->
+<path d="M151 96 Q206 72 263 96" stroke="#b58c43" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 7" fill="none" opacity=".9"/>
+<path d="M192 124q17-9 34 0" fill="none" stroke="#a58b66" stroke-width="1.3" opacity=".6"/>
+<!-- Speaker, shown as a whole person, not valued by any surface characteristic. -->
+<g stroke="#68574d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M256 228v-45q0-30 23-38l26-5q35 4 38 40v48z" fill="url(#teal)"/>
+ <path d="M315 164q-11 18-9 37l-15 14" fill="none" stroke="#547d75" stroke-width="15"/>
+ <path d="M289 210q-10 2-13 10l8 5q13-1 19-10z" fill="url(#skin)"/>
+ <path d="M287 134l-1 13q14 9 23-1v-15" fill="url(#skin)"/>
+ <path d="M316 116q11-27-3-43-12-15-34-9-18 7-21 25l2 9q-2 6-6 10l8 5q1 20 20 26 22 7 34-23z" fill="url(#skin)"/>
+ <path d="M323 102q8-24-6-41-13-16-37-11-20 4-25 23l9 8q6-5 12-9 14 13 36 15l3 13z" fill="#766149"/>
+ <circle cx="268" cy="96" r="2.2" fill="#5b4c40" stroke="none"/>
+ <path d="M262 119q5 3 9-1" stroke="#805b45" fill="none"/>
+</g>
+<!-- Inner self focal point: gentle golden light, not external status or physical appearance. -->
+<circle cx="294" cy="181" r="46" fill="url(#warm)"/>
+<path d="M294 193c-26-15-22-33-9-32 5 0 8 3 9 7 2-4 5-7 10-7 15 0 17 18-10 32z" fill="#d4a85a" stroke="#a67835" stroke-width="1.4"/>
+<path d="M290 174q-4-6-8-3" stroke="#fae5b4" stroke-width="2" stroke-linecap="round" fill="none"/>
+<!-- Connection flows from presence and listening, not demand for external attention. -->
+<path d="M200 219q30 10 62-20" stroke="#b58c43" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="3 6"/>
+<path d="M207 215q4-2 8 0" stroke="#9b7a49" stroke-width="1.1" fill="none"/>
+</svg>

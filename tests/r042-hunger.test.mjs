@@ -11,7 +11,7 @@ test('R042 removes only the inaccurate chapter and adds the original-clock A09 Â
     [1429.50,1470.67,'A16',undefined],[1499.13,1550.39,'A09',6],[1580.3,1600.56,'A09',7],
     [1699.75,1769.65,'A09',7],
     [1793.69,1843.37,'A09',undefined],
-    [1896.48,1927.59,'A09',undefined],[1981.11,2030.38,'A09',undefined],[2087.26,2130.02,'A09',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6],[2337.47,2367.41,'A09',undefined]]);
+    [1896.48,1927.59,'A09',undefined],[1981.11,2030.38,'A09',undefined],[2087.26,2130.02,'A09',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6],[2337.47,2367.41,'A09',undefined],[2415.58,2426.40,'A09',undefined]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);
