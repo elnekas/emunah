@@ -13,13 +13,22 @@ export function placeNeighbor(world, parsha, entry) {
   Object.assign(entry,{x,y:0,z,rotY:yaw});
 }
 
+// The selected Olam node rises and scales when spotlighted. Match the
+// actual model transform at the boundary rather than its unselected origin.
+function framing(node) {
+  const model=node.island.children[0],scale=node.island.scale.y;
+  return {y:node.island.position.y+scale*(model.position.y+.7*model.scale.y),
+          size:scale*model.scale.y};
+}
+const stageZoom=.94;
 function align(world,node) {
-  world.cameraTarget.set(node.x,.4,node.z);
+  world.setOlamSpotlight(node.parsha.id,false);
+  const {y,size}=framing(node);
+  world.cameraTarget.set(node.x,y,node.z);
   world.desiredCameraTarget.copy(world.cameraTarget);
   world.orbitAngle = world.targetOrbitAngle = node.angle+Math.PI;
   world.orbitElevation = world.targetOrbitElevation = .48;
-  world.zoom = world.targetZoom = 1.08/miniature;
-  world.setOlamSpotlight(node.parsha.id,false);
+  world.zoom = world.targetZoom = stageZoom/size;
 }
 
 export function fromStage(world,id,done) {
@@ -30,15 +39,16 @@ export function fromStage(world,id,done) {
   world.setViewMode('olam',true);
   align(world,a);
   const arc=Math.atan2(Math.sin(b.angle-a.angle),Math.cos(b.angle-a.angle));
+  const first=framing(a),last=framing(b);
   const start=performance.now(), duration=620+Math.abs(arc)*265;
   function fly(now) {
     const t=Math.min(1,Math.max(0,(now-start)/duration));
     const f=t*t*(3-2*t), angle=a.angle+f*arc, lift=Math.sin(Math.PI*f);
     const radius=Math.hypot(a.x,a.z);
-    world.cameraTarget.set(radius*Math.cos(angle),.4,radius*Math.sin(angle));
+    world.cameraTarget.set(radius*Math.cos(angle),first.y+(last.y-first.y)*f,radius*Math.sin(angle));
     world.desiredCameraTarget.copy(world.cameraTarget);
     world.orbitAngle=world.targetOrbitAngle=angle+Math.PI;
-    world.zoom=world.targetZoom=1.08/(miniature+lift*(.15+Math.abs(arc)*.33));
+    world.zoom=world.targetZoom=stageZoom/(first.size+(last.size-first.size)*f+lift*(.15+Math.abs(arc)*.33));
     if(t<1)return requestAnimationFrame(fly);
     world.flightActive=false;
     world.setViewMode('stage',true);
@@ -52,12 +62,13 @@ export function land(world) {
   world.cameraTarget.copy(world.desiredCameraTarget);
   world.orbitAngle=world.targetOrbitAngle;
   world.orbitElevation=world.targetOrbitElevation;
-  world.zoom=world.targetZoom=1.08;
+  world.zoom=world.targetZoom=stageZoom;
 }
 
 export function aim(world,node) {
-  world.targetZoom=1.08/miniature;
-  world.desiredCameraTarget.set(node.x,.4,node.z);
+  const {y,size}=framing(node);
+  world.targetZoom=stageZoom/size;
+  world.desiredCameraTarget.set(node.x,y,node.z);
   const delta=node.angle+Math.PI-world.orbitAngle;
   world.targetOrbitAngle=world.orbitAngle+Math.atan2(Math.sin(delta),Math.cos(delta));
   world.targetOrbitElevation=.48;
