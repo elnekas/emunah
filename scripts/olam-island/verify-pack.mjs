@@ -24,5 +24,6 @@ for(const path of Object.keys(manifest.entries).filter(p=>p.endsWith('.mp3'))){
  assert.equal(r.headers.get('content-type'),'audio/mpeg');
  assert.equal((await r.blob()).size,manifest.entries[path][1])
 }
-const kit=await readKit('story');assert.equal(kit.painted,'story');
+const version=media('kit/Instinct.glb').startsWith('blob:')?'story':'legacy';
+const kit=await readKit(version);assert.equal(kit.painted,version);
 console.log('Checked all seven books, cast, props, audio tracks and textured model from local pack.');

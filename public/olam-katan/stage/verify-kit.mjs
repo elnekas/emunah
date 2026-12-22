@@ -26,10 +26,16 @@ if(!process.argv.includes('--partial')){
 }
 const prev=globalThis.fetch;
 globalThis.fetch=async path=>new Response(fs.readFileSync(new URL(path,import.meta.url)));
-for(const painted of [false,true,'story']){
+for(const painted of [false,true,'legacy','story']){
 const kit=await readKit(painted),turn=new Group(),parts=kit.install(turn);
 
 assert.equal(parts.length,6);
+if(painted==='story'){
+ assert.equal(createHash('sha256').update(fs.readFileSync('kit/Instinct.glb')).digest('hex'),'789c95f779de291f39aab5238a40086fe3c8c7a0986ad1c08bd356383917f75b');
+ parts.forEach((p,i)=>assert(p.mesh.name.startsWith('Slice_0'+(i+1)+'_')));
+ let total=0;turn.traverse(m=>{if(m.geometry)total+=m.geometry.index.count/3});assert.equal(total,54499);
+ assert(parts[1].groundAt(0,-2.5)*kit.size<-.45)
+}
 const rupert=read('rupert.json'),seen=new Set();
 let total=0,frames=0;
 for(let i=1;i<=7;i++){

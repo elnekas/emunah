@@ -2,7 +2,7 @@ import {g as pp} from '../runtime/part-6WPW2R7B.js';
 import {makeWorld,mod} from './world.js';
 import {direction} from './directions.js';
 import {ease,clamp} from './theatre.js';
-import {acceptPack,media} from './media.js';
+import {acceptPack,media,loadHosted} from './media.js';
 import {readKit,stageCue,sculpt} from './kit.js';
 import {translate,parshaClock} from './narration.js';
 const P=new URLSearchParams(location.search);
@@ -16,12 +16,13 @@ root.append(document.getElementById('island-stage').content.cloneNode(true));
 const shell=root.querySelector('.shell');
 
 const style=P.get('stage')||'story',trial=style!=='classic';
-// Local-only rehearsals use an in-memory pack. A release can ship the same
-// media next to these modules and enable it in the entry template.
+// Keep local rehearsals available when the media host is offline.
+const online=P.get('media')!=='local'&&style==='story';
 let available=!!document.getElementById('island-stage').dataset.media;
+if(online&&!available)available=await loadHosted().then(()=>true).catch(e=>{console.warn(e);return false});
 async function assets(){return Promise.all([
- trial?readKit(style==='story'?'story':style!=='kit').catch(e=>{
-  console.error(e);return readKit(true).catch(()=>null)
+ trial?readKit(style==='story'||style==='legacy'?style:style!=='kit').catch(e=>{
+  return online?sculpt():readKit('legacy').catch(()=>readKit(true)).catch(()=>null)
  }):null,
  fetch(media('./rupert.json')).then(r=>r.json()).catch(()=>({}))
 ])}
@@ -87,6 +88,7 @@ window.addEventListener('pagehide',()=>{
  root.querySelectorAll('audio').forEach(a=>a.pause())
 });
 function ui(){
+ if(!doing())rememberView();
  shell.classList.toggle('show',doing());$('ui').inert=doing();$('pause').hidden=state!=='pause';$('cc').hidden=!hasTrack;$('cc').textContent=captions?'Hide text':'Show text';
  shell.dataset.level=['adam','olam','stage'][level];
  root.querySelectorAll('[data-go]').forEach((b,i)=>b.setAttribute('aria-current',i===level));
@@ -109,13 +111,23 @@ function ui(){
  $('play').disabled=isStage&&v&&available&&!books[1];
  $('solo').hidden=!isStage||!v||!available;$('solo').disabled=!books[aliyah];
  $('solo').textContent='Aliyah '+aliyah+' only';
- $('hint').textContent=level===0?'Follow the ring into the Torah':level===1?'Drag the ring or tap a parsha':v&&!available?'Choose Vayeshev-stage-media.zip · stays on this device':v?
+ $('hint').textContent=level===0?'Follow the ring into the Torah':level===1?'Drag the ring or tap a parsha':v&&!available?'Choose Vayeshev-Instinct.zip · stays on this device':v?
  (narrator()&&parsha?'Rupert · 1.5× · '+durationLabel(Math.round(parsha.duration)):voice==='quiet'||aliyah===7||lang==='en'?'Captions only':langTitle[lang]+' · Guide')+'  ·  Swipe island to turn':
  d?.parts.length>1?'Tap a location or swipe to turn the island':'Swipe to travel along the ring';
  if(!doing())$('captions').textContent='';
 }
 async function select(i){manual=null;aliyah=i;ui();await load(i);ui()}
 function travel(n){indexTarget+=mod(n-local()+27)-27;ui()}
+function rememberView(){
+ const url=new URL(location.href);
+ url.searchParams.set('atlas','islands');
+ url.searchParams.set('entry','parsha:'+(local()+1));
+ url.searchParams.set('level',['adam','olam','stage'][level]);
+ url.searchParams.set('lang',lang);
+ if(local()===8)url.searchParams.set('aliyah',aliyah);
+ else url.searchParams.delete('aliyah');
+ if(url.href!==location.href)history.replaceState(history.state,'',url)
+}
 function go(n){if(doing())stop();level=n;ui()}
 root.querySelectorAll('[data-go]').forEach((b,i)=>b.onclick=()=>go(i));
 $('previous').onclick=()=>travel(local()-1);$('next').onclick=()=>travel(local()+1);

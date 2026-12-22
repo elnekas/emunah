@@ -6,13 +6,17 @@ Start with [the register](ISLAND-LEDGER.md) and [issue #7](https://github.com/el
 
 Open `/olam-katan/index.html?atlas=islands&entry=parsha:9&lang=en` in the Emunah preview. **Study** goes to the native study tools. The study zoom menu includes **Islands**. An explicit Reader, character, object, faculty or commentator link keeps its original handler.
 
-The public code draws the sculpt from geometry. For a private rehearsal choose **Load rehearsal** and select the original **Vayeshev-stage-media.zip** without unzipping. The code checks the complete archive digest before opening selected byte ranges as browser object URLs. This choice is in memory for the current page. Reopening needs the file again. No upload, server storage or new credentials are required.
+The default stage loads Instinct’s original GLB, the cast and the narration from Base44 Assets. No ZIP selection is necessary. For a local rehearsal add `&media=local` and select `Vayeshev-Instinct.zip`. The earlier `Vayeshev-stage-media.zip` also works with its original model. Neither pack is uploaded by the browser.
+
+### Updating the rotating island
+
+Preserve the Blender origin, Y axis and six bearings. Load the terrain and roots by name and order the sets by their numbered Slice prefixes. Measure the floor from material 1 on the terrain mesh. Sample the projected ground triangles under the actors, excluding roofs and props. Calibrate each set’s foreground depth in `kit.js` and keep the Dotan pit at local x 0 and z −2.45. Hide the cast while the wrong side faces the camera. Check the 54,499 triangles and the pit elevation with `verify-kit.mjs` after extracting the newer pack. Update the Base44 URLs in `hosted.js` when re-exporting. The cast archive contains stored ZIP entries for books, timing, scripts and sprites. Recalculate its SHA-256 and byte offsets on every change. Stream the MP3s separately. Use the shared world coordinates for parsha changes and turn only the deck for set changes.
 
 **Play parsha** starts at 1 even after selecting 4. **Aliyah 4 only** plays only the selection. Tap the stage to pause, seek, resume or exit. During playback hide navigation, markers and inactive scenery. English has Rupert across all seven. The inherited Spanish and Hebrew guides have audio for 1–6 and captions for 7. A timing test does not establish pronunciation or sign-off on a physical iPhone.
 
-## Rebuild the model
+## Rebuild the earlier painted model
 
-Use Node 24 and FFmpeg with MJPEG support. Work on a private scratch copy. The textured model, source paint, books, original layout, sound and art stay in the separate pack. Do not commit the unpacked media without permission for public release.
+Use Node 24 and FFmpeg with MJPEG support. Work on a private scratch copy. Source paint and the earlier models remain in the rehearsal pack. For the full model test, extract the newer pack as well. Do not commit the unpacked media without permission for public release.
 
 From the repository root, with the pack stored one directory above it, run
 

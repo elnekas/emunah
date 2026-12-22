@@ -224,7 +224,7 @@ export function rig(p,kit){
  const key=manual??f.location,part=deck.face(key,now,skip);
  if(court)court.visible=!!f.royal&&manual===null;
  if(turn.parent!==part.apron)part.apron.add(turn);
- turn.visible=f.location===key;
+ turn.visible=f.location===key&&(!deck.moving||deck.lift<.68&&Math.cos(deck.turn.rotation.y+part.angle)>.86);
  if(!turn.visible)return;
  for(let {g,s} of players.values())g.visible=s.visible=false;
  const counts={};for(let o of f.cast){let k=counts[o.asset]||0;counts[o.asset]=k+1;actor(m.actors[o.asset]||m.props[o.asset],o,k)}
