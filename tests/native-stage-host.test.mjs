@@ -1,13 +1,15 @@
 // Actual native Three geometry + Qt terrain + film renderer + camera adapter + host.
 // Deterministic mock image decode, DOM and Audio only; no GPU/browser/sound playback claim.
 import assert from 'node:assert/strict';import fs from 'node:fs';import path from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';
-import {Qt,p} from './native-cinematic-terrain-fixture.mjs';
-const here=path.dirname(fileURLToPath(import.meta.url));const fixture=fs.mkdtempSync(path.join((await import('node:os')).tmpdir(),'full-host-fixture-'));
-for(const n of ['native-sprite-stage.js','cinematic-mode.js','cinematic-native-renderer.js','cinematic-score.js','cinematic-terrain.js'])fs.copyFileSync(path.join(here,'../public/olam-katan/runtime',n),path.join(fixture,n));
-fs.copyFileSync(path.join(here,'../public/olam-katan/runtime/part-6WPW2R7B.js'),path.join(fixture,'part-6WPW2R7B.js'));fs.writeFileSync(path.join(fixture,'package.json'),'{"type":"module"}');
-const mod=n=>import(pathToFileURL(path.join(fixture,n)).href);
-const {createNativeSpriteHost}=await mod('native-sprite-stage.js'),{createNativeFilm}=await mod('cinematic-native-renderer.js'),core=await mod('part-6WPW2R7B.js');
-const manifest=JSON.parse(fs.readFileSync(path.join(here,'../public/olam-katan/assets/animation/vayeshev-cinematic/manifest.json'),'utf8'));
+import {test} from 'node:test';
+import {createHash} from 'node:crypto';
+const repo=new URL('../',import.meta.url),runtime=new URL('public/olam-katan/runtime/',repo),media=new URL('public/olam-katan/assets/animation/vayeshev-cinematic/',repo);
+const core=await import(new URL('part-6WPW2R7B.js',runtime).href), {createNativeSpriteHost}=await import(new URL('native-sprite-stage.js',runtime).href),{createNativeFilm}=await import(new URL('cinematic-native-renderer.js',runtime).href),{composeFrame}=await import(new URL('cinematic-score.js',runtime).href);
+const src=fs.readFileSync(new URL('part-4MVUQFOT.js',runtime),'utf8'),aliases=src.match(/import\{([^}]+)\}from"\.\/part-6WPW2R7B\.js"/)[1].split(',').map(x=>x.split(' as '));
+const piece=src.slice(src.indexOf('function ot('),src.indexOf('function Jt('));
+const load0=core.Ka.prototype.load;core.Ka.prototype.load=function(){return {isTexture:true}};
+const Qt=new Function(...aliases.map(x=>x[1]??x[0]),piece+'\nreturn Qt')(...aliases.map(x=>core[x[0]]));const p=core.g.find(x=>x.id===9);
+const manifest=JSON.parse(fs.readFileSync(new URL('manifest.json',media),'utf8'));
 class N {
  constructor(tag='div'){this.tag=tag;this.attrs=new Map();this.children=[];this.events=new Map();this.parentNode=null;this.isConnected=true;this.textContent='';this.hidden=false;this.disabled=false;this.value='';this.rect={left:0,top:0,width:390,height:844,right:390,bottom:844}}
  setAttribute(k,v){this.attrs.set(k,String(v))}getAttribute(k){return this.attrs.get(k)??null}hasAttribute(k){return this.attrs.has(k)}removeAttribute(k){this.attrs.delete(k)}contains(n){return this===n||this.children.some(c=>c.contains(n))}
@@ -16,8 +18,7 @@ class N {
  fire(k,extra={}){let e={key:'',target:this,cancelable:true,preventDefault(){this.defaultPrevented=true},stopPropagation(){this.stopped=true},stopImmediatePropagation(){this.stopped=true},...extra};for(const [f] of [...(this.events.get(k)||[])])f(e);return e}
  getBoundingClientRect(){return this.rect}focus(){this.focused=true}
 }
-const flush=()=>new Promise(ok=>setTimeout(ok,0));let checks=0;
-const test=async (name,fn)=>{await fn();console.log('PASS',name);checks++};
+const flush=()=>new Promise(ok=>setTimeout(ok,0));
 function setup(){
  const Group=core._,Scene=core.$,Vector3=core.M,Camera=core.Oa;
  const terrain=Qt(p,0),scene=new Scene(),stageGroup=new Group(),charactersGroup=new Group(),plinth=new Group();stageGroup.add(terrain.group,charactersGroup,plinth);scene.add(stageGroup);
@@ -75,6 +76,20 @@ await test('language swap while active disposes actual film, leaves native visib
  x.doc.documentElement.lang='es';x.host.step(x.w);assert.equal(x.stageGroup.children.length,3);assert.equal(x.charactersGroup.visible,true);assert.ok(a.paused);await flush();assert.equal(x.host.inspect(x.w).phase,'ready');assert.equal(x.host.inspect(x.w).locale,'es');assert.equal(x.logs.length,played);assert.ok(!x.doc.body.hasAttribute('data-ok-cinematic'));
  x.button().fire('click');await flush();assert.equal(x.host.inspect(x.w).phase,'active');x.w.currentAliyahIndex=1;x.host.step(x.w);assert.equal(x.host.inspect(x.w),null);assert.equal(x.stageGroup.children.length,3);assert.equal(x.phone.children.length,0);assert.ok(x.textures.every(t=>t.disposed));
 });
-console.log('PASS total',checks,'native module integration groups; actual native Qt/Three scene graph; mock DOM, texture decoder and Audio; not GPU playback.');
 
-fs.rmSync(fixture,{recursive:true,force:true});
+await test('all 21 course assets match source ledger hashes; 3 clocks cover the entire native A1',()=>{
+ const sha=b=>createHash('sha256').update(b).digest('hex');const dict=[...Object.values(manifest.actors),...Object.values(manifest.props),...Object.values(manifest.audio)];assert.equal(dict.length,21);
+ for(const d of dict){const file=d.texture||d.file;assert.match(file,/^(actors|props|scenery|tracks)\/[a-z0-9_-]+\.(webp|mp3)$/);assert.equal(sha(fs.readFileSync(new URL(file,media))),d.sha256,file)}
+ for(const [lang,track]of Object.entries(manifest.audio)){assert.ok(track.duration>=60&&track.duration<=90);assert.equal(track.beats.length,8);
+  const at=(id,f)=>{let b=track.beats.find(x=>x.id===id);return composeFrame(manifest,lang,b.start+(b.end-b.start)*f,false,.5)};
+  assert.equal(at('report',.1).actors.find(x=>x.id==='yosef').frame,'pasture-idle');assert.ok(at('report',.87).actors.some(x=>x.id==='yaakov'));
+  const sheep=at('sheaves',.9),sky=at('stars',.9);assert.equal(sheep.props.filter(x=>x.asset==='dream_sheaf').length,7);assert.equal(sky.props.filter(x=>x.asset==='star').length,11);assert.ok(sky.props.some(x=>x.asset==='sun')&&sky.props.some(x=>x.asset==='moon'));
+  const timed=new Set;for(const b of track.beats){const q=at(b.id,.24);assert.equal(q.caption,b.caption);for(const act of q.actors)if(!['yosef','yaakov'].includes(act.id))timed.add(act.id)}assert.equal(timed.size,10);
+ }
+});
+await test('not eligible outside Vayeshev 1: native modes/other parsha/other aliyah untouched',()=>{
+ const x=setup();for(const mode of ['adam','olam','character','reader']){x.w.viewMode=mode;x.host.step(x.w);assert.equal(x.host.inspect(x.w),null)}
+ x.w.viewMode='stage';x.w.currentParsha={id:12};x.host.step(x.w);assert.equal(x.host.inspect(x.w),null);x.w.currentParsha=p;x.w.currentAliyahIndex=1;x.host.step(x.w);assert.equal(x.host.inspect(x.w),null);
+ assert.equal(x.logs.length,0);assert.equal(x.stageGroup.children.length,3);
+});
+core.Ka.prototype.load=load0;
