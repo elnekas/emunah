@@ -1,5 +1,7 @@
 # Emunah coordination
 
+**Olam Katan islands · 22 December** — [GitHub #7](https://github.com/elnekas/emunah/issues/7) tracks [53 open builds](docs/olam-katan-animation/ISLAND-LEDGER.md). [Reproduce Vayeshev](docs/olam-katan-animation/ISLAND-BUILD.md) using the shared world camera, six-set island and continuous seven-aliyah clock. The private rehearsal pack holds the finished media. Production publication and physical iPhone approval remain separate.
+
 Start here before taking work. **GitHub Issues are the source of truth for ownership and status.** Git tracks proposals and approved files. Only the actual public app (checked as a learner) establishes what is live.
 
 | Workstream | Issue | Current lead |
