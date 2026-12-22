@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+<title id="title">Nourishing both sides of one person</title>
+<desc id="desc">A single tree is nourished by two root systems. The left roots are connected to food, rest and physical care; the right roots to learning, growth and developing abilities. Both meet in one trunk.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#ecdbbc"/></linearGradient>
+ <linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#ced6ae"/><stop offset="1" stop-color="#718d6a"/></linearGradient>
+ <linearGradient id="wood" x2="1" y2="0"><stop stop-color="#a57748"/><stop offset=".5" stop-color="#d0a16b"/><stop offset="1" stop-color="#9b754f"/></linearGradient>
+</defs>
+<rect x="4" y="4" width="412" height="292" rx="22" fill="url(#paper)" stroke="#cbb18a"/>
+<!-- The single visible organism, arising from both sides. -->
+<g stroke-linecap="round" stroke-linejoin="round">
+ <path d="M203 178q7-47 4-84m-2 32-25-28m27 17 28-31m-28 55 50-34" stroke="#8c694b" stroke-width="9" fill="none"/>
+ <path d="M207 172q-4-19 1-42m0-14-22-17m23 37 41-29" stroke="#c89d69" stroke-width="3" fill="none"/>
+ <path d="M174 112q-35 11-43-17-6-21 15-31-5-17 16-25 18-4 26 10 8-24 32-20 18 2 26 16 22-4 33 11 12 16-2 29 15 24-7 35-18 11-31-1-18 18-42 7-8 5-23-2z" fill="url(#leaf)" stroke="#71876b" stroke-width="1.7"/>
+ <path d="M156 76q23-19 46 1m26-24q16-5 28 8m-12 33q12 10 27 0m-96 15q14 9 28-4" fill="none" stroke="#e8e7bd" stroke-width="1.8" opacity=".8"/>
+ <path d="M193 172q9-23 11-48h9l6 48 14 29h-46z" fill="url(#wood)" stroke="#98704c" stroke-width="1.4"/>
+</g>
+<!-- Shared ground around the integrated trunk. -->
+<path d="M16 196q86-20 154 1 41 8 83-1 86-22 151 4v81H16z" fill="#dac5a4" opacity=".62"/>
+<path d="M16 196q86-20 154 1 41 8 83-1 86-22 151 4" fill="none" stroke="#b49b73" stroke-width="1.3"/>
+<!-- Distinct roots meet at trunk; one does not replace the other. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M208 197C172 225 121 208 79 251M181 213c-42-4-55 14-68 48M153 220l-20 25M120 230l-27 3" stroke="#9b784d" stroke-width="4"/>
+ <path d="M213 198c42 19 94 16 133 51M254 214q33 4 47 47m-15-41 20 20m22 1 24-4" stroke="#899a75" stroke-width="4"/>
+</g>
+<!-- Physical care: meal and rest. -->
+<g transform="translate(32 207)" stroke="#785d43" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+ <ellipse cx="29" cy="24" rx="27" ry="10" fill="#faecd1"/>
+ <path d="M8 24q5 21 21 22 16-1 21-22z" fill="#b78357"/>
+ <ellipse cx="29" cy="24" rx="20" ry="6" fill="#cfa564"/>
+ <path d="M18 20q7-8 14-1m2 2 8-4" stroke="#87946e" stroke-width="2.4" fill="none"/>
+ <path d="M62 8h7v26h34v-9h5v24h-5v-9H68v9h-6z" fill="#a87b57"/>
+ <rect x="69" y="21" width="34" height="12" rx="3" fill="#f3dfba"/>
+ <rect x="70" y="16" width="11" height="8" rx="2" fill="#ead2ad"/>
+</g>
+<!-- Spiritual needs: learning, aiming and practicing a skill. -->
+<g transform="translate(274 207)" stroke="#75593f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M0 8q15-7 30 2 13-10 28-4l3 30q-15-4-31 3-16-7-32-1z" fill="#f8edcf"/>
+ <path d="M30 10v29M6 17l16 2m-15 7 15 1m14-9 17-2m-17 11 15-2" fill="none" stroke="#b09b74" stroke-width="1.3"/>
+ <path d="M72 44V5m0 1 33 9-33 13" stroke="#96774e" fill="#d7b36e"/>
+ <path d="M66 45h29" fill="none"/>
+ <path d="M73 50L99 29l4 4-26 21-7 1z" fill="#ae8060"/>
+ <path d="M99 29l7-4-3 8" fill="#6e8576"/>
+</g>
+<!-- Light reaching the single crown. -->
+<g stroke="#d8b976" stroke-width="1.8" stroke-linecap="round" opacity=".72"><path d="M111 39l11 8m-25 16 14 3m173-27-11 9m21 14 14-4"/><circle cx="210" cy="16" r="2.4" fill="#d8b976"/></g>
+</svg>

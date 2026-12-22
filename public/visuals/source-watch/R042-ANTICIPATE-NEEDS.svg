@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">The alarm and the day's pattern</title><desc id="dsc">An alarm clock rings in front of an open day planner. A quiet trail grows into the ringing bell. Look back through the pages at sleep, meals, time with others and a quiet chair. A magnifier frames the day's pattern instead of blaming the person.</desc>
+<defs>
+ <linearGradient id="bg" x2=".85" y2="1"><stop stop-color="#fff6e2"/><stop offset="1" stop-color="#e4cfa9"/></linearGradient>
+ <linearGradient id="page" x2=".9" y2=".15"><stop stop-color="#ddcbb0"/><stop offset=".18" stop-color="#fff7de"/><stop offset=".87" stop-color="#f3e5c7"/><stop offset="1" stop-color="#dac8a6"/></linearGradient>
+ <linearGradient id="clock" x2=".8" y2="1"><stop stop-color="#ffd69a"/><stop offset=".42" stop-color="#dd9a62"/><stop offset="1" stop-color="#a96447"/></linearGradient>
+ <pattern id="grain" width="15" height="13" patternUnits="userSpaceOnUse"><path d="m1 4 3-.4m5 5 2-.4" fill="none" stroke="#ac8a63" opacity=".15" stroke-width=".65"/></pattern>
+</defs>
+<rect x="3" y="3" width="414" height="294" rx="21" fill="url(#bg)" stroke="#ccae80"/>
+<rect x="4" y="4" width="412" height="292" rx="21" fill="url(#grain)"/>
+<ellipse cx="217" cy="252" rx="175" ry="12" fill="#967853" opacity=".14"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<!-- A book viewed in perspective; the two spreads belong to the same day. -->
+<path d="M44 72Q129 48 191 65q74-38 167-30l27 175q-89-4-163 30Q137 215 62 242z" fill="#6c8576" stroke="#584f41" stroke-width="2"/>
+<path d="M48 64q75-21 142-5 76-37 165-32l27 176q-91-1-163 29-83-23-160 3z" fill="#d7bd94" stroke="#9a805e" stroke-width="1.4"/>
+<path d="M51 59q79-20 139-3l26 167q-73-23-155 5z" fill="url(#page)" stroke="#ac926d"/>
+<path d="M190 56q76-38 162-32l26 171q-89-5-162 28z" fill="url(#page)" stroke="#ac926d"/>
+<path d="M193 61l24 155m-21-155 24 152" stroke="#af9772" fill="none" opacity=".5"/>
+<path d="M214 59q62-26 124-23m-122 32q62-24 124-22M224 122q58-22 124-20M234 185q58-20 122-18" fill="none" stroke="#bea881" stroke-width="1.2"/>
+<!-- Quiet ticks grow into larger sound arcs approaching the ringing clock. -->
+<path d="M71 97c27-26 56-23 77-4 17 15 20 30 18 48" fill="none" stroke="#ba815a" stroke-width="2" stroke-dasharray="2 6"/>
+<g fill="none" stroke="#a9664e"><path d="m79 86-1-6m17 3 1-9m17 10 3-12m16 16 7-15m10 25 12-14" stroke-width="2.6"/><path d="m161 112 15-11" stroke-width="3.5"/></g>
+<!-- On the opposite page, three legible sketches of rhythms: sleep and meals, company and solitude. -->
+<g transform="translate(229,56) rotate(-5)">
+ <path d="M20 0q-9 16 9 22-9 7-19 0T20 0z" fill="#897964" stroke="#796a58"/>
+ <path d="M38 34V16m0 13h54m-53-8h15q4-6 10-6h18q10 0 11 8v11" fill="#a6b096" stroke="#69775e" stroke-width="2.7"/>
+ <path d="m43 17 7-1 2 3-10 1z" fill="#f5ddad"/><path d="m34 6 2-3 2 3-2 2z" fill="#b79558"/>
+</g>
+<g transform="translate(319,76) rotate(-6)" stroke="#8b674c" stroke-width="1.6"><path d="M0 8q15 15 29 0-2 15-14 16T0 8z" fill="#d6a374"/><ellipse cx="14.5" cy="8" rx="14.5" ry="4.5" fill="#efd19b"/><path d="M8 7q4-5 9 0m3-1 8-9" fill="none"/></g>
+<g transform="translate(232,121) rotate(-5)" stroke="#77684e">
+ <path d="M1 38q27-6 50-1m-46 5 44-1" fill="none" stroke="#b7a27b"/>
+ <circle cx="13" cy="12" r="6.5" fill="#d4ae84"/><circle cx="38" cy="9" r="7" fill="#b68c6c"/>
+ <path d="M3 33q0-14 10-14t12 14m3-1q0-14 11-15t13 14" fill="#95a896" stroke-width="1.4"/>
+ <path d="M78 26v-14q0-4 5-4h13q4 0 3 5l-3 14m-19 3h23m-17 0-2 10m15-10 3 9" fill="#c3a47a" stroke-width="2"/>
+</g>
+<!-- A lens on the notebook: a second look, not an answer or diagnostic. -->
+<g id="reread" transform="translate(308,195) rotate(-12)">
+ <path d="m24 19 38 32q5 5 1 10-5 5-10 0L18 24" fill="#997351" stroke="#70523c" stroke-width="2"/>
+ <path d="m22 24 10 8 6-7-10-8" fill="#cfb78a" stroke="#867355"/>
+ <circle r="33" fill="#e3ddba" stroke="#6e7866" stroke-width="3"/><circle r="28.5" fill="#f1ebd5" stroke="#9b9879" stroke-width="1.4"/>
+ <path d="M-21-5q15-3 34 0m-33 12q18-4 34 0" fill="none" stroke="#bcb398" stroke-width="2"/>
+ <path d="M-13-20q7-5 17-3" stroke="#fffaf0" fill="none" stroke-width="3"/>
+ <path d="M-4-13q17-5 15 6-1 5-8 9-4 2-4 7" fill="none" stroke="#758a77" stroke-width="3"/><circle cx="-1" cy="15" r="1.9" fill="#758a77"/>
+</g>
+<!-- Clock in front, warm copper and cream. No heart trace or clinical gauge. -->
+<g transform="translate(117,169) rotate(-9)" stroke="#78573e">
+ <path d="m-27 39-10 14 6 2 15-11m36-2 12 13 7-2-11-17" fill="#ab805a" stroke-width="2"/>
+ <path d="m-29-40 8 11m40-10 9-10" fill="none" stroke-width="3.5"/>
+ <path d="M-44-34q-3-19 16-23 10-1 15 8zM13-49q7-15 22-8 9 5 11 21z" fill="url(#clock)" stroke-width="2"/>
+ <path d="M-8-46q1-14 10-13 9 0 8 14" fill="none" stroke="#806647" stroke-width="2.5"/>
+ <circle r="45" fill="url(#clock)" stroke-width="2.6"/><circle r="37" fill="#fff2ce" stroke="#a0754d" stroke-width="2"/>
+ <path d="M0-30v4m26 11-4 2m4 27-4-2M0 30v-4m-26-11 4-2m-5-27 4 2" fill="none" stroke="#997f57" stroke-width="2"/>
+ <path d="M0-22V0l15 4" fill="none" stroke="#675d49" stroke-width="3.2"/><circle r="3" fill="#866e48"/>
+ <path d="M-52-35q-4-10-1-18m-6 21q-6-14-1-25m108 7q8 5 11 14m-9-23q13 5 18 18" fill="none" stroke="#bc7856" stroke-width="2.8"/>
+</g>
+<!-- Return gesture: turn attention from the alarm back to the journal. -->
+<path d="M157 223q30 35 73 21 20-7 37-20m-14 2 15-3-5 13" fill="none" stroke="#6c8978" stroke-width="3.4"/>
+</g></svg>

@@ -7,11 +7,11 @@ import {geminiCourseDiagrams} from '../src/data/gemini-course-assets.js';
 const source='EMU-L26-R042';
 test('R042 removes only the inaccurate chapter and adds the original-clock A09 §6 diagram',()=>{
   const rows=sourceIntervals(source,new Map());
-  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],
+  assert.deepEqual(rows.map(x=>[x.start,x.end,x.lesson,x.ordinal]),[[163.9,213.9,'A08',3],[351.35,457.39,'A15',undefined],[569.2,642.4,'A08',undefined],[895.92,961.02,'A15',undefined],[1089.48,1194.74,'A15',undefined],[1258.64,1315.09,'A08',undefined],[1343.78,1384.98,'A16',undefined],
     [1429.50,1470.67,'A16',undefined],[1499.13,1550.39,'A09',6],[1580.3,1600.56,'A09',7],
     [1699.75,1769.65,'A09',7],
     [1793.69,1843.37,'A09',undefined],
-    [1896.48,1927.59,'A09',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6]]);
+    [1896.48,1927.59,'A09',undefined],[1981.11,2030.38,'A09',undefined],[2087.26,2130.02,'A09',undefined],[2130.02,2169.77,'A09',undefined],[2169.77,2198.26,'A09',6],[2337.47,2367.41,'A09',undefined]]);
   assert.equal(intervalAt(rows,340),null);
   assert.equal(intervalAt(rows,2198.26),null);
   const row=intervalAt(rows,2180);

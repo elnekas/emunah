@@ -1,0 +1,20 @@
+{
+  "status": "local-candidate",
+  "source": "EMU-L26-R042",
+  "range": [2337.47,2367.41],
+  "clock": "original",
+  "id": "R042-REPEATED-HUNGER-233747",
+  "relatedLesson": "A09",
+  "relatedSection": 6,
+  "placement": "repeated class application; not an exact section clip",
+  "asset": "/visuals/gemini/A09-S06-D01.svg",
+  "titles": {"en":"Hunger and nourishment are two different questions","es":"El hambre y la nutrición son dos preguntas distintas"},
+  "cues":[
+    {"time":2338.23,"label":"hunger_signal","en":"The body notices the prospect of something tasty.","es":"El cuerpo percibe la posibilidad de comer algo sabroso."},
+    {"time":2342.85,"label":"junction","en":"In this example the taste is a familiar clue, not the need itself.","es":"En este ejemplo el sabor es una pista familiar, no la necesidad en sí."},
+    {"time":2355.77,"label":"hunger_signal","en":"Hunger can fade after eating.","es":"El hambre puede desaparecer después de comer."},
+    {"time":2364.51,"label":"junction","en":"Not feeling hungry is different from knowing the underlying need was met.","es":"Dejar de sentir hambre no es lo mismo que saber que se atendió la necesidad de fondo."}
+  ],
+  "inactiveCanonicalLabel":"directed_response",
+  "notes":"Keep the same illustration throughout; use an external caption per active cue so repeated hits on a canonical target can have distinct explanations. This passage does not propose a specific response. No oral citation, food advice, or new source excerpt."
+}
