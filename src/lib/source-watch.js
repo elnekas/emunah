@@ -1,3 +1,4 @@
+import { refineR042NeedLookback } from '../data/recording-r042-need-lookback.mjs';
 import { refineR042LateApplications } from '../data/recording-r042-late-applications.mjs';
 import { refineR042CareApplications } from '../data/recording-r042-care-applications.js';
 import { refineR045Reality } from '../data/recording-r045-reality.js';
@@ -97,7 +98,7 @@ export function sourceIntervals(sourceKey, lessons) {
     ...row, scene:{...row.scene, clip:{duration_seconds:row.end-row.start}},
   }));
   const aligned = refineR041Independence(sourceKey, refineR059SpaceTime(sourceKey, refineR059Awareness(sourceKey, intervals)));
-  return refineR042LateApplications(sourceKey, refineR042CareApplications(sourceKey, refineR045Reality(sourceKey, refineR042Hunger(sourceKey, aligned))));
+  return refineR042NeedLookback(sourceKey, refineR042LateApplications(sourceKey, refineR042CareApplications(sourceKey, refineR045Reality(sourceKey, refineR042Hunger(sourceKey, aligned)))));
 }
 
 export function classOverviewScene(sourceKey,title,intervals,lessonLinks,lessons,language) {
