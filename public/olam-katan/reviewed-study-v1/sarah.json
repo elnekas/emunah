@@ -1,0 +1,1188 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "sara-f703503d4401be4934c566",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 12:5:1",
+      "canonicalRef": "Rashi on Genesis 12:5:1",
+      "verseRef": "Genesis 12:5",
+      "episodeKey": "genesis-12-5",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.12.5.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אשר עשו בחרן. שֶׁהִכְנִיסָן תַּחַת כַּנְפֵי הַשְּׁכִינָה; אַבְרָהָם מְגַיֵּר אֶת הָאֲנָשִׁים וְשָׂרָה מְגַיֶּרֶת הַנָּשִׁים, וּמַעֲלֶה עֲלֵיהֶם הַכָּתוּב כְּאִלּוּ עֲשָׂאוּם; וּפְשׁוּטוֹ שֶׁל מִקְרָא עֲבָדִים וּשְׁפָחוֹת שֶׁקָּנוּ לָהֶם, כְּמוֹ עָשָׂה אֵת כָּל הַכָּבֹד הַזֶּה (שם ל\"א), וְיִשְׂרָאֵל עֹשֶׂה חָיִל (במדבר כד יח), לְשׁוֹן קוֹנֶה וְכוֹנֵס:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads Avram bringing men and Sarai women under the Divine presence; he also gives the plain reading of an acquired household.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; distinguish derash and peshat, not firsthand conversion conversations.",
+      "keywords": [
+        "Rashi",
+        "Genesis 12:5",
+        "Rashi",
+        "reads",
+        "Avram",
+        "bringing",
+        "men",
+        "and",
+        "Sarai",
+        "women"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-e7b6ff00201b81c50eff",
+        "textSha256": "b84796ebd1ea1b7ae71b150c858ca0669554a19010313112e42369be53150976",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 12:5",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-268effeb83d4ee4584b5fa",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 12:5:2",
+      "canonicalRef": "Sforno on Genesis 12:5:2",
+      "verseRef": "Genesis 12:5",
+      "episodeKey": "genesis-12-5",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.12.5.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיָּבוֹא אַרְצָה כְּנָעַן. לֹא כְּעִנְיַן יְצִיאַת תֶּרַח לָלֶכֶת אַרְצָה כְּנַעַן, שֶׁלֹּא בָּא אֶלָּא עַד חָרָן.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Unlike Terach, whose trip ended in Haran, this household reached Canaan.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; narrative contrast, not Sarai’s interior motive.",
+      "keywords": [
+        "Sforno",
+        "Genesis 12:5",
+        "Unlike",
+        "Terach,",
+        "whose",
+        "trip",
+        "ended",
+        "in",
+        "Haran,",
+        "this"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-a67938d0428fa733ef94",
+        "textSha256": "b6f9704b77607e52b27f04fea4b8bfdf0cbad6bf7c841dd657da3c72ef69bea7",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 12:5",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-e20a862302122c249d6cbc",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 16:3:1",
+      "canonicalRef": "Rashi on Genesis 16:3:1",
+      "verseRef": "Genesis 16:3",
+      "episodeKey": "genesis-16-3",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.16.3.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותקח שרי. לְקָחַתָּהּ בִּדְבָרִים, אַשְׁרַיִךְ שֶׁזָּכִית לִדָּבֵק בְּגוּף קָדוֹשׁ כָּזֶה (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Following Bereishit Rabbah, Rashi takes 'she took' to mean Sarai persuaded Hagar with words about joining Avram.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; not verbatim Torah dialogue or evidence of free consent.",
+      "keywords": [
+        "Rashi",
+        "Genesis 16:3",
+        "Following",
+        "Bereishit",
+        "Rabbah,",
+        "Rashi",
+        "takes",
+        "'she",
+        "took'",
+        "to"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-346641b87debc42860d7",
+        "textSha256": "4fde4aea934dc8991fd6255dc265759bae18ea6d0de0af8a7740fb1f303b433b",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 16:3",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-ea3021ee818c445ad5c590",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 16:5:1",
+      "canonicalRef": "Rashi on Genesis 16:5:1",
+      "verseRef": "Genesis 16:5",
+      "episodeKey": "genesis-16-5",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.16.5.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "חמסי עליך. חָמָס הֶעָשׂוּי לִי, עָלֶיךָ אֲנִי מֵטִיל הָעֹנֶשׁ; כְּשֶׁהִתְפַּלַּלְתָּ לְהַקָּבָּ\"ה מַה תִּתֶּן לִי וְאָנֹכִי הוֹלֵךְ עֲרִירִי, לֹא הִתְפַּלַּלְתָּ אֶלָּא עָלֶיךָ, וְהָיָה לְךָ לְהִתְפַּלֵּל עַל שְׁנֵינוּ, וְהָיִיתִי אֲנִי נִפְקֶדֶת עִמְּךָ, וְעוֹד דְּבָרֶיךָ אַתָּה חוֹמֵס מִמֶּנִי, שֶׁאַתָּה שׁוֹמֵעַ בִּזְיוֹנִי וְשׁוֹתֵק (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the complaint both as a reproach about Avram’s earlier prayer and about his silence while Sarai was demeaned.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; attributed midrash, no access to private prayer or undocumented speech.",
+      "keywords": [
+        "Rashi",
+        "Genesis 16:5",
+        "Rashi",
+        "reads",
+        "the",
+        "complaint",
+        "both",
+        "as",
+        "a",
+        "reproach"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-cd4c052b42124fc0e3bb",
+        "textSha256": "722fae0b1abb17d5dffd36da56bc7331a73acecfe3790490b110f99f1eab53d4",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 16:5",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-6467ce46b6408a9b653193",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 16:5:1",
+      "canonicalRef": "Sforno on Genesis 16:5:1",
+      "verseRef": "Genesis 16:5",
+      "episodeKey": "genesis-16-5",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.16.5.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "חֲמָסִי עָלֶיךָ. שֶׁהָיָה עָלֶיךָ לִגְעוֹר בָּהּ אַחֲרֵי שֶׁהִיא אִשְׁתְּךָ, מְקִלָּה אוֹתִי מִפְּנֵי שֶׁנִּתְעַבְּרָה מִמְּךָ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno reads Sarai as holding Avram responsible for not rebuking Hagar’s contempt now that she is also his wife.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; commentator’s construction, not a license to mistreat anyone.",
+      "keywords": [
+        "Sforno",
+        "Genesis 16:5",
+        "Sforno",
+        "reads",
+        "Sarai",
+        "as",
+        "holding",
+        "Avram",
+        "responsible",
+        "for"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-937dffc51be74c97ca07",
+        "textSha256": "b390968049094d20c0d79b0fb178c8d015f486f14e96957957665a04bc2af15f",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 16:5",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-7fcd394354f26dfa858325",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 16:6:1",
+      "canonicalRef": "Haamek Davar on Genesis 16:6:1",
+      "verseRef": "Genesis 16:6",
+      "episodeKey": "genesis-16-6",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.16.6.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "הנה שפחתך בידך. אני איני יכול לעשות לה כלום שהרי אשתי היא אבל את שפחתך היא :",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv reads Avram as distinguishing his relationship to Hagar as his wife from her status in Sarai’s household.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; reconstructed speech/historical hierarchy, not exact dialogue or present guidance.",
+      "keywords": [
+        "Netziv",
+        "Genesis 16:6",
+        "Netziv",
+        "reads",
+        "Avram",
+        "as",
+        "distinguishing",
+        "his",
+        "relationship",
+        "to"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-12757971dcb0de640233",
+        "textSha256": "f99424b3804873b199547e3cc90fc8405ca8c05cac920e5621418d726d4738c5",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 16:6",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-be3507cac2ca0714ceb23f",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 16:6:1",
+      "canonicalRef": "Rashi on Genesis 16:6:1",
+      "verseRef": "Genesis 16:6",
+      "episodeKey": "genesis-16-6",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.16.6.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותענה שׁרי. הָיְתָה מְשַׁעְבֶּדֶת בָּהּ בְּקֹשִׁי (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Following Bereishit Rabbah, Rashi understands the harsh treatment as imposing difficult labor on Hagar.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; no invented specifics or personal confession.",
+      "keywords": [
+        "Rashi",
+        "Genesis 16:6",
+        "Following",
+        "Bereishit",
+        "Rabbah,",
+        "Rashi",
+        "understands",
+        "the",
+        "harsh",
+        "treatment"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-f6b7ad5b5d0264f65781",
+        "textSha256": "8ee7586e6b620e30977ce13a98016d5b588bddbd270cb57df823c2b1e2e99bea",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 16:6",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-9882ee917dde4e33b722bc",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        3
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 17:15:1",
+      "canonicalRef": "Rashi on Genesis 17:15:1",
+      "verseRef": "Genesis 17:15",
+      "episodeKey": "genesis-17-15",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.17.15.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "לא תקרא את שמה שרי. דְּמַשְׁמַע שָׂרַי, לִי וְלֹא לְאַחֵרִים, כי שרה סְתָם שְׁמָהּ, שֶׁתְּהֵא שָׂרָה עַל כֹּל (ברכות י\"ג):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads Sarai as ‘my princess’ and Sarah as princess without that restriction.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; Hashem addresses Avraham, not Sarah; not proof she knew then.",
+      "keywords": [
+        "Rashi",
+        "Genesis 17:15",
+        "Rashi",
+        "reads",
+        "Sarai",
+        "as",
+        "‘my",
+        "princess’",
+        "and",
+        "Sarah"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-6ec0fbb5e5facaec95f1",
+        "textSha256": "b8ae75955834c209bc86e658bd9d512540000746ea3cf1922f0ef42106811b48",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 17:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "avraham"
+    },
+    {
+      "id": "sara-6f40359202962ef970dafa",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 18:9:1",
+      "canonicalRef": "Sforno on Genesis 18:9:1",
+      "verseRef": "Genesis 18:9",
+      "episodeKey": "genesis-18-9",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.18.9.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אַיֵּה שָׂרָה. כִּי כַּוָּנַת הַשְּׁלִיחוּת הָיְתָה לְבַשֵּׂר אֶת שָׂרָה שֶׁתִּשְׂמַח וְתוֹדֶה, כְּדֵי שֶׁיִּהְיֶה הָעִבּוּר יוֹתֵר שָׁלֵם, כִּי אַבְרָהָם כְּבָר נִתְבַּשֵּׂר מֵאֵת הָאֵל יִתְעַלֶּה, וְשָׁאֲלוּ עַל שָׂרָה עַל יְדֵי אַבְרָהָם כְּדִבְרֵיהֶם זִכְרוֹנָם לִבְרָכָה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno understands the inquiry as preparing to tell Sarah the news so she can rejoice and give thanks; Avraham had already been told.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; intended response, not actual reported emotion or medical advice; gate at 18:10.",
+      "keywords": [
+        "Sforno",
+        "Genesis 18:9",
+        "Sforno",
+        "understands",
+        "the",
+        "inquiry",
+        "as",
+        "preparing",
+        "to",
+        "tell"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-a9c1c2ef5a3a25e3035e",
+        "textSha256": "0ee0b7fca71f5ad8d5d37f93271f22867974a22ebaedb4c51ebefd99cb6e850f",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 18:10",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-a23419e9d43442d0613c43",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 18:10:2",
+      "canonicalRef": "Sforno on Genesis 18:10:2",
+      "verseRef": "Genesis 18:10",
+      "episodeKey": "genesis-18-10",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.18.10.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהוּא אַחֲרָיו. הַפֶּתַח שֶׁהָיְתָה שָׁם שָׂרָה הַשּׁוֹמַעַת הָיָה אַחֲרֵי הַמַּלְאָךְ הַמְדַבֵּר, לְפִיכָךְ לֹא דִּבֵּר עִמָּהּ לְנוֹכַח כְּמוֹ שֶׁעָשָׂה אֱלִישָׁע.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The entrance where Sarah listened was behind the messenger, explaining why he did not address her face-to-face.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; she hears the promise; not evidence she saw or recognized him.",
+      "keywords": [
+        "Sforno",
+        "Genesis 18:10",
+        "The",
+        "entrance",
+        "where",
+        "Sarah",
+        "listened",
+        "was",
+        "behind",
+        "the"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-b6f1ac9fe2ad2aa3432d",
+        "textSha256": "ff10aeb8a390ddb422faad7e6f579fa88089352a1f650a27a9972311ccb17864",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 18:10",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-5f21ce0832c5e7f5524195",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 18:10:1",
+      "canonicalRef": "Haamek Davar on Genesis 18:10:1",
+      "verseRef": "Genesis 18:10",
+      "episodeKey": "genesis-18-10",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.18.10.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שוב אשוב וגו׳. בלי ספק ששרה כבר ידעה מכל המאמר של הקב״ה עם אברהם שהיא ראתה כל אשר הוא עושה במצות מילה וגם שמעה שנוי שמות אברהם ושרה. ובע״כ הגיד לה דבר ה׳ ולא בא המלאך אלא לצמצם את השעה יותר. כי מאמר ה׳ בשנה האחרת. לא נתבאר איזה אחרת ואולי עוד איזה שנים. אבל המלאך אמר כעת חיה דמשמעו כשתגיע בראשונה אותו שעה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv infers Avraham had already told Sarah and the visitor made the timing precise.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; no biblical statement she was told; contrast with Ramban 18:15:1, delayed until 18:15.",
+      "keywords": [
+        "Netziv",
+        "Genesis 18:10",
+        "Netziv",
+        "infers",
+        "Avraham",
+        "had",
+        "already",
+        "told",
+        "Sarah",
+        "and"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-00a55eef20b713daa74b",
+        "textSha256": "8f08c187eb0be4aa32ed9fb3978d499bbc8a0cce113a31cd0d18ff7b705974a9",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 18:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "alternativeTo": [
+        "Ramban on Genesis 18:15:1"
+      ]
+    },
+    {
+      "id": "sara-2f14cd373097e289478f0c",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 18:13:2",
+      "canonicalRef": "Rashi on Genesis 18:13:2",
+      "verseRef": "Genesis 18:13",
+      "episodeKey": "genesis-18-13",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.18.13.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ואני זקנתי שִׁנָּה הַכָּתוּב מִפְּנֵי הַשָּׁלוֹם, שֶׁהֲרֵי הִיא אָמְרָה וַאדֹנִי זָקֵן:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the altered report of whose age Sarah mentioned as preserving peace.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; Hashem addresses Avraham; Sarah is not documented hearing the report or a subsequent reconciliation.",
+      "keywords": [
+        "Rashi",
+        "Genesis 18:13",
+        "Rashi",
+        "reads",
+        "the",
+        "altered",
+        "report",
+        "of",
+        "whose",
+        "age"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-7be29eb858bfedbee64a",
+        "textSha256": "7bb81a30abe277005dec977dc66c36a6eaf937dfdd68050e120e9971c94cb6d4",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 18:13",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "avraham"
+    },
+    {
+      "id": "sara-fa6f685f26344f79987b0e",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 18:15:1",
+      "canonicalRef": "Rashi on Genesis 18:15:1",
+      "verseRef": "Genesis 18:15",
+      "episodeKey": "genesis-18-15",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.18.15.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "כי יראה וגו' כי צחקת. הָרִאשׁוֹן מְשַׁמֵּשׁ לְשׁוֹן דְּהָא, שֶׁנּוֹתֵן טַעַם לַדָּבָר וַתְּכַחֵשׁ שָׂרָה – לְפִי שֶׁיָּרְאָה; וְהַשֵּׁנִי מְשַׁמֵּשׁ בִּלְשׁוֹן אֶלָּא, וַיֹּאמֶר לֹא כִדְבָרֵךְ הוּא אֶלָּא צָחַקְתְּ, שֶׁאָמְרוּ רַבּוֹתֵינוּ כִּי מְשַׁמֵּשׁ בְּאַרְבַּע לְשׁוֹנוֹת, אִי, דִּלְמָא, אֶלָּא, דְּהָא:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi distinguishes the first ki, giving fear as reason for Sarah’s denial, from the second, correcting the denial.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; verse records fear but do not invent an object of fear or identify an unstated speaker.",
+      "keywords": [
+        "Rashi",
+        "Genesis 18:15",
+        "Rashi",
+        "distinguishes",
+        "the",
+        "first",
+        "ki,",
+        "giving",
+        "fear",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-a90ab39c2003dca08f16",
+        "textSha256": "a57560c4ddb54cdf64972fb5c554a8f217c68e2f9646ed0a885063ebc0ec859c",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 18:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-ea431e8d65032aed45b3b0",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Genesis 18:15:1",
+      "canonicalRef": "Ramban on Genesis 18:15:1",
+      "verseRef": "Genesis 18:15",
+      "episodeKey": "genesis-18-15",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.18.15.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַתְּכַחֵשׁ שָׂרָה לֵאמֹר אֲנִי תָּמֵהַּ בַּנְּבִיאָה הַצַּדֶּקֶת, אֵיךְ תְּכַחֵשׁ בַּאֲשֶׁר אָמַר הַשֵּׁם לַנָּבִיא, וְגַם לָמָּה לֹא הֶאֱמִינָה לְדִבְרֵי מַלְאֲכֵי אֱלֹהִים. וְהַנִּרְאֶה בְּעֵינַי כִּי הַמַּלְאָכִים הָאֵלֶּה הַנִּרְאִים כַּאֲנָשִׁים בָּאוּ אֶל אַבְרָהָם, וְהוּא בְּחָכְמָתוֹ הִכִּיר בָּהֶם, וּבִשֵּׂר אוֹתוֹ \"שׁוֹב אָשׁוּב אֵלֶיךָ וּלְשָׂרָה בֵן\", וְשָׂרָה שׁוֹמַעַת וְלֹא יָדְעָה כִּי מַלְאֲכֵי עֶלְיוֹן הֵם, כָּעִנְיָן בְּאֵשֶׁת מָנוֹחַ (שופטים יג ו), וְאוּלַי לֹא רָאֲתָה אוֹתָם כְּלָל. וַתִּצְחַק בְּקִרְבָּהּ, לְלַעַג, כְּמוֹ \"יוֹשֵׁב בַּשָּׁמַיִם יִשְׂחָק ה' יִלְעַג לָמוֹ\" (תהלים ב ד), כִּי הַשְּׂחוֹק לְשִׂמְחָה הוּא בַּפֶּה, \"אָז יִמָּלֵא שְׂחוֹק פִּינוּ\" (שם קכו ב), אֲבָל הַשְּׂחֹק בַּלֵּב לֹא יֵאָמֵר בַּשִּׂמְחָה. והקב\"ה הֶאֱשִׁים אוֹתָהּ לְאַבְרָהָם, לָמָּה הָיָה הַדָּבָר נִמְנָע בְּעֵינֶיהָ, וְרָאוּי לָהּ שֶׁתַּאֲמִין אוֹ שֶׁתֹּאמַר \"אָמֵן כֵּן יַעֲשֶׂה ה'\". וְהִנֵּה אַבְרָהָם אָמַר אֵלֶיהָ, לָמָּה צָחַקְתְּ, הֲיִפָּלֵא מֵה' דָּבָר, וְלֹא פֵּרֵשׁ אֵלֶיהָ כִּי הַשֵּׁם גִּלָּה אֵלָיו סוֹדָהּ, וְהִיא מִפְּנֵי יִרְאָתוֹ שֶׁל אַבְרָהָם תְּכַחֵשׁ, כִּי חָשְׁבָה שֶׁאַבְרָהָם בְּהַכָּרַת פָּנֶיהָ יֹאמַר כֵּן, אוֹ מִפְּנֵי שֶׁשָּׁתְקָה וְלֹא נָתְנָה שֶׁבַח וְהוֹדָאָה בַּדָּבָר וְלֹא שָׂמְחָה. וְהוּא אָמַר \"לֹא כִּי צָחָקְתְּ\", אָז הֵבִינָה כִּי בִּנְבוּאָה נֶאֱמַר לוֹ כֵּן, וְשָׁתְקָה וְלֹא עָנְתָה אוֹתוֹ דָּבָר. וְרָאוּי שֶׁנֹּאמַר עוֹד כִּי אַבְרָהָם לֹא גִּלָּה לָהּ הַנֶּאֱמָר לוֹ מִתְּחִלָּה (בראשית י\"ז:י\"ט) \"אֲבָל שָׂרָה אִשְׁתְּךָ יֹלֶדֶת לְךָ בֵּן\", אוּלַי הִמְתִּין עַד שְׁלֹחַ הַשֵּׁם אֵלֶיהָ הַבְּשׂוֹרָה בְּיוֹם מָחָר, כִּי יָדַע \"כִּי לֹא יַעֲשֶׂה ה' אֱלֹהִים דָּבָר כִּי אִם גָּלָה סוֹדוֹ אֶל עֲבָדָיו הַנְּבִיאִים\" (עמוס ג ז), אוֹ מֵרֹב זְרִיזוּתוֹ בַּמִּצְוֹת הָיָה טָרוּד בְּמִילָתוֹ וּמִילַת עַם רַב אֲשֶׁר בְּבֵיתוֹ, וְאַחַר כֵּן בְּחֻלְשָׁתוֹ יָשַׁב לוֹ פֶּתַח הָאֹהֶל, וְהַמַּלְאָכִים בָּאוּ טֶרֶם שֶׁהִגִּיד לָהּ דָּבָר:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban suggests Sarah did not recognize the visitors as angels and Avraham had not yet passed on his earlier announcement.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; competing with Netziv 18:10:1, never combine or turn into her private recollection.",
+      "keywords": [
+        "Ramban",
+        "Genesis 18:15",
+        "Ramban",
+        "suggests",
+        "Sarah",
+        "did",
+        "not",
+        "recognize",
+        "the",
+        "visitors"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-1.json",
+        "sha256": "7b2785b48830c3bb23b97f9bb090481d84e17950aee61fb51759cb0d2a0bf7a1",
+        "id": "work-a8483e6696a99f38c71b",
+        "textSha256": "a9b27b78a95d7e12fd39f5c02e4c1ef778c6d0ec592391edb81a93e8acdb6139",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "earliestVerseRef": "Genesis 18:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "alternativeTo": [
+        "Haamek Davar on Genesis 18:10:1"
+      ]
+    },
+    {
+      "id": "sara-5f2d7b632080ccea69ea89",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 18:15:1",
+      "canonicalRef": "Sforno on Genesis 18:15:1",
+      "verseRef": "Genesis 18:15",
+      "episodeKey": "genesis-18-15",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.18.15.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כִּי יָרֵאָה. לוֹמַר \"חָטָאתִי\", אֲבָל הִרְהֲרָה תְּשׁוּבָה בְּלִבָּהּ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno understands Sarah as fearing to say ‘I sinned’ aloud while contemplating teshuvah inwardly.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; interpretation, not stated confession or reported reconciliation.",
+      "keywords": [
+        "Sforno",
+        "Genesis 18:15",
+        "Sforno",
+        "understands",
+        "Sarah",
+        "as",
+        "fearing",
+        "to",
+        "say",
+        "‘I"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-e3957a1fc299efe21116",
+        "textSha256": "10de679f5ac678a73b4e44bcbce909598e609652299bb0501dad876bd21751d0",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 18:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "sara-b1291408760d218df50b9a",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Kli Yakar",
+      "authorId": "kli-yakar",
+      "ref": "Kli Yakar on Genesis 21:1:1",
+      "canonicalRef": "Kli Yakar on Genesis 21:1:1",
+      "verseRef": "Genesis 21:1",
+      "episodeKey": "genesis-21-1",
+      "url": "https://www.sefaria.org/Kli_Yakar_on_Genesis.21.1.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַה׳ פָּקַד אֶת שָׂרָה כַּאֲשֶׁר אָמָר וַיַּעַשׂ ה׳ לְשָׂרָה כַּאֲשֶׁר דִּבֵּר. יֵשׁ הֶפְרֵשׁ בֵּין לְשׁוֹן פְּקִידָה לִלְשׁוֹן עֲשִׂיָּה, כִּי הַפְּקִידָה אֵינָהּ כִּי אִם זְכִירָה בְּעָלְמָא, וְהָעֲשִׂיָּה הִיא פְּעוּלָּה מַמָּשִׁית, כְּמוֹ שֶׁכָּתוּב ״וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל״ (בראשית יב:ב). וּמַסִּיק בִּבְרֵאשִׁית רַבָּה (לט:יא) שֶׁלְּשׁוֹן דִּבּוּר מוֹרֶה יוֹתֵר חִבָּה מִן לְשׁוֹן אֲמִירָה, לְפִי שֶׁהַדִּבּוּר מוֹרֶה עַל בֵּרוּר הַדְּבָרִים בְּפֵרוּשׁ בַּחֲתִיכַת הַלָּשׁוֹן, וְזֶה מִתְיַחֵס אֶל לְשׁוֹן עֲשִׂיָּה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Kli Yakar contrasts remembering with taking concrete action and reads the second expression of divine speech as showing particular affection.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; commentary on wording, not private divine speech heard by Sarah.",
+      "keywords": [
+        "Kli Yakar",
+        "Genesis 21:1",
+        "Kli",
+        "Yakar",
+        "contrasts",
+        "remembering",
+        "with",
+        "taking",
+        "concrete",
+        "action"
+      ],
+      "origin": {
+        "shard": "sages/kli-yakar/kli-yakar-genesis-1.json",
+        "sha256": "f4327e097f530ea8cf66a3012698d7905caa0d1d0aaa786e82fccf6a02558194",
+        "id": "work-7832b4afe3bbf243604a",
+        "textSha256": "0d4bf5d58c6dd128f824dd67953cec46a6393ee3b7b9eeea3c467d0bc2f9bca4",
+        "editionExportSha256": "8af96c4d2b2b222e3d362b4e8a27afd1c092df12b5c757cb7c6e06339f58c27f"
+      },
+      "earliestVerseRef": "Genesis 21:1",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-dc07ca03a780d612174d85",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 21:1:2",
+      "canonicalRef": "Rashi on Genesis 21:1:2",
+      "verseRef": "Genesis 21:1",
+      "episodeKey": "genesis-21-1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.21.1.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "פקד את שרה כאשר אמר. בְּהֵרָיוֹן:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi glosses the Torah’s statement that Hashem attended to Sarah as referring to conception.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; gate until Genesis 21:2; never claim precise date.",
+      "keywords": [
+        "Rashi",
+        "Genesis 21:1",
+        "Rashi",
+        "glosses",
+        "the",
+        "Torah’s",
+        "statement",
+        "that",
+        "Hashem",
+        "attended"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-d431ba6a73937446c293",
+        "textSha256": "84139d4019f27939a531d6ba3ce401d2debe7b02d1459e65116faf73275d9d65",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 21:2",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-8adeb5dc52a7ff277c35d5",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 21:2:3",
+      "canonicalRef": "Or HaChaim on Genesis 21:2:3",
+      "verseRef": "Genesis 21:2",
+      "episodeKey": "genesis-21-2",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.21.2.3",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אוֹ יִרְמוֹז לִזְקֻנָיו – זִקְנָתוֹ וְזִקְנַת אִשְׁתּוֹ, עַל דֶּרֶךְ אָמְרוֹ ״אַחֲרֵי בְלוֹתִי וְגוֹ׳ וַאדֹנִי זָקֵן״ (בראשית יח:יב).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim offers the possibility that ‘in his old age’ hints at the age of both parents in light of Sarah’s words in Genesis 18.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; one possible reading, not sole meaning of the pronoun.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 21:2",
+        "Or",
+        "HaChaim",
+        "offers",
+        "the",
+        "possibility",
+        "that",
+        "‘in",
+        "his"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-2.json",
+        "sha256": "426419cf8603f32ef906147f9dc21a5906ec985491e698d1a9714fceca9a2ce7",
+        "id": "work-7c7f97862886064d2abc",
+        "textSha256": "fa5edf9a96ae0f888188b9a6687e7935aeea0c03b36a617c2c959eb6a140840b",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 21:2",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-3bd3d229146ea9a6e3e575",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 21:7:1",
+      "canonicalRef": "Rashi on Genesis 21:7:1",
+      "verseRef": "Genesis 21:7",
+      "episodeKey": "genesis-21-7",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.21.7.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "מי מלל לאברהם. לְשׁוֹן שֶׁבַח וַחֲשִׁיבוּת, רְאוּ, מִי הוּא וְכַמָּה הוּא שׁוֹמֵר הַבְטָחָתוֹ הַקָּבָּ\"ה מַבְטִיחַ וְעוֹשֶׂה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads Sarah’s question as praise of Hashem for fulfilling His promise.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; attributed reading of actual speech, separate from Ramban’s interpretation.",
+      "keywords": [
+        "Rashi",
+        "Genesis 21:7",
+        "Rashi",
+        "reads",
+        "Sarah’s",
+        "question",
+        "as",
+        "praise",
+        "of",
+        "Hashem"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-02bea63737d43d12b99f",
+        "textSha256": "f2bccf455ed16cfef24f003d40ca05e9f4d552002edd8a9443677496b0b7ebb4",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 21:7",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-2ee9b07337da52411dd257",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Genesis 21:7:1",
+      "canonicalRef": "Ramban on Genesis 21:7:1",
+      "verseRef": "Genesis 21:7",
+      "episodeKey": "genesis-21-7",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.21.7.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "מִי מִלֵּל לְאַבְרָהָם לְשׁוֹן שֶׁבַח וַחֲשִׁיבוּת הוּא, רְאוּ מִי הוּא וְכַמָּה הוּא גָּדוֹל וְשׁוֹמֵר הַבְטָחָתוֹ וּמַבְטִיחַ וְעֹשֶׂה, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית כ\"א:ז'). וְלֹא מָצִינוּ מִלַּת \"מִי\" בְּעֵרֶךְ כָּזֶה לְמַעֲלָה וְכָבוֹד רַק לְבִזָּיוֹן, \"מִי אֲבִימֶלֶךְ וּמִי שְׁכֶם\" (שופטים ט כח), \"מִי דָוִד וּמִי בֶן יִשָׁי\" (שמואל א כה י). וְהַנָּכוֹן בְּעֵינַי כִּי אָמְרָה \"צְחֹק עָשָׂה לִי אֱלֹהִים כָּל הַשֹּׁמֵעַ יִצְחַק לִי\", לְמַלֹּאת פִּיו בְּרִנָּה וּשְׂחוֹק בַּפֶּלֶא הַנַּעֲשֶׂה לִי, כִּי מִי בְּכָל הַשּׁוֹמְעִים שֶׁאָמַר לְאַבְרָהָם מִתְּחִלָּה תָּנִיק בָּנִים שָׂרָה, אֵין בָּעוֹלָם שֶׁיֹּאמַר אֵלָיו כֵּן אֲפִילּוּ לְנַחֲמוֹ, כִּי לֹא עָלָה זֶה עַל לֵב אִישׁ מֵעוֹלָם. וּלְשׁוֹן אוּנְקְלוֹס (תרגום אונקלוס על בראשית כ\"א:ז') קָרוֹב לָזֶה, \"מַאן מְהֵימָן דַּאֲמַר לְאַבְרָהָם וְקַיֵּם דְּתוֹנֵק בְּנִין שָׂרָה\", כְּלוֹמַר כָּל הַשֹּׁמֵעַ יִצְחַק לִי כִּי אֵין אָדָם שֶׁיִּהְיֶה נֶאֱמָן גַּם בְּעֵינֵי אַבְרָהָם אִם הִגִּיד לוֹ זֶה הַפֶּלֶא:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban cites Rashi but prefers a rhetorical question of wonder: who among the hearers could have imagined Sarah would nurse?",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; distinguish Ramban’s conclusion from the Rashi view he quotes, no invented conversation.",
+      "keywords": [
+        "Ramban",
+        "Genesis 21:7",
+        "Ramban",
+        "cites",
+        "Rashi",
+        "but",
+        "prefers",
+        "a",
+        "rhetorical",
+        "question"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-2.json",
+        "sha256": "cf56c2e45ecabe42e9dc72aeb8e942e7d7bcf328f421ad62b858fa5ed96142c5",
+        "id": "work-32eecf9e6b768c4c0b3a",
+        "textSha256": "82eecefaf6fcd92a073c9b7d55bb83079640fe05d5bdbeae3b5de297a1dd49fb",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "earliestVerseRef": "Genesis 21:7",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-2007d8437737ad4d910af4",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 21:10:2",
+      "canonicalRef": "Haamek Davar on Genesis 21:10:2",
+      "verseRef": "Genesis 21:10",
+      "episodeKey": "genesis-21-10",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.21.10.2",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "כי לא יירש בן האמה וגו׳. גם בל״ז לא יירש. א״כ מהראוי שתפרסם כן בחייך:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv reads the inheritance remark as a request to make the matter known in Avraham’s lifetime.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. display-and-attributed-context; not a universal rule of inheritance or transcript of unspoken intentions.",
+      "keywords": [
+        "Netziv",
+        "Genesis 21:10",
+        "Netziv",
+        "reads",
+        "the",
+        "inheritance",
+        "remark",
+        "as",
+        "a",
+        "request"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-86c85af84b4b41d3f6f7",
+        "textSha256": "8d1f0aef631ff1eb75ab24ee2c648630c0a969b5fcbfb01ba3c76735a6ba3621",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 21:10",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "sara-444d562b6e1f3a3b1eaab7",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 21:12:1",
+      "canonicalRef": "Rashi on Genesis 21:12:1",
+      "verseRef": "Genesis 21:12",
+      "episodeKey": "genesis-21-12",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.21.12.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שמע בקולה. לָמַדְנוּ שֶׁהָיָה אַבְרָהָם טָפֵל לְשָׂרָה בִּנְבִיאוּת:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi derives Sarah’s superiority to Avraham in prophecy from the instruction to heed her.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; verse addresses Avraham only, not assurance received directly by Sarah.",
+      "keywords": [
+        "Rashi",
+        "Genesis 21:12",
+        "Rashi",
+        "derives",
+        "Sarah’s",
+        "superiority",
+        "to",
+        "Avraham",
+        "in",
+        "prophecy"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-e6791fe9a27d3f8e9c91",
+        "textSha256": "94d317b8d2afc15c639938480254c76fa2dbefcd6802ab091ae2755d150ac318",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 21:12",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "avraham"
+    },
+    {
+      "id": "sara-c496734ab3c855dd615e3e",
+      "personaIds": [
+        "sarah"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 21:12:2",
+      "canonicalRef": "Haamek Davar on Genesis 21:12:2",
+      "verseRef": "Genesis 21:12",
+      "episodeKey": "genesis-21-12",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.21.12.2",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שמע בקולה. ולא אמר שמע לקולה שמשמעות שיעשה כדבריה כלשון המקרא לעיל וישמע אברהם לקול שרי אבל בקולה משמעו שידקדק ויתבונן בדבריה. וע׳ מש״כ בס׳ דברים ל׳ ב׳ הכרח לזה הכונה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv contrasts merely doing what was said with considering Sarah’s words closely.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. source-panel-only; grammatical reading of private instruction to Avraham, not heard by Sarah.",
+      "keywords": [
+        "Netziv",
+        "Genesis 21:12",
+        "Netziv",
+        "contrasts",
+        "merely",
+        "doing",
+        "what",
+        "was",
+        "said",
+        "with"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-2d7d4d9d8fc96a8977d1",
+        "textSha256": "a030822e2b562c06c0ab04b0b28cf98c4731ad86cd5e44998c77cc6e68c73dd8",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 21:12",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "avraham"
+    }
+  ]
+}

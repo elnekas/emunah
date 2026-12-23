@@ -7,6 +7,7 @@ import {
   resolveMefaresh,
   DIALOGUE_COPY,
 } from '@/lib/olam-katan-dialogue';
+import {useAuth} from '@/lib/AuthContext';
 import DialogueInvitation from '@/components/olam-katan/DialogueInvitation';
 import DialogueChat from '@/components/olam-katan/DialogueChat';
 import BeitMidrashHall from '@/components/olam-katan/BeitMidrashHall';
@@ -15,8 +16,6 @@ import '@/styles/dialogue-reading.css';
 
 export default function OlamKatanDialogue({ onDismiss }) {
   const [params] = useSearchParams();
-  const navigate = useNavigate();
-
   const initialMode = params.get('mode') === 'beit-midrash' ? 'beit-midrash' : 'character';
   const lang = ['en', 'es', 'he'].includes(params.get('lang')) ? params.get('lang') : 'en';
   const embedded = params.get('embedded') === '1';
@@ -26,6 +25,17 @@ export default function OlamKatanDialogue({ onDismiss }) {
   const actorName = params.get('actorName') || '';
   const mefareshParam = params.get('mefaresh') || '';
   const parshaParam = params.get('parsha') ? Number(params.get('parsha')) : null;
+
+  const identity={initialMode,lang,embedded,inline,archetypeParam,charParam,actorName,mefareshParam,parshaParam};
+  // Member selection is local within one route; navigating to a different person's
+  // URL must start from that person's data before any old shelf can be displayed.
+  return <DialogueRoute key={JSON.stringify(Object.values(identity))} {...identity} onDismiss={onDismiss}/>;
+}
+
+function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charParam,actorName,mefareshParam,parshaParam,onDismiss}){
+  const auth=useAuth();
+  const studyAccountId=auth.authChecked&&!auth.isLoadingAuth&&auth.isAuthenticated&&typeof auth.user?.id==='string'?auth.user.id:null;
+  const navigate = useNavigate();
 
   const [catalog, setCatalog] = useState(null);
   const [loadError, setLoadError] = useState(null);
@@ -132,7 +142,10 @@ export default function OlamKatanDialogue({ onDismiss }) {
 
       {stage === 'chat' && activeFigure && (
         <DialogueChat
-          key={`${initialMode}-${activeFigure.id}-${activeParshaId || 'all'}`}
+          key={JSON.stringify([initialMode,activeFigure.id,activeParshaId,lang,studyAccountId,archetypeParam,charParam,actorName,inline])}
+          studyAccountId={studyAccountId}
+          studyIndividual={initialMode==='character'&&activeFigure.isIndividual===true&&catalog.characters.some(c=>c.id===activeFigure.id&&c.archetypeId===activeFigure.archetypeId)}
+          studyPortions={catalog.parshiyot}
           mode={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
           figure={activeFigure}
           parsha={activeParsha}

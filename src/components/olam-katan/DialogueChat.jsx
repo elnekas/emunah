@@ -19,10 +19,12 @@ import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '
 
 import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
 
+import {useReviewedReading} from './ReviewedStudyHost';
+
 const AGENT_NAME = 'olam_katan_dialogue';
 const EMPTY_SHELF = Object.freeze([]);
 
-export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline = false, onSelectMember, onEnd }) {
+export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline = false, studyAccountId=null, studyIndividual=false, studyPortions=[], onSelectMember, onEnd }) {
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
   const [conversation, setConversation] = useState(null);
   const [messages, setMessages] = useState([]);
@@ -157,6 +159,8 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
   const members = mode === 'character' && Array.isArray(figure.members) && figure.members.length > 1 ? figure.members : [];
 
+  const reading=useReviewedReading({figure,mode,parsha,lang,inline,accountId:studyAccountId,registryIndividual:studyIndividual,portions:studyPortions,ordinaryBusy:awaitingReply});
+  if(reading.studyUI)return reading.studyUI;
   return (
     <div className={`okd-chat-shell${inline ? ' okd-chat-inline' : ''}`}>
       {inline ? (
@@ -246,6 +250,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
           ) : (
             <>
               <p className="okd-grounding-lead">{figure.partOfMe}</p>
+              {reading.browseUI}
               {figure.sources && (
                 <p className="okd-grounding-sources"><strong>Sources:</strong> {figure.sources}</p>
               )}
