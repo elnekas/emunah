@@ -7,6 +7,7 @@ import { explanatoryVisual, explanatoryCues } from '../data/explanatory-visuals.
 import { recordingImportedVisual } from '../data/imported-recording-cues.js';
 import { r041VisualPackage } from '../data/recording-r041.js';
 import { r045VisualPackage,isR045Occurrence } from '../data/recording-r045.js';
+import { r046VisualPackage } from '../data/recording-r046.js';
 import { r061CoreVisual } from '../data/recording-r061.js';
 
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
@@ -14,7 +15,7 @@ const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
-export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>(o.source!=='EMU-L26-R045'||isR045Occurrence(o,item.concept)&&!o.fullClassOnly)&&recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
+export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>o.source!=='EMU-L26-R046'&&(o.source!=='EMU-L26-R045'||isR045Occurrence(o,item.concept)&&!o.fullClassOnly)&&recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
 const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
   items.filter(item=>item.reviewedApplication && item.source).flatMap(item=>[
     [item.source+':'+item.concept, {lesson,ordinal:item.after}],
@@ -103,6 +104,13 @@ export function compileRecordingFilm(recording, lessons) {
   return recording.beats.map(b=>{
     const language=b.language || recording.language;
     const canonical=canonicalFor(b,language,lessons,cache);
+    // R046 reuses two existing applications; never pass them through the R045-only guard.
+    const r046=r046VisualPackage(recording,b,canonical,language);
+    if(r046){
+      const {matched,application,navigationHold,fullClassOnly,approvedTitle,...visual}=r046;
+      return {id:b.id,start:b.start,end:b.end,key:matched?b.lesson:recording.sourceKey,language,type:matched?b.status:'unreviewed',isFilm:true,concept:matched?b.concept:undefined,application,navigationHold,fullClassOnly,
+        scene:{heading:approvedTitle,body:'',...visual,clip:{duration_seconds:b.end-b.start}}};
+    }
     const r045=r045VisualPackage(recording,b,canonical,language);
     if (r045) {
       const {matched,navigationHold,fullClassOnly,approvedTitle,...visual}=r045;
@@ -187,6 +195,6 @@ export function recordingVisualAt(row, seconds) {
 
 export function filmsForLesson(key) {
   return Object.entries(recordingFilms).flatMap(([source,film]) => film.beats
-    .filter(b=>b.status==='mapped'&&b.lesson===key&&!(source==='EMU-L26-R045'&&b.fullClassOnly))
+    .filter(b=>b.status==='mapped'&&b.lesson===key&&source!=='EMU-L26-R046'&&!(source==='EMU-L26-R045'&&b.fullClassOnly))
     .map(b=>({source,start:b.start,end:b.end,concept:b.concept,ordinal:b.ordinal,language:b.language||film.language,heading:b.canonicalHeading,title:b.title})));
 }

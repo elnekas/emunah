@@ -9,10 +9,11 @@ import { hydrateLessonArticles } from '@/lib/lesson-content';
 import { sourceEditPlayback } from '@/data/source-edit-playback';
 import { filterSourceScenesForEdit, resolveSourceEditPlayback } from '@/lib/source-edit-timeline';
 import { originalDurations } from '@/data/source-watch-timing';
-import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys, sourceWatchCoverageLabel } from '@/lib/source-watch';
+import { classOverviewScene, intervalAt, navigationFor, sourceHasTimedVisuals, sourceIntervals, combineReviewedPrefix, sourceLessonKeys, sourceWatchCoverageLabel, isOriginalClockEditorialPreview } from '@/lib/source-watch';
 import { linkedLessons } from '@/data/source-library';
 import { compileRecordingFilm, getRecordingFilm, recordingFilmLessons, recordingVisualAt, validateRecordingFilm } from '@/lib/recording-first';
 import { overlayCourseRows } from '@/lib/study-courses.js';
+import { r046MediaClockMatches } from '@/data/recording-r046.js';
 import '@/components/lesson/lesson-watch.css';
 import './source-watch.css';
 
@@ -52,9 +53,11 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     const original = filmAudit?.ok
       ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough, film.reviewedBeatIds, film.refinedLedgerBeatIds)
       : earlier();
-    const ordered=overlayCourseRows(original,courseRows);
+    // The verified full-class R046 map must not revive legacy hints or allow an unrelated overlay.
+    if(sourceKey==='EMU-L26-R046'&&(!filmAudit?.ok||(duration>0&&!r046MediaClockMatches(duration))||isEdited))return [];
+    const ordered=sourceKey==='EMU-L26-R046'?original:overlayCourseRows(original,courseRows);
     return timeline ? filterSourceScenesForEdit(ordered,timeline) : ordered;
-  }, [sourceKey,lessonMap,film,filmAudit,timeline,courseRows]);
+  }, [sourceKey,lessonMap,film,filmAudit,timeline,courseRows,duration,isEdited]);
   const resolvedFilm = !!filmAudit?.ok;
   const gaps = intervals.filter(row => (row.type === 'ledger-gap' && !row.application) || row.type === 'unreviewed').length;
   const overview = useMemo(() => classOverviewScene(sourceKey,title,intervals,linkedLessons(sourceKey),lessonMap,language), [sourceKey,title,intervals,lessonMap,language]);
@@ -92,7 +95,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
     view:scene.explanatory || scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
-  const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? (['EMU-L26-R041','EMU-L26-R045','EMU-L26-R061'].includes(film?.sourceKey)&&film?.alignmentStatus==='editorial-preview' ? t('APPROXIMATE SCENE','ESCENA APROXIMADA') : t('TIMED SCENE','ESCENA SINCRONIZADA')) : t('CLASS OVERVIEW','MAPA DE LA CLASE');
+  const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? (isOriginalClockEditorialPreview(film) ? t('APPROXIMATE SCENE','ESCENA APROXIMADA') : t('TIMED SCENE','ESCENA SINCRONIZADA')) : t('CLASS OVERVIEW','MAPA DE LA CLASE');
   const seekMedia = value => {
     if (!player.current || !valid || !Number.isFinite(value)) return false;
     const here = Math.min(duration,Math.max(0,value));
@@ -157,7 +160,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
       {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
         onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
-        <header>{['EMU-L26-R041','EMU-L26-R045','EMU-L26-R061'].includes(film?.sourceKey) && film.alignmentStatus==='editorial-preview' ? t('Provisional class map; approximate timings','Mapa provisional de la clase; tiempos aproximados') : resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
+        <header>{isOriginalClockEditorialPreview(film) ? t('Provisional class map; approximate timings','Mapa provisional de la clase; tiempos aproximados') : resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
         {resolvedFilm && gaps>0 && <p className="source-film-status">{t('Proposed additions and passages still under review are labeled below.', 'Las propuestas y los pasajes aún en revisión aparecen marcados.')}</p>}
         <button type="button" className="source-overview-button" aria-pressed={overviewOnly} onClick={() => {setOverviewOnly(v=>!v);setIndexOpen(false);}}>
           {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
@@ -189,6 +192,11 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
             return;
           }
           setDuration(timeline?.editedDuration ?? (Number.isFinite(total) ? total : 0));
+          if(sourceKey==='EMU-L26-R046'&&(isEdited||!r046MediaClockMatches(total))){
+            initialSeek.current=null;
+            setMessage(t('The audio length did not match this class map. Visual timing is unavailable.','La duración del audio no coincide con el mapa. La sincronización visual no está disponible.'));
+            return;
+          }
           if (Number.isFinite(initialSeek.current) && Number.isFinite(total)) {
             const original=initialSeek.current; initialSeek.current=null;
             const value=timeline ? timeline.sourceToEdited(original) : Math.min(total,Math.max(0,original));

@@ -94,7 +94,9 @@ export const recentClasses = [
     "title": "Criterios para elegir estudios, relaciones y compromisos",
     "lessons": [
       "A16",
-      "A17"
+      "A17",
+      "A01",
+      "A09"
     ],
     "exact": []
   },
