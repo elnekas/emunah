@@ -1,0 +1,519 @@
+{
+  "parshaId": 10,
+  "aliyah": 1,
+  "actors": {
+    "pharaoh": {
+      "url": "cbe31de39867-pharaoh.png",
+      "sha256": "cbe31de398670fd18dff200eaa64da8993218eaa9c6c45f7891c012cd87481d0",
+      "width": 195,
+      "height": 300,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 195,
+          "h": 300,
+          "pivot": {
+            "x": 98,
+            "y": 293
+          },
+          "visibleBounds": {
+            "x": 12,
+            "y": 4,
+            "w": 175,
+            "h": 289
+          }
+        }
+      ]
+    },
+    "cupbearer": {
+      "url": "c848ec8aca8a-cupbearer.png",
+      "sha256": "c848ec8aca8ad164621a24e9e1cfeb28787cac68db740ae43d6a0358778b8f7e",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 86,
+            "y": 25,
+            "w": 86,
+            "h": 213
+          }
+        }
+      ]
+    },
+    "memoryCup": {
+      "url": "3bc8c283aef1-memoryCup.png",
+      "sha256": "3bc8c283aef133f8919ab7400e5b434b92ac2f05721fd48bb5a7826687babbdb",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 92,
+            "y": 25,
+            "w": 77,
+            "h": 212
+          }
+        }
+      ]
+    },
+    "baker": {
+      "url": "fa9d33f6a712-baker.png",
+      "sha256": "fa9d33f6a712629acaa6f4a8a6a5050d9c4e98cc8d3dbbe01a84e813f0b25f30",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 80,
+            "y": 25,
+            "w": 97,
+            "h": 211
+          }
+        }
+      ]
+    },
+    "prisonYosef": {
+      "url": "ad54534cf95d-prisonYosef.png",
+      "sha256": "ad54534cf95ded68bf9570dc89d414960283638782d77e2bdb0f8cbdb0685fb9",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 84,
+            "y": 31,
+            "w": 94,
+            "h": 207
+          }
+        }
+      ]
+    },
+    "courtYosef": {
+      "url": "5992a0589dfc-courtYosef.png",
+      "sha256": "5992a0589dfc3f6a2401ee3813919acd1f9f94d540c1fa1c3bb0e85dcae89188",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 84,
+            "y": 28,
+            "w": 94,
+            "h": 209
+          }
+        }
+      ]
+    }
+  },
+  "props": {
+    "healthy": {
+      "url": "aecbc14fa8f7-healthy.webp",
+      "sha256": "aecbc14fa8f76f0e30bc3abe698a494545cad32a21896d0469c46ac226bbbb23",
+      "width": 768,
+      "height": 768,
+      "frames": [
+        {
+          "name": "stand",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 20,
+            "y": 75,
+            "w": 216,
+            "h": 164
+          }
+        },
+        {
+          "name": "head-1",
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 19,
+            "y": 79,
+            "w": 217,
+            "h": 160
+          }
+        },
+        {
+          "name": "head-2",
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 18,
+            "y": 80,
+            "w": 218,
+            "h": 159
+          }
+        },
+        {
+          "name": "head-3",
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 16,
+            "y": 80,
+            "w": 220,
+            "h": 159
+          }
+        },
+        {
+          "name": "head-4",
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 15,
+            "y": 80,
+            "w": 221,
+            "h": 159
+          }
+        },
+        {
+          "name": "head-5",
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 14,
+            "y": 80,
+            "w": 222,
+            "h": 159
+          }
+        },
+        {
+          "name": "head-6",
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 14,
+            "y": 80,
+            "w": 222,
+            "h": 159
+          }
+        }
+      ]
+    },
+    "gaunt": {
+      "url": "3f27303f84e4-gaunt.webp",
+      "sha256": "3f27303f84e4b77da9dc845a34b87e8cdd1597f2f3309418edd74dd055ca9c83",
+      "width": 768,
+      "height": 768,
+      "frames": [
+        {
+          "name": "stand",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 20,
+            "y": 77,
+            "w": 216,
+            "h": 162
+          }
+        },
+        {
+          "name": "head-1",
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 20,
+            "y": 76,
+            "w": 216,
+            "h": 163
+          }
+        },
+        {
+          "name": "head-2",
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 20,
+            "y": 74,
+            "w": 216,
+            "h": 165
+          }
+        },
+        {
+          "name": "head-3",
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 21,
+            "y": 73,
+            "w": 215,
+            "h": 166
+          }
+        },
+        {
+          "name": "head-4",
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 21,
+            "y": 72,
+            "w": 215,
+            "h": 167
+          }
+        },
+        {
+          "name": "head-5",
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 21,
+            "y": 71,
+            "w": 215,
+            "h": 168
+          }
+        },
+        {
+          "name": "head-6",
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 238
+          },
+          "visibleBounds": {
+            "x": 22,
+            "y": 70,
+            "w": 214,
+            "h": 169
+          }
+        }
+      ]
+    },
+    "full": {
+      "url": "8f017257d07f-dream-seven-full-ears-one-stalk.webp",
+      "sha256": "8f017257d07f1eda236aafd3c11aa938f3c91ac0cf5b696042a6ae66c69611a9",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "full-hold",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 236
+          },
+          "visibleBounds": {
+            "x": 16,
+            "y": 44,
+            "w": 229,
+            "h": 193
+          }
+        }
+      ]
+    },
+    "scorched": {
+      "url": "86a5bc1f237d-dream-scorched-ears.webp",
+      "sha256": "86a5bc1f237d9689bf6d160e7256d0b32b96125dfb929bf9ece79caf5ad37833",
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "scorched-hold",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 236
+          },
+          "visibleBounds": {
+            "x": 24,
+            "y": 61,
+            "w": 210,
+            "h": 176
+          }
+        }
+      ]
+    }
+  },
+  "view": "local native",
+  "prison": {
+    "url": "789c95f779de-beitssohar-reference.glb",
+    "sha256": "789c95f779de291f39aab5238a40086fe3c8c7a0986ad1c08bd356383917f75b"
+  },
+  "audio": {
+    "en": {
+      "url": "459353b2b86d-chris-a1.m4a",
+      "sha256": "459353b2b86d5356018ee5b5a943672284a491fb803c11c68074ea858b1b6d89",
+      "duration": 59.28,
+      "beats": [
+        {
+          "id": "river-dream-healthy",
+          "source": "Genesis 41:1\u20134",
+          "caption": "Two years have passed. Pharaoh dreams he is standing by the Nile. Seven healthy cows emerge from the river and graze. Seven gaunt cows follow, standing beside them on the bank. The thin cows devour the healthy ones, and Pharaoh wakes.",
+          "visualStart": 0,
+          "visualEnd": 7.52
+        },
+        {
+          "id": "river-dream-gaunt",
+          "source": "Genesis 41:1\u20134",
+          "caption": "Two years have passed. Pharaoh dreams he is standing by the Nile. Seven healthy cows emerge from the river and graze. Seven gaunt cows follow, standing beside them on the bank. The thin cows devour the healthy ones, and Pharaoh wakes.",
+          "visualStart": 7.52,
+          "visualEnd": 15.22
+        },
+        {
+          "id": "grain-dream",
+          "source": "Genesis 41:5\u20137",
+          "caption": "He sleeps again. In his second dream, seven full, good ears of grain grow on one stalk. Seven thin ears, blasted by the east wind, grow after them and swallow the full ears. Pharaoh wakes a second time.",
+          "visualStart": 15.22,
+          "visualEnd": 29.04
+        },
+        {
+          "id": "unanswered",
+          "source": "Genesis 41:8",
+          "caption": "In the morning he is troubled. He summons Egypt\u2019s magicians and wise men and recounts his dreams, but none can interpret them for him.",
+          "visualStart": 29.04,
+          "visualEnd": 36.93
+        },
+        {
+          "id": "cupbearer-remembers",
+          "source": "Genesis 41:9\u201313",
+          "caption": "The chief cupbearer now recalls his own offenses. In prison he and the chief baker dreamed on the same night. A young Hebrew servant interpreted both dreams, and each interpretation came true. The cupbearer returned to service; the baker was executed.",
+          "visualStart": 36.93,
+          "visualEnd": 52.69
+        },
+        {
+          "id": "summons",
+          "source": "Genesis 41:14",
+          "caption": "Pharaoh sends for Yosef. He is hurried out of prison, shaves and changes his clothes, and comes before Pharaoh.",
+          "visualStart": 52.69,
+          "visualEnd": 59.28
+        }
+      ]
+    }
+  },
+  "nFiles": 12
+}

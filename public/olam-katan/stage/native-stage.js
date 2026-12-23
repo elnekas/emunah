@@ -1,3 +1,5 @@
+import {playback} from './playback.js';
+
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;
 export function relativeNode(origin, other) {
@@ -82,24 +84,39 @@ export function leaveStage(world,done) {
   setTimeout(()=>{world.flightActive=false;done?.()},420);
 }
 
+export function miketzLocalEnabled(url) {
+  return ['localhost','127.0.0.1','[::1]'].includes(url.hostname)
+    && url.searchParams.get('miketzLocal')==='1';
+}
+
 export function connectStage(world) {
-  let story, loading=false;
-  function load(){
-    if(loading || story)return;
-    loading=true;
-    import('./vayeshev.js').then(m=>m.prepare(world)).then(value=>{story=value})
-      .catch(error=>{console.warn('Vayeshev media unavailable',error);loading=false});
+  const player=playback(world);
+  const entries=new Map([
+    [9,{label:'Vayeshev',load:()=>import('./vayeshev.js')}],
+  ]);
+  if(miketzLocalEnabled(new URL(location.href)))entries.set(10,{
+    label:'Miketz local',load:()=>import('./miketz-local/adapter.js'),
+  });
+  function load(entry){
+    if(entry.loading || entry.story)return;
+    entry.loading=true;
+    entry.load().then(m=>m.prepare(world,player)).then(story=>{entry.story=story})
+      .catch(error=>{console.warn(entry.label+' media unavailable',error);entry.loading=false});
   }
   let previous='';
   return {
-    detach(){ story?.detach() },
+    detach(){player.stop();for(const entry of entries.values())entry.story?.detach()},
     frame(){
-      const key=world.viewMode+':'+world.currentParsha.id;
+      const id=world.currentParsha.id, key=world.viewMode+':'+id;
       if(key!==previous){
         previous=key;
-        if(world.viewMode==='olam'||(world.viewMode==='stage'&&[8,9,10].includes(world.currentParsha.id)))load();
+        const neighbor=(pid,delta)=>(pid-1+delta+54)%54+1;
+        for(const [pid,entry] of entries)if(world.viewMode==='olam'||
+          (world.viewMode==='stage'&&[neighbor(pid,-1),pid,neighbor(pid,1)].includes(id)))load(entry);
       }
-      story?.frame()
+      player.beginFrame();
+      for(const entry of entries.values())entry.story?.frame();
+      player.endFrame();
     }
   }
 }
