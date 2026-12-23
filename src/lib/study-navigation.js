@@ -17,10 +17,12 @@ export function withStudyLanguage(href, lang) {
 
 export function activeStudyArea(pathname, search) {
   const view = new URLSearchParams(search).get('view');
+  if (pathname === '/lexicon' || pathname === '/glossary') return 'lexicon';
+  if (pathname === '/emunah') return view === 'sources' ? 'sources' : 'curriculum';
   if (pathname === '/courses' || pathname.startsWith('/courses/')) return 'courses';
   if (pathname.startsWith('/editor')) return 'editor';
   if (pathname.startsWith('/lesson/')) return 'lesson';
-  if (pathname === '/curriculum' || (pathname === '/' && view === 'lessons')) return 'curriculum';
+  if (pathname === '/curriculum' || (pathname === '/' && (view === 'lessons' || view === 'overview'))) return 'curriculum';
   if (pathname === '/' && view === 'sources') return 'sources';
   if (pathname === '/') return 'home';
   return '';

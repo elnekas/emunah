@@ -31,7 +31,7 @@ function Catalogue(){
     <header className="course-heading" data-theme="sky"><div><span className="course-overline">Study · Estudio</span><h1>Courses</h1>
       <p>Three paths through Torah: Emunah, the inner lives of the parshiyot, and the architecture of Jewish time.</p></div></header>
     <div className="course-tiles">
-      <Link className="course-tile" to="/curriculum"><BookOpen aria-hidden="true"/><span>English · Español</span><h2>Emunah</h2><p>The original course and its Source Library.</p><b>Explore Emunah <ArrowRight size={16}/></b></Link>
+      <Link className="course-tile" to="/emunah?view=lessons"><BookOpen aria-hidden="true"/><span>English · Español</span><h2>Emunah</h2><p>The original course and its Source Library.</p><b>Explore Emunah <ArrowRight size={16}/></b></Link>
       {courses.map(c=><Link className="course-tile" key={c.id} data-theme={c.theme} to={coursePath(c.id)}>
         {c.language==='es'?<Compass aria-hidden="true"/>:<CalendarDays aria-hidden="true"/>}
         <span>{c.language==='es'?'Español':'English'} · {c.label}</span><h2>{c.title}</h2><p>{c.subtitle}</p>

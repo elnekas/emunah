@@ -7,6 +7,8 @@ import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
+import StudyPortal from './pages/StudyPortal';
+import TorahLexicon from './pages/TorahLexicon';
 import Courses from './pages/Courses';
 import Curriculum from './pages/Curriculum';
 import Lesson from './pages/Lesson';
@@ -26,6 +28,8 @@ import ResetPassword from '@/pages/ResetPassword';
 import Mfa from '@/pages/Mfa';
 import OlamKatanDialogue from '@/pages/OlamKatanDialogue';
 // Add page imports here
+
+function HomeEntry(){const {search}=useLocation();return new URLSearchParams(search).has('view')?<Home/>:<StudyPortal/>;}
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -60,7 +64,10 @@ const AuthenticatedApp = () => {
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
       <Route path="/mfa" element={<Mfa />} />
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<HomeEntry />} />
+      <Route path="/emunah" element={<Home />} />
+      <Route path="/lexicon" element={<TorahLexicon />} />
+      <Route path="/glossary" element={<TorahLexicon />} />
       <Route path="/curriculum" element={<Curriculum />} />
       <Route path="/courses" element={<Courses />} />
       <Route path="/courses/:courseId" element={<Courses />} />

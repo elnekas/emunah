@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { BookOpen, Compass, House, LibraryBig, Pencil } from 'lucide-react';
+import { BookOpen, BookMarked, Compass, House, LibraryBig, Pencil } from 'lucide-react';
 import { useAuth } from '@/lib/AuthContext';
 import useStudyLink from '@/hooks/useStudyLink';
 import { activeStudyArea, studyLanguage } from '@/lib/study-navigation';
@@ -14,9 +14,10 @@ export default function Topbar({forcedLanguage} = {}) {
   const active = activeStudyArea(pathname, search);
   const items = [
     { key: 'home', to: '/', title: he ? 'בית' : es ? 'Inicio' : 'Home', icon: House },
-    { key: 'curriculum', to: '/curriculum', title: he ? 'שיעורים' : es ? 'Lecciones' : 'Lessons', icon: BookOpen },
+    { key: 'curriculum', to: '/emunah?view=lessons', title: he ? 'אמונה' : es ? 'Emuná' : 'Emunah', icon: BookOpen },
     { key: 'courses', to: '/courses', title: he ? 'קורסים' : es ? 'Cursos' : 'Courses', icon: Compass },
-    { key: 'sources', to: '/?view=sources', title: he ? 'ספריית המקורות' : es ? 'Biblioteca' : 'Source Library', icon: LibraryBig },
+    { key: 'sources', to: '/?view=sources', title: he ? 'ספריית המקורות' : es ? 'Biblioteca' : 'Library', icon: LibraryBig },
+    { key: 'lexicon', to: '/lexicon', title: he ? 'מילון' : es ? 'Léxico' : 'Lexicon', icon: BookMarked },
   ];
   const skipToContent = event => {
     const target = document.querySelector('#study-main,main,[role="main"]');

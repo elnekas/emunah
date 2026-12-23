@@ -17,7 +17,7 @@ export default function Home() {
   const activeTab = view === 'sources' || view === 'lessons' ? view : 'overview';
   const setActiveTab = tab => {
     const lang = params.get('lang');
-    setParams({ ...(lang === 'es' || lang === 'both' ? { lang } : {}), ...(tab === 'overview' ? {} : { view: tab }) });
+    setParams({ ...(lang === 'es' || lang === 'both' ? { lang } : {}), view: tab });
   };
   const [lessons, setLessons] = useState([]);
   const [course, setCourse] = useState(null);
