@@ -32,6 +32,7 @@ function align(world,node) {
 }
 
 export function fromStage(world,id,done) {
+  world.bereshitRehearsal?.beforeNativeChange('fromStage');
   if(world.flightActive)return;
   const a=world.cosmosNodes[world.currentParsha.id-1], b=world.cosmosNodes[id-1];
   if(a===b || matchMedia('(prefers-reduced-motion: reduce)').matches)return done();
@@ -59,6 +60,7 @@ export function fromStage(world,id,done) {
 }
 
 export function land(world) {
+  world.bereshitRehearsal?.beforeNativeChange('land');
   world.cameraTarget.copy(world.desiredCameraTarget);
   world.orbitAngle=world.targetOrbitAngle;
   world.orbitElevation=world.targetOrbitElevation;
@@ -66,6 +68,7 @@ export function land(world) {
 }
 
 export function aim(world,node) {
+  world.bereshitRehearsal?.beforeNativeChange('aim');
   const {y,size}=framing(node);
   world.targetZoom=stageZoom/size;
   world.desiredCameraTarget.set(node.x,y,node.z);
@@ -75,6 +78,7 @@ export function aim(world,node) {
 }
 
 export function leaveStage(world,done) {
+  world.bereshitRehearsal?.beforeNativeChange('leaveStage');
   world.setViewMode('olam',true);
   align(world,world.cosmosNodes[world.currentParsha.id-1]);
   world.setViewMode('olam',true);
@@ -83,6 +87,8 @@ export function leaveStage(world,done) {
 }
 
 export function connectStage(world) {
+  if(world.bereshitHost)new URL(location.href).searchParams.get('nativeRehearsal')==='1'&&
+    import('../bereshit-a4/host/native-host.mjs').then(m=>m.installBereshitHost(world)).catch(error=>console.warn('Private Bereshit rehearsal unavailable',error));
   let story, loading=false;
   function load(){
     if(loading || story)return;

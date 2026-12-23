@@ -1,0 +1,612 @@
+{
+  "state": "private held-pose rehearsal; not timed or installed",
+  "parshaId": 1,
+  "aliyahIndex": 3,
+  "island": "garden-arch",
+  "actors": {
+    "adam_leather": {
+      "width": 384,
+      "height": 384,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 384,
+          "h": 384,
+          "pivot": {
+            "x": 191.5,
+            "y": 356.0
+          },
+          "visibleBounds": {
+            "x": 120,
+            "y": 11,
+            "w": 141,
+            "h": 345
+          }
+        }
+      ],
+      "sha256": "99ef46d9f18183672adc38da53b0901c6c171a48356cd45a1f4c82b1344ebde9",
+      "url": "assets/adam_leather.png"
+    },
+    "chavah_leather": {
+      "width": 384,
+      "height": 384,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 384,
+          "h": 384,
+          "pivot": {
+            "x": 199.0,
+            "y": 374.0
+          },
+          "visibleBounds": {
+            "x": 125,
+            "y": 11,
+            "w": 163,
+            "h": 363
+          }
+        }
+      ],
+      "sha256": "3323df648a9e6c8ff3c6b3d5fd11d0a306dbe1d758330715e25188ec1abc081f",
+      "url": "assets/chavah_leather.png"
+    },
+    "kayin": {
+      "width": 768,
+      "height": 512,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.54,
+            "y": 237.818
+          },
+          "visibleBounds": {
+            "x": 85,
+            "y": 26,
+            "w": 88,
+            "h": 212
+          },
+          "sourceCell": {
+            "x": 0,
+            "y": 0,
+            "w": 608,
+            "h": 646
+          }
+        },
+        {
+          "name": "offer",
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.091,
+            "y": 237.812
+          },
+          "visibleBounds": {
+            "x": 69,
+            "y": 25,
+            "w": 100,
+            "h": 213
+          },
+          "sourceCell": {
+            "x": 608,
+            "y": 0,
+            "w": 609,
+            "h": 646
+          }
+        },
+        {
+          "name": "gesture",
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.473,
+            "y": 237.812
+          },
+          "visibleBounds": {
+            "x": 59,
+            "y": 25,
+            "w": 115,
+            "h": 213
+          },
+          "sourceCell": {
+            "x": 0,
+            "y": 646,
+            "w": 608,
+            "h": 647
+          }
+        },
+        {
+          "name": "sit",
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.681,
+            "y": 237.814
+          },
+          "visibleBounds": {
+            "x": 72,
+            "y": 54,
+            "w": 111,
+            "h": 184
+          },
+          "sourceCell": {
+            "x": 608,
+            "y": 646,
+            "w": 609,
+            "h": 647
+          }
+        },
+        {
+          "name": "downcast",
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.102,
+            "y": 237.961
+          },
+          "visibleBounds": {
+            "x": 64,
+            "y": 35,
+            "w": 101,
+            "h": 203
+          }
+        },
+        {
+          "name": "tend_soil",
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.009,
+            "y": 237.958
+          },
+          "visibleBounds": {
+            "x": 65,
+            "y": 72,
+            "w": 125,
+            "h": 166
+          }
+        }
+      ],
+      "sha256": "6616c9b83596da35fc82b785b69d2440179de04a2e186950e8b4ff0d5d691ba8",
+      "url": "assets/kayin-held-plus.webp"
+    },
+    "hevel": {
+      "width": 512,
+      "height": 512,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.5,
+            "y": 237.77
+          },
+          "visibleBounds": {
+            "x": 79,
+            "y": 26,
+            "w": 97,
+            "h": 211
+          },
+          "sourceCell": {
+            "x": 0,
+            "y": 444,
+            "w": 444,
+            "h": 443
+          }
+        },
+        {
+          "name": "offer",
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.413,
+            "y": 237.762
+          },
+          "visibleBounds": {
+            "x": 62,
+            "y": 26,
+            "w": 115,
+            "h": 212
+          },
+          "sourceCell": {
+            "x": 444,
+            "y": 444,
+            "w": 443,
+            "h": 443
+          }
+        },
+        {
+          "name": "gesture",
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.304,
+            "y": 237.764
+          },
+          "visibleBounds": {
+            "x": 52,
+            "y": 25,
+            "w": 125,
+            "h": 213
+          },
+          "sourceCell": {
+            "x": 887,
+            "y": 444,
+            "w": 443,
+            "h": 443
+          }
+        },
+        {
+          "name": "sit",
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.812,
+            "y": 237.758
+          },
+          "visibleBounds": {
+            "x": 68,
+            "y": 50,
+            "w": 118,
+            "h": 188
+          },
+          "sourceCell": {
+            "x": 1330,
+            "y": 444,
+            "w": 444,
+            "h": 443
+          }
+        }
+      ],
+      "sha256": "6acec9c9fb43d7ca764e71c65ec4451f55ad506802450d5c689334f78d5f8308",
+      "url": "assets/hevel-held.webp"
+    }
+  },
+  "props": {
+    "ber-field-produce": {
+      "width": 256,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.449,
+            "y": 238.174
+          },
+          "visibleBounds": {
+            "x": 27,
+            "y": 35,
+            "w": 210,
+            "h": 203
+          }
+        }
+      ],
+      "sha256": "21d2aa0857775d0ed103f5d49850f6158e84b81da194b3816232212033a37d2f",
+      "url": "assets/ber-field-produce.webp"
+    },
+    "ber-flock-sheep": {
+      "width": 768,
+      "height": 256,
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128.414,
+            "y": 238.066
+          },
+          "visibleBounds": {
+            "x": 13,
+            "y": 72,
+            "w": 196,
+            "h": 166
+          }
+        },
+        {
+          "name": "graze",
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.652,
+            "y": 238.073
+          },
+          "visibleBounds": {
+            "x": 24,
+            "y": 94,
+            "w": 204,
+            "h": 144
+          }
+        },
+        {
+          "name": "attentive",
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 127.712,
+            "y": 238.059
+          },
+          "visibleBounds": {
+            "x": 27,
+            "y": 58,
+            "w": 182,
+            "h": 180
+          }
+        }
+      ],
+      "sha256": "4b6dcf8ecbe4d54888f381fa02b870f1a8673bc0f8c1f7d171245ba66de90e83",
+      "url": "assets/ber-flock-sheep.webp"
+    }
+  },
+  "shots": [
+    {
+      "id": "B02-parenthood",
+      "beat": "BER-A4-B02",
+      "setting": "outer-earth",
+      "narrationAnchor": "Adam and Chavah become parents",
+      "cast": [
+        {
+          "asset": "adam_leather",
+          "frame": "idle",
+          "x": -2.75,
+          "z": -0.25,
+          "h": 1.78,
+          "face": -1,
+          "y": 0
+        },
+        {
+          "asset": "chavah_leather",
+          "frame": "idle",
+          "x": -1.25,
+          "z": -0.05,
+          "h": 1.75,
+          "face": 1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        -2.0,
+        1.5,
+        -0.15
+      ],
+      "timing": null
+    },
+    {
+      "id": "B02-occupations",
+      "beat": "BER-A4-B02",
+      "setting": "outer-earth",
+      "narrationAnchor": "Kayin works the earth; Hevel tends sheep",
+      "cast": [
+        {
+          "asset": "kayin",
+          "frame": "tend_soil",
+          "x": -2.1,
+          "z": 0.8,
+          "h": 1.75,
+          "face": -1,
+          "y": 0
+        },
+        {
+          "asset": "ber-field-produce",
+          "frame": "idle",
+          "x": -1.25,
+          "z": 1.7,
+          "h": 0.43,
+          "face": 1,
+          "y": 0
+        },
+        {
+          "asset": "hevel",
+          "frame": "idle",
+          "x": 2.1,
+          "z": 0.75,
+          "h": 1.75,
+          "face": 1,
+          "y": 0
+        },
+        {
+          "asset": "ber-flock-sheep",
+          "frame": "graze",
+          "x": 3.44,
+          "z": 2.13,
+          "h": 0.7,
+          "face": 1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        0,
+        1.4,
+        0.9
+      ],
+      "timing": null
+    },
+    {
+      "id": "B02-offerings",
+      "beat": "BER-A4-B02",
+      "setting": "outer-earth",
+      "narrationAnchor": "Both bring offerings",
+      "cast": [
+        {
+          "asset": "kayin",
+          "frame": "offer",
+          "x": -2.1,
+          "z": 0.8,
+          "h": 1.75,
+          "face": -1,
+          "y": 0
+        },
+        {
+          "asset": "ber-field-produce",
+          "frame": "idle",
+          "x": -1.25,
+          "z": 1.7,
+          "h": 0.43,
+          "face": 1,
+          "y": 0
+        },
+        {
+          "asset": "hevel",
+          "frame": "offer",
+          "x": 2.1,
+          "z": 0.75,
+          "h": 1.75,
+          "face": 1,
+          "y": 0
+        },
+        {
+          "asset": "ber-flock-sheep",
+          "frame": "idle",
+          "x": 3.44,
+          "z": 2.13,
+          "h": 0.7,
+          "face": 1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        0,
+        1.4,
+        0.9
+      ],
+      "timing": null
+    },
+    {
+      "id": "B02-downcast",
+      "beat": "BER-A4-B02",
+      "setting": "outer-earth",
+      "narrationAnchor": "His face falls; he is told he can master sin",
+      "cast": [
+        {
+          "asset": "kayin",
+          "frame": "downcast",
+          "x": -2.1,
+          "z": 0.8,
+          "h": 1.75,
+          "face": -1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        -2.1,
+        1.45,
+        0.8
+      ],
+      "timing": null
+    },
+    {
+      "id": "B03-before-cut",
+      "beat": "BER-A4-B03",
+      "setting": "outer-earth",
+      "narrationAnchor": "Out in the field",
+      "cast": [
+        {
+          "asset": "kayin",
+          "frame": "idle",
+          "x": -2.1,
+          "z": 0.8,
+          "h": 1.75,
+          "face": -1,
+          "y": 0
+        },
+        {
+          "asset": "hevel",
+          "frame": "idle",
+          "x": 2.1,
+          "z": 0.75,
+          "h": 1.75,
+          "face": 1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        0,
+        1.4,
+        0.8
+      ],
+      "timing": null
+    },
+    {
+      "id": "B03-cutaway",
+      "beat": "BER-A4-B03",
+      "setting": "outer-earth",
+      "narrationAnchor": "Narration only: no depiction of the fatal act",
+      "cast": [],
+      "focus": [
+        2.1,
+        0.95,
+        0.75
+      ],
+      "timing": null
+    },
+    {
+      "id": "B03-aftermath",
+      "beat": "BER-A4-B03",
+      "setting": "outer-earth",
+      "narrationAnchor": "Hevel absent; Kayin must wander",
+      "cast": [
+        {
+          "asset": "kayin",
+          "frame": "downcast",
+          "x": -2.1,
+          "z": 0.8,
+          "h": 1.75,
+          "face": -1,
+          "y": 0
+        },
+        {
+          "asset": "ber-flock-sheep",
+          "frame": "idle",
+          "x": 3.44,
+          "z": 2.13,
+          "h": 0.7,
+          "face": 1,
+          "y": 0
+        }
+      ],
+      "focus": [
+        0,
+        1.2,
+        0.9
+      ],
+      "timing": null
+    }
+  ]
+}
