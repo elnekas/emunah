@@ -79,7 +79,9 @@ export const recentClasses = [
     "title": "Cómo decidir entre lo posible, lo bueno y lo práctico",
     "lessons": [
       "A16",
-      "A17"
+      "A17",
+      "A01",
+      "A09"
     ],
     "exact": []
   },
@@ -270,7 +272,7 @@ export const recentClasses = [
     "date": "2026-12-07",
     "seconds": 2399,
     "title": "Sinai, prophecy, and moral awareness",
-    "lessons": [],
+    "lessons": ["A01","A04","A09"],
     "exact": []
   }
 ];

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Weigh reasons, then recognize disqualifying constraints</title>
+<desc id="desc">Two conceptual diagrams. On the left, one substantial drawback can outweigh several smaller advantages; the scale conveys relative weight, not measured numerical data. On the right an option with a decisive disqualifying condition stops at a closed gate before reaching a scale.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#f2e8d2"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0c0"/><stop offset="1" stop-color="#d8a64e"/></linearGradient>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a6b62"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="url(#paper)"/>
+<rect x="32" y="32" width="1536" height="936" rx="36" stroke="#dbcfaf" stroke-width="3" fill="none"/>
+<g fill="#fffbf2" stroke="#dbcfaf" stroke-width="4"><rect x="72" y="164" width="708" height="680" rx="44"/><rect x="820" y="164" width="708" height="680" rx="44"/></g>
+<!-- A regular tradeoff: tilted beam, four small benefits versus one weightier cost. -->
+<g stroke-linecap="round" stroke-linejoin="round">
+ <path d="M426 385V742M332 752H520" stroke="#263852" stroke-width="20" fill="none"/>
+ <path d="M176 300L676 466" stroke="#b88b3d" stroke-width="20"/>
+ <circle cx="426" cy="383" r="25" fill="url(#gold)" stroke="#9a7541" stroke-width="7"/>
+ <g stroke="#9a7541" stroke-width="7" fill="none">
+   <path d="M176 300L100 485H252z"/><path d="M676 466L580 666H748z"/>
+ </g>
+ <path d="M92 485H260Q230 541 176 541Q122 541 92 485Z" fill="url(#gold)" stroke="#9a7541" stroke-width="5"/>
+ <path d="M572 666H756Q726 730 666 730Q604 730 572 666Z" fill="url(#gold)" stroke="#9a7541" stroke-width="5"/>
+ <g fill="#d7b168" stroke="#9a7541" stroke-width="4">
+   <circle cx="137" cy="468" r="16"/><circle cx="169" cy="468" r="16"/><circle cx="201" cy="468" r="16"/><circle cx="169" cy="433" r="16"/>
+ </g>
+ <rect x="616" y="584" width="100" height="80" rx="18" fill="#a16b53" stroke="#7f493c" stroke-width="6"/>
+</g>
+<!-- An option with a decisive barrier never moves to the weighing stage. -->
+<g stroke-linecap="round" stroke-linejoin="round">
+ <path d="M918 532H1154" stroke="#3a6b62" stroke-width="12" stroke-dasharray="22 12" marker-end="url(#arrow)" fill="none"/>
+ <rect x="861" y="392" width="190" height="124" rx="18" fill="#f3e6c9" stroke="#9a7541" stroke-width="5"/>
+ <g fill="#d7b168" stroke="#9a7541" stroke-width="4"><circle cx="900" cy="440" r="18"/><circle cx="953" cy="440" r="18"/><circle cx="1006" cy="440" r="18"/><circle cx="927" cy="484" r="18"/><circle cx="979" cy="484" r="18"/></g>
+ <path d="M1164 678V383a65 65 0 0 1 130 0v295" fill="none" stroke="#b88b3d" stroke-width="22"/>
+ <rect x="1164" y="383" width="130" height="298" rx="12" fill="#e2c3ae" stroke="#9d6c55" stroke-width="6"/>
+ <path d="M1177 415L1281 650M1281 415L1177 650" stroke="#9e5747" stroke-width="17"/>
+ <circle cx="1229" cy="321" r="43" fill="#a16b53" stroke="#fffaf0" stroke-width="6"/>
+ <path d="M1208 321H1250" stroke="#fffaf0" stroke-width="12"/>
+ <!-- Neutral waiting scale behind barrier -->
+ <g opacity=".29" stroke="#3e625e" fill="none" stroke-width="9"><path d="M1400 472V697M1360 698H1440M1326 485H1474M1326 485L1298 568H1354ZM1474 485L1446 568H1502Z"/></g>
+</g>
+</svg>
