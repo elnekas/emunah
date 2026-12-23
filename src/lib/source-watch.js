@@ -19,6 +19,8 @@ const exactSourceKey = key => key === 'T14' ? 'T13' : key;
 export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[exactSourceKey(key)]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
 export function sourceWatchCoverageLabel(film, hasTimedVisuals, language) {
   const es=language==='es';
+  if (film?.sourceKey==='EMU-L26-R041' && film.alignmentStatus==='editorial-preview')
+    return es ? 'Mapa provisional de la clase; tiempos aproximados' : 'Provisional class map; approximate timings';
   const reviewed=film?.reviewedThrough;
   if (Number.isFinite(reviewed) && reviewed>0)
     return es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter';

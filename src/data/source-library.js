@@ -23,7 +23,10 @@ export const recentClasses = [
     "title": "El don, el mérito y la cercanía con Hashem",
     "lessons": [
       "A08",
-      "A09"
+      "A09",
+      "A11",
+      "A12",
+      "A15"
     ],
     "exact": []
   },

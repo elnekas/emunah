@@ -92,7 +92,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const cue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
     view:scene.explanatory || scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
-  const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? t('TIMED SCENE','ESCENA SINCRONIZADA') : t('CLASS OVERVIEW','MAPA DE LA CLASE');
+  const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? (film?.sourceKey==='EMU-L26-R041' && film.alignmentStatus==='editorial-preview' ? t('APPROXIMATE SCENE','ESCENA APROXIMADA') : t('TIMED SCENE','ESCENA SINCRONIZADA')) : t('CLASS OVERVIEW','MAPA DE LA CLASE');
   const seekMedia = value => {
     if (!player.current || !valid || !Number.isFinite(value)) return false;
     const here = Math.min(duration,Math.max(0,value));
@@ -156,11 +156,11 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
       </div>
       {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
         onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
-      {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
-        <header>{resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
+      {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={film?.sourceKey==='EMU-L26-R041' && film.alignmentStatus==='editorial-preview' ? t('Approximate scenes','Escenas aproximadas') : t('Timestamped visuals', 'Escenas sincronizadas')}>
+        <header>{film?.sourceKey==='EMU-L26-R041' && film.alignmentStatus==='editorial-preview' ? t('Provisional class map; approximate timings','Mapa provisional de la clase; tiempos aproximados') : resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
         {resolvedFilm && gaps>0 && <p className="source-film-status">{t('Proposed additions and passages still under review are labeled below.', 'Las propuestas y los pasajes aún en revisión aparecen marcados.')}</p>}
         <button type="button" className="source-overview-button" aria-pressed={overviewOnly} onClick={() => {setOverviewOnly(v=>!v);setIndexOpen(false);}}>
-          {overviewOnly ? t('Resume timed visuals','Volver a escenas sincronizadas') : t('Show class overview','Ver mapa de la clase')}
+          {overviewOnly ? (film?.sourceKey==='EMU-L26-R041' && film.alignmentStatus==='editorial-preview' ? t('Resume approximate scenes','Volver a escenas aproximadas') : t('Resume timed visuals','Volver a escenas sincronizadas')) : t('Show class overview','Ver mapa de la clase')}
         </button>
         {!intervals.length && <p>{t('This class has a concept map but no reviewed timing yet.', 'Esta clase tiene un mapa, pero aún no tiene marcas revisadas.')}</p>}
         <ol>{intervals.map((row,i) => { const {start,end,key,type,scene}=row; return <li key={i}>

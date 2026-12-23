@@ -5,6 +5,7 @@ import { buildWatchScenes } from './lesson-watch.js';
 
 import { explanatoryVisual, explanatoryCues } from '../data/explanatory-visuals.js';
 import { recordingImportedVisual } from '../data/imported-recording-cues.js';
+import { r041VisualPackage } from '../data/recording-r041.js';
 
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
@@ -87,6 +88,18 @@ export function compileRecordingFilm(recording, lessons) {
   return recording.beats.map(b=>{
     const language=b.language || recording.language;
     const canonical=canonicalFor(b,language,lessons,cache);
+    // Explicitly scoped R041 visual selection, including intentional art-only scenes.
+    // Failed matches never silently fall back to an unrelated canonical diagram.
+    const r041=r041VisualPackage(recording,b,canonical);
+    if (r041) {
+      const {matched,...visual}=r041;
+      const missing=b.status==='mapped'&&!matched;
+      const type=missing?'unreviewed':b.status;
+      const title=missing?'Correspondencia visual en revisión':b.title;
+      return {id:b.id,start:b.start,end:b.end,key:matched?b.lesson:recording.sourceKey,language,type,isFilm:true,concept:b.concept,application:null,
+        scene:{heading:title,body:'',...visual,note:missing?undefined:b.note,clip:{duration_seconds:b.end-b.start}}};
+    }
+
     const custom=asFigure(b.kind,b.labels,b.columns);
     const mapped=b.status==='mapped'&&canonical;
     const missing=b.status==='mapped'&&!canonical;
