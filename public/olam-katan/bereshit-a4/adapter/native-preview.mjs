@@ -2,6 +2,8 @@
 // navigation, go() measurement, shared camera and render loop. No synthetic click.
 import {loadNativeAssets} from './native-assets.mjs';
 import {createNativePerformanceController} from './reference/performance-qa/native-performance-controller.mjs';
+const usingBoundary=()=>new URL(location.href).searchParams.get('boundary')==='1';
+const captions={en:['Outside Gan Eden','The Tree of Life','The guarded way','The turning flame'],es:['Fuera de Gan Edén','El árbol de la vida','El camino custodiado','La llama que gira'],he:['מחוץ לגן עדן','עץ החיים','הדרך השמורה','להט החרב המתהפכת']};
 const words={
  en:['Previous','Next','Exit','Manual rehearsal'],
  es:['Anterior','Siguiente','Salir','Ensayo manual'],
@@ -15,11 +17,13 @@ function manualBar(step,exit){
  const button=(s,f)=>{const b=doc.createElement('button');b.type='button';b.textContent=s;b.style.cssText='font:inherit;min-height:44px;min-width:44px;cursor:pointer;background:none;border:0;color:inherit;padding:0 8px;';b.addEventListener('click',f);return b};
  const prev=button(w[0],()=>step(-1)),next=button(w[1],()=>step(1)),end=button(w[2],exit);prev.disabled=next.disabled=true;
  bar.append(prev,label,next,end);
+ const caption=usingBoundary()?doc.createElement('div'):null;
+ if(caption){bar.prepend(caption);bar.style.display='grid';bar.style.gridTemplateColumns='auto auto auto auto';bar.style.rowGap='0';caption.style.cssText='grid-column:1/-1;text-align:center;font-size:12px;height:20px;line-height:20px;font-family:inherit';caption.setAttribute('aria-live','polite');caption.setAttribute('dir','auto')}
  const stop=e=>e.stopPropagation();
  for(const ev of ['pointerdown','pointerup','pointermove','click','dblclick','wheel','touchstart','touchend'])bar.addEventListener(ev,stop);
  const keys=e=>{ if(e.key==='Escape'){e.preventDefault();exit()} };
  doc.addEventListener('keydown',keys,true);doc.body.append(bar);
- return {update(i,n,anchor){label.textContent=(i+1)+'/'+n;label.setAttribute('aria-label',w[3]+' '+(i+1)+'/'+n+(anchor?': '+anchor:''));prev.disabled=i===0;next.disabled=i===n-1;prev.style.opacity=prev.disabled?'.4':'1';next.style.opacity=next.disabled?'.4':'1';},
+ return {update(i,n,anchor){if(caption){caption.textContent=(captions[lang]||captions.en)[i]||String(anchor||'').replace(/^Genesis/,lang==='he'?'בראשית':lang==='es'?'Génesis':'Genesis');}label.textContent=(i+1)+'/'+n;label.setAttribute('aria-label',w[3]+' '+(i+1)+'/'+n+(anchor?': '+anchor:''));prev.disabled=i===0;next.disabled=i===n-1;prev.style.opacity=prev.disabled?'.4':'1';next.style.opacity=next.disabled?'.4':'1';},
   focus(){end.focus({preventScroll:true})},remove(){doc.removeEventListener('keydown',keys,true);bar.remove()}};
 }
 function getOwnership(w,host){
@@ -66,7 +70,7 @@ export function mountNativeRehearsal(T,world,host){
   const live=()=>session===s&&!s.abort.signal.aborted;
   s.timer=setTimeout(()=>end('Manual rehearsal held: native media or layout did not become ready.',s),18000);
   try{
-   const pack=await loadNativeAssets(T,s.abort.signal);
+   const pack=await loadNativeAssets(T,s.abort.signal,usingBoundary());
    if(!live()){pack.dispose();return false}
    s.pack=pack;
    if(!matches(own,getOwnership(world,host)))throw Error('Native stage changed while loading');
@@ -87,9 +91,9 @@ export function mountNativeRehearsal(T,world,host){
     if(stable>=2){ready=true;break}
    }
    if(!ready)throw Error('Native layout or camera did not settle');
-   s.controller=createNativePerformanceController(T,world,s.pack.manifest,s.pack.textures,own.propsRoot,()=>host.readLayout());
+   s.controller=createNativePerformanceController(T,world,s.pack.manifest,s.pack.textures,own.propsRoot,()=>host.readLayout(),usingBoundary());
    clearTimeout(s.timer);s.bar.update(0,s.controller.plan.shots.length,s.controller.plan.shots[0].shot.ref);
-   s.bar.focus();if(!live())return false;status('Manual pose rehearsal, B02/B03 only. No narration or automatic timing.');return live();
+   s.bar.focus();if(!live())return false;status('Manual pose rehearsal. No narration or automatic timing.');return live();
   }catch(e){if(live())end('Manual rehearsal held: '+e.message,s);return false}
  }
  return {open,beforeNativeChange(reason='Native stage changed'){end(typeof reason==='string'?reason:'Native stage changed')},

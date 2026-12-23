@@ -1,6 +1,7 @@
 // Manual untimed reference only. The host must supply actual native go() measured
 // layout and trusted app ownership, no URL/event imitation. It operates ONLY the
 // existing world camera/mesh group; study wheel remains 2.15; no new scene/renderer.
+import {boundaryPlan,mountBoundaryCast} from '../../boundary/prefix.mjs';
 import {createNativeRehearsal,validateManifest,nativeGrassCaps,floorAt} from './native-rehearsal-performance.mjs';
 import {planPerformanceFocus,PERFORMANCE_FOCUS_CAP} from './native-performance.mjs';
 const ANGLE=Math.PI*.46,ELEV=.48,DIST=28;
@@ -58,7 +59,7 @@ const settled=w=>!w.flightActive&&!w.adamLeap?.active&&!w.isPointerDown&&
  w.cameraTarget.distanceTo(w.desiredCameraTarget)<.002&&closeEnough(w.zoom,w.targetZoom,.002)&&
  closeEnough(w.orbitAngle,w.targetOrbitAngle,.002)&&closeEnough(w.orbitElevation,w.targetOrbitElevation,.002);
 
-export function createNativePerformanceController(T,world,manifest,textures,propsRoot,readNativeLayout){
+export function createNativePerformanceController(T,world,manifest,textures,propsRoot,readNativeLayout,includeBoundary=false){
  invariant(verified.has(manifest),'Unverified performance manifest bytes');
  validateManifest(manifest);
  invariant(valid(world)&&!owners.has(world)&&world.lowPolyStage?.propsRoot===propsRoot&&propsRoot?.parent===world.lowPolyStage.group,'wrong native stage ownership');
@@ -73,15 +74,17 @@ export function createNativePerformanceController(T,world,manifest,textures,prop
  const key=layoutKey(layout),nativeGroup=world.lowPolyStage.group,nativeStage=world.stageGroup,camera=world.camera;
  // Sample actual grass on exact native geometry, not a rounded prior fixture.
  const caps=nativeGrassCaps(world);
- const plan=planPerformanceFocus({manifest,floorAt:(_parent,o)=>floorAt(T,world,caps,o.x,o.z),viewport:layout.viewport,safe:layout.safe,scope:layout.scope});
- invariant(plan.ok,'hold unvalidated native shot: '+plan.reason);
- let adapter=null,closed=false,index=0;
+ const legacy=planPerformanceFocus({manifest,floorAt:(_parent,o)=>floorAt(T,world,caps,o.x,o.z),viewport:layout.viewport,safe:layout.safe,scope:layout.scope});
+ invariant(legacy.ok,'hold unvalidated native shot: '+legacy.reason);
+ const prefix=includeBoundary?boundaryPlan(manifest,o=>floorAt(T,world,caps,o.x,o.z),layout):[];
+ const plan=prefix.length?{...legacy,shots:[...prefix,...legacy.shots]}:legacy;
+ let adapter=null,extra=null,closed=false,index=0;
  const same=()=>valid(world)&&world.stageGroup===nativeStage&&world.lowPolyStage?.group===nativeGroup&&world.lowPolyStage?.propsRoot===propsRoot&&world.camera===camera;
  const current=()=>!closed&&owners.get(world)===owner;
  const owner={};
  function close(){
   if(closed)return;closed=true;
-  if(adapter)adapter.close();
+  extra?.close();if(adapter)adapter.close();
   if(owners.get(world)===owner){owners.delete(world);if(same())restore(world,state)}
  }
  function stable(){
@@ -89,10 +92,16 @@ export function createNativePerformanceController(T,world,manifest,textures,prop
   const now=readNativeLayout();
   return checkLayout(world,now)&&layoutKey(now)===key;
  }
+ function show(i){
+  const isBoundary=i<prefix.length;
+  adapter.root.visible=!isBoundary;
+  if(extra)extra.root.visible=isBoundary;
+  return isBoundary?extra.set(plan.shots[i].shotId):adapter.setPerformanceShot(plan.shots[i].shotId);
+ }
  function setManualShot(i){
   if(!stable()){close();return false}
   invariant(Number.isInteger(i)&&i>=0&&i<plan.shots.length,'not a planned native shot');
-  try{apply(world,plan.shots[i]);index=i;if(!adapter.setPerformanceShot(plan.shots[i].shotId)){close();return false}return true}catch(e){close();throw e}
+  try{apply(world,plan.shots[i]);index=i;if(!show(i)){close();return false}return true}catch(e){close();throw e}
  }
  // Called after native animate() camera update, before labels/render. Do not fight
  // native changes: abort synchronously if the host transition happened unexpectedly.
@@ -107,13 +116,14 @@ export function createNativePerformanceController(T,world,manifest,textures,prop
     world.camera.position.distanceTo(new T.Vector3(p.target[0]+Math.cos(p.angle)*Math.cos(p.elevation)*DIST,p.target[1]+Math.sin(p.elevation)*DIST,p.target[2]+Math.sin(p.angle)*Math.cos(p.elevation)*DIST))>=.002){
    close();return false;
   }
-  return adapter.frame();
+  return adapter.frame()&&(!extra||!extra.root.visible||extra.frame());
  }
  try{
   owners.set(world,owner);
   // Snap actual native camera before revealing any new cast (deliberate cut, no tween).
   apply(world,plan.shots[0]);
-  adapter=createNativeRehearsal(T,world,manifest,textures,propsRoot,plan.shots.map(p=>p.shotId));
+  adapter=createNativeRehearsal(T,world,manifest,textures,propsRoot,legacy.shots.map(p=>p.shotId));
+  if(prefix.length){extra=mountBoundaryCast(T,world,manifest,textures,caps);show(0)}
  }catch(e){close();throw e}
  return {plan,get currentIndex(){return index},get closed(){return closed},root:adapter.root,setManualShot,frame,close,beforeNativeChange:close};
 }
