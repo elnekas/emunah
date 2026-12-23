@@ -1,5 +1,7 @@
 # Rebuilding the Vayeshev island
 
+[Native island and animation instructions](NATIVE-STAGE-HANDOFF.md) · Start here before changing a stage.
+
 Start with [the register](ISLAND-LEDGER.md) and [issue #7](https://github.com/elnekas/emunah/issues/7). Claim one row. Keep its number equal to the existing Olam Katan parsha ID. Vayeshev is 09. The app uses the existing Emunah entrance, native Three.js bundle, parsha dataset and Adam model.
 
 ## Try the reference

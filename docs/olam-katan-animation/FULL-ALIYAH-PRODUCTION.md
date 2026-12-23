@@ -1,6 +1,6 @@
 # Olam Katan — full aliyah cinematic production contract
 
-**22 December · island update** — The [build guide](ISLAND-BUILD.md) and [53 open island issues](ISLAND-LEDGER.md) supersede the earlier single-aliyah default. Vayeshev uses one seven-aliyah English clock with Rupert at 1.5×. Solo playback remains optional. Media is a separate private rehearsal pack. Historical production evidence follows.
+**22 December · island update** — The [build guide](ISLAND-BUILD.md) and [53 open island issues](ISLAND-LEDGER.md) supersede the earlier single-aliyah default. Vayeshev uses one seven-aliyah English clock with Rupert at 1.5×. The [native integration handoff](NATIVE-STAGE-HANDOFF.md) describes current playback and Base44-hosted media. Historical production evidence follows.
 
 **Owner review, 22 Dec 2026 14:09 Jerusalem.** Supersedes the short 14-second Vayeshev dream prototype as the deliverable. The user got the native preview working but found the scene unfocused, covered by interface/irrelevant elements, without the brothers, and the sprite movement insufficient. Keep the private prototype for rollback/reference; do not present it as completed.
 

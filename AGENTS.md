@@ -6,6 +6,10 @@ This is a Base44 app repository. Treat it as user-owned application code, keep c
 
 Start with `README.md` for local setup, environment variables, and publish workflow.
 
+## Olam Katan islands and animation
+
+Before editing an island, puppet show, camera or related assets, follow the [native integration handoff](docs/olam-katan-animation/NATIVE-STAGE-HANDOFF.md). Preserve the native atlas and original design. Use the stage-book inputs and run the documented checks. Keep standalone rehearsal interfaces out of the app.
+
 ## Base44 References
 
 - CLI overview: https://docs.base44.com/developers/references/cli/get-started/overview.md

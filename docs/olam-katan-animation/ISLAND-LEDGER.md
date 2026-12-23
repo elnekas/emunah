@@ -1,5 +1,7 @@
 # Olam Katan island ledger
 
+[Native island and animation instructions](NATIVE-STAGE-HANDOFF.md) · Start here before changing a stage.
+
 [Open GitHub checklist](https://github.com/elnekas/emunah/issues/7) · [Rebuild instructions](ISLAND-BUILD.md) · [Stage books](stage-books/README.md)
 
 One issue per parsha. Vayeshev (09) is the reference build. Its status is independent of public release and device sign-off. All other island builds are open. A summary, a miniature, a stand-in set or a rehearsal recording does not close an issue.
