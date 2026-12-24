@@ -530,6 +530,151 @@ const reviewed = {
         ]
       }
     }
+  },
+  "T31": {
+    "duration": 2119.232,
+    "rows": {
+      "T31-B04": {
+        "start": 50.28,
+        "end": 73.45,
+        "asset": "A12-S01-D01",
+        "url": "/visuals/gemini/A12-S01-D01.svg",
+        "pins": {
+          "wide_sea": [
+            27,
+            26
+          ],
+          "inward_constriction": [
+            73,
+            68
+          ]
+        },
+        "cues": [
+          [
+            57.25,
+            "wide_sea"
+          ],
+          [
+            68.45,
+            "inward_constriction"
+          ]
+        ]
+      },
+      "T31-B13": {
+        "start": 475.36,
+        "end": 523.25,
+        "asset": "A12-S04-D01",
+        "url": "/visuals/gemini/A12-S04-D01.svg",
+        "pins": {
+          "unbounded_drawing": [
+            26,
+            24
+          ]
+        },
+        "cues": [
+          [
+            489.51,
+            "unbounded_drawing"
+          ]
+        ]
+      },
+      "T31-B14": {
+        "start": 523.25,
+        "end": 553.61,
+        "asset": "A12-S04-D01",
+        "url": "/visuals/gemini/A12-S04-D01.svg",
+        "pins": {
+          "first_obstacle": [
+            60,
+            50
+          ]
+        },
+        "cues": [
+          [
+            530.52,
+            "first_obstacle"
+          ]
+        ]
+      },
+      "T31-B22": {
+        "start": 980.87,
+        "end": 1002.46,
+        "asset": "A12-S05-D01",
+        "url": "/visuals/gemini/A12-S05-D01.svg",
+        "pins": {
+          "rigid_molds": [
+            56,
+            50
+          ]
+        },
+        "cues": [
+          [
+            997.57,
+            "rigid_molds"
+          ]
+        ]
+      },
+      "T31-B34": {
+        "start": 1532.26,
+        "end": 1583.48,
+        "asset": "A07-S07-D01",
+        "url": "/visuals/gemini/A07-S07-D01.svg",
+        "pins": {
+          "measurable": [
+            26,
+            78
+          ],
+          "abstract_relation": [
+            74,
+            32
+          ]
+        },
+        "cues": [
+          [
+            1539.58,
+            "measurable"
+          ],
+          [
+            1554.7,
+            null
+          ],
+          [
+            1562.73,
+            "abstract_relation"
+          ]
+        ]
+      },
+      "T31-B37": {
+        "start": 1688.08,
+        "end": 1729.44,
+        "asset": "A07-S07-D01",
+        "url": "/visuals/gemini/A07-S07-D01.svg",
+        "pins": {
+          "movable_ink": [
+            17,
+            53
+          ],
+          "abstract_relation": [
+            74,
+            32
+          ]
+        },
+        "cues": [
+          [
+            1705.96,
+            "movable_ink"
+          ],
+          [
+            1717.6,
+            "abstract_relation"
+          ],
+          [
+            1720.96,
+            "movable_ink"
+          ]
+        ]
+      }
+    }
   }
 };
 const owns = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
