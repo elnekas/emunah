@@ -95,6 +95,151 @@ const reviewed = {
         ]
       }
     }
+  },
+  "T27": {
+    "duration": 2583.829333,
+    "rows": {
+      "T27-B07": {
+        "start": 241.02,
+        "end": 304.9,
+        "asset": "A02-S04-D01",
+        "url": "/visuals/gemini/A02-S04-D01.svg",
+        "pins": {
+          "filtering_surface": [
+            39,
+            48
+          ],
+          "transmitting_pane": [
+            66,
+            79
+          ]
+        },
+        "cues": [
+          [
+            253.82,
+            "transmitting_pane"
+          ],
+          [
+            286.66,
+            null
+          ],
+          [
+            295.6,
+            "filtering_surface"
+          ],
+          [
+            298.86,
+            null
+          ]
+        ]
+      },
+      "T27-B13": {
+        "start": 591.36,
+        "end": 679.5,
+        "asset": "A02-S06-D01",
+        "url": "/visuals/gemini/A02-S06-D01.svg",
+        "pins": {
+          "coordinate_grid": [
+            37,
+            21
+          ],
+          "pin_here": [
+            24,
+            54
+          ],
+          "sham_contrast": [
+            82,
+            50
+          ]
+        },
+        "cues": [
+          [
+            602.98,
+            "coordinate_grid"
+          ],
+          [
+            621.52,
+            "pin_here"
+          ],
+          [
+            629.22,
+            null
+          ],
+          [
+            631.82,
+            "sham_contrast"
+          ],
+          [
+            662.48,
+            null
+          ]
+        ]
+      },
+      "T27-B16": {
+        "start": 765.48,
+        "end": 855.87,
+        "asset": "A02-S07-D01",
+        "url": "/visuals/gemini/A02-S07-D01.svg",
+        "pins": {
+          "olam_space": [
+            17,
+            38
+          ],
+          "shanah_time": [
+            83,
+            38
+          ]
+        },
+        "cues": [
+          [
+            785.48,
+            "olam_space"
+          ],
+          [
+            796.5,
+            "shanah_time"
+          ],
+          [
+            802.44,
+            null
+          ]
+        ]
+      },
+      "T27-B20": {
+        "start": 1132.82,
+        "end": 1204.58,
+        "asset": "A07-S07-D01",
+        "url": "/visuals/gemini/A07-S07-D01.svg",
+        "pins": {
+          "measurable": [
+            26,
+            78
+          ],
+          "abstract_relation": [
+            74,
+            32
+          ]
+        },
+        "cues": [
+          [
+            1141.46,
+            "measurable"
+          ],
+          [
+            1145.44,
+            null
+          ],
+          [
+            1174.92,
+            "abstract_relation"
+          ],
+          [
+            1197.86,
+            null
+          ]
+        ]
+      }
+    }
   }
 };
 const owns = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
