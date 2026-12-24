@@ -393,6 +393,143 @@ const reviewed = {
         ]
       }
     }
+  },
+  "T30": {
+    "duration": 3082.858667,
+    "rows": {
+      "T30-B12": {
+        "start": 732.33,
+        "end": 782.18,
+        "asset": "A07-S07-D01",
+        "url": "/visuals/gemini/A07-S07-D01.svg",
+        "pins": {
+          "measurable": [
+            26,
+            78
+          ],
+          "abstract_relation": [
+            74,
+            32
+          ]
+        },
+        "cues": [
+          [
+            754.53,
+            "measurable"
+          ],
+          [
+            763.77,
+            "abstract_relation"
+          ],
+          [
+            772.35,
+            null
+          ]
+        ]
+      },
+      "T30-B18": {
+        "start": 1062.52,
+        "end": 1122.77,
+        "asset": "A02-S04-D01",
+        "url": "/visuals/gemini/A02-S04-D01.svg",
+        "pins": {
+          "filtering_surface": [
+            39,
+            48
+          ],
+          "transmitting_pane": [
+            66,
+            79
+          ]
+        },
+        "cues": [
+          [
+            1082.25,
+            "filtering_surface"
+          ],
+          [
+            1099.11,
+            "transmitting_pane"
+          ],
+          [
+            1105.19,
+            "filtering_surface"
+          ],
+          [
+            1115.98,
+            null
+          ]
+        ]
+      },
+      "T30-B37": {
+        "start": 2283.84,
+        "end": 2337.41,
+        "asset": "A04-S04-D01",
+        "url": "/visuals/gemini/A04-S04-D01.svg",
+        "pins": {
+          "missing_gap": [
+            22,
+            62
+          ],
+          "human_after": [
+            47,
+            28
+          ],
+          "timeless_shalem": [
+            79,
+            50
+          ]
+        },
+        "cues": [
+          [
+            2287.84,
+            "missing_gap"
+          ],
+          [
+            2296.71,
+            "human_after"
+          ],
+          [
+            2311.49,
+            "missing_gap"
+          ],
+          [
+            2325.47,
+            "timeless_shalem"
+          ]
+        ]
+      },
+      "T30-B40": {
+        "start": 2442.14,
+        "end": 2543,
+        "asset": "A04-S07-D01",
+        "url": "/visuals/gemini/A04-S07-D01.svg",
+        "pins": {
+          "sounding_key": [
+            27,
+            73
+          ],
+          "withheld_keys": [
+            27,
+            25
+          ]
+        },
+        "cues": [
+          [
+            2465.84,
+            "withheld_keys"
+          ],
+          [
+            2469.6,
+            "sounding_key"
+          ],
+          [
+            2473.34,
+            null
+          ]
+        ]
+      }
+    }
   }
 };
 const owns = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
