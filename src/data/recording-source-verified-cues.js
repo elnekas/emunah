@@ -675,6 +675,163 @@ const reviewed = {
         ]
       }
     }
+  },
+  "T32": {
+    "duration": 2889.962667,
+    "rows": {
+      "T32-B04": {
+        "start": 108.23,
+        "end": 166.02,
+        "asset": "A12-S04-D01",
+        "url": "/visuals/gemini/A12-S04-D01.svg",
+        "pins": {
+          "unbounded_drawing": [
+            26,
+            24
+          ],
+          "first_obstacle": [
+            60,
+            50
+          ]
+        },
+        "cues": [
+          [
+            124.92,
+            "unbounded_drawing"
+          ],
+          [
+            139.48,
+            null
+          ],
+          [
+            156.42,
+            "first_obstacle"
+          ]
+        ]
+      },
+      "T32-B13": {
+        "start": 478.97,
+        "end": 536.32,
+        "asset": "A12-S06-D01",
+        "url": "/visuals/gemini/A12-S06-D01.svg",
+        "pins": {
+          "realistic_voices": [
+            29,
+            24
+          ],
+          "exiled_dreamer": [
+            38,
+            64
+          ]
+        },
+        "cues": [
+          [
+            499.5,
+            "realistic_voices"
+          ],
+          [
+            510.35,
+            null
+          ],
+          [
+            528.0,
+            "exiled_dreamer"
+          ]
+        ]
+      },
+      "T32-B22": {
+        "start": 1064.52,
+        "end": 1123.23,
+        "asset": "A12-S07-D01",
+        "url": "/visuals/gemini/A12-S07-D01.svg",
+        "pins": {
+          "welcome_refuge": [
+            26,
+            25
+          ],
+          "narrowing_room": [
+            74,
+            25
+          ]
+        },
+        "cues": [
+          [
+            1067.18,
+            "welcome_refuge"
+          ],
+          [
+            1093.73,
+            "narrowing_room"
+          ]
+        ]
+      },
+      "T32-B29": {
+        "start": 1380.7,
+        "end": 1423.52,
+        "asset": "A12-S10-D01",
+        "url": "/visuals/gemini/A12-S10-D01.svg",
+        "pins": {
+          "relentless_rhythm": [
+            20,
+            50
+          ]
+        },
+        "cues": [
+          [
+            1387.23,
+            "relentless_rhythm"
+          ]
+        ]
+      },
+      "T32-B39": {
+        "start": 1940.36,
+        "end": 1986.2,
+        "asset": "A12-S10-D01",
+        "url": "/visuals/gemini/A12-S10-D01.svg",
+        "pins": {
+          "breathable_gap": [
+            50,
+            50
+          ]
+        },
+        "cues": [
+          [
+            1967.84,
+            "breathable_gap"
+          ]
+        ]
+      },
+      "T32-B55": {
+        "start": 2447,
+        "end": 2486.33,
+        "asset": "A13-S07-D01",
+        "url": "/visuals/gemini/A13-S07-D01.svg",
+        "pins": {
+          "same_viewpoint": [
+            50,
+            74
+          ],
+          "parted_waters": [
+            25,
+            47
+          ]
+        },
+        "cues": [
+          [
+            2458.8,
+            "same_viewpoint"
+          ],
+          [
+            2467.58,
+            "parted_waters"
+          ],
+          [
+            2475.53,
+            null
+          ]
+        ]
+      }
+    }
   }
 };
 const owns = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
