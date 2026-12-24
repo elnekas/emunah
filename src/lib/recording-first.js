@@ -11,12 +11,13 @@ import { r046VisualPackage } from '../data/recording-r046.js';
 import { r047VisualPackage } from '../data/recording-r047.js';
 import { r061CoreVisual } from '../data/recording-r061.js';
 
+import { R060,isR060Scoped,r060Audit,r060Scene } from '../data/recording-r060.js';
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
-export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>o.source!=='EMU-L26-R047'&&o.source!=='EMU-L26-R046'&&(o.source!=='EMU-L26-R045'||isR045Occurrence(o,item.concept)&&!o.fullClassOnly)&&recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
+export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>o.source!==R060&&o.source!=='EMU-L26-R047'&&o.source!=='EMU-L26-R046'&&(o.source!=='EMU-L26-R045'||isR045Occurrence(o,item.concept)&&!o.fullClassOnly)&&recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
 const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
   items.filter(item=>item.reviewedApplication && item.source).flatMap(item=>[
     [item.source+':'+item.concept, {lesson,ordinal:item.after}],
@@ -42,6 +43,7 @@ function asFigure(type, labels, columns) {
 const canDraw = beat => checkFigure(beat.labels) || (/^[AS]\d\d$/.test(beat.lesson || '') && Number.isInteger(beat.ordinal) && beat.ordinal>=1 && !!clean(beat.canonicalHeading));
 
 export function validateRecordingFilm(recording) {
+  if(isR060Scoped(recording))return r060Audit(recording);
   const errors=[];
   if (!recording || !['en','es'].includes(recording.language) || !Number.isFinite(recording.duration) || recording.duration<=0 || !Array.isArray(recording.beats) || !recording.beats.length)
     return { ok:false, errors:['Invalid recording shape.'], mapped:0, gaps:0, pending:0, noninstructional:0 };
@@ -99,9 +101,17 @@ function isR061ApplicationWindow(recording,b,language) {
  return recording.sourceKey==='EMU-L26-R061'&&recording.language==='en'&&language==='en'&&b.status==='ledger-gap'&&w&&b.concept===w[0]&&b.start===w[1]&&b.end===w[2];
 }
 
-export function compileRecordingFilm(recording, lessons) {
+export function compileRecordingFilm(recording, lessons, displayLanguage='en') {
   if (!validateRecordingFilm(recording).ok) return null;
   const cache=new Map();
+  if(recording.sourceKey===R060){
+    const getHeading=(key,n,lang)=>{
+      const lesson=lessons.get(key);if(!lesson)return null;
+      const k=key+'@'+lang;if(!cache.has(k))cache.set(k,buildWatchScenes(lesson,lang));
+      return cache.get(k)[n-1]?.heading;
+    };
+    return recording.beats.map(b=>r060Scene(b,getHeading,displayLanguage));
+  }
   return recording.beats.map(b=>{
     const language=b.language || recording.language;
     const canonical=canonicalFor(b,language,lessons,cache);
@@ -203,6 +213,6 @@ export function recordingVisualAt(row, seconds) {
 
 export function filmsForLesson(key) {
   return Object.entries(recordingFilms).flatMap(([source,film]) => film.beats
-    .filter(b=>b.status==='mapped'&&b.lesson===key&&source!=='EMU-L26-R047'&&source!=='EMU-L26-R046'&&!(source==='EMU-L26-R045'&&b.fullClassOnly))
+    .filter(b=>b.status==='mapped'&&b.lesson===key&&source!==R060&&source!=='EMU-L26-R047'&&source!=='EMU-L26-R046'&&!(source==='EMU-L26-R045'&&b.fullClassOnly))
     .map(b=>({source,start:b.start,end:b.end,concept:b.concept,ordinal:b.ordinal,language:b.language||film.language,heading:b.canonicalHeading,title:b.title})));
 }
