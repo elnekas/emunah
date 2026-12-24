@@ -5,6 +5,7 @@ import {useLocation} from 'react-router-dom';
 import {studyLanguage,withStudyLanguage} from '@/lib/study-navigation';
 import R060TorahMentions from '@/components/home/R060TorahMentions';
 import { reviewedT28StagePlayback } from '@/data/recording-t28-stage-cues.js';
+import { reviewedSourcePlayback } from '@/data/recording-source-verified-cues.js';
 import { R060,r060ClockReady,r060CanSeek } from '@/data/recording-r060.js';
 import SourceTorahMentions from '@/components/home/SourceTorahMentions';
 import { citationsForRecording } from '@/lib/torah-citations';
@@ -114,7 +115,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
   const rawCue = active?.isFilm ? recordingVisualAt(active,dt) : active ? (active.type === 'passage' && !timeline ? sectionVisualAt(scene, dt) : {
     view:scene.explanatory || scene.figure?.steps?.length || scene.diagram ? 'diagram' : 'art', at:0, note:scene.note, hold:!!timeline,
   }) : { view: overview.image ? 'art' : overview.figure ? 'diagram' : 'idea', text: title };
-  const cue = reviewedT28StagePlayback(active,rawCue,duration,isEdited,sourceKey);
+  const cue = reviewedSourcePlayback(active,reviewedT28StagePlayback(active,rawCue,duration,isEdited,sourceKey),duration,isEdited,sourceKey);
   const badge = active?.application ? t('CLASS APPLICATION','APLICACIÓN DE CLASE') : active?.type === 'ledger-gap' ? t('NEW LEDGER ENTRY','NUEVA ENTRADA') : active?.type === 'unreviewed' ? t('ALIGNMENT PENDING','EN REVISIÓN') : active?.type === 'noninstructional' ? t('CLASS INTERLUDE','PAUSA DE CLASE') : active?.type === 'ledger' ? t('LEDGER TOPIC','TEMA DEL CURSO') : active ? (isOriginalClockEditorialPreview(film) ? t('APPROXIMATE SCENE','ESCENA APROXIMADA') : t('TIMED SCENE','ESCENA SINCRONIZADA')) : t('CLASS OVERVIEW','MAPA DE LA CLASE');
   const seekMedia = value => {
     if (!player.current || !valid || !Number.isFinite(value)) return false;

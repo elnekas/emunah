@@ -1,3 +1,4 @@
+import { verifiedSourceCues } from './recording-source-verified-cues.js';
 import { t28StageCues } from './recording-t28-stage-cues.js';
 import { geminiCourseDiagrams } from './gemini-course-assets.js';
 import { r058PoleVisual, r058PoleCues } from './recording-r058.js';
@@ -335,6 +336,8 @@ export function recordingImportedVisual(canonical, source, beat) {
 export function importedRecordingCues(visual, source, beat, start, end) {
   const stagePilot=t28StageCues(visual,source,beat,start,end);
   if(stagePilot.length)return stagePilot;
+  const verified=verifiedSourceCues(visual,source,beat,start,end);
+  if(verified.length)return verified;
   const group = groupForBeat(source,beat);
   if (!group || visual?.variant !== 'imported' || visual.id !== group.visual.id) return [];
   return group.cues.get(beat).flatMap(([at, labelId]) => {
