@@ -4,6 +4,7 @@ import {verifyPerformanceManifestBytes} from './reference/performance-qa/native-
 const BASE=new URL('./reference/',import.meta.url);
 const HEX=bytes=>Array.from(bytes,v=>v.toString(16).padStart(2,'0')).join('');
 const ENTRIES=['assets/adam_leather.png','assets/chavah_leather.png','assets/kayin-held-plus.webp','assets/hevel-held.webp','assets/ber-field-produce.webp','assets/ber-flock-sheep.webp'];
+const SETTLEMENT=['../settlement/assets/kayin-with-chanoch.webp','../settlement/assets/settlement.webp'];
 const BOUNDARY=Object.freeze([...new Set(Object.values(boundarySpecs).map(s=>s.url))]);
 const MANIFEST='performance-qa/performance-manifest.json';
 const check=(ok,s)=>{if(!ok)throw new Error(s)};
@@ -14,9 +15,9 @@ export async function digestHex(bytes,subtle=globalThis.crypto.subtle){
 // Non-exported path resolver: never fetch a user-provided URL, even a same-origin one.
 async function readBytes(path,limit,signal){
  ensureLive(signal);
- check(path===MANIFEST||ENTRIES.includes(path)||BOUNDARY.includes(path),'Unknown rehearsal asset');
+ check(path===MANIFEST||ENTRIES.includes(path)||BOUNDARY.includes(path)||SETTLEMENT.includes(path),'Unknown rehearsal asset');
  const url=new URL(path,BASE);
- check(/^https?:$/.test(url.protocol)&&url.origin===globalThis.location.origin&&(url.href.startsWith(BASE.href)||BOUNDARY.includes(path)),'Native assets must share the document origin');
+ check(/^https?:$/.test(url.protocol)&&url.origin===globalThis.location.origin&&(url.href.startsWith(BASE.href)||BOUNDARY.includes(path)||SETTLEMENT.includes(path)),'Native assets must share the document origin');
  const r=await fetch(url,{mode:'same-origin',credentials:'same-origin',redirect:'error',cache:'default',signal});
  check(r.ok&&!r.redirected&&r.url===url.href,'Rehearsal file unavailable');
  const size=Number(r.headers.get('Content-Length')||0);check(!size||size<=limit,'Oversized rehearsal file');
@@ -54,13 +55,14 @@ export function disposeTextures(textures){
  }
  textures.clear();
 }
-export async function loadNativeAssets(T,signal,includeBoundary=false){
+export async function loadNativeAssets(T,signal,includeBoundary=false,includeSettlement=false){
  const manifest=await verifyPerformanceManifestBytes(await readBytes(MANIFEST,64*1024,signal));ensureLive(signal);
  const textures=new Map();
  try{
   const specs=Object.values({...manifest.actors,...manifest.props});
   check(specs.length===6&&new Set(specs.map(a=>a.url)).size===6&&specs.every(a=>ENTRIES.includes(a.url)),'Unexpected rehearsal asset set');
   if(includeBoundary){for(const a of Object.values(boundarySpecs))if(!specs.some(s=>s.url===a.url))specs.push(a)}
+  if(includeSettlement){const extra=await import('./settlement/data.mjs');specs.push(...Object.values(extra.specs))}
   for(const a of specs){
    const buf=await readBytes(a.url,2*1024*1024,signal);
    const digest=await digestHex(buf);check(digest===a.sha256,'Rehearsal texture byte digest mismatch');ensureLive(signal);
