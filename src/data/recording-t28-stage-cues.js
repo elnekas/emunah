@@ -1,3 +1,4 @@
+import { isExtraT28Occurrence, extraT28OriginalCues } from './recording-t28-extra-cues.js';
 // Reviewed English speech on the T28 ORIGINAL media clock, not another lesson clip.
 // All anchors are stable artist IDs; null explicitly clears rather than inventing a cue.
 // The visual and narration stay intact; this is highlighting, not path-reveal animation.
@@ -12,6 +13,7 @@ const timings=Object.freeze([
   [2356.28,null], // question turns toward what remains; next beat handles observer
 ]);
 export function t28StageCues(visual,source,beat,start,end) {
+ if(isExtraT28Occurrence(source,beat))return extraT28OriginalCues(visual,source,beat,start,end);
  const s=t28StageScope;
  if(source!==s.source||beat!==s.beat||start!==s.start||end!==s.end||visual?.variant!=='imported'||visual.id!==s.visual||visual.url!==s.url||!Array.isArray(visual.labels)||!Array.isArray(visual.order))return [];
  // Fail closed if a revised diagram no longer preserves any of the three reviewed coordinates.
@@ -22,5 +24,5 @@ export function t28StageCues(visual,source,beat,start,end) {
 }
 export const t28StageClockFits=(duration,edited)=> !edited&&Number.isFinite(duration)&&Math.abs(duration-t28StageScope.sourceSeconds)<=.15;
 export function reviewedT28StagePlayback(row, cue, duration, edited, source) {
- return source===t28StageScope.source&&row?.id===t28StageScope.beat&&!t28StageClockFits(duration,edited) ? {...cue,highlight:null} : cue;
+ return source===t28StageScope.source&&(row?.id===t28StageScope.beat||isExtraT28Occurrence(source,row?.id))&&!t28StageClockFits(duration,edited) ? {...cue,highlight:null} : cue;
 }
