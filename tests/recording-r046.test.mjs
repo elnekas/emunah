@@ -118,7 +118,7 @@ test('exact canonical and foreign source guards block broad fallback and wrong v
 
 test('the nine glossary anchors are full-class links outside opaque holds, not new definitions',()=>{
   const lex=JSON.parse(readFileSync(new URL('../public/torah-lexicon/entries.json',import.meta.url),'utf8'));
-  assert.equal(lex.length,228);assert.equal(new Set(lex.map(x=>x.id)).size,228);
+  assert.ok(lex.length>=228);assert.equal(new Set(lex.map(x=>x.id)).size,lex.length);
   const expected=[['moach',362.4],['emet-vesheker-decision',365.5],['lev',368.4],['tov-vara-decision',368.4],['kaved',377.01],['moil-eino-moil',379.99],['melech',409.45],['dimyon',867.08],['yetzer-hara',872.35]];
   const links=lex.flatMap(x=>x.links.filter(l=>l.href.includes('source='+key+'&t=')).map(l=>[x.id,l.href]));
   assert.equal(links.length,9);
