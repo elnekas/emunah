@@ -17,7 +17,7 @@ const figure = (kind, labels) => ({
 const chapterId = row => row.type + ':' + (row.lesson || row.key) + ':' + (row.ordinal || row.heading || '');
 const exactSourceKey = key => key === 'T14' ? 'T13' : key;
 export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[exactSourceKey(key)]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
-export const isOriginalClockEditorialPreview=film=>['EMU-L26-R041','EMU-L26-R045','EMU-L26-R046','EMU-L26-R061'].includes(film?.sourceKey) && film?.alignmentStatus==='editorial-preview';
+export const isOriginalClockEditorialPreview=film=>['EMU-L26-R041','EMU-L26-R045','EMU-L26-R046','EMU-L26-R047','EMU-L26-R061'].includes(film?.sourceKey) && film?.alignmentStatus==='editorial-preview';
 export function sourceWatchCoverageLabel(film, hasTimedVisuals, language) {
   const es=language==='es';
   if(isOriginalClockEditorialPreview(film))return es?'Mapa provisional de la clase; tiempos aproximados':'Provisional class map; approximate timings';

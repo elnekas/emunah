@@ -14,6 +14,7 @@ import { linkedLessons } from '@/data/source-library';
 import { compileRecordingFilm, getRecordingFilm, recordingFilmLessons, recordingVisualAt, validateRecordingFilm } from '@/lib/recording-first';
 import { overlayCourseRows } from '@/lib/study-courses.js';
 import { r046MediaClockMatches } from '@/data/recording-r046.js';
+import { r047MediaClockMatches,r047NavigableTime } from '@/data/recording-r047.js';
 import '@/components/lesson/lesson-watch.css';
 import './source-watch.css';
 
@@ -53,6 +54,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     const original = filmAudit?.ok
       ? combineReviewedPrefix(compileRecordingFilm(film, lessonMap) || [], Number.isFinite(film.reviewedThrough) ? earlier() : [], film.reviewedThrough, film.reviewedBeatIds, film.refinedLedgerBeatIds)
       : earlier();
+    if(sourceKey==='EMU-L26-R047')return (filmAudit?.ok&&!isEdited&&r047MediaClockMatches(duration))?original:[];
     // The verified full-class R046 map must not revive legacy hints or allow an unrelated overlay.
     if(sourceKey==='EMU-L26-R046'&&(!filmAudit?.ok||(duration>0&&!r046MediaClockMatches(duration))||isEdited))return [];
     const ordered=sourceKey==='EMU-L26-R046'?original:overlayCourseRows(original,courseRows);
@@ -104,6 +106,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
     return true;
   };
   const seekOriginal = value => {
+    if(sourceKey==='EMU-L26-R047'&&(isEdited||!r047MediaClockMatches(duration)||!r047NavigableTime(value)))return false;
     if (!valid) return false;
     const at = timeline ? timeline.sourceToEdited(value) : value;
     if (at === null) { setMessage(removedTimestamp); return false; }
@@ -157,7 +160,7 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
         </label>
         <p className="lesson-watch-status" role="status">{isEdited && !edit ? unavailableEdit : message}</p>
       </div>
-      {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid}
+      {sourcesOpen && <SourceTorahMentions citations={citations} language={language} ready={valid&&(sourceKey!=='EMU-L26-R047'||(!isEdited&&r047MediaClockMatches(duration)))}
         onSeek={at => { seekOriginal(at); setSourcesOpen(false); sourcesButton.current?.focus({ preventScroll: true }); }} />}
       {indexOpen && <aside id="source-watch-cue-list" className="source-watch-cues" aria-label={t('Timestamped visuals', 'Escenas sincronizadas')}>
         <header>{isOriginalClockEditorialPreview(film) ? t('Provisional class map; approximate timings','Mapa provisional de la clase; tiempos aproximados') : resolvedFilm && film.reviewedThrough!==0 ? t('The class as taught', 'La clase tal como se enseñó') : t('Matched passages, not the whole class', 'Fragmentos vinculados, no toda la clase')}</header>
@@ -192,9 +195,19 @@ function Screen({ sourceKey, title, language, lessons, expected, initialTime=nul
             return;
           }
           setDuration(timeline?.editedDuration ?? (Number.isFinite(total) ? total : 0));
+          if(sourceKey==='EMU-L26-R047'&&(isEdited||!r047MediaClockMatches(total))){
+            initialSeek.current=null;
+            setMessage(t('The audio length did not match this class map. Visual timing is unavailable.','La duración del audio no coincide con el mapa. La sincronización visual no está disponible.'));
+            return;
+          }
           if(sourceKey==='EMU-L26-R046'&&(isEdited||!r046MediaClockMatches(total))){
             initialSeek.current=null;
             setMessage(t('The audio length did not match this class map. Visual timing is unavailable.','La duración del audio no coincide con el mapa. La sincronización visual no está disponible.'));
+            return;
+          }
+          if(sourceKey==='EMU-L26-R047'&&Number.isFinite(initialSeek.current)&&!r047NavigableTime(initialSeek.current)){
+            initialSeek.current=null;
+            setMessage(t('That passage does not have a verified cue. You can still play the full class.', 'Ese pasaje no tiene un punto de inicio verificado. Puedes reproducir la clase completa.'));
             return;
           }
           if (Number.isFinite(initialSeek.current) && Number.isFinite(total)) {

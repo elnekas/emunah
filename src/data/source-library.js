@@ -108,7 +108,8 @@ export const recentClasses = [
     "seconds": 2633,
     "title": "Daat, emunah, and the limits of sensory evidence",
     "lessons": [
-      "A01"
+      "A01",
+      "A07"
     ],
     "exact": []
   },
