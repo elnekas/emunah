@@ -21,7 +21,7 @@ function ReadingList({rows,lang,activeStudyId,busy,onStudy}) {
     </label>
     {readings.length>1 && <p className="okd-reading-guide"><strong>{c[row.personaIds[0]==='leah'?'leahPair':'miriamPair']}</strong></p>}
     {readings.map(row=><article key={row.id} className="okd-grounding-excerpt okd-reading-entry" aria-label={locator(row)}>
-      <div className="okd-reading-kind">{c.text}</div>
+      <div className="okd-reading-kind">{row.kind==='related-reading'?c.hillelReading:c.text}</div>
       <strong dir="auto">{locator(row)}</strong>
       <blockquote lang="he" dir="rtl">{row.hebrew}</blockquote>
       <p className="okd-reading-edition">{c.edition}: <bdi>{row.version}</bdi> · {c.rights}: <bdi>{row.license==='CC0'?'CC0':c.pd}</bdi></p>

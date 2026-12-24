@@ -1,3 +1,4 @@
+import {isReviewedAharonComment,isReviewedHillel} from './aharon-boundary.mjs';
 // Offline integration reference: only the reviewed additive character overlays.
 // Never replace native seeds or original chat execution; no network request.
 const allowedRights=new Set(['Public Domain','CC0']);
@@ -39,7 +40,7 @@ export function createVerseAwareOverlay({scope,overlays}){
  const sameStageOnly=new Set(scope.sameStageOnly||[]);
  const records=new Map(),byPersona=new Map();
  // The host must verify file and original-source hashes before calling. Reject malformed/schema-crossed input.
- for(const {personaId,entries} of overlays){
+ for(const {personaId,entries,relatedReadings=[]} of overlays){
   if(typeof personaId!=='string'||byPersona.has(personaId)||!Array.isArray(entries))throw Error('Duplicate or invalid overlay');
   const rows=[];byPersona.set(personaId,rows);
   for(const e of entries){
@@ -47,7 +48,7 @@ export function createVerseAwareOverlay({scope,overlays}){
     e.kind!=='commentary'||e.evidenceRole!=='attributed-interpretation'||!allowedRights.has(e.license)||
     !clean(e.hebrew)||[...e.hebrew].length>3600||!clean(e.voiceBoundary)||
     !clean(e.authorId)||!clean(e.author)||!clean(e.version)||!clean(e.versionSource)||!clean(e.canonicalRef)||
-    !e.candidatePolicy?.includes('requires-verse-aware-scope')||
+    !(personaId==='aharon'?isReviewedAharonComment(e):e.candidatePolicy?.includes('requires-verse-aware-scope'))||
     !['source-panel-only','display-and-attributed-context'].includes(e.usePolicy)||
     !knownFor(personaId,e.verseRef)||!knownFor(personaId,e.earliestVerseRef)||
     parse(e.earliestVerseRef)<parse(e.verseRef)||
@@ -60,7 +61,7 @@ export function createVerseAwareOverlay({scope,overlays}){
    // windows are browse-only. Never relax stage/earliest bounds for such rows.
    if(!r||!personaWindows.has(personaId)||sourceAt<r[0]||sourceAt>r[1]||availableAt>r[1]||
       (e.browseOnlyWholeLife===true
-        ? (personaId!=='miriam'||e.usePolicy!=='source-panel-only')
+        ? (!['miriam','aharon'].includes(personaId)||e.usePolicy!=='source-panel-only')
         : !personaWindows.get(personaId).some(w=>w.stage===stage&&sourceAt>=w.start&&sourceAt<=w.end&&availableAt<=w.end)))
      throw Error('Wrong verse/stage or unreviewed character episode');
    if((e.crossIdentification||e.sourceSpeaker&&e.sourceSpeaker!==personaId)&&e.usePolicy!=='source-panel-only')throw Error('Indirect identification or other speaker cannot enter generation');
@@ -81,6 +82,11 @@ export function createVerseAwareOverlay({scope,overlays}){
        other.verseRef===row.verseRef&&other.earliestVerseRef===row.earliestVerseRef&&other[field]?.includes(row.canonicalRef))))
       throw Error('Incomplete reviewed alternative pair');
    }
+  }
+  if(!Array.isArray(relatedReadings)||relatedReadings.length>(personaId==='aharon'?1:0))throw Error('Invalid topical reading count');
+  for(const row of relatedReadings) {
+    if(records.has(row.id)||!isReviewedHillel(row,rows))throw Error('Invalid thematic source');
+    const stored=freezeCopy(row); rows.push(stored); records.set(stored.id,stored);
   }
   // Verify the complete edition excerpt windows, not arbitrary partial segments.
   const groups=new Map();
@@ -107,7 +113,7 @@ export function createVerseAwareOverlay({scope,overlays}){
   // A death verse may still be browsed as an attributed source, but cannot
   // supply newly reviewed in-scene voice context at or after that cutoff.
   if(purpose==='generation'&&generationEndBefore.has(id)&&v>=generationEndBefore.get(id))return [];
-  return rows.filter(e=>!e.browseOnlyWholeLife&&(sameStageOnly.has(id)?e.parshaIds[0]===stage:e.parshaIds[0]<=stage)&&parse(e.earliestVerseRef)<=v&&
+  return rows.filter(e=>!e.browseOnlyWholeLife&&(id!=='aharon'||e.verseRef===cursor)&&(sameStageOnly.has(id)?e.parshaIds[0]===stage:e.parshaIds[0]<=stage)&&parse(e.earliestVerseRef)<=v&&
    (purpose==='panel'||e.usePolicy==='display-and-attributed-context'));
  }
  function offer(params,rankedIds,{maxEntries=6,maxChars=6500}={}){
@@ -174,7 +180,7 @@ export async function createVerifiedVerseAwareOverlay({scopeBytes,scopeSha256,sh
  for(const sh of shelves){
   const d=await decode(sh.overlayBytes,sh.overlaySha256);
   if(d.version!==1||!Array.isArray(d.entries))throw Error('Unexpected reviewed overlay artifact');
-  overlays.push({personaId:sh.personaId,entries:d.entries});
+  overlays.push({personaId:sh.personaId,entries:d.entries,relatedReadings:d.relatedReadings});
  }
  return createVerseAwareOverlay({scope,overlays});
 }

@@ -5,7 +5,7 @@ import {prepareNativeReviewedTurn} from './native-wire-reference.mjs';
 
 // No query, conversation or visitor identifier leaves this app; only two fixed static assets.
 const ROOT='/olam-katan/reviewed-study-v1/';
-export const supportsReviewedStudy=id=>typeof id==='string'&&id!=='scope'&&Object.hasOwn(ASSET_LOCK,id);
+export const supportsReviewedStudy=id=>typeof id==='string'&&id!=='scope'&&id!=='scope-aharon'&&Object.hasOwn(ASSET_LOCK,id);
 export async function loadReviewedScope(personaId,nativeFns,{signal}={}) {
   if(!supportsReviewedStudy(personaId))throw new Error('No reviewed study shelf');
   const names=['wrapLedgerCitationTurn','offeredLedgerIds','readLedgerCitationReply','annotateLedgerMessages'];
@@ -18,7 +18,7 @@ export async function loadReviewedScope(personaId,nativeFns,{signal}={}) {
     if(bytes.byteLength!==size)throw new Error('Incomplete reviewed reading');
     return [bytes,digest];
   }
-  const [[scopeBytes,scopeSha256],[overlayBytes,overlaySha256]]=await Promise.all([load('scope'),load(personaId)]);
+  const [[scopeBytes,scopeSha256],[overlayBytes,overlaySha256]]=await Promise.all([load(personaId==='aharon'?'scope-aharon':'scope'),load(personaId)]);
   const overlay=await createVerifiedVerseAwareOverlay({scopeBytes,scopeSha256,shelves:[{personaId,overlayBytes,overlaySha256}]});
   if(signal?.aborted)throw new Error('Study cancelled');
   return createNativeDialogueScope({overlay,nativeWrap:nativeFns.wrapLedgerCitationTurn,wire:prepareNativeReviewedTurn,
