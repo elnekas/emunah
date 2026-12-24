@@ -1,0 +1,845 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "miriam-595278ea1fb51cc6d27b68",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        13
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Exodus 2:4:1",
+      "canonicalRef": "Haamek Davar on Exodus 2:4:1",
+      "verseRef": "Exodus 2:4",
+      "episodeKey": "exodus-2-4",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Exodus.2.4.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותתצב. היה ראוי לכתוב ותתיצב. ועי׳ ראב״ע. אכן משמעות הלשון שהיה ג״ז השגחה פרטית מן השמים שתהיה האחות ניצבת מרחוק. ואם כן פי׳ ותתצב. שאחר העמידה שם. היינו ההשגחה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The Netziv reads the sister's standing at a distance as providential.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Exodus calls her his sister, not Miriam by name; this gloss does not name her either. Show only in retrospective browsing with Rashi on Numbers 12:15:1 as the traditional identification. Never treat providence as her stated motive.",
+      "keywords": [
+        "Netziv",
+        "Exodus 2:4",
+        "The",
+        "Netziv",
+        "reads",
+        "the",
+        "sister's",
+        "standing",
+        "at",
+        "a"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-exodus-0.json",
+        "sha256": "3ba55b352de74328422f5454bdcd7896fca744898b5aee02b6b386ed0ed2b43a",
+        "id": "work-262a5ec300cd0de096ff",
+        "textSha256": "9b2fc91600d3c251c0567af027b98847ecdf3c8ef2398be4fae64f4a9f7f4dcc",
+        "editionExportSha256": "5c05b18bceb90c0499b2568d2a0ad5922684134263c8fc5648ace59f074f7c1e"
+      },
+      "earliestVerseRef": "Exodus 2:4",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "browseOnlyWholeLife": true,
+      "crossIdentification": {
+        "linkedSeedRef": "Rashi on Numbers 12:15:1",
+        "type": "later-traditional-identification",
+        "quotedVerseNamesSubject": false,
+        "identityIsNotAssertedByThisCommentary": true
+      }
+    },
+    {
+      "id": "miriam-a293277efa3e91d0abb387",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Exodus 15:20:2",
+      "canonicalRef": "Rashi on Exodus 15:20:2",
+      "verseRef": "Exodus 15:20",
+      "episodeKey": "exodus-15-20",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.15.20.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "את התף. כְּלִי שֶׁל מִינֵי זֶמֶר:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The tof that Miriam takes is a musical instrument.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A narrow lexical gloss; do not infer its shape, recipe, rhythm or particular tune.",
+      "keywords": [
+        "Rashi",
+        "Exodus 15:20",
+        "The",
+        "tof",
+        "that",
+        "Miriam",
+        "takes",
+        "is",
+        "a",
+        "musical"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-0.json",
+        "sha256": "0e837cc609003a8c3ad86a08b67911d200d84e00e62b510eef84a931ba5585c0",
+        "id": "work-033b52df01ab3d851857",
+        "textSha256": "f5871516517a923986e49e4fb5aa3917718df7814ad9a2edecc6fc10a59e1bdf",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "earliestVerseRef": "Exodus 15:20",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "miriam-427f6e9b0d68a7f2d8e9c5",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Exodus 15:21:1",
+      "canonicalRef": "Rashi on Exodus 15:21:1",
+      "verseRef": "Exodus 15:21",
+      "episodeKey": "exodus-15-21",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.15.21.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותען להם מרים. מֹשֶׁה אָמַר שִׁירָה לָאֲנָשִׁים – הוּא אוֹמֵר וְהֵם עוֹנִין אַחֲרָיו – וּמִרְיָם אָמְרָה שִׁירָה לַנָּשִׁים (סוטה ל'):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi pairs Moshe's leading the men's song with Miriam's leading the women's song.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is Rashi's reading of how the song was led; do not invent lines of song or private dialogue.",
+      "keywords": [
+        "Rashi",
+        "Exodus 15:21",
+        "Rashi",
+        "pairs",
+        "Moshe's",
+        "leading",
+        "the",
+        "men's",
+        "song",
+        "with"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-0.json",
+        "sha256": "0e837cc609003a8c3ad86a08b67911d200d84e00e62b510eef84a931ba5585c0",
+        "id": "work-719b4cabbaed6b7b4e94",
+        "textSha256": "651c127744055289a01c0244b795808a465334039af5f40a39c560b96c85397b",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "earliestVerseRef": "Exodus 15:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "miriam-b1f4267c9df25fe524be2f",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Exodus 15:20:1",
+      "canonicalRef": "Haamek Davar on Exodus 15:20:1",
+      "verseRef": "Exodus 15:20",
+      "episodeKey": "exodus-15-20",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Exodus.15.20.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אחות אהרן. ללמדנו שהיתה נבואתה מעין נבואת אהרן. אבל אינו בערך נבואת משה. שהיה למעלה מסגולת המשפחה המסוגלת לנבואה כמש״כ לעיל ו׳ י״ד:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The Netziv reads “sister of Aharon” as comparing Miriam's prophecy with Aharon's and distinguishing it from Moshe's.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is one commentator's comparison, not Miriam ranking her own prophecy or dismissing her siblings.",
+      "keywords": [
+        "Netziv",
+        "Exodus 15:20",
+        "The",
+        "Netziv",
+        "reads",
+        "“sister",
+        "of",
+        "Aharon”",
+        "as",
+        "comparing"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-exodus-1.json",
+        "sha256": "50374e561979082b5e66ae0db04d8faecce269f60fee3f489d2f99831a79d572",
+        "id": "work-d97f8aeea7c2af4581ce",
+        "textSha256": "3f8295843ec672d7c547feab00df062a8cc1d68f7b9f478d33f084d6342af316",
+        "editionExportSha256": "5c05b18bceb90c0499b2568d2a0ad5922684134263c8fc5648ace59f074f7c1e"
+      },
+      "earliestVerseRef": "Exodus 15:20",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "miriam-e1114eca68e4952eea27b1",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        16
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Exodus 15:21:1",
+      "canonicalRef": "Haamek Davar on Exodus 15:21:1",
+      "verseRef": "Exodus 15:21",
+      "episodeKey": "exodus-15-21",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Exodus.15.21.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותען להם מרים. עניה בכל מקום הוא או ששומע זה המאמר מאחר והוא אומר אחריו. או ששומע דבר אחד והוא אומר דבר אחר הנוגע להקודם לו. וע׳ מש״כ בס׳ דברים כ״ז י״ד. וא״כ יש להבין כאן לשון ותען. ותאמר מיבעי. אלא הנשים עשו להם שיר ארוך שלא היה ראוי לכתוב זאת בס״ת שלא היה בא בשפע רוה״ק. אבל הסוגר מכל בית היה ע״פ מרים ברוה״ק. וכיב״ז יש לפרש מש״כ ותענינה הנשים המשחקות ותאמרן הכה שאול באלפיו ודוד ברבבותיו היינו שהיה שיר ארוך בכמה בתים ובכל בית היה הסוגר הכה שאול וגו׳. וע״ע מש״כ בס׳ במדבר בשירת הבאר עלי באר ענו לה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The Netziv proposes that the women composed a longer song and that Miriam supplied their inspired refrain.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This reconstruction is distinguished from the written words; never supply lyrics of a missing stanza or present it as a recollected performance.",
+      "keywords": [
+        "Netziv",
+        "Exodus 15:21",
+        "The",
+        "Netziv",
+        "proposes",
+        "that",
+        "the",
+        "women",
+        "composed",
+        "a"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-exodus-1.json",
+        "sha256": "50374e561979082b5e66ae0db04d8faecce269f60fee3f489d2f99831a79d572",
+        "id": "work-ccc085e0f528780e497f",
+        "textSha256": "a84bbe541c4da6b60fbf8c7fc3dbf97333f53db48bff9efd5c7519968d68b22e",
+        "editionExportSha256": "5c05b18bceb90c0499b2568d2a0ad5922684134263c8fc5648ace59f074f7c1e"
+      },
+      "earliestVerseRef": "Exodus 15:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "miriam-24d4602600e9f07cecebe1",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Numbers 12:2:1",
+      "canonicalRef": "Rashi on Numbers 12:2:1",
+      "verseRef": "Numbers 12:2",
+      "episodeKey": "numbers-12-2",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.2.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "הרק אך. עִמּוֹ לְבַדּוֹ דִּבֶּר ה':",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi takes the siblings' question to ask whether Hashem spoke with Moshe alone.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The Torah reports the speech jointly. Keep it plural; do not turn this gloss into more words spoken by Miriam.",
+      "keywords": [
+        "Rashi",
+        "Numbers 12:2",
+        "Rashi",
+        "takes",
+        "the",
+        "siblings'",
+        "question",
+        "to",
+        "ask",
+        "whether"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-efbcbea777aaac39c89a",
+        "textSha256": "66b43ba676c7b9f1b3422e3659fb03f26e473b17f50e4365989ab465cad1853d",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "earliestVerseRef": "Numbers 12:2",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "miriam-1e9adfb1de2f8bec940939",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Numbers 12:2:1",
+      "canonicalRef": "Sforno on Numbers 12:2:1",
+      "verseRef": "Numbers 12:2",
+      "episodeKey": "numbers-12-2",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.12.2.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "הֲרַק אַךְ בְּמֹשֶׁה דִּבֶּר ה׳. הַאָמְנָם מֹשֶׁה לְבַדּוֹ זָכָה לָזֶה שֶׁיִּהְיֶה דְּבַר ה׳ מְיוּחָד אֵלָיו לְבַדּוֹ, מִלְּבַד מַה שֶּׁזָּכָה עִם כָּל הֲמוֹן יִשְׂרָאֵל בְּמַתַּן תּוֹרָה?",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno reads the question as asking what private revelation was distinctive to Moshe beyond what Israel had already received at Sinai.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Exegesis of a joint question, not the narrator's confirmation that the speakers understood every level of Moshe's prophecy.",
+      "keywords": [
+        "Sforno",
+        "Numbers 12:2",
+        "Sforno",
+        "reads",
+        "the",
+        "question",
+        "as",
+        "asking",
+        "what",
+        "private"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-9ebab97016bedee24206",
+        "textSha256": "e58bd89b5f52e51557b57360615035af60ce8587b7fb6598f4b3021f0bb90765",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "earliestVerseRef": "Numbers 12:2",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "miriam-50af0216ab13e6a4fd1a9b",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Numbers 12:4:2",
+      "canonicalRef": "Rashi on Numbers 12:4:2",
+      "verseRef": "Numbers 12:4",
+      "episodeKey": "numbers-12-4",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.4.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "צאו שלשתכם. מַגִּיד שֶׁשְּׁלָשְׁתָּן נִקְרְאוּ בְדִבּוּר אֶחָד מַה שֶּׁאִי אֶפְשָׁר לַפֶּה לוֹמַר וְלָאֹזֶן לִשְׁמֹעַ (ספרי):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the summons of all three siblings as one divine utterance rather than three separate calls.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Do not reconstruct the sound of revelation or give Miriam possession of Moshe's private communications.",
+      "keywords": [
+        "Rashi",
+        "Numbers 12:4",
+        "Rashi",
+        "reads",
+        "the",
+        "summons",
+        "of",
+        "all",
+        "three",
+        "siblings"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-2b092e21eeb476c0f4c4",
+        "textSha256": "8d93fa7e9fb7562338b38286b9e5bfcbf201a486272a6a6f6250e14920a5e64e",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "earliestVerseRef": "Numbers 12:4",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "miriam-6e1787a082c4ab21838ff8",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Numbers 12:13:1",
+      "canonicalRef": "Rashi on Numbers 12:13:1",
+      "verseRef": "Numbers 12:13",
+      "episodeKey": "numbers-12-13",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.13.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אל נא רפא נא לה. בָּא הַכָּתוּב לְלַמֶּדְךָ דֶּרֶךְ אֶרֶץ, שֶׁהַשּׁוֹאֵל דָּבָר מֵחֲבֵרוֹ צָרִיךְ לוֹמַר שְׁנַיִם אוֹ שְׁלֹשָׁה דִבְרֵי תַחֲנוּנִים וְאַ\"כַּ יְבַקֵּשׁ שְׁאֵלוֹתָיו (ספרי):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi draws an etiquette lesson from Moshe prefacing his plea for Miriam's healing with words of entreaty.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The prayer is Moshe's, not Miriam's; no medical or halachic ruling and no assurance of healing.",
+      "keywords": [
+        "Rashi",
+        "Numbers 12:13",
+        "Rashi",
+        "draws",
+        "an",
+        "etiquette",
+        "lesson",
+        "from",
+        "Moshe",
+        "prefacing"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-012917a9ddaf2a103685",
+        "textSha256": "4e31f73125daf70b0e71d4c328be20b50a69790a0fde7c2178899a82d721f017",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "earliestVerseRef": "Numbers 12:13",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "hashem",
+      "sourceSpeaker": "moshe"
+    },
+    {
+      "id": "miriam-1fbe46a0f41fc01d578121",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Numbers 12:13:1",
+      "canonicalRef": "Sforno on Numbers 12:13:1",
+      "verseRef": "Numbers 12:13",
+      "episodeKey": "numbers-12-13",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.12.13.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אֵל נָא רְפָא נָא לָהּ. בְּבַקָּשָה אֲנִי שׁוֹאֵל שֶׁתִּרְפָּא עַתָּה לָהּ, וְלֹא נִצְטָרֵךְ לְבַיְּשָׁהּ לְהוֹצִיאָהּ חוּץ לַמַּחֲנֶה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno reads Moshe's request as a plea for immediate healing so that Miriam would not face the shame of being sent outside the camp.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is Sforno explaining Moshe's petition, not Miriam describing her inner feelings or speaking the prayer.",
+      "keywords": [
+        "Sforno",
+        "Numbers 12:13",
+        "Sforno",
+        "reads",
+        "Moshe's",
+        "request",
+        "as",
+        "a",
+        "plea",
+        "for"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-7160fe32b13d8550229d",
+        "textSha256": "6d8448b95da52092791bf2424b03eead1533d1c153eb6a4075d12e2b59a95a10",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "earliestVerseRef": "Numbers 12:13",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "hashem",
+      "sourceSpeaker": "moshe"
+    },
+    {
+      "id": "miriam-ea5f5fe98ce4a406f6c12e",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Numbers 12:14:2",
+      "canonicalRef": "Rashi on Numbers 12:14:2",
+      "verseRef": "Numbers 12:14",
+      "episodeKey": "numbers-12-14",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.14.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ואחר תאסף. אוֹמֵר אֲנִי, כָּל הָאֲסִיפוֹת הָאֲמוּרוֹת בִּמְצֹרָעִים עַל שֵׁם שֶׁהוּא מְשֻׁלָּח מִחוּץ לַמַּחֲנֶה, וּכְשֶׁהוּא נִרְפָּא נֶאֱסָף אֶל הַמַּחֲנֶה, לְכָךְ כָּתוּב בּוֹ אֲסִיפָה, לְשׁוֹן הַכְנָסָה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi explains “gathered in” as readmission to the camp after exclusion and healing.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is a gloss on the answer to Moshe; the return has not happened at verse 14. Do not give medical advice from the episode.",
+      "keywords": [
+        "Rashi",
+        "Numbers 12:14",
+        "Rashi",
+        "explains",
+        "“gathered",
+        "in”",
+        "as",
+        "readmission",
+        "to",
+        "the"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-45789d9bbb1fdd2f23de",
+        "textSha256": "9849b9aac12406b1189c0fd9472dd30e30c4dabc45bfbc98b5e1335412ea6d64",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "earliestVerseRef": "Numbers 12:14",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "moshe"
+    },
+    {
+      "id": "miriam-4d6f4b04809b73daf258d2",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        36
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Numbers 12:15:1",
+      "canonicalRef": "Or HaChaim on Numbers 12:15:1",
+      "verseRef": "Numbers 12:15",
+      "episodeKey": "numbers-12-15",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Numbers.12.15.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהָעָם לֹא נָסַע. תָּלָה הַדָּבָר בָּעָם וְלֹא אָמַר ״וְלֹא נָסַע הָעָם״, לְהוֹדִיעַ כִּי הָעָם הִסְכִּימוּ לְבַל יִסְעוּ עַד הֵאָסֵף מִרְיָם, וַהֲגַם שֶׁהַדָּבָר הָיָה תָּלוּי בִּנְסִיעַת הֶעָנָן, הַתּוֹרָה מְעִידָה כִּי גַּם בִּזְכוּתָהּ הֵם הָיוּ חֲפֵצִים בָּעַכָּבָה לְכַבְּדָהּ, וּמַה גַּם אִם הָיָה יָדוּעַ לָהֶם כִּי בִּזְכוּתָהּ הָיָה הַמַּיִם לָהֶם (תענית ט.) בְּוַדַּאי שֶׁיֵּשֵׁב שָׁם הָעָם עַל הַמַּיִם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim reads the delay as the people themselves wishing to honor Miriam; he conditionally connects that honor with the tradition of water in her merit.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The wish is the people's, and the commentator's suggestion about what they knew is conditional, not a private memory of Miriam or certainty about the camp.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Numbers 12:15",
+        "Or",
+        "HaChaim",
+        "reads",
+        "the",
+        "delay",
+        "as",
+        "the",
+        "people"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-numbers-1.json",
+        "sha256": "10c6708dc5bb528ae950835853b571e2daf7f82090a736e9ddca69166603d499",
+        "id": "work-c1e19f7bf28c07898fcf",
+        "textSha256": "05d4a8435ac95d82c2cbb5381e75d4112942e54606fbc88c1d13837ead8165ab",
+        "editionExportSha256": "da62d806b80e86a56891a28b9d7a7ead148ae446fb4a72424a6663ef554e8a62"
+      },
+      "earliestVerseRef": "Numbers 12:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "miriam-a3eafe1de0719701d02dc6",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        39
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Numbers 20:1:2",
+      "canonicalRef": "Ramban on Numbers 20:1:2",
+      "verseRef": "Numbers 20:1",
+      "episodeKey": "numbers-20-1",
+      "url": "https://www.sefaria.org/Ramban_on_Numbers.20.1.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְטַעַם וַיֵּשֶׁב הָעָם בְּקָדֵשׁ – לוֹמַר כִּי כַּאֲשֶׁר נִכְנְסוּ בְּמִדְבַּר צִין עַד קָדֵשׁ, מֵתָה מִרְיָם. וְטָעָה ר״א שֶׁאָמַר בַּעֲבוּר שֶׁיָּשְׁבוּ שָׁם יָמִים רַבִּים, כִּי כֵן כָּתוּב, כִּי קָדֵשׁ אֲשֶׁר כָּתוּב בּוֹ: ״וַתֵּשְׁבוּ בְקָדֵשׁ יָמִים רַבִּים כַּיָּמִים אֲשֶׁר יְשַׁבְתֶּם״ (דברים א מו) - הוּא קָדֵשׁ בַּרְנֵעַ, וְהוּא בְּמִדְבַּר פָּארָן, וּמִשָּׁם נִשְׁתַּלְּחוּ הַמְרַגְּלִים בַּשָּׁנָה הַשְּׁנִיָּה וְשָׁם חָזְרוּ. אֲבָל קָדֵשׁ זֶה הוּא בְּמִדְבַּר צִין, וּבָאוּ שָׁם בִּשְׁנַת הָאַרְבָּעִים, וְשָׁם מֵתָה מִרְיָם. וּמִקְרָאוֹת מְפֹרָשִׁים הֵם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban distinguishes the Kadesh in the wilderness of Zin where Miriam died in the fortieth year from Kadesh Barnea associated with the spies.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Narrator and commentator geography after her death, never experience voiced by Miriam.",
+      "keywords": [
+        "Ramban",
+        "Numbers 20:1",
+        "Ramban",
+        "distinguishes",
+        "the",
+        "Kadesh",
+        "in",
+        "the",
+        "wilderness",
+        "of"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-numbers-1.json",
+        "sha256": "5b19f58e495c63be9fbcae63c42cead980462ac59009421b6402e8c130ae6973",
+        "id": "work-0af94e9d55fd1fd707da",
+        "textSha256": "79f4f37ef1ff35ac5f2e07f19845b65a3d43a3f2c3913b5136b90009648c2a2e",
+        "editionExportSha256": "bd35699eca8d8850d4d6e4ef05a82f7a305ab2a26c0f5612318389dcdcf5f560"
+      },
+      "earliestVerseRef": "Numbers 20:1",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "miriam-efe9f29582fb56aaffc72e",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        39
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Numbers 20:2:1",
+      "canonicalRef": "Rashi on Numbers 20:2:1",
+      "verseRef": "Numbers 20:2",
+      "episodeKey": "numbers-20-2",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.20.2.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ולא היה מים לעדה. מִכָּאן שֶׁכָּל אַרְבָּעִים שָׁנָה הָיָה לָהֶם הַבְּאֵר בִּזְכוּת מִרְיָם (תענית ט'):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi, citing Taanit, links the absence of water after Miriam died with the tradition that the well accompanied Israel in her merit.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. These Torah verses describe death and lack of water; the link to Miriam's merit is Rashi's rabbinic explanation, not a narrator assertion or her memory.",
+      "keywords": [
+        "Rashi",
+        "Numbers 20:2",
+        "Rashi,",
+        "citing",
+        "Taanit,",
+        "links",
+        "the",
+        "absence",
+        "of",
+        "water"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-faca37a3e78caa45356c",
+        "textSha256": "7fa4dcffb91129f3cf74619b9e24986699e3ed311ebfb0369518b32b7ee32a5c",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "earliestVerseRef": "Numbers 20:2",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "miriam-91bbcbefb51c9b91b5f2c0",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        49
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Deuteronomy 24:9:1",
+      "canonicalRef": "Rashi on Deuteronomy 24:9:1",
+      "verseRef": "Deuteronomy 24:9",
+      "episodeKey": "deuteronomy-24-9",
+      "url": "https://www.sefaria.org/Rashi_on_Deuteronomy.24.9.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "זכור את אשר עשה ה' אלהיך למרים. אִם בָּאתָ לְהִזָּהֵר שֶׁלֹּא תִלְקֶה בְּצָרַעַת אַל תְּסַפֵּר לָשׁוֹן הָרָע, זְכֹר הֶעָשׂוּי לְמִרְיָם שֶׁדִּבְּרָה בְאָחִיהָ וְלָקְתָה בִנְגָעִים (עי' ספרי):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi frames the command to remember Miriam as a warning against harmful speech.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Moshe addresses Israel retrospectively; do not imply a present-day illness diagnoses someone's speech, or put this admonition in Miriam's mouth.",
+      "keywords": [
+        "Rashi",
+        "Deuteronomy 24:9",
+        "Rashi",
+        "frames",
+        "the",
+        "command",
+        "to",
+        "remember",
+        "Miriam",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-deuteronomy-1.json",
+        "sha256": "cd73cb559e897a687933d3e16a8e953c269c6412743e5c6d4a599b87cde1b683",
+        "id": "work-21f86d38206cfa563c08",
+        "textSha256": "b02e4fd1dd4f2b7e4fdd2dc91ecd1c8f787adeecccf123258c1d887e414002cc",
+        "editionExportSha256": "2da361007fb1d5da779f1343d35f9083a7d838a8b89668c956f1aee10d169031"
+      },
+      "earliestVerseRef": "Deuteronomy 24:9",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "israel",
+      "browseOnlyWholeLife": true,
+      "relatedDisagreement": [
+        "Haamek Davar on Deuteronomy 24:9:1"
+      ]
+    },
+    {
+      "id": "miriam-066aa243c28ca5d88e5442",
+      "personaIds": [
+        "miriam"
+      ],
+      "parshaIds": [
+        49
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Deuteronomy 24:9:1",
+      "canonicalRef": "Haamek Davar on Deuteronomy 24:9:1",
+      "verseRef": "Deuteronomy 24:9",
+      "episodeKey": "deuteronomy-24-9",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Deuteronomy.24.9.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "זכור וגו׳. אם באת להזהר שלא תלקה בצרעת אל תספר לה״ר וזכור וגו׳ רש״י בשם ספרי ואינו לפי פשט ענין הכתוב שהרי אינו מדבר בענין לה״ר אלא בשמירת דיני צרעת. ורשב״ם פי׳ שלא יהי׳ עליך שמירת דיני צרעת למשא. שהרי גם מרים נהגה כך ולי נראה עפ״י שביארנו בס׳ במדבר י״ב י״א דאהרן ביקש ממשה שלא יחשוב לעון מה שנואלו והוציאו שם רע. וזה העון חמור מלה״ר לחוד. ואינו מתכפר אלא בתורת המצורע ולא בצרעת לחוד. והנה הקב״ה לא קיבל בקשת אהרן ואמר תסגר מרים ודן אותה בעונש מוציא ש״ר אף על גב שבשוגג וטעות דברה על משה בשקר. דבחטאים שבין אדם לחבירו אדם מועד לעולם בין שוגג בין מזיד וזהו דבר הכתוב כאן שלא יקל בעצמו ויחשוב דכבר יש לו כפרה בצער צרעת לחוד וא״צ עוד לטפול דיני צרעת. לא כן הדבר זכור את אשר עשה וגו׳ שגם היא חשבה לדון בעון הקל ולא הועיל לה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "The Netziv distinguishes Rashi's warning about speech from the immediate context of observing the laws of tzaraat and offers his own reading of the command.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The author reports other opinions before his own. This is retrospective legal exegesis addressed to Israel, not Miriam's testimony or a practical ruling.",
+      "keywords": [
+        "Netziv",
+        "Deuteronomy 24:9",
+        "The",
+        "Netziv",
+        "distinguishes",
+        "Rashi's",
+        "warning",
+        "about",
+        "speech",
+        "from"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-deuteronomy-2.json",
+        "sha256": "85e5739549fe3deb959bc0d8046d0b52e9dca2a5fc2b8ad4f96fa7d7714ba810",
+        "id": "work-784befe6ceb9b9556b9f",
+        "textSha256": "3b096f664f02aa8097d0fcd14f5ad3b2248de6588db03324d5649202e481aa20",
+        "editionExportSha256": "14b8503e20bcba1db1cad5c54cbe618de29b8383f56b2bec52c67f8a37a09feb"
+      },
+      "earliestVerseRef": "Deuteronomy 24:9",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "israel",
+      "browseOnlyWholeLife": true,
+      "relatedDisagreement": [
+        "Rashi on Deuteronomy 24:9:1"
+      ]
+    }
+  ]
+}

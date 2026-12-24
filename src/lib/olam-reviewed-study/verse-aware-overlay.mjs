@@ -1,17 +1,42 @@
 // Offline integration reference: only the reviewed additive character overlays.
 // Never replace native seeds or original chat execution; no network request.
 const allowedRights=new Set(['Public Domain','CC0']);
-const validRef=/^Genesis ([1-9][0-9]*):([1-9][0-9]*)$/;
-const parse=ref=>{const m=validRef.exec(ref||'');return m?Number(m[1])*1000+Number(m[2]):null;};
+// Canonical Masoretic ordering. No fuzzy title/chapter parsing; a well-formed key
+// is not authority: it must also occur in the independently pinned scope asset.
+const bookIndex=new Map(['Genesis','Exodus','Leviticus','Numbers','Deuteronomy'].map((b,i)=>[b,i]));
+const validRef=/^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy) ([1-9][0-9]{0,2}):([1-9][0-9]{0,2})$/u;
+const parse=ref=>{
+ if(typeof ref!=='string')return null;
+ const m=validRef.exec(ref);
+ return m&&m[0]===ref?bookIndex.get(m[1])*1_000_000+Number(m[2])*1000+Number(m[3]):null;
+};
 const clean=s=>typeof s==='string'&&s.trim()&&!/<\/?[A-Za-z][^>]*>/u.test(s);
 const coord=s=>String(s).normalize('NFC').replace(/\s+/gu,' ').trim();
 const freezeCopy=value=>{if(value&&typeof value==='object'){const out=Array.isArray(value)?value.map(freezeCopy):Object.fromEntries(Object.entries(value).map(([k,v])=>[k,freezeCopy(v)]));return Object.freeze(out);}return value;};
 const BUNDLE_PAIRS=[['yitzchak','Rashi on Genesis 22:8:1','Rashi on Genesis 22:8:2'],['rachel','Or HaChaim on Genesis 30:22:1','Or HaChaim on Genesis 30:22:2']];
 export function createVerseAwareOverlay({scope,overlays}){
- const ranges=new Map(scope.stageRanges.map(r=>[r.stage,[parse(r.start),parse(r.end)]]));
+ const ranges=new Map();
+ for(const {stage,start,end} of scope.stageRanges){
+  const a=parse(start),b=parse(end);
+  if(!Number.isInteger(stage)||stage<1||ranges.has(stage)||a===null||b===null||a>b||
+      Math.floor(a/1_000_000)!==Math.floor(b/1_000_000))throw Error('Invalid canonical stage range');
+  ranges.set(stage,[a,b]);
+ }
  const known=new Set(scope.knownCanonicalCursors);
+ if(known.size!==scope.knownCanonicalCursors.length||[...known].some(x=>parse(x)===null))throw Error('Invalid canonical cursor list');
+ const perPersonaKnown=new Map(Object.entries(scope.personaAdditionalCursors||{}).map(([id,refs])=>{
+  if(!Array.isArray(refs)||refs.some(v=>parse(v)===null||known.has(v)))throw Error('Invalid persona cursor extension');
+  return [id,new Set(refs)];
+ }));
+ const knownFor=(id,ref)=>known.has(ref)||perPersonaKnown.get(id)?.has(ref)===true;
  const generationEndBefore=new Map(Object.entries(scope.generationEndBefore||{}).map(([id,ref])=>{if(!known.has(ref))throw Error("Invalid generation cutoff");return [id,parse(ref)];}));
- const personaWindows=new Map(Object.entries(scope.personaCursorWindows||{}).map(([id,rows])=>[id,rows.map(r=>({stage:r.stage,start:parse(r.start),end:parse(r.end)}))]));
+ const personaWindows=new Map(Object.entries(scope.personaCursorWindows||{}).map(([id,windows])=>[id,windows.map(r=>{
+  const start=parse(r.start),end=parse(r.end),range=ranges.get(r.stage);
+  // The newly verified Genesis 30:19 is granted to Leah only.
+  if(!range||!knownFor(id,r.start)||!knownFor(id,r.end)||start===null||end===null||start>end||start<range[0]||end>range[1])throw Error('Invalid reviewed episode window');
+  return {stage:r.stage,start,end};
+ })]));
+ const sameStageOnly=new Set(scope.sameStageOnly||[]);
  const records=new Map(),byPersona=new Map();
  // The host must verify file and original-source hashes before calling. Reject malformed/schema-crossed input.
  for(const {personaId,entries} of overlays){
@@ -24,18 +49,38 @@ export function createVerseAwareOverlay({scope,overlays}){
     !clean(e.authorId)||!clean(e.author)||!clean(e.version)||!clean(e.versionSource)||!clean(e.canonicalRef)||
     !e.candidatePolicy?.includes('requires-verse-aware-scope')||
     !['source-panel-only','display-and-attributed-context'].includes(e.usePolicy)||
-    !known.has(e.verseRef)||!known.has(e.earliestVerseRef)||
+    !knownFor(personaId,e.verseRef)||!knownFor(personaId,e.earliestVerseRef)||
     parse(e.earliestVerseRef)<parse(e.verseRef)||
     !Number.isInteger(e.excerptPart)||!Number.isInteger(e.excerptParts)||e.excerptPart<1||e.excerptPart>e.excerptParts||
     !/^https:\/\/www\.sefaria\.org\//.test(e.url)||!e.origin?.id||!e.origin?.textSha256)
       throw Error('Unsafe or malformed reviewed overlay');
    const stage=e.parshaIds?.length===1&&e.parshaIds[0],r=ranges.get(stage);
-   if(!r||parse(e.verseRef)<r[0]||parse(e.verseRef)>r[1]||!personaWindows.get(personaId)?.some(w=>w.stage===stage&&parse(e.verseRef)>=w.start&&parse(e.verseRef)<=w.end&&parse(e.earliestVerseRef)<=w.end))throw Error('Wrong verse/stage or unreviewed character episode');
+   const sourceAt=parse(e.verseRef),availableAt=parse(e.earliestVerseRef);
+   // Miriam's retrospectively associated rows outside her native Torah episode
+   // windows are browse-only. Never relax stage/earliest bounds for such rows.
+   if(!r||!personaWindows.has(personaId)||sourceAt<r[0]||sourceAt>r[1]||availableAt>r[1]||
+      (e.browseOnlyWholeLife===true
+        ? (personaId!=='miriam'||e.usePolicy!=='source-panel-only')
+        : !personaWindows.get(personaId).some(w=>w.stage===stage&&sourceAt>=w.start&&sourceAt<=w.end&&availableAt<=w.end)))
+     throw Error('Wrong verse/stage or unreviewed character episode');
+   if((e.crossIdentification||e.sourceSpeaker&&e.sourceSpeaker!==personaId)&&e.usePolicy!=='source-panel-only')throw Error('Indirect identification or other speaker cannot enter generation');
+
    // Only current known overlays: recipient-specific source cannot spill into another persona.
    if(e.sourceRecipient&&e.sourceRecipient!==personaId&&e.usePolicy!=='source-panel-only')throw Error('Wrong source recipient for generation');
    if(generationEndBefore.has(personaId)&&parse(e.earliestVerseRef)>=generationEndBefore.get(personaId)&&e.usePolicy!=='source-panel-only')throw Error('Posthumous source cannot be generation context');
    const stored=freezeCopy(e);
    rows.push(stored);records.set(stored.id,stored);
+  }
+  // These two new profile shelves contain paired retrospective readings. Do
+  // not expose an incomplete source asset as if only a single view survived.
+  if(sameStageOnly.has(personaId))for(const row of rows){
+   for(const field of ['alternativeTo','relatedDisagreement'])if(row[field]!==undefined){
+    const refs=row[field];
+    if(row.usePolicy!=='source-panel-only'||!Array.isArray(refs)||!refs.length||
+     refs.some(ref=>ref===row.canonicalRef||!rows.some(other=>other.canonicalRef===ref&&other.usePolicy==='source-panel-only'&&
+       other.verseRef===row.verseRef&&other.earliestVerseRef===row.earliestVerseRef&&other[field]?.includes(row.canonicalRef))))
+      throw Error('Incomplete reviewed alternative pair');
+   }
   }
   // Verify the complete edition excerpt windows, not arbitrary partial segments.
   const groups=new Map();
@@ -45,21 +90,24 @@ export function createVerseAwareOverlay({scope,overlays}){
    if(g.length!==expected||new Set(g.map(x=>x.excerptPart)).size!==expected||g.some(x=>x.excerptParts!==expected))throw Error('Incomplete reviewed source windows');
   }
  }
- function cursorValue(stage,cursor){
-  const r=ranges.get(stage),v=parse(cursor);return r&&v!==null&&known.has(cursor)&&v>=r[0]&&v<=r[1]?v:null;
+ function cursorValue(stage,cursor,personaId){
+  const r=ranges.get(stage),v=parse(cursor);return r&&v!==null&&knownFor(personaId,cursor)&&v>=r[0]&&v<=r[1]?v:null;
  }
  // No automatic whole-life generation. In source panel, an explicit full-life request may
  // browse retrospective quotations as commentary. A missing/invalid in-scene cursor supplies no new facts.
  function select({mode,id,stage,cursor,purpose='generation',wholeLife=false}={}){
   if(mode!=='character'||!byPersona.has(id)||!['generation','panel'].includes(purpose))return [];
-  const rows=byPersona.get(id);
+  // The captured native reader has no verified old-shelf identification
+  // companion. Hold any crossIdentification, even from retrospective browse:
+  // Exodus 2:4 itself says “his sister”, and the selected Netziv does not name her.
+  const rows=byPersona.get(id).filter(e=>!e.crossIdentification);
   if(purpose==='panel'&&wholeLife===true)return [...rows];
-  const v=cursorValue(stage,cursor);
+  const v=cursorValue(stage,cursor,id);
   if(v===null||!personaWindows.get(id)?.some(w=>w.stage===stage&&v>=w.start&&v<=w.end))return [];
   // A death verse may still be browsed as an attributed source, but cannot
   // supply newly reviewed in-scene voice context at or after that cutoff.
   if(purpose==='generation'&&generationEndBefore.has(id)&&v>=generationEndBefore.get(id))return [];
-  return rows.filter(e=>e.parshaIds[0]<=stage&&parse(e.earliestVerseRef)<=v&&
+  return rows.filter(e=>!e.browseOnlyWholeLife&&(sameStageOnly.has(id)?e.parshaIds[0]===stage:e.parshaIds[0]<=stage)&&parse(e.earliestVerseRef)<=v&&
    (purpose==='panel'||e.usePolicy==='display-and-attributed-context'));
  }
  function offer(params,rankedIds,{maxEntries=6,maxChars=6500}={}){

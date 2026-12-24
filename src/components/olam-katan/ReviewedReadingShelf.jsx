@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {COPY, readingRows, discussId, displayLocator} from './reviewed-reading-model.mjs';
+import {COPY, readingRows, readingGroup, discussId, displayLocator} from './reviewed-reading-model.mjs';
 import './reviewed-reading-shelf.css';
 
 // Lives inside the original .okd-grounding-drawer. No chat is created, fetched,
@@ -8,6 +8,7 @@ function ReadingList({rows,lang,activeStudyId,busy,onStudy}) {
   const [selected,setSelected] = useState('');
   const c = COPY[lang];
   const row = rows.find(s=>s.id===selected);
+  const readings=readingGroup(rows,row);
   const locator = s => displayLocator(s,lang)+(s.excerptParts>1?' · '+c.part+' '+s.excerptPart+'/'+s.excerptParts:'');
   return <section className="okd-reading" lang={lang} dir={lang==='he'?'rtl':'ltr'} aria-label={c.title}>
     <div className="okd-reading-head"><strong>{c.title}</strong><span aria-hidden="true">{rows.length}</span></div>
@@ -18,7 +19,8 @@ function ReadingList({rows,lang,activeStudyId,busy,onStudy}) {
         {rows.map(s=><option key={s.id} value={s.id}>{locator(s)}</option>)}
       </select>
     </label>
-    {row && <article className="okd-grounding-excerpt okd-reading-entry" aria-label={locator(row)}>
+    {readings.length>1 && <p className="okd-reading-guide"><strong>{c[row.personaIds[0]==='leah'?'leahPair':'miriamPair']}</strong></p>}
+    {readings.map(row=><article key={row.id} className="okd-grounding-excerpt okd-reading-entry" aria-label={locator(row)}>
       <div className="okd-reading-kind">{c.text}</div>
       <strong dir="auto">{locator(row)}</strong>
       <blockquote lang="he" dir="rtl">{row.hebrew}</blockquote>
@@ -31,7 +33,7 @@ function ReadingList({rows,lang,activeStudyId,busy,onStudy}) {
             const id=discussId(rows,selected,busy,activeStudyId); if(id) onStudy(id);
           }}>{c.study}</button>}
       </div>
-    </article>}
+    </article>)}
   </section>;
 }
 export default function ReviewedReadingShelf({rows,lang='en',personaId,explicitIndividual=false,onStudy,busy=false,activeStudyId=null}) {

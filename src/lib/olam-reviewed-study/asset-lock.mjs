@@ -1,8 +1,8 @@
 export const ASSET_LOCK = Object.freeze(Object.fromEntries(Object.entries({
   "scope": [
     "scope.json",
-    32890,
-    "698745341c022fc12c3ddea1fce1edeb4548c073f31cb00556fa494ddda6090d"
+    35154,
+    "f6d275903e590971334a9235b610760a826a597db9c66393d32c11668ff45b1f"
   ],
   "yitzchak": [
     "yitzchak.json",
@@ -23,5 +23,15 @@ export const ASSET_LOCK = Object.freeze(Object.fromEntries(Object.entries({
     "rachel.json",
     48546,
     "0e422eac5c8107083f81755d04afbb7e2cd521e32f367070e6efb6143f581e51"
+  ],
+  "leah": [
+    "leah.json",
+    28813,
+    "0fa80f6982f2f3eabffcbf3484a71ef2b8c5c4b20b3abd1b5c1bc8bdacc6ba33"
+  ],
+  "miriam": [
+    "miriam.json",
+    39621,
+    "a41edc3ca71bd0ba63c2108fae19f8f9aff634b43cd534fced7183f7452e68a1"
   ]
 }).map(([k,v])=>[k,Object.freeze(v)])));

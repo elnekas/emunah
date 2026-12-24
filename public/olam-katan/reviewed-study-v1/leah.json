@@ -1,0 +1,624 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "leah-6ca2badc1632c849b30b0d",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 29:30:1",
+      "canonicalRef": "Haamek Davar on Genesis 29:30:1",
+      "verseRef": "Genesis 29:30",
+      "episodeKey": "genesis-29-30",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.29.30.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "גם את רחל מלאה. האי גם מיותר ופירושו שבמשך שלא נשא את רחל לא הרגישה לאה שאינו אוהב אותה שהרי מ״מ התנהג עמה כדרך אישות. ויש אנשים שאין בטבעם להיות מקורבים כ״כ לנשותיהם ולא מחמת שנאה הוא. אבל משעה שנשא גם את רחל הרגישה לאה שמתקרב אל רחל יותר. ועדיין לא הרגישה שהוא שונא אותה אלא חשבה שהוא אוהב את רחל ביותר. כאשר יבואר לפנינו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv distinguishes Leah noticing Yaakov's greater closeness to Rachel from recognizing hatred.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Reconstruction of Leah's perception, not an eyewitness quotation and not a settled description of Yaakov's feelings.",
+      "keywords": [
+        "Netziv",
+        "Genesis 29:30",
+        "Netziv",
+        "distinguishes",
+        "Leah",
+        "noticing",
+        "Yaakov's",
+        "greater",
+        "closeness",
+        "to"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-2.json",
+        "sha256": "eeea6379c11e99a95bf125d0f33e94b44cc4a3b3ee332278f1cd15aef6174bda",
+        "id": "work-36b5be4a2153f5134d3e",
+        "textSha256": "3f750ad2382ed9010b79cd2d425589014728a44888436b7e13972b8ae6e10738",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 29:30",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "leah-1e40523e324a3b1685c23c",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 29:33:1",
+      "canonicalRef": "Haamek Davar on Genesis 29:33:1",
+      "verseRef": "Genesis 29:33",
+      "episodeKey": "genesis-29-33",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.29.33.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "כי שמע ה׳ כי שנואה אנכי. בראותה שאין הבן מועיל. הבינה כי הוא שונא אותה באשר היא לא ראתה בפועל ממש שהרי התנהג עמה כדרך כל הארץ ע״כ אמרה כי שמע ה׳ וגו׳. או ה״פ כי שמע ה׳ את תפלתי כי שנואה אנכי ואלהים מבקש את הנרדף:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv offers two readings of hearing: Leah understood the situation when the first birth did not change it, or Hashem heard her prayer.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Preserve both readings as alternatives; do not turn a conjecture into inner dialogue.",
+      "keywords": [
+        "Netziv",
+        "Genesis 29:33",
+        "Netziv",
+        "offers",
+        "two",
+        "readings",
+        "of",
+        "hearing:",
+        "Leah",
+        "understood"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-2.json",
+        "sha256": "eeea6379c11e99a95bf125d0f33e94b44cc4a3b3ee332278f1cd15aef6174bda",
+        "id": "work-0f8b9ecafb83c5ae5012",
+        "textSha256": "21810d51ae2bf17afb42be22a7a4a48420aa5e4798595426eebc9ffadcbc30eb",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 29:33",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "leah-def5fbdf71bf3b4f7269c0",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 29:34:1",
+      "canonicalRef": "Sforno on Genesis 29:34:1",
+      "verseRef": "Genesis 29:34",
+      "episodeKey": "genesis-29-34",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.29.34.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "הַפַּעַם יִלָּוֶה. שֶׁכְּבָר אֲנִי מֻחְזֶקֶת בִּהְיוֹתִי רַבַּת בָּנִים, כְּאָמְרָם זִכְרוֹנָם לִבְרָכָה בִּתְלָת זִמְנֵי הוּא חֲזָקָה (יבמות סד:).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno connects the third birth with Leah being established as a mother of many children.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An interpretation of Levi's naming, not a promise about a spouse or childbearing.",
+      "keywords": [
+        "Sforno",
+        "Genesis 29:34",
+        "Sforno",
+        "connects",
+        "the",
+        "third",
+        "birth",
+        "with",
+        "Leah",
+        "being"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-1.json",
+        "sha256": "1dca70d45e819e9c81a636b3ff0592574a565ef05251851b7f7844739135b7bd",
+        "id": "work-dfcfaab6c5d415515366",
+        "textSha256": "52f5e94af040eff34fd6334cfe149195920b89a3ae875be926d533235df1ab4a",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 29:34",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "leah-ee49557e3e8cab3bea7957",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 29:32:4",
+      "canonicalRef": "Or HaChaim on Genesis 29:32:4",
+      "verseRef": "Genesis 29:32",
+      "episodeKey": "genesis-29-32",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.29.32.4",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "עוֹד שֶׁצָּפְתָה בְּרוּחַ הַקֹּדֶשׁ שֶׁאַרְבַּע נָשִׁים יִהְיוּ לְיַעֲקֹב, וּכְפִי זֶה עוֹלִים לָהּ כְּפִי הַחֶשְׁבּוֹן שְׁלֹשָׁה, וּכְשֶׁנִּתַּן לָהּ בֵּן רְבִיעִי אָמְרָה (בראשית כט:לה) הַפַּעַם אוֹדֶה אֶת ה׳, כִּי עַד עַתָּה הָיָה עוֹשֶׂה לָהּ מִשְׁפָּט הַצָּרִיךְ, אֲבָל הַפַּעַם הַזֹּאת אֵין זֶה אֶלָּא הַפְלָגַת טוֹבָתוֹ יִתְבָּרַךְ וּבְרָכָה עַל רֹב טוֹבָה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim reads Leah's thanks at the fourth birth as gratitude for more than the share of three she had reckoned.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Although indexed to Reuven's birth, this interpretation explicitly discusses Yehudah; do not expose it as knowledge at 29:32 or assert prophetic calculations as Torah narrative.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 29:32",
+        "Or",
+        "HaChaim",
+        "reads",
+        "Leah's",
+        "thanks",
+        "at",
+        "the",
+        "fourth"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-df1fbd497325274c610c",
+        "textSha256": "1325c63db8ad413bdf03b9b69850aebc4c2d45aec33000db5efb70969d168d07",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 29:35",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "leah-361a44a2f2ec2dc36d9008",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 30:15:1",
+      "canonicalRef": "Rashi on Genesis 30:15:1",
+      "verseRef": "Genesis 30:15",
+      "episodeKey": "genesis-30-15",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.30.15.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ולקחת גם את דודאי בני. בִּתְמִיהָ, וְלַעֲשׂוֹת עוֹד זֹאת לִקַּח גַם אֶת דּוּדָאֵי בְּנִי; וְתַרְגּוּמוֹ וּלְמֵיסַב:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads Leah's words about taking her son's dudaim as a rhetorical question.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A grammatical explanation of the protest; no invented tone, botanical identification or medical inference.",
+      "keywords": [
+        "Rashi",
+        "Genesis 30:15",
+        "Rashi",
+        "reads",
+        "Leah's",
+        "words",
+        "about",
+        "taking",
+        "her",
+        "son's"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-b55669356c839855ae15",
+        "textSha256": "10b16a7c4036478388e898157443a9d41c7b267a32cbae6b6410a7bf99633a69",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 30:15",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "leah-f81f757d0347c05050e9c4",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 30:16:1",
+      "canonicalRef": "Haamek Davar on Genesis 30:16:1",
+      "verseRef": "Genesis 30:16",
+      "episodeKey": "genesis-30-16",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.30.16.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותצא לאה לקראתו. אע״ג שלא היה מדת צניעות מ״מ נוח היה לה להקל בכבודה משתבייש את רחל בבוא יעקב לאהלה ואח״כ יצא:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv interprets Leah's going out to meet Yaakov as choosing personal loss of dignity over publicly embarrassing Rachel.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An attributed explanation, not a transcript of Leah's motives, or a duty for other people in similar circumstances.",
+      "keywords": [
+        "Netziv",
+        "Genesis 30:16",
+        "Netziv",
+        "interprets",
+        "Leah's",
+        "going",
+        "out",
+        "to",
+        "meet",
+        "Yaakov"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-2.json",
+        "sha256": "eeea6379c11e99a95bf125d0f33e94b44cc4a3b3ee332278f1cd15aef6174bda",
+        "id": "work-4581193f42ce516adedf",
+        "textSha256": "e8b32fe911c4c0c322836c07cba021749ef139e148fab6224bf78f4029d94ce9",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 30:16",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "leah-8a72eb193612534a255531",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 30:16:1",
+      "canonicalRef": "Or HaChaim on Genesis 30:16:1",
+      "verseRef": "Genesis 30:16",
+      "episodeKey": "genesis-30-16",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.30.16.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַתֵּצֵא לֵאָה וְגוֹ׳. טַעַם עֲשׂוֹתָהּ כָּכָה וְלֹא מִן הַמּוּסָר, לְפִי מַה שֶׁפֵּרַשְׁתִּי בְּתֵיבַת ״לָכֵן״ שֶׁאָמְרָה רָחֵל שֶׁהוּא ״עַל כֵּן״, חָשְׁשָׁה לֵאָה שֶׁתַּחְזֹר בָּהּ רָחֵל וְלָזֶה קָדְמָה וְיָצְאָה. וּלְפִי מַה שֶׁפֵּרַשְׁתִּי ״לָכֵן״ שְׁבוּעָה, לְצַד שֶׁלֹּא דִּקְדְּקָה רָחֵל לוֹמַר הַלַּיְלָה הַזֹּאת, חָשְׁשָׁה שֶׁתִּדְחֶה אוֹתָהּ לְלַיְלָה אַחֶרֶת, וַהֲרֵי זוֹ זְרִיזָה וְנִשְׂכֶּרֶת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim offers two possible concerns behind Leah going out: a changed agreement, or its deferral to a different night.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Read alongside his alternative on 30:16:2; these are explanations, not claims that Rachel intended to break an agreement.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 30:16",
+        "Or",
+        "HaChaim",
+        "offers",
+        "two",
+        "possible",
+        "concerns",
+        "behind",
+        "Leah"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-dbae201b22e2a2405e4e",
+        "textSha256": "b95a771d9ec7162f188e3cd2d2f55771d6a236d7bdc917bdd8254096ffd89f24",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 30:17",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "alternativeTo": [
+        "Or HaChaim on Genesis 30:16:2"
+      ]
+    },
+    {
+      "id": "leah-aaea7c63ae23b834f70bd8",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 30:16:2",
+      "canonicalRef": "Or HaChaim on Genesis 30:16:2",
+      "verseRef": "Genesis 30:16",
+      "episodeKey": "genesis-30-16",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.30.16.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "עוֹד יֵשׁ לָתֵת טַעַם לְלֵאָה, כִּי מִדַּת חֲסִידוּת עָשְׂתָה שֶׁלֹּא הִנִּיחָה עַד שֶׁיִּכָּנֵס אוֹתוֹ צַדִּיק לְאֹהֶל רָחֵל וְתוֹצִיאֶנּוּ מִשָּׁם, כִּי יֵשׁ בָּזֶה הַקְפָּדָה וְצַעַר גָּדוֹל לְרָחֵל וְקִנְאָה גְּדוֹלָה. לָזֶה קָדְמָה קוֹדֶם שֶׁיִּכָּנֵס אֶצְלָהּ, וְאֵין זֶה אֶלָּא מִדָּה טוֹבָה וַחֲסִידָה, וְכָל מְגַמָּתָהּ שֶׁל אוֹתָהּ צַדֶּקֶת לְהַעֲמִיד נִטְעֵי נַעֲמָן. וַה׳ עֵד בַּדָּבָר כִּי נָתַן שְׂכָרָהּ דִּכְתִיב ״וַיִּשְׁמַע״ וְגוֹ׳ (בראשית ל:יז), וְעַיֵּן בְּסָמוּךְ מַה שֶׁפֵּרַשְׁתִּי (ספרים אחרים שפירש רש״י) בְּפָסוּק זֶה.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim also suggests Leah spared Rachel the distress of seeing Yaakov enter her tent and then leave; he connects the next verse to Leah's purpose.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Offer with 30:16:1 as a different explanation; no certainty about inner thoughts or generalizing divine reward.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 30:16",
+        "Or",
+        "HaChaim",
+        "also",
+        "suggests",
+        "Leah",
+        "spared",
+        "Rachel",
+        "the"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-f92fd5511dafebd0171d",
+        "textSha256": "94961b0f4cebedcdfd5026f4900b8d54cd911736555f32d98423aa0550bf430b",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 30:17",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "alternativeTo": [
+        "Or HaChaim on Genesis 30:16:1"
+      ]
+    },
+    {
+      "id": "leah-d8e15ed76bcd4383ddb271",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 30:16:1",
+      "canonicalRef": "Rashi on Genesis 30:16:1",
+      "verseRef": "Genesis 30:16",
+      "episodeKey": "genesis-30-16",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.30.16.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שכר שכרתיך. נָתַתִּי לְרָחֵל שְׂכָרָהּ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi glosses Leah's words to Yaakov as saying that she had paid Rachel her agreed compensation.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Paraphrase of the exchange in this episode, not evidence for an unstated bargain or a general rule.",
+      "keywords": [
+        "Rashi",
+        "Genesis 30:16",
+        "Rashi",
+        "glosses",
+        "Leah's",
+        "words",
+        "to",
+        "Yaakov",
+        "as",
+        "saying"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-5ae5f96a6d989d35c4bb",
+        "textSha256": "6bfa53dd4b93ebe8e14f43ba31b0021cf78341b67a8569e9dea249cc92f9033e",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 30:16",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "leah-e5b3e1c5a279e4d570493b",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 30:20:2",
+      "canonicalRef": "Rashi on Genesis 30:20:2",
+      "verseRef": "Genesis 30:20",
+      "episodeKey": "genesis-30-20",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.30.20.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "יזבלני. לְ' בֵּית זְבֻל (מלכים א ח' י\"ג), הירבריי\"א בְּלַעַז, בֵּית מָדוֹר, מֵעַתָּה לֹא תְהֵא עִקַּר דִּירָתוֹ אֶלָּא עִמִּי שֶׁיֵּשׁ לִי בָנִים כְּנֶגֶד כָּל נָשָׁיו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi connects the word used in Zevulun's naming with a dwelling: Leah hoped Yaakov's principal dwelling would now be with her.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An expectation expressed in the naming, not confirmation that Yaakov moved.",
+      "keywords": [
+        "Rashi",
+        "Genesis 30:20",
+        "Rashi",
+        "connects",
+        "the",
+        "word",
+        "used",
+        "in",
+        "Zevulun's",
+        "naming"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-d221b885a38f4aab4e6c",
+        "textSha256": "f0c1a924e518be621468b6efab296171c1a65b3a0bedb6188e5e2a1ed864f1a8",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 30:20",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "leah-c01fd1f8770014b0725bae",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 30:21:1",
+      "canonicalRef": "Rashi on Genesis 30:21:1",
+      "verseRef": "Genesis 30:21",
+      "episodeKey": "genesis-30-21",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.30.21.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "דינה. פֵּרְשׁוּ רַבּוֹתֵינוּ שֶׁדָּנָה לֵאָה דִּין בְּעַצְמָהּ, אִם זֶה זָכָר לֹא תְהֵא רָחֵל אֲחוֹתִי כְּאַחַת הַשְּׁפָחוֹת, וְהִתְפַּלְּלָה עָלָיו וְנֶהְפַּךְ לִנְקֵבָה (ברכות ס'):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi cites the sages' reading that Leah prayed out of concern for Rachel before Dinah's birth.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Midrash from Berakhot 60a, not an explicit account in the verse, not medical advice or prediction.",
+      "keywords": [
+        "Rashi",
+        "Genesis 30:21",
+        "Rashi",
+        "cites",
+        "the",
+        "sages'",
+        "reading",
+        "that",
+        "Leah",
+        "prayed"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-b67b63385eedf6a2d4b0",
+        "textSha256": "e5f8fbbfca3fd45624d6d8b8fa5479c01ff625072e90984342bf1cb67cdbc8c2",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 30:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "leah-cbbad7ddf16d5ad574b4de",
+      "personaIds": [
+        "leah"
+      ],
+      "parshaIds": [
+        7
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 31:16:3",
+      "canonicalRef": "Sforno on Genesis 31:16:3",
+      "verseRef": "Genesis 31:16",
+      "episodeKey": "genesis-31-16",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.31.16.3",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כֹּל אֲשֶׁר אָמַר אֱלֹהִים. בִּלְבַד עֲשֵׂה, נְהַג וָלֵךְ, וְאַל תִּטּוֹל רְשׁוּת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno understands the sisters' answer as telling Yaakov to act upon Hashem's instruction and go without asking permission.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Joint reply of Rachel and Leah to Yaakov, not a documented independent speech by Leah or general permission to leave without consultation.",
+      "keywords": [
+        "Sforno",
+        "Genesis 31:16",
+        "Sforno",
+        "understands",
+        "the",
+        "sisters'",
+        "answer",
+        "as",
+        "telling",
+        "Yaakov"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-1.json",
+        "sha256": "1dca70d45e819e9c81a636b3ff0592574a565ef05251851b7f7844739135b7bd",
+        "id": "work-d3f27c8ae4fead177bc3",
+        "textSha256": "2a3dbcf68c9571b602f28c71db858e978473c87540c9713373e3766d89f6af22",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 31:16",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "yaakov"
+    }
+  ]
+}

@@ -61,6 +61,31 @@
       "stage": 12,
       "start": "Genesis 47:28",
       "end": "Genesis 50:26"
+    },
+    {
+      "stage": 13,
+      "start": "Exodus 1:1",
+      "end": "Exodus 6:1"
+    },
+    {
+      "stage": 16,
+      "start": "Exodus 13:17",
+      "end": "Exodus 17:16"
+    },
+    {
+      "stage": 36,
+      "start": "Numbers 8:1",
+      "end": "Numbers 12:16"
+    },
+    {
+      "stage": 39,
+      "start": "Numbers 19:1",
+      "end": "Numbers 22:1"
+    },
+    {
+      "stage": 49,
+      "start": "Deuteronomy 21:10",
+      "end": "Deuteronomy 25:19"
     }
   ],
   "knownCanonicalCursors": [
@@ -1466,7 +1491,27 @@
     "Genesis 50:23",
     "Genesis 50:24",
     "Genesis 50:25",
-    "Genesis 50:26"
+    "Genesis 50:26",
+    "Exodus 2:4",
+    "Exodus 15:20",
+    "Exodus 15:21",
+    "Numbers 12:1",
+    "Numbers 12:2",
+    "Numbers 12:3",
+    "Numbers 12:4",
+    "Numbers 12:5",
+    "Numbers 12:6",
+    "Numbers 12:7",
+    "Numbers 12:8",
+    "Numbers 12:10",
+    "Numbers 12:11",
+    "Numbers 12:12",
+    "Numbers 12:13",
+    "Numbers 12:14",
+    "Numbers 12:15",
+    "Numbers 20:1",
+    "Numbers 20:2",
+    "Deuteronomy 24:9"
   ],
   "personaCursorWindows": {
     "sarah": [
@@ -1601,9 +1646,74 @@
         "start": "Genesis 35:16",
         "end": "Genesis 35:20"
       }
+    ],
+    "leah": [
+      {
+        "stage": 7,
+        "start": "Genesis 29:23",
+        "end": "Genesis 29:30"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 29:31",
+        "end": "Genesis 29:35"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 30:14",
+        "end": "Genesis 30:17"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 31:14",
+        "end": "Genesis 31:18"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 30:19",
+        "end": "Genesis 30:21"
+      }
+    ],
+    "miriam": [
+      {
+        "stage": 16,
+        "start": "Exodus 15:20",
+        "end": "Exodus 15:21"
+      },
+      {
+        "stage": 36,
+        "start": "Numbers 12:1",
+        "end": "Numbers 12:8"
+      },
+      {
+        "stage": 36,
+        "start": "Numbers 12:10",
+        "end": "Numbers 12:15"
+      }
     ]
   },
   "generationEndBefore": {
-    "rachel": "Genesis 35:18"
+    "rachel": "Genesis 35:18",
+    "miriam": "Numbers 20:1"
+  },
+  "addedRangeAuthority": {
+    "dialogueCatalogSha256": "1708db07ed537ebbd6b36f4908e759b43fdc8b1998a2dc1481e9a13c108f8467",
+    "stages": [
+      13,
+      16,
+      36,
+      39,
+      49
+    ],
+    "newCursorsFrom": "Exact archived Torah episode windows or individual verse locators in the reviewed Miriam commentary; not all five books or all passages within a parsha."
+  },
+  "sameStageOnly": [
+    "leah",
+    "miriam"
+  ],
+  "personaAdditionalCursors": {
+    "leah": [
+      "Genesis 30:19"
+    ]
   }
 }
