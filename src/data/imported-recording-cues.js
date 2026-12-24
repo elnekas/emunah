@@ -1,3 +1,4 @@
+import { t28StageCues } from './recording-t28-stage-cues.js';
 import { geminiCourseDiagrams } from './gemini-course-assets.js';
 import { r058PoleVisual, r058PoleCues } from './recording-r058.js';
 import { r057TravelVisual, r057TravelCues } from './recording-r057.js';
@@ -332,6 +333,8 @@ export function recordingImportedVisual(canonical, source, beat) {
 
 // This pilot is opt-in by exact source, beat and visual; no legacy highlights are restored.
 export function importedRecordingCues(visual, source, beat, start, end) {
+  const stagePilot=t28StageCues(visual,source,beat,start,end);
+  if(stagePilot.length)return stagePilot;
   const group = groupForBeat(source,beat);
   if (!group || visual?.variant !== 'imported' || visual.id !== group.visual.id) return [];
   return group.cues.get(beat).flatMap(([at, labelId]) => {
