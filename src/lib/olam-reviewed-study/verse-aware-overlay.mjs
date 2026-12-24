@@ -1,4 +1,5 @@
 import {isReviewedAharonComment,isReviewedHillel} from './aharon-boundary.mjs';
+import {isReviewedYehudahComment} from './yehudah-boundary.mjs';
 import {isReviewedYehoshuaComment} from './yehoshua-boundary.mjs';
 // Offline integration reference: only the reviewed additive character overlays.
 // Never replace native seeds or original chat execution; no network request.
@@ -49,7 +50,7 @@ export function createVerseAwareOverlay({scope,overlays}){
     e.kind!=='commentary'||e.evidenceRole!=='attributed-interpretation'||!allowedRights.has(e.license)||
     !clean(e.hebrew)||[...e.hebrew].length>3600||!clean(e.voiceBoundary)||
     !clean(e.authorId)||!clean(e.author)||!clean(e.version)||!clean(e.versionSource)||!clean(e.canonicalRef)||
-    !(personaId==='aharon'?isReviewedAharonComment(e):personaId==='yehoshua'?isReviewedYehoshuaComment(e):e.candidatePolicy?.includes('requires-verse-aware-scope'))||
+    !(personaId==='aharon'?isReviewedAharonComment(e):personaId==='yehoshua'?isReviewedYehoshuaComment(e):personaId==='yehudah'?isReviewedYehudahComment(e):e.candidatePolicy?.includes('requires-verse-aware-scope'))||
     !['source-panel-only','display-and-attributed-context'].includes(e.usePolicy)||
     !knownFor(personaId,e.verseRef)||!knownFor(personaId,e.earliestVerseRef)||
     parse(e.earliestVerseRef)<parse(e.verseRef)||
@@ -62,7 +63,7 @@ export function createVerseAwareOverlay({scope,overlays}){
    // windows are browse-only. Never relax stage/earliest bounds for such rows.
    if(!r||!personaWindows.has(personaId)||sourceAt<r[0]||sourceAt>r[1]||availableAt>r[1]||
       (e.browseOnlyWholeLife===true
-        ? (!['miriam','aharon','yehoshua'].includes(personaId)||e.usePolicy!=='source-panel-only')
+        ? (!['miriam','aharon','yehoshua','yehudah'].includes(personaId)||e.usePolicy!=='source-panel-only')
         : !personaWindows.get(personaId).some(w=>w.stage===stage&&sourceAt>=w.start&&sourceAt<=w.end&&availableAt<=w.end)))
      throw Error('Wrong verse/stage or unreviewed character episode');
    if((e.crossIdentification||e.sourceSpeaker&&e.sourceSpeaker!==personaId)&&e.usePolicy!=='source-panel-only')throw Error('Indirect identification or other speaker cannot enter generation');
@@ -114,7 +115,7 @@ export function createVerseAwareOverlay({scope,overlays}){
   // A death verse may still be browsed as an attributed source, but cannot
   // supply newly reviewed in-scene voice context at or after that cutoff.
   if(purpose==='generation'&&generationEndBefore.has(id)&&v>=generationEndBefore.get(id))return [];
-  return rows.filter(e=>!e.browseOnlyWholeLife&&(!['aharon','yehoshua'].includes(id)||e.verseRef===cursor)&&(sameStageOnly.has(id)?e.parshaIds[0]===stage:e.parshaIds[0]<=stage)&&parse(e.earliestVerseRef)<=v&&
+  return rows.filter(e=>!e.browseOnlyWholeLife&&(!['aharon','yehoshua','yehudah'].includes(id)||e.verseRef===cursor)&&(sameStageOnly.has(id)?e.parshaIds[0]===stage:e.parshaIds[0]<=stage)&&parse(e.earliestVerseRef)<=v&&
    (purpose==='panel'||e.usePolicy==='display-and-attributed-context'));
  }
  function offer(params,rankedIds,{maxEntries=6,maxChars=6500}={}){

@@ -6,8 +6,8 @@ import {readingRows,discussId} from '../src/components/olam-katan/reviewed-readi
 import * as N from '../src/lib/olam-katan-ledger-citations.js';
 const a=fs.readdirSync(new URL('../public/olam-katan/',import.meta.url)).filter(n=>n.startsWith('ledger-source-citations')).map(n=>JSON.parse(fs.readFileSync(new URL('../public/olam-katan/'+n,import.meta.url))));const entries=N.mergeLedgerSources(a);
 globalThis.fetch=async path=>new Response(fs.readFileSync(new URL('../public'+path,import.meta.url)));
-test('432 explicit passage and language combinations preserve role and attribution',async()=>{
-let tests=0,blocked=0,added=0,fallback=[],roles=['rachel','sarah','yitzchak','rivkah','leah','miriam','aharon','yehoshua'];
+test('480 explicit passage and language combinations preserve role and attribution',async()=>{
+let tests=0,blocked=0,added=0,fallback=[],roles=['rachel','sarah','yitzchak','rivkah','leah','miriam','aharon','yehoshua','yehudah'];
 for(const id of roles)for(const lang of ['en','es','he']){
  const h=await loadReviewedScope(id,N);
  const who={mode:'character',id,lang,individual:true,explicitSelection:true,parshaId:7},key={};
@@ -30,5 +30,5 @@ for(const id of roles)for(const lang of ['en','es','he']){
 }
 console.log(JSON.stringify({tests,blocked,added,fallback},null,2)); assert.equal(fallback.length,0);
 
-assert.deepEqual([tests,blocked,added],[432,201,231]);
+assert.deepEqual([tests,blocked,added],[480,228,252]);
 });

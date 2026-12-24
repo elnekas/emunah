@@ -37,5 +37,7 @@ export const ASSET_LOCK = Object.freeze(Object.fromEntries(Object.entries({
   "scope-aharon": ["scope-aharon.json", 2933, "b0de25279137655b1f41778005a2cdac4282aa1ca43d0be99fb60faf68ee930a"],
   "aharon": ["aharon.json", 44978, "ac6531a4dc912ec3ad7750bfa501423efae3dfe127b30afc2baf482bf7767d43"],
   "scope-yehoshua": ["scope-yehoshua.json", 1512, "05af78fbf20eefe633d0c7e0a9dccc6304c1bc210510276dc5469bf245127d18"],
-  "yehoshua": ["yehoshua.json", 23320, "c54fe012fa2ea28723906cb95c63e9bc119aedacc30e6056be54a81367fe7349"]
+  "yehoshua": ["yehoshua.json", 23320, "c54fe012fa2ea28723906cb95c63e9bc119aedacc30e6056be54a81367fe7349"],
+  "scope-yehudah": ["scope-yehudah.json", 1444, "8e639dd8c44981c5341aec0ecc30bf4bc1f480a5356c1adc84a7707d222a8f41"],
+  "yehudah": ["yehudah.json", 37288, "a1d8209beb9aa99f1799e8737f7f10d1a8654ad45814f76be45cc9a3f35db817"]
 }).map(([k,v])=>[k,Object.freeze(v)])));
