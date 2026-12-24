@@ -240,6 +240,159 @@ const reviewed = {
         ]
       }
     }
+  },
+  "T26": {
+    "duration": 2196.352,
+    "rows": {
+      "T26-B06": {
+        "start": 711.74,
+        "end": 800.44,
+        "asset": "A10-S01-D01",
+        "url": "/visuals/gemini/A10-S01-D01.svg",
+        "pins": {
+          "woven_pattern": [
+            66,
+            78
+          ],
+          "unfinished_edge": [
+            85,
+            50
+          ]
+        },
+        "cues": [
+          [
+            770.51,
+            "unfinished_edge"
+          ],
+          [
+            775.23,
+            "woven_pattern"
+          ],
+          [
+            781.43,
+            "unfinished_edge"
+          ],
+          [
+            786.95,
+            null
+          ]
+        ]
+      },
+      "T26-B07": {
+        "start": 800.44,
+        "end": 933.53,
+        "asset": "A10-S01-D01",
+        "url": "/visuals/gemini/A10-S01-D01.svg",
+        "pins": {
+          "natural_cycles": [
+            24,
+            74
+          ],
+          "woven_pattern": [
+            66,
+            78
+          ]
+        },
+        "cues": [
+          [
+            822.92,
+            "woven_pattern"
+          ],
+          [
+            835.08,
+            null
+          ],
+          [
+            855.94,
+            "woven_pattern"
+          ],
+          [
+            862.95,
+            null
+          ],
+          [
+            891.4,
+            "natural_cycles"
+          ],
+          [
+            918.83,
+            null
+          ]
+        ]
+      },
+      "T26-B13": {
+        "start": 1259.81,
+        "end": 1324.79,
+        "asset": "A01-S07-D01",
+        "url": "/visuals/gemini/A01-S07-D01.svg",
+        "pins": {
+          "emunah_awareness": [
+            33,
+            64
+          ],
+          "daat_contents": [
+            82,
+            53
+          ]
+        },
+        "cues": [
+          [
+            1288.87,
+            "daat_contents"
+          ],
+          [
+            1292.59,
+            null
+          ],
+          [
+            1300.71,
+            "emunah_awareness"
+          ]
+        ]
+      },
+      "T26-B27": {
+        "start": 2095.08,
+        "end": 2164.02,
+        "asset": "A20-S06-D01",
+        "url": "/visuals/gemini/A20-S06-D01.svg",
+        "pins": {
+          "identical_appearance": [
+            26,
+            53
+          ],
+          "approval_tally": [
+            16,
+            25
+          ],
+          "guest_need": [
+            74,
+            37
+          ]
+        },
+        "cues": [
+          [
+            2114.18,
+            "identical_appearance"
+          ],
+          [
+            2127.3,
+            null
+          ],
+          [
+            2133.58,
+            "guest_need"
+          ],
+          [
+            2148.62,
+            null
+          ],
+          [
+            2153.96,
+            "approval_tally"
+          ]
+        ]
+      }
+    }
   }
 };
 const owns = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
