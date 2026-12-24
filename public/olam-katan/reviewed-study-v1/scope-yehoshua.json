@@ -1,0 +1,82 @@
+{
+  "stageRanges": [
+    {
+      "stage": 16,
+      "start": "Exodus 13:17",
+      "end": "Exodus 17:16"
+    },
+    {
+      "stage": 18,
+      "start": "Exodus 21:1",
+      "end": "Exodus 24:18"
+    },
+    {
+      "stage": 21,
+      "start": "Exodus 30:11",
+      "end": "Exodus 34:35"
+    },
+    {
+      "stage": 36,
+      "start": "Numbers 8:1",
+      "end": "Numbers 12:16"
+    },
+    {
+      "stage": 37,
+      "start": "Numbers 13:1",
+      "end": "Numbers 15:41"
+    },
+    {
+      "stage": 41,
+      "start": "Numbers 25:10",
+      "end": "Numbers 30:1"
+    },
+    {
+      "stage": 52,
+      "start": "Deuteronomy 31:1",
+      "end": "Deuteronomy 31:30"
+    },
+    {
+      "stage": 54,
+      "start": "Deuteronomy 33:1",
+      "end": "Deuteronomy 34:12"
+    }
+  ],
+  "knownCanonicalCursors": [
+    "Exodus 17:9",
+    "Exodus 24:13",
+    "Exodus 33:11",
+    "Numbers 11:28",
+    "Numbers 14:9",
+    "Numbers 27:18",
+    "Numbers 27:20",
+    "Deuteronomy 31:23",
+    "Deuteronomy 34:9"
+  ],
+  "personaCursorWindows": {
+    "yehoshua": [
+      {
+        "stage": 21,
+        "start": "Exodus 33:11",
+        "end": "Exodus 33:11"
+      },
+      {
+        "stage": 41,
+        "start": "Numbers 27:18",
+        "end": "Numbers 27:18"
+      },
+      {
+        "stage": 41,
+        "start": "Numbers 27:20",
+        "end": "Numbers 27:20"
+      },
+      {
+        "stage": 52,
+        "start": "Deuteronomy 31:23",
+        "end": "Deuteronomy 31:23"
+      }
+    ]
+  },
+  "sameStageOnly": [
+    "yehoshua"
+  ]
+}

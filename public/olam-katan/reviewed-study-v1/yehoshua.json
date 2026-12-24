@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "yehoshua-7961636f987450663cef39",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Rashi on Exodus 17:9:1",
+      "ref": "Rashi on Exodus 17:9:1",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.17.9.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "בחר לנו. לִי וּלְךָ – הִשְׁוָהוּ לוֹ; מִכָּאן אָמְרוּ חֲכָמִים יְהִי כְבוֹד תַּלְמִידְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ; וּכְבוֹד חֲבֵרְךָ כְּמוֹרָא רַבָּךְ מִנַּיִן? שֶׁנֶּאֱמַר \"וַיֹּאמֶר אַהֲרֹן אֶל מֹשֶׁה בִּי אֲדֹנִי\", וַהֲלֹא אַהֲרֹן גָּדוֹל מֵאָחִיו הָיָה וְעוֹשֶׂה אֶת חֲבֵרוֹ כְּרַבּוֹ. וּמוֹרָא רַבָּךְ כְּמוֹרָא שָׁמַיִם מִנַּיִן? שֶׁנֶּאֱמַר \"אֲדֹנִי מֹשֶׁה כְּלָאֵם\" – כַּלֵּם מִן הָעוֹלָם, חַיָּבִין הֵם כְּלָיָה, הַמּוֹרְדִים בְּךָ כְּאִלּוּ מָרְדוּ בְּהַקָּבָּ\"ה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-1.json",
+        "sha256": "f2953472d605bdba4d88f24de4d0ea10c2830d6b1927cb119ef0cf69a2debc56",
+        "id": "work-a2c3dc33df3c9c90cc6d",
+        "textSha256": "e8dbb5c4a93361d1c8d3f3ecd6768912e78bd7dd6664735f84748ab000ce2ba0",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        16
+      ],
+      "episodeKey": "exodus-17-9",
+      "verseRef": "Exodus 17:9",
+      "earliestVerseRef": "Exodus 17:9",
+      "reviewedClaim": "Rashi reads Moshe's plural \"for us\" as honoring his student; the ethical lesson is addressed to the teacher.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Do not credit Yehoshua as author of the maxim, or invent his response.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-2801a2c164baaa49d97cb0",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Haamek Davar on Exodus 24:13:1",
+      "ref": "Haamek Davar on Exodus 24:13:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Exodus.24.13.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויהושע משרתו. לא עשה כן בכל עליות עד כה ובלי ספק הי׳ כאן עפ״י ה׳ בקבלה. ולא הי׳ משה עושה מדעתו אם לא עפ״י ה׳ ולכונה מיוחדת והיינו משום שהי׳ יהושע מיוחד להיות ראש המקבלים תורה שבע״פ. לקבל מאור התורה מנגד אור תורה שבכתב שניתן למשה. וכמו אור הלבנה המקבל מאור השמש וע׳ מש״כ בפ׳ וילך בס״ד:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-exodus-2.json",
+        "sha256": "bf59e1a935fb04ee3770c5c1a2a77d54747c34f02b6dca54a7fc884bfb341af4",
+        "id": "work-44d7076dc51539b5d0e4",
+        "textSha256": "8f1faa9b83dacf8fb06594318d0793499c5539358942a6cd0ac611cd67999786",
+        "editionExportSha256": "5c05b18bceb90c0499b2568d2a0ad5922684134263c8fc5648ace59f074f7c1e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        18
+      ],
+      "episodeKey": "exodus-24-13",
+      "verseRef": "Exodus 24:13",
+      "earliestVerseRef": "Exodus 24:13",
+      "reviewedClaim": "The Netziv relates Yehoshua's attendance to his future place receiving the Oral Torah, comparing his reception to moonlight from the sun.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Retrospective commentary, not an early prediction spoken by Yehoshua.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-cbb07fc4df57673893f1f0",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Exodus 33:11:3",
+      "ref": "Sforno on Exodus 33:11:3",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus.33.11.3",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "לֹא יָמִישׁ מִתּוֹךְ הָאֹהֶל. לִמְנוֹעַ שֶׁלֹּא יִכָּנֵס שָׁם אָדָם מִיִּשְׂרָאֵל, מִפְּנֵי שֶׁהָיוּ כֻלָּם נְזוּפִים אָז, וְהַמָּקוֹם הָיָה מוּכָן לִשְׁרִיַּת שְׁכִינָה, כְּעִנְיַן \"אַל תִּקְרַב הֲלֹם\" (שמות ג:ה) שֶׁנֶּאֱמַר לְמֹשֶׁה, בִּהְיוֹתוֹ אָז בִּלְתִּי מוּכָן בְּמַסְפִּיק לַמָּקוֹם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-exodus-1.json",
+        "sha256": "58a2447b1ee44043bb69a7f68a8167806d0aec1481bc006a90ae40f656d1dcb5",
+        "id": "work-b7dd4073d67cd71595f0",
+        "textSha256": "1052e5ef2811731f7a664cd1b035e2650b375918e3694ddeff4233576cf382a0",
+        "editionExportSha256": "c7d5ae82a501ed0f3eaff27ab2fc728cd8663faa2a15834bfadbf695664f7f81"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        21
+      ],
+      "episodeKey": "exodus-33-11",
+      "verseRef": "Exodus 33:11",
+      "earliestVerseRef": "Exodus 33:11",
+      "reviewedClaim": "Sforno explains Yehoshua remaining in the tent as guarding access while Israel was under rebuke and the place was prepared for the Divine Presence.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. A particular episode, not a general rule excluding people from Torah study.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Exodus 33:11",
+        "end": "Exodus 33:11"
+      }
+    },
+    {
+      "id": "yehoshua-bdbdc4cf78f81900ddbc9b",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Numbers 11:28:1",
+      "ref": "Sforno on Numbers 11:28:1",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.11.28.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אֲדֹנִי מֹשֶׁה כְּלָאֵם. שֶׁחָשַׁב שֶׁלֹּא יָצְאוּ הָאֹהֱלָה לְהַרְאוֹת שֶׁיִּתְנַבְּאוּ בִּלְתִּי אֲצִילוּת מִמֹּשֶׁה רַבֵּינוּ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-a546e915e2942ce6ab2e",
+        "textSha256": "04e01f659bed5453e64f73b105bce40d19451f8f8faeda76c73296886e2e3cb9",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        36
+      ],
+      "episodeKey": "numbers-11-28",
+      "verseRef": "Numbers 11:28",
+      "earliestVerseRef": "Numbers 11:28",
+      "reviewedClaim": "Sforno reads Yehoshua as concerned that Eldad and Medad had stayed away from the tent to demonstrate prophecy independent of Moshe.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is a reading of Yehoshua's concern, not proof of the two elders' motives.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-1957270a01ec0ede03196d",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Numbers 14:9:2",
+      "ref": "Sforno on Numbers 14:9:2",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.14.9.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְאַתֶּם אַל תִּירְאוּ. הִנֵּה אִם לֹא תִמְרְדוּ יְבִיאֶנּוּ הָאֵל.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-f81c89b38d2e9f544531",
+        "textSha256": "be1f2667492549a1104eef775f749a43a417404053e11846d74d91512a886108",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        37
+      ],
+      "episodeKey": "numbers-14-9",
+      "verseRef": "Numbers 14:9",
+      "earliestVerseRef": "Numbers 14:9",
+      "reviewedClaim": "Sforno takes the reassurance not to fear as conditional upon not rebelling; Hashem will bring the people into the land.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The Torah's address is shared by Yehoshua and Kalev; never ascribe a particular clause to one alone.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-11193d70a84e711cd45dd1",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Haamek Davar on Numbers 27:18:2",
+      "ref": "Haamek Davar on Numbers 27:18:2",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Numbers.27.18.2",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "איש אשר רוח בו. רוחו היינו דעתו עומד בפ״ע ואינו נמשך אחר נטיה רצונית להנאת עצמו או אחרים:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-numbers-2.json",
+        "sha256": "e8908e5986dc7a577987ef91eca72d904546c3460ab5ae3dffdbf8a00e4adda1",
+        "id": "work-d6ee4d91e96c6e9a02a0",
+        "textSha256": "3c8c37dd00bc7bb581ca1c8d8ad0d853c5a7846548a1bc2b1e7b7bbec3a9bfe4",
+        "editionExportSha256": "1746138d43beaf69a4a44747b845168548e3055d8752ca1a09ca8f114d0a59d2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        41
+      ],
+      "episodeKey": "numbers-27-18",
+      "verseRef": "Numbers 27:18",
+      "earliestVerseRef": "Numbers 27:18",
+      "reviewedClaim": "The Netziv reads “a man in whom there is spirit” as independent judgment, not bent by what would please oneself or others.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. An attributed interpretation of Yehoshua's qualification, not his self-assessment.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Numbers 27:18",
+        "end": "Numbers 27:18"
+      }
+    },
+    {
+      "id": "yehoshua-fd40ad70eb46972aac6df1",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Numbers 27:20:1",
+      "ref": "Sforno on Numbers 27:20:1",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.27.20.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְנָתַתָּה מֵהוֹדְךָ עָלָיו. הוֹד מַלְכוּת תֵּן לוֹ אֵיזֶה שְׂרָרָה בְּחַיֶּיךָ, שֶׁיַּתְחִילוּ לִנְהוֹג בּוֹ כָּבוֹד.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-c7289593bc8752f27bc8",
+        "textSha256": "4bfd3351b0ae76ddebd3560f4337d2be7c55ec0dc478510a2ebef5805ab8aef4",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        41
+      ],
+      "episodeKey": "numbers-27-20",
+      "verseRef": "Numbers 27:20",
+      "earliestVerseRef": "Numbers 27:20",
+      "reviewedClaim": "Sforno understands Moshe's giving of splendor as granting real authority during his own lifetime so the people will begin to honor his successor.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The instruction is given to Moshe about Yehoshua; no private speech is recorded here.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Numbers 27:20",
+        "end": "Numbers 27:20"
+      }
+    },
+    {
+      "id": "yehoshua-a5f344782c5d20785b24cc",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Haamek Davar on Numbers 27:20:2",
+      "ref": "Haamek Davar on Numbers 27:20:2",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Numbers.27.20.2",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "למען ישמעו וגו׳. שהרי ההעמדה והצווי לא הי׳ אלא לפני סנהדרין וראשי העדה. אבל בזה ההוד ידעו וישמעו כל עדת ב״י:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-numbers-2.json",
+        "sha256": "e8908e5986dc7a577987ef91eca72d904546c3460ab5ae3dffdbf8a00e4adda1",
+        "id": "work-d787a9a0634697fc6ec4",
+        "textSha256": "0ae91e91f3b3c5167b4d7026fd142ddb5632b75759c5fa266a47d17ba41a3219",
+        "editionExportSha256": "1746138d43beaf69a4a44747b845168548e3055d8752ca1a09ca8f114d0a59d2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        41
+      ],
+      "episodeKey": "numbers-27-20",
+      "verseRef": "Numbers 27:20",
+      "earliestVerseRef": "Numbers 27:20",
+      "reviewedClaim": "The Netziv distinguishes the appointment before the leaders from the sign of honor by which the entire community would recognize it.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. An account of public recognition, not a quotation of the people.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-63d05901396279e9595853",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Rashi on Deuteronomy 31:23:1",
+      "ref": "Rashi on Deuteronomy 31:23:1",
+      "url": "https://www.sefaria.org/Rashi_on_Deuteronomy.31.23.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויצו את יהושע בן נון. מוּסָב לְמַעְלָה כְּלַפֵּי שְׁכִינָה, כְּמוֹ שֶׁמְּפֹרָשׁ \"אֶל הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לָהֶם\":",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-deuteronomy-1.json",
+        "sha256": "cd73cb559e897a687933d3e16a8e953c269c6412743e5c6d4a599b87cde1b683",
+        "id": "work-a0554e64d1a5137847a4",
+        "textSha256": "321e9bdb76f584e99dcb55267a548e585f20b99a510cd0078570b67361fe56c7",
+        "editionExportSha256": "2da361007fb1d5da779f1343d35f9083a7d838a8b89668c956f1aee10d169031"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        52
+      ],
+      "episodeKey": "deuteronomy-31-23",
+      "verseRef": "Deuteronomy 31:23",
+      "earliestVerseRef": "Deuteronomy 31:23",
+      "reviewedClaim": "Rashi identifies Hashem as the speaker commissioning Yehoshua here, pointing to the first-person oath about the land.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Do not transfer Hashem's oath into Yehoshua's or Moshe's first-person voice.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "yehoshua-dd32bf0900829a2802af18",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Deuteronomy 31:23:1",
+      "ref": "Sforno on Deuteronomy 31:23:1",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy.31.23.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיְצַו אֶת יְהוֹשֻׁעַ. הָאֵל יִתְבָּרַךְ מִנָּה אָז אֶת יְהוֹשֻׁעַ לְנָגִיד, כְּמוֹ ״צִוִּיתִי שׁוֹפְטִים״ (שמואל ב ז:יא) וּ״צִוְּךָ לְנָגִיד״ (שמואל א כה:ל) וְדוֹמֵיהֶם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-deuteronomy-0.json",
+        "sha256": "05f3f480809a40c22c90a7374d38da9fed6234c71ab66500ca1ac72bc1951c80",
+        "id": "work-503b46cf82d43a4e65d8",
+        "textSha256": "6eb43107847d827b97c76bfec86fabb8df914f060edab3f8d67ef9f06d660eec",
+        "editionExportSha256": "0eef9f5d83d0dcd1b070d2599942d0adff5a3c1a77fb6251965b42fa766b8599"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        52
+      ],
+      "episodeKey": "deuteronomy-31-23",
+      "verseRef": "Deuteronomy 31:23",
+      "earliestVerseRef": "Deuteronomy 31:23",
+      "reviewedClaim": "Sforno interprets the charge as Hashem formally appointing Yehoshua to leadership.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Appointment is distinguished from the earlier words of Moshe in this chapter.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Deuteronomy 31:23",
+        "end": "Deuteronomy 31:23"
+      }
+    },
+    {
+      "id": "yehoshua-c4a913c01c43454d1bb3b0",
+      "personaIds": [
+        "yehoshua"
+      ],
+      "canonicalRef": "Sforno on Deuteronomy 34:9:1",
+      "ref": "Sforno on Deuteronomy 34:9:1",
+      "url": "https://www.sefaria.org/Sforno_on_Deuteronomy.34.9.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיַּעֲשׂוּ. יְהוֹשֻׁעַ וְיִשְׂרָאֵל.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-deuteronomy-1.json",
+        "sha256": "142231876988f1f51dbb30ad9012db12c8b09b79e9875cfc76e5f7593bee4f17",
+        "id": "work-902d570387c9123edd4b",
+        "textSha256": "8ecb7c3fc8ac547640a35fa7110ad88ac76f4124321f18deb4f5335bec52dba5",
+        "editionExportSha256": "0eef9f5d83d0dcd1b070d2599942d0adff5a3c1a77fb6251965b42fa766b8599"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        54
+      ],
+      "episodeKey": "deuteronomy-34-9",
+      "verseRef": "Deuteronomy 34:9",
+      "earliestVerseRef": "Deuteronomy 34:9",
+      "reviewedClaim": "Sforno understands the plural “they did” to include both Yehoshua and Israel.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is not a claim of sole authorship or of independent authority apart from the command.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    }
+  ]
+}
