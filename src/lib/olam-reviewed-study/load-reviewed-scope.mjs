@@ -18,7 +18,7 @@ export async function loadReviewedScope(personaId,nativeFns,{signal}={}) {
     if(bytes.byteLength!==size)throw new Error('Incomplete reviewed reading');
     return [bytes,digest];
   }
-  const [[scopeBytes,scopeSha256],[overlayBytes,overlaySha256]]=await Promise.all([load(['aharon','yehoshua','yehudah'].includes(personaId)?'scope-'+personaId:'scope'),load(personaId)]);
+  const [[scopeBytes,scopeSha256],[overlayBytes,overlaySha256]]=await Promise.all([load(['aharon','yehoshua','yehudah','noach'].includes(personaId)?'scope-'+personaId:'scope'),load(personaId)]);
   const overlay=await createVerifiedVerseAwareOverlay({scopeBytes,scopeSha256,shelves:[{personaId,overlayBytes,overlaySha256}]});
   if(signal?.aborted)throw new Error('Study cancelled');
   return createNativeDialogueScope({overlay,nativeWrap:nativeFns.wrapLedgerCitationTurn,wire:prepareNativeReviewedTurn,
