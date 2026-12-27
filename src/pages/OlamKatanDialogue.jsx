@@ -17,6 +17,7 @@ import {loadRivkahSourceSeed,attachExplicitRivkahSeed,isExplicitRivkah} from '@/
 import {loadYitzchakSourceSeed,attachExplicitYitzchakSeed,isExplicitYitzchak} from '@/lib/olam-reviewed-study/yitzchak-native-seed.mjs';
 import {loadRachelSourceSeed,attachExplicitRachelSeed,isExplicitRachel} from '@/lib/olam-reviewed-study/rachel-native-seed.mjs';
 import {loadLeahSourceSeed,attachExplicitLeahSeed,isExplicitLeah} from '@/lib/olam-reviewed-study/leah-native-seed.mjs';
+import {loadNoachSourceSeed,attachExplicitNoachSeed,isExplicitNoach} from '@/lib/olam-reviewed-study/noach-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -170,6 +171,15 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadLeahSourceSeed().then(rows=>{if(active)setLeahSeed(rows);},()=>{if(active)setLeahSeed([]);});
     return ()=>{active=false;};
   },[wantsLeahSeed,leahSeed]);
+  const wantsNoachSeed=stage==='chat'&&initialMode==='character'&&isExplicitNoach(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='noach'&&c.archetypeId==='noach-tevah'&&c.name==='Noach');
+  const [noachSeed,setNoachSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsNoachSeed||noachSeed!==null)return;
+    let active=true;
+    loadNoachSourceSeed().then(rows=>{if(active)setNoachSeed(rows);},()=>{if(active)setNoachSeed([]);});
+    return ()=>{active=false;};
+  },[wantsNoachSeed,noachSeed]);
   const chatFigure=useMemo(()=>{
     if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
     if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
@@ -179,8 +189,9 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     if(wantsYitzchakSeed)return attachExplicitYitzchakSeed(activeFigure,selectedCharId,yitzchakSeed);
     if(wantsRachelSeed)return attachExplicitRachelSeed(activeFigure,selectedCharId,rachelSeed);
     if(wantsLeahSeed)return attachExplicitLeahSeed(activeFigure,selectedCharId,leahSeed);
+    if(wantsNoachSeed)return attachExplicitNoachSeed(activeFigure,selectedCharId,noachSeed);
     return activeFigure;
-  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,activeFigure,selectedCharId]);
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -195,7 +206,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
