@@ -27,7 +27,8 @@
     {
       "number": 1,
       "title": "Matrix of Reality: Olam, Shanah, Nefesh",
-      "lesson": null
+      "lesson": "the-year-as-an-inner-map",
+      "readingOnly": true
     },
     {
       "number": 2,
@@ -126,6 +127,360 @@
     }
   ],
   "lessons": [
+    {
+      "id": "the-year-as-an-inner-map",
+      "number": 1,
+      "readingOnly": true,
+      "title": "The year as an inner map",
+      "subtitle": "Why is Nisan the first month when Rosh Hashanah is in Tishrei?",
+      "intro": "A later class revisited the foundations for new learners after the discussion of the fast of Tevet. This reading belongs to the first topic in the course map; it is not a claim about which meeting came first.",
+      "chapters": [
+        {
+          "id": "framework",
+          "title": "Torah, world, person",
+          "body": "Start with two ideas: Torah as the pattern of creation, and the person as a small world. Read together, they open a question: if a place, a moment in the year and a human experience can echo one another, what might the calendar help us see in ourselves? The move from those two ideas to that question is the teacher’s interpretation.",
+          "readings": [
+            {
+              "label": "Torah as the pattern: Zohar, Terumah 61:635",
+              "url": "https://www.sefaria.org/Zohar%2C_Terumah.61.635"
+            },
+            {
+              "label": "A person as a small world: Avot DeRabbi Natan 31:3",
+              "url": "https://www.sefaria.org/Avot_DeRabbi_Natan.31.3"
+            }
+          ]
+        },
+        {
+          "id": "siege-reprise",
+          "title": "An inner sanctuary and its walls",
+          "body": "The siege of Jerusalem began while its walls were still standing. The fast recalls that beginning. The class draws an analogy: a public role can protect an inner life when you can choose how to inhabit it. The same role can become confining when it is the only way you are allowed to be.",
+          "readings": [
+            {
+              "label": "The start of the siege: Ezekiel 24:1–2",
+              "url": "https://www.sefaria.org/Ezekiel.24.1-2"
+            },
+            {
+              "label": "Distinguishing the two breaches: Taanit 28b",
+              "url": "https://www.sefaria.org/Taanit.28b"
+            }
+          ],
+          "diagram": "r070-sanctuary-three-scales",
+          "alt": "World: Jerusalem has walls and a sanctuary. Time: the fast of the tenth of Tevet recalls the siege. Person: the teacher compares a chosen public role to a boundary whose gate one can still open. These are not equivalent historical assertions.",
+          "related": {
+            "id": "asarah-btevet",
+            "label": "Read the full Asarah B’Tevet lesson"
+          }
+        },
+        {
+          "id": "year-lens",
+          "title": "What would a year look like from the inside?",
+          "body": "Sefer Yetzirah sets patterns of world, year and person beside one another. Here the twelve months become a way to ask twelve different questions about human experience. The links to tribes follow a separate tradition; the examples of everyday practice are the teacher’s. This is a map for study, not a horoscope.",
+          "readings": [
+            {
+              "label": "The three dimensions: Sefer Yetzirah, Gra version 5:3",
+              "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.3"
+            },
+            {
+              "label": "The camp order: Numbers 2",
+              "url": "https://www.sefaria.org/Numbers.2"
+            }
+          ]
+        },
+        {
+          "id": "two-new-years",
+          "title": "Why is Rosh Hashanah in month seven?",
+          "body": "Nisan is the first of the numbered months. Tishrei is the new year for counting years and for other purposes named in the Mishnah. So “the first month” and “a new year” answer different questions. The teacher next connects Rosh Hashanah with the creation of humanity.",
+          "readings": [
+            {
+              "label": "The first of the months: Exodus 12:2",
+              "url": "https://www.sefaria.org/Exodus.12.2"
+            },
+            {
+              "label": "The seventh month: Leviticus 23:24",
+              "url": "https://www.sefaria.org/Leviticus.23.24"
+            },
+            {
+              "label": "Different new years: Mishnah Rosh Hashanah 1:1",
+              "url": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.1.1"
+            }
+          ],
+          "note": {
+            "label": "Editorial correction · 12:36 in the original class",
+            "text": "The speaker says, “It’s the seventh day of creation.” Genesis places the creation of humanity on day six. On day seven Hashem ceased from creation. This note corrects the reference, not the original recording.",
+            "readings": [
+              {
+                "label": "Day six: Genesis 1:26–31",
+                "url": "https://www.sefaria.org/Genesis.1.26-31"
+              },
+              {
+                "label": "Day seven: Genesis 2:1–3",
+                "url": "https://www.sefaria.org/Genesis.2.1-3"
+              }
+            ]
+          },
+          "diagram": "r070-two-beginnings",
+          "alt": "A common year has twelve positions around the ring. Numbering the months begins with Nisan; Tishrei is month seven. A second reckoning starts the year at Tishrei. This diagram does not claim those are the only new years or depict leap-year intercalation.",
+          "related": {
+            "id": "rosh-chodesh",
+            "label": "Explore how a new month is declared"
+          }
+        },
+        {
+          "id": "spring",
+          "title": "Speech, thought, movement",
+          "body": "At Pesach, tell the Exodus story to someone else: speech makes memory something you can transmit. In Iyar, consider what freedom asks of you. In Sivan, let receiving Torah change what you actually do. The Omer links these moments; counting begins on 16 Nisan, not on the first day of Iyar.",
+          "readings": [
+            {
+              "label": "Counting the Omer: Leviticus 23:15–16",
+              "url": "https://www.sefaria.org/Leviticus.23.15-16"
+            },
+            {
+              "label": "The first harvest: Mishnah Menachot 10:3",
+              "url": "https://www.sefaria.org/Mishnah_Menachot.10.3"
+            },
+            {
+              "label": "Who could bring the second Pesach: Numbers 9:9–12",
+              "url": "https://www.sefaria.org/Numbers.9.9-12"
+            },
+            {
+              "label": "The offering and the meal: Exodus 12:6–8",
+              "url": "https://www.sefaria.org/Exodus.12.6-8"
+            }
+          ]
+        },
+        {
+          "id": "sight-hearing",
+          "title": "What can I see? What can I hear?",
+          "body": "Tammuz invites a pause between seeing and interpreting. Av moves the question to hearing: when something familiar gives way, what deserves your attention? A siren points beyond its sound to an event that needs a response. It is an analogy, not a diagnosis. And the teacher sets a firm limit on “what I see reflects me”: people do not cause another person’s mistreatment by the way they perceive it.",
+          "note": {
+            "label": "Text and interpretation",
+            "text": "The water-and-heart comparison in Proverbs is the verse used in class. The reflection on perception is the teacher’s application. In Eikhah, peh precedes ayin in chapters 2, 3 and 4; the Gemara connects the order with the spies speaking before seeing.",
+            "readings": [
+              {
+                "label": "Proverbs 27:19",
+                "url": "https://www.sefaria.org/Proverbs.27.19"
+              },
+              {
+                "label": "Eikhah 2:16–17",
+                "url": "https://www.sefaria.org/Lamentations.2.16-17"
+              },
+              {
+                "label": "Sanhedrin 104b",
+                "url": "https://www.sefaria.org/Sanhedrin.104b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "change",
+          "title": "From listening to action to balance",
+          "body": "Elul asks what action can follow an insight. Getting up for Selichot or returning to an area of study makes a change concrete. Tishrei asks a different question: once a strong correction has helped us change direction, how can we find a balance we can actually sustain?",
+          "readings": [
+            {
+              "label": "Related reading: Rambam, Human Dispositions 2:2",
+              "url": "https://www.sefaria.org/Mishneh_Torah%2C_Human_Dispositions.2.2"
+            }
+          ],
+          "diagram": "r070-three-months-of-change",
+          "alt": "A rise, a level balance, and a scent cue: the teacher connects Elul with changing an action, Tishrei with a balanced relationship, and Cheshvan with recalling the commitment amid the ordinary routine. This is an application, not a prescription or a quote from Sefer Yetzirah."
+        },
+        {
+          "id": "quiet",
+          "title": "Change that survives a quiet Tuesday",
+          "body": "Cheshvan puts the work of the festivals to the test in ordinary routines. A small cue can bring an intention back, much like a scent recalls a memory. Kislev’s association with sleep opens a question about trust; the teacher connects Chanukah to making an inner place to meet Hashem.",
+          "diagram": "inner-sanctuary",
+          "alt": "An inner sanctuary gives a person a quiet place to return to amid surrounding noise.",
+          "related": {
+            "id": "kislev-chanukah",
+            "label": "Explore the inner sanctuary in the Chanukah lesson"
+          }
+        },
+        {
+          "id": "winter",
+          "title": "Limits, nourishment, reversal",
+          "body": "Tevet returns to boundaries: which limits protect a person, and which trap someone in a role? Shevat turns to food and asks how nourishment can serve a purpose beyond appetite. Adar ends the tour with laughter: a surprise can change how you understand what came before."
+        }
+      ],
+      "months": [
+        {
+          "name": "Nisan",
+          "tribe": "Yehudah",
+          "faculty": "Speech",
+          "letterSign": "ה · Aries (ram)",
+          "practice": "Why is telling the Exodus story to another person part of living it? The speaker links speech to telling our children at the Seder.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:7",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.7"
+          },
+          "reading": {
+            "label": "Exodus 13:8",
+            "url": "https://www.sefaria.org/Exodus.13.8"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Iyar",
+          "tribe": "Yissachar",
+          "faculty": "Thought",
+          "letterSign": "ו · Taurus",
+          "practice": "Between leaving Egypt and receiving the Torah, count and consider what freedom asks of you. Pesach Sheni supplies a concrete second opportunity.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:7",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.7"
+          },
+          "reading": {
+            "label": "Numbers 9:9–12",
+            "url": "https://www.sefaria.org/Numbers.9.9-12"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Sivan",
+          "tribe": "Zevulun",
+          "faculty": "Motion / walking",
+          "letterSign": "ז · Gemini",
+          "practice": "Receiving Torah is not the endpoint: let what you have studied change what you do.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:7",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.7"
+          },
+          "reading": {
+            "label": "Leviticus 23:15–16",
+            "url": "https://www.sefaria.org/Leviticus.23.15-16"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Tammuz",
+          "tribe": "Reuven",
+          "faculty": "Sight",
+          "letterSign": "ח · Cancer",
+          "practice": "Notice before deciding what a scene proves. The spies illustrate the danger of speaking ahead of seeing; the teacher explicitly limits the application where another person is abusive.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:8",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.8"
+          },
+          "reading": {
+            "label": "Proverbs 27:19",
+            "url": "https://www.sefaria.org/Proverbs.27.19"
+          },
+          "readingType": "Verse used in class"
+        },
+        {
+          "name": "Av",
+          "tribe": "Shimon",
+          "faculty": "Hearing",
+          "letterSign": "ט · Leo",
+          "practice": "When something falls apart, listen for what needs attention. The siren is the teacher’s example: attend to what it signals rather than confusing the warning with the danger.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:8",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.8"
+          },
+          "reading": {
+            "label": "Genesis 29:32–33",
+            "url": "https://www.sefaria.org/Genesis.29.32-33"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Elul",
+          "tribe": "Gad",
+          "faculty": "Action",
+          "letterSign": "י · Virgo",
+          "practice": "Turn what you heard into a specific commitment: get up for Selichot, study a neglected area, or change what you do.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:8",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.8"
+          }
+        },
+        {
+          "name": "Tishrei",
+          "tribe": "Ephraim",
+          "faculty": "Intimacy / connection",
+          "letterSign": "ל · Libra",
+          "practice": "Work back toward sustainable balance in your relationships. An overcorrection may help break a habit; it is not the equilibrium you want to live in.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:9",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.9"
+          },
+          "reading": {
+            "label": "Rambam, Human Dispositions 2:2",
+            "url": "https://www.sefaria.org/Mishneh_Torah%2C_Human_Dispositions.2.2"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Cheshvan",
+          "tribe": "Menashe",
+          "faculty": "Smell",
+          "letterSign": "נ · Scorpio",
+          "practice": "After the festivals, choose a small cue you can meet during an ordinary week. The teacher compares it to a familiar scent that brings a whole memory back.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:9",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.9"
+          }
+        },
+        {
+          "name": "Kislev",
+          "tribe": "Binyamin",
+          "faculty": "Sleep",
+          "letterSign": "ס · Sagittarius",
+          "practice": "As the nights lengthen, the teacher links sleep to trust and Chanukah to building an inner place to meet Hashem.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:9",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.9"
+          }
+        },
+        {
+          "name": "Tevet",
+          "tribe": "Dan",
+          "faculty": "Rogez / anger",
+          "letterSign": "ע · Capricorn",
+          "practice": "The teacher reads rogez through the question of limits: does the boundary protect your inner life, or trap you inside a role? This returns to the opening siege discussion.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:10",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.10"
+          },
+          "reading": {
+            "label": "Ezekiel 24:1–2",
+            "url": "https://www.sefaria.org/Ezekiel.24.1-2"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Shevat",
+          "tribe": "Asher",
+          "faculty": "Taste / eating",
+          "letterSign": "צ · Aquarius",
+          "practice": "In a month associated with trees, receive physical nourishment as an opportunity for service rather than treating appetite as its own end.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:10",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.10"
+          },
+          "reading": {
+            "label": "Mishnah Rosh Hashanah 1:1",
+            "url": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.1.1"
+          },
+          "readingType": "Related reading"
+        },
+        {
+          "name": "Adar",
+          "tribe": "Naftali",
+          "faculty": "Laughter",
+          "letterSign": "ק · Pisces",
+          "practice": "The surprising reversal in a joke becomes a way of reading the turn from concealment to joy in Purim.",
+          "gra": {
+            "label": "Sefer Yetzirah Gra Version 5:10",
+            "url": "https://www.sefaria.org/Sefer_Yetzirah_Gra_Version.5.10"
+          },
+          "reading": {
+            "label": "Esther 9:22",
+            "url": "https://www.sefaria.org/Esther.9.22"
+          },
+          "readingType": "Related reading"
+        }
+      ]
+    },
     {
       "id": "rosh-chodesh",
       "number": 2,
