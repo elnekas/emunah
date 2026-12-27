@@ -18,6 +18,7 @@ import {loadYitzchakSourceSeed,attachExplicitYitzchakSeed,isExplicitYitzchak} fr
 import {loadRachelSourceSeed,attachExplicitRachelSeed,isExplicitRachel} from '@/lib/olam-reviewed-study/rachel-native-seed.mjs';
 import {loadLeahSourceSeed,attachExplicitLeahSeed,isExplicitLeah} from '@/lib/olam-reviewed-study/leah-native-seed.mjs';
 import {loadNoachSourceSeed,attachExplicitNoachSeed,isExplicitNoach} from '@/lib/olam-reviewed-study/noach-native-seed.mjs';
+import {loadYehudahSourceSeed,attachExplicitYehudahSeed,isExplicitYehudah} from '@/lib/olam-reviewed-study/yehudah-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -180,6 +181,15 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadNoachSourceSeed().then(rows=>{if(active)setNoachSeed(rows);},()=>{if(active)setNoachSeed([]);});
     return ()=>{active=false;};
   },[wantsNoachSeed,noachSeed]);
+  const wantsYehudahSeed=stage==='chat'&&initialMode==='character'&&isExplicitYehudah(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='yehudah'&&c.archetypeId==='yosef-yehudah'&&c.name==='Yehudah');
+  const [yehudahSeed,setYehudahSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsYehudahSeed||yehudahSeed!==null)return;
+    let active=true;
+    loadYehudahSourceSeed().then(rows=>{if(active)setYehudahSeed(rows);},()=>{if(active)setYehudahSeed([]);});
+    return ()=>{active=false;};
+  },[wantsYehudahSeed,yehudahSeed]);
   const chatFigure=useMemo(()=>{
     if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
     if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
@@ -190,8 +200,9 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     if(wantsRachelSeed)return attachExplicitRachelSeed(activeFigure,selectedCharId,rachelSeed);
     if(wantsLeahSeed)return attachExplicitLeahSeed(activeFigure,selectedCharId,leahSeed);
     if(wantsNoachSeed)return attachExplicitNoachSeed(activeFigure,selectedCharId,noachSeed);
+    if(wantsYehudahSeed)return attachExplicitYehudahSeed(activeFigure,selectedCharId,yehudahSeed);
     return activeFigure;
-  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,activeFigure,selectedCharId]);
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,wantsYehudahSeed,yehudahSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -206,7 +217,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null) || (wantsYehudahSeed && yehudahSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
