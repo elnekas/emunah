@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "adam-torah-2-7-9",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 2:7-9",
+      "hebrew": "וייצר יהוה אלהים את האדם עפר מן האדמה ויפח באפיו נשמת חיים ויהי האדם לנפש חיה\nויטע יהוה אלהים גן בעדן מקדם וישם שם את האדם אשר יצר\nויצמח יהוה אלהים מן האדמה כל עץ נחמד למראה וטוב למאכל ועץ החיים בתוך הגן ועץ הדעת טוב ורע",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.2.7-9",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "formation",
+        "breath",
+        "garden",
+        "formación",
+        "aliento",
+        "jardín",
+        "נשמת חיים",
+        "גן עדן"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 2:7–9: narrator describes Hashem forming Adam, breathing life into him, planting and populating the garden. No direct speech by Adam; do not invent a recollection of his own pre-conscious creation.",
+      "canonicalRef": "Genesis 2:7-9",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-2-15-17",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 2:15-17",
+      "hebrew": "ויקח יהוה אלהים את האדם וינחהו בגן עדן לעבדה ולשמרה\nויצו יהוה אלהים על האדם לאמר מכל עץ הגן אכל תאכל\nומעץ הדעת טוב ורע לא תאכל ממנו כי ביום אכלך ממנו מות תמות",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.2.15-17",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "garden",
+        "work",
+        "guard",
+        "command",
+        "cultivar",
+        "cuidar",
+        "mandato",
+        "לעבדה ולשמרה"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 2:15: narrator describes placement and purpose; 2:16–17 are Hashem’s command addressed to Adam. These are not words spoken by Adam, nor proof of a separate private conversation with Chavah.",
+      "canonicalRef": "Genesis 2:15-17",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-2-19-20",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 2:19-20",
+      "hebrew": "ויצר יהוה אלהים מן האדמה כל חית השדה ואת כל עוף השמים ויבא אל האדם לראות מה יקרא לו וכל אשר יקרא לו האדם נפש חיה הוא שמו\nויקרא האדם שמות לכל הבהמה ולעוף השמים ולכל חית השדה ולאדם לא מצא עזר כנגדו",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.2.19-20",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "names",
+        "animals",
+        "nombres",
+        "animales",
+        "שמות"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 2:19–20: narrator describes presentation and naming of the creatures, and the absence of a suitable companion. No particular name or explanation in Adam’s direct speech is supplied.",
+      "canonicalRef": "Genesis 2:19-20",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-2-21-25",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 2:21-25",
+      "hebrew": "ויפל יהוה אלהים תרדמה על האדם ויישן ויקח אחת מצלעתיו ויסגר בשר תחתנה\nויבן יהוה אלהים את הצלע אשר לקח מן האדם לאשה ויבאה אל האדם\nויאמר האדם זאת הפעם עצם מעצמי ובשר מבשרי לזאת יקרא אשה כי מאיש לקחה זאת\nעל כן יעזב איש את אביו ואת אמו ודבק באשתו והיו לבשר אחד\nויהיו שניהם ערומים האדם ואשתו ולא יתבששו",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.2.21-25",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "partnership",
+        "wife",
+        "family",
+        "pareja",
+        "esposa",
+        "familia",
+        "אשה",
+        "בשר אחד"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 2:21–22 narrator describes sleep, forming Chavah and bringing her to Adam. 2:23 contains Adam’s actual words, beginning זאת הפעם and ending כי מאיש לקחה זאת. 2:24 is the narrator’s explanation, not a continuation of Adam’s speech. 2:25 is joint narrative context; do not invent either person’s private thoughts.",
+      "canonicalRef": "Genesis 2:21-25",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-3-6-13",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 3:6-13",
+      "hebrew": "ותרא האשה כי טוב העץ למאכל וכי תאוה הוא לעינים ונחמד העץ להשכיל ותקח מפריו ותאכל ותתן גם לאישה עמה ויאכל\nותפקחנה עיני שניהם וידעו כי עירמם הם ויתפרו עלה תאנה ויעשו להם חגרת\nוישמעו את קול יהוה אלהים מתהלך בגן לרוח היום ויתחבא האדם ואשתו מפני יהוה אלהים בתוך עץ הגן\nויקרא יהוה אלהים אל האדם ויאמר לו איכה\nויאמר את קלך שמעתי בגן ואירא כי עירם אנכי ואחבא\nויאמר מי הגיד לך כי עירם אתה המן העץ אשר צויתיך לבלתי אכל ממנו אכלת\nויאמר האדם האשה אשר נתתה עמדי הוא נתנה לי מן העץ ואכל\nויאמר יהוה אלהים לאשה מה זאת עשית ותאמר האשה הנחש השיאני ואכל",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.3.6-13",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "choice",
+        "hiding",
+        "responsibility",
+        "elección",
+        "esconderse",
+        "responsabilidad",
+        "איכה"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 3:6 narrator describes Chavah seeing/desiring the fruit, eating it and giving it to Adam; Adam eats. 3:7–8 narrator describes both opening their eyes, covering themselves, hearing Hashem’s voice and hiding. 3:9 Hashem asks Adam איכה. 3:10 Adam answers את קלך שמעתי בגן ואירא כי עירם אנכי ואחבא. 3:11 Hashem asks Adam who told him and whether he ate. 3:12 Adam answers האשה אשר נתתה עמדי הוא נתנה לי מן העץ ואכל. 3:13 Hashem addresses Chavah and Chavah answers הנחש השיאני ואכל. Do not attribute Chavah’s perception/desire or answer to Adam, or invent any additional dialogue.",
+      "canonicalRef": "Genesis 3:6-13",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-3-16-21",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 3:16-21",
+      "hebrew": "אל האשה אמר הרבה ארבה עצבונך והרנך בעצב תלדי בנים ואל אישך תשוקתך והוא ימשל בך\nולאדם אמר כי שמעת לקול אשתך ותאכל מן העץ אשר צויתיך לאמר לא תאכל ממנו ארורה האדמה בעבורך בעצבון תאכלנה כל ימי חייך\nוקוץ ודרדר תצמיח לך ואכלת את עשב השדה\nבזעת אפיך תאכל לחם עד שובך אל האדמה כי ממנה לקחת כי עפר אתה ואל עפר תשוב\nויקרא האדם שם אשתו חוה כי הוא היתה אם כל חי\nויעש יהוה אלהים לאדם ולאשתו כתנות עור וילבשם",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.3.16-21",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "consequence",
+        "garments",
+        "Eve",
+        "consecuencias",
+        "vestiduras",
+        "חוּה",
+        "כתנות עור"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 3:16 Hashem addresses Chavah, not Adam. 3:17–19 Hashem addresses Adam about the ground, toil, and return to dust; not Adam’s speech or a recollection of his own death. 3:20–21 narrator reports Adam naming Chavah and Hashem clothing both; no additional quoted remark from Adam or Chavah’s private intent.",
+      "canonicalRef": "Genesis 3:16-21",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-4-1-2",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 4:1-2",
+      "hebrew": "והאדם ידע את חוה אשתו ותהר ותלד את קין ותאמר קניתי איש את יהוה\nותסף ללדת את אחיו את הבל ויהי הבל רעה צאן וקין היה עבד אדמה",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.4.1-2",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "birth",
+        "Cain",
+        "Abel",
+        "nacimiento",
+        "Caín",
+        "הבל",
+        "קין"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 4:1–2 narrator describes Adam and Chavah, Cain and Abel’s births and occupations. In 4:1 קניתי איש את יהוה is Chavah speaking, not Adam. 4:2 narrator only; no additional speech or chronology beyond what these verses state.",
+      "canonicalRef": "Genesis 4:1-2",
+      "excerptPart": 1,
+      "excerptParts": 1
+    },
+    {
+      "id": "adam-torah-4-25",
+      "personaIds": [
+        "adam"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 4:25",
+      "hebrew": "וידע אדם עוד את אשתו ותלד בן ותקרא את שמו שת כי שת לי אלהים זרע אחר תחת הבל כי הרגו קין",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.4.25",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Seth",
+        "loss",
+        "birth",
+        "pérdida",
+        "nacimiento",
+        "שת"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 4:25 narrator says Adam knew his wife again, Chavah gave birth and named Seth. כי שת לי אלהים זרע אחר תחת הבל כי הרגו קין belongs to Chavah, not Adam. No explicit account here of Adam witnessing Cain’s act, private grief, a conversation after the loss, or a reconstruction of his motives.",
+      "canonicalRef": "Genesis 4:25",
+      "excerptPart": 1,
+      "excerptParts": 1
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import {
 } from '@/lib/olam-katan-dialogue';
 import {useAuth} from '@/lib/AuthContext';
 import {hasYaakovStudyOwner} from '@/lib/olam-reviewed-study/yaakov-boundary.mjs';
+import {loadAdamTorahSeed,attachExplicitAdamSeed,isExplicitAdam} from '@/lib/olam-reviewed-study/adam-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -87,6 +88,21 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     });
   }, [catalog, initialMode, selectedMefareshId, archetypeParam, selectedCharId, actorName, inline]);
 
+  // The legacy shared catalogue does not load this new asset. Only the actual,
+  // explicitly selected individual Adam's chat entry may ask for it; other
+  // people and default/composite/actorName fallbacks keep the original path.
+  const wantsAdamSeed=stage==='chat'&&initialMode==='character'&&isExplicitAdam(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='adam'&&c.archetypeId==='adam-chavah'&&c.name==='Adam');
+  const [adamSeed,setAdamSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsAdamSeed||adamSeed!==null)return;
+    let active=true;
+    loadAdamTorahSeed().then(rows=>{if(active)setAdamSeed(rows);},()=>{if(active)setAdamSeed([]);});
+    return ()=>{active=false;};
+  },[wantsAdamSeed,adamSeed]);
+  const chatFigure=useMemo(()=>wantsAdamSeed&&adamSeed!==null?attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed):activeFigure,
+    [wantsAdamSeed,adamSeed,activeFigure,selectedCharId]);
+
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
   if (loadError || (inline && catalog && !activeFigure)) {
@@ -100,7 +116,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
@@ -153,7 +169,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
           studyNefesh={hasNefeshStudyOwner(catalog,initialMode,selectedMefareshId,activeFigure)}
           studyPortions={catalog.parshiyot}
           mode={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
-          figure={activeFigure}
+          figure={chatFigure}
           parsha={activeParsha}
           lang={lang}
           inline={inline}
