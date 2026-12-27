@@ -19,6 +19,7 @@ import {loadRachelSourceSeed,attachExplicitRachelSeed,isExplicitRachel} from '@/
 import {loadLeahSourceSeed,attachExplicitLeahSeed,isExplicitLeah} from '@/lib/olam-reviewed-study/leah-native-seed.mjs';
 import {loadNoachSourceSeed,attachExplicitNoachSeed,isExplicitNoach} from '@/lib/olam-reviewed-study/noach-native-seed.mjs';
 import {loadYehudahSourceSeed,attachExplicitYehudahSeed,isExplicitYehudah} from '@/lib/olam-reviewed-study/yehudah-native-seed.mjs';
+import {loadEsavSourceSeed,attachExplicitEsavSeed,isExplicitEsav} from '@/lib/olam-reviewed-study/esav-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -190,6 +191,15 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadYehudahSourceSeed().then(rows=>{if(active)setYehudahSeed(rows);},()=>{if(active)setYehudahSeed([]);});
     return ()=>{active=false;};
   },[wantsYehudahSeed,yehudahSeed]);
+  const wantsEsavSeed=stage==='chat'&&initialMode==='character'&&isExplicitEsav(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='esav'&&c.archetypeId==='yaakov-esav'&&c.name==='Esav');
+  const [esavSeed,setEsavSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsEsavSeed||esavSeed!==null)return;
+    let active=true;
+    loadEsavSourceSeed().then(rows=>{if(active)setEsavSeed(rows);},()=>{if(active)setEsavSeed([]);});
+    return ()=>{active=false;};
+  },[wantsEsavSeed,esavSeed]);
   const chatFigure=useMemo(()=>{
     if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
     if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
@@ -201,8 +211,9 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     if(wantsLeahSeed)return attachExplicitLeahSeed(activeFigure,selectedCharId,leahSeed);
     if(wantsNoachSeed)return attachExplicitNoachSeed(activeFigure,selectedCharId,noachSeed);
     if(wantsYehudahSeed)return attachExplicitYehudahSeed(activeFigure,selectedCharId,yehudahSeed);
+    if(wantsEsavSeed)return attachExplicitEsavSeed(activeFigure,selectedCharId,esavSeed);
     return activeFigure;
-  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,wantsYehudahSeed,yehudahSeed,activeFigure,selectedCharId]);
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,wantsYehudahSeed,yehudahSeed,wantsEsavSeed,esavSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -217,7 +228,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null) || (wantsYehudahSeed && yehudahSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null) || (wantsYehudahSeed && yehudahSeed===null) || (wantsEsavSeed && esavSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
