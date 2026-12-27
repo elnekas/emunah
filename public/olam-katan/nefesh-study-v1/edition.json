@@ -1,0 +1,37 @@
+{
+  "personaId": "nefesh-hachaim",
+  "authorId": "chaim-of-volozhin",
+  "author": "Rabbi Chaim of Volozhin",
+  "work": "Nefesh HaChayim",
+  "editionTitle": "Vilna, 1874",
+  "editionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "license": "Public Domain",
+  "language": "he",
+  "exactRefs": 825,
+  "sections": [
+    "Gate I",
+    "Gate II",
+    "Gate III",
+    "Chapters",
+    "Gate IV"
+  ],
+  "chapterCount": 96,
+  "scope": "825 archived eligible main-text locators. Two short rows and two named ancillary nodes omitted by previous extraction. No claim of full verbatim work, no inferred missing paragraphs.",
+  "excludedNodes": [
+    [
+      "An Introduction by the Author's Son",
+      "ancillary"
+    ],
+    [
+      "Reb Itzele's Long Annotation",
+      "ancillary"
+    ]
+  ],
+  "omittedShortRows": 2,
+  "sourceArchiveDigest": "6f3021965168f9f96d62ce115c6ac9481902cb34ef3538c31c8f998aa7bd0a1e",
+  "archivedOriginalExportDigest": "3c22f0b28a59f4027ff55f0525407fb2023762cfd85e4457202f3f82ff58b19c",
+  "sourceDigest": "28e0193fe845411745d6a79d58cc184b39c0aea2f35ce230f5344c0eab069e1c",
+  "readOnlyReferenceIds": [
+    "work-0de0e69bb405b1299f20"
+  ]
+}

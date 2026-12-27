@@ -10,6 +10,7 @@ import {
 import {useAuth} from '@/lib/AuthContext';
 import {hasYaakovStudyOwner} from '@/lib/olam-reviewed-study/yaakov-boundary.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
+import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
 import DialogueInvitation from '@/components/olam-katan/DialogueInvitation';
 import DialogueChat from '@/components/olam-katan/DialogueChat';
@@ -149,6 +150,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
           studyAccountId={studyAccountId}
           studyIndividual={initialMode==='character'&&activeFigure.isIndividual===true&&hasNoachStudyOwner(activeFigure,selectedCharId)&&hasYaakovStudyOwner(activeFigure,selectedCharId)&&catalog.characters.some(c=>c.id===activeFigure.id&&c.archetypeId===activeFigure.archetypeId)}
           studySage={hasTzadokStudyOwner(catalog,initialMode,selectedMefareshId,activeFigure)}
+          studyNefesh={hasNefeshStudyOwner(catalog,initialMode,selectedMefareshId,activeFigure)}
           studyPortions={catalog.parshiyot}
           mode={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
           figure={activeFigure}

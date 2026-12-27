@@ -2,9 +2,11 @@
 // No SDK calls during render, browse, entering the study view or preset selection.
 export function createStudyTransport({scope,epoch,accountId,api,grounding,identity,wrap,onState}){
   if(epoch?.kind!=='study-passage'||!accountId||!identity||identity.id!==epoch.identity.id||!scope||typeof onState!=='function')throw Error('Invalid study scope');
-  const sage=epoch.identity.mode==='mefaresh'&&identity.id==='rabbi-tzadok'&&epoch.identity.accountId===accountId&&epoch.selection.work==='resisei-layla'&&Number.isSafeInteger(epoch.selection.window)&&epoch.selection.window>0;
+  const allowedWork=identity.id==='rabbi-tzadok'&&epoch.selection.work==='resisei-layla'||
+    identity.id==='nefesh-hachaim'&&epoch.selection.work==='nefesh-hachayim'&&['Gate I','Gate II','Gate III','Chapters','Gate IV'].includes(epoch.selection.section);
+  const sage=epoch.identity.mode==='mefaresh'&&allowedWork&&epoch.identity.accountId===accountId&&Number.isSafeInteger(epoch.selection.window)&&epoch.selection.window>0;
   if(epoch.identity.mode!=='character'&&!sage)throw Error('Invalid study owner');
-  const scopeMeta=sage?{mode:'mefaresh',reading_mode:'sage-work-study',study_work:'resisei-layla',study_window:epoch.selection.window,study_source_id:epoch.selection.sourceId}:{mode:'character',reading_mode:'reviewed-study'};
+  const scopeMeta=sage?{mode:'mefaresh',reading_mode:'sage-work-study',study_work:epoch.selection.work,...(identity.id==='nefesh-hachaim'?{study_section:epoch.selection.section}:{}),study_window:epoch.selection.window,study_source_id:epoch.selection.sourceId}:{mode:'character',reading_mode:'reviewed-study'};
   let live=true,conv=null,stop=null,pending=false,sending=false,failedAfterSend=false,messages=[],submitted=[],revision=0;
   const notify=(patch={})=>{if(live)onState({messages,sending,pending,failedAfterSend,...patch});};
   const close=()=>{if(!live)return;live=false;scope.close(epoch);if(typeof stop==='function')stop();stop=null;conv=null;submitted=[];messages=[];};
