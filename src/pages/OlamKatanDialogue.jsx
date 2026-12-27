@@ -10,6 +10,7 @@ import {
 import {useAuth} from '@/lib/AuthContext';
 import {hasYaakovStudyOwner} from '@/lib/olam-reviewed-study/yaakov-boundary.mjs';
 import {loadAdamTorahSeed,attachExplicitAdamSeed,isExplicitAdam} from '@/lib/olam-reviewed-study/adam-native-seed.mjs';
+import {loadChavahTorahSeed,attachExplicitChavahSeed,isExplicitChavah} from '@/lib/olam-reviewed-study/chavah-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -100,8 +101,20 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadAdamTorahSeed().then(rows=>{if(active)setAdamSeed(rows);},()=>{if(active)setAdamSeed([]);});
     return ()=>{active=false;};
   },[wantsAdamSeed,adamSeed]);
-  const chatFigure=useMemo(()=>wantsAdamSeed&&adamSeed!==null?attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed):activeFigure,
-    [wantsAdamSeed,adamSeed,activeFigure,selectedCharId]);
+  const wantsChavahSeed=stage==='chat'&&initialMode==='character'&&isExplicitChavah(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='chavah'&&c.archetypeId==='adam-chavah'&&c.name==='Chavah');
+  const [chavahSeed,setChavahSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsChavahSeed||chavahSeed!==null)return;
+    let active=true;
+    loadChavahTorahSeed().then(rows=>{if(active)setChavahSeed(rows);},()=>{if(active)setChavahSeed([]);});
+    return ()=>{active=false;};
+  },[wantsChavahSeed,chavahSeed]);
+  const chatFigure=useMemo(()=>{
+    if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
+    if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
+    return activeFigure;
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -116,7 +129,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
