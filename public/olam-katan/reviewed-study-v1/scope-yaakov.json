@@ -1,0 +1,82 @@
+{
+  "stageRanges": [
+    {
+      "stage": 7,
+      "start": "Genesis 28:10",
+      "end": "Genesis 32:3"
+    },
+    {
+      "stage": 8,
+      "start": "Genesis 32:4",
+      "end": "Genesis 36:43"
+    },
+    {
+      "stage": 12,
+      "start": "Genesis 47:28",
+      "end": "Genesis 50:26"
+    }
+  ],
+  "knownCanonicalCursors": [
+    "Genesis 28:12",
+    "Genesis 28:15",
+    "Genesis 28:16",
+    "Genesis 28:17",
+    "Genesis 32:25",
+    "Genesis 32:29",
+    "Genesis 33:4",
+    "Genesis 33:10",
+    "Genesis 33:11",
+    "Genesis 48:14",
+    "Genesis 48:15",
+    "Genesis 48:16",
+    "Genesis 48:19",
+    "Genesis 48:20"
+  ],
+  "personaCursorWindows": {
+    "yaakov": [
+      {
+        "stage": 7,
+        "start": "Genesis 28:15",
+        "end": "Genesis 28:15"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 28:16",
+        "end": "Genesis 28:16"
+      },
+      {
+        "stage": 7,
+        "start": "Genesis 28:17",
+        "end": "Genesis 28:17"
+      },
+      {
+        "stage": 8,
+        "start": "Genesis 32:29",
+        "end": "Genesis 32:29"
+      },
+      {
+        "stage": 12,
+        "start": "Genesis 48:14",
+        "end": "Genesis 48:14"
+      },
+      {
+        "stage": 12,
+        "start": "Genesis 48:15",
+        "end": "Genesis 48:15"
+      },
+      {
+        "stage": 12,
+        "start": "Genesis 48:16",
+        "end": "Genesis 48:16"
+      },
+      {
+        "stage": 12,
+        "start": "Genesis 48:19",
+        "end": "Genesis 48:19"
+      }
+    ]
+  },
+  "sameStageOnly": [
+    "yaakov"
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 28:12:1",
+      "ref": "Rashi on Genesis 28:12:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.28.12.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "עולים וירדים. עוֹלִים תְּחִלָּה וְאַחַר כָּךְ יוֹרְדִים? מַלְאָכִים שֶׁלִּוּוּהוּ בָּאָרֶץ אֵין יוֹצְאִים חוּצָה לָאָרֶץ, וְעָלוּ לָרָקִיעַ וְיָרְדוּ מַלְאֲכֵי חוּצָה לָאָרֶץ לְלַוּוֹתוֹ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:12",
+      "episodeKey": "genesis-28-12",
+      "id": "yaakov-a38e8def0953d0a2519935",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-28-12-1",
+        "textSha256": "2d92533910ada549c887439a3c10082c3b094c2133a9156e7950b9df9b0cfe49",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:12",
+      "reviewedClaim": "Explains angels ascending before descending as a change of escort for travel outside the Land; not a claim that Yaakov dreamed at the geographic border.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi explains the change of angelic escort; Yaakov does not identify the angels’ jurisdictions in the verse, and his dream is not placed at the border.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ramban on Genesis 28:12:1",
+      "ref": "Ramban on Genesis 28:12:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.28.12.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהִנֵּה סֻלָּם מֻצָּב אַרְצָה וְרֹאשׁוֹ מַגִּיעַ הַשָּׁמָיְמָה וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים בּוֹ הֶרְאָהוּ בַּחֲלוֹם הַנְּבוּאָה כִּי כָל הַנַּעֲשֶׂה בָּאָרֶץ נַעֲשֶׂה עַל יְדֵי הַמַּלְאָכִים, וְהַכֹּל בִּגְזֵרַת עֶלְיוֹן עֲלֵיהֶם, כִּי מַלְאֲכֵי אֱלֹהִים אֲשֶׁר שָׁלַח ה' לְהִתְהַלֵּךְ בָּאָרֶץ לֹא יַעֲשׂוּ קְטַנָּה אוֹ גְּדוֹלָה עַד שׁוּבָם לְהִתְיַצֵּב עַל אֲדוֹן כָּל הָאָרֶץ לֵאמֹר לְפָנָיו, הִתְהַלַּכְנוּ בָּאָרֶץ וְהִנֵּה יוֹשֶׁבֶת בְּשַׁלְוָה אוֹ מְלֵאָה חֶרֶב וָדָם, וְהוּא יְצַוֶּה עֲלֵיהֶם לָשׁוּב לָרֶדֶת בָּאָרֶץ וְלַעֲשׂוֹת דְּבָרוֹ. וְהֶרְאָהוּ כִּי הוּא יִתְבָּרַךְ נִצָּב עַל הַסֻּלָּם וּמַבְטִיחוֹ לְיַעֲקֹב בְּהַבְטָחָה גְּדוֹלָה לְהוֹדִיעַ שֶׁהוּא לֹא יִהְיֶה בְּיַד הַמַּלְאָכִים, אֲבָל יִהְיֶה חֵלֶק ה' וְיִהְיֶה עִמּוֹ תָּמִיד, כְּמוֹ שֶׁאָמַר \"וְהִנֵּה אָנֹכִי עִמָּךְ וּשְׁמַרְתִּיךָ בְּכֹל אֲשֶׁר תֵּלֵךְ\", כִּי מַעֲלָתוֹ גְּדוֹלָה מִשְּׁאָר הַצַּדִּיקִים שֶׁנֶּאֱמַר בָּהֶם (תהלים צא יא) \"כִּי מַלְאָכָיו יְצַוֶּה לָּךְ לִשְׁמָרְךָ בְּכָל דְּרָכֶיךָ\". וְעַל דַּעַת רַבִּי אֱלִיעֶזֶר הַגָּדוֹל (פרקי דר\"א לה) הָיְתָה זֹאת הַמַּרְאָה כְּעִנְיַן בֵּין הַבְּתָרִים לְאַבְרָם, כִּי הֶרְאָהוּ מֶמְשֶׁלֶת אַרְבַּע מַלְכֻיּוֹת וּמַעֲלָתָם וִירִידָתָם, וְזֶה טַעַם \"מַלְאֲכֵי אֱלֹהִים\", כְּמוֹ שֶׁנֶּאֱמַר בְּדָנִיֵּאל (י כ יג) \"שַׂר מַלְכוּת יָוָן\" \"וְשַׂר מַלְכוּת פָּרַס\", וְהִבְטִיחוֹ כִּי הוּא יִתְעַלֶּה יִהְיֶה עִמּוֹ בְּכָל אֲשֶׁר יֵלֵךְ בֵּינֵיהֶם וְיִשְׁמְרֶנּוּ וְיַצִּילֶנּוּ מִיָּדָם. אָמְרוּ (שם בפדר\"א), הֶרְאָה לוֹ הקב\"ה אַרְבַּע מַלְכֻיּוֹת מָשְׁלָן וְאָבְדָן, הֶרְאָהוּ שַׂר מַלְכוּת בָּבֶל עוֹלֶה שִׁבְעִים עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת מָדַי עוֹלֶה חֲמִשִּׁים וּשְׁנַיִם עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת יָוָן עוֹלֶה מֵאָה וּשְׁמוֹנִים עֲוָקִים וְיוֹרֵד, וְהֶרְאָהוּ שַׂר מַלְכוּת אֱדוֹם עוֹלֶה וְאֵינוֹ יוֹרֵד. אָמַר לוֹ יַעֲקֹב, \"אַךְ אֶל שְׁאוֹל תּוּרָד\" (ישעיהו יד טו), אָמַר לוֹ הקב\"ה \"אִם תַּגְבִּיהַּ כַּנֶּשֶׁר\" וְגוֹ' (עובדיה א ד):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:12",
+      "episodeKey": "genesis-28-12",
+      "id": "yaakov-cd9e7bd85679351801144c",
+      "authorId": "ramban",
+      "origin": {
+        "id": "comm-ramban-on-genesis-28-12-1",
+        "textSha256": "976c0a5e11a07a52cc40316c207c2813afe00c82b7f932b099f1f36c64fc19be",
+        "editionExportSha256": "6f5ef06d085dd775cbe172adcdb80ec1df65016e666fd6ac5de0cf8691c7dc58",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:12",
+      "reviewedClaim": "Reads the ladder as prophetic divine governance and direct protection of Yaakov; also reports a separate four-kingdom reading. Do not collapse the alternatives.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ramban offers providential governance and also transmits Rabbi Eliezer’s distinct four-kingdom interpretation. References to later empires and dialogue in the tradition are not Yaakov’s historical recollection.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 28:12:1",
+      "ref": "Sforno on Genesis 28:12:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.28.12.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהִנֵּה מַלְאֲכֵי אֱלֹהִים עֹלִים וְיֹרְדִים וְהִנֵּה ה' נִצָּב עָלָיו. כִּי אָמְנָם כֵּן יִהְיֶה לְבַסּוֹף שֶׁשָּׂרֵי הָאֻמּוֹת אַחַר עֲלִיָּתָם יֵרְדוּ, וְהָאֵל יִתְבָּרַךְ הַנִצָּב לָעַד לֹא יִטֹּשׁ אֶת עַמּוֹ, כְּאָמְרוֹ \"כִּי אֶעֱשֶׂה כָלָה בְּכָל הַגּוֹיִם, וְאֹתְךָ לֹא אֶעֱשֶׂה כָלָה\" (ירמיהו מו:כח).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:12",
+      "episodeKey": "genesis-28-12",
+      "id": "yaakov-46878dc4193f79451ef51a",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-28-12-1",
+        "textSha256": "db07e5d5f1c99ed134c97be655d14b9afec495a8ff47f4e9a9c05e4d419b01c3",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:12",
+      "reviewedClaim": "Reads rising and falling of national powers and Hashem’s lasting care, a future-oriented interpretation not literal recollection.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno’s national future reading cites Yirmeyahu; show as interpretation, never as a political prediction by the speaking character.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ibn Ezra on Genesis 28:12:1",
+      "ref": "Ibn Ezra on Genesis 28:12:1",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis.28.12.1",
+      "sourceLanguage": "he",
+      "version": "Piotrkow, 1907-1911",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ודרך סלם להיות סמל , או על מספר סיני דרש הוא, וה\"ר שלמה הספרדי אמר כי סלם רמז לנשמה העליונה, ומלאכי אלהים מחשבות החכמה, ויאמר ר\"י כי טעם סולם שעלתה בו תפלתו, וירדה ישועתו מן השמים , ואלה המפרשים לא ראו נבואת זכריה ועמוס וירמיה , והטעם דרך משל , כי כל דבר לא יכחד מן השם, ודברי מטה תלוים בעליונים, וכאלו סלם ביניהן שיעלו המלאכים בו להודיע הדברים אחר שהתהלכו בארץ , ג\"כ כתוב ומלאכים אחרים יורדים למלאות שליחות השם כדרך מלך עם משרתיו :",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ibn Ezra",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:12",
+      "episodeKey": "genesis-28-12",
+      "id": "yaakov-fa78fbaf8dc5bf0db55125",
+      "authorId": "ibn-ezra",
+      "origin": {
+        "id": "comm-ibn-ezra-on-genesis-28-12-1",
+        "textSha256": "9429104b2c9ec28910576534f9beb61c9ec755cf490ff367914fc35d6ad83532",
+        "editionExportSha256": "8b4c3084f49c87da1a0f7ce03dec37e5b75eb175047c45d28b735acf7367c9f1",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:12",
+      "reviewedClaim": "Reports several readings and favors metaphor of divine knowledge and angelic missions; keep his favored view separate from reported interpretations.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ibn Ezra reports and critiques several readings before his favored explanation. Neither the soul nor prayer readings may be labeled Ibn Ezra’s own conclusion or Yaakov’s testimony.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 28:15:1",
+      "ref": "Rashi on Genesis 28:15:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.28.15.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אנכי עמך. לְפִי שֶׁהָיָה יָרֵא מֵעֵשָׂו וּמִלָּבָן:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:15",
+      "episodeKey": "genesis-28-15",
+      "id": "yaakov-0a9cc26e013a6d6e71855d",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-28-15-1",
+        "textSha256": "cceb4bc3dfdb12110e49c3db0b276f3f5c94d63bf450de47013cd20d47114213",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:15",
+      "reviewedClaim": "Explains reassurance in light of fear of Esav and Lavan; a commentator’s account of motive, not an invented direct quotation.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Genesis 28:15 is Hashem’s promise, not Yaakov speaking. Rashi relates the reassurance to fear of Esav and Lavan. Study that interpretation; do not invent dialogue or claim the verse explicitly names those fears.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 28:15",
+        "end": "Genesis 28:15"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 28:16:1",
+      "ref": "Rashi on Genesis 28:16:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.28.16.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ואנכי לא ידעתי. שֶׁאִם יָדַעְתִּי, לֹא יָשַׁנְתִּי בְּמָקוֹם קָדוֹשׁ כָּזֶה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:16",
+      "episodeKey": "genesis-28-16",
+      "id": "yaakov-ae53adc8156f4918598726",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-28-16-1",
+        "textSha256": "c597207bccf74d9b65db6f2bc8c137ad9cdbf80e070d69d1f2947919abffd6f2",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:16",
+      "reviewedClaim": "Explains Yaakov would not have slept there had he known the place was holy.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi’s counterfactual gloss about sleeping in a holy place explains Yaakov’s words after waking. The gloss is not an additional quotation from Yaakov in the Torah.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 28:16",
+        "end": "Genesis 28:16"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 28:17:1",
+      "ref": "Sforno on Genesis 28:17:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.28.17.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּירָא. עַל שִׁגְגָתוֹ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        7
+      ],
+      "verseRef": "Genesis 28:17",
+      "episodeKey": "genesis-28-17",
+      "id": "yaakov-4bd6f8731673616080d23a",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-28-17-1",
+        "textSha256": "10089f4f98b2580c040d66aef5a8078954c8dd3fa9291e2137d5ed201e152be1",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 28:17",
+      "reviewedClaim": "Interprets fear as concern over his inadvertent act.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno interprets the fear as concerning an inadvertent act. The verse reports fear; do not put an unrecorded confession or further motive in Yaakov’s mouth.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 28:17",
+        "end": "Genesis 28:17"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 32:25:1",
+      "ref": "Rashi on Genesis 32:25:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.32.25.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויותר יעקב. שָׁכַח פַּכִּים קְטַנִּים וְחָזַר עֲלֵיהֶם (חולין צ\"א):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:25",
+      "episodeKey": "genesis-32-25",
+      "id": "yaakov-bbc0470e8009da8aeeec5d",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-32-25-1",
+        "textSha256": "67662ad7104ee4be7ade84ab618ba369e135e1a0dfbb7c45a079531963616bf9",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:25",
+      "reviewedClaim": "Midrashic account of returning for small vessels; not explicit in plain verse.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi records the small-vessels tradition; neither the plain verse nor the other commentators require that explanation. Do not supply a first-person memory of retrieved vessels.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ramban on Genesis 32:25:1",
+      "ref": "Ramban on Genesis 32:25:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.32.25.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּוָּתֵר יַעֲקֹב לְבַדּוֹ שֶׁשָּׁכַח פַּכִּים קְטַנִּים וְחָזַר עֲלֵיהֶן, לְשׁוֹן רַשִׁ\"י (רש\"י על בראשית ל\"ב:כ\"ה). וְעַל דֶּרֶךְ הַפְּשָׁט וַיִּקָּחֵם וַיַּעֲבִרֵם אֶת הַנָּחַל, הֶעֱבִירָם עִמּוֹ, וַיַּעֲבֵר אֶת אֲשֶׁר לוֹ, בְּצִוּוּי, כִּי חָזַר וְצִוָּה שֶׁיַּעַבְרוּ לְפָנָיו וְנִשְׁאַר הוּא אַחֲרֵיהֶם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:25",
+      "episodeKey": "genesis-32-25",
+      "id": "yaakov-bb52d4b77221f1c0f1bf54",
+      "authorId": "ramban",
+      "origin": {
+        "id": "comm-ramban-on-genesis-32-25-1",
+        "textSha256": "b054405456a168df80373121e8e61828fa1c64288f3cc59292997dec6f8f38a1",
+        "editionExportSha256": "6f5ef06d085dd775cbe172adcdb80ec1df65016e666fd6ac5de0cf8691c7dc58",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:25",
+      "reviewedClaim": "Quotes vessel tradition but offers a plain reading that Yaakov sent the others ahead and remained last.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ramban quotes the vessels tradition and offers a distinct peshat: Yaakov directed the others to precede him. Retain the contrast without choosing it as Yaakov’s testimony.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 32:25:1",
+      "ref": "Sforno on Genesis 32:25:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.32.25.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּוָּתֵר יַעֲקֹב לְבַדּוֹ. אַחֲרוֹן לְכֻלָּם לִנְסֹעַ מִן הַמַּחֲנֶה, כְּדֵי לְהַדְרִיךְ אֶת כָּל עַמּוֹ שֶׁיֵּלְכוּ עִם כָּל קִנְיָנוֹ וְלֹא יִשָּׁאֵר דָּבָר בַּמַּחֲנֶה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:25",
+      "episodeKey": "genesis-32-25",
+      "id": "yaakov-206288f4b36e0580eb6053",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-32-25-1",
+        "textSha256": "9fe374519af457a416800e74bdbd61ab6e9724a284045da78a85e9d2f0981d55",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:25",
+      "reviewedClaim": "Reads him as the last to depart in order to guide the household and ensure nothing remained.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno reads Yaakov as remaining last to guide the household and take its possessions. Competes with other explanations of why he was alone; not firsthand testimony.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 32:25:2",
+      "ref": "Rashi on Genesis 32:25:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.32.25.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויאבק איש. מְנַחֵם פֵּי' וַיִּתְעַפֵּר אִישׁ, לְשׁוֹן אָבָק, שֶׁהָיוּ מַעֲלִים עָפָר בְּרַגְלֵיהֶם עַ\"י נִעְנוּעָם. וְלִי נִרְאֶה שֶׁהוּא לְשׁוֹן וַיִּתְקַשֵּׁר, וְלָשׁוֹן אֲרַמִּי הוּא, בָּתַר דַּאֲבִיקוּ בֵיהּ, וַאֲבֵיק לֵיהּ מֵיבַק – לְשׁוֹן עֲנִיבָה, שֶׁכֵּן דֶּרֶךְ שְׁנַיִם שֶׁמִּתְעַצְּמִים לְהַפִּיל אִישׁ אֶת רֵעֵהוּ, שֶׁחוֹבְקוֹ וְאוֹבְקוֹ בִּזְרוֹעוֹתָיו. וּפֵרְשׁוּ רַזִ\"לִ שֶׁהוּא שָׂרוֹ שֶׁל עֵשָׂו (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:25",
+      "episodeKey": "genesis-32-25",
+      "id": "yaakov-846a61d45adfbb199b7791",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-32-25-2",
+        "textSha256": "a5b65b089d1a59a17ed6f3623ca9a7266cf943516f1fed8bc9e86402fc5ffa81",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:25",
+      "reviewedClaim": "Distinguishes wrestling word explanations and reports tradition identifying the opponent as Esav’s guardian; distinguish from the Torah’s unnamed man.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi distinguishes two linguistic accounts and reports the sages’ identification of the opponent. The Torah here says a man, not explicitly Esav’s guardian angel.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 32:29:1",
+      "ref": "Rashi on Genesis 32:29:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.32.29.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "לא יעקב. לֹא יֵאָמֵר עוֹד שֶׁהַבְּרָכוֹת בָּאוּ לְךָ בְעָקְבָּה וּרְמִיָּה כִּי אִם בִשְׂרָרָה וְגִלּוּי פָּנִים, וְסוֹפְךָ שֶׁהַקָּבָּ\"ה נִגְלֶה אֵלֶיךָ בְּבֵית אֵל וּמַחֲלִיף שִׁמְךָ וְשָׁם הוּא מְבָרֶכְךָ, וַאֲנִי שָׁם אֶהְיֶה וְאוֹדֶה לְךָ עֲלֵיהֶן, וְזֶה שֶׁכָּתוּב וַיָּשַׂר אֶל מַלְאָךְ וַיֻּכָל בָּכָה וַיִּתְחַנֶּן לוֹ (הושע י\"ב) – בָּכָה הַמַּלְאָךְ וַיִּתְחַנֶּן לוֹ, וּמַה נִּתְחַנֵּן לוֹ? בֵּית אֵל יִמְצָאֶנּוּ וְשָׁם יְדַבֵּר עִמָּנוּ, הַמְתֵּן לִי עַד שֶׁיְּדַבֵּר עִמָּנוּ שָׁם; וְלֹא רָצָה יַעֲקֹב, וְעַל כָּרְחוֹ הוֹדָה לוֹ עֲלֵיהֶן, וְזֶהוּ וַיְבָרֶךְ אֹתוֹ שָׁם, שֶׁהָיָה מִתְחַנֵּן לְהַמְתִּין לוֹ וְלֹא רָצָה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:29",
+      "episodeKey": "genesis-32-29",
+      "id": "yaakov-ba0e7e0c8844a776d06e16",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-32-29-1",
+        "textSha256": "dc63e4095d0d33a861469cdbbf04cb24af29795251300175d7fce30123b23d78",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:29",
+      "reviewedClaim": "Interprets new name as open acknowledgment of blessings instead of deception; anticipates later Bet El in commentary, not recalled future event.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi anticipates the subsequent Bet El naming and cites Hoshea. The later scene and words ascribed in interpretation must not become remembered events or direct speech at 32:29.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 32:29:2",
+      "ref": "Rashi on Genesis 32:29:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.32.29.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ועם אנשים. עֵשָׂו וְלָבָן:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:29",
+      "episodeKey": "genesis-32-29",
+      "id": "yaakov-e4a6bb0c055faaea379158",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-32-29-2",
+        "textSha256": "842f635b7e43a5e9b79938b0b8793dbc41af5ec27cabf83e65c4ab858cbdccd9",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:29",
+      "reviewedClaim": "Identifies the human struggles as with Esav and Lavan.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. The words are spoken to Yaakov. Rashi identifies the human opponents as Esav and Lavan; the Torah does not name them here. Do not retell the opponent’s statement as Yaakov’s own quotation.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 32:29",
+        "end": "Genesis 32:29"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 32:29:1",
+      "ref": "Sforno on Genesis 32:29:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.32.29.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "לֹא יַעֲקֹב יֵאָמֵר עוֹד שִׁמְךָ. לְקֵץ הַיָּמִין שֶׁתִּהְיֶה קַיָּם אַחַר אָבְדַן הָאֻמּוֹת, וּבְכֵן יִהְיֶה כְּבָר מְקֻיָּם בְּךָ עִנְיַן יַעֲקֹב , הַמּוֹרֶה קַיָּם בַּסּוֹף, וְלָכֵן לֹא יִפּוֹל עָלֶיךָ אָז עוֹד שֵׁם יַעֲקֹב לְהוֹרוֹת שֶׁתִּהְיֶה בֶּעָקֵב וּבְסוֹף כָּל הָאֻמּוֹת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:29",
+      "episodeKey": "genesis-32-29",
+      "id": "yaakov-f6b4e1ece74c1cd69db91d",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-32-29-1",
+        "textSha256": "428bda4b26ac0be308bc6491f2453b00dae2240489109526576025ecdbdce39a",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:29",
+      "reviewedClaim": "Interprets name Yaakov in terms of enduring beyond the nations, a future-oriented reading.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno applies the earlier name to endurance after the nations at the end of days. This is an interpretation about descendants and the future, not a personal memory.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 32:29:2",
+      "ref": "Sforno on Genesis 32:29:2",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.32.29.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כִּי אִם יִשְׂרָאֵל כִּי שָׂרִיתָ. אֲבָל יִקְרְאוּ לְךָ בְּשֵׁם יִשְׂרָאֵל בִּלְבָד, לְהוֹרוֹת שֶׁאָז כְּבָר שָׂרִיתָ עִם אֱלֹהִים כּוּ' , כְּעִנְיַן (ישעיהו כד:כא) \"יִפְקֹד ה' עַל צְבָא הַמָּרוֹם בַּמָּרוֹם וְעַל מַלְכֵי הָאֲדָמָה עַל הָאֲדָמָה\":",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 32:29",
+      "episodeKey": "genesis-32-29",
+      "id": "yaakov-9d09cabd0b6e30b5cc8e3f",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-32-29-2",
+        "textSha256": "0eb5488e17205cd55849388a76f8270276e3dc1a0ff0391d4cd4348e6df9625c",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 32:29",
+      "reviewedClaim": "Understands Israel as ultimate mastery after struggles, in the future-oriented reading.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno continues his preceding interpretive clause about the future name Yisrael and cites Yeshayahu. Display alongside :1 as a continuation, not as an independent contemporary observation.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 33:4:2",
+      "ref": "Rashi on Genesis 33:4:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.33.4.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וישקהו. נָקוּד עָלָיו; וְיֵשׁ חוֹלְקִין בַּדָּבָר הַזֶּה בַּבָּרַיְתָא דְּסִפְרֵי, יֵשׁ שֶׁדָּרְשׁוּ נְקֻדָּה זוֹ שֶׁלֹּא נְשָׁקוֹ בְּכָל לִבּוֹ, אָמַר רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי, הֲלָכָה הִיא בְּיָדוּעַ שֶׁעֵשָׂו שׂוֹנֵא לְיַעֲקֹב, אֶלָּא שֶׁנִּכְמְרוּ רַחֲמָיו בְּאוֹתָהּ שָׁעָה וּנְשָׁקוֹ בְּכָל לִבּוֹ (ספרי במדבר):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 33:4",
+      "episodeKey": "genesis-33-4",
+      "id": "yaakov-265b7279e276adc39209c5",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-33-4-2",
+        "textSha256": "d3eac4bf4e1b18565796af6c2039490effb3e924c96000f8fe42741a20a0e053",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 33:4",
+      "reviewedClaim": "Records disagreement about sincerity of Esav’s kiss; one reading holds heartfelt compassion at that moment. Do not present either as Yaakov’s certain knowledge.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi records a disagreement about Esav’s inward sincerity at the kiss. Both views must remain attributed. Yaakov cannot know Esav’s private thoughts, nor does this authorize claims about modern groups.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ramban on Genesis 33:10:1",
+      "ref": "Ramban on Genesis 33:10:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.33.10.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כִּי עַל כֵּן רָאִיתִי פָנֶיךָ אָמַר לוֹ תִּקַּח מִנְחָתִי מִיָּדִי בַּעֲבוּר שֶׁרָאִיתִי פָּנֶיךָ שֶׁהֵם לִי כִּרְאֹת פְּנֵי אֱלֹהִים, וְתִרְצֵנִי בְּקַבָּלַת הַמִּנְחָה כַּאֲשֶׁר הָאֱלֹהִים רוֹצֶה אֶת יְרֵאָיו בְּקַבָּלַת מִנְחָתָם וְקָרְבָּנָם, כְּעִנְיַן \"וְנִרְצָה לוֹ\" (ויקרא א ד), \"עוֹלוֹתֵיכֶם וְזִבְחֵיכֶם לְרָצוֹן עַל מִזְבְּחִי\" (ישעיהו נו ז), מִלְּשׁוֹן \"יְהִי רְצוּי אֶחָיו\" (דברים לג כד), \"וְאוֹר פָּנֶיךָ כִּי רְצִיתָם\" (תהלים מד ד), \"כִּי רָצוּ עֲבָדֶיךָ אֶת אֲבָנֶיהָ\" (שם קב טו), כֻּלָּם עִנְיַן חֵפֶץ וְחֵשֶׁק בְּדָבָר. וְרַשִׁ\"י כָּתַב (רש\"י על בראשית ל\"ג:י'), עַל שֶׁנִּתְרַצֵּיתָ לִמְחֹל לִי עַל סֻרְחָנִי, \"וַתִּרְצֵנִי\", נִתְפַּיַּסְתָּ לִי. וּכְבָר אָמַרְתִּי (רמב\"ן על בראשית ל\"ב:כ\"א) שֶׁאֵינֶנּוּ טוֹב שֶׁיִּהְיֶה לוֹ מַזְכִּיר עָוֹן:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 33:10",
+      "episodeKey": "genesis-33-10",
+      "id": "yaakov-4527ee1c26c8dcb4c681e0",
+      "authorId": "ramban",
+      "origin": {
+        "id": "comm-ramban-on-genesis-33-10-1",
+        "textSha256": "a2ed3715bc7491d13d6819717531af5626e7be3e09f3754db578f8be23bbaa80",
+        "editionExportSha256": "6f5ef06d085dd775cbe172adcdb80ec1df65016e666fd6ac5de0cf8691c7dc58",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 33:10",
+      "reviewedClaim": "Reads request to accept the gift as acceptance and favor, contrasts Rashi’s account of reconciliation over wrongdoing.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ramban reads acceptance of the gift as favor, reports and challenges a different Rashi explanation, and cites later books. Do not assign one private motive to either brother.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 33:10:1",
+      "ref": "Sforno on Genesis 33:10:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.33.10.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כִּרְאוֹת פְּנֵי אֱלֹהִים. כְּמִנְהָג בִּפְקוֹד אֶת הַשָּׂרִים, כְּאָמְרוֹ \"וְלֹא יֵרָאוּ פָנַי רֵיקָם\" (שמות כג:טו).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 33:10",
+      "episodeKey": "genesis-33-10",
+      "id": "yaakov-444c59a884485a67f8b647",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-33-10-1",
+        "textSha256": "1c86f97a3b65744532ea70106d75243807c083969b1c90dd3af4c7028e21a4d9",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 33:10",
+      "reviewedClaim": "Relates offering a gift on seeing Esav’s face to the practice of visiting dignitaries.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno compares the gift etiquette to visiting dignitaries, illustrating it with a later Exodus passage. Not evidence Yaakov cited that command or disclosed his private motive.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 33:11:1",
+      "ref": "Rashi on Genesis 33:11:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.33.11.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ברכתי. מִנְחָתִי, מִנְחָה זוֹ הַבָּאָה עַל רְאִיַּת פָּנִים וְלִפְרָקִים אֵינָה בָאָה אֶלָּא לִשְׁאֵלַת שָׁלוֹם, וְכָל בְּרָכָה שֶׁהִיא לִרְאִיַּת פָּנִים – כְּגוֹן וַיְבָרֶךְ יַעֲקֹב אֶת פַּרְעֹה (בראשית מ״ז:ז׳), עֲשׂוּ אִתִּי בְרָכָה דְּסַנְחֵרִיב (מלכים ב י\"ח), וְכֵן לִשְׁאָל לוֹ לְשָׁלוֹם וּלְבָרְכוֹ דְּתֹעִי מֶלֶךְ חֲמָת (שמואל ב ח') – כֻּלָּם לְשׁוֹן בִּרְכַּת שָׁלוֹם הֵן, שֶׁקּוֹרִין בְּלַעַז שלו\"איר, אַף זוֹ בִּרְכָתִי מו\"ן שלו\"ד:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        8
+      ],
+      "verseRef": "Genesis 33:11",
+      "episodeKey": "genesis-33-11",
+      "id": "yaakov-0aeb97b0c51cfe0905a32f",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-33-11-1",
+        "textSha256": "ae541fb4d7030d2c3d9aa8ed964c2d81c525874fbf78d8f5dbde768f09f9af92",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 33:11",
+      "reviewedClaim": "Explains brachati as the gift of greeting, not transfer of the earlier blessing.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi glosses the gift of greeting using later examples, including Yaakov before Pharaoh. Preserve that lexical reading in the panel; do not imply that later encounter was already remembered.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 48:14:1",
+      "ref": "Rashi on Genesis 48:14:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.48.14.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שכל את ידיו. כְּתַרְגּוּמוֹ, אַחְכִּימִינוּן – בְּהַשְׂכֵּל וְחָכְמָה הִשְׂכִּיל אֶת יָדָיו לְכָךְ וּמִדַּעַת, כִּי יוֹדֵעַ הָיָה כִּי מְנַשֶּׁה הַבְּכוֹר וְאַעַ\"פִּ כֵן לֹא שָׁת יְמִינוֹ עָלָיו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:14",
+      "episodeKey": "genesis-48-14",
+      "id": "yaakov-093f609ab8dc0c6d064dc8",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-48-14-1",
+        "textSha256": "3f33f8028d82651c8ffa910b0369ed1f6d95c3478fec26a39e0b3a306d8ae1a3",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:14",
+      "reviewedClaim": "Explains crossed hands as deliberate knowledge that Menashe was firstborn, not accidental blindness.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi reads the crossed hands as deliberate despite Menashe’s firstborn status; he does not here specify by touch or inference. Do not add a sensory detail or quote this as Yaakov’s speech.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:14",
+        "end": "Genesis 48:14"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ibn Ezra on Genesis 48:14:1",
+      "ref": "Ibn Ezra on Genesis 48:14:1",
+      "url": "https://www.sefaria.org/Ibn_Ezra_on_Genesis.48.14.1",
+      "sourceLanguage": "he",
+      "version": "Piotrkow, 1907-1911",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH990020973480205171/NLI",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "שכל את ידיו, כאילו ידיו השכילו מה שהוא רוצה לעשות :",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ibn Ezra",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:14",
+      "episodeKey": "genesis-48-14",
+      "id": "yaakov-0fd894bd44d9f835c1d87f",
+      "authorId": "ibn-ezra",
+      "origin": {
+        "id": "comm-ibn-ezra-on-genesis-48-14-1",
+        "textSha256": "11319aa05b6f3e0b5fe97c88135e1d29a074e42bf3e1ec8788fd385258a6584f",
+        "editionExportSha256": "8b4c3084f49c87da1a0f7ce03dec37e5b75eb175047c45d28b735acf7367c9f1",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:14",
+      "reviewedClaim": "Glosses the hand action as if the hands understood his intention.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ibn Ezra glosses the verb figuratively, as though the hands understood Yaakov’s purpose. Not sentient hands and not evidence of how he located the boys.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:14",
+        "end": "Genesis 48:14"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 48:14:1",
+      "ref": "Sforno on Genesis 48:14:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.48.14.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "שִׂכֵּל אֶת יָדָיו. הִשְׂכִּיל וְהֵבִין בְּמִשּׁוּשׁ יָדָיו בְּלֹא רְאוֹת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:14",
+      "episodeKey": "genesis-48-14",
+      "id": "yaakov-1391f0a31c1aa4e9e2662e",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-48-14-1",
+        "textSha256": "71ee9665e7aaebd4ab298119615b874dc477cb94409d3e9ad95af2a14f36d817",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:14",
+      "reviewedClaim": "Explains deliberate recognition by touch rather than sight.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno explains perception through touch rather than sight. Or HaChaim proposes a distinct inference from expected placement; do not merge the two mechanisms or put either in Yaakov’s mouth.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Or HaChaim on Genesis 48:14:2",
+      "ref": "Or HaChaim on Genesis 48:14:2",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.48.14.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהַנָּכוֹן בְּעֵינַי הוּא לְפִי מַה שֶׁקָּדַם הַכָּתוּב לְהוֹדִיעַ כִּי עֵינֵי יִשְׂרָאֵל כָּבְדוּ מִזֹּקֶן, לֹא יוּכַל הַכֵּר מִי הוּא הַבְּכוֹר וּמִי הוּא הַצָּעִיר. לָזֶה כְּשֶׁרָצָה לְבָרֵךְ דָּן בְּדַעְתּוֹ כִּי הַמְסַדֵּר יְסַדְּרֵם בְּדֶרֶךְ מוּסָרִי לַעֲשׂוֹת הַבְּכוֹר לִימִינוֹ שֶׁל הַמְבָרֵךְ, וּבָזֶה יָדַע מְקוֹם כָּל אֶחָד מֵהֶם וְעָשָׂה מַה שֶׁעָלָה עַל מַחְשַׁבְתּוֹ עֲשׂוֹת, וְזֶה הוּא שִׁעוּר הַכָּתוּב ״שִׂכֵּל אֶת יָדָיו״. וְאִם תֹּאמַר מִנַּיִן יָדַע וְהִכִּיר מְקוֹמוֹ שֶׁל כָּל אֶחָד? לָזֶה אָמַר ״כִּי מְנַשֶּׁה הַבְּכוֹר״, וּמִזֶּה יָדַע כִּי אוֹתוֹ יִהְיֶה לְיָמִין, וְלָזֶה שִׂכֵּל יָדָיו.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Or HaChaim",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:14",
+      "episodeKey": "genesis-48-14",
+      "id": "yaakov-2aae058700efdeb4a15693",
+      "authorId": "ohr-hachaim",
+      "origin": {
+        "id": "comm-or-hachaim-on-genesis-48-14-2",
+        "textSha256": "417c4a4af645f5b15a4cf99bc4b70c4c7bf78d49291bc7129b4f6a07a6d79e72",
+        "editionExportSha256": "067b4da84560b921f4fe09024ec677d2a603e2789c179c5475a677da6d8c1737",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:14",
+      "reviewedClaim": "Explains Yaakov inferred the firstborn’s expected position despite dim vision; distinct from Sforno’s touch reading.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Or HaChaim infers recognition from the expected positioning of the firstborn, not by touch. Keep this separate from Sforno; neither is an explicit autobiographical account.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Or HaChaim on Genesis 48:15:3",
+      "ref": "Or HaChaim on Genesis 48:15:3",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.48.15.3",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיֹּאמֶר הָאֱלֹהִים וְגוֹ׳. הִתְחִיל לְעוֹרֵר הָאַהֲבָה שֶׁל הַקַּדְמוֹנִים כְּסֵדֶר תְּפִלַּת שְׁמוֹנֶה עֶשְׂרֵה שֶׁמִּתְפַּלְּלִין, שֶׁמַּתְחִילִין בְּזִכְרוֹן אָבוֹת, וְאָמַר ״הָאֱלֹהִים אֲשֶׁר וְגוֹ׳ אַבְרָהָם וְיִצְחָק״, וְהִזְכִּיר גַּם כֵּן זְכוּתוֹ בְּהַצְנֵעַ וְאָמַר ״הָאֱלֹהִים הָרוֹעֶה אוֹתִי״, וְכָאן רָמַז זְכוּתוֹ עַל זֶה הַדֶּרֶךְ, כִּי הוּא יַעֲקֹב הָיָה מִתְהַלֵּךְ לִרְצוֹנוֹ יִתְבָּרַךְ כְּשֶׂה לִפְנֵי רוֹעֶה הָרוֹעֶה אוֹתָהּ, וְאַחַר שֶׁסִּדֵּר זְכוּת אָבוֹת הִתְחִיל לְהִתְפַּלֵּל ״הַמַּלְאָךְ״ וְגוֹ׳.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Or HaChaim",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:15",
+      "episodeKey": "genesis-48-15",
+      "id": "yaakov-3e06cefbaeb9d36500769e",
+      "authorId": "ohr-hachaim",
+      "origin": {
+        "id": "comm-or-hachaim-on-genesis-48-15-3",
+        "textSha256": "d697a39a51e4f0b5f50dcb15ff913ffaed61a9d707dc9818fecdd8edda20d014",
+        "editionExportSha256": "067b4da84560b921f4fe09024ec677d2a603e2789c179c5475a677da6d8c1737",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:15",
+      "reviewedClaim": "Interprets prayer through ancestral merit followed by Yaakov’s own experience of divine shepherding.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Or HaChaim compares Yaakov’s invocation of the fathers to later prayer and interprets a quiet reference to his own merit. Do not attribute later synagogue wording or a private claim of merit to Yaakov.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 48:15:3",
+      "ref": "Sforno on Genesis 48:15:3",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.48.15.3",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "הָאֱלֹהִים אֲשֶׁר הִתְהַלְּכוּ אֲבוֹתַי לְפָנָיו. אַתָּה אֱלֹהִים אֲשֶׁר אַתָּה הוּא שֶׁהִתְהַלְּכוּ אֲבוֹתַי לְפָנֶיךָ, עֲשֵׂה בִּזְכוּתָם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:15",
+      "episodeKey": "genesis-48-15",
+      "id": "yaakov-34fffe8cd27022675f2279",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-48-15-3",
+        "textSha256": "4fe7bf33d80c50fbb1c52d5e696c3599ff0833b40bb5f43b99dacec688f50e18",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:15",
+      "reviewedClaim": "Reads the appeal to Hashem of his fathers as requesting their merit.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno reads Yaakov’s invocation of his fathers as an appeal for their merit. Present as an interpretation of the prayer, not an extra line quoted from Torah.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:15",
+        "end": "Genesis 48:15"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Sforno on Genesis 48:15:4",
+      "ref": "Sforno on Genesis 48:15:4",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.48.15.4",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "הָאֱלֹהִים הָרוֹעֶה אוֹתִי. אַתָּה שֶׁעָשִׂיתָ עִמָּדִי חֶסֶד.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:15",
+      "episodeKey": "genesis-48-15",
+      "id": "yaakov-3b22253cb9ebf25b3635c0",
+      "authorId": "sforno",
+      "origin": {
+        "id": "comm-sforno-on-genesis-48-15-4",
+        "textSha256": "3a166e6db37d043fea41108d50e2646393e29ac64d6c63e0d8293447b684a4cd",
+        "editionExportSha256": "7fbfd325df314423bfc1edd6c17beb235fb9f6ddec6ee64f21b038aba9a511f5",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:15",
+      "reviewedClaim": "Glosses divine shepherding as kindness shown to Yaakov.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Sforno reads Hashem’s shepherding as kindness to Yaakov. The metaphor is in the verse; the gloss is the commentator’s, not a separately recorded statement.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:15",
+        "end": "Genesis 48:15"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 48:16:1",
+      "ref": "Rashi on Genesis 48:16:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.48.16.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "המלאך הגאל אתי. מַלְאָךְ הָרָגִיל לְהִשְׁתַּלֵּחַ אֵלַי בְּצָרָתִי; כָּעִנְיָן שֶׁנֶּאֱמַר וַיֹּאמֶר אֵלַי מַלְאַךְ הָאֱלֹהִים בַּחֲלוֹם יַעֲקֹב וְגוֹ' אָנֹכִי הָאֵל בֵּית אֵל (בראשית ל\"א):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:16",
+      "episodeKey": "genesis-48-16",
+      "id": "yaakov-2e373283160c290a3fbc5b",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-48-16-1",
+        "textSha256": "ff09a5a7d25b56796cca9753c73c2a99c83ff033469eacd866f2f5901fe30e06",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:16",
+      "reviewedClaim": "Reads redeeming angel as a repeatedly sent messenger, links the flock dream (Genesis 31:11, 13), in which the messenger invokes Bet El; retrospective and not new dialogue.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi connects the redeeming angel with the flock dream in Genesis 31:11,13, whose messenger invokes Bet El. This is retrospective to chapter 31, not an identification with the ladder dream of chapter 28.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:16",
+        "end": "Genesis 48:16"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 48:19:1",
+      "ref": "Rashi on Genesis 48:19:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.48.19.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ידעתי בני ידעתי. שֶׁהוּא הַבְּכוֹר:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:19",
+      "episodeKey": "genesis-48-19",
+      "id": "yaakov-d89b77b01755acb20c83c4",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-48-19-1",
+        "textSha256": "daa24e2c478cba757c56431cd988429b5914d4af9a5b3edc61458d860d0d9014",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:19",
+      "reviewedClaim": "Clarifies Yaakov was aware Menashe was firstborn.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Yaakov explicitly answers Yosef at 48:19. Rashi explains the repeated acknowledgment as knowing Menashe is firstborn; this short gloss does not license added predictions or details.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 48:19",
+        "end": "Genesis 48:19"
+      }
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Rashi on Genesis 48:20:1",
+      "ref": "Rashi on Genesis 48:20:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.48.20.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "בך יברך ישראל. הַבָּא לְבָרֵךְ אֶת בָּנָיו יְבָרְכֵם בְּבִרְכָתָם וְיֹאמַר אִישׁ לִבְנוֹ יְשִׂימְךָ אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:20",
+      "episodeKey": "genesis-48-20",
+      "id": "yaakov-595c9e3e3b40e0678ad073",
+      "authorId": "rashi",
+      "origin": {
+        "id": "comm-rashi-on-genesis-48-20-1",
+        "textSha256": "4cc904f8c6df818b6e043d9a300e54f7055c343f4d6763f541c42340e3c12925",
+        "editionExportSha256": "861d8fed2c0d96115592d8004789e966ffddccd9c23c996510f23231aca976cd",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:20",
+      "reviewedClaim": "Explains formula used to bless future children; later practice, not knowledge of subsequent historical events.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Rashi describes the later blessing practice. Yaakov’s words introduce a blessing formula; he cannot describe witnessing later families use it.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "personaIds": [
+        "yaakov"
+      ],
+      "canonicalRef": "Ramban on Genesis 48:20:2",
+      "ref": "Ramban on Genesis 48:20:2",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.48.20.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְטַעַם בְּךָ יְבָרֵךְ יִשְׂרָאֵל אֶל יוֹסֵף יְדַבֵּר, כִּי בְּזַרְעֲךָ יְבָרֵךְ עַם יִשְׂרָאֵל וְיֹאמַר לַמִּתְבָּרֵךְ, \"יְשִׂמְךָ אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה\":",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "parshaIds": [
+        12
+      ],
+      "verseRef": "Genesis 48:20",
+      "episodeKey": "genesis-48-20",
+      "id": "yaakov-c9e0c623db64bb6e34e56c",
+      "authorId": "ramban",
+      "origin": {
+        "id": "comm-ramban-on-genesis-48-20-2",
+        "textSha256": "20b4737aafe58b291865416b07d137e917711546d429dcfa340d5738b2c87bb2",
+        "editionExportSha256": "6f5ef06d085dd775cbe172adcdb80ec1df65016e666fd6ac5de0cf8691c7dc58",
+        "reviewedOverlaySha256": "ccd8f8cc5a089e036c81aa4989f00ea3bef1531ed571757e7c7b8dc38d94e65f"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "earliestVerseRef": "Genesis 48:20",
+      "reviewedClaim": "Reads “by you” as addressed to Yosef, whose descendants Ephraim and Menashe become the formula used in future blessing; not subsequent memory.",
+      "voiceBoundary": "Attributed commentary, never a verbatim statement or an independent recollection by Yaakov. Ramban takes the singular address ‘by you’ as directed to Yosef and the future formula as naming Yosef’s sons. Do not make Yosef the speaker or later use of the formula Yaakov’s memory.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    }
+  ]
+}

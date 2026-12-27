@@ -55,7 +55,7 @@ export const COPY = Object.freeze({
   es:{hillelReading:'Hilel sobre Aharón · enseñanza posterior',leahPair:'Dos lecturas propuestas por Or HaJaim',miriamPair:'Dos comentaristas sobre este versículo',title:'Para profundizar',guide:'Explora comentarios sobre distintas etapas de la vida de este personaje. Leer un pasaje no lo añade a la conversación.',pick:'Elige un pasaje',placeholder:'Selecciona una referencia…',text:'Comentario',edition:'Edición',rights:'Licencia',pd:'Dominio público',open:'Leer en Sefaria',study:'Iniciar una conversación sobre este pasaje',browse:'Solo para lectura',active:'Pasaje en estudio',part:'Fragmento'},
   he:{hillelReading:'דברי הלל על אהרן · מקור מאוחר',leahPair:'שני פירושים שמציע אור החיים',miriamPair:'שני מפרשים על הפסוק',title:'לעיון נוסף',guide:'כאן אפשר לעיין בפירושים על תקופות שונות בחיי הדמות. קריאת קטע אינה מוסיפה אותו לשיחה.',pick:'בחירת קטע',placeholder:'בחרו מראה מקום…',text:'פירוש',edition:'מהדורה',rights:'רישיון',pd:'נחלת הכלל',open:'קריאה בספריא',study:'פתיחת שיחת לימוד על הקטע',browse:'לעיון בלבד',active:'הקטע הנלמד כעת',part:'קטע'}
 });
-const BOOK_LABELS = {rashi:'רש״י',ramban:'רמב״ן',sforno:'ספורנו','ohr-hachaim':'אור החיים','kli-yakar':'כלי יקר',netziv:'העמק דבר'};
+const BOOK_LABELS = {rashi:'רש״י','ibn-ezra':'אבן עזרא',ramban:'רמב״ן',sforno:'ספורנו','ohr-hachaim':'אור החיים','kli-yakar':'כלי יקר',netziv:'העמק דבר'};
 export function displayLocator(s,lang) {
   // Keep distinct comment numbers, not just the base verse.
   if(hillelReading(s))return ({en:'Hillel · Pirkei Avot 1:12',es:'Hilel · Pirkei Avot 1:12',he:'הלל · פרקי אבות 1:12'})[lang]||s.canonicalRef;

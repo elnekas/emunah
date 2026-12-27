@@ -8,6 +8,7 @@ import {
   DIALOGUE_COPY,
 } from '@/lib/olam-katan-dialogue';
 import {useAuth} from '@/lib/AuthContext';
+import {hasYaakovStudyOwner} from '@/lib/olam-reviewed-study/yaakov-boundary.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
 import DialogueInvitation from '@/components/olam-katan/DialogueInvitation';
@@ -146,7 +147,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
         <DialogueChat
           key={JSON.stringify([initialMode,activeFigure.id,activeParshaId,lang,studyAccountId,archetypeParam,charParam,actorName,inline])}
           studyAccountId={studyAccountId}
-          studyIndividual={initialMode==='character'&&activeFigure.isIndividual===true&&hasNoachStudyOwner(activeFigure,selectedCharId)&&catalog.characters.some(c=>c.id===activeFigure.id&&c.archetypeId===activeFigure.archetypeId)}
+          studyIndividual={initialMode==='character'&&activeFigure.isIndividual===true&&hasNoachStudyOwner(activeFigure,selectedCharId)&&hasYaakovStudyOwner(activeFigure,selectedCharId)&&catalog.characters.some(c=>c.id===activeFigure.id&&c.archetypeId===activeFigure.archetypeId)}
           studySage={hasTzadokStudyOwner(catalog,initialMode,selectedMefareshId,activeFigure)}
           studyPortions={catalog.parshiyot}
           mode={initialMode === 'beit-midrash' ? 'mefaresh' : 'character'}
