@@ -12,6 +12,7 @@ import {hasYaakovStudyOwner} from '@/lib/olam-reviewed-study/yaakov-boundary.mjs
 import {loadAdamTorahSeed,attachExplicitAdamSeed,isExplicitAdam} from '@/lib/olam-reviewed-study/adam-native-seed.mjs';
 import {loadChavahTorahSeed,attachExplicitChavahSeed,isExplicitChavah} from '@/lib/olam-reviewed-study/chavah-native-seed.mjs';
 import {loadYaakovSourceSeed,attachExplicitYaakovSeed,isExplicitYaakov} from '@/lib/olam-reviewed-study/yaakov-native-seed.mjs';
+import {loadSarahSourceSeed,attachExplicitSarahSeed,isExplicitSarah} from '@/lib/olam-reviewed-study/sarah-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -120,12 +121,22 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadYaakovSourceSeed().then(rows=>{if(active)setYaakovSeed(rows);},()=>{if(active)setYaakovSeed([]);});
     return ()=>{active=false;};
   },[wantsYaakovSeed,yaakovSeed]);
+  const wantsSarahSeed=stage==='chat'&&initialMode==='character'&&isExplicitSarah(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='sarah'&&c.archetypeId==='avraham-sarah'&&c.name==='Sarah');
+  const [sarahSeed,setSarahSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsSarahSeed||sarahSeed!==null)return;
+    let active=true;
+    loadSarahSourceSeed().then(rows=>{if(active)setSarahSeed(rows);},()=>{if(active)setSarahSeed([]);});
+    return ()=>{active=false;};
+  },[wantsSarahSeed,sarahSeed]);
   const chatFigure=useMemo(()=>{
     if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
     if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
     if(wantsYaakovSeed&&yaakovSeed!==null)return attachExplicitYaakovSeed(activeFigure,selectedCharId,yaakovSeed);
+    if(wantsSarahSeed)return attachExplicitSarahSeed(activeFigure,selectedCharId,sarahSeed);
     return activeFigure;
-  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,activeFigure,selectedCharId]);
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -140,7 +151,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />

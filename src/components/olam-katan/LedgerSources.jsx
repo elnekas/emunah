@@ -45,6 +45,9 @@ export default function LedgerSources({ sources, lang = 'en' }) {
           ? trustedURL(s.attributionUrl,['he.wikisource.org']) : null;
         const chavahEnglishNote = s.sourceSpeakerLocale === 'en' && /^chavah-torah-/.test(s.id) && s.personaIds?.length===1 && s.personaIds[0]==='chavah';
         const yaakovEnglishNote = s.sourceSpeakerLocale === 'en' && /^yaakov-(?:torah|commentary)-/.test(s.id) && s.personaIds?.length===1 && s.personaIds[0]==='yaakov';
+        const sarahEnglishNote = s.sourceSpeakerLocale === 'en' && /^sarah-(?:torah|commentary)-/.test(s.id) && s.personaIds?.length===1 && s.personaIds[0]==='sarah';
+        const sarahMamCredit = ['sarah-torah-18-6-8','sarah-torah-23-1'].includes(s.id) && s.license === 'CC-BY-SA' && s.version === 'Miqra according to the Masorah' && s.sourceProvider === 'Hebrew Wikisource MAM'
+          ? trustedURL(s.attributionUrl,['he.wikisource.org']) : null;
         const yaakovMamCredit = s.id === 'yaakov-torah-32-10-13' && s.license === 'CC-BY-SA' && s.version === 'Miqra according to the Masorah' && s.sourceProvider === 'Hebrew Wikisource MAM'
           ? trustedURL(s.attributionUrl,['he.wikisource.org']) : null;
         const credit = [text(s.author), copy[(s.kind === 'torah' || s.kind === 'verse') ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);
@@ -54,8 +57,8 @@ export default function LedgerSources({ sources, lang = 'en' }) {
           <blockquote lang="he" dir="rtl">{s.hebrew}</blockquote>
           <a href={s.url} rel="noopener noreferrer" target="_blank">{s.sourceProvider==='Hebrew Wikisource' ? (locale==='es'?'Leer en Wikisource':locale==='he'?'קריאה בוויקיטקסט':'Read on Wikisource'):copy.open}<span aria-hidden="true"> ↗</span></a>
           {(text(s.version) || text(s.license)) && <footer>
-            {s.sourceSpeaker&&<span lang={chavahEnglishNote||yaakovEnglishNote?"en":"he"} dir={chavahEnglishNote||yaakovEnglishNote?"ltr":"rtl"}>{s.sourceSpeaker}</span>}
-            {s.attribution&&(mamCredit?<a href={mamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:yaakovMamCredit?<a href={yaakovMamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:<span>{s.attribution}</span>)}
+            {s.sourceSpeaker&&<span lang={chavahEnglishNote||yaakovEnglishNote||sarahEnglishNote?"en":"he"} dir={chavahEnglishNote||yaakovEnglishNote||sarahEnglishNote?"ltr":"rtl"}>{s.sourceSpeaker}</span>}
+            {s.attribution&&(mamCredit?<a href={mamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:yaakovMamCredit?<a href={yaakovMamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:sarahMamCredit?<a href={sarahMamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:<span>{s.attribution}</span>)}
             {s.corpusBook&&<a href="/olam-katan/ramchal/CREDITS.txt" target="_blank" rel="noopener noreferrer">{locale==='es'?'Créditos':locale==='he'?'קרדיטים':'Edition credits'}</a>}
             {text(s.version) && <span>{copy.edition}: <bdi>{s.version}</bdi></span>}
             {text(s.license) && <span>{copy.license}: {licenseURL ? <a href={licenseURL} target="_blank" rel="noopener noreferrer"><bdi>{s.license}</bdi></a> : <bdi>{s.license}</bdi>}</span>}
