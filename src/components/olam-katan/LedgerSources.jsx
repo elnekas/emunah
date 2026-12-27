@@ -44,6 +44,9 @@ export default function LedgerSources({ sources, lang = 'en' }) {
         const mamCredit = s.id === 'chavah-torah-3-1-5' && s.license === 'CC-BY-SA' && s.version === 'Miqra according to the Masorah' && s.sourceProvider === 'Hebrew Wikisource MAM'
           ? trustedURL(s.attributionUrl,['he.wikisource.org']) : null;
         const chavahEnglishNote = s.sourceSpeakerLocale === 'en' && /^chavah-torah-/.test(s.id) && s.personaIds?.length===1 && s.personaIds[0]==='chavah';
+        const yaakovEnglishNote = s.sourceSpeakerLocale === 'en' && /^yaakov-(?:torah|commentary)-/.test(s.id) && s.personaIds?.length===1 && s.personaIds[0]==='yaakov';
+        const yaakovMamCredit = s.id === 'yaakov-torah-32-10-13' && s.license === 'CC-BY-SA' && s.version === 'Miqra according to the Masorah' && s.sourceProvider === 'Hebrew Wikisource MAM'
+          ? trustedURL(s.attributionUrl,['he.wikisource.org']) : null;
         const credit = [text(s.author), copy[(s.kind === 'torah' || s.kind === 'verse') ? 'torah' : s.kind === 'commentary' ? 'commentary' : (s.kind === 'work' || s.kind === 'author_work') ? 'work' : '']].filter(Boolean);
         return <li key={s.id}>
           <strong dir="auto">{s.ref}</strong>
@@ -51,8 +54,8 @@ export default function LedgerSources({ sources, lang = 'en' }) {
           <blockquote lang="he" dir="rtl">{s.hebrew}</blockquote>
           <a href={s.url} rel="noopener noreferrer" target="_blank">{s.sourceProvider==='Hebrew Wikisource' ? (locale==='es'?'Leer en Wikisource':locale==='he'?'קריאה בוויקיטקסט':'Read on Wikisource'):copy.open}<span aria-hidden="true"> ↗</span></a>
           {(text(s.version) || text(s.license)) && <footer>
-            {s.sourceSpeaker&&<span lang={chavahEnglishNote?"en":"he"} dir={chavahEnglishNote?"ltr":"rtl"}>{s.sourceSpeaker}</span>}
-            {s.attribution&&(mamCredit?<a href={mamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:<span>{s.attribution}</span>)}
+            {s.sourceSpeaker&&<span lang={chavahEnglishNote||yaakovEnglishNote?"en":"he"} dir={chavahEnglishNote||yaakovEnglishNote?"ltr":"rtl"}>{s.sourceSpeaker}</span>}
+            {s.attribution&&(mamCredit?<a href={mamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:yaakovMamCredit?<a href={yaakovMamCredit} target="_blank" rel="noopener noreferrer">{s.attribution} ↗</a>:<span>{s.attribution}</span>)}
             {s.corpusBook&&<a href="/olam-katan/ramchal/CREDITS.txt" target="_blank" rel="noopener noreferrer">{locale==='es'?'Créditos':locale==='he'?'קרדיטים':'Edition credits'}</a>}
             {text(s.version) && <span>{copy.edition}: <bdi>{s.version}</bdi></span>}
             {text(s.license) && <span>{copy.license}: {licenseURL ? <a href={licenseURL} target="_blank" rel="noopener noreferrer"><bdi>{s.license}</bdi></a> : <bdi>{s.license}</bdi>}</span>}
