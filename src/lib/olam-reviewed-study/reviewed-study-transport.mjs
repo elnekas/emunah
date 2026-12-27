@@ -2,11 +2,14 @@
 // No SDK calls during render, browse, entering the study view or preset selection.
 export function createStudyTransport({scope,epoch,accountId,api,grounding,identity,wrap,onState}){
   if(epoch?.kind!=='study-passage'||!accountId||!identity||identity.id!==epoch.identity.id||!scope||typeof onState!=='function')throw Error('Invalid study scope');
+  const sage=epoch.identity.mode==='mefaresh'&&identity.id==='rabbi-tzadok'&&epoch.identity.accountId===accountId&&epoch.selection.work==='resisei-layla'&&Number.isSafeInteger(epoch.selection.window)&&epoch.selection.window>0;
+  if(epoch.identity.mode!=='character'&&!sage)throw Error('Invalid study owner');
+  const scopeMeta=sage?{mode:'mefaresh',reading_mode:'sage-work-study',study_work:'resisei-layla',study_window:epoch.selection.window,study_source_id:epoch.selection.sourceId}:{mode:'character',reading_mode:'reviewed-study'};
   let live=true,conv=null,stop=null,pending=false,sending=false,failedAfterSend=false,messages=[],submitted=[],revision=0;
   const notify=(patch={})=>{if(live)onState({messages,sending,pending,failedAfterSend,...patch});};
   const close=()=>{if(!live)return;live=false;scope.close(epoch);if(typeof stop==='function')stop();stop=null;conv=null;submitted=[];messages=[];};
   const account=async r=>{const me=await api.auth.me();if(!live||!scope.current(r))return false;if(me?.id!==accountId){notify({invalid:true,messages:[],pending:false,sending:false});close();return false}return true;};
-  const validConv=x=>x&&typeof x.id==='string'&&x.id&&x.agent_name==='olam_katan_dialogue'&&x.created_by_id===accountId&&x.metadata?.mode==='character'&&x.metadata?.reading_mode==='reviewed-study'&&x.metadata?.figure_id===identity.id&&x.metadata?.study_ref===epoch.selection.ref&&x.metadata?.parsha_id===epoch.selection.stage&&x.metadata?.ephemeral===true&&Array.isArray(x.messages);
+  const validConv=x=>x&&typeof x.id==='string'&&x.id&&x.agent_name==='olam_katan_dialogue'&&x.created_by_id===accountId&&Object.entries(scopeMeta).every(([k,v])=>x.metadata?.[k]===v)&&x.metadata?.figure_id===identity.id&&x.metadata?.study_ref===epoch.selection.ref&&x.metadata?.parsha_id===epoch.selection.stage&&x.metadata?.ephemeral===true&&Array.isArray(x.messages);
   function snapshot(blob){
     if(!live||!conv||!validConv(blob)||blob.id!==conv.id)return false;
     // Accept only messages belonging to this session's exact committed outgoing turns.
@@ -45,7 +48,7 @@ export function createStudyTransport({scope,epoch,accountId,api,grounding,identi
     try{
       if(!await account(r))return false;
       if(!conv){
-        const fresh=await api.agents.createConversation({agent_name:'olam_katan_dialogue',metadata:{name:identity.name+' · '+epoch.selection.ref,mode:'character',figure_id:identity.id,parsha_id:epoch.selection.stage,ephemeral:true,reading_mode:'reviewed-study',study_ref:epoch.selection.ref}});
+        const fresh=await api.agents.createConversation({agent_name:'olam_katan_dialogue',metadata:{name:identity.name+' · '+epoch.selection.ref,...scopeMeta,figure_id:identity.id,parsha_id:epoch.selection.stage,ephemeral:true,study_ref:epoch.selection.ref}});
         if(!live||!scope.current(r))return false;
         if(!validConv(fresh)||fresh.messages.length||!scope.bind(r,fresh.id))throw Error('unavailable');
         conv=fresh;
