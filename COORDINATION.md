@@ -661,3 +661,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - 25 complete role sources (20 Torah/5 commentary), 75 multilingual questions, 25 citation cards and 12 source boundaries tested. Full oversized Ramban Num 8:2:1 preserved separately, not truncated or duplicated. Explicit factual trajectory and Rashi attribution, prior 13 profiles and optional readers preserved.
 - Independent 137 portable tests, actual 263 native tests/build and private checkpoint pass. Fourteen expanded character profiles/246 source IDs; no live publication or real signed-in response demonstrated. Owner process SHA256 `c5de11485c38b0bf158678dbaeb7e2b843de3128379d890b1e7757ddf228050c`.
 - Next distinct canonical role verified against individual roster and exact source archive (Bilam or Pharaoh; preserve historical and interpretive scope).
+
+
+### 2026-12-28 — R044 private audio leveling
+- True peak +0.5 to −2.8 dBTP; −18.0 LUFS final, no cuts or timing change. All 65 original intervals, artwork, references, glossary and prior navigation holds retained. Independent three-width playback: 390 seeks, 108 focus and 375 links.
+- Owner process SHA256 `eba2a4fcd89abd66b2ab39206910a323f01f285bf3e646d21ba810ee416bc0ad`, 73 files verified. Eleven private candidates (five narrow cuts and six level-only); no release. Next bounded measurement of new original pool, not a repeat of completed R044/049/053/070.
