@@ -622,3 +622,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R066 level-only preparation
 - Exact private original-clock level candidate, −18.3 LUFS/−2.7 dBTP (original −21.9/+0.2), no cuts; all 84 timeline sections and seven holds unchanged. Actual three-viewport software playback verified 504 seeks, 426 focus checks and 747 links.
 - Existing hosted edited recording identity remains unverified; no mapping or publication. Seven private candidates total (five narrow cuts with levels and two level-only). Owner process SHA256 `2a453d3c0c40c684e419d3f1fb36f903ad617d1fb9b6d4c61c920e5c5d96f4f3`; 80 files verified. Next distinct class with meaningful audio improvement.
+
+
+### 2026-12-28 — Calendar Class 1 (R070) private volume balancing
+- Four distinct original baselines measured; R070 chosen for meaningful low level and peak improvement, −21.8/+0.2 to −18.2 LUFS/−2.7 dBTP. No cuts or timestamp changes. All 60 timeline sections, existing visual holds, monthly sequence and lesson links retained. Independent three-viewport playback 360 seeks, 258 focus and 681 links.
+- Owner process SHA256 `033a5ddb9a342f96bf06405b7529a5089320dc40da24c8eb97ac11608d46394c`, 125 files verified. Eight private audio candidates (five cut+level, three level-only); original still not registered native, no publication.
