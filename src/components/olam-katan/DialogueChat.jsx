@@ -19,6 +19,7 @@ import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '
 
 import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
 import {isSfornoOrdinary,loadSfornoCorpus,expandSfornoShelf,selectSfornoTurn,wrapSfornoTurn} from '@/lib/olam-reviewed-study/sforno-ordinary-corpus.mjs';
+import {isRambanOrdinary,loadRambanCorpus,expandRambanShelf,selectRambanTurn,wrapRambanTurn} from '@/lib/olam-reviewed-study/ramban-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -59,7 +60,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     sfornoPending.current.then(rows=>{if(live)setSfornoCorpus(rows)},()=>{if(live)setSfornoCorpus([])});
     return ()=>{live=false;sfornoActive.current=false};
   },[isSforno]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus]);
+  const isRamban=isRambanOrdinary(mode,figure);
+  const [rambanCorpus,setRambanCorpus]=useState(null);
+  const rambanPending=useRef(null);
+  const rambanActive=useRef(false);
+  const rambanScope=useRef(null);
+  useEffect(()=>{
+    if(!isRamban)return;
+    rambanActive.current=true;
+    if(!rambanPending.current)rambanPending.current=loadRambanCorpus();
+    let live=true;
+    rambanPending.current.then(rows=>{if(live)setRambanCorpus(rows)},()=>{if(live)setRambanCorpus([])});
+    return ()=>{live=false;rambanActive.current=false};
+  },[isRamban]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -129,6 +143,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==sfornoCorpus)setSfornoCorpus(docs);
         sfornoTurn=selectSfornoTurn(expandSfornoShelf(seed,docs),clean,sfornoScope.current,parsha);
       }
+      let rambanTurn=null;
+      if(isRamban){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!rambanPending.current)rambanPending.current=loadRambanCorpus();
+        const docs=await rambanPending.current;
+        if(!rambanActive.current)return;
+        if(docs!==rambanCorpus)setRambanCorpus(docs);
+        rambanTurn=selectRambanTurn(expandRambanShelf(seed,docs),clean,rambanScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -151,16 +175,17 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
+      if(rambanTurn)rambanScope.current=rambanTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
