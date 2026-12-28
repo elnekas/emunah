@@ -687,3 +687,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R052 private peak/level improvement
 - +0.6 to −2.7 dBTP, −18.1 LUFS final; no cuts or timing changes. All 91 original map intervals and source/visual links intact. Independent three-width playback verified 546 seeks, 249 focus, 654 links.
 - Owner process SHA256 `02a7a6ce1b685ca4c1316ef1e199c9afc6fe177d1315c509f3bb51a2e56c60dd`, 92 verified files. Thirteen candidates privately prepared (five cut, eight level-only), not released. Next R069 or R051 objective volume need; storage check before rendering.
+
+
+### 2026-12-28 — Noach A1 source construction diagrams
+- Three new distinct conceptual aids (Gen 6:14–16): materials/coating relationship; mathematically scaled 300:50:30 cubit bars; ordered levels with attribution of interpretive ambiguity. Not historical reconstruction or replacement Ark imagery. All old figure cues/captions and remaining five holds preserved: 7/12 with visuals.
+- Independent 36 native cue views, nine actual diagram screenshots/DOM checks across three languages and widths, no overlap after narrowly corrected spacing; native lifecycle and old routes pass. Owner process SHA256 `435889e49194313f8c56666c4860f11d3844384581488f5467cf6e4a75f406c4`, independent `8fe498d2e97f2c6bd93b0ce6a9ba80a445332985499eccefda1270ffa97408bc`. No host/media/release.
