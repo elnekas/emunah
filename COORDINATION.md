@@ -644,3 +644,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R049 private volume balancing
 - Objective volume improvement −20.9/+0.1 to −18.1 LUFS/−2.7 dBTP; no deletion/insertion or timing changes. All 62 map intervals, prior native references, and seven original visual/navigation holds preserved. Independent actual three-width software checks: 372 seeks, 114 focus and 492 links.
 - Owner process SHA256 `9943949001e13eef3423f7f2bb5e8806c7ebd5ddd7fdbba7a3bc38da3843b563`, 91 verified files. Nine distinct private candidates (five cut+level, four level-only). No media transfer, native change or release.
+
+
+### 2026-12-28 — R053 private audio leveling
+- Objective −20.6/+0.3 to −18.1 LUFS/−2.7 dBTP, exact original sample clock, no cuts. All 77 visual intervals and original hold preserved, 462 seeks/60 focus/510 links independently checked at three widths.
+- Owner process SHA256 `f9e4c579ac5ef81918a41f4623802cd2bd9a2eb3d6f564deac54a37eaacb734e`, 62 verified files. Ten private candidates (five cut+level, five level-only); no release.
