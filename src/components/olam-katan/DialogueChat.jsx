@@ -23,6 +23,7 @@ import {isRambanOrdinary,loadRambanCorpus,expandRambanShelf,selectRambanTurn,wra
 import {isKliYakarOrdinary,loadKliYakarCorpus,expandKliYakarShelf,selectKliYakarTurn,wrapKliYakarTurn} from '@/lib/olam-reviewed-study/kli-yakar-ordinary-corpus.mjs';
 import {isNetzivOrdinary,loadNetzivCorpus,expandNetzivShelf,selectNetzivTurn,wrapNetzivTurn} from '@/lib/olam-reviewed-study/netziv-ordinary-corpus.mjs';
 import {isOhrHaChaimOrdinary,loadOhrHaChaimCorpus,expandOhrHaChaimShelf,selectOhrHaChaimTurn,wrapOhrHaChaimTurn} from '@/lib/olam-reviewed-study/ohr-hachaim-ordinary-corpus.mjs';
+import {isSfatEmetOrdinary,loadSfatEmetCorpus,expandSfatEmetShelf,selectSfatEmetTurn,wrapSfatEmetTurn} from '@/lib/olam-reviewed-study/sfat-emet-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -115,7 +116,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     ohrHaChaimPending.current.then(rows=>{if(live)setOhrHaChaimCorpus(rows)},()=>{if(live)setOhrHaChaimCorpus([])});
     return ()=>{live=false;ohrHaChaimActive.current=false};
   },[isOhrHaChaim]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus]);
+  const isSfatEmet=isSfatEmetOrdinary(mode,figure);
+  const [sfatEmetCorpus,setSfatEmetCorpus]=useState(null);
+  const sfatEmetPending=useRef(null);
+  const sfatEmetActive=useRef(false);
+  const sfatEmetScope=useRef(null);
+  useEffect(()=>{
+    if(!isSfatEmet)return;
+    sfatEmetActive.current=true;
+    if(!sfatEmetPending.current)sfatEmetPending.current=loadSfatEmetCorpus();
+    let live=true;
+    sfatEmetPending.current.then(rows=>{if(live)setSfatEmetCorpus(rows)},()=>{if(live)setSfatEmetCorpus([])});
+    return ()=>{live=false;sfatEmetActive.current=false};
+  },[isSfatEmet]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):isSfatEmet&&sfatEmetCorpus?.length?expandSfatEmetShelf(seed,sfatEmetCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus,isSfatEmet,sfatEmetCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -225,6 +239,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==ohrHaChaimCorpus)setOhrHaChaimCorpus(docs);
         ohrHaChaimTurn=selectOhrHaChaimTurn(expandOhrHaChaimShelf(seed,docs),clean,ohrHaChaimScope.current,parsha);
       }
+      let sfatEmetTurn=null;
+      if(isSfatEmet){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!sfatEmetPending.current)sfatEmetPending.current=loadSfatEmetCorpus();
+        const docs=await sfatEmetPending.current;
+        if(!sfatEmetActive.current)return;
+        if(docs!==sfatEmetCorpus)setSfatEmetCorpus(docs);
+        sfatEmetTurn=selectSfatEmetTurn(expandSfatEmetShelf(seed,docs),clean,sfatEmetScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -247,13 +271,13 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
@@ -261,6 +285,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       if(kliYakarTurn)kliYakarScope.current=kliYakarTurn.scope;
       if(netzivTurn)netzivScope.current=netzivTurn.scope;
       if(ohrHaChaimTurn)ohrHaChaimScope.current=ohrHaChaimTurn.scope;
+      if(sfatEmetTurn)sfatEmetScope.current=sfatEmetTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
