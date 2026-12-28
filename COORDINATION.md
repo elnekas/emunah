@@ -672,3 +672,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - Exact existing private host: 16/55 asset pins present, 39 absent, zero mismatched; missing files are newly authored teaching art, distinct from the previously blocked producer media. Code-only integration would break playback and was not attempted. Independent reconciliation owner process SHA256 `2e8b8f15a415368602ba3ffacffff37168c8030b05eeb1a36479b0bd48918901`.
 - Noach A1 Gen6:9–22, 14 verses/12 multilingual source cues. Four illustrated with exact existing full-body figures; eight deliberate text holds pending appropriate ark/instruction visuals. Original island and actual dry rim preserved, contextual label clarifies preexisting thematic water. Independent 36 native views/18 figure appearances, no face/body loss, manual/ordinary/neighbor guards pass. Owner process SHA256 `f58b3078f821e077da295e74db2cc7fb74103dbdcfb44d70c9de6c29ce62f5fc`. Manual source study only, not timed or complete visual coverage.
 - Next distinct source/visual preparation for Noach without changing or transferring blocked media. Separate host reconciliation for original teaching art required before hosted Bereshit release.
+
+
+### 2026-12-28 — R057 private audio leveling
+- Measured five new original baselines; selected R057, −20.1/+0.2 → −18.2 LUFS/−2.3 dBTP, no cuts or timing change. All 75 original map rows and prior visual/navigation holds intact. Independent three-width checks 450 seeks, 198 focus and 420 links.
+- Owner process SHA256 `17b06919efef333acd3af6f3517f3ed917d01d238b4e79d5e6a4824f609e6f51`, 99 verified files. Twelve private candidates (five narrow cuts, seven level-only). Next R052, +0.6 dBTP baseline. No media transfer or release.
