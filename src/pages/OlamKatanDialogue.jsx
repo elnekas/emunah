@@ -23,6 +23,7 @@ import {loadEsavSourceSeed,attachExplicitEsavSeed,isExplicitEsav} from '@/lib/ol
 import {loadMiriamSourceSeed,attachExplicitMiriamSeed,isExplicitMiriam} from '@/lib/olam-reviewed-study/miriam-native-seed.mjs';
 import {loadYehoshuaSourceSeed,attachExplicitYehoshuaSeed,isExplicitYehoshua} from '@/lib/olam-reviewed-study/yehoshua-native-seed.mjs';
 import {loadAharonSourceSeed,attachExplicitAharonSeed,isExplicitAharon} from '@/lib/olam-reviewed-study/aharon-native-seed.mjs';
+import {loadBilamSourceSeed,attachExplicitBilamSeed,isExplicitBilam} from '@/lib/olam-reviewed-study/bilam-native-seed.mjs';
 import {hasNoachStudyOwner} from '@/lib/olam-reviewed-study/noach-boundary.mjs';
 import {hasNefeshStudyOwner} from '@/lib/olam-reviewed-study/nefesh-scope.mjs';
 import {hasTzadokStudyOwner} from '@/lib/olam-reviewed-study/tzadok-scope.mjs';
@@ -230,6 +231,15 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     loadAharonSourceSeed().then(rows=>{if(active)setAharonSeed(rows);},()=>{if(active)setAharonSeed([]);});
     return ()=>{active=false;};
   },[wantsAharonSeed,aharonSeed]);
+  const wantsBilamSeed=stage==='chat'&&initialMode==='character'&&isExplicitBilam(activeFigure,selectedCharId)&&
+    catalog?.characters.some(c=>c.id==='bilam'&&c.archetypeId==='bilam-balak'&&c.name==='Bilam');
+  const [bilamSeed,setBilamSeed]=useState(null);
+  useEffect(()=>{
+    if(!wantsBilamSeed||bilamSeed!==null)return;
+    let active=true;
+    loadBilamSourceSeed().then(rows=>{if(active)setBilamSeed(rows);},()=>{if(active)setBilamSeed([]);});
+    return ()=>{active=false;};
+  },[wantsBilamSeed,bilamSeed]);
   const chatFigure=useMemo(()=>{
     if(wantsAdamSeed&&adamSeed!==null)return attachExplicitAdamSeed(activeFigure,selectedCharId,adamSeed);
     if(wantsChavahSeed&&chavahSeed!==null)return attachExplicitChavahSeed(activeFigure,selectedCharId,chavahSeed);
@@ -245,8 +255,9 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     if(wantsMiriamSeed)return attachExplicitMiriamSeed(activeFigure,selectedCharId,miriamSeed);
     if(wantsYehoshuaSeed)return attachExplicitYehoshuaSeed(activeFigure,selectedCharId,yehoshuaSeed);
     if(wantsAharonSeed)return attachExplicitAharonSeed(activeFigure,selectedCharId,aharonSeed);
+    if(wantsBilamSeed)return attachExplicitBilamSeed(activeFigure,selectedCharId,bilamSeed);
     return activeFigure;
-  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,wantsYehudahSeed,yehudahSeed,wantsEsavSeed,esavSeed,wantsMiriamSeed,miriamSeed,wantsYehoshuaSeed,yehoshuaSeed,wantsAharonSeed,aharonSeed,activeFigure,selectedCharId]);
+  },[wantsAdamSeed,adamSeed,wantsChavahSeed,chavahSeed,wantsYaakovSeed,yaakovSeed,wantsSarahSeed,sarahSeed,wantsRivkahSeed,rivkahSeed,wantsYitzchakSeed,yitzchakSeed,wantsRachelSeed,rachelSeed,wantsLeahSeed,leahSeed,wantsNoachSeed,noachSeed,wantsYehudahSeed,yehudahSeed,wantsEsavSeed,esavSeed,wantsMiriamSeed,miriamSeed,wantsYehoshuaSeed,yehoshuaSeed,wantsAharonSeed,aharonSeed,wantsBilamSeed,bilamSeed,activeFigure,selectedCharId]);
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
@@ -261,7 +272,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     );
   }
 
-  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null) || (wantsYehudahSeed && yehudahSeed===null) || (wantsEsavSeed && esavSeed===null) || (wantsMiriamSeed && miriamSeed===null) || (wantsYehoshuaSeed && yehoshuaSeed===null) || (wantsAharonSeed && aharonSeed===null)) {
+  if (!catalog || (wantsAdamSeed && adamSeed===null) || (wantsChavahSeed && chavahSeed===null) || (wantsYaakovSeed && yaakovSeed===null) || (wantsSarahSeed && sarahSeed===null) || (wantsRivkahSeed && rivkahSeed===null) || (wantsYitzchakSeed && yitzchakSeed===null) || (wantsRachelSeed && rachelSeed===null) || (wantsLeahSeed && leahSeed===null) || (wantsNoachSeed && noachSeed===null) || (wantsYehudahSeed && yehudahSeed===null) || (wantsEsavSeed && esavSeed===null) || (wantsMiriamSeed && miriamSeed===null) || (wantsYehoshuaSeed && yehoshuaSeed===null) || (wantsAharonSeed && aharonSeed===null) || (wantsBilamSeed && bilamSeed===null)) {
     return (
       <div className={`okd-root okd-center${inline ? ' okd-root-inline' : ''}`} lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <Loader2 className="w-5 h-5 animate-spin" />
