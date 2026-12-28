@@ -627,3 +627,9 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — Calendar Class 1 (R070) private volume balancing
 - Four distinct original baselines measured; R070 chosen for meaningful low level and peak improvement, −21.8/+0.2 to −18.2 LUFS/−2.7 dBTP. No cuts or timestamp changes. All 60 timeline sections, existing visual holds, monthly sequence and lesson links retained. Independent three-viewport playback 360 seeks, 258 focus and 681 links.
 - Owner process SHA256 `033a5ddb9a342f96bf06405b7529a5089320dc40da24c8eb97ac11608d46394c`, 125 files verified. Eight private audio candidates (five cut+level, three level-only); original still not registered native, no publication.
+
+
+### 2026-12-28 — Bereshit A7: all seven individually timed
+- Native A7 Gen 5:25–6:8: 16 verses/13 cues/79s, existing full-body figures and scene; progressive lineage and narrative, six deliberate unpeopled reading holds where the text does not warrant visual action. Independent 15/15 actual route/composite checks, complete normal EN and reduced ES clocks, HE depth and initial badge correction verified, prior routes intact.
+- Bereshit 7/7 individually verified silent rehearsals (146/146 verses), 571s combined, not yet a seamless one-click full-parsha player or narration. Owner process SHA256 `9795f18688bd22ab6b1957a84ad955ba3bdfbf30ba06a28cb716bf5798fb0c5d`, independent decision `2f0ee23e9bca8be745b072a4fdaca46f8475064f3931cf124427f9df16172162`.
+- Next unify the exact seven timed sequences into a continuous private native playthrough, preserve study navigation and original assets; release, narration and device gates remain separate.
