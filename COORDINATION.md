@@ -649,3 +649,9 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R053 private audio leveling
 - Objective −20.6/+0.3 to −18.1 LUFS/−2.7 dBTP, exact original sample clock, no cuts. All 77 visual intervals and original hold preserved, 462 seeks/60 focus/510 links independently checked at three widths.
 - Owner process SHA256 `f9e4c579ac5ef81918a41f4623802cd2bd9a2eb3d6f564deac54a37eaacb734e`, 62 verified files. Ten private candidates (five cut+level, five level-only); no release.
+
+
+### 2026-12-28 — Continuous Bereshit native playthrough
+- One Play, all seven aliyot/146 verses, uninterrupted 571s (9m31s) silent private native presentation; six exact handoffs with no intermediate study-view excursion. All 20 independent native WebGL route checks passed, including full EN390 normal and ES320 reduced clocks, HE seek/depth, earlier individual/manual/legacy/ordinary and viewport restoration.
+- All 14 prior source modules/55 unique asset pins preserved, 2,190 independent source rows and 19,710 sampled exact frames, exhaustive 262,144 dispatch combinations. Owner process SHA256 `27c584d479f1b24a374a67ab46dbb903c08a0bb5516987e660a5889840ae692a`, independent decision `06e336a32c720c11891a3dd62f5df651d06a04a8239f4865e5471f7047e0c762`.
+- Next exact native private host readiness/preimage check and separate source/code integration where feasible without media transfer. Narration, hosted build/device/hardware/audio and publishing not verified. No new media or production changes.
