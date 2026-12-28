@@ -639,3 +639,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - Private additive profile with 19 exact references (14 Torah/5 commentary), 57 multilingual questions and 19 cards. Corrected Mishpatim chronology; precise speaker, stage and historical/ethical context. Prior 12 expanded roles, original conversations and readers intact.
 - Independent 131/131 portable tests, guarded 257/257 native tests/build and checkpoint. Thirteen expanded profiles/221 source IDs. No real signed-in model reply or public release. Owner process SHA256 `52237d1753b12c854889aea0325944d543c89299a4047936a2f5bcde5b287a3b`.
 - Next Aharon, explicitly reconcile the split commentary source rather than duplicate or truncate it silently.
+
+
+### 2026-12-28 — R049 private volume balancing
+- Objective volume improvement −20.9/+0.1 to −18.1 LUFS/−2.7 dBTP; no deletion/insertion or timing changes. All 62 map intervals, prior native references, and seven original visual/navigation holds preserved. Independent actual three-width software checks: 372 seeks, 114 focus and 492 links.
+- Owner process SHA256 `9943949001e13eef3423f7f2bb5e8806c7ebd5ddd7fdbba7a3bc38da3843b563`, 91 verified files. Nine distinct private candidates (five cut+level, four level-only). No media transfer, native change or release.
