@@ -18,6 +18,7 @@ import {
 import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '@/lib/olam-katan-ramchal-corpus';
 
 import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
+import {isSfornoOrdinary,loadSfornoCorpus,expandSfornoShelf,selectSfornoTurn,wrapSfornoTurn} from '@/lib/olam-reviewed-study/sforno-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -45,7 +46,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     loadRamchalCorpus().then(rows=>{if(current)setExtended(rows)});
     return ()=>{current=false};
   },[isRamchal]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : seed,[seed,extended,isRamchal]);
+  const isSforno=isSfornoOrdinary(mode,figure);
+  const [sfornoCorpus,setSfornoCorpus]=useState(null);
+  const sfornoPending=useRef(null);
+  const sfornoActive=useRef(false);
+  const sfornoScope=useRef(null);
+  useEffect(()=>{
+    if(!isSforno)return;
+    sfornoActive.current=true;
+    if(!sfornoPending.current)sfornoPending.current=loadSfornoCorpus();
+    let live=true;
+    sfornoPending.current.then(rows=>{if(live)setSfornoCorpus(rows)},()=>{if(live)setSfornoCorpus([])});
+    return ()=>{live=false;sfornoActive.current=false};
+  },[isSforno]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -105,6 +119,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     setInput('');
 
     try {
+      let sfornoTurn=null;
+      if(isSforno){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!sfornoPending.current)sfornoPending.current=loadSfornoCorpus();
+        const docs=await sfornoPending.current;
+        if(!sfornoActive.current)return;
+        if(docs!==sfornoCorpus)setSfornoCorpus(docs);
+        sfornoTurn=selectSfornoTurn(expandSfornoShelf(seed,docs),clean,sfornoScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -127,14 +151,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
+      if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
