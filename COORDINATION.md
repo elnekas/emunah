@@ -708,3 +708,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R051 private audio leveling
 - −19.9/near 0 → −18.0 LUFS/−2.8 dBTP, no cuts or timing changes. All55 original visual intervals, navigation holds and source links retained; three-width independent browser checks330 seeks,132 focus,441 links.
 - Fifteen private candidates (five cut+level and ten level-only), owner process SHA256 `fbc1312019657913c6364de9802a2d4e9ca3ee791999ce1b2df3c79d970b224b`,85 files verified. Conservative storage threshold prevents next large render; preserve all prior audio and prepare nonmedia aggregate delivery readiness instead. No published media or hosted binding.
+
+
+### 2026-12-28 — Noach A2 private native source study
+- Gen7:1–16, 16 verses/12 trilingual cues; nine visual (two original Noach portrait uses plus seven exact count/pair/time/date explanatory diagrams), three source-only holds. No fabricated ark/boarding/flood geometry or unsupported identities. Original native island and prior A1/Bereshit routes intact.
+- Independent36 actual native views at three widths/languages; 21 diagrams and six figure appearances fit and remained clear. 524,288 new dispatcher cases plus inherited prior proof pass, six actual route checks. Noach A1–2 now30 verses/24 cues,16 visual/eight explicit holds. Owner process SHA256 `0ffc157da7ccfa970a6cbf54738f1eeac6610855d23374898143052ed2ca65ff`, independent `24b117a8a438d951067f5a1bb1002b9de3cb1ef1efd8569cdbd60d29f921fa44`. Manual private, not timed or released.
