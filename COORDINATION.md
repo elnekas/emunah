@@ -738,3 +738,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — second metadata-only clip discovery batch
 - Three distinct English pairings across two reviewed archived originals, 253.56 seconds. Two independently checked for whole teaching relevance; one retains an audible boundary hold. Exact archived source proofs and recognition rows checked, not raw audio newly rehashed. No suitable new Spanish match found in the reviewed mapped rows; no forced fit.
 - Combined seven new nonmedia proposals (476.88 seconds), plus five earlier audio auditions; all require current live-key/source overlap and listening. Prior four partial matches retained as holds. Last verified 288/398 live, unchanged. No render, transfer, deployment or new missing-confirmed claim.
+
+
+### 2026-12-28 — Ramban authored Chumash corpus (private development)
+- Five default Chumash commentary nodes, exact CC0 Hebrew edition: 2,128 canonical references / 2,425 display parts, including all 223 multipart groups and 44 oversized references. Separate introductions and foreword excluded. Full-part bounded pagination avoids truncation or false verse attribution. Exact multilingual reference selection/follow-ups, relevant-part search, and source cards keep ordinary dialogue distinct from the citations.
+- 18 independent primary witnesses, exhaustive multipart checks and actual mounted multilingual page/card/role/legacy route regression passed. Actual private application 290/290 native tests and build, 161 protected files unchanged. No actual signed-in reply or device/public release claim. Owner recovery/rollback guard retained; do not duplicate Ramban/Sforno. Next candidate Kli Yakar's five CC0 default nodes, subject to exact corpus check and separate QA.
