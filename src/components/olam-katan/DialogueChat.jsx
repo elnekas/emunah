@@ -25,6 +25,7 @@ import {isNetzivOrdinary,loadNetzivCorpus,expandNetzivShelf,selectNetzivTurn,wra
 import {isOhrHaChaimOrdinary,loadOhrHaChaimCorpus,expandOhrHaChaimShelf,selectOhrHaChaimTurn,wrapOhrHaChaimTurn} from '@/lib/olam-reviewed-study/ohr-hachaim-ordinary-corpus.mjs';
 import {isSfatEmetOrdinary,loadSfatEmetCorpus,expandSfatEmetShelf,selectSfatEmetTurn,wrapSfatEmetTurn} from '@/lib/olam-reviewed-study/sfat-emet-ordinary-corpus.mjs';
 import {isMeiHaShiloachOrdinary,loadMeiHaShiloachCorpus,expandMeiHaShiloachShelf,selectMeiHaShiloachTurn,wrapMeiHaShiloachTurn} from '@/lib/olam-reviewed-study/mei-hashiloach-ordinary-corpus.mjs';
+import {isShemMiShmuelOrdinary,loadShemMiShmuelCorpus,expandShemMiShmuelShelf,selectShemMiShmuelTurn,wrapShemMiShmuelTurn} from '@/lib/olam-reviewed-study/shem-mishmuel-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -143,7 +144,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     meiHaShiloachPending.current.then(rows=>{if(live)setMeiHaShiloachCorpus(rows)},()=>{if(live)setMeiHaShiloachCorpus([])});
     return ()=>{live=false;meiHaShiloachActive.current=false};
   },[isMeiHaShiloach]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):isSfatEmet&&sfatEmetCorpus?.length?expandSfatEmetShelf(seed,sfatEmetCorpus):isMeiHaShiloach&&meiHaShiloachCorpus?.length?expandMeiHaShiloachShelf(seed,meiHaShiloachCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus,isSfatEmet,sfatEmetCorpus,isMeiHaShiloach,meiHaShiloachCorpus]);
+  const isShemMiShmuel=isShemMiShmuelOrdinary(mode,figure);
+  const [shemMiShmuelCorpus,setShemMiShmuelCorpus]=useState(null);
+  const shemMiShmuelPending=useRef(null);
+  const shemMiShmuelActive=useRef(false);
+  const shemMiShmuelScope=useRef(null);
+  useEffect(()=>{
+    if(!isShemMiShmuel)return;
+    shemMiShmuelActive.current=true;
+    if(!shemMiShmuelPending.current)shemMiShmuelPending.current=loadShemMiShmuelCorpus();
+    let live=true;
+    shemMiShmuelPending.current.then(rows=>{if(live)setShemMiShmuelCorpus(rows)},()=>{if(live)setShemMiShmuelCorpus([])});
+    return ()=>{live=false;shemMiShmuelActive.current=false};
+  },[isShemMiShmuel]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):isSfatEmet&&sfatEmetCorpus?.length?expandSfatEmetShelf(seed,sfatEmetCorpus):isMeiHaShiloach&&meiHaShiloachCorpus?.length?expandMeiHaShiloachShelf(seed,meiHaShiloachCorpus):isShemMiShmuel&&shemMiShmuelCorpus?.length?expandShemMiShmuelShelf(seed,shemMiShmuelCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus,isSfatEmet,sfatEmetCorpus,isMeiHaShiloach,meiHaShiloachCorpus,isShemMiShmuel,shemMiShmuelCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -273,6 +287,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==meiHaShiloachCorpus)setMeiHaShiloachCorpus(docs);
         meiHaShiloachTurn=selectMeiHaShiloachTurn(expandMeiHaShiloachShelf(seed,docs),clean,meiHaShiloachScope.current,parsha);
       }
+      let shemMiShmuelTurn=null;
+      if(isShemMiShmuel){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!shemMiShmuelPending.current)shemMiShmuelPending.current=loadShemMiShmuelCorpus();
+        const docs=await shemMiShmuelPending.current;
+        if(!shemMiShmuelActive.current)return;
+        if(docs!==shemMiShmuelCorpus)setShemMiShmuelCorpus(docs);
+        shemMiShmuelTurn=selectShemMiShmuelTurn(expandShemMiShmuelShelf(seed,docs),clean,shemMiShmuelScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -295,13 +319,13 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=shemMiShmuelTurn?.sources ?? meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isMeiHaShiloach ? (wrapMeiHaShiloachTurn({grounding:args.grounding,message:clean,turn:meiHaShiloachTurn})??wrapFirstUserMessage(groundingText,clean)) : isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isShemMiShmuel ? (wrapShemMiShmuelTurn({grounding:args.grounding,message:clean,turn:shemMiShmuelTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeiHaShiloach ? (wrapMeiHaShiloachTurn({grounding:args.grounding,message:clean,turn:meiHaShiloachTurn})??wrapFirstUserMessage(groundingText,clean)) : isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current||isMeiHaShiloach&&!meiHaShiloachActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet||isMeiHaShiloach ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current||isMeiHaShiloach&&!meiHaShiloachActive.current||isShemMiShmuel&&!shemMiShmuelActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet||isMeiHaShiloach||isShemMiShmuel ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
@@ -311,6 +335,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       if(ohrHaChaimTurn)ohrHaChaimScope.current=ohrHaChaimTurn.scope;
       if(sfatEmetTurn)sfatEmetScope.current=sfatEmetTurn.scope;
       if(meiHaShiloachTurn)meiHaShiloachScope.current=meiHaShiloachTurn.scope;
+      if(shemMiShmuelTurn)shemMiShmuelScope.current=shemMiShmuelTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
