@@ -682,3 +682,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — Bilam ordinary source expansion
 - 22 exact role sources (15 Torah/7 classical commentary), 66 multilingual retrieval checks, 22 cards, 15 special attribution/context checks. Bilam individual only, not a composite with Balak; narrated death and later recollection not first-person experience. Rights-unverified edition held as metadata only.
 - Prior14 role profiles and existing warm dialogue/readers preserved. Independent143 portable tests, 269 actual native tests/build/checkpoint verified private. Fifteen expanded character profiles/268 role source IDs. Owner process SHA256 `6e7bbe20224266819ffefdb0f1c5b2081b2c3a03a766123734084a7aad975fda`. No real signed-in generated response or publication.
+
+
+### 2026-12-28 — R052 private peak/level improvement
+- +0.6 to −2.7 dBTP, −18.1 LUFS final; no cuts or timing changes. All 91 original map intervals and source/visual links intact. Independent three-width playback verified 546 seeks, 249 focus, 654 links.
+- Owner process SHA256 `02a7a6ce1b685ca4c1316ef1e199c9afc6fe177d1315c509f3bb51a2e56c60dd`, 92 verified files. Thirteen candidates privately prepared (five cut, eight level-only), not released. Next R069 or R051 objective volume need; storage check before rendering.
