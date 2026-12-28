@@ -617,3 +617,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - Private additive ordinary profile: 15 licensed, exact references (9 Torah, 6 commentary), 45 multilingual questions, 15 cards, nine sensitive-source safeguards; source and attribution across Exodus, Numbers and Deuteronomy. Preserves previous 11 expanded profiles and existing source/reader/voice behavior, including separate older optional Miriam scope.
 - Independent portable 125/125, guarded native 251/251 tests, build and clean exact private checkpoint verified. Twelve expanded profiles, 202 source IDs; no real signed-in generated reply or public deployment tested. Owner package SHA256 `c9ccdf0d981b343e75316cf662b46ea8ddbd1611978b76587a1750ccbfb432cd`.
 - Next Yehoshua or Aharon (reconcile distinct excerpts of the same reference); preserve old dialogue and exact scope.
+
+
+### 2026-12-28 — R066 level-only preparation
+- Exact private original-clock level candidate, −18.3 LUFS/−2.7 dBTP (original −21.9/+0.2), no cuts; all 84 timeline sections and seven holds unchanged. Actual three-viewport software playback verified 504 seeks, 426 focus checks and 747 links.
+- Existing hosted edited recording identity remains unverified; no mapping or publication. Seven private candidates total (five narrow cuts with levels and two level-only). Owner process SHA256 `2a453d3c0c40c684e419d3f1fb36f903ad617d1fb9b6d4c61c920e5c5d96f4f3`; 80 files verified. Next distinct class with meaningful audio improvement.
