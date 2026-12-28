@@ -677,3 +677,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R057 private audio leveling
 - Measured five new original baselines; selected R057, −20.1/+0.2 → −18.2 LUFS/−2.3 dBTP, no cuts or timing change. All 75 original map rows and prior visual/navigation holds intact. Independent three-width checks 450 seeks, 198 focus and 420 links.
 - Owner process SHA256 `17b06919efef333acd3af6f3517f3ed917d01d238b4e79d5e6a4824f609e6f51`, 99 verified files. Twelve private candidates (five narrow cuts, seven level-only). Next R052, +0.6 dBTP baseline. No media transfer or release.
+
+
+### 2026-12-28 — Bilam ordinary source expansion
+- 22 exact role sources (15 Torah/7 classical commentary), 66 multilingual retrieval checks, 22 cards, 15 special attribution/context checks. Bilam individual only, not a composite with Balak; narrated death and later recollection not first-person experience. Rights-unverified edition held as metadata only.
+- Prior14 role profiles and existing warm dialogue/readers preserved. Independent143 portable tests, 269 actual native tests/build/checkpoint verified private. Fifteen expanded character profiles/268 role source IDs. Owner process SHA256 `6e7bbe20224266819ffefdb0f1c5b2081b2c3a03a766123734084a7aad975fda`. No real signed-in generated response or publication.
