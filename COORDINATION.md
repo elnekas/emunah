@@ -697,3 +697,9 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — R069 private audio level preparation
 - −18.8/+0.4 → −18.0 LUFS/−2.8 dBTP, original clock preserved and no deletion/insertion. All61 map rows, artwork, links and navigation holds retain exact timings. Independent three-width playback366 seeks,108 focus,339 links.
 - Owner process SHA256 `685ac4549e6a03f2b1fa8e50e48f7e9830b32f63e3c3daf75b828750124c0be2`,43 verified files. Fourteen private candidates (five cut+level and nine level-only), no release. Check available storage before next output; retain original and prior candidates.
+
+
+### 2026-12-28 — Individual ordinary character source coverage
+- Pharaoh: 19 exact references (12 Torah/7 commentary), 57 multilingual queries, 19 cards, 18 source context safeguards. Scope is unnamed Moshe-era ruler only; earlier ruler excluded, hardening/free-will interpretations attributed separately, no invented motive or personal sea fate.
+- Independent149 portable tests, 275 native tests/build and private checkpoint pass. Sixteen new profiles/287 source IDs plus original three individual voices means all 19 registered individual character roles now possess ordinary source grounding in private branch. The two remaining collective roles are not individuals; sage expansion remains distinct. Owner process SHA256 `550b3e3d56c354495736e4ed1bfa8788158f97e92f68400f0a1a141dad380a7d`.
+- Next distinct authored sage ordinary corpus, exact full relevant works and retrieval scope; do not duplicate individual profiles or existing Ramchal and prior optional corpora. Actual signed-in generated replies and publication not yet verified.
