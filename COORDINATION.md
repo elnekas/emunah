@@ -728,3 +728,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — additional lesson clip discovery (candidate-only)
 - Four distinct new English section pairings across three reviewed original-clock sources, 223.32 seconds total, independently verified for spoken relevance and source boundaries; one remains guard-adjacent pending audible editorial edge review. Four weaker partial matches held; no stitching across editorial holds. Previous five candidates excluded.
 - Latest exact live-key inventory unavailable; historical register and prior cut union checked, but all four remain pending current key and source overlap reconciliation. Last verified live count remains 288/398, 110 open. No new cut, import, release or host claim. Owner evidence and exact future checklist retained privately. Storage still below safe render threshold; continue distinct metadata-only pairing work until storage or legitimate reconciliation changes.
+
+
+### 2026-12-28 — Noach aliyah 3 private source study
+- Exact Genesis 7:17–8:14, all 22 verses, 13 trilingual cues (39 captions), 12 original conceptual diagrams and one deliberate textual hold. Covers the stated quantities, chronology and bird missions without conjectural flood geometry or substitute artwork. No cinematic reenactment claim.
+- Independent actual native 320/390/1280px verification: 39 cue views, 36 diagram views, no clipping or overlap; restore/navigation and prior files preserved. Combined Noach A1–3: 52 verses, 37 manual cues, 28 visual supports and 9 holds. No narration, host, media transfer or publication. Next: exact annual A4 material; preserve earlier work and existing design.
