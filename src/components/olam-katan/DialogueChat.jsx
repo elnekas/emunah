@@ -20,6 +20,7 @@ import { loadRamchalCorpus, expandRamchalShelf, selectScopedRamchalTurn } from '
 import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge} from '@/lib/olam-katan-ramchal-grounding';
 import {isSfornoOrdinary,loadSfornoCorpus,expandSfornoShelf,selectSfornoTurn,wrapSfornoTurn} from '@/lib/olam-reviewed-study/sforno-ordinary-corpus.mjs';
 import {isRambanOrdinary,loadRambanCorpus,expandRambanShelf,selectRambanTurn,wrapRambanTurn} from '@/lib/olam-reviewed-study/ramban-ordinary-corpus.mjs';
+import {isKliYakarOrdinary,loadKliYakarCorpus,expandKliYakarShelf,selectKliYakarTurn,wrapKliYakarTurn} from '@/lib/olam-reviewed-study/kli-yakar-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -73,7 +74,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     rambanPending.current.then(rows=>{if(live)setRambanCorpus(rows)},()=>{if(live)setRambanCorpus([])});
     return ()=>{live=false;rambanActive.current=false};
   },[isRamban]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus]);
+  const isKliYakar=isKliYakarOrdinary(mode,figure);
+  const [kliYakarCorpus,setKliYakarCorpus]=useState(null);
+  const kliYakarPending=useRef(null);
+  const kliYakarActive=useRef(false);
+  const kliYakarScope=useRef(null);
+  useEffect(()=>{
+    if(!isKliYakar)return;
+    kliYakarActive.current=true;
+    if(!kliYakarPending.current)kliYakarPending.current=loadKliYakarCorpus();
+    let live=true;
+    kliYakarPending.current.then(rows=>{if(live)setKliYakarCorpus(rows)},()=>{if(live)setKliYakarCorpus([])});
+    return ()=>{live=false;kliYakarActive.current=false};
+  },[isKliYakar]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -153,6 +167,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==rambanCorpus)setRambanCorpus(docs);
         rambanTurn=selectRambanTurn(expandRambanShelf(seed,docs),clean,rambanScope.current,parsha);
       }
+      let kliYakarTurn=null;
+      if(isKliYakar){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!kliYakarPending.current)kliYakarPending.current=loadKliYakarCorpus();
+        const docs=await kliYakarPending.current;
+        if(!kliYakarActive.current)return;
+        if(docs!==kliYakarCorpus)setKliYakarCorpus(docs);
+        kliYakarTurn=selectKliYakarTurn(expandKliYakarShelf(seed,docs),clean,kliYakarScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -175,17 +199,18 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
       if(rambanTurn)rambanScope.current=rambanTurn.scope;
+      if(kliYakarTurn)kliYakarScope.current=kliYakarTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
