@@ -611,3 +611,9 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — Recording level-only private proof
 - R059: independent original-clock volume leveling, no cuts; −18.0 LUFS/−2.6 dBTP, exact sample count/time, 75 map intervals unchanged. Actual local Chromium across three viewports: 450 seeks, 357 focus and 645 timed links, guarded holds unchanged. Neither R059 nor R066 yielded a sufficiently substantiated narrow cut; preserve classroom speech.
 - Owner process package SHA256 `bae8ff0248867ca1423f54b901b84043062ea57df68d3fc17e14da08e84a7920`, 135 verified files; five previously cut/leveled candidates plus this sixth level-only. No published media or source binding, listening and release gates remain.
+
+
+### 2026-12-28 — Miriam ordinary chat source ledger
+- Private additive ordinary profile: 15 licensed, exact references (9 Torah, 6 commentary), 45 multilingual questions, 15 cards, nine sensitive-source safeguards; source and attribution across Exodus, Numbers and Deuteronomy. Preserves previous 11 expanded profiles and existing source/reader/voice behavior, including separate older optional Miriam scope.
+- Independent portable 125/125, guarded native 251/251 tests, build and clean exact private checkpoint verified. Twelve expanded profiles, 202 source IDs; no real signed-in generated reply or public deployment tested. Owner package SHA256 `c9ccdf0d981b343e75316cf662b46ea8ddbd1611978b76587a1750ccbfb432cd`.
+- Next Yehoshua or Aharon (reconcile distinct excerpts of the same reference); preserve old dialogue and exact scope.
