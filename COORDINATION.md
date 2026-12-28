@@ -758,3 +758,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — Kli Yakar authored Chumash corpus (private development)
 - Five complete default Chumash commentary nodes, CC0 exact Hebrew: 2,148 canonical references, 2,162 exact parts including 14 multipart groups. Genesis introduction excluded. All locators and parts verified, multilingual topic/exact-reference/scope and bounded source paging. No new per-turn external lookup.
 - Independent 18 primary witnesses, actual mounted source cards and previous voices, Sforno/Ramban and readers preserved; actual private branch 298/298 tests and build pass with 168 protected files unchanged. Three new full commentary corpora total 8,066 canonical references. Owner recovery/rollback retained. No actual signed-in model, physical device or production release. Next distinct Netziv five default nodes from verified public-domain Vilna edition, subject to exact rights/structure and QA.
+
+
+### 2026-12-28 — Noach aliyah 5 private source study
+- Genesis 9:8–17: all ten verses, nine trilingual cues, eight original conceptual diagrams and one existing four-figure editorial context. Distinguishes exact covenant scope, textual sign and remembrance, and separately attributed Ramban on the natural bow. No conjectural optic/history/weather depiction or substitute media.
+- Native independent six-route checks across 320/390/1280: 27 cue observations, 24 diagram and three figure views, exact source/restore/navigation and earlier corrected source modules preserved. Combined Noach A1–5: 77 verses, 59 manual cues, 49 visual supports (41 diagrams, eight figure cues), ten pure text holds. Not cinematic/narrated/hosted. Next exact A6, no release or media transfer.
