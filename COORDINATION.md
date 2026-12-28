@@ -655,3 +655,9 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - One Play, all seven aliyot/146 verses, uninterrupted 571s (9m31s) silent private native presentation; six exact handoffs with no intermediate study-view excursion. All 20 independent native WebGL route checks passed, including full EN390 normal and ES320 reduced clocks, HE seek/depth, earlier individual/manual/legacy/ordinary and viewport restoration.
 - All 14 prior source modules/55 unique asset pins preserved, 2,190 independent source rows and 19,710 sampled exact frames, exhaustive 262,144 dispatch combinations. Owner process SHA256 `27c584d479f1b24a374a67ab46dbb903c08a0bb5516987e660a5889840ae692a`, independent decision `06e336a32c720c11891a3dd62f5df651d06a04a8239f4865e5471f7047e0c762`.
 - Next exact native private host readiness/preimage check and separate source/code integration where feasible without media transfer. Narration, hosted build/device/hardware/audio and publishing not verified. No new media or production changes.
+
+
+### 2026-12-28 — Aharon ordinary source expansion
+- 25 complete role sources (20 Torah/5 commentary), 75 multilingual questions, 25 citation cards and 12 source boundaries tested. Full oversized Ramban Num 8:2:1 preserved separately, not truncated or duplicated. Explicit factual trajectory and Rashi attribution, prior 13 profiles and optional readers preserved.
+- Independent 137 portable tests, actual 263 native tests/build and private checkpoint pass. Fourteen expanded character profiles/246 source IDs; no live publication or real signed-in response demonstrated. Owner process SHA256 `c5de11485c38b0bf158678dbaeb7e2b843de3128379d890b1e7757ddf228050c`.
+- Next distinct canonical role verified against individual roster and exact source archive (Bilam or Pharaoh; preserve historical and interpretive scope).
