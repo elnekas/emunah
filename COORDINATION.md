@@ -733,3 +733,8 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-28 — Noach aliyah 3 private source study
 - Exact Genesis 7:17–8:14, all 22 verses, 13 trilingual cues (39 captions), 12 original conceptual diagrams and one deliberate textual hold. Covers the stated quantities, chronology and bird missions without conjectural flood geometry or substitute artwork. No cinematic reenactment claim.
 - Independent actual native 320/390/1280px verification: 39 cue views, 36 diagram views, no clipping or overlap; restore/navigation and prior files preserved. Combined Noach A1–3: 52 verses, 37 manual cues, 28 visual supports and 9 holds. No narration, host, media transfer or publication. Next: exact annual A4 material; preserve earlier work and existing design.
+
+
+### 2026-12-28 — second metadata-only clip discovery batch
+- Three distinct English pairings across two reviewed archived originals, 253.56 seconds. Two independently checked for whole teaching relevance; one retains an audible boundary hold. Exact archived source proofs and recognition rows checked, not raw audio newly rehashed. No suitable new Spanish match found in the reviewed mapped rows; no forced fit.
+- Combined seven new nonmedia proposals (476.88 seconds), plus five earlier audio auditions; all require current live-key/source overlap and listening. Prior four partial matches retained as holds. Last verified 288/398 live, unchanged. No render, transfer, deployment or new missing-confirmed claim.
