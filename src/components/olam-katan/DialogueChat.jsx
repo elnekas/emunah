@@ -21,6 +21,7 @@ import {wrapRamchalTurn, readRamchalReply, readRamchalScopeHistory, ramchalBadge
 import {isSfornoOrdinary,loadSfornoCorpus,expandSfornoShelf,selectSfornoTurn,wrapSfornoTurn} from '@/lib/olam-reviewed-study/sforno-ordinary-corpus.mjs';
 import {isRambanOrdinary,loadRambanCorpus,expandRambanShelf,selectRambanTurn,wrapRambanTurn} from '@/lib/olam-reviewed-study/ramban-ordinary-corpus.mjs';
 import {isKliYakarOrdinary,loadKliYakarCorpus,expandKliYakarShelf,selectKliYakarTurn,wrapKliYakarTurn} from '@/lib/olam-reviewed-study/kli-yakar-ordinary-corpus.mjs';
+import {isNetzivOrdinary,loadNetzivCorpus,expandNetzivShelf,selectNetzivTurn,wrapNetzivTurn} from '@/lib/olam-reviewed-study/netziv-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -87,7 +88,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     kliYakarPending.current.then(rows=>{if(live)setKliYakarCorpus(rows)},()=>{if(live)setKliYakarCorpus([])});
     return ()=>{live=false;kliYakarActive.current=false};
   },[isKliYakar]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus]);
+  const isNetziv=isNetzivOrdinary(mode,figure);
+  const [netzivCorpus,setNetzivCorpus]=useState(null);
+  const netzivPending=useRef(null);
+  const netzivActive=useRef(false);
+  const netzivScope=useRef(null);
+  useEffect(()=>{
+    if(!isNetziv)return;
+    netzivActive.current=true;
+    if(!netzivPending.current)netzivPending.current=loadNetzivCorpus();
+    let live=true;
+    netzivPending.current.then(rows=>{if(live)setNetzivCorpus(rows)},()=>{if(live)setNetzivCorpus([])});
+    return ()=>{live=false;netzivActive.current=false};
+  },[isNetziv]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -177,6 +191,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==kliYakarCorpus)setKliYakarCorpus(docs);
         kliYakarTurn=selectKliYakarTurn(expandKliYakarShelf(seed,docs),clean,kliYakarScope.current,parsha);
       }
+      let netzivTurn=null;
+      if(isNetziv){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!netzivPending.current)netzivPending.current=loadNetzivCorpus();
+        const docs=await netzivPending.current;
+        if(!netzivActive.current)return;
+        if(docs!==netzivCorpus)setNetzivCorpus(docs);
+        netzivTurn=selectNetzivTurn(expandNetzivShelf(seed,docs),clean,netzivScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -199,18 +223,19 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
       if(rambanTurn)rambanScope.current=rambanTurn.scope;
       if(kliYakarTurn)kliYakarScope.current=kliYakarTurn.scope;
+      if(netzivTurn)netzivScope.current=netzivTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
