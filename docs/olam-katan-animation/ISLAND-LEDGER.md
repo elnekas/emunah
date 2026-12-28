@@ -22,9 +22,9 @@ Use the [build guide](ISLAND-BUILD.md). When taking an issue, add your name, bra
 | ISLAND-10 | Miketz | Gen 41:1–44:17 | REVIEW | [Stage book](stage-books/10-miketz/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
 | ISLAND-11 | Vayigash | Gen 44:18–47:27 | REVIEW | [Stage book](stage-books/11-vayigash/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
 | ISLAND-12 | Vayechi | Gen 47:28–50:26 | REVIEW | [Stage book](stage-books/12-vayechi/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
-| ISLAND-13 | Shemot | Ex 1:1–6:1 | OPEN | Shemot geography and script only. Needs voiced and animated runtime. |
-| ISLAND-14 | Vaera | Ex 6:2–9:35 | OPEN | Vaera has an A4 sample only. Needs full production. |
-| ISLAND-15 | Bo | Ex 10:1–13:16 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
+| ISLAND-13 | Shemot | Ex 1:1–6:1 | OPEN | Native rehearsal tested privately. Public assets pending approval. |
+| ISLAND-14 | Vaera | Ex 6:2–9:35 | REVIEW | [Native playback](EXODUS-STAGES.md) · 16 views over seven aliyot. Needs recordings and device review. |
+| ISLAND-15 | Bo | Ex 10:1–13:16 | REVIEW | [Native playback](EXODUS-STAGES.md) · 17 views over seven aliyot. Needs recordings and device review. |
 | ISLAND-16 | Beshalach | Ex 13:17–17:16 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-17 | Yitro | Ex 18:1–20:23 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-18 | Mishpatim | Ex 21:1–24:18 | OPEN | Check the single Sinai prototype against each scene. Add a sector only if the script changes place. |

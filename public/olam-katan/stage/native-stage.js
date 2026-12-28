@@ -94,6 +94,12 @@ export function connectStage(world) {
     [11,{label:'Vayigash',load:()=>import('./vayigash-local/adapter.js')}],
     [12,{label:'Vayechi',load:()=>import('./vayechi-local/adapter.js')}],
   ]);
+  for(const [id,label] of [[13,'Shemot'],[14,'Vaera'],[15,'Bo']]){
+    entries.set(id,{label,load:async()=>{
+      const {prepare}=await import('./exodus/adapter.js');
+      return {prepare:(world,player)=>prepare(world,player,id)};
+    }});
+  }
   for(const id of entries.keys())if(id!==9&&!installed.includes(id))entries.delete(id);
   function load(entry){
     if(entry.loading || entry.story)return;

@@ -1,0 +1,374 @@
+{
+ "frames": [
+  {
+   "id": "a1-workyard",
+   "title": "Hard labor",
+   "set": "workyard",
+   "ref": "Exodus 6:6–9",
+   "caption": "Moshe brings a promise of freedom. The people are too worn out by hard labor to listen.",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.43,
+     0.62,
+     0.61,
+     false
+    ]
+   ],
+   "aliyah": 1
+  },
+  {
+   "id": "a2-lineage",
+   "title": "The lineage",
+   "set": "workyard",
+   "ref": "Exodus 6:14–28",
+   "caption": "The family line runs from Levi through Kehat and Amram to Aharon and Moshe.",
+   "actors": [],
+   "aliyah": 2,
+   "panel": [
+    "REUVEN  ·  SHIMON  ·  LEVI",
+    "Levi → Kehat → Amram",
+    "Amram + Yocheved",
+    "Aharon  ·  Moshe"
+   ]
+  },
+  {
+   "id": "a3-charge",
+   "title": "The two roles",
+   "set": "court",
+   "ref": "Exodus 6:29–7:7",
+   "caption": "Moshe receives the instructions and Aharon will speak to Pharaoh.",
+   "actors": [],
+   "aliyah": 3,
+   "panel": [
+    "THE CHARGE",
+    "Moshe · receives the instruction",
+    "Aharon · speaks to Pharaoh",
+    "Moshe, 80  ·  Aharon, 83"
+   ]
+  },
+  {
+   "id": "court-arrival",
+   "title": "Court: before the sign",
+   "ref": "Exodus 7:8–10",
+   "set": "court",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.74,
+     0.24,
+     0.72,
+     true
+    ],
+    [
+     "aharon",
+     -0.23,
+     0.3,
+     0.7,
+     true
+    ],
+    [
+     "pharaoh",
+     0.59,
+     0.105,
+     0.71,
+     false
+    ]
+   ],
+   "prop": "rod",
+   "caption": "Pharaoh asks to see a sign. Moshe tells Aharon what to do.",
+   "aliyah": 4
+  },
+  {
+   "id": "court-sign",
+   "title": "Court: Aharon's rod",
+   "ref": "Exodus 7:10",
+   "set": "court",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.74,
+     0.24,
+     0.72,
+     true
+    ],
+    [
+     "aharon",
+     -0.23,
+     0.3,
+     0.7,
+     true
+    ],
+    [
+     "pharaoh",
+     0.59,
+     0.105,
+     0.71,
+     false
+    ]
+   ],
+   "prop": "tanin",
+   "caption": "Aharon casts down his staff before Pharaoh and it becomes a tanin.",
+   "aliyah": 4
+  },
+  {
+   "id": "nile-warning",
+   "title": "Nile: morning warning",
+   "ref": "Exodus 7:14–18",
+   "set": "nile",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.9,
+     -0.265,
+     0.69,
+     true
+    ],
+    [
+     "pharaoh",
+     -0.43,
+     0.47,
+     0.69,
+     false
+    ]
+   ],
+   "prop": "warning-rod",
+   "caption": "Moshe meets Pharaoh by the Nile in the morning to warn him.",
+   "aliyah": 4
+  },
+  {
+   "id": "nile-change",
+   "title": "Nile: after the strike",
+   "ref": "Exodus 7:19–21",
+   "set": "nile",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.9,
+     -0.265,
+     0.69,
+     true
+    ],
+    [
+     "aharon",
+     -0.36,
+     -0.13,
+     0.67,
+     true
+    ],
+    [
+     "pharaoh",
+     -0.43,
+     0.47,
+     0.69,
+     false
+    ]
+   ],
+   "prop": "after-rod",
+   "water": "red",
+   "caption": "Aharon raises his staff. The waters of the Nile turn to blood.",
+   "aliyah": 4
+  },
+  {
+   "id": "household-frogs",
+   "title": "Household: frogs reach the oven",
+   "ref": "Exodus 7:28; 8:1–3",
+   "set": "household",
+   "actors": [],
+   "prop": "frogs",
+   "caption": "The frogs come up from the water and enter the houses, even the ovens.",
+   "aliyah": 4
+  },
+  {
+   "id": "a5-dust",
+   "title": "Aharon and the dust",
+   "set": "workyard",
+   "ref": "Exodus 8:12–15",
+   "caption": "Aharon strikes the dust, and kinim spread across Egypt.",
+   "actors": [
+    [
+     "aharon",
+     -0.08,
+     0.54,
+     0.66,
+     false
+    ]
+   ],
+   "aliyah": 5,
+   "prop": "dust"
+  },
+  {
+   "id": "a5-warning",
+   "title": "Goshen is promised relief",
+   "set": "nile",
+   "ref": "Exodus 8:16–18",
+   "caption": "Moshe warns Pharaoh of arov and tells him that Goshen will be spared.",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.9,
+     -0.265,
+     0.69,
+     true
+    ],
+    [
+     "pharaoh",
+     -0.43,
+     0.47,
+     0.69,
+     false
+    ]
+   ],
+   "aliyah": 5
+  },
+  {
+   "id": "a6-arov",
+   "title": "Arov reaches the household",
+   "set": "household",
+   "ref": "Exodus 8:19–20",
+   "caption": "Arov fills Egyptian homes and spreads across the land.",
+   "actors": [],
+   "aliyah": 6,
+   "prop": "arov"
+  },
+  {
+   "id": "a6-clear",
+   "title": "Goshen remains clear",
+   "set": "goshen",
+   "ref": "Exodus 8:19–20",
+   "caption": "In Goshen, where the Israelites live, there is no arov.",
+   "actors": [],
+   "aliyah": 6
+  },
+  {
+   "id": "a6-goshen",
+   "title": "Israel’s livestock spared",
+   "set": "goshen",
+   "ref": "Exodus 9:3–7",
+   "caption": "The plague strikes Egyptian livestock. The livestock of Israel are spared.",
+   "actors": [],
+   "aliyah": 6,
+   "prop": "stock"
+  },
+  {
+   "id": "a7-warning",
+   "title": "Bring them to shelter",
+   "set": "field",
+   "ref": "Exodus 9:17–21",
+   "caption": "A warning gives people time to bring their servants and animals to shelter.",
+   "actors": [],
+   "aliyah": 7
+  },
+  {
+   "id": "a7-hail",
+   "title": "Hail over the field",
+   "set": "field",
+   "ref": "Exodus 9:22–26",
+   "caption": "Hail and fire strike the fields and shatter the trees.",
+   "actors": [],
+   "aliyah": 7,
+   "prop": "hail"
+  },
+  {
+   "id": "a7-cleared",
+   "title": "The storm stops",
+   "set": "field",
+   "ref": "Exodus 9:33–35",
+   "caption": "Moshe prays and the storm stops. Pharaoh still refuses to let the people go.",
+   "actors": [],
+   "aliyah": 7
+  }
+ ],
+ "slices": [
+  {
+   "id": "nile",
+   "short": "Nile",
+   "name": "Nile bank",
+   "root": "Set_01_Vaera_Nile_Bank",
+   "stage_rotate_y_deg": 0,
+   "camera_offset_deg": -18,
+   "focus_xyz": [
+    0.38,
+    -0.07,
+    2.27
+   ],
+   "focus_width": 2.29,
+   "description": "Exodus 7:14–25. The Nile warning takes place in the morning. This bank, reeds and path are staging. Story-red water, if used later, begins at 7:20–21, not before the warning."
+  },
+  {
+   "id": "court",
+   "short": "Court",
+   "name": "Pharaoh’s court",
+   "root": "Set_02_Vaera_Court",
+   "stage_rotate_y_deg": -60,
+   "camera_offset_deg": 8,
+   "focus_xyz": [
+    2.23,
+    0.88,
+    1.28
+   ],
+   "focus_width": 1.61,
+   "description": "Exodus 7:8–13; 8:4–11; 9:27–30. Open audience apron and stone dais for different encounters. No claim about a named palace or exact architecture."
+  },
+  {
+   "id": "workyard",
+   "short": "Workyard",
+   "name": "Workyard and meeting apron",
+   "root": "Set_03_Vaera_Workyard",
+   "stage_rotate_y_deg": -120,
+   "camera_offset_deg": -9,
+   "focus_xyz": [
+    2.35,
+    0.55,
+    -1.34
+   ],
+   "focus_width": 1.48,
+   "description": "Exodus 6:9. The open apron suggests the burden of hard labor. The text does not place that conversation in a named brick yard."
+  },
+  {
+   "id": "field",
+   "short": "Field and shelter",
+   "name": "Exposed field and shelter",
+   "root": "Set_04_Vaera_Field_Shelter",
+   "stage_rotate_y_deg": -161,
+   "camera_offset_deg": 13,
+   "focus_xyz": [
+    0.82,
+    0.47,
+    -2.65
+   ],
+   "focus_width": 1.72,
+   "description": "Exodus 9:18–32. A shelter faces exposed crops for the warning and the decision to bring people and animals inside. No hail or living figures in this draft."
+  },
+  {
+   "id": "goshen",
+   "short": "Goshen",
+   "name": "Goshen comparison pasture",
+   "root": "Set_05_Vaera_Goshen_Pasture",
+   "stage_rotate_y_deg": -240,
+   "camera_offset_deg": 9,
+   "focus_xyz": [
+    -2.29,
+    0.6,
+    -1.38
+   ],
+   "focus_width": 1.5,
+   "description": "Exodus 8:18–19; 9:3–7. Separate pasture bearing for comparison, not a literal border or a claim that this was the location of a particular herd. A5 announces the distinction; A6 portrays it."
+  },
+  {
+   "id": "household",
+   "short": "Household",
+   "name": "Egyptian household",
+   "root": "Set_06_Vaera_Household_Court",
+   "stage_rotate_y_deg": -300,
+   "camera_offset_deg": 13,
+   "focus_xyz": [
+    -2.24,
+    0.61,
+    1.32
+   ],
+   "focus_width": 1.49,
+   "description": "Exodus 7:28–29. Unoccupied threshold, oven and vessel area for the frog account. This household is separate from the court and the Nile bank. No frogs or acting in the terrain pass."
+  }
+ ]
+}
