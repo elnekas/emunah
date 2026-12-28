@@ -1,0 +1,139 @@
+{
+  "aliyah": 4,
+  "title": {
+    "en": "Yaakov's words to his sons: strengths and responsibilities",
+    "es": "Las palabras de Yaakov a sus hijos: fortalezas y responsabilidades",
+    "he": "דברי יעקב לבניו: כוחות ואחריות"
+  },
+  "refs": "Genesis 49:1–18",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.49.1-18",
+    "https://www.sefaria.org/Rashi_on_Genesis.49.1.1",
+    "https://www.sefaria.org/Rashi_on_Genesis.49.14.1"
+  ],
+  "beats": [
+    {
+      "id": "gather",
+      "refs": "Genesis 49:1–2",
+      "setting": "Yaakov's household in Egypt, continuity from A3; minimal open gathering stage.",
+      "cast": [
+        "yaakov",
+        "sons-of-yaakov"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Yaakov calls his sons; show an adult family gathering with all actual identities if available, otherwise close framing. Do not suggest an exact seating chart. Prophetic words are narration, not a literal montage of future events. No glowing prophecy dates.",
+      "en": "Yaakov gathered his sons to speak of what awaited them in the days ahead. He asked them to listen to Israel, their father.",
+      "es": "Yaakov reunió a sus hijos para hablarles de lo que les sucedería en los días venideros. Les pidió escuchar a Israel, su padre.",
+      "he": "יעקב קרא לבניו והודיע להם שבכוונתו לספר מה יקרה להם באחרית הימים. הוא ביקש שיתאספו וישמעו אל ישראל אביהם."
+    },
+    {
+      "id": "reuven",
+      "refs": "Genesis 49:3–4",
+      "setting": "Blessing gathering, camera focuses on Reuven with Yaakov retained.",
+      "cast": [
+        "yaakov",
+        "reuven"
+      ],
+      "props": [],
+      "action": "Reuven steps into focus or receives camera reframing; an optional abstract water ripple is visibly a metaphor, never a flashback or an enacted offence. No literal bed imagery for the rebuke.",
+      "en": "Reuven, the firstborn, had exceptional strength and dignity. Yet Yaakov compared his impulsiveness to water: he would lose his preeminence for dishonoring his father's bed.",
+      "es": "Reuvén, el primogénito, tenía fuerza y dignidad excepcionales. Yaakov comparó su impulsividad con el agua: perdería su preeminencia por haber deshonrado el lecho paterno.",
+      "he": "ראובן הבכור היה הראשון לכוחו של יעקב, בעל שאת ועוז. אולם אביו תיאר את פזיזותו כמים ואמר שלא יזכה עוד ליתרון, משום שחילל את יצועי אביו."
+    },
+    {
+      "id": "shimon-levi",
+      "refs": "Genesis 49:5–7",
+      "setting": "Same household; two brothers in separate focus positions.",
+      "cast": [
+        "yaakov",
+        "shimon",
+        "levi"
+      ],
+      "props": [],
+      "action": "Separate two recognizably different native actors. Only a restrained distancing composition or dispersed symbolic profiles for future dispersal. No flashback, victims, weapons, aggression or punishment reenactment.",
+      "en": "Yaakov condemned Shimon and Levi's violent anger and dissociated himself from their deeds. He cursed their wrath and foretold their dispersal within Israel.",
+      "es": "Yaakov condenó la ira violenta de Shimón y Leví y rechazó sus actos. Maldijo la ferocidad de su enojo y anunció su dispersión dentro de Israel.",
+      "he": "אל שמעון ולוי פנה יעקב בתוכחה. הוא התנגד למעשיהם שנבעו מכעס, וקילל את עוצמת אפם ועברתם. הוא הודיע שיתחלקו וייפוצו בתוך ישראל."
+    },
+    {
+      "id": "yehudah",
+      "refs": "Genesis 49:8–12",
+      "setting": "Same blessing stage, Yehudah focus; separate poetic emblem layer.",
+      "cast": [
+        "yaakov",
+        "yehudah"
+      ],
+      "props": [
+        "lion-emblem",
+        "scepter-emblem",
+        "vine-emblem"
+      ],
+      "action": "Keep actual standard Yehudah human actor; optional calm noninteractive lion, scepter and vine imagery as poetic blessing vignettes distinct from physical objects. No actual animal transformation, combat, violent gesture, enthronement, Shiloh identity asserted or wine consumption.",
+      "en": "Yaakov foretold that Yehudah's brothers would praise him, comparing him to a lion's cub. The blessing speaks of a lasting scepter and abundant vines, wine and milk.",
+      "es": "Yaakov anunció que sus hermanos alabarían a Yehudá y lo comparó con un cachorro de león. Su bendición habla de un cetro duradero y abundantes viñas, vino y leche.",
+      "he": "ליהודה ניבא יעקב שאחיו יודו לו, והמשיל אותו לגור אריה. ברכתו מדברת בשבט שלטון, בהנהגה ובתמונות של שפע: גפן, יין וחלב."
+    },
+    {
+      "id": "zevulun",
+      "refs": "Genesis 49:13",
+      "setting": "Blessing stage, optional separate miniature coast/harbor vignette, not a geographic map.",
+      "cast": [
+        "yaakov",
+        "zevulun"
+      ],
+      "props": [
+        "ship-emblem"
+      ],
+      "action": "Character receives focus and sea/ship emblem appears besides him as poetic future territorial imagery. Do not physically transport the family to a harbor or draw precise historic borders.",
+      "en": "Zevulun was associated with the seacoast, a haven for ships, and a border linked to Tzidon.",
+      "es": "Zevulún quedó asociado con la costa del mar, refugio de barcos, y un límite relacionado con Tzidón.",
+      "he": "ברכת זבולון מתארת את מושבו לחוף ימים ולחוף אוניות, ומזכירה את תחומו ביחס לצידון."
+    },
+    {
+      "id": "yissachar",
+      "refs": "Genesis 49:14–15",
+      "setting": "Same gathering, Yissachar focus.",
+      "cast": [
+        "yaakov",
+        "yissachar"
+      ],
+      "props": [
+        "donkey-emblem"
+      ],
+      "action": "Optional calm strong donkey beside character in clearly symbolic layer; do not transform him or depict coerced labor. Torah-scroll interpretation kept in optional inner reading with attribution, not physical historical prop.",
+      "en": "Yissachar was likened to a strong donkey who recognizes pleasant land and good rest, then bends his shoulder to bear a burden.",
+      "es": "Yisajar fue comparado con un asno fuerte que reconoce una tierra agradable y un buen descanso, e inclina el hombro para llevar una carga.",
+      "he": "את יששכר המשיל יעקב לחמור בעל כוח. הוא רואה שהמנוחה טובה ושהארץ נעימה, ומטה את שכמו כדי לשאת במשא."
+    },
+    {
+      "id": "dan-hope",
+      "refs": "Genesis 49:16–18",
+      "setting": "Same gathering, Dan focus; conclude on Yaakov.",
+      "cast": [
+        "yaakov",
+        "dan"
+      ],
+      "props": [
+        "serpent-emblem"
+      ],
+      "action": "A restrained still serpent emblem, distinct from Eden Nachash individual and any physical animal on stage. No horse attack, fall, pursuit or violent action. Focus back on Yaakov's declaration of hope addressed to Hashem.",
+      "en": "Dan would judge his people as a tribe of Israel. Yaakov used the image of a serpent by a path, concluding with hope in Hashem's salvation.",
+      "es": "Dan juzgaría a su pueblo como una tribu de Israel. Yaakov empleó la imagen de una serpiente junto al sendero y concluyó expresando su esperanza en la salvación de Hashem.",
+      "he": "דן ידין את עמו כאחד משבטי ישראל. יעקב השתמש בדימוי של נחש על הדרך, וסיים את דבריו כאן בקריאה של תקווה לישועת השם."
+    }
+  ],
+  "inner": {
+    "en": "Optional Olam Katan reading: the native course's reading of Sfat Emet sees Yaakov's gathering not as a means of calculating a date for redemption, but as teaching inner alignment that makes redemption possible. Rashi on Genesis 49:1 expressly interprets the gathering as an attempt to disclose the end of exile; the Shechinah withdrew and Yaakov spoke of other matters. The lion, donkey and serpent here are poetic images, not historical transformations. Rashi on Genesis 49:14 interprets Yissachar's burden as the yoke of Torah. The course sees candid rebuke joined to fatherly love as a way of recognizing each person's strengths and directing them responsibly.",
+    "es": "Lectura opcional de Olam Katan: el curso, siguiendo su lectura de Sfat Emet, entiende la reunión convocada por Yaakov no como un cálculo de la fecha de la redención, sino como enseñanza sobre la alineación interior que permite la redención. Rashi sobre Génesis 49:1 explica expresamente que quiso revelar el fin del exilio; la Shejiná se retiró y Yaakov habló de otros asuntos. El león, el asno y la serpiente son imágenes poéticas, no transformaciones históricas. Rashi sobre Génesis 49:14 interpreta la carga de Yisajar como el yugo de la Torá. El curso ve la corrección franca unida al amor paterno como un modo de reconocer y orientar responsablemente las fortalezas propias de cada persona.",
+    "he": "קריאת עולם קטן לבחירה: לפי קריאת הקורס בשפת אמת, כינוס הבנים אינו ניסיון לחשב מועד לגאולה אלא דרך ללמד על הכוונה הפנימית המאפשרת גאולה. רש״י לבראשית מט, א מפרש שיעקב ביקש לגלות את הקץ, השכינה הסתלקה ממנו והוא החל לדבר בדברים אחרים. האריה, החמור והנחש הם דימויים שיריים ולא שינויי צורתם של הבנים. רש״י לבראשית מט, יד מפרש את משא יששכר כעול התורה. הקורס רואה בתוכחה גלויה מתוך אהבת אב דרך להכיר בכוחות המיוחדים של כל אדם ולכוונם באחריות."
+  },
+  "notes": [
+    "Verified native parsha 12 aliyah index 3 core SHA256 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef; full Genesis 49:1–18 checked in Sefaria English/Hebrew; Rashi 49:1 and 49:14 checked. Native Sfat Emet attribution lacks precise year/section in supplied record; retain as course interpretation pending locator, not verbatim quotation.",
+    "Native text mentions lion, wolf and donkey in inner synthesis; wolf belongs A6 Binyamin (49:27), not A4. Avoid showing it here. Peshat summary's Torah-yoke motif is Rashi, not plain verse; same for the end-of-exile disclosure.",
+    "All brothers existing native cast IDs except sons-of-yaakov collective selector, which must expand to actual individual actors and wardrobe variants; no invented actor/silhouette clone. Emblems listed are demand IDs, not claims of existing assets or actual live events. Use reviewed neutral picture or omit unavailable emblem.",
+    "No violence, sexual act, animal attack or transformation. Verse 49:17's metaphor includes a horse's heels and fallen rider; not required to animate or enact. Verse-shaped symbolism, no teaching that anger or any character is inherently defective.",
+    "Stage imagery retains the same household across Aliyah 3 and 4; no return to Canaan until narrative demands it. Binyamin and other later blessings stay for later aliyot."
+  ]
+}

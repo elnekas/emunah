@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "parshaId": 10,
+  "aliyah": 4,
+  "actors": {
+    "asher": {
+      "id": "asher",
+      "texture": "1b830b189ff1-asher.webp",
+      "url": "1b830b189ff1-asher.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "1b830b189ff15cc34a42511f4e40be2af04acae94b30a6ef89601c517fcddabd",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 83,
+            "y": 29,
+            "w": 89,
+            "h": 201
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "binyamin": {
+      "id": "binyamin",
+      "texture": "2373069b0489-binyamin.webp",
+      "url": "2373069b0489-binyamin.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "2373069b0489bd4b3de24617b94462c80413689ccb0d424ea32f7f37bfe62e35",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 83,
+            "y": 29,
+            "w": 89,
+            "h": 201
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "dan": {
+      "id": "dan",
+      "texture": "be7a556d0d81-dan.webp",
+      "url": "be7a556d0d81-dan.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "be7a556d0d81e0ba680d87af8120562b694194e7017ede3beda99b2be38e2fd3",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 85,
+            "y": 29,
+            "w": 86,
+            "h": 201
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "gad": {
+      "id": "gad",
+      "texture": "54e599ac97e6-gad.webp",
+      "url": "54e599ac97e6-gad.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "54e599ac97e68f7dccd811b32f59fc932b0704d9b957aafaf92134eda9ca143b",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 86,
+            "y": 30,
+            "w": 84,
+            "h": 200
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "grain-visitor-clay": {
+      "id": "grain-visitor-clay",
+      "texture": "e3544090f9a1-grain-visitor-clay.webp",
+      "url": "e3544090f9a1-grain-visitor-clay.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "e3544090f9a1384b2fe02c5c31e153280d79993f8363a46f4860c077e64175e5",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 227
+          },
+          "visibleBounds": {
+            "x": 50,
+            "y": 34,
+            "w": 156,
+            "h": 193
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "grain-visitor-teal": {
+      "id": "grain-visitor-teal",
+      "texture": "27f96d706132-grain-visitor-teal.webp",
+      "url": "27f96d706132-grain-visitor-teal.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "27f96d7061326e0d41865b79c50d985a870370f9fb9e0569ee9cbfa932de23a8",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 227
+          },
+          "visibleBounds": {
+            "x": 50,
+            "y": 34,
+            "w": 156,
+            "h": 193
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "levi": {
+      "id": "levi",
+      "texture": "46ccd9d8b9fe-levi.webp",
+      "url": "46ccd9d8b9fe-levi.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "46ccd9d8b9fea8105f41691faf3ae43e9e292198d9e86d52287bfadfac0b771c",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 84,
+            "y": 28,
+            "w": 88,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "naftali": {
+      "id": "naftali",
+      "texture": "13683f0ef1dd-naftali.webp",
+      "url": "13683f0ef1dd-naftali.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "13683f0ef1dd31b71d8cdcdce4380745e968b3306998598c45a94319785c6375",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 83,
+            "y": 28,
+            "w": 90,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "reuven": {
+      "id": "reuven",
+      "texture": "b4290415e2be-reuven.webp",
+      "url": "b4290415e2be-reuven.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "b4290415e2be9099cd324e0289a29afa2515338ad1f2bb9878c0dc849476b84e",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 82,
+            "y": 28,
+            "w": 92,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "shimon": {
+      "id": "shimon",
+      "texture": "1616ef371964-shimon.webp",
+      "url": "1616ef371964-shimon.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "1616ef3719642b17cb00278fa7dd407b1449de13eb02450de7f5abf8f43160ba",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 85,
+            "y": 28,
+            "w": 86,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "yaakov": {
+      "id": "yaakov",
+      "texture": "7323a9de1bc8-yaakov.webp",
+      "url": "7323a9de1bc8-yaakov.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "7323a9de1bc8f09dec51ac549d1ccabf8cfaa0cbf40ce45849dd79b7a7554f0a",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 58,
+            "y": 28,
+            "w": 140,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "yehudah": {
+      "id": "yehudah",
+      "texture": "e3ab627731c6-yehudah.webp",
+      "url": "e3ab627731c6-yehudah.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "e3ab627731c6e246fd78d2895b405e0b1a5a69768ba9f8fd8f3f74991e720827",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 66,
+            "y": 28,
+            "w": 123,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "yissachar": {
+      "id": "yissachar",
+      "texture": "b06637e5a87c-yissachar.webp",
+      "url": "b06637e5a87c-yissachar.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "b06637e5a87c2c39cf45269afbf77e956356eeb49744b37d3ca0c21d84ab6f04",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 82,
+            "y": 29,
+            "w": 93,
+            "h": 201
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "zevulun": {
+      "id": "zevulun",
+      "texture": "e705fc42f24b-zevulun.webp",
+      "url": "e705fc42f24b-zevulun.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "e705fc42f24bef872ad7e5c213422ab152c3a5b29f89c483c64900d7e3197b5e",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 230
+          },
+          "visibleBounds": {
+            "x": 85,
+            "y": 28,
+            "w": 85,
+            "h": 202
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    }
+  },
+  "props": {
+    "dry-stalks": {
+      "id": "dry-stalks",
+      "texture": "c618cb09d297-dry-stalks.webp",
+      "url": "c618cb09d297-dry-stalks.webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "c618cb09d2970d7121c0372da1b9fb73e9782b780b0a17b9ac10a21f5ff3508d",
+      "frames": [
+        {
+          "name": "idle",
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": {
+            "x": 128,
+            "y": 249
+          },
+          "visibleBounds": {
+            "x": 30,
+            "y": 58,
+            "w": 196,
+            "h": 188
+          }
+        }
+      ],
+      "animations": {
+        "cycle": {
+          "frames": [
+            "idle"
+          ],
+          "fps": 4,
+          "loop": true
+        }
+      }
+    }
+  },
+  "audio": {
+    "en": {
+      "url": "62c9ed98421b-chris-a4.mp3",
+      "sha256": "62c9ed98421b9557eba4132cf26ebd281ca0836b9509a9acc0ec86ff733ceae0",
+      "duration": 64.48,
+      "beats": [
+        {
+          "id": "famine-begins",
+          "visualStart": 0,
+          "visualEnd": 13.92
+        },
+        {
+          "id": "ten-brothers-depart",
+          "visualStart": 13.92,
+          "visualEnd": 24.45
+        },
+        {
+          "id": "bow-and-recognition",
+          "visualStart": 24.45,
+          "visualEnd": 38.71
+        },
+        {
+          "id": "brothers-explain",
+          "visualStart": 38.71,
+          "visualEnd": 47.52
+        },
+        {
+          "id": "first-test",
+          "visualStart": 47.52,
+          "visualEnd": 57.73
+        },
+        {
+          "id": "day-three",
+          "visualStart": 57.73,
+          "visualEnd": 64.48
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "aliyah": 7,
+  "title": {
+    "en": "A fifth for Pharaoh",
+    "es": "Una quinta parte para el faraón",
+    "he": "חמישית לפרעה"
+  },
+  "beats": [
+    {
+      "id": "land-and-bread",
+      "refs": "Genesis 47:11–12",
+      "setting": "goshen-families",
+      "cast": [
+        "yosef_viceroy",
+        "yaakov",
+        "brothers"
+      ],
+      "props": [
+        "grain-basket"
+      ],
+      "action": "Settle on the family receiving food in their new holding; no building of a later city.",
+      "en": "At Pharaoh’s direction, Yosef settles his father and brothers on some of Egypt’s best land, in the region of Rameses. He provides food for his father’s whole household, down to the smallest children.",
+      "es": "Por orden del faraón, Yosef establece a su padre y a sus hermanos en una de las mejores tierras de Egipto, en la región de Ramsés. También se encarga de que en la casa de su padre haya pan para todos, hasta para los más pequeños.",
+      "he": "במצוות פרעה יוסף מושיב את אביו ואת אחיו בארץ רעמסס, ממיטב אדמת מצרים. הוא דואג ללחם לכל בית אביו, לפי צורכי המשפחה והילדים."
+    },
+    {
+      "id": "money-exhausted",
+      "refs": "Genesis 47:13–15",
+      "setting": "egypt-grain-exchange",
+      "cast": [
+        "yosef_viceroy",
+        "egyptian-households"
+      ],
+      "props": [
+        "grain-basket",
+        "silver-by-weight"
+      ],
+      "action": "Measure silver against grain; use no modern minted currency. The two lands suffer, but the following encounter is with the Egyptians.",
+      "en": "Beyond their household, Egypt and Canaan are exhausted by famine. People buy grain until their silver is gone. Yosef brings the money into Pharaoh’s house. The Egyptians come back: they still need bread, but have nothing left to pay with.",
+      "es": "Fuera de esa casa, Egipto y Canaán se consumen por el hambre. La gente compra grano hasta que se le acaba la plata. Yosef entrega lo recaudado a la casa del faraón. Los egipcios vuelven a pedir pan, ahora sin dinero para pagarlo.",
+      "he": "בינתיים הרעב מכביד על מצרים ועל כנען. התושבים קונים תבואה עד שכל כספם תם, ויוסף מביא את הכסף לבית פרעה. אנשי מצרים שבים לבקש לחם ואין בידם כסף לשלם."
+    },
+    {
+      "id": "livestock-for-food",
+      "refs": "Genesis 47:16–17",
+      "setting": "egypt-grain-exchange",
+      "cast": [
+        "yosef_viceroy",
+        "egyptian-households"
+      ],
+      "props": [
+        "grain-basket",
+        "livestock"
+      ],
+      "action": "Use one or two distinctive livestock silhouettes; don't show the brothers giving up their own flocks.",
+      "en": "For that year the Egyptians bring their livestock instead: horses, flocks, cattle and donkeys. Yosef supplies them with bread in exchange.",
+      "es": "Durante aquel año, la gente de Egipto trae ganado a cambio de comida: caballos, rebaños, vacas y burros. Así consigue el pan con que vivir.",
+      "he": "בשנה ההיא מציעים המצרים את מקניהם במקום כסף. הם מביאים סוסים, צאן, בקר וחמורים. יוסף נותן להם בתמורה לחם למחייתם."
+    },
+    {
+      "id": "land-and-people",
+      "refs": "Genesis 47:18–22",
+      "setting": "egypt-grain-exchange",
+      "cast": [
+        "yosef_viceroy",
+        "egyptian-households"
+      ],
+      "props": [
+        "soil"
+      ],
+      "action": "Use the land in view, not property deeds with writing, chains or invented violence. Change framing for the shift to the cities; no precise geography.",
+      "en": "The following year they have only their land and themselves to offer. They ask Yosef to buy both for Pharaoh and to give them seed. The fields become Pharaoh’s; Yosef moves the population into cities. The priests keep their land because Pharaoh supplies their food.",
+      "es": "Al año siguiente sólo les quedan sus tierras y ellos mismos. Piden a Yosef que los adquiera, junto con sus campos, para el faraón, y que les dé semilla. Los campos pasan al faraón y Yosef traslada a la población a las ciudades. Los sacerdotes conservan sus tierras porque el faraón les da su sustento.",
+      "he": "בשנה שאחריה נותרים להם רק גופם ואדמתם. הם מבקשים שיוסף יקנה אותם ואת שדותיהם לפרעה וייתן להם זרע. השדות עוברים לפרעה ויוסף מעביר את התושבים לערים. הכוהנים אינם נאלצים למכור את אדמתם, כי פרעה נותן להם את מזונם."
+    },
+    {
+      "id": "harvest-shares",
+      "refs": "Genesis 47:23–26",
+      "setting": "egypt-grain-exchange",
+      "cast": [
+        "yosef_viceroy",
+        "egyptian-households"
+      ],
+      "props": [
+        "seed",
+        "grain-measures"
+      ],
+      "action": "Measure five equal portions of grain; distinguish the one for Pharaoh and four for households/next sowing. It is a rule for future harvests, not a harvest during the narrated exchange.",
+      "en": "Yosef gives them seed. A fifth of each harvest will go to Pharaoh; the remaining four fifths will feed their families and sow the fields. They say Yosef has saved their lives and that they will be Pharaoh’s servants. The fifth becomes a standing rule, except on the priests’ land.",
+      "es": "Yosef les da semilla. Un quinto de cada cosecha será para el faraón; los otros cuatro quintos servirán para sembrar y alimentar a las familias. Reconocen que Yosef les ha salvado la vida y aceptan ser siervos del faraón. El quinto queda fijado por ley, salvo en las tierras sacerdotales.",
+      "he": "יוסף נותן להם זרע וקובע את החלוקה להבא: חמישית מהיבול לפרעה, וארבע החמישיות הנותרות לזריעה ולמאכל בני הבית. התושבים אומרים שיוסף החיה אותם, ושהם יהיו עבדים לפרעה. החמישית נעשית לחוק קבוע, מלבד באדמת הכוהנים."
+    },
+    {
+      "id": "goshen-takes-root",
+      "refs": "Genesis 47:27",
+      "setting": "goshen-families",
+      "cast": [
+        "israel-family-collective"
+      ],
+      "props": [],
+      "action": "Return to the same family sector at Goshen; growth is narrated, not a literal census or an Exodus depiction.",
+      "en": "The Torah turns back to Israel in Goshen. There the family takes root, has children, and grows very numerous.",
+      "es": "La Torá vuelve la mirada a Israel, en Goshen. Allí la familia echa raíces, tiene hijos y crece hasta hacerse muy numerosa.",
+      "he": "הכתוב חוזר אל ישראל בארץ גושן. בני המשפחה נאחזים בארץ, פרים ורבים מאוד."
+    }
+  ],
+  "inner": {
+    "en": "In this course, Goshen is a picture of inner space. In the same famine, Egypt’s households give up more and more to survive, while Yaakov’s family puts down roots together. The question here is not whether it is wrong to need bread, but what lets a family preserve its identity when survival presses in.",
+    "es": "En la lectura interior del curso, Goshen representa un espacio propio. Bajo la presión de una misma hambruna, los habitantes de Egipto entregan cada vez más para sobrevivir, mientras la familia de Yaakov echa raíces sin dejar de ser familia. No se trata de juzgar a quien necesita pan, sino de preguntar qué ayuda a conservar la identidad cuando vivir ya cuesta tanto.",
+    "he": "בקריאה הפנימית של הקורס, גושן היא תמונה של מרחב פנימי. בתוך אותו רעב, המצרים הולכים ומוותרים על מה שבידם כדי לחיות, ובית יעקב מצליח להכות שורש יחד. אין כאן ביקורת על מי שזקוק ללחם, אלא שאלה: מה מאפשר למשפחה לשמור על זהותה בשעת מצוקה?"
+  },
+  "sourceVerification": {
+    "source": "Genesis 47:11–27. Read against Hebrew Miqra according to the Masorah, 17 segments; original paraphrases. Course interpretation from canonical native parsha 11, aliyah 7 olamKatan and need; not an independently attributed commentator quotation.",
+    "url": "https://www.sefaria.org/Genesis.47.11-27"
+  },
+  "notes": [
+    "47:21 follows the Masoretic text's transfer to cities; no unsupported alternative version silently substituted.",
+    "Egypt and Canaan both lack food and silver (47:13–15); the livestock, fields and statutory fifth described here pertain to Egypt.",
+    "The fifth is a proportion of produce; neither a modern tax receipt nor a one-time giving away of four fifths. Do not foreshadow Exodus with manacles or blame hungry households.",
+    "The family receives an Egyptian holding for residence at 47:11; 47:27 explicitly names Goshen. No Ramesside city reconstruction is warranted."
+  ]
+}

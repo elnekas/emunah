@@ -19,11 +19,11 @@ Use the [build guide](ISLAND-BUILD.md). When taking an issue, add your name, bra
 | ISLAND-07 | Vayetzei | Gen 28:10–32:3 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-08 | Vayishlach | Gen 32:4–36:43 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-09 | Vayeshev | Gen 37:1–40:23 | REFERENCE | [Stage book](stage-books/09-vayeshev/README.md) · [Reference](ISLAND-BUILD.md) · six sets, seven aliyot. Physical iPhone sign-off pending. |
-| ISLAND-10 | Miketz | Gen 41:1–44:17 | OPEN | [Stage book](stage-books/10-miketz/README.md) · Start with Egypt and the camp in Canaan. Verify all seven summaries against the two-setting prototype. |
-| ISLAND-11 | Vayigash | Gen 44:18–47:27 | OPEN | [Stage book](stage-books/11-vayigash/README.md) · Build and test the island from the seven existing aliyah plans. |
-| ISLAND-12 | Vayechi | Gen 47:28–50:26 | OPEN | [Stage book](stage-books/12-vayechi/README.md) · Reuse [existing preparation](native-vayechi/preproduction-docs.json) and [audio inventory](native-vayechi/audio-recovery-docs.json). Reconcile the settings before building. |
-| ISLAND-13 | Shemot | Ex 1:1–6:1 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
-| ISLAND-14 | Vaera | Ex 6:2–9:35 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
+| ISLAND-10 | Miketz | Gen 41:1–44:17 | REVIEW | [Stage book](stage-books/10-miketz/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
+| ISLAND-11 | Vayigash | Gen 44:18–47:27 | REVIEW | [Stage book](stage-books/11-vayigash/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
+| ISLAND-12 | Vayechi | Gen 47:28–50:26 | REVIEW | [Stage book](stage-books/12-vayechi/README.md) · [Native A1–7 and device checks](NARRATION-10-12.md) · Desktop and iPhone review pending. |
+| ISLAND-13 | Shemot | Ex 1:1–6:1 | OPEN | Shemot geography and script only. Needs voiced and animated runtime. |
+| ISLAND-14 | Vaera | Ex 6:2–9:35 | OPEN | Vaera has an A4 sample only. Needs full production. |
 | ISLAND-15 | Bo | Ex 10:1–13:16 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-16 | Beshalach | Ex 13:17–17:16 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |
 | ISLAND-17 | Yitro | Ex 18:1–20:23 | OPEN | Map 7 summaries to locations, cast, props and movement. Build and test the island. |

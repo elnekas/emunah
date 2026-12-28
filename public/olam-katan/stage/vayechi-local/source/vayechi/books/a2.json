@@ -1,0 +1,246 @@
+{
+  "aliyah": 2,
+  "index": 1,
+  "refs": "48:10–16",
+  "title": {
+    "en": "The blessing with crossed hands",
+    "es": "La bendición con las manos cruzadas",
+    "he": "הברכה בידיים מצטלבות"
+  },
+  "native": {
+    "num": 2,
+    "verses": "48:10–16",
+    "pshat": "Yaakov kisses and embraces Yosef’s sons; deliberately crosses his hands, placing his right hand on younger Ephraim and left on elder Menashe; blesses them \"May the Angel who redeemed me from all evil bless the lads... and let them multiply like fish.\"",
+    "olamKatan": "Crossing hands honors hidden spiritual fruitfulness (Ephraim) alongside stabilizing detachment (Menashe); multiplying \"like fish\" (Sotah 36b) signifies immunity from Ayin Hara (jealous external gaze) by staying submerged in the waters of Torah.",
+    "tier": "moach",
+    "motor": "Kavod (Honor)",
+    "need": "Intrinsic Dignity (Kavod = Nefesh)",
+    "phase": "Phase 3: Integration & Authorship",
+    "tags": [
+      "Kavod",
+      "Kinah"
+    ],
+    "sources": [
+      "Sotah"
+    ],
+    "locator": "native-and-assets.json → exactNativeParsha.aliyot[num=2], frozen native core 4076f2da71a362e628a421859c00a92c38db0008748914e9d1be60b79c5666ef"
+  },
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.48.10-16",
+    "https://www.sefaria.org/Genesis.48.13",
+    "https://www.sefaria.org/Genesis.48.14",
+    "https://www.sefaria.org/Sotah.36b.7"
+  ],
+  "sourceCheck": "Hebrew source texts Genesis 47:28–31, 48:1–9, 48:10–16 verified verse-by-verse through Sefaria, Miqra according to the Masorah; original paraphrase, not borrowed translations. Inner interpretation separate. Sotah 36b:7 independently verified in Sefaria (fish covered by water, eye does not rule over Yosef descendants); Torah immersion/intrinsic dignity are separate framework application, not literal Gemara wording.",
+  "beats": [
+    {
+      "id": "embrace",
+      "refs": "Genesis 48:10",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Diminished sight; sons brought close for embrace. If no exact matching authored pose, use respectful closeness and narrator rather than fake limb contact.",
+      "en": "Yaakov’s eyes had grown dim with age. Yosef brought his sons close, and Yaakov kissed and embraced them.",
+      "es": "Los ojos de Yaakov se habían debilitado con la edad. Yosef acercó a sus hijos, y Yaakov los besó y abrazó.",
+      "he": "עיניו של יעקב כבדו מזקנה והוא לא יכול היה לראות. יוסף קירב אליו את בניו, ויעקב נשק להם וחיבק אותם."
+    },
+    {
+      "id": "gratitude",
+      "refs": "Genesis 48:11",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Family listens to Yaakov. No invented facial emotion or Divine figure.",
+      "en": "He had not expected to see Yosef again, yet Hashem had allowed him to see Yosef’s descendants too.",
+      "es": "No esperaba volver a ver a Yosef, pero Hashem le había permitido ver también a sus descendientes.",
+      "he": "יעקב אמר ליוסף שלא ציפה לראות שוב את פניו, והנה השם הראה לו גם את זרעו."
+    },
+    {
+      "id": "bow",
+      "refs": "Genesis 48:12",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Yosef withdraws sons from near grandfather’s knees and bows. Neither son portrayed as infant/lap child. Genuine bow pose or respectful cut.",
+      "en": "Yosef withdrew his sons from near Yaakov’s knees and bowed with his face toward the ground.",
+      "es": "Yosef apartó a sus hijos de junto a las rodillas de Yaakov y se inclinó con el rostro hacia el suelo.",
+      "he": "יוסף הרחיק את בניו מאצל ברכי אביו והשתחווה אפיים ארצה."
+    },
+    {
+      "id": "approach",
+      "refs": "Genesis 48:13",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Begin on the family already near Yaakov while the narrator recounts their approach. Keep Yosef in his native viceroy outfit and the two sons on their source-correct sides. No implied walking by sliding static cutouts.",
+      "en": "Yosef brings his sons to his father, Yaakov, for a blessing.",
+      "es": "Yosef acerca a sus hijos a su padre, Yaakov, para que los bendiga.",
+      "he": "יוסף מקרב את בניו אל יעקב אביו כדי שיברך אותם.",
+      "existingPreparedSnippet": {
+        "sceneId": "vayechi-crossed-hands-a2",
+        "beatId": "approach",
+        "captionUnchanged": true,
+        "voiceReuse": "Reuse existing prepared locale audition speech windows from olam-native-vayechi/audio-production/audio-timing.json and existing mastered tracks where exact. Prior live iPhone/HE listening acceptance is not established. Do not re-render or edit existing snippet."
+      }
+    },
+    {
+      "id": "places",
+      "refs": "Genesis 48:13",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Without changing position, each son is readable in the same frame. Menashe is on Yaakov’s anatomical right, Ephraim on his left. Their world anchors stay fixed for the rest of this cue.",
+      "en": "Menashe, the firstborn, stands on Yaakov’s right; Ephraim on his left.",
+      "es": "Menashe, el primogénito, queda a la derecha de Yaakov; Efraim, a su izquierda.",
+      "he": "מנשה הבכור ניצב לימינו של יעקב, ואפרים לשמאלו.",
+      "existingPreparedSnippet": {
+        "sceneId": "vayechi-crossed-hands-a2",
+        "beatId": "places",
+        "captionUnchanged": true,
+        "voiceReuse": "Reuse existing prepared locale audition speech windows from olam-native-vayechi/audio-production/audio-timing.json and existing mastered tracks where exact. Prior live iPhone/HE listening acceptance is not established. Do not re-render or edit existing snippet."
+      }
+    },
+    {
+      "id": "reach",
+      "refs": "Genesis 48:14",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Yaakov’s right arm extends from its anatomically correct shoulder across to younger Ephraim. No swap of brothers.",
+      "en": "Yaakov reaches across. His right hand rests on Ephraim’s head.",
+      "es": "Yaakov extiende el brazo derecho y apoya la mano sobre la cabeza de Efraim.",
+      "he": "יעקב מושיט את יד ימינו ומניח אותה על ראש אפרים.",
+      "existingPreparedSnippet": {
+        "sceneId": "vayechi-crossed-hands-a2",
+        "beatId": "reach",
+        "captionUnchanged": true,
+        "voiceReuse": "Reuse existing prepared locale audition speech windows from olam-native-vayechi/audio-production/audio-timing.json and existing mastered tracks where exact. Prior live iPhone/HE listening acceptance is not established. Do not re-render or edit existing snippet."
+      }
+    },
+    {
+      "id": "cross-hold",
+      "refs": "Genesis 48:14",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "His left hand reaches Menashe; both hands remain in contact and the final crossing is readable. Native stage resumes on close.",
+      "en": "His left hand rests on Menashe’s head. The brothers have stayed in place; it is Yaakov’s hands that cross.",
+      "es": "Su mano izquierda descansa sobre la cabeza de Menashe. Los hermanos no han cambiado de lugar: son las manos de Yaakov las que se cruzan.",
+      "he": "יד שמאלו מונחת על ראש מנשה. האחים נשארים במקומם; ידיו של יעקב הן שמצטלבות.",
+      "existingPreparedSnippet": {
+        "sceneId": "vayechi-crossed-hands-a2",
+        "beatId": "cross-hold",
+        "captionUnchanged": true,
+        "voiceReuse": "Reuse existing prepared locale audition speech windows from olam-native-vayechi/audio-production/audio-timing.json and existing mastered tracks where exact. Prior live iPhone/HE listening acceptance is not established. Do not re-render or edit existing snippet."
+      }
+    },
+    {
+      "id": "shepherd",
+      "refs": "Genesis 48:15",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Hold source-correct unmirrored crossed composition. Yaakov blesses Yosef; following verse concerns sons. No actual ancestor actors or Divine figure.",
+      "en": "Yaakov blessed Yosef, invoking Hashem, before whom Avraham and Yitzchak had walked, and who had shepherded him throughout his life.",
+      "es": "Yaakov bendijo a Yosef, invocando a Hashem, ante quien habían caminado Avraham e Yitzjak, y quien lo había guiado como un pastor toda su vida.",
+      "he": "יעקב בירך את יוסף ופנה אל השם, שלפניו התהלכו אברהם ויצחק, ושרעה אותו כל ימי חייו."
+    },
+    {
+      "id": "blessing",
+      "refs": "Genesis 48:16",
+      "setting": "egypt-yaakov-family-home",
+      "cast": [
+        "yaakov",
+        "yosef_viceroy",
+        "menashe",
+        "ephraim"
+      ],
+      "props": [
+        "low-bed"
+      ],
+      "action": "Hold same stationary sons and correct hands. Narrator conveys blessing; no literal angel, fish or supernatural effect. Stop before objection.",
+      "en": "He asked that the angel who redeemed him from all evil bless the sons, that his name and his fathers’ names live on in them, and that they multiply like fish throughout the land.",
+      "es": "Pidió que el ángel que lo había rescatado de todo mal bendijera a los dos hijos, que perduraran en ellos su nombre y los de sus padres, y que se multiplicaran como peces en la tierra.",
+      "he": "הוא ביקש שהמלאך שגאל אותו מכל רע יברך את שני הבנים, שייקרא בהם שמו ושם אבותיו, ושידגו לרוב בקרב הארץ."
+    }
+  ],
+  "inner": {
+    "en": "The inner map reads the crossed hands as recognition of Ephraim’s hidden spiritual fruitfulness and Menashe’s stabilizing detachment, both necessary strengths, not a rejection of Menashe. The ledger connects multiplying like fish with Sotah 36b: fish covered by water are beyond the jealous external gaze. In Emuna’s application, immersion in Torah supports intrinsic dignity, Kavod, rather than dependence on outside approval. This is an interpretive track, not Yaakov’s invented inner motive.",
+    "es": "En el mapa interior, las manos cruzadas reconocen la fecundidad espiritual oculta de Efraim y la capacidad estabilizadora de desprendimiento de Menashe, dos fuerzas necesarias, no un rechazo de Menashe. El registro relaciona multiplicarse como peces con Sotá 36b: los peces permanecen cubiertos por el agua, protegidos de la mirada envidiosa. En la aplicación de Emuna, sumergirse en la Torá sostiene el Kavod, la dignidad intrínseca, en vez de depender de la aprobación exterior. Es una lectura interpretativa, no un motivo inventado de Yaakov.",
+    "he": "במפת הנפש, הידיים המצטלבות מכירות בפריון הרוחני הנסתר של אפרים ובכוח ההתנתקות המייצבת של מנשה כשני כוחות נחוצים, ולא כדחייה של מנשה. הלימוד מקשר את ״וידגו לרוב״ לסוטה לו ע״ב: הדגים מכוסים במים ולכן העין החיצונית אינה שולטת בהם. ביישום של אמונה, ההשתקעות במי התורה תומכת בכבוד הפנימי במקום בתלות במבט החיצוני. זוהי קריאה פנימית נפרדת ולא מניע מומצא שמייחסים ליעקב."
+  },
+  "notes": [
+    "Native scope parsha 12, index 1, Genesis 48:10–16. Preserve standalone prepared four-beat 48:13–14 snippet IDs and EN/ES/HE captions exactly; reuse voices, no re-render or edit existing snippet. New rows not synthesized.",
+    "Anatomical positions: Menashe at Yaakov right, Ephraim left; Yaakov anatomical right hand crosses to Ephraim, left to Menashe; sons stay in place. Never mirror crossed composite even when camera/RTL shifts. Existing snippet says stands, authored contact study uses kneeling; exact stance is illustrative, not verse claim. Keep upright older sons, no age regression or little-child lap inference.",
+    "48:12 Yosef withdrew sons from near knees and bowed. 48:15 he blessed Yosef, 48:16 blessing concerns boys. No angel/personification or real fish in household; fish textual image only.",
+    "Strictly no Yosef objection, hand correction, declaration of younger’s greatness, parental formula, extra portion (A3 48:17–22).",
+    "Native moach, Kavod, intrinsic dignity, integration/authorship; source Sotah 36b contextual and native inner framework, never merged into timed Torah narrative.",
+    "Whole-aliyah audio must independently derive per-language clocks with unchanged prepared 48:13–14 audition voice slices and new EN/ES/HE beats; no stretching or alteration of prior mastered snippet."
+  ],
+  "targetDurationSeconds": [
+    60,
+    85
+  ],
+  "durationStatus": "Estimated whole-aliyah target; no new media or measured whole-track clocks.",
+  "wordCounts": {
+    "en": 157,
+    "es": 185,
+    "he": 124
+  }
+}

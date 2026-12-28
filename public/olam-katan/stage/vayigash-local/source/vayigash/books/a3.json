@@ -1,0 +1,110 @@
+{
+  "aliyah": 3,
+  "title": {
+    "en": "From recognition to reunion",
+    "es": "Del reconocimiento al reencuentro",
+    "he": "מההכרה אל חידוש האחווה"
+  },
+  "refs": "Genesis 45:8–18",
+  "sourceUrls": [
+    "https://www.sefaria.org/Genesis.45.8-18"
+  ],
+  "beats": [
+    {
+      "id": "providence",
+      "refs": "Genesis 45:8",
+      "setting": "Continue the private Egyptian audience room directly from A2; brothers have already learned Yosef's identity.",
+      "cast": [
+        "yosef",
+        "brothers-of-yosef"
+      ],
+      "props": [],
+      "action": "Hold Yosef in the same viceroy wardrobe addressing the brothers, now in a receptive formation. Do not repeat A2's revelation or invent apologies. Show no deity, miraculous apparition, or enthronement flashback.",
+      "en": "Yosef explained that it was Hashem, not the brothers, who had brought him there. He had been given authority over Pharaoh's household and throughout Egypt.",
+      "es": "Yosef explicó que había sido Hashem, y no sus hermanos, quien lo condujo allí. Había recibido autoridad sobre la casa del faraón y todo Egipto.",
+      "he": "יוסף הסביר שלא האחים הם ששלחו אותו לשם, אלא השם. הוא קיבל מעמד בבית פרעה ושלטון על כל ארץ מצרים."
+    },
+    {
+      "id": "invite-goshen",
+      "refs": "Genesis 45:9–11",
+      "setting": "Same room; Goshen and household continuity may be evoked with separate restrained symbolic Canaan/Egypt countryside layer, not a current journey.",
+      "cast": [
+        "yosef",
+        "brothers-of-yosef"
+      ],
+      "props": [],
+      "action": "Yosef gestures invitation; future farmland/family illustration only if explicitly recognizable as future promise. No wagons, packing, travel, or gathering Yaakov yet.",
+      "en": "He urged them to hurry home and tell their father to come down. In Goshen, Yaakov could live near him with his children, grandchildren and livestock. Five years of famine still lay ahead, and Yosef would provide for the household.",
+      "es": "Les pidió regresar sin demora e invitar a su padre a bajar a Egipto. En Goshen, Yaakov viviría cerca de él con sus hijos, nietos y ganado. Aún quedaban cinco años de hambre, y Yosef mantendría a la familia.",
+      "he": "הוא ביקש מהם למהר אל אביהם ולהזמינו למצרים. בארץ גושן יוכל יעקב לשבת בקרבתו עם בניו, בני בניו וצאנו ובקרו. עוד חמש שנות רעב נותרו, ויוסף יכלכל שם את הבית."
+    },
+    {
+      "id": "witness",
+      "refs": "Genesis 45:12–13",
+      "setting": "Same audience room, focus on Yosef speaking directly to the group; Binyamin distinctly visible.",
+      "cast": [
+        "yosef",
+        "binyamin",
+        "brothers-of-yosef"
+      ],
+      "props": [],
+      "action": "Brief camera focus on Binyamin and other witnesses; keep actual existing identity/art. No imagined interpreter exit, written message, or reenacted father reaction.",
+      "en": "They, including Binyamin, could see for themselves that Yosef was speaking to them. He asked them to report his standing in Egypt and everything they had witnessed, and to bring their father down quickly.",
+      "es": "Ellos mismos, incluido Binyamín, podían ver que era Yosef quien les hablaba. Les pidió que contaran a su padre la posición que ocupaba en Egipto y todo lo que habían visto, y que lo trajeran pronto.",
+      "he": "האחים, ובכללם בנימין, רואים בעצמם שיוסף מדבר אליהם. הוא ביקש שיספרו ליעקב על כבודו במצרים ועל כל אשר ראו, ושימהרו להביא את אביהם."
+    },
+    {
+      "id": "binyamin-embrace",
+      "refs": "Genesis 45:14",
+      "setting": "Same room, restrained reunion cutaway distinct from other brothers.",
+      "cast": [
+        "yosef",
+        "binyamin"
+      ],
+      "props": [],
+      "action": "Yosef embraces Binyamin around the neck and both weep, only if coordinated adult-scale matched embrace art is reviewed. Otherwise use an intimate two-person shot with a clear gap and source narration; no forced or floating sprite contact. No generic kiss animation substituted.",
+      "en": "Yosef fell on Binyamin's neck and wept; Binyamin wept on his brother's neck as well.",
+      "es": "Yosef se abrazó al cuello de Binyamín y lloró; Binyamín también lloró sobre el cuello de su hermano.",
+      "he": "יוסף נפל על צווארי בנימין אחיו ובכה, ובנימין בכה על צוואריו של יוסף."
+    },
+    {
+      "id": "brothers-reconciled",
+      "refs": "Genesis 45:15",
+      "setting": "Same audience room, distinguish every brother in small groups if necessary.",
+      "cast": [
+        "yosef",
+        "brothers-of-yosef"
+      ],
+      "props": [],
+      "action": "Yosef turns toward all brothers in successive respectful shots. Verse describes kissing each brother and weeping; do not depict false physical contact with separate sprites. If no coordinated kiss set, use camera/actors showing proximity and narrated act, then brothers converse (brief neutral gesture, no invented words).",
+      "en": "Then Yosef kissed all his brothers and wept with them. Only afterward did the brothers speak with him.",
+      "es": "Después Yosef besó a todos sus hermanos y lloró junto a ellos. Solo entonces los hermanos hablaron con él.",
+      "he": "לאחר מכן נשק יוסף לכל אחיו ובכה עליהם. רק אחר כך דיברו אחיו איתו."
+    },
+    {
+      "id": "pharaoh-invites",
+      "refs": "Genesis 45:16–18",
+      "setting": "Cut to Pharaoh's separate audience/estate context; message received from Yosef's household, source does not specify messenger.",
+      "cast": [
+        "pharaoh-genesis",
+        "yosef"
+      ],
+      "props": [],
+      "action": "Pharaoh and servants receive news, Pharaoh gives command to Yosef. No exact servant identities needed. Narrate loading pack animals and future journey only; actual wagons are first ordered in A4 verse 19. No wagon delivery here.",
+      "en": "News reached Pharaoh and pleased him and his servants. Pharaoh instructed Yosef to have his brothers load their animals, return to Canaan and bring their father and households to Egypt, promising them its finest land and abundance.",
+      "es": "La noticia llegó al faraón y agradó a él y a sus servidores. Ordenó a Yosef que los hermanos cargaran sus animales, volvieran a Canaán y trajeran a su padre y sus familias, prometiéndoles lo mejor de Egipto y su abundancia.",
+      "he": "השמועה הגיעה לבית פרעה, ושמחה את פרעה ואת עבדיו. פרעה אמר ליוסף שאחיו יטענו את בהמותיהם, יצאו לכנען ויביאו למצרים את אביהם ואת בתיהם. הוא הבטיח להם את טוב ארץ מצרים ואת חלב הארץ."
+    }
+  ],
+  "inner": {
+    "en": "Optional Olam Katan reading: reconciliation follows Yehudah's willingness to take responsibility; Yosef's recognition of providence does not erase what the brothers did. His distinct embrace of Binyamin and then reaching all the brothers are the course's image of reunifying the twelve faculties of the person before the descent into exile. This is a symbolic course interpretation, not a claim that victims must reconcile or that harm is excused.",
+    "es": "Lectura opcional de Olam Katan: la reconciliación viene después de que Yehudá asume la responsabilidad; reconocer la providencia no borra lo que hicieron los hermanos. El abrazo de Binyamín y el acercamiento a todos los hermanos representan, en la lectura del curso, la integración de las doce facultades de la persona antes de descender al exilio. Es una interpretación simbólica, no una obligación de reconciliarse ni una justificación del daño.",
+    "he": "קריאת עולם קטן לבחירה: הפיוס בא לאחר נכונותו של יהודה לשאת באחריות. הכרת יוסף בהשגחה אינה מוחקת את מעשי האחים. חיבוק בנימין ולאחר מכן ההתקרבות לכל האחים מסמלים בקורס את איחוד שנים עשר כוחות הנפש לקראת הירידה לגלות. זהו פירוש סמלי של הקורס, לא חובה להתפייס ולא הצדקה לפגיעה."
+  },
+  "notes": [
+    "Native Vayigash parsha 11, index 2; exact bounds 45:8–18. Native ledger mentions wagons in this summary but their instruction begins 45:19 (A4), so keep A3 to royal invitation and promised abundance. Primary Genesis 45:8–18 verified in Hebrew and English via Sefaria. Native EN and Spanish wording inspected in part-6WPW2R7B.js and part-ZKZIAVCP.js. Native Hebrew counterparts also inspected in part-ZKZIAVCP.js.",
+    "Brothers-of-yosef denotes eleven existing differentiated adult actors, not clones or all twelve (Yosef distinct). Genesis Pharaoh separate dramatic identity/wardrobe from Exodus Pharaoh; do not infer age or identity from reused native asset. When Binyamin is explicitly named alongside the collective in witness beat, he is a focus member of that group, not an extra duplicate actor.",
+    "Binyamin's embrace/weep is reciprocal and precedes kissing the other brothers; no forced vs fabricated contact. Canonical face/wardrobe and matched contact art required, no fake touch from sprite overlap.",
+    "Inner course synthesis only; no new classical locator asserted, no invented thoughts or dialogue."
+  ]
+}
