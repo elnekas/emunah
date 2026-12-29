@@ -886,3 +886,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Chasam Sofer on Torah source coverage
 - Named Hebrew public-domain Bratislava 1879–1893 edition: 3,468 text-bearing reference addresses and 3,839 display excerpts. One image-only address is not reconstructed; a partly illustrated passage retains text only. The printed collection's student and editorial contributions are distinguished from the historical author's words. Seven reviewed thematic passages support attributed paraphrase; other texts remain exact-source-only.
 - 422 application regression tests passed. Nineteen expanded sage scopes and 62,910 indexed references including source-only and reused records. Development status only; not publication or validation of actual chat responses.
+
+### 2026-12-29 — Baal Shem Tov transmitted teaching source coverage
+- Named public-domain Hebrew Lodz 1938 posthumous anthology: 1,715 exact text addresses and 1,739 display excerpts across 65 structural nodes. Eight individually reviewed transmissions preserve their named source chains; the remaining 1,707 references are for exact source reading, not historical first-person quotation. No empty printed address or editorial prayer reconstructed as a teaching.
+- 431 application regression tests passed. Twenty expanded sage scopes and 64,625 indexed references including source-only and reused records. Development status only; not publication or validation of actual chat responses.
