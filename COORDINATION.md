@@ -870,3 +870,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Maor VaShemesh source coverage
 - Complete named Hebrew Breslau 1842 edition: 917 exact source addresses, 1,667 display windows across 82 source nodes. All 54 parsha aliases checked. Twelve individually reviewed paragraphs support ten narrow teaching themes; separately attributed introductions, notes and other unreviewed material remain exact-source-only.
 - 391 application regression tests passed. Fifteen expanded sage scopes and 55,262 indexed references including source-only and reused records. Development status only; not public release or validation of actual chat responses.
+
+### 2026-12-29 — Degel Machaneh Ephraim source coverage
+- Complete named Hebrew Korets 1810 edition: 875 exact source addresses, 1,008 text excerpts across 84 source nodes. All 54 main parsha aliases and separately attributed addenda verified. Fourteen reviewed passages support nine narrow themes; documentary, transmitted, ancillary and unreviewed material remains exact-source-only. Diagram-dependent material is explicitly text-only.
+- 398 application regression tests passed. Sixteen expanded sage scopes and 56,137 indexed references including source-only and reused records. Development status only; not public release or validation of actual chat responses.
