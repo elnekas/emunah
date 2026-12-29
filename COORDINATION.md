@@ -862,3 +862,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Nefesh HaChayim source coverage
 - Named Hebrew Vilna 1874 edition: 1,102 indexed source addresses, 978 main and 124 separately attributed ancillary. Existing 825 explicit-reader passages remain unchanged. Only 35 individually reviewed teachings are enabled for ordinary-chat teaching retrieval; the remainder are available by exact source address, not as attributed persona claims.
 - 377 application regression tests passed. Thirteen expanded sage scopes, 52,863 indexed citation records including source-only and reused records. Development status only, not publication or live-model quality validation. Alshich exact edition remains unverified for integration.
+
+### 2026-12-29 — Kedushat Levi source coverage
+- Named Hebrew Munkatch 1939 edition: 1,482 indexed source addresses and 1,676 display segments across 85 source nodes. All 54 parsha aliases checked. Purim and Chanukah cycles remain distinct; quoted, editorial and unreviewed text is exact-source-only, not attributed persona teaching. Twenty-three reviewed paragraphs support eight narrowly defined ordinary-chat themes.
+- 384 application regression tests passed. Fourteen expanded sage scopes, 54,345 indexed references, including source-only and reused records. Development status only; not public release or validation of actual chat responses.
