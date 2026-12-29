@@ -874,3 +874,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Degel Machaneh Ephraim source coverage
 - Complete named Hebrew Korets 1810 edition: 875 exact source addresses, 1,008 text excerpts across 84 source nodes. All 54 main parsha aliases and separately attributed addenda verified. Fourteen reviewed passages support nine narrow themes; documentary, transmitted, ancillary and unreviewed material remains exact-source-only. Diagram-dependent material is explicitly text-only.
 - 398 application regression tests passed. Sixteen expanded sage scopes and 56,137 indexed references including source-only and reused records. Development status only; not public release or validation of actual chat responses.
+
+### 2026-12-29 — Bnei Yissaschar source coverage
+- Complete named Hebrew Piotrkow 1883 edition: 2,100 exact source addresses, 2,473 display excerpts, 13 named sections and 84 essays. Printed combined months, three-part addresses, and editorial notes retain their original distinctions. Thirteen reviewed passages support nine narrow teaching themes; other voices and unreviewed text remain exact-source-only.
+- 405 application regression tests passed. Seventeen expanded sage scopes and 58,237 indexed references including source-only and reused records. Development status only; not publication or validation of actual chat responses.
