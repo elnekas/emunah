@@ -866,3 +866,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Kedushat Levi source coverage
 - Named Hebrew Munkatch 1939 edition: 1,482 indexed source addresses and 1,676 display segments across 85 source nodes. All 54 parsha aliases checked. Purim and Chanukah cycles remain distinct; quoted, editorial and unreviewed text is exact-source-only, not attributed persona teaching. Twenty-three reviewed paragraphs support eight narrowly defined ordinary-chat themes.
 - 384 application regression tests passed. Fourteen expanded sage scopes, 54,345 indexed references, including source-only and reused records. Development status only; not public release or validation of actual chat responses.
+
+### 2026-12-29 — Maor VaShemesh source coverage
+- Complete named Hebrew Breslau 1842 edition: 917 exact source addresses, 1,667 display windows across 82 source nodes. All 54 parsha aliases checked. Twelve individually reviewed paragraphs support ten narrow teaching themes; separately attributed introductions, notes and other unreviewed material remain exact-source-only.
+- 391 application regression tests passed. Fifteen expanded sage scopes and 55,262 indexed references including source-only and reused records. Development status only; not public release or validation of actual chat responses.
