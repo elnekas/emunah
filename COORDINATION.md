@@ -858,3 +858,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Abarbanel ordinary chat source coverage
 - Complete named Hebrew Warsaw 1862 Torah commentary, 3,512 canonical references/5,757 display excerpts, five books with separately indexed introductions. Printed absent sections remain absent; repeated Deuteronomy introduction in Numbers is distinguished from local commentary. Questions, quoted authors and structural matter are not represented as the author's conclusions.
 - 370 application regression tests passed. Twelve expanded sage scopes, 51,761 ordinary citation records; existing readers/individuals retained. Development status only, not publication or live-model quality validation.
+
+### 2026-12-29 — Nefesh HaChayim source coverage
+- Named Hebrew Vilna 1874 edition: 1,102 indexed source addresses, 978 main and 124 separately attributed ancillary. Existing 825 explicit-reader passages remain unchanged. Only 35 individually reviewed teachings are enabled for ordinary-chat teaching retrieval; the remainder are available by exact source address, not as attributed persona claims.
+- 377 application regression tests passed. Thirteen expanded sage scopes, 52,863 indexed citation records including source-only and reused records. Development status only, not publication or live-model quality validation. Alshich exact edition remains unverified for integration.
