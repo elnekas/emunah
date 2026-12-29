@@ -31,6 +31,7 @@ import {isBaalHaTurimOrdinary,loadBaalHaTurimCorpus,expandBaalHaTurimShelf,selec
 import {isTzadokOrdinary,loadTzadokCorpus,expandTzadokShelf,selectTzadokTurn,wrapTzadokTurn} from '@/lib/olam-reviewed-study/tzadok-ordinary-corpus.mjs';
 import {isAbarbanelOrdinary,loadAbarbanelCorpus,expandAbarbanelShelf,selectAbarbanelTurn,wrapAbarbanelTurn} from '@/lib/olam-reviewed-study/abarbanel-ordinary-corpus.mjs';
 import {isNefeshOrdinary,loadNefeshCorpus,expandNefeshShelf,selectNefeshTurn,wrapNefeshTurn} from '@/lib/olam-reviewed-study/nefesh-ordinary-corpus.mjs';
+import {isKedushatLeviOrdinary,loadKedushatLeviCorpus,expandKedushatLeviShelf,selectKedushatLeviTurn,wrapKedushatLeviTurn} from '@/lib/olam-reviewed-study/kedushat-levi-ordinary-corpus.mjs';
 
 import {useNefeshStudy} from './NefeshStudyHost';
 import {useTzadokStudy} from './TzadokStudyHost';
@@ -227,7 +228,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     nefeshPending.current.then(rows=>{if(live)setNefeshCorpus(rows)},()=>{if(live)setNefeshCorpus([])});
     return ()=>{live=false;nefeshActive.current=false};
   },[isNefesh]);
-  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):isSfatEmet&&sfatEmetCorpus?.length?expandSfatEmetShelf(seed,sfatEmetCorpus):isMeiHaShiloach&&meiHaShiloachCorpus?.length?expandMeiHaShiloachShelf(seed,meiHaShiloachCorpus):isShemMiShmuel&&shemMiShmuelCorpus?.length?expandShemMiShmuelShelf(seed,shemMiShmuelCorpus):isMeorEinayim&&meorEinayimCorpus?.length?expandMeorEinayimShelf(seed,meorEinayimCorpus):isBaalHaTurim&&baalHaTurimCorpus?.length?expandBaalHaTurimShelf(seed,baalHaTurimCorpus):isTzadok&&tzadokCorpus?.length?expandTzadokShelf(seed,tzadokCorpus):isAbarbanel&&abarbanelCorpus?.length?expandAbarbanelShelf(seed,abarbanelCorpus):isNefesh&&nefeshCorpus?.length?expandNefeshShelf(seed,nefeshCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus,isSfatEmet,sfatEmetCorpus,isMeiHaShiloach,meiHaShiloachCorpus,isShemMiShmuel,shemMiShmuelCorpus,isMeorEinayim,meorEinayimCorpus,isBaalHaTurim,baalHaTurimCorpus,isTzadok,tzadokCorpus,isAbarbanel,abarbanelCorpus,isNefesh,nefeshCorpus]);
+  const isKedushatLevi=isKedushatLeviOrdinary(mode,figure);
+  const [kedushatLeviCorpus,setKedushatLeviCorpus]=useState(null);
+  const kedushatLeviPending=useRef(null);
+  const kedushatLeviActive=useRef(false);
+  const kedushatLeviScope=useRef(null);
+  useEffect(()=>{
+    if(!isKedushatLevi)return;
+    kedushatLeviActive.current=true;
+    if(!kedushatLeviPending.current)kedushatLeviPending.current=loadKedushatLeviCorpus();
+    let live=true;
+    kedushatLeviPending.current.then(rows=>{if(live)setKedushatLeviCorpus(rows)},()=>{if(live)setKedushatLeviCorpus([])});
+    return ()=>{live=false;kedushatLeviActive.current=false};
+  },[isKedushatLevi]);
+  const ledger = useMemo(()=>isRamchal && extended?.length ? expandRamchalShelf(seed,extended) : isSforno&&sfornoCorpus?.length?expandSfornoShelf(seed,sfornoCorpus):isRamban&&rambanCorpus?.length?expandRambanShelf(seed,rambanCorpus):isKliYakar&&kliYakarCorpus?.length?expandKliYakarShelf(seed,kliYakarCorpus):isNetziv&&netzivCorpus?.length?expandNetzivShelf(seed,netzivCorpus):isOhrHaChaim&&ohrHaChaimCorpus?.length?expandOhrHaChaimShelf(seed,ohrHaChaimCorpus):isSfatEmet&&sfatEmetCorpus?.length?expandSfatEmetShelf(seed,sfatEmetCorpus):isMeiHaShiloach&&meiHaShiloachCorpus?.length?expandMeiHaShiloachShelf(seed,meiHaShiloachCorpus):isShemMiShmuel&&shemMiShmuelCorpus?.length?expandShemMiShmuelShelf(seed,shemMiShmuelCorpus):isMeorEinayim&&meorEinayimCorpus?.length?expandMeorEinayimShelf(seed,meorEinayimCorpus):isBaalHaTurim&&baalHaTurimCorpus?.length?expandBaalHaTurimShelf(seed,baalHaTurimCorpus):isTzadok&&tzadokCorpus?.length?expandTzadokShelf(seed,tzadokCorpus):isAbarbanel&&abarbanelCorpus?.length?expandAbarbanelShelf(seed,abarbanelCorpus):isNefesh&&nefeshCorpus?.length?expandNefeshShelf(seed,nefeshCorpus):isKedushatLevi&&kedushatLeviCorpus?.length?expandKedushatLeviShelf(seed,kedushatLeviCorpus):seed,[seed,extended,isRamchal,isSforno,sfornoCorpus,isRamban,rambanCorpus,isKliYakar,kliYakarCorpus,isNetziv,netzivCorpus,isOhrHaChaim,ohrHaChaimCorpus,isSfatEmet,sfatEmetCorpus,isMeiHaShiloach,meiHaShiloachCorpus,isShemMiShmuel,shemMiShmuelCorpus,isMeorEinayim,meorEinayimCorpus,isBaalHaTurim,baalHaTurimCorpus,isTzadok,tzadokCorpus,isAbarbanel,abarbanelCorpus,isNefesh,nefeshCorpus,isKedushatLevi,kedushatLeviCorpus]);
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
@@ -417,6 +431,16 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         if(docs!==nefeshCorpus)setNefeshCorpus(docs);
         nefeshTurn=selectNefeshTurn(expandNefeshShelf(seed,docs),clean,nefeshScope.current,parsha);
       }
+      let kedushatLeviTurn=null;
+      if(isKedushatLevi){
+        // One local chat-open request group; join in-flight work, never query
+        // a source service per turn. Failure is a warm ordinary fallback.
+        if(!kedushatLeviPending.current)kedushatLeviPending.current=loadKedushatLeviCorpus();
+        const docs=await kedushatLeviPending.current;
+        if(!kedushatLeviActive.current)return;
+        if(docs!==kedushatLeviCorpus)setKedushatLeviCorpus(docs);
+        kedushatLeviTurn=selectKedushatLeviTurn(expandKedushatLeviShelf(seed,docs),clean,kedushatLeviScope.current,parsha);
+      }
       let conv = conversation;
       if (!conv) {
         conv = await base44.agents.createConversation({
@@ -439,13 +463,13 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=nefeshTurn?.sources ?? abarbanelTurn?.sources ?? tzadokTurn?.sources ?? baalHaTurimTurn?.sources ?? meorEinayimTurn?.sources ?? shemMiShmuelTurn?.sources ?? meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
+      const shelf=kedushatLeviTurn?.sources ?? nefeshTurn?.sources ?? abarbanelTurn?.sources ?? tzadokTurn?.sources ?? baalHaTurimTurn?.sources ?? meorEinayimTurn?.sources ?? shemMiShmuelTurn?.sources ?? meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
       const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
-      const payloadContent = isNefesh ? (wrapNefeshTurn({grounding:args.grounding,message:clean,turn:nefeshTurn})??wrapFirstUserMessage(groundingText,clean)) : isAbarbanel ? (wrapAbarbanelTurn({grounding:args.grounding,message:clean,turn:abarbanelTurn})??wrapFirstUserMessage(groundingText,clean)) : isTzadok ? (wrapTzadokTurn({grounding:args.grounding,message:clean,turn:tzadokTurn})??wrapFirstUserMessage(groundingText,clean)) : isBaalHaTurim ? (wrapBaalHaTurimTurn({grounding:args.grounding,message:clean,turn:baalHaTurimTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeorEinayim ? (wrapMeorEinayimTurn({grounding:args.grounding,message:clean,turn:meorEinayimTurn})??wrapFirstUserMessage(groundingText,clean)) : isShemMiShmuel ? (wrapShemMiShmuelTurn({grounding:args.grounding,message:clean,turn:shemMiShmuelTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeiHaShiloach ? (wrapMeiHaShiloachTurn({grounding:args.grounding,message:clean,turn:meiHaShiloachTurn})??wrapFirstUserMessage(groundingText,clean)) : isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
+      const payloadContent = isKedushatLevi ? (wrapKedushatLeviTurn({grounding:args.grounding,message:clean,turn:kedushatLeviTurn})??wrapFirstUserMessage(groundingText,clean)) : isNefesh ? (wrapNefeshTurn({grounding:args.grounding,message:clean,turn:nefeshTurn})??wrapFirstUserMessage(groundingText,clean)) : isAbarbanel ? (wrapAbarbanelTurn({grounding:args.grounding,message:clean,turn:abarbanelTurn})??wrapFirstUserMessage(groundingText,clean)) : isTzadok ? (wrapTzadokTurn({grounding:args.grounding,message:clean,turn:tzadokTurn})??wrapFirstUserMessage(groundingText,clean)) : isBaalHaTurim ? (wrapBaalHaTurimTurn({grounding:args.grounding,message:clean,turn:baalHaTurimTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeorEinayim ? (wrapMeorEinayimTurn({grounding:args.grounding,message:clean,turn:meorEinayimTurn})??wrapFirstUserMessage(groundingText,clean)) : isShemMiShmuel ? (wrapShemMiShmuelTurn({grounding:args.grounding,message:clean,turn:shemMiShmuelTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeiHaShiloach ? (wrapMeiHaShiloachTurn({grounding:args.grounding,message:clean,turn:meiHaShiloachTurn})??wrapFirstUserMessage(groundingText,clean)) : isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
         (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
 
-      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current||isMeiHaShiloach&&!meiHaShiloachActive.current||isShemMiShmuel&&!shemMiShmuelActive.current||isMeorEinayim&&!meorEinayimActive.current||isBaalHaTurim&&!baalHaTurimActive.current||isTzadok&&!tzadokActive.current||isAbarbanel&&!abarbanelActive.current||isNefesh&&!nefeshActive.current)return;
-      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet||isMeiHaShiloach||isShemMiShmuel||isMeorEinayim||isBaalHaTurim||isTzadok||isAbarbanel||isNefesh ? payloadContent : clean }]);
+      if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current||isMeiHaShiloach&&!meiHaShiloachActive.current||isShemMiShmuel&&!shemMiShmuelActive.current||isMeorEinayim&&!meorEinayimActive.current||isBaalHaTurim&&!baalHaTurimActive.current||isTzadok&&!tzadokActive.current||isAbarbanel&&!abarbanelActive.current||isNefesh&&!nefeshActive.current||isKedushatLevi&&!kedushatLeviActive.current)return;
+      setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet||isMeiHaShiloach||isShemMiShmuel||isMeorEinayim||isBaalHaTurim||isTzadok||isAbarbanel||isNefesh||isKedushatLevi ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       if(sfornoTurn)sfornoScope.current=sfornoTurn.scope;
@@ -461,6 +485,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       if(tzadokTurn)tzadokScope.current=tzadokTurn.scope;
       if(abarbanelTurn)abarbanelScope.current=abarbanelTurn.scope;
       if(nefeshTurn)nefeshScope.current=nefeshTurn.scope;
+      if(kedushatLeviTurn)kedushatLeviScope.current=kedushatLeviTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
       sentFirstRef.current = true;
 
