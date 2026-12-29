@@ -47,10 +47,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
 
-  const groundingText = useMemo(
-    () => buildGroundingPayload({ mode, figure, parsha, lang }),
-    [mode, figure, parsha, lang]
-  );
+  const lastQuestion = useRef('');
 
   const starters = useMemo(
     () => getStarterPrompts(mode, figure, parsha, lang),
@@ -123,15 +120,20 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
-      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
+      const followUp = /^(why|how so|what about that|tell me more|continue|por qué|dime más|continúa|למה|המשך|ספר עוד)[?!.¿\s]*$/iu.test(clean.replace(/^¿/,''));
+      const question = followUp && lastQuestion.current ? lastQuestion.current : clean;
+      const shelf=turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question});
+      const groundingText = !sentFirstRef.current || (mode==='mefaresh' && !isRamchal)
+        ? buildGroundingPayload({mode,figure,parsha,lang,question}) : '';
+      const args={grounding:groundingText,message:clean,sources:shelf,scope:turn?.scope || null};
       const payloadContent = isRamchal ? wrapRamchalTurn(args) :
-        (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
+        (wrapLedgerCitationTurn(args) ?? (groundingText ? wrapFirstUserMessage(groundingText, clean) : clean));
 
       setMessages((prev) => [...prev, { role: 'user', content: isRamchal ? payloadContent : clean }]);
       await base44.agents.addMessage(conv, { role: 'user', content: payloadContent });
       if(turn)readingScope.current=turn.scope;
       previousOffer.current = shelf.map(s=>s.id);
+      lastQuestion.current = question;
       sentFirstRef.current = true;
 
       const updated = await base44.agents.getConversation(conv.id);

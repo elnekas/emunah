@@ -65,15 +65,21 @@ export function resolveMefaresh(catalog, mefareshId) {
   return catalog.mefarshim.find((m) => m.id === mefareshId) || null;
 }
 
-export function buildGroundingPayload({ mode, figure, parsha, lang }) {
+export function buildGroundingPayload({ mode, figure, parsha, lang, question = '' }) {
   const languageName = lang === 'he' ? 'Hebrew (עברית)' : lang === 'es' ? 'Spanish (Español)' : 'English';
 
   if (mode === 'mefaresh') {
-    const parshaCitations = parsha
-      ? (figure.citations || []).filter((c) => c.parshaId === parsha.id).slice(0, 8)
-      : [];
-    const generalCitations = (figure.citations || []).slice(0, 6);
-    const relevantExcerpts = (figure.atlasExcerpts || []).slice(0, 4);
+    const words = text => new Set(text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').match(/[\p{L}\p{N}]{3,}/gu) || []);
+    const terms = [...words(question)];
+    const rank = rows => (rows || []).map(row => {
+      const tokens = words(Object.values(row).join(' '));
+      const active = parsha && (row.parshaId === parsha.id || row.parshiyot?.includes(parsha.id));
+      return { row, score: terms.filter(term => tokens.has(term)).length + (active ? 0.5 : 0) };
+    }).sort((a,b) => b.score - a.score).map(item => item.row);
+    const citations = rank(figure.citations);
+    const parshaCitations = parsha ? citations.filter(c => c.parshaId === parsha.id).slice(0,8) : [];
+    const generalCitations = citations.filter(c => !parsha || c.parshaId !== parsha.id).slice(0,6);
+    const relevantExcerpts = rank(figure.atlasExcerpts).slice(0,4);
 
     const payload = {
       mode: 'mefaresh',
