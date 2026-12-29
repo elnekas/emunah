@@ -851,3 +851,6 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Rabbi Tzadok ordinary chat source coverage
 - Resisei Layla (149 canonical references, unchanged existing reader) and Tzidkat HaTzadik (271 exact printed slots in the named Hebrew PD edition) now have distinct ordinary-chat scopes. All 420 locators and 846 display parts verified, with editorial, missing and quoted material distinguished from authored exposition.
 - 363 application regression tests passed. Eleven expanded sage scopes, 48,249 canonical records available to ordinary retrieval, including the 149 reused source records. Existing readers and role navigation preserved. This is development progress, not a public release or live-model validation.
+
+### 2026-12-29 — Lech Lecha A6 study content
+- Genesis 15:7–17:6: 37 verses, 18 trilingual cues, nine explanatory diagrams, nine deliberate text-only passages. Source and six responsive layout configurations passed independent review (108 observations). Cumulative A1–6: 105 verses, 72 cues, 50 diagrams and 22 text-only holds. Next A7 begins Genesis 17:7. Native animation and production release remain separate.
