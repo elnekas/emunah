@@ -854,3 +854,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 
 ### 2026-12-29 — Lech Lecha A6 study content
 - Genesis 15:7–17:6: 37 verses, 18 trilingual cues, nine explanatory diagrams, nine deliberate text-only passages. Source and six responsive layout configurations passed independent review (108 observations). Cumulative A1–6: 105 verses, 72 cues, 50 diagrams and 22 text-only holds. Next A7 begins Genesis 17:7. Native animation and production release remain separate.
+
+### 2026-12-29 — Abarbanel ordinary chat source coverage
+- Complete named Hebrew Warsaw 1862 Torah commentary, 3,512 canonical references/5,757 display excerpts, five books with separately indexed introductions. Printed absent sections remain absent; repeated Deuteronomy introduction in Numbers is distinguished from local commentary. Questions, quoted authors and structural matter are not represented as the author's conclusions.
+- 370 application regression tests passed. Twelve expanded sage scopes, 51,761 ordinary citation records; existing readers/individuals retained. Development status only, not publication or live-model quality validation.
