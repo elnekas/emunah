@@ -878,3 +878,7 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 ### 2026-12-29 — Bnei Yissaschar source coverage
 - Complete named Hebrew Piotrkow 1883 edition: 2,100 exact source addresses, 2,473 display excerpts, 13 named sections and 84 essays. Printed combined months, three-part addresses, and editorial notes retain their original distinctions. Thirteen reviewed passages support nine narrow teaching themes; other voices and unreviewed text remain exact-source-only.
 - 405 application regression tests passed. Seventeen expanded sage scopes and 58,237 indexed references including source-only and reused records. Development status only; not publication or validation of actual chat responses.
+
+### 2026-12-29 — Malbim on Genesis source coverage
+- Two distinct partial public-domain Hebrew digital editions, explicitly edition-labeled: Wikisource Genesis 1–40 (992 exact comments) and Vilna Romm 1892 Genesis 41–50 (213 exact comments). No single complete edition is claimed, no blank verse entry reconstructed, and explicit edition scopes remain separate. Twenty reviewed teachings support nine narrow themes; printed questions, footnotes and unreviewed material remain exact-source-only.
+- 412 application regression tests passed. Eighteen expanded sage scopes and 59,442 indexed references including source-only and reused records. Development status only; not publication or validation of actual chat responses.
