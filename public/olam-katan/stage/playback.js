@@ -1,3 +1,4 @@
+import {getCatalog,mediaURL,listenText,claimAudio} from './instinct-media.js';
 // One play/seek/input owner for the native atlas. Story adapters supply media and paint.
 export function playback(world){
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -13,13 +14,24 @@ export function playback(world){
   async play(){if(started===null)started=performance.now()},
   pause(){offset=this.currentTime;started=null}
  };
- let next=null;
+ let next=null, releaseAudio=null;
+ let catalog;getCatalog().then(data=>{catalog=data});
+ function available(id,index){return catalog?.parshiyot[id]?.[index+1]}
+ function recording(){
+  const id=world.currentParsha.id,index=world.currentAliyahIndex??0,t=available(id,index);
+  if(world.viewMode!=='stage'||world.flightActive||!t)return null;
+  return {id,instinct:true,src:mediaURL(t),duration:t.duration,
+   eligible:()=>world.viewMode==='stage'&&world.currentParsha.id===id&&(world.currentAliyahIndex??0)===index};
+ }
  let owner=null,offered=null,saved=[],muted=false,priorView=null,attempt=0;
  const button=(name,action)=>{
   const b=document.createElement('button');b.type='button';b.className='play-btn';b.textContent=name;b.onclick=action;return b;
  };
  const buttons=['.stage-caption','.phone-route-actions'].map(selector=>{
   const b=button('▶ Play parsha',start);b.hidden=true;document.querySelector(selector).append(b);return b;
+ });
+ const listenButtons=buttons.map(old=>{
+  const b=button('',()=>start(true));b.dataset.instinctListen='';b.dataset.noLocalize='';b.hidden=true;old.after(b);return b;
  });
  const phone=buttons[1].parentElement;
  const pause=document.createElement('div');pause.className='top-actions';pause.dataset.storyPause='';
@@ -30,9 +42,11 @@ export function playback(world){
  const style=document.createElement('style');
  style.textContent='body[data-native-story] > :not(#canvas-root):not([data-story-pause]){visibility:hidden!important;pointer-events:none!important}body[data-native-story] > :not(#canvas-root):not([data-story-pause]) *{visibility:hidden!important;pointer-events:none!important}';
  document.head.append(style);
- function start(){
-  const story=offered;
+ function start(useRecording=false){
+  // DOM click handlers pass an Event, not true. An authored Play never selects alternate audio.
+  const story=useRecording===true?recording():offered;
   if(!story||owner||world.flightActive||world.viewMode!=='stage'||world.currentParsha.id!==story.id||story.eligible?.()===false)return;
+  releaseAudio=claimAudio(stop);
   owner=story;priorView=world.camera.view;muted=ambient?.muted;
   if(ambient)ambient.muted=true;
   audio=story.captioned?silent:narration;
@@ -41,7 +55,8 @@ export function playback(world){
   document.body.dataset.nativeStory=String(story.id);
   if(story.id===9)document.body.dataset.vayeshevShow='';
   story.onStart?.();
-  saved=world.stageGroup.children.filter(o=>o!==story.root&&o.visible);
+  // A listening-only track has no authored paint/isolated root; keep the entire real island and cast.
+  saved=story.instinct?[]:world.stageGroup.children.filter(o=>o!==story.root&&o.visible);
   for(const child of saved)child.visible=false;
   resume();
  }
@@ -58,7 +73,7 @@ export function playback(world){
   if(next)delete document.body.dataset.nativeStory;
   next=null;
   if(!owner)return;
-  const story=owner;owner=null;attempt++;audio.pause();pause.style.display='none';
+  const story=owner;owner=null;attempt++;audio.pause();releaseAudio?.();releaseAudio=null;pause.style.display='none';
   for(const child of saved)child.visible=true;saved=[];
   if(ambient)ambient.muted=muted;
   delete document.body.dataset.nativeStory;delete document.body.dataset.vayeshevShow;
@@ -68,11 +83,12 @@ export function playback(world){
  narration.onended=()=>{if(audio===narration)advance()};
  function advance(){
   if(!owner)return;
-  const id=owner.id,index=world.currentAliyahIndex;
+  const id=owner.id,index=world.currentAliyahIndex??0,instinct=owner.instinct===true;
   stop();
-  if(id<10||id>15||index>=6||world.viewMode!=='stage'||world.currentParsha.id!==id)return;
+  if(index>=6||world.viewMode!=='stage'||world.currentParsha.id!==id||
+     (instinct?!available(id,index+1):(id<10||id>15)))return;
   world.moveToAliyah(index+1);
-  next={id,index:index+1,deadline:performance.now()+20000};
+  next={id,index:index+1,instinct,deadline:performance.now()+20000};
   document.body.dataset.nativeStory=String(id);
  };
 
@@ -97,22 +113,28 @@ export function playback(world){
    if(owner&&(world.viewMode!=='stage'||world.currentParsha.id!==owner.id||world.flightActive||owner.eligible?.()===false))stop();
   },
   ready(story){offered=story},
-  owns(id){return owner?.id===id},
+  owns(id){return owner?.id===id&&!owner.instinct},
   stop,
   endFrame(){
-   if(next&&offered?.id===next.id&&!world.flightActive){
-    stop();
-    start();
+   if(next&&(next.instinct?recording()?.id:offered?.id)===next.id&&!world.flightActive){
+    const useRecording=next.instinct;stop();
+    start(useRecording);
    }
    const visible=!!offered&&!owner&&!next;
    const label=visible&&offered.id>=10&&offered.id<=15
     ? (world.currentAliyahIndex ? '▶ Play from Aliyah '+(world.currentAliyahIndex+1) : '▶ Play parsha')
     : offered?.label;
    for(const b of buttons){b.hidden=!visible;if(visible&&b.textContent!==label)b.textContent=label}
-   const columns=visible?'minmax(0,1fr) auto auto':'';
+   const listenAvailable=!owner&&!next&&world.viewMode==='stage'&&!world.flightActive&&!!available(world.currentParsha.id,world.currentAliyahIndex??0);
+   for(const b of listenButtons){b.hidden=!listenAvailable;
+    if(listenAvailable){const label=listenText(document.documentElement.lang,(world.currentAliyahIndex??0)+1);if(b.textContent!==label)b.textContent=label;}
+   }
+   const listenColumn=visible&&listenAvailable?'1 / -1':'';
+   if(listenButtons[1].style.gridColumn!==listenColumn)listenButtons[1].style.gridColumn=listenColumn;
+   const columns=(visible||listenAvailable)?'minmax(0,1fr) auto auto':'';
    if(phone.style.gridTemplateColumns!==columns)phone.style.gridTemplateColumns=columns;
    if(owner&&audio===silent&&audio.currentTime>=owner.duration)advance();
-   if(owner)owner.paint(audio.currentTime,performance.now(),reduced.matches||audio.paused);
+   if(owner)owner.paint?.(audio.currentTime,performance.now(),reduced.matches||audio.paused);
   }
  };
 }

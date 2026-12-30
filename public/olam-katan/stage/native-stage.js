@@ -1,4 +1,4 @@
-import {playback} from './playback.js';
+import {playback} from './playback.js?v=instinct-en1';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;
@@ -85,16 +85,20 @@ export function leaveStage(world,done) {
 }
 
 import {installed} from './installed.js';
+import {createIslandLabel} from './stage-label.js';
 
 export function connectStage(world) {
   const player=playback(world);
+  const islandLabel=createIslandLabel(world);
   const entries=new Map([
     [9,{label:'Vayeshev',load:()=>import('./vayeshev.js')}],
     [10,{label:'Miketz',load:()=>import('./miketz-local/adapter.js')}],
     [11,{label:'Vayigash',load:()=>import('./vayigash-local/adapter.js')}],
     [12,{label:'Vayechi',load:()=>import('./vayechi-local/adapter.js')}],
   ]);
-  for(const [id,label] of [[13,'Shemot'],[14,'Vaera'],[15,'Bo']]){
+  entries.set(13,{label:'Shemot',load:()=>import('./shemot-island.js')});
+  entries.set(16,{label:'Beshalach',load:()=>import('./beshalach-island.js')});
+  for(const [id,label] of [[14,'Vaera'],[15,'Bo']]){
     entries.set(id,{label,load:async()=>{
       const {prepare}=await import('./exodus/adapter.js');
       return {prepare:(world,player)=>prepare(world,player,id)};
@@ -109,7 +113,7 @@ export function connectStage(world) {
   }
   let previous='';
   return {
-    detach(){player.stop();for(const entry of entries.values())entry.story?.detach()},
+    detach(){islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
     frame(){
       const id=world.currentParsha.id, key=world.viewMode+':'+id;
       if(key!==previous){
@@ -121,6 +125,7 @@ export function connectStage(world) {
       player.beginFrame();
       for(const entry of entries.values())entry.story?.frame();
       player.endFrame();
+      islandLabel.frame();
     }
   }
 }
