@@ -1,5 +1,5 @@
 import {playback} from './playback.js?v=listen-exit1';
-import {createStageWheel} from './island-travel.js?v=inside1';
+import {createStageWheel} from './island-travel.js?v=inside2';
 import {createNativeMinis} from './native-miniatures.js?v=inside1';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.

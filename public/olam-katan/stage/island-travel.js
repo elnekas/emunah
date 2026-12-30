@@ -7,6 +7,34 @@ export function stationPose(id,phase,w,h,yaw,pitch){const d=wrap((id-phase)*STEP
 // radius, lateral spacing, vertical extent always come from the actual grid cell; uniformly scaling meshes preserves their silhouette. No ring camera/snapshot reset.
 export function createStageWheel(world){const G=world.stageGroup.constructor,back=new G();back.name='NativeStageWheel';back.visible=false;world.scene.add(back);const slots=world.cosmosNodes.map(n=>{const marker=new G();back.add(marker);return {n,marker,source:null,copy:null};});let phase=null,active=false,tx=null,origins=new Map();function save(o){if(!origins.has(o))origins.set(o,[o.position.clone(),o.scale.clone(),o.rotation.y]);}function reset(){for(const [o,[p,s,ry]] of origins){o.position.copy(p);o.scale.copy(s);o.rotation.y=ry;}origins.clear();back.visible=false;active=false;}function sizes(){const cam=world.camera,f=world.stageSafeFraction??{x:1,y:1};return {w:Math.max(.5,(cam.right-cam.left)*f.x/Math.max(.01,cam.zoom)),h:Math.max(.5,(cam.top-cam.bottom)*f.y/Math.max(.01,cam.zoom))};} const fallback=n=>{const cs=n.island.children,b=cs[0];return !b||b.visible?b:cs.slice(1).find(c=>c.visible&&c.isGroup)||b;};function updateShape(slot){const native=world.nativeMiniatures?.get(slot.n.parsha.id),original=native??fallback(slot.n);if(!original||slot.source===original)return;if(slot.copy){slot.marker.remove(slot.copy);if(!slot.shared){slot.copy.geometry.dispose();slot.copy.material.dispose();}}const meta={type:'neighborParsha',dir:'station',parshaId:slot.n.parsha.id,name:slot.n.parsha.name,hebrew:slot.n.parsha.hebrew};const copy=native?native.clone(true):bakeDistant(original,meta);if(native)copy.traverse(o=>{o.userData={...meta};if(o.isMesh){o.castShadow=false;o.receiveShadow=false;}});slot.shared=!!native;slot.source=original;slot.copy=copy;slot.marker.add(copy);}
 function frame(){if(world.viewMode!=='stage'||document.body.hasAttribute('data-native-story')){if(active)reset();return;} const center=world.currentParsha.id,focus=phase??center,near=new Map(world.neighborStages.map(e=>[e.parsha.id,e])),g=world.stageGroup,{w,h}=sizes(),yaw=world.orbitAngle,pitch=world.orbitElevation,p=stationPose(center,focus,w,h,yaw,pitch);active=true;back.visible=true;save(g);g.position.set(p.x,p.y,p.z);g.scale.setScalar(p.scale);g.rotation.y=-wrap((center-focus)*STEP);const ca=Math.cos(g.rotation.y),sa=Math.sin(g.rotation.y);for(const slot of slots){const id=slot.n.parsha.id,entry=near.get(id);slot.marker.visible=id!==center&&!entry;if(id===center)continue;const t=stationPose(id,focus,w,h,yaw,pitch);if(entry){const n=entry.group;save(n);const dx=t.x-p.x,dz=t.z-p.z;n.position.set((ca*dx-sa*dz)/p.scale,(t.y-p.y)/p.scale,(sa*dx+ca*dz)/p.scale);n.rotation.y=-wrap((id-focus)*STEP)-g.rotation.y;n.scale.setScalar(t.scale/p.scale);}else{updateShape(slot);slot.marker.position.set(t.x,t.y,t.z);slot.marker.scale.setScalar(t.scale);slot.marker.rotation.y=-wrap((id-focus)*STEP);}} back.updateMatrixWorld(true);g.updateMatrixWorld(true);}
-function cancel(){if(tx){cancelAnimationFrame(tx.raf);tx.cover.remove();tx=null;world.flightActive=false;}phase=null;reset();}
+function cancel(){if(tx){cancelAnimationFrame(tx.raf);tx=null;world.flightActive=false;}phase=null;reset();}
 function pick(){return !active||world.flightActive?null:back;}
-function travel(id,done){const from=world.currentParsha.id;if(!Number.isInteger(id)||id<1||id>54||world.flightActive)return false;if(id===from||world.viewMode!=='stage'||matchMedia('(prefers-reduced-motion: reduce)').matches){reset();done();frame();return true;}const delta=wrap((id-from)*STEP)/STEP, duration=620+Math.min(950,Math.abs(delta)*46);world.flightActive=true;let warm=true;const pending=world.vayeshevStage?.prewarm?.(id);if(pending?.then){warm=false;Promise.resolve(pending).then(()=>{warm=true},()=>{warm=true});}const el=document.createElement('div');el.setAttribute('aria-hidden','true');el.style.cssText='position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;background:radial-gradient(ellipse 38% 43% at 50% 57%,#6b839c 0%,#465d79 45%,rgba(70,93,121,.9) 58%,transparent 100%)';world.container.append(el);const run=tx={cover:el,raf:0};const tick=(second,start)=>{const next=now=>{try{if(tx!==run)return;if(world.viewMode!=='stage'){cancel();return;}const t=Math.max(0,Math.min(1,(now-start)/(duration/2))),u=(second?1+t:t)/2;phase=from+delta*ease(u);frame();el.style.opacity=String(second?1-ease(Math.min(1,t/.34)):ease(Math.max(0,(t-.66)/.34)));if(t<1){run.raf=requestAnimationFrame(next);return;}if(second){el.remove();tx=null;phase=null;world.flightActive=false;frame();return;}el.style.opacity='1';const deadline=now+1800;function commitWhenReady(stamp){try{if(tx!==run||world.viewMode!=='stage'){cancel();return;}if(!warm&&stamp<deadline){run.raf=requestAnimationFrame(commitWhenReady);return;}reset();done();world.vayeshevStage?.frame();frame();run.raf=requestAnimationFrame(s=>tick(true,s));}catch(err){cancel();throw err;}}run.raf=requestAnimationFrame(commitWhenReady);}catch(err){cancel();throw err;}};run.raf=requestAnimationFrame(next);};tick(false,performance.now());return true;}return {frame,travel,pick,reset,cancel};}
+function travel(id,done){const from=world.currentParsha.id;if(!Number.isInteger(id)||id<1||id>54||world.flightActive)return false;if(id===from||world.viewMode!=='stage'||matchMedia('(prefers-reduced-motion: reduce)').matches){reset();done();frame();return true;}const delta=wrap((id-from)*STEP)/STEP, duration=620+Math.min(950,Math.abs(delta)*46);
+ // Move the existing islands in the existing scene, not behind a screen-space
+ // cover. A single clock means a cold load cannot freeze the wheel halfway.
+ world.flightActive=true;
+ const run=tx={raf:0};let committed=false,warm=true;
+ const start=performance.now();
+ try{
+   const pending=world.vayeshevStage?.prewarm?.(id);
+   if(pending?.then){warm=false;Promise.resolve(pending).then(()=>{warm=true},()=>{warm=true});}
+   function step(now){
+     if(tx!==run)return;
+     try{
+       if(world.viewMode!=='stage'){cancel();return;}
+       const t=Math.max(0,Math.min(1,(now-start)/duration));
+       phase=from+delta*ease(t);
+       // Keep the real destination miniature on screen if its full model is
+       // cold. At arrival loadParsha synchronously installs a visible stage
+       // even on network failure; the authored adapter replaces it when ready.
+       if(!committed&&((t>=.5&&warm)||t===1)){
+         committed=true;reset();done();world.vayeshevStage?.frame();
+       }
+       frame();
+       if(t<1){run.raf=requestAnimationFrame(step);return;}
+       tx=null;phase=null;world.flightActive=false;frame();
+     }catch(error){cancel();throw error;}
+   }
+   run.raf=requestAnimationFrame(step);
+ }catch(error){cancel();throw error;}
+ return true;}return {frame,travel,pick,reset,cancel};}
