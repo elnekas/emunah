@@ -1,3 +1,5 @@
+import { correctA10Article } from '../data/a10-source-correction.js';
+
 const isRemoteMarkdown = (value) => /^https?:\/\//i.test(value || '');
 
 async function fetchMarkdown(value) {
@@ -17,8 +19,8 @@ export async function hydrateLessonArticles(lesson) {
 
   return {
     ...lesson,
-    article_markdown_en: en.status === 'fulfilled' ? en.value : null,
-    article_markdown_es: es.status === 'fulfilled' ? es.value : null,
+    article_markdown_en: en.status === 'fulfilled' ? correctA10Article(lesson.lesson_key, 'en', en.value) : null,
+    article_markdown_es: es.status === 'fulfilled' ? correctA10Article(lesson.lesson_key, 'es', es.value) : null,
     article_error_en: en.status === 'rejected',
     article_error_es: es.status === 'rejected',
   };
