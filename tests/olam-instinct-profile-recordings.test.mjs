@@ -38,3 +38,20 @@ test('Stopping or releasing an old audio channel cannot cancel the next owner',(
  old();const newest=claimAudio(()=>log.push('stop-newest'));next();newest();
  assert.deepEqual(log,['stop-old','stop-next']);
 });
+
+import {_a as adamCast} from '../public/olam-katan/runtime/part-6WPW2R7B.js';
+test('all actual 54-parsha Adam profile labels resolve to the correct recording without fuzzy matches',()=>{
+ const unique=new Map();for(let p=1;p<=54;p++)for(const a of adamCast(p))unique.set(a.archetypeId+'|'+a.id+'|'+a.name,a);assert.equal(unique.size,18);
+ for(const a of unique.values()){
+  const actual=ids({archetype:a.archetypeId,char:a.name});const g=archetypes.find(g=>g.id===a.archetypeId);
+  const shared=['Adam & Chavah','Avraham & Sarah','Yitzchak & Rivkah','Rachel & Leah'];const expected=a.archetypeId==='mishkan-vessels'?[]:shared.includes(a.name)?g.members.map(m=>m.id):[a.id];assert.deepEqual(actual,expected,a.name);
+ }
+ assert.deepEqual(ids({archetype:'yaakov-esav',char:'Yosef (Yesod)'}),[]);
+ assert.deepEqual(ids({archetype:'yosef',char:'Yosef (unknown)'}),[]);
+});
+test('profile recording controls bootstrap before Atlas and are independent of chat attachment',()=>{
+ const root=new URL('../public/olam-katan/',import.meta.url),script=readFileSync(new URL('runtime/profile-recordings.js',root),'utf8'),open=readFileSync(new URL('runtime/open.js',root),'utf8'),chat=readFileSync(new URL('runtime/character-insights.js',root),'utf8');
+ assert.match(open,/attachProfileRecordings.*profiles2/);assert(!chat.includes("import('./profile-recordings.js')"));assert(!script.includes("const selector='.ok-inline-chat-panel > ok-dialogue'"));
+ for(const id of ['inspector-adam-view','inspector-archetype-view','atlas-reader','ok:character-entered','ok:selection'])assert(script.includes(id),id);
+ assert.match(script,/playsinline/);assert.match(script,/visibilitychange/);assert.match(script,/claimAudio/);assert.match(script,/this\.wasMuted/);
+});

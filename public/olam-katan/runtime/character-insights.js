@@ -25,7 +25,10 @@ export function showCharacter(key, name = '', reader = null) {
     chat.className = 'ok-inline-chat-surface';
     chat.setAttribute('role', 'region');
     panel.append(chat);
-    host.prepend(panel);
+    if (reader) {
+      const anchor = host.querySelector(':scope > ok-profile-recordings') || host.querySelector(':scope > header');
+      if (anchor) anchor.after(panel); else host.append(panel);
+    } else host.append(panel);
   }
   const chat = panel.querySelector('ok-dialogue');
   const params = new URLSearchParams({inline:'1', mode:'character', lang:document.documentElement.lang, char:kind === 'actor' ? id : name});
@@ -73,6 +76,3 @@ new MutationObserver(() => {
   if (!scheduled && focus && !focus.reader) schedule(focus);
 }).observe(document.documentElement, {attributeFilter:['lang']});
 
-// Optional progressive enhancement. A failed media index or browser media stack
-// must never disable the ordinary chat or character selection.
-import('./profile-recordings.js').then(m => m.attachProfileRecordings()).catch(() => {});
