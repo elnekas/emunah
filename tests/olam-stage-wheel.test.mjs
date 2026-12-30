@@ -30,3 +30,12 @@ test('station positions keep circular ordering and fit the contracted safe view'
  assert(Math.abs(x)<=.445*width+1e-9);assert(y>=-1e-9&&y<=.50*height+1e-9);assert(p.scale>0&&p.scale<=1);}
  }
 });
+
+
+test('native route rejects queued clicks and restores selectors during a carousel move',()=>{
+ const s=readFileSync('public/olam-katan/runtime/part-4MVUQFOT.js','utf8');
+ assert.match(s,/raycastInteractive\(\)\{if\(this\.viewMode==='stage'&&this\.flightActive\)return null/);
+ assert.match(s,/moveToAliyah\(e\)\{if\(this\.flightActive\)\{this\.callbacks\.onAliyahSelect\?\.\(this\.currentAliyahIndex\);return;/);
+ assert.match(s,/function ze\(a,e=0\)\{if\(!NativeStage\.fromStage[\s\S]{0,200}\)\)_o\(ne\(V\),q\)/);
+ assert.doesNotMatch(s,/z\.leapToNeighborParsha\(/);
+});

@@ -1,5 +1,5 @@
 import {playback} from './playback.js?v=listen-exit1';
-import {createStageWheel} from './island-travel.js?v=wheel1';
+import {createStageWheel} from './island-travel.js?v=wheel2';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;
@@ -85,14 +85,16 @@ export function connectStage(world) {
   }
   for(const id of entries.keys())if(id!==9&&!installed.includes(id))entries.delete(id);
   function load(entry){
-    if(entry.loading || entry.story)return;
+    if(entry.story)return Promise.resolve(entry.story);
+    if(entry.loading)return entry.pending;
     entry.loading=true;
-    entry.load().then(m=>m.prepare(world,player)).then(story=>{entry.story=story})
-      .catch(error=>{console.warn(entry.label+' media unavailable',error);entry.loading=false});
+    entry.pending=entry.load().then(m=>m.prepare(world,player)).then(story=>{entry.story=story;return story})
+      .catch(error=>{console.warn(entry.label+' media unavailable',error);entry.loading=false;return null});
+    return entry.pending;
   }
   let previous='';
   return {
-    prewarm(id){const e=entries.get(id);if(e)load(e);},
+    prewarm(id){const e=entries.get(id);if(e)return load(e);},
     detach(){wheel.reset();islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
     frame(){
       const id=world.currentParsha.id, key=world.viewMode+':'+id;
