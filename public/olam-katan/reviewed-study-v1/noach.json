@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "noach-ddbd1818131ec785401536",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 5:29:1",
+      "ref": "Rashi on Genesis 5:29:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.5.29.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "זה ינחמנו. יָנַח מִמֶּנּוּ אֶת עִצְּבוֹן יָדֵינוּ. עַד שֶׁלֹּא בָא נֹחַ לֹא הָיָה לָהֶם כְּלֵי מַחֲרֵשָׁה וְהוּא הֵכִין לָהֶם וְהָיְתָה הָאָרֶץ מוֹצִיאָה קוֹצִים וְדַרְדַּרִים כְּשֶׁזּוֹרְעִים חִטִּים, מִקִּלְלָתוֹ שֶׁל אָדָם הָרִאשׁוֹן, וּבִימֵי נֹחַ נָחָה, וְזֶהוּ יְנַחֲמֵנוּ, וְאִם לֹא תְפָרְשֵׁהוּ כָּךְ אֵין טַעַם הַלָּשׁוֹן נוֹפֵל עַל הַשֵּׁם וְאַתָּה צָרִיךְ לִקְרוֹת שְׁמוֹ מְנַחֵם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-fa9e867cf32fa38a0e79",
+        "textSha256": "15034521a4d6e486c32c853ca0dc31355485035a45e24495b3799b05be33ba63",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        1
+      ],
+      "episodeKey": "genesis-5-29",
+      "verseRef": "Genesis 5:29",
+      "earliestVerseRef": "Genesis 5:29",
+      "reviewedClaim": "Rashi hears rest from the toil of the soil in Lemech's naming words. He relates this to tools for plowing and to the land giving relief from thorns in Noach's days.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Lemech is naming the child; Noach does not speak. The plowing tools belong to Rashi's interpretation, not the explicit Torah wording or a newborn's memory.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-577ba14ef84367b32f44db",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 5:29:1",
+      "ref": "Sforno on Genesis 5:29:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.5.29.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "זֶה יְנַחֲמֵנוּ. הִתְפַּלֵּל שֶׁזֶּה יְנַחֲמֵנוּ בְּהַמְצִיאוֹ מְנוּחָה מִמַּעֲשֵׂיהֶם, כִּי מִלַּת נֹחַ תּוֹרֶה מְנוּחָה, כְּמוֹ \"וְנוֹחַ מֵאוֹיְבֵיהֶם\" (אסתר ט:טז).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-a4e2ac7ef82ef071d46f",
+        "textSha256": "1316728ca74a6b555323d6efe6f572b95bc0c16e55808c47f4eb8bdb7d5fdb4f",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        1
+      ],
+      "episodeKey": "genesis-5-29",
+      "verseRef": "Genesis 5:29",
+      "earliestVerseRef": "Genesis 5:29",
+      "reviewedClaim": "Sforno reads Lemech's words as a prayer that the child will bring rest from their labors; he connects the name Noach to rest.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The father prays. Do not turn the prayer into a prediction spoken by Noach, or import Rashi's plowing tools into Sforno's reading.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-048f1148f2e3fea483d46f",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Ramban on Genesis 6:8:1",
+      "ref": "Ramban on Genesis 6:8:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.6.8.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְטַעַם וְנֹחַ מָצָא חֵן בְּעֵינֵי ה' שֶׁהָיוּ כָּל מַעֲשָׂיו לְפָנָיו נָאִים וּנְעִימִים. וְכֵן \"כִּי מָצָאתָ חֵן בְּעֵינַי וָאֵדָעֲךָ בְּשֵׁם\" (שמות לג יז), כְּדֶרֶךְ \"וַיִּתֵּן חִנּוֹ בְּעֵינֵי שַׂר בֵּית הַסֹּהַר\" (בראשית ל\"ט:כ\"א), \"וַתְּהִי אֶסְתֵּר נֹשֵׂאת חֵן בְּעֵינֵי כָּל רֹאֶיהָ\" (אסתר ב טו). וְהִזְכִּיר זֶה כְּנֶגֶד מַה שֶׁאָמַר בְּדוֹרוֹ שֶׁהָיוּ כָּל מַעֲשֵׂיהֶם לְעִצָּבוֹן לְפָנָיו יִתְבָּרַךְ, וְאָמַר בּוֹ שֶׁהָיָה לְחֵן בְּעֵינָיו, וְאַחַר כֵּן סִפֵּר מַדּוּעַ הָיָה טוֹב לִפְנֵי הָאֱלֹהִים, כִּי הָיָה צַדִּיק תָּמִים:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "authorId": "ramban",
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-0.json",
+        "sha256": "f26c5466fedd71b47db3fb1aa911890db59d98f4d38e8afdc0f2ae579d4c6089",
+        "id": "work-24cd7385fa8a2d9ce87b",
+        "textSha256": "20174e3b925df01a341ea4ac00236e9a99ad5f9e07f694a8a14388f1bba0b020",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        1
+      ],
+      "episodeKey": "genesis-6-8",
+      "verseRef": "Genesis 6:8",
+      "earliestVerseRef": "Genesis 6:8",
+      "reviewedClaim": "Ramban contrasts Noach's actions, which found favor in Hashem's eyes, with those of his generation. He reads the following description of Noach's righteousness as explaining that favor.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The narrator describes favor; Noach does not claim to know Hashem's appraisal. Ramban is explaining favor for Noach, not assessing the separate question of merit for his family's rescue.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-b1376f361232c5f77203cc",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 6:8:1",
+      "ref": "Sforno on Genesis 6:8:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.6.8.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְנֹחַ מָצָא חֵן. לְהַצִּיל גַּם בָּנָיו וּבְנוֹתָיו לֹא מִפְּנֵי שֶׁהָיָה רָאוּי לְכָךְ, אֲבָל עַל צַד חֲנִינָה זִכָּהוּ הָאֵל יִתְבָּרַךְ לָזֶה, כְּאָמְרוֹ: \"וּשְׁלֹשֶׁת הָאֲנָשִׁים הָאֵלֶּה בְּתוֹכָהּ נֹחַ דָּנִיֵּאל וְאִיּוֹב חַי ה' אִם בָּנִים וְאִם בָּנוֹת יַצִּילוּ הֵמָּה לְבַדָּם יִנָּצֵלוּ\" (יחזקאל יד:יד). וְזֶה כִּי לֹא לִמְּדוּ אֶת דּוֹרָם לָדַעַת אֶת ה' כְּאַבְרָהָם מֹשֶׁה וּשְׁמוּאֵל וְזוּלָתָם, כְּאָמְרָם זִכְרוֹנָם לִבְרָכָה: \"עֵילָם וְהֵם דָּנִיֵּאל וַחֲבֵרָיו זָכְתָה לִלְמוֹד וְלֹא זָכְתָה לְלַמֵּד\" (פסחים פז:). וְכֵן נֹחַ, אַף עַל פִּי שֶׁהוֹכִיחַ עַל הַמַּעֲשִׂים הַמְקֻלְקָלִים עִנְיַן הַמְּדִינוֹת, לֹא הוֹרָה אוֹתָם לָדַעַת הָאֵל יִתְבָּרַךְ וְלָלֶכֶת בִּדְרָכָיו, אַף עַל פִּי שֶׁהוּא הָיָה צַדִּיק תָּמִים בָּעִיּוּן וּבַמַּעֲשֶׂה. כִּי אָמְנָם צַדִּיק הַמַּשְׁלִים עַצְמוֹ בִּלְבַד הוּא רָאוּי שֶׁיִּמָּלֵט עַצְמוֹ בִּלְבַד, אֲבָל הַמַּשְׁלִים גַּם אֶת זוּלָתוֹ הוּא רָאוּי שֶׁיִּמָּלֵט גַּם אֶת זוּלָתוֹ, כִּי בָּזֶה יֵשׁ תִּקְוָה שֶׁיַּחֲזִירֵם בִּתְשׁוּבָה, כְּאָמְרָם זִכְרוֹנָם לִבְרָכָה (ברכות יט.): \"אִם רָאִיתָ תַּלְמִיד חָכָם שֶׁסָּרַח בַּיּוֹם אַל תְּהַרְהֵר אַחֲרָיו בַּלַּיְלָה, שֶׁוַּדַּאי עָשָׂה תְּשׁוּבָה\". חסלת פרשת בראשית.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-8c4562322f251bb84184",
+        "textSha256": "415fd65dfd2bfdf29fa4ae72021f30ed961c3c6c28511654b3d048a5db795d22",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        1
+      ],
+      "episodeKey": "genesis-6-8",
+      "verseRef": "Genesis 6:8",
+      "earliestVerseRef": "Genesis 6:8",
+      "reviewedClaim": "Sforno calls the rescue of Noach's children a gift of favor beyond Noach's own merit. He distinguishes rebuking conduct that harmed society from teaching the generation to know Hashem and follow His ways.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. A commentator's judgment about the reach of Noach's influence, not his confession or a claim that he never rebuked anyone. The family's coming rescue must not enter an earlier scene.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-b2857294b17886b9a48c1b",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 6:14:1",
+      "ref": "Rashi on Genesis 6:14:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.6.14.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "עשה לך תבת. הַרְבֵּה רֶוַח וְהַצָּלָה לְפָנָיו, וְלָמָּה הִטְרִיחוֹ בְּבִנְיָן זֶה? כְּדֵי שֶׁיִּרְאוּהוּ אַנְשֵׁי דוֹר הַמַּבּוּל עוֹסֵק בָּהּ ק\"כ שָׁנָה, וְשׁוֹאֲלִין אוֹתוֹ מַה זֹּאת לְךָ, וְהוּא אוֹמֵר לָהֶם עָתִיד הַקָּבָּ\"ה לְהָבִיא מַבּוּל לָעוֹלָם, אוּלַי יָשׁוּבוּ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-17d742447ee826cfec06",
+        "textSha256": "dfc60cc1d18ba3557b231f6a1e5ec21b488e7f691cf77068f7c8d75d94766d00",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-6-14",
+      "verseRef": "Genesis 6:14",
+      "earliestVerseRef": "Genesis 6:14",
+      "reviewedClaim": "For Rashi, the prolonged, visible building of the ark let people ask Noach what he was doing and hear the warning, in the hope that they might return.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Rashi specifies 120 years in this gloss. Do not turn his account of anticipated questions into lines of recorded dialogue or an eyewitness recollection.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-1c2d0faf26105d1c5ccf05",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 6:16:1",
+      "ref": "Rashi on Genesis 6:16:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.6.16.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "צהר. יֵ\"אֹ חַלּוֹן וְיֵ\"אֹ אֶבֶן טוֹבָה הַמְּאִירָה לָהֶם (ב\"ר שם):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-53adeccbed6df6cb5f89",
+        "textSha256": "1168a1c5e467605986e485b24ad87eada0f4a6e017befd1bdb0f2e1aebc9e121",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-6-16",
+      "verseRef": "Genesis 6:16",
+      "earliestVerseRef": "Genesis 6:16",
+      "reviewedClaim": "Rashi preserves two readings of tzohar: some say a window; others say a precious stone that gave light.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Do not choose between the readings, claim there were two fixtures, or turn either reading into Noach's remembered description. The ark is an object, not a speaker.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-e01796a92687a8f983c89e",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 6:22:1",
+      "ref": "Rashi on Genesis 6:22:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.6.22.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעש נח. זֶה בִּנְיַן הַתֵּבָה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-74de9f8a341dad6d2ea5",
+        "textSha256": "60ec877c1e8bc84527ad1b110861e0991b2cbfac4dbf5ac066b460a288f2eb18",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-6-22",
+      "verseRef": "Genesis 6:22",
+      "earliestVerseRef": "Genesis 6:22",
+      "reviewedClaim": "Rashi identifies the action summarized by “Noach did” here as building the ark.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Do not borrow entering the ark from his gloss at 7:5 or the gathering of food from Ramban's gloss at 6:22.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 6:22",
+        "end": "Genesis 6:22"
+      }
+    },
+    {
+      "id": "noach-eb105d804a082df9b816aa",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Ramban on Genesis 6:22:1",
+      "ref": "Ramban on Genesis 6:22:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.6.22.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים שֶׁעָשָׂה אֶת הַתֵּבָה וְאָסַף הַמַּאֲכָל, וְדֶרֶךְ הַכָּתוּב לֵאמֹר \"וַיַּעַשׂ\" וְ\"כֵן עָשָׂה\" לְבָאֵר כִּי לֹא הִפִּיל דָּבָר מִכָּל אֲשֶׁר צֻוָּה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "authorId": "ramban",
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-0.json",
+        "sha256": "f26c5466fedd71b47db3fb1aa911890db59d98f4d38e8afdc0f2ae579d4c6089",
+        "id": "work-50ff41a450c7845de1c7",
+        "textSha256": "d7175490726f45593de03f72fddaae8b53ca904d1d35ff702c0b1370e71fb444",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-6-22",
+      "verseRef": "Genesis 6:22",
+      "earliestVerseRef": "Genesis 6:22",
+      "reviewedClaim": "Ramban includes both making the ark and gathering food. He reads the repeated assurance of compliance as saying nothing commanded was omitted.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is Ramban's specification of the verse, not Rashi's gloss or extra dialogue by Noach.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 6:22",
+        "end": "Genesis 6:22"
+      }
+    },
+    {
+      "id": "noach-204e899174bd31f288a51b",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 7:5:1",
+      "ref": "Rashi on Genesis 7:5:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.7.5.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעש נח. זֶה בִיאָתוֹ לַתֵּבָה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-d62f8c28a7f5cf7c0fd1",
+        "textSha256": "1bd59a2dba68bfe73437d993f040b6bbdf7aa7a7cd99596f06cb9e102c97434b",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-7-5",
+      "verseRef": "Genesis 7:5",
+      "earliestVerseRef": "Genesis 7:5",
+      "reviewedClaim": "Here Rashi identifies the action summarized by “Noach did” as entering the ark.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is the gloss to 7:5, not the similar words at 6:22. Do not move the entry scene back to the building command.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 7:5",
+        "end": "Genesis 7:5"
+      }
+    },
+    {
+      "id": "noach-4345cce749fb955c05c987",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 8:7:1",
+      "ref": "Sforno on Genesis 8:7:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.8.7.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיְשַׁלַּח אֶת הָעוֹרֵב. לִרְאוֹת אִם יָבֵשׁ הָאֲוִיר אַחַר שֶׁנִּרְאוּ רָאשֵׁי הֶהָרִים, בְּאֹפֶן שֶׁיּוּכַל הָעוֹרֵב לְסָבְלוֹ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-c3b5b4ce83a4a7c51332",
+        "textSha256": "deef8f0519cefa10c04d43cb3c3e6a09bb28839722ec6335812d43e9088c99ee",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-7",
+      "verseRef": "Genesis 8:7",
+      "earliestVerseRef": "Genesis 8:7",
+      "reviewedClaim": "Sforno understands sending the raven as a test: after the mountaintops appeared, was the air dry enough for the raven to bear it?",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Sforno infers a purpose. Do not assign it to Noach as a personal memory or use the result as an empirical claim about birds.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-e54775e75ba1da460a3071",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 8:7:2",
+      "ref": "Rashi on Genesis 8:7:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.8.7.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "עד יבשת המים. פְּשׁוּטוֹ כְּמַשְׁמָעוֹ. אֲבָל מִדְרַשׁ אַגָּדָה מוּכָן הָיָה הָעוֹרֵב לִשְׁלִיחוּת אַחֶרֶת בַּעֲצִירַת גְּשָׁמִים בִּימֵי אֵלִיָּהוּ, שֶׁנֶּאֱמַר וְהָעֹרְבִים מְבִאִים לוֹ לֶחֶם וּבָשָׂר (מ\"א י\"ז):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-e39910ab945502623d57",
+        "textSha256": "e18b8bf039bf9e30fbef4eff9462a1be36fac363131f06f353bda0eab1ebf214",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-7",
+      "verseRef": "Genesis 8:7",
+      "earliestVerseRef": "Genesis 8:7",
+      "reviewedClaim": "Rashi leaves “until the waters dried” in its ordinary sense, then gives a separate aggadic reading that connects the raven with the ravens who later brought food to Eliyahu.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The later mission is aggadah, not part of what Noach saw or could know. Keep it separate from Sforno's reading about the air.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-26b7f669cf2e081063c9e6",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 8:8:2",
+      "ref": "Rashi on Genesis 8:8:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.8.8.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וישלח. אֵין זֶה לְשׁוֹן שְׁלִיחוּת אֶלָּא לְשׁוֹן שִׁלּוּח, שִׁלְּחָהּ לָלֶכֶת לְדַרְכָּה, וּבְזוֹ יִרְאֶה אִם קַלּוּ הַמַּיִם, שֶׁאִם תִּמְצָא מָנוֹחַ לֹא תָשׁוּב אֵלָיו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-8b267d7b6aaf6d6d7b4c",
+        "textSha256": "bdb8329e2c72b18d4243671d393ff78d7e8a9486af7bc75165ecaad3c55031c3",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-8",
+      "verseRef": "Genesis 8:8",
+      "earliestVerseRef": "Genesis 8:8",
+      "reviewedClaim": "Rashi distinguishes releasing the dove to go its way from sending it on an assigned mission: whether it returned would indicate whether the waters had lessened.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is Rashi's reading of the verb. Do not give the dove spoken instructions, smuggle in its later olive leaf, or attribute a general theory about messengers to Rashi.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 8:8",
+        "end": "Genesis 8:8"
+      }
+    },
+    {
+      "id": "noach-beda038991dfbad5ddf3f7",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 8:9:1",
+      "ref": "Sforno on Genesis 8:9:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.8.9.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "כִּי מַיִם עַל פְּנֵי כָל הָאָרֶץ. גַּם בְּרָאשֵׁי הֶהָרִים הַנִּרְאִים הָיָה לַחוּת רַב, בְּאֹפֶן שֶׁגַּם שָׁם לֹא מָצְאָה מָנוֹחַ לְכַף רַגְלָהּ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-5d9a6ad7b5f8e414b45c",
+        "textSha256": "cc50912da481943c9f4103cd4c97b872a45a3c0a9b912c531c50681fde92d52d",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-9",
+      "verseRef": "Genesis 8:9",
+      "earliestVerseRef": "Genesis 8:9",
+      "reviewedClaim": "Sforno says that even the mountaintops already visible were still too damp to give the dove a resting place.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Sforno's explanation of the failure to rest is moisture, not Ramban's account of preferred places to perch.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 8:9",
+        "end": "Genesis 8:9"
+      }
+    },
+    {
+      "id": "noach-6e8014bb32a1bf2bedf16b",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Ramban on Genesis 8:9:1",
+      "ref": "Ramban on Genesis 8:9:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.8.9.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְלֹא מָצְאָה הַיּוֹנָה מָנוֹחַ אֵין מִנְהַג הָעוֹפוֹת לָנוּחַ בְּרָאשֵׁי הֶהָרִים הַגְּבוֹהִים עַל הָאָרֶץ וְאֵין אִילָן שָׁם, אַף כִּי בִּהְיוֹת הַמַּיִם עַל פְּנֵי כָל הָאָרֶץ, וְלָכֵן לֹא מָצְאָה הַיּוֹנָה מָנוֹחַ אֲשֶׁר יִיטַב לָהּ, וּבְעֵת הֵרָאוֹת הָאִילָנוֹת הָלְכָה לְנַפְשָׁהּ כִּי בְּדָלִיּוֹתֵיהֶם תְּקַנֵּנָּה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "authorId": "ramban",
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-0.json",
+        "sha256": "f26c5466fedd71b47db3fb1aa911890db59d98f4d38e8afdc0f2ae579d4c6089",
+        "id": "work-4ee118976099466f8a41",
+        "textSha256": "f972464d6a8e4d79367ac27992c7ba31d734b0cd99ef6ffa72a077053c962532",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-9",
+      "verseRef": "Genesis 8:9",
+      "earliestVerseRef": "Genesis 8:9",
+      "reviewedClaim": "Ramban explains that birds do not ordinarily settle on high, treeless summits: the dove needed a suitable resting place. He relates its later departure to the trees becoming visible and their branches offering nesting places.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Includes a later result; panel only. Do not replace Sforno's dampness explanation with this one or put the interpreter's inference in Noach's mouth.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-36ad4b5c1d8926cd7538f5",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Haamek Davar on Genesis 8:9:1",
+      "ref": "Haamek Davar on Genesis 8:9:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.8.9.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אל התבה. פי׳ הכתוב שלא שבה אליו ממש אלא אל התבה סמוך לתבה. והיינו משום שלא הי׳ מה בפיה להשיב כמו שהיתה מלומדת. כסבורה שלא יניח אדוניה להשיבה ריקם. ע״כ עמדה בצדי התיבה ולא שבה למקומ׳ עד וישלח ידו ויקחה אליו. חמל עליה ואחזה ביד להחימה עד שתנוח מעייפותה. ובא ללמדך שכך ראוי לנהוג עם שליח כושל שלא הביא דבר תשובה מסיבה שאינו חייב בה שמ״מ ראוי לחמול עליו כמו שמנהג לעשות עם שליח שהחזיר שליחות לבעלים [ועי׳ ב״ק קט״ז] ואח״כ אל התבה היתה בתבה כמו שהיתה קודם שליחותה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-0.json",
+        "sha256": "d8d2d616d985933e91f4d3ea47c46184a7024f6f5e5b375627f723fe02bfe133",
+        "id": "work-ed144914ca155e64629a",
+        "textSha256": "33f6a01e25bd9dc2f3a9b79aee8d9337e98281cc280980b5113f6528b1712068",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-9",
+      "verseRef": "Genesis 8:9",
+      "earliestVerseRef": "Genesis 8:9",
+      "reviewedClaim": "The Netziv reads a distinction between the dove returning to the ark and going directly to Noach. He portrays Noach warming the exhausted bird and draws a lesson in kindness to a messenger who returns empty-handed through no fault of their own.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. This is the Netziv's inference and moral analogy, not the biblical narrator reporting the bird's fears, a line spoken by Noach, or a psychological diagnosis.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-162a4e7fe6189167ba6f1e",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 8:13:2",
+      "ref": "Sforno on Genesis 8:13:2",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.8.13.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהִנֵּה חָרְבוּ פְּנֵי הָאֲדָמָה. אֲבָל לֹא יָבְשׁוּ בְּאֹפֶן שֶׁיּוּכַל לָצֵאת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-1ab78b780a1635d49eb8",
+        "textSha256": "75d6c5c4314e9b16b9d06e25fd52f4f3027ab3dca5863fba13530ae04dcd35f9",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-13",
+      "verseRef": "Genesis 8:13",
+      "earliestVerseRef": "Genesis 8:13",
+      "reviewedClaim": "Sforno distinguishes the earth's surface drying from ground dry enough to leave the ark. The latter condition has not yet been reached here.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. An explanation of the terrain at this verse, not authorization to leave or knowledge of a future command.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 8:13",
+        "end": "Genesis 8:13"
+      }
+    },
+    {
+      "id": "noach-61b407222c9acb6880e7de",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Haamek Davar on Genesis 8:14:1",
+      "ref": "Haamek Davar on Genesis 8:14:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.8.14.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "יבשה הארץ. שני שינוים לטובה א׳ שכל הארץ נשתווה. שנית שיבשה דבראשון בא׳ לחדש עוד לא הי׳ אפי׳ סביבות התבה אלא חורב על פני האדמה למראית העין אבל בעומק האדמה הי׳ עוד לח עתה יבשה לגמרי:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-0.json",
+        "sha256": "d8d2d616d985933e91f4d3ea47c46184a7024f6f5e5b375627f723fe02bfe133",
+        "id": "work-5b1ed41be62aefc14b7f",
+        "textSha256": "5e362517eb78efb020527bf3117fef3386bb919096daee56b3c11042ef633842",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-8-14",
+      "verseRef": "Genesis 8:14",
+      "earliestVerseRef": "Genesis 8:14",
+      "reviewedClaim": "The Netziv sees two changes: the rest of the land now shares the condition around the ark, and what previously only looked dry on the surface has dried through.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. The two distinctions are the Netziv's. Do not make the preceding surface observation a claim by Noach that the whole earth was then dry in depth.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 8:14",
+        "end": "Genesis 8:14"
+      }
+    },
+    {
+      "id": "noach-8cd3ccd418848502550962",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 9:13:1",
+      "ref": "Sforno on Genesis 9:13:1",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.9.13.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אֶת קַשְׁתִּי נָתַתִּי בֶּעָנָן. סִדַּרְתִּי שֶׁיִּהְיֶה בַּטֶּבַע.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-beb2207030be3e345133",
+        "textSha256": "f12784e1f088e98df9fc75aece2b9ee816f65b7bae361f358b088f4942e31f52",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-9-13",
+      "verseRef": "Genesis 9:13",
+      "earliestVerseRef": "Genesis 9:13",
+      "reviewedClaim": "Sforno explains the placing of the bow in the cloud as an arrangement in nature.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Hashem speaks in the Torah. Sforno's short gloss is not a statement by Noach and does not itself discuss a double rainbow.",
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Genesis 9:13",
+        "end": "Genesis 9:13"
+      }
+    },
+    {
+      "id": "noach-cd0c95123934e17ab28bd1",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Sforno on Genesis 9:13:2",
+      "ref": "Sforno on Genesis 9:13:2",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.9.13.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהָיְתָה לְאוֹת בְּרִית. בִּהְיוֹת הַקֶּשֶׁת כְּפוּלָה, כִּי אָמְנָם נִלְאוּ חַכְמֵי הַמֶּחְקָר לָתֵת טַעַם לְסֵדֶר צִבְעֵי הַקֶּשֶׁת הַשֵּׁנִית אֲשֶׁר הוּא עַל הֵפֶךְ סֵדֶר צִבְעֵי הַקֶּשֶׁת הָרִאשׁוֹנָה הַמֻּרְגֶּלֶת, וְהִיא תִּהְיֶה אוֹת לְצַדִּיקֵי הַדּוֹר שֶׁדּוֹרָם חַיָּב, כְּאָמְרָם (כתובות עז:): \"כְּלוּם נִרְאֲתָה הַקֶּשֶׁת בְּיָמֶיךָ?\", וְיִתְפַּלְּלוּ וְיוֹכִיחוּ וִילַמְּדוּ דַּעַת אֶת הָעָם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-b30a08afd1e9d2e4ea76",
+        "textSha256": "e2e3c24666ef0cd8fed6da864489e4303151d3d61677ceca5ae763a594e3edf6",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-9-13",
+      "verseRef": "Genesis 9:13",
+      "earliestVerseRef": "Genesis 9:13",
+      "reviewedClaim": "In a separate gloss Sforno reads a double rainbow as a sign calling the righteous of the generation to pray, rebuke and teach.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. A particular interpretive proposal, not physical evidence or a general claim that every rainbow condemns someone. Do not give Noach knowledge of later sages or silently append this to the preceding gloss.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-ebff99fbde148866aaca63",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Rashi on Genesis 9:20:2",
+      "ref": "Rashi on Genesis 9:20:2",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.9.20.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "איש האדמה. אֲדוֹנֵי הָאֲדָמָה כְּמוֹ אִישׁ נָעֳמִי (רות א'):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-0.json",
+        "sha256": "f1a21e8eec7f78f4f3d4b7e286942710e466de0a800faa5fbc40e34b30d3fa26",
+        "id": "work-dbfababf45837840abf2",
+        "textSha256": "6f9a90dee67d2d7d5fc2704a908a6516f2a362a7c95e837c55580ee4a19af091",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-9-20",
+      "verseRef": "Genesis 9:20",
+      "earliestVerseRef": "Genesis 9:20",
+      "reviewedClaim": "Rashi reads “man of the soil” as master of the soil, comparing the wording to “the man of Naomi.”",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. A lexical proposal by Rashi. Do not present the comparison as Noach's knowledge of Ruth, as a claim to landownership, or as Ramban's conclusion.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "noach-a27af2272caffccd7c76c9",
+      "personaIds": [
+        "noach"
+      ],
+      "canonicalRef": "Ramban on Genesis 9:20:1",
+      "ref": "Ramban on Genesis 9:20:1",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.9.20.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "אִישׁ הָאֲדָמָה פֵּרֵשׁ רַשִׁ\"י (רש\"י על בראשית ט':כ') אֲדוֹנֵי הָאֲדָמָה, כְּמוֹ \"אִישׁ נָעֳמִי\" (רות א ג). וְאֵינוֹ כֵן, כִּי אִישׁ נָעֳמִי לְשׁוֹן אִישׁוּת, כְּמוֹ \"אִישׁ וְאִשְׁתּוֹ\" (בראשית ז':ב'). וַאֲחֵרִים אָמְרוּ (הרד\"ק בספר השרשים) גְּדוֹל הָאֲדָמָה וְרֹאשָׁהּ, וְהֵבִיאוּ דּוֹמִים לוֹ, \"גִּדְעוֹן בֶּן יוֹאָשׁ אִישׁ יִשְׂרָאֵל\" (שופטים ז יד), \"גַּם בְּנֵי אָדָם גַּם בְּנֵי אִישׁ\" (תהלים מט ג), \"הֲלֹא אִישׁ אַתָּה וּמִי כָמוֹךָ בְּיִשְׂרָאֵל\" (שמואל א כו טו) וְרַבִּים לְפִי דַּעְתָּם. וְעַל דַּעְתִּי \"גִּדְעוֹן בֶּן יוֹאָשׁ אִישׁ יִשְׂרָאֵל\" יִחוּס אִישׁ יִשְׂרְאֵלִי, הֲלֹא אִישׁ אַתָּה שֶׁאֵין כָּמוֹךָ בְּיִשְׂרָאֵל. וְכֵן \"הִתְחַזְּקוּ וִהְיוּ לַאֲנָשִׁים\" (שמואל א ד ט), שֶׁלֹּא יִהְיוּ כְּנָשִׁים. \"גַּם בְּנֵי אָדָם גַּם בְּנֵי אִישׁ\" פְּלוֹנִי הַיָּדוּעַ בְּמַעֲלָתוֹ. אֲבָל \"אִישׁ הָאֲדָמָה\" כְּמוֹ \"אַנְשֵׁי הָעִיר\" (בראשית י\"ט:ד'), בַּעֲבוּר הֱיוֹתוֹ דָּר בְּכָל הָאֲדָמָה, לֹא בָּנָה עִיר וּמְדִינָה שֶׁיִּתְיַחֵס אֵלֶיהָ. וְכֵן \"אִישׁ שָׂדֶה\" (בראשית כ\"ה:כ\"ז), הָעוֹמֵד שָׁם כָּל הַיּוֹם תָּמִיד. וּבַמִּשְׁנָה (אבות א ד) יוֹסֵי בֶּן יוֹעֶזֶר אִישׁ צְרֵדָה וְיוֹסֵי בֶּן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם. אוֹ שֶׁנָּתַן לִבּוֹ לַעֲבֹד אֶת הָאֲדָמָה לִזְרֹעַ וְלִנְטֹעַ בַּעֲבוּר מָצְאוֹ הָאָרֶץ שְׁמָמָה, שֶׁכָּל נִבְדָּל לְדָבָר יִקָּרֵא כֵן, \"אַנְשֵׁי הָעִיר\" – הֵם יוֹשְׁבֶיהָ, וְ\"אַנְשֵׁי דָוִד\" (שמואל א כג ג) – עֲבָדָיו, וְ\"אִישׁ הָאֱלֹהִים\" (דברים לג א) – הַמְיֻחָד בַּעֲבוֹדָתוֹ. וְכָךְ אָמְרוּ בִּבְרֵאשִׁית רַבָּה (בראשית רבה ל\"ו:ג') \"אִישׁ הָאֲדָמָה\" – בּוּרְגָּר לְשֵׁם בּוּרְגָּרוּת, וְאָמְרוּ (שם) שֶׁהָיָה לָהוּט אַחַר הָאֲדָמָה, וְהִנֵּה הוּא יִחוּס. וְטַעַם \"וַיָּחֶל\", כִּי הוּא הֵחֵל לִנְטֹעַ כְּרָמִים, כִּי הָרִאשׁוֹנִים נָטְעוּ גֶּפֶן וְהוּא הֵחֵל לִנְטֹעַ גְּפָנִים רַבִּים שׁוּרוֹת שׁוּרוֹת הַנִּקְרָא \"כֶּרֶם\", כִּי בִּרְצֹתוֹ בַּיַּיִן לֹא נָטַע הַגֶּפֶן כִּשְׁאָר הָאִילָנוֹת וְעָשָׂה כֶּרֶם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "authorId": "ramban",
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-1.json",
+        "sha256": "7b2785b48830c3bb23b97f9bb090481d84e17950aee61fb51759cb0d2a0bf7a1",
+        "id": "work-99dda89761c1e86780bb",
+        "textSha256": "1e1e5d8a64929ca7ac74251fc7ebb43f5c8394756dd0fbe8ac05c610a7d5b81b",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        2
+      ],
+      "episodeKey": "genesis-9-20",
+      "verseRef": "Genesis 9:20",
+      "earliestVerseRef": "Genesis 9:20",
+      "reviewedClaim": "Ramban rejects Rashi's reading of “man of the soil” as master: he suggests an affiliation with the land rather than a city, or dedication to cultivating the desolate ground. He also distinguishes planting vines in vineyard rows from merely planting an individual vine.",
+      "voiceBoundary": "Later, attributed commentary; not first-person testimony. Ramban quotes alternatives before giving his own. His explanation of Noach's inclinations is not autobiographical testimony, a modern trauma diagnosis, or an inference about his descendants.",
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    }
+  ]
+}

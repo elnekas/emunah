@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "rivk-d6e0fa06d4b23a5b6de3fe",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:19:1",
+      "canonicalRef": "Sforno on Genesis 24:19:1",
+      "verseRef": "Genesis 24:19",
+      "episodeKey": "genesis-24-19",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.19.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַתְּכַל לְהַשְׁקוֹתוֹ וַתֹּאמֶר. הִמְתִּינָה לְדַבֵּר עַד שֶׁיִּכְלֶה לִשְׁתּוֹת, כְּאָמְרָם זִכְרוֹנָם לִבְרָכָה אֵין מְשִׂיחִין בִּסְעוּדָה שֶׁמָּא יַקְדִּים קָנֶה לְוֵשֶׁט (תענית ה).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno notices that Rivkah waits until the servant has finished drinking before she speaks.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The comparison Sforno cites is his explanation of the sequence, not a spoken motive.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:19",
+        "Sforno",
+        "notices",
+        "that",
+        "Rivkah",
+        "waits",
+        "until",
+        "the",
+        "servant"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-5d8824d0f8d00dee654b",
+        "textSha256": "681e92f4b1f0a03d231db24ed5bc569bc34673e9f8aa362f99440ced7206fc3c",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:19",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-76f75e31bcf9a16c436bc5",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 24:20:1",
+      "canonicalRef": "Haamek Davar on Genesis 24:20:1",
+      "verseRef": "Genesis 24:20",
+      "episodeKey": "genesis-24-20",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.24.20.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותער כדה אל השוקת. הודיע הכתוב דעתה כי אע״פ שלא הי׳ במותר שבכד כדי שתיית הגמלים ותהי מוכרחת עוד לשאוב עם דלי מן הבאר מכ״מ לא שפכה מה שבכד על הארץ וכדאי׳ ביבמות פ״ב לא ישפוך אדם מי בורו ואחרים צריכין לו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv notes that Rivkah pours the water left in her jug into the trough rather than wasting it, though she still needs to draw more.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An inference about her care from the action, not invented dialogue or a general rule.",
+      "keywords": [
+        "Netziv",
+        "Genesis 24:20",
+        "Netziv",
+        "notes",
+        "that",
+        "Rivkah",
+        "pours",
+        "the",
+        "water",
+        "left"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-16d430fccccd1f07f745",
+        "textSha256": "107100f5851573b31e7285c3317c51e9c1a3da348201444fac820b5ff31b549b",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 24:20",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-904fca7a05114cc972dd82",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:21:1",
+      "canonicalRef": "Sforno on Genesis 24:21:1",
+      "verseRef": "Genesis 24:21",
+      "episodeKey": "genesis-24-21",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.21.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "מִשְׁתָּאֵה. מִשְׁתּוֹמֵם עַל רוֹב הַזְּרִיזוּת לַעֲשׂוֹת חֶסֶד.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno sees the servant's astonishment as a response to Rivkah's eagerness to show kindness.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The servant's reaction belongs to the outside observer, not to Rivkah's private knowledge.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:21",
+        "Sforno",
+        "sees",
+        "the",
+        "servant's",
+        "astonishment",
+        "as",
+        "a",
+        "response"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-6ac62ac00911cc0ebda7",
+        "textSha256": "37b1d38bd46cd45edad7498b9470e668033f5ec63cf2926b59d3cbeee2e93a8d",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "rivk-1114b41bfed2d039b7698d",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:57:1",
+      "canonicalRef": "Sforno on Genesis 24:57:1",
+      "verseRef": "Genesis 24:57",
+      "episodeKey": "genesis-24-57",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.57.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְנִשְׁאֲלָה אֶת פִּיהָ. אִם יִסְבּוֹל דַּעְתָּהּ לָלֶכֶת עַתָּה עִמְּךָ.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno understands the family's question to concern whether Rivkah is willing to leave immediately.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Distinguish the timing of departure from a general legal ruling and from the existing commentary on her answer.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:57",
+        "Sforno",
+        "understands",
+        "the",
+        "family's",
+        "question",
+        "to",
+        "concern",
+        "whether"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-7426090e153279868c20",
+        "textSha256": "e2aa519e0cb614cbb6634178ae60d40544592d5e33b41be3434d264135dc31fd",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:57",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-6af24eab24a324ac0c04e4",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:64:1",
+      "canonicalRef": "Sforno on Genesis 24:64:1",
+      "verseRef": "Genesis 24:64",
+      "episodeKey": "genesis-24-64",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.64.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַתִּפֹּל מֵעַל הַגָּמָל. הִכְנִיעָה רֹאשָׁהּ בִּהְיוֹתָה עַל הַגָּמָל לִכְבוֹד יִצְחָק, כְּמוֹ \"וַיִּפֹּל מֵעַל הַמֶּרְכָּבָה לִקְרָאתוֹ\" דְּנַעֲמָן (מלכים ב ה:כא).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno interprets Rivkah's movement as bowing her head in respect while still on the camel.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An attributed reading of her gesture, not an accidental fall or a certain feeling.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:64",
+        "Sforno",
+        "interprets",
+        "Rivkah's",
+        "movement",
+        "as",
+        "bowing",
+        "her",
+        "head"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-75c53d783018f8d81b5a",
+        "textSha256": "296160fe24c72ca69b21e24178260ec278848571acc4cec545722b699f07afc5",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:64",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-49e1ad5cb8f1f9eb525357",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 24:64:2",
+      "canonicalRef": "Rashi on Genesis 24:64:2",
+      "verseRef": "Genesis 24:64",
+      "episodeKey": "genesis-24-64",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.24.64.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ותפל. הִשְׁמִיטָה עַצְמָהּ לָאָרֶץ, כְּתַרְגּוּמוֹ וְאִתְרְכִינַת, הִטְּתָה עַצְמָהּ לָאָרֶץ וְלֹא הִגִּיעָה עַד הַקַּרְקַע, כְּמוֹ הַטִּי נָא כַדֵּךְ, אַרְכִינִי, וַיֵּט שָׁמַיִם (תהילים י\"ח), וְאַרְכִּין, לְשׁוֹן מֻטֶּה לָאָרֶץ, וְדוֹמֶה לוֹ כִּי יִפֹּל לֹא יוּטָל (תהילים ל\"ז), כְּלוֹמַר אִם יִטֶּה לָאָרֶץ לֹא יַגִּיעַ עַד הַקַּרְקַע:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi explains the movement as inclining herself toward the ground without reaching it.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is Rashi's account of her movement. Do not silently merge it with Sforno's reading of a bowed head.",
+      "keywords": [
+        "Rashi",
+        "Genesis 24:64",
+        "Rashi",
+        "explains",
+        "the",
+        "movement",
+        "as",
+        "inclining",
+        "herself",
+        "toward"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-fce26ef349b10f647465",
+        "textSha256": "2664f1d2d5bc19c4c1b2110341224ba2fa93d13109bc7fb412213acfb9304580",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 24:64",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-97614b9560a542ef4fbf4c",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:65:1",
+      "canonicalRef": "Sforno on Genesis 24:65:1",
+      "verseRef": "Genesis 24:65",
+      "episodeKey": "genesis-24-65",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.65.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַתִּתְכָּס. כִּי יָרְאָה מֵהַבִּיט, עַל דֶּרֶךְ \"וַיַּסְתֵּר מֹשֶׁה פָּנָיו\" (שמות ג:ו).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno understands Rivkah's covering herself as hesitancy to look, comparing Moshe covering his face.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The comparison is Sforno's, not a memory of Moshe or a claim of lasting marital fear.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:65",
+        "Sforno",
+        "understands",
+        "Rivkah's",
+        "covering",
+        "herself",
+        "as",
+        "hesitancy",
+        "to"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-17790380c8551a2355ea",
+        "textSha256": "c9d07680769f9f769cddfbc6c0a7e82c029a866751eae1e74ff06a6043fe7cca",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:65",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-5898ddea6609fa910a47a1",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 24:67:1",
+      "canonicalRef": "Rashi on Genesis 24:67:1",
+      "verseRef": "Genesis 24:67",
+      "episodeKey": "genesis-24-67",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.24.67.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "האהלה שרה אמו. וַיְבִיאֶהָ הָאֹהֱלָה וְנַעֲשֵׂית דֻּגְמַת שָׂרָה אִמּוֹ, כְּלוֹמַר וַהֲרֵי הִיא שָׂרָה אִמּוֹ, שֶׁכָּל זְמַן שֶׁשָּׂרָה קַיֶּמֶת הָיָה נֵר דָּלוּק מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת וּבְרָכָה מְצוּיָה בָּעִסָּה וְעָנָן קָשׁוּר עַל הָאֹהֶל, וּמִשֶּׁמֵּתָה פָּסְקוּ, וּכְשֶׁבָּאת רִבְקָה חָזְרוּ (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi, citing Bereshit Rabbah, relates the return of Sarah's lit lamp, blessing in the dough and cloud over the tent to Rivkah's arrival.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Midrashic elaboration, not explicit in the verse or claimed firsthand experience of Sarah's household.",
+      "keywords": [
+        "Rashi",
+        "Genesis 24:67",
+        "Rashi,",
+        "citing",
+        "Bereshit",
+        "Rabbah,",
+        "relates",
+        "the",
+        "return",
+        "of"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-a402d426f970a9454826",
+        "textSha256": "fde26549349c229e3ca5bc2654baeb3b7fa030f1da3e41b6a66e4a20a91b1e61",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 24:67",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "rivk-8c7b1d39fea856c163810c",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 25:20:2",
+      "canonicalRef": "Rashi on Genesis 25:20:2",
+      "verseRef": "Genesis 25:20",
+      "episodeKey": "genesis-25-20",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.25.20.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "בת בתואל מפדן ארם אחות לבן. וְכִי עֲדַיִן לֹא נִכְתַּב שֶׁהִיא בַּת בְּתוּאֵל וַאֲחוֹת לָבָן וּמִפַּדַּן אֲרָם? אֶלָּא לְהַגִּיד שִׁבְחָהּ, שֶׁהָיְתָה בַּת רָשָׁע וַאֲחוֹת רָשָׁע וּמְקוֹמָהּ אַנְשֵׁי רֶשַׁע וְלֹא לָמְדָה מִמַּעֲשֵׂיהֶם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the repeated mention of Rivkah's family and place of origin as praise for not learning from their conduct.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Rashi's evaluation, not a statement she made about her relatives or an ethnic generalization.",
+      "keywords": [
+        "Rashi",
+        "Genesis 25:20",
+        "Rashi",
+        "reads",
+        "the",
+        "repeated",
+        "mention",
+        "of",
+        "Rivkah's",
+        "family"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-c56e14d78edc2779ed69",
+        "textSha256": "f31e97c01dc095ab300c956563eee8e1c8f9e05c6da60c28cbbcea0e294bc059",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 25:20",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-92d1ddde1c3562c4b1b013",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 25:21:3",
+      "canonicalRef": "Rashi on Genesis 25:21:3",
+      "verseRef": "Genesis 25:21",
+      "episodeKey": "genesis-25-21",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.25.21.3",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "לנכח אשתו. זֶה עוֹמֵד בְּזָוִית זוֹ וּמִתְפַּלֵּל וְזוֹ עוֹמֶדֶת בְּזָוִית זוֹ וּמִתְפַּלֶּלֶת:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi pictures Rivkah and Yitzchak praying from separate corners.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The Torah explicitly narrates Yitzchak's prayer, without quoting either spouse's words. His prayer is not her speech.",
+      "keywords": [
+        "Rashi",
+        "Genesis 25:21",
+        "Rashi",
+        "pictures",
+        "Rivkah",
+        "and",
+        "Yitzchak",
+        "praying",
+        "from",
+        "separate"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-a0677969c5cac6fdb357",
+        "textSha256": "c555206b1c4b078d2b78483a57c09db2a014c857d725568c5a54792c954344e3",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 25:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-8576674ba150d8bf4ed983",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 25:22:2",
+      "canonicalRef": "Sforno on Genesis 25:22:2",
+      "verseRef": "Genesis 25:22",
+      "episodeKey": "genesis-25-22",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.25.22.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "לָמָּה זֶּה אָנֹכִי. לָמָּה זֶה הִתְאַוּוּ קְרוֹבַי שֶׁאֶהְיֶה אֲנִי אֵם הַזֶּרַע בְּאָמְרָם \"אַתְּ הֲיִי לְאַלְפֵי רְבָבָה\" (בראשית כד:ס), וְכֵן בַּעְלִי שֶׁהִתְפַּלֵּל עָלַי בָּזֶה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno reads Rivkah's question in light of her family's blessing for descendants and her husband's prayer for her.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An interpretation of her distress, not an added quotation or an unrecorded inner monologue.",
+      "keywords": [
+        "Sforno",
+        "Genesis 25:22",
+        "Sforno",
+        "reads",
+        "Rivkah's",
+        "question",
+        "in",
+        "light",
+        "of",
+        "her"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-a7356ba41f917236df50",
+        "textSha256": "3d6cc1e270356c0a2a94150cd7c7612467d837b4aae21dbc496c05a4bcdcd478",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 25:22",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-bb4394f18d14bde5a0562a",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 25:23:1",
+      "canonicalRef": "Rashi on Genesis 25:23:1",
+      "verseRef": "Genesis 25:23",
+      "episodeKey": "genesis-25-23",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.25.23.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויאמר ה' לה. עַל יְדֵי שָׁלִיחַ; לְשֵׁם נֶאֱמַר בְּרוּחַ הַקֹּדֶשׁ וְהוּא אָמַר לָהּ (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi says the message was conveyed to Rivkah through Shem, who received it through ruach hakodesh.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The verse addresses Rivkah, not Yitzchak. Shem as intermediary is Rashi's interpretation; there is no claim she relayed the oracle to her husband.",
+      "keywords": [
+        "Rashi",
+        "Genesis 25:23",
+        "Rashi",
+        "says",
+        "the",
+        "message",
+        "was",
+        "conveyed",
+        "to",
+        "Rivkah"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-139195b37c0cbd5b7c0a",
+        "textSha256": "33854fc7f78b570fec4fd53c6da187d176040dd374bb320682cf8af158cd1670",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 25:23",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context",
+      "sourceRecipient": "rivkah"
+    },
+    {
+      "id": "rivk-3e71a188268222d4c67aa4",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 25:23:1",
+      "canonicalRef": "Sforno on Genesis 25:23:1",
+      "verseRef": "Genesis 25:23",
+      "episodeKey": "genesis-25-23",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.25.23.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "שְׁנֵי גוֹיִם בְּבִטְנֵךְ. זוֹ הִיא סִבַּת הָרְצִיצָה, שֶׁיִּהְיוּ שְׁנֵי גוֹיִם נִבְדָּלִים בְּדֵעוֹת:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno relates the struggle in the womb to two peoples who would differ in their outlooks.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A reading of the oracle addressed to Rivkah, not her personal memory of the later histories of those peoples.",
+      "keywords": [
+        "Sforno",
+        "Genesis 25:23",
+        "Sforno",
+        "relates",
+        "the",
+        "struggle",
+        "in",
+        "the",
+        "womb",
+        "to"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-c458427298f6b6b46007",
+        "textSha256": "0a1d6c1ec380be7989fbbae223fea3aef6a2d421e1e1cf989778edb1cae1fd75",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 25:23",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context",
+      "sourceRecipient": "rivkah"
+    },
+    {
+      "id": "rivk-08392ba9d24a68951920cb",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 25:23:3",
+      "canonicalRef": "Sforno on Genesis 25:23:3",
+      "verseRef": "Genesis 25:23",
+      "episodeKey": "genesis-25-23",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.25.23.3",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "מִמֵּעַיִךְ יִפָּרֵדוּ. וְלֹא יָמוּת אֶחָד מֵהֶם בְּהִתְרוֹצְצָם:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno reads «they shall separate from your womb» as reassurance that neither would die in the struggle.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is Sforno's explanation of this narrative promise only, never medical advice.",
+      "keywords": [
+        "Sforno",
+        "Genesis 25:23",
+        "Sforno",
+        "reads",
+        "«they",
+        "shall",
+        "separate",
+        "from",
+        "your",
+        "womb»"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-732d0088511bdd0c263b",
+        "textSha256": "abaaef1c5aff86af6fcd835db8f2cab8a3926f6293c08988cb1e07ca3ba297d6",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 25:23",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only",
+      "sourceRecipient": "rivkah"
+    },
+    {
+      "id": "rivk-ee12730764dbcd71ec61da",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Genesis 27:7:1",
+      "canonicalRef": "Ramban on Genesis 27:7:1",
+      "verseRef": "Genesis 27:7",
+      "episodeKey": "genesis-27-7",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.27.7.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַאֲבָרֶכְכָה לִפְנֵי ה' לִפְנֵי מוֹתִי לֹא נִזְכַּר בְּכָל הַפָּרָשָׁה לִפְנֵי ה' רַק בַּמָּקוֹם הַזֶּה, כִּי אָמְרָה לוֹ אִמּוֹ הַבְּרָכָה לִפְנֵי ה' תִּהְיֶה בְּרוּחַ הַקֹּדֶשׁ, וְאִם יִתְבָּרֵךְ בָּהּ עֵשָׂו אָחִיךָ תִּתְקַיֵּם בּוֹ בְּזַרְעוֹ לְעוֹלָם וְאֵין לְךָ עֲמִידָה לְפָנָיו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban understands Rivkah's addition «before Hashem» as emphasizing an inspired blessing that would endure in Esav's descendants if he received it.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is Ramban's reading of Rivkah's wording, not a direct prophecy of the eventual outcome.",
+      "keywords": [
+        "Ramban",
+        "Genesis 27:7",
+        "Ramban",
+        "understands",
+        "Rivkah's",
+        "addition",
+        "«before",
+        "Hashem»",
+        "as",
+        "emphasizing"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-2.json",
+        "sha256": "cf56c2e45ecabe42e9dc72aeb8e942e7d7bcf328f421ad62b858fa5ed96142c5",
+        "id": "work-c008873325a2e080c170",
+        "textSha256": "e40b5702e248837f2507968faadbc8d3f7ccb9a811656d891350df29abd9c427",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "earliestVerseRef": "Genesis 27:7",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-8b43210d4d92bfa6e5dea9",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 27:6:4",
+      "canonicalRef": "Or HaChaim on Genesis 27:6:4",
+      "verseRef": "Genesis 27:6",
+      "episodeKey": "genesis-27-6",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.27.6.4",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "עוֹד נִתְכַּוְּנָה בְּאָמְרָהּ לֵאמֹר, שֶׁלֹּא לְהוֹצִיא דְּבַר שֶׁקֶר מִפִּיהָ, כִּי לֹא אָמְרָה הַדְּבָרִים בְּדִקְדּוּק כִּיצִיאָתָם מִפֶּה יִצְחָק. לָזֶה אָמְרָה ״לֵאמֹר הָבִיאָה״ וְגוֹ׳, פֵּירוּשׁ: מַה שֶׁנִּתְכַּוֵּן בַּאֲמִירָתוֹ הוּא זֶה, וְזוּלַת ״לֵאמֹר״ יִהְיֶה נִשְׁמָע כִּי אוֹמֶרֶת דְּבָרָיו בְּדִקְדּוּק.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim reads lemor as signaling that Rivkah conveys the intent of Yitzchak's words rather than quoting them verbatim.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This explanation concerns her report alone, not a justification for deception generally.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 27:6",
+        "Or",
+        "HaChaim",
+        "reads",
+        "lemor",
+        "as",
+        "signaling",
+        "that",
+        "Rivkah"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-5e4ee3a478e4ba707800",
+        "textSha256": "e45a7e87e9d1829bd4c488472108db27e85a3b3d294954be4d01212e7b7dc596",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 27:6",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-5efbfc0487fea5cc7c5332",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 27:8:2",
+      "canonicalRef": "Or HaChaim on Genesis 27:8:2",
+      "verseRef": "Genesis 27:8",
+      "episodeKey": "genesis-27-8",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.27.8.2",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "שְׁמַע בְּקוֹלִי. פֵּירוּשׁ: הֲגַם שֶׁיֵּשׁ בִּדְבָרִים אֵלּוּ כִּגְנֵבַת הַדַּעַת, עִם כָּל זֶה יֵשׁ לְךָ לִשְׁמוֹעַ בְּקוֹלִי. פֵּרוּשׁ: מִלְּבַד חִיּוּב מִצְוַת כִּבּוּד אָב וָאֵם שֶׁהִיא מִצְוַת עֲשֵׂה, גַּם הִיא נְבִיאָה, וּכְתִיב בְּדִבְרֵי נְבִיא אֱמֶת (דברים יח:טו) ״אֵלָיו תִּשְׁמָעוּן״. לָזֶה אָמְרָה שְׁמַע בְּקוֹלִי, וּכְבָר כָּתַבְנוּ (בראשית טז:ה) שֶׁיִּצְטַדֵּק נָבִיא בְּאָמְרוֹ לַעֲבוֹר עַל מִצְוָה מִמִּצְוֹת הַתּוֹרָה לְפִי שָׁעָה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim acknowledges the deception and explains Rivkah's instruction as an exceptional prophetic direction alongside the duty to honor a parent.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Source-panel-only: an attributed reading of a singular episode, not a general permission or halachic advice.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 27:8",
+        "Or",
+        "HaChaim",
+        "acknowledges",
+        "the",
+        "deception",
+        "and",
+        "explains",
+        "Rivkah's"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-de9f7bd7682e09bc6358",
+        "textSha256": "cbd29c8f1b90ae1fcefd44f463150f1893734fa07b148eb101490d2812b81467",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 27:8",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "rivk-399ba31c2320cc57bc4af5",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 27:42:1",
+      "canonicalRef": "Rashi on Genesis 27:42:1",
+      "verseRef": "Genesis 27:42",
+      "episodeKey": "genesis-27-42",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.27.42.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויגד לרבקה. בְּרוּחַ הַקֹּדֶשׁ הֻגַּד לָהּ מַה שֶּׁעֵשָׂו מְהַרְהֵר בְּלִבּוֹ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi interprets Rivkah's learning about Esav's plan as disclosure through ruach hakodesh.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The verse itself leaves the means of disclosure unstated; do not make her an eyewitness to his thoughts.",
+      "keywords": [
+        "Rashi",
+        "Genesis 27:42",
+        "Rashi",
+        "interprets",
+        "Rivkah's",
+        "learning",
+        "about",
+        "Esav's",
+        "plan",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-c389ea58b160a962175a",
+        "textSha256": "06f49ab371ba6f6fdf6d208318b9e256e83106e7c467f0d6cfdddb0f3a73d1b9",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 27:42",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    },
+    {
+      "id": "rivk-10dce7b754acba4cfb1626",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 27:44:1",
+      "canonicalRef": "Haamek Davar on Genesis 27:44:1",
+      "verseRef": "Genesis 27:44",
+      "episodeKey": "genesis-27-44",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.27.44.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וישבת עמו. משמעו עמו ממש לא בביתו לבד אלא בעסקיו למען היותך נדרש לפניו ויגן עליך. וע׳ להלן כ״ט י״ד:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv reads staying «with» Lavan as taking part in his work so he would have reason to protect Yaakov, not merely lodging in his house.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. This is how Netziv reads the proposed arrangement, not knowledge that Lavan later protected him.",
+      "keywords": [
+        "Netziv",
+        "Genesis 27:44",
+        "Netziv",
+        "reads",
+        "staying",
+        "«with»",
+        "Lavan",
+        "as",
+        "taking",
+        "part"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-19907df9f5bf4e6d559f",
+        "textSha256": "bf9a1113c024cbe4ab530d2cb5df124c3c79a617b61ab21272d9babf2377901d",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 27:44",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-3dc1ade0f463f6a5f55791",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 27:44:1",
+      "canonicalRef": "Or HaChaim on Genesis 27:44:1",
+      "verseRef": "Genesis 27:44",
+      "episodeKey": "genesis-27-44",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.27.44.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "עַד אֲשֶׁר תָּשׁוּב וגו׳. פֵּירוּשׁ, בַּעֲבוֹר זְמַן עַל הַמְּאוֹרָע, הַחֵמָה מֵעַצְמָהּ מִתְקָרֶרֶת מֵרְתִיחָתָהּ, וְאָמְרָהּ עוֹד עַד שׁוּב אַף אָחִיךָ פֵּרוּשׁ: כִּי לֹא יוֹעִיל זֶה לְבַד אֶלָּא עַד שׁוּב אַף אָחִיךָ מִמְּךָ, פֵּרוּשׁ, שֶׁהֲגַם שֶׁיַּזְכִּירוּךָ לְפָנָיו לֹא יֶחֱרֶה אַפּוֹ, וְהוּא אָמְרוֹ מִמְּךָ אָז הוּא סִימָן שֶׁשָּׁכַח הַמַּעֲשֶׂה וְכוּ׳.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim distinguishes anger cooling with time from it no longer flaring up at the mention of Yaakov.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Treat this as his reading of Rivkah's precaution, not an assertion that reconciliation had taken place.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 27:44",
+        "Or",
+        "HaChaim",
+        "distinguishes",
+        "anger",
+        "cooling",
+        "with",
+        "time",
+        "from"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-98349439676518557736",
+        "textSha256": "ad241423bee45ee43c70a91196aaacabcf163f6393e9d2ee66f39b58f18fd7f7",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 27:44",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "rivk-c27b957a841bb4705c36a6",
+      "personaIds": [
+        "rivkah"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 27:46:1",
+      "canonicalRef": "Or HaChaim on Genesis 27:46:1",
+      "verseRef": "Genesis 27:46",
+      "episodeKey": "genesis-27-46",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.27.46.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "קַצְתִּי בְחַיַּי וְגוֹ׳. לֹא רָצְתָה לְגַלּוֹת הַדָּבָר לְיִצְחָק מִשּׁוּם אִסּוּר רְכִילוּת וְאָמְרָה סִבָּה אַחֶרֶת, אֲבָל מַה שֶׁגִּלְּתָה לְיַעֲקֹב, אַדְרַבָּה, קִיְּמָה מִצְוַת (ויקרא י״ט:ט״ז) ״לֹא תַעֲמֹד עַל דַּם רֵעֶךָ״.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim contrasts Rivkah's withholding the accusation from Yitzchak with her duty to warn the threatened Yaakov.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Attributed ethical reading, not a rule against disclosure or a blanket rule for personal situations.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 27:46",
+        "Or",
+        "HaChaim",
+        "contrasts",
+        "Rivkah's",
+        "withholding",
+        "the",
+        "accusation",
+        "from"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-8e0502c7acb9ce5b64ed",
+        "textSha256": "74451a1798339af63378e89b7e7073e75666ab933762e443239481f884d6b897",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 27:46",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    }
+  ]
+}

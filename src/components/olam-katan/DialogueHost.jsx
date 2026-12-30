@@ -2,6 +2,7 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { MemoryRouter } from 'react-router-dom';
 import OlamKatanDialogue from '@/pages/OlamKatanDialogue';
+import {AuthProvider} from '@/lib/AuthContext';
 import host from '@/components/olam-katan/dialogue-host.css?inline';
 import dialogue from '@/styles/olam-katan-dialogue.css?inline';
 import reading from '@/styles/dialogue-reading.css?inline';
@@ -40,9 +41,9 @@ export default class DialogueHost extends HTMLElement {
     const dismiss = () => this.dispatchEvent(new Event('ok-dialogue-close', { bubbles: true }));
     this.root.render(query ? <>
       <style>{styles}</style>
-      <MemoryRouter key={query} initialEntries={[`/olam-katan-dialogue?${query}`]}>
+      <AuthProvider><MemoryRouter key={query} initialEntries={[`/olam-katan-dialogue?${query}`]}>
         <OlamKatanDialogue onDismiss={dismiss} />
-      </MemoryRouter>
+      </MemoryRouter></AuthProvider>
     </> : null);
   }
 }

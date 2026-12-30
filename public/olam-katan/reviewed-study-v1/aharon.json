@@ -1,0 +1,1051 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "aharon-8ad63842eac973f838bb4f",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Exodus 4:16:2",
+      "ref": "Rashi on Exodus 4:16:2",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.4.16.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "יהיה לך לפה. לְמֵלִיץ, לְפִי שֶׁאַתָּה כְבַד פֶּה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-0.json",
+        "sha256": "0e837cc609003a8c3ad86a08b67911d200d84e00e62b510eef84a931ba5585c0",
+        "id": "work-612837e2593615629837",
+        "textSha256": "2ed2fbe416f8badd6c9209a7cbe235f273876e91d451263cc7a44ceea8a748df",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        13
+      ],
+      "episodeKey": "exodus-4-16",
+      "verseRef": "Exodus 4:16",
+      "earliestVerseRef": "Exodus 4:16",
+      "reviewedClaim": "Rashi explains “a mouth for you” as an interpreter or spokesman for Moshe, who has difficulty speaking.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. A role assigned to Aharon, not Aharon's speech or a diagnosis of Moshe.",
+      "keywords": [
+        "Rashi",
+        "Exodus 4:16",
+        "Rashi",
+        "explains",
+        "“a",
+        "mouth",
+        "for",
+        "you”",
+        "as",
+        "an"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Exodus 4:16",
+        "end": "Exodus 4:16"
+      }
+    },
+    {
+      "id": "aharon-4f7a2c47064480ca50233e",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Exodus 4:27:1",
+      "ref": "Sforno on Exodus 4:27:1",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus.4.27.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "לֵךְ לִקְרַאת מֹשֶׁה הַמִּדְבָּרָה. כְּתַלְמִיד מַקְבִּיל פְּנֵי הָרַב, כַּאֲמָרוֹ וְאַתָּה תִּהְיֶה לּוֹ לֵאלֹהִים:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-exodus-0.json",
+        "sha256": "94c1074246a0dab58137e8e1c3afb266c245884508281fc399b78de93aa4fb47",
+        "id": "work-f6217048372eddbe738f",
+        "textSha256": "926b98eb7691fe0c843940f1a9340645a68f82f350648e4a7e30abe0559dd30b",
+        "editionExportSha256": "c7d5ae82a501ed0f3eaff27ab2fc728cd8663faa2a15834bfadbf695664f7f81"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        13
+      ],
+      "episodeKey": "exodus-4-27",
+      "verseRef": "Exodus 4:27",
+      "earliestVerseRef": "Exodus 4:27",
+      "reviewedClaim": "Sforno compares going out to meet Moshe to a pupil going to greet a teacher.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. An interpretation of the meeting, not a claim that Aharon narrates his motives.",
+      "keywords": [
+        "Sforno",
+        "Exodus 4:27",
+        "Sforno",
+        "compares",
+        "going",
+        "out",
+        "to",
+        "meet",
+        "Moshe",
+        "to"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Exodus 4:27",
+        "end": "Exodus 4:27"
+      }
+    },
+    {
+      "id": "aharon-96c5d0dcd0089b1593314a",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Ramban on Exodus 4:27:2",
+      "ref": "Ramban on Exodus 4:27:2",
+      "url": "https://www.sefaria.org/Ramban_on_Exodus.4.27.2",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּשַּׁק לוֹ אַהֲרֹן נָשַׁק לְמֹשֶׁה, כִּי מֹשֶׁה הֶעָנָו נָהַג כָּבוֹד בְּאָחִיו הַגָּדוֹל, וְלָכֵן לֹא אָמַר וַיִּשְּׁקוּ אִישׁ לְאָחִיו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Ramban",
+      "authorId": "ramban",
+      "origin": {
+        "shard": "sages/ramban/ramban-exodus-0.json",
+        "sha256": "ab2727823fd9871495a9fe80f20f704a1f81fde858264e7770c9e5515e5b97b9",
+        "id": "work-36dc78002c252bc2ab35",
+        "textSha256": "479bcbf3adc49511fa0d46c868551f378a0cb5bf448812d644fb6e501a69f53b",
+        "editionExportSha256": "8fa8bdd854c13e1309c853e6aba7e42a431ce0cc7f5748ec07fbb160a7a0a147"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        13
+      ],
+      "episodeKey": "exodus-4-27",
+      "verseRef": "Exodus 4:27",
+      "earliestVerseRef": "Exodus 4:27",
+      "reviewedClaim": "Ramban identifies Aharon as the one who kissed Moshe and highlights the younger Moshe's deference to his elder brother.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Moshe's humility is not Aharon's internal monologue; this is not a contradiction with Sforno's comment about going to meet him.",
+      "keywords": [
+        "Ramban",
+        "Exodus 4:27",
+        "Ramban",
+        "identifies",
+        "Aharon",
+        "as",
+        "the",
+        "one",
+        "who",
+        "kissed"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-78049232f5223ccaf49721",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Exodus 7:2:1",
+      "ref": "Rashi on Exodus 7:2:1",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.7.2.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אתה תדבר. פַּעַם אַחַת כָּל שְׁלִיחוּת וּשְׁלִיחוּת כְּפִי שֶׁשְּׁמַעְתּוֹ מִפִּי, וְאַהֲרֹן אָחִיךָ יַמְלִיצֶנּוּ וְיַטְעִימֶנּוּ בְּאָזְנֵי פַרְעֹה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-0.json",
+        "sha256": "0e837cc609003a8c3ad86a08b67911d200d84e00e62b510eef84a931ba5585c0",
+        "id": "work-93b1e1d869092cc5fea6",
+        "textSha256": "d9e1f427f59f48dfc11ca9400019d02b9d31cba7da0580236e3cd33879741a4d",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        14
+      ],
+      "episodeKey": "exodus-7-2",
+      "verseRef": "Exodus 7:2",
+      "earliestVerseRef": "Exodus 7:2",
+      "reviewedClaim": "Rashi distinguishes Moshe's delivery of the message as received from Aharon's task of expressing and explaining it to Pharaoh.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Do not invent the words Aharon used or say he originated the message.",
+      "keywords": [
+        "Rashi",
+        "Exodus 7:2",
+        "Rashi",
+        "distinguishes",
+        "Moshe's",
+        "delivery",
+        "of",
+        "the",
+        "message",
+        "as"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Exodus 7:2",
+        "end": "Exodus 7:2"
+      }
+    },
+    {
+      "id": "aharon-8f1c958b6457b95b7eb190",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Exodus 28:30:1",
+      "ref": "Sforno on Exodus 28:30:1",
+      "url": "https://www.sefaria.org/Sforno_on_Exodus.28.30.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "מִשְׁפַּט בְּנֵי יִשְׂרָאֵל עַל לִבּוֹ. שֶׁיִּתְפַּלֵּל עֲלֵיהֶם שֶׁיִּזְכּוּ בַּמִּשְׁפָּט.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-exodus-1.json",
+        "sha256": "58a2447b1ee44043bb69a7f68a8167806d0aec1481bc006a90ae40f656d1dcb5",
+        "id": "work-d25e4ea71951d518355c",
+        "textSha256": "7e1f9982b45f2a9e4b081ad01a4b82f8c0aa77aae44567febde47cf6290c302f",
+        "editionExportSha256": "c7d5ae82a501ed0f3eaff27ab2fc728cd8663faa2a15834bfadbf695664f7f81"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        20
+      ],
+      "episodeKey": "exodus-28-30",
+      "verseRef": "Exodus 28:30",
+      "earliestVerseRef": "Exodus 28:30",
+      "reviewedClaim": "Sforno understands carrying Israel's judgment on his heart as praying on their behalf that they fare well in judgment.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. A reading of priestly responsibility, not a transcript of a prayer or an exact psychological faculty.",
+      "keywords": [
+        "Sforno",
+        "Exodus 28:30",
+        "Sforno",
+        "understands",
+        "carrying",
+        "Israel's",
+        "judgment",
+        "on",
+        "his",
+        "heart"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-7e4121fc2ff37d0e9d27ee",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Exodus 32:5:3",
+      "ref": "Rashi on Exodus 32:5:3",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.32.5.3",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויקרא חג לה' מחר. וְלֹא הַיּוֹם, שֶׁמָּא יָבֹא מֹשֶׁה קֹדֶם שֶׁיַּעַבְדוּהוּ, זֶהוּ פְּשׁוּטוֹ; וּמִדְרָשׁוֹ, בְּוַיִּקְרָא רַבָּה, דְּבָרִים הַרְבֵּה רָאָה אַהֲרֹן – רָאָה חוּר בֶּן אֲחוֹתוֹ שֶׁהָיָה מוֹכִיחָם וַהֲרָגוּהוּ, וְזֶהוּ וַיִּבֶן מִזְבֵּחַ לְפָנָיו – וַיָּבֶן מִזָּבוּחַ לְפָנָיו – וְעוֹד רָאָה וְאָמַר מוּטָב שֶׁיִּתָּלֶה בִי הַסֵּרָחוֹן וְלֹא בָהֶם, וְעוֹד רָאָה וְאָמַר אִם הֵם בּוֹנִים אֶת הַמִּזְבֵּחַ, זֶה מֵבִיא צְרוֹר וְזֶה מֵבִיא אֶבֶן וְנִמְצֵאת מְלַאכְתָּן עָשׂוּי בְּבַת אַחַת, מִתּוֹךְ שֶׁאֲנִי בוֹנֶה אוֹתוֹ וַאֲנִי מִתְעַצֵּל בִּמְלַאכְתִּי, בֵּין כָּךְ וּבֵין כָּךְ מֹשֶׁה בָא:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-exodus-2.json",
+        "sha256": "91b483ebea670b6e4a6cf53a58808b65a46ed3f46194aae84663cb7271c9b256",
+        "id": "work-9ec9e3bda16e11efd8a8",
+        "textSha256": "3557f8a58644f25286b5685c6a81bf251301fc4f35bf8d0535894994d12a4230",
+        "editionExportSha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        21
+      ],
+      "episodeKey": "exodus-32-5",
+      "verseRef": "Exodus 32:5",
+      "earliestVerseRef": "Exodus 32:5",
+      "reviewedClaim": "Rashi's plain reading sees announcing the festival for tomorrow as allowing time for Moshe's return; he separately reports several midrashic explanations.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Do not merge the plain reading and midrash into one eyewitness memory, exoneration, or personal confession.",
+      "keywords": [
+        "Rashi",
+        "Exodus 32:5",
+        "Rashi's",
+        "plain",
+        "reading",
+        "sees",
+        "announcing",
+        "the",
+        "festival",
+        "for"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-7bd4a7cdd7818d73a957ed",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Leviticus 9:7:1",
+      "ref": "Rashi on Leviticus 9:7:1",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.9.7.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "קרב אל המזבח. שֶׁהָיָה אַהֲרֹן בּוֹשׁ וְיָרֵא לָגֶשֶׁת, אָמַר לוֹ מֹשֶׁה, לָמָּה אַתָּה בוֹשׁ? לְכָךְ נִבְחַרְתָּ (ספרא):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-leviticus-0.json",
+        "sha256": "1f8f5508b7708820f21dc50fca14a5e094f072acc9ccc73913c94ddc305941bb",
+        "id": "work-d08b9f181a1cd8f19ad5",
+        "textSha256": "145d7e32027c530279651c8ebeec71d82a5895a302916aeab9c502ca88def584",
+        "editionExportSha256": "0eb026299faa291b600e51b3a4141ad71002be5561b481bfd12e6678eb666585"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        26
+      ],
+      "episodeKey": "leviticus-9-7",
+      "verseRef": "Leviticus 9:7",
+      "earliestVerseRef": "Leviticus 9:7",
+      "reviewedClaim": "Following Sifra, Rashi reads Aharon as hesitant and Moshe as encouraging him to approach the altar for which he was chosen.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. The inner state and reconstructed exchange are attributed tradition, not direct Torah dialogue.",
+      "keywords": [
+        "Rashi",
+        "Leviticus 9:7",
+        "Following",
+        "Sifra,",
+        "Rashi",
+        "reads",
+        "Aharon",
+        "as",
+        "hesitant",
+        "and"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-cae96c54e4e09e2dae2ae2",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Leviticus 9:22:1",
+      "ref": "Rashi on Leviticus 9:22:1",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.9.22.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויברכם. בִּרְכַּת כֹּהֲנִים — יְבָרֶכְךָ, יָאֵר, יִשָּׂא (סוטה ל\"ח):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-leviticus-0.json",
+        "sha256": "1f8f5508b7708820f21dc50fca14a5e094f072acc9ccc73913c94ddc305941bb",
+        "id": "work-852bbae3315c90072a34",
+        "textSha256": "ad89431671f4123e15b2f644450ed7c68c8cfcfec36f0c58cc17ac675d53538b",
+        "editionExportSha256": "0eb026299faa291b600e51b3a4141ad71002be5561b481bfd12e6678eb666585"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        26
+      ],
+      "episodeKey": "leviticus-9-22",
+      "verseRef": "Leviticus 9:22",
+      "earliestVerseRef": "Leviticus 9:22",
+      "reviewedClaim": "Rashi identifies Aharon's blessing here with the priestly blessing.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Leviticus does not transcribe the blessing; this gloss is not authority to invent words.",
+      "keywords": [
+        "Rashi",
+        "Leviticus 9:22",
+        "Rashi",
+        "identifies",
+        "Aharon's",
+        "blessing",
+        "here",
+        "with",
+        "the",
+        "priestly"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Leviticus 9:22",
+        "end": "Leviticus 9:22"
+      }
+    },
+    {
+      "id": "aharon-06d97f45c36501f6372a15",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Leviticus 10:3:1",
+      "ref": "Sforno on Leviticus 10:3:1",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus.10.3.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּדֹּם אַהֲרֹן. שֶׁהִתְנַחֵם בְּקִדּוּשׁ ה׳ שֶׁנִּקְדַּשׁ בְּמוֹתָם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-leviticus-0.json",
+        "sha256": "16461f285735bcf2beba86fcc7630eaacb95d4c41a802dddedeb3ce9b4949dd0",
+        "id": "work-0a9abc9b9e36859f6bed",
+        "textSha256": "480958b4ed5045693c84fd0f43eab5ab766b7a64b6a8e86fee7e8be1681456b6",
+        "editionExportSha256": "0a3ff97de8730360763d1b6838696717f3f95898e6548e457db987d3d06de418"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        26
+      ],
+      "episodeKey": "leviticus-10-3",
+      "verseRef": "Leviticus 10:3",
+      "earliestVerseRef": "Leviticus 10:3",
+      "reviewedClaim": "Sforno reads Aharon's silence after his sons' deaths as consolation in the sanctification of Hashem's name.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. One interpreter's view of grief; do not turn it into Aharon's confession or a rule for mourners.",
+      "keywords": [
+        "Sforno",
+        "Leviticus 10:3",
+        "Sforno",
+        "reads",
+        "Aharon's",
+        "silence",
+        "after",
+        "his",
+        "sons'",
+        "deaths"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "relatedReadingRef": "Rashi on Leviticus 10:3:2"
+    },
+    {
+      "id": "aharon-bf982667fda4c0b265ee5e",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Haamek Davar on Leviticus 10:19:1",
+      "ref": "Haamek Davar on Leviticus 10:19:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Leviticus.10.19.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וידבר אהרן. בלשון עז. ולא משום שהשיב בקפידא ח״ו אלא משום שאמר הלכה. וד״ת נאמרים באימה וביראה כדבר הקב״ה למשה בלשון עז. וכדאיתא במכות די״א א׳ שד״ת נדבר בלשון עז:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-leviticus-0.json",
+        "sha256": "51a58f0830db88c5cb0eb1678c40c0742b174cd85821ed76ec0c609cfb4e08e8",
+        "id": "work-6967f1da42779744c713",
+        "textSha256": "bc0151067aae930735b62246801e1bea2b285fe3d491761a3218f0f5eb4b3ea2",
+        "editionExportSha256": "a58fe6837257e3cab259387bd3e0225a5573a8bea740a36f19c6d76076e1b07c"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        26
+      ],
+      "episodeKey": "leviticus-10-19",
+      "verseRef": "Leviticus 10:19",
+      "earliestVerseRef": "Leviticus 10:19",
+      "reviewedClaim": "The Netziv reads Aharon's forceful speech as the gravity of communicating a halachic point, not an angry retort.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Author's account of tone, not access to Aharon's thoughts or a practical ruling.",
+      "keywords": [
+        "Netziv",
+        "Leviticus 10:19",
+        "The",
+        "Netziv",
+        "reads",
+        "Aharon's",
+        "forceful",
+        "speech",
+        "as",
+        "the"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-d9f6085b5a096732e6af19",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Leviticus 10:20:1",
+      "ref": "Sforno on Leviticus 10:20:1",
+      "url": "https://www.sefaria.org/Sforno_on_Leviticus.10.20.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּיטַב בְּעֵינָיו. שָׂמַח עַל טוּב סִבְרַת אָחִיו וּבָנָיו, שֶׁהֵיטִיבוּ לִרְאוֹת וּלְהוֹרוֹת.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-leviticus-0.json",
+        "sha256": "16461f285735bcf2beba86fcc7630eaacb95d4c41a802dddedeb3ce9b4949dd0",
+        "id": "work-08b75abd4c12fd6e77ad",
+        "textSha256": "604bcc7f2211ea9d0758539614e4f6295e7b178dd318721827a2ff58d3534393",
+        "editionExportSha256": "0a3ff97de8730360763d1b6838696717f3f95898e6548e457db987d3d06de418"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        26
+      ],
+      "episodeKey": "leviticus-10-20",
+      "verseRef": "Leviticus 10:20",
+      "earliestVerseRef": "Leviticus 10:20",
+      "reviewedClaim": "Sforno understands Moshe as rejoicing in the sound reasoning of his brother and his nephews.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. The subject of the reaction is Moshe, not Aharon; do not invent an exchange.",
+      "keywords": [
+        "Sforno",
+        "Leviticus 10:20",
+        "Sforno",
+        "understands",
+        "Moshe",
+        "as",
+        "rejoicing",
+        "in",
+        "the",
+        "sound"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "subjectOfReaction": "moshe"
+    },
+    {
+      "id": "aharon-68b5770692aecd7d2d6d8d",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Numbers 6:23:3",
+      "ref": "Rashi on Numbers 6:23:3",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.6.23.3",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אמור. מָלֵא — לֹא תְבָרְכֵם בְּחִפָּזוֹן וּבַהֲלוּת, אֶלָּא בְכַוָּנָה וּבְלֵב שָׁלֵם (תנחומא):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-dc3994a4aa168da2a740",
+        "textSha256": "893cc8e6c4d4c488af3c54f878ec12b0afcb046e04e5edf596786d05e2734a33",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        35
+      ],
+      "episodeKey": "numbers-6-23",
+      "verseRef": "Numbers 6:23",
+      "earliestVerseRef": "Numbers 6:23",
+      "reviewedClaim": "Rashi, citing Tanchuma, reads the instruction to the priests as a call to bless deliberately and wholeheartedly, not in haste.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. A teaching on the instruction to the priests, not a record of Aharon's thoughts on a particular occasion.",
+      "keywords": [
+        "Rashi",
+        "Numbers 6:23",
+        "Rashi,",
+        "citing",
+        "Tanchuma,",
+        "reads",
+        "the",
+        "instruction",
+        "to",
+        "the"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Numbers 6:23",
+        "end": "Numbers 6:23"
+      }
+    },
+    {
+      "id": "aharon-9a663da2e33f85c18cd1a5",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Numbers 8:3:1",
+      "ref": "Rashi on Numbers 8:3:1",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.8.3.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעש כן אהרן. לְהַגִּיד שִׁבְחוֹ שֶׁל אַהֲרֹן שֶׁלֹּא שִׁנָּה (ספרי):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-7ed0464d492efaf49c44",
+        "textSha256": "c9bba5e8c650c4d2fc72b94e7a5aedfa41aa2f0abc2d5d90b542249098d84b5a",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        36
+      ],
+      "episodeKey": "numbers-8-3",
+      "verseRef": "Numbers 8:3",
+      "earliestVerseRef": "Numbers 8:3",
+      "reviewedClaim": "Rashi sees praise for Aharon in the statement that he carried out the lighting without deviating from the instruction.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Do not add that he felt unchanged enthusiasm every day; this gloss does not say that.",
+      "keywords": [
+        "Rashi",
+        "Numbers 8:3",
+        "Rashi",
+        "sees",
+        "praise",
+        "for",
+        "Aharon",
+        "in",
+        "the",
+        "statement"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Numbers 8:3",
+        "end": "Numbers 8:3"
+      }
+    },
+    {
+      "id": "aharon-a998f281b5f5b6da5eb716",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Haamek Davar on Numbers 8:3:1",
+      "ref": "Haamek Davar on Numbers 8:3:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Numbers.8.3.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעש כן אהרן. כבר ביארנו בשם הספרי שעשה לה פנים והפי׳ שהוא בעצמו הדליק בראשונה. והעמיד את המעלה שעולין בה להדליק במקום קבוע. ובזה נעשה הפנים לעד. ובניו היו מדליקים אח״כ בזה הפנים:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-numbers-0.json",
+        "sha256": "d9c8e6ef395202a6bd91621bead2e860d9b87c65610bb6efe07eb0960d0d6bbe",
+        "id": "work-3eddd09a09e178f92552",
+        "textSha256": "93bf100e26ecfda2198c30e0b3752efb991bb8df44dc081e0744b1dd8de64b29",
+        "editionExportSha256": "1746138d43beaf69a4a44747b845168548e3055d8752ca1a09ca8f114d0a59d2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        36
+      ],
+      "episodeKey": "numbers-8-3",
+      "verseRef": "Numbers 8:3",
+      "earliestVerseRef": "Numbers 8:3",
+      "reviewedClaim": "The Netziv explains that Aharon personally lit the first time and fixed a permanent approach for lighting; his sons later used it.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. A later interpretation of how the lighting was arranged, not a promise that Aharon personally lit every subsequent day.",
+      "keywords": [
+        "Netziv",
+        "Numbers 8:3",
+        "The",
+        "Netziv",
+        "explains",
+        "that",
+        "Aharon",
+        "personally",
+        "lit",
+        "the"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-25ac37912676c323e297e5",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Numbers 12:12:1",
+      "ref": "Rashi on Numbers 12:12:1",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.12.12.1",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "אל נא תהי. אֲחוֹתֵנוּ זוֹ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-0.json",
+        "sha256": "e52624e7cacddba34d5acd8b3bdeb3ae0afb9226ea01ef74d9ef66c982eb5d53",
+        "id": "work-35bbc744c8923a36756f",
+        "textSha256": "b3856ee8493ffac27a209b5e18514a1dbefc7832300b57cedc8bd803a39c58c5",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        36
+      ],
+      "episodeKey": "numbers-12-12",
+      "verseRef": "Numbers 12:12",
+      "earliestVerseRef": "Numbers 12:12",
+      "reviewedClaim": "Rashi identifies the person for whom Aharon pleads in this verse as the brothers' sister.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Aharon addresses Moshe about Miriam; the next verse's prayer to Hashem is Moshe's, not Aharon's.",
+      "keywords": [
+        "Rashi",
+        "Numbers 12:12",
+        "Rashi",
+        "identifies",
+        "the",
+        "person",
+        "for",
+        "whom",
+        "Aharon",
+        "pleads"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "narrativeSpeaker": "aharon",
+      "sourceRecipient": "moshe",
+      "subjectOfPlea": "miriam"
+    },
+    {
+      "id": "aharon-e49b622c369b683de2bce2",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Numbers 17:13:1",
+      "ref": "Sforno on Numbers 17:13:1",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.17.13.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיַּעֲמֹד בֵּין הַמֵּתִים וּבֵין הַחַיִּים. אַחַר שֶׁכְּבָר הִתְיַצֵּב שָׁם וְהִתְעַכֵּב לְהָגֵן עַל הַחוֹלִים שֶׁלֹּא יָמוּתוּ, עַל הֵפֶךְ ״הִבָּדְלוּ מִתּוֹךְ הָעֵדָה״ (במדבר יז:כא).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-7ce8db37a8bdbe08aac6",
+        "textSha256": "ea80e3e475fe40c23e53d8ec420f12c68f122fb9ad394ba00c3bfcb682238c1d",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        38
+      ],
+      "episodeKey": "numbers-17-13",
+      "verseRef": "Numbers 17:13",
+      "earliestVerseRef": "Numbers 17:13",
+      "reviewedClaim": "Sforno reads Aharon's stand between the living and the dead as remaining in place to protect those already ill.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. An interpretation of a specific biblical event; no claim about a modern illness or therapeutic action.",
+      "keywords": [
+        "Sforno",
+        "Numbers 17:13",
+        "Sforno",
+        "reads",
+        "Aharon's",
+        "stand",
+        "between",
+        "the",
+        "living",
+        "and"
+      ],
+      "usePolicy": "display-and-attributed-context",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "studyWindow": {
+        "start": "Numbers 17:13",
+        "end": "Numbers 17:13"
+      }
+    },
+    {
+      "id": "aharon-d64f2da16b016fc1a1bc66",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Haamek Davar on Numbers 20:12:1",
+      "ref": "Haamek Davar on Numbers 20:12:1",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Numbers.20.12.1",
+      "sourceLanguage": "he",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "יען לא האמנתם בי. אלו השתמשו בתורה ובתפלה. היה גם אהרן מתפלל וכמו שאמר ה׳ ודברתם אל הסלע ועתה כאשר לא נעשה כן הלא גם אהרן בכלל החטא ואע״ג שאהרן לא בא לכעס מכ״מ נתרשלו ידיו במקום משה. וע״ע להלן כ״ד:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Netziv",
+      "authorId": "netziv",
+      "origin": {
+        "shard": "sages/netziv/netziv-numbers-1.json",
+        "sha256": "709db160eca3d8031b145b19a94c65d0a704a8db6aa31eca9685f2dc276510a5",
+        "id": "work-561d51d76594a29ded2b",
+        "textSha256": "7d3dfb35bc8df484e44cb1883b24c22faa8836c1533824873a62dab18f19a6f4",
+        "editionExportSha256": "1746138d43beaf69a4a44747b845168548e3055d8752ca1a09ca8f114d0a59d2"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        39
+      ],
+      "episodeKey": "numbers-20-12",
+      "verseRef": "Numbers 20:12",
+      "earliestVerseRef": "Numbers 20:12",
+      "reviewedClaim": "The Netziv includes Aharon in the rebuke at the rock: in this reading he did not become angry but failed to act alongside Moshe in prayer.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Do not say Aharon struck the rock, assert this is the only explanation, or convert the commentary into self-testimony.",
+      "keywords": [
+        "Netziv",
+        "Numbers 20:12",
+        "The",
+        "Netziv",
+        "includes",
+        "Aharon",
+        "in",
+        "the",
+        "rebuke",
+        "at"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation"
+    },
+    {
+      "id": "aharon-c50be0434de6724f9aea00",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Sforno on Numbers 20:26:1",
+      "ref": "Sforno on Numbers 20:26:1",
+      "url": "https://www.sefaria.org/Sforno_on_Numbers.20.26.1",
+      "sourceLanguage": "he",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וְהַפְשֵׁט אֶת אַהֲרֹן אֶת בְּגָדָיו. אוֹתָם בְּגָדִים הָרְאוּיִם לְכֹהֵן גָּדוֹל יוֹתֵר עַל כֹּהֵן הֶדְיוֹט.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Sforno",
+      "authorId": "sforno",
+      "origin": {
+        "shard": "sages/sforno/sforno-numbers-0.json",
+        "sha256": "52da065def924c5c28cf1ff292df262bdbe7f2e202be4a6fd1460f06055e598f",
+        "id": "work-701b80c92a56e1475807",
+        "textSha256": "31f6587cafc4c245b79f3ed7a5657a3de88f9acf4ccd141978677241b448e477",
+        "editionExportSha256": "d4f6233c5f0f8c8f82b80d0d99c0a6db5167e796152639fed7ea707faf462fca"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        39
+      ],
+      "episodeKey": "numbers-20-26",
+      "verseRef": "Numbers 20:26",
+      "earliestVerseRef": "Numbers 20:26",
+      "reviewedClaim": "Sforno identifies the garments to be removed as the additional garments proper to the High Priest.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Instruction about succession, not Aharon's speech or a claim that all his clothing was removed.",
+      "keywords": [
+        "Sforno",
+        "Numbers 20:26",
+        "Sforno",
+        "identifies",
+        "the",
+        "garments",
+        "to",
+        "be",
+        "removed",
+        "as"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true
+    },
+    {
+      "id": "aharon-0b090dbdcf61aa5ee8509f",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Rashi on Numbers 20:29:2",
+      "ref": "Rashi on Numbers 20:29:2",
+      "url": "https://www.sefaria.org/Rashi_on_Numbers.20.29.2",
+      "sourceLanguage": "he",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann -- corrected vocalization",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "כל בית ישראל. הָאֲנָשִׁים וְהַנָּשִׁים, לְפִי שֶׁהָיָה אַהֲרֹן רוֹדֵף שָׁלוֹם וּמַטִּיל אַהֲבָה בֵּין בַּעֲלֵי מְרִיבָה וּבֵין אִישׁ לְאִשְׁתּוֹ (אדר\"נ י\"ב):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Rashi",
+      "authorId": "rashi",
+      "origin": {
+        "shard": "sages/rashi/rashi-numbers-1.json",
+        "sha256": "48eac586db6fd9fff68de9ab2a97eacac91239c29a995ecc71be44e882f0e496",
+        "id": "work-abf068184f2ebb90421d",
+        "textSha256": "f4b41f7adec56b4b7c049274cc20d98be4ce22371466cc6203dbd335f906667f",
+        "editionExportSha256": "8811df8cec380358fbe20449f6f1be7440ff7fa8f8869f5bd59c0ec64b881271"
+      },
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "parshaIds": [
+        39
+      ],
+      "episodeKey": "numbers-20-29",
+      "verseRef": "Numbers 20:29",
+      "earliestVerseRef": "Numbers 20:29",
+      "reviewedClaim": "Rashi connects mourning by the whole house of Israel, men and women, with Aharon's pursuit of peace between people in conflict, including husbands and wives.",
+      "voiceBoundary": "Attributed commentary; not first-person testimony. Retrospective characterization after his death; do not put his own funeral or hypothetical peacemaking conversations in his mouth.",
+      "keywords": [
+        "Rashi",
+        "Numbers 20:29",
+        "Rashi",
+        "connects",
+        "mourning",
+        "by",
+        "the",
+        "whole",
+        "house",
+        "of"
+      ],
+      "usePolicy": "source-panel-only",
+      "candidatePolicy": "requires-explicit-exact-passage-study; no auto-activation",
+      "browseOnlyWholeLife": true,
+      "relatedReadingRef": "Pirkei Avot 1:12"
+    }
+  ],
+  "relatedReadings": [
+    {
+      "id": "aharon-b5ee89e2e2f7819f2081d2",
+      "personaIds": [
+        "aharon"
+      ],
+      "canonicalRef": "Pirkei Avot 1:12",
+      "ref": "Pirkei Avot 1:12",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.12",
+      "sourceLanguage": "he",
+      "version": "Mishnah, ed. Romm, Vilna 1913",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "הלל ושמאי קבלו מהם. הלל אומר הוי מתלמידיו של אהרן. אוהב שלום. ורודף שלום. אוהב את הבריות. ומקרבן לתורה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "author": "Avot",
+      "authorId": "avot",
+      "origin": {
+        "shard": "sages/avot/avot-work-0.json",
+        "sha256": "43b35da8a5bd4a6e25f5b06fc76f6ccf11d62309d92dc5fc8def5e4f7791fd91",
+        "id": "work-b7bc0ecb02451abdeb43",
+        "textSha256": "7ff7f8b4b0e2ab92f90cd171cf6c291a454f7ef107085e1e73837857df8d7262",
+        "editionExportSha256": "f1480e5a9c78153c616a85a9fb45ea7485f39036f05e39fd6e409c2b4eb51da1"
+      },
+      "kind": "related-reading",
+      "evidenceType": "rabbinic-teaching",
+      "evidenceRole": "later-teaching-about-subject",
+      "speaker": "Hillel",
+      "work": "Pirkei Avot",
+      "parshaIds": [],
+      "verseRef": null,
+      "earliestVerseRef": null,
+      "relatedReadingRef": "Rashi on Numbers 20:29:2",
+      "reviewedClaim": "Hillel urges students to emulate Aharon by loving and pursuing peace, loving people, and bringing them close to Torah.",
+      "voiceBoundary": "Hillel is speaking. This describes discipleship; it neither reports the words of Aharon nor identifies a Torah scene.",
+      "usePolicy": "source-panel-only",
+      "browseOnlyWholeLife": true
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "stageRanges": [
+    {
+      "stage": 9,
+      "start": "Genesis 37:1",
+      "end": "Genesis 40:23"
+    },
+    {
+      "stage": 10,
+      "start": "Genesis 41:1",
+      "end": "Genesis 44:17"
+    },
+    {
+      "stage": 11,
+      "start": "Genesis 44:18",
+      "end": "Genesis 47:27"
+    },
+    {
+      "stage": 12,
+      "start": "Genesis 47:28",
+      "end": "Genesis 50:26"
+    }
+  ],
+  "knownCanonicalCursors": [
+    "Genesis 38:1",
+    "Genesis 38:11",
+    "Genesis 38:23",
+    "Genesis 43:8",
+    "Genesis 43:9",
+    "Genesis 44:16",
+    "Genesis 44:18",
+    "Genesis 46:28",
+    "Genesis 49:8",
+    "Genesis 49:9"
+  ],
+  "personaCursorWindows": {
+    "yehudah": [
+      {
+        "stage": 9,
+        "start": "Genesis 38:23",
+        "end": "Genesis 38:23"
+      },
+      {
+        "stage": 10,
+        "start": "Genesis 43:8",
+        "end": "Genesis 43:8"
+      },
+      {
+        "stage": 10,
+        "start": "Genesis 43:9",
+        "end": "Genesis 43:9"
+      },
+      {
+        "stage": 11,
+        "start": "Genesis 44:18",
+        "end": "Genesis 44:18"
+      },
+      {
+        "stage": 11,
+        "start": "Genesis 44:18",
+        "end": "Genesis 44:18"
+      },
+      {
+        "stage": 11,
+        "start": "Genesis 46:28",
+        "end": "Genesis 46:28"
+      },
+      {
+        "stage": 11,
+        "start": "Genesis 46:28",
+        "end": "Genesis 46:28"
+      }
+    ]
+  },
+  "sameStageOnly": [
+    "yehudah"
+  ]
+}

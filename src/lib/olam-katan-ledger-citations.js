@@ -91,12 +91,16 @@ export function ledgerForPersona(entries, {figure,mode}) {
     (mode==='character'||(mode==='mefaresh'&&normalize(s.author??'')===normalize(figure.name??id))));
 }
 export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
-  const q=normalize(question);
+  const q=normalize(question)
+    .replace(/מיד (?:אחרי|לאחר)/gu,'$& immediately after')
+    .replace(/(?:גילה|חשף) את זהותו/gu,'$& revelation')
+    .replace(/(?:^| )ה(רמבן|רשי|ספורנו)(?= |$)/gu,' $1').trim();
   const all=ledgerForPersona(entries,{figure,mode});
   const expand=mode==='character'&& LIFE.test(q) && !SCENE.test(q);
   const active=Number(parsha?.id)||null;
   const scope=all.filter(s=>mode!=='character'||!active||expand||s.parshaIds.some(id=>id<=active));
   const words=tokens(q);
+
   const ranked=scope.map((s,i)=>{
     const original=normalize(s.hebrew);
     let score=intersects(words,tokens(original))*3;

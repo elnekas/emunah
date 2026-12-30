@@ -1,0 +1,1082 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "yitz-3108bb99eacf2e6ef6eb32",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 22:6:2",
+      "canonicalRef": "Rashi on Genesis 22:6:2",
+      "verseRef": "Genesis 22:6",
+      "episodeKey": "genesis-22-6",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.22.6.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וילכו שניהם יחדו. אַבְרָהָם שֶׁהָיָה יוֹדֵעַ שֶׁהוֹלֵךְ לִשְׁחֹט אֶת בְּנוֹ הָיָה הוֹלֵךְ בְּרָצוֹן וְשִׂמְחָה כְּיִצְחָק, שֶׁלֹּא הָיָה מַרְגִּישׁ בַּדָּבָר:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi contrasts Avraham's knowing readiness with Yitzchak walking on unaware.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Do not give Yitzchak knowledge of Avraham's private revelation; restrict to this point before the exchange.",
+      "keywords": [
+        "Rashi",
+        "Genesis 22:6",
+        "Rashi",
+        "contrasts",
+        "Avraham's",
+        "knowing",
+        "readiness",
+        "with",
+        "Yitzchak",
+        "walking"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-2ef62735a65ef4854fdb",
+        "textSha256": "90eb3063ff74959fcf8497d8ce9d9201a8892d77249f30ee33029da949f2270e",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 22:6",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-ca20b283dd5a3db04b8135",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Kli Yakar",
+      "authorId": "kli-yakar",
+      "ref": "Kli Yakar on Genesis 22:7:1",
+      "canonicalRef": "Kli Yakar on Genesis 22:7:1",
+      "verseRef": "Genesis 22:7",
+      "episodeKey": "genesis-22-7",
+      "url": "https://www.sefaria.org/Kli_Yakar_on_Genesis.22.7.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיֹּאמֶר אָבִי וגו׳. וְלֹא אָמַר לוֹ יִצְחָק עֲדַיִן כְּלוּם, אֶלָּא קְרָאוֹ ״אָבִי״ וְשָׁתַק, לְפִי שֶׁהִרְגִּישׁ יִצְחָק שֶׁרְצוֹן אָבִיו לְהַעֲלוֹתוֹ לְעוֹלָה וְחָשַׁב ״אִם כֵּן אֵינוֹ מְרַחֵם עָלַי כְּרַחֵם אָב עַל בָּנִים וְנֶהְפַּךְ לִי לְאַכְזָר״, כִּי לֹא יָדַע עֲדַיִן שֶׁזֶּה רְצוֹן בּוֹרְאוֹ. עַל כֵּן קְרָאוֹ ״אָבִי״ לְנַסּוֹתוֹ אִם יַעֲנֶנּוּ, שֶׁעֲדַיִן קָבוּעַ בְּלִבּוֹ שֶׁהוּא אָבִיו, אוֹ אִם כְּבָר הֵסִיחוֹ מִלִּבּוֹ כְּאִלּוּ אֵינוֹ בְּנוֹ, כִּי בָּזֶה רָצָה לֵידַע מִי יִהְיֶה הַנִּשְׁחָט. וְכַאֲשֶׁר עָנָה לוֹ ״הִנֶּנִּי בְנִי״ וְהוֹרָה לוֹ שֶׁעֲדַיִן כָּל גַּעְגּוּעָיו עָלָיו, אָמַר לוֹ ״אִם כֵּן אַיֵּה הַשֶּׂה לְעֹלָה?״ וְאָמַר לוֹ ״אֱלֹהִים יִרְאֶה לּוֹ הַשֶּׂה לְעֹלָה בְּנִי״ – לֹא אֲנִי בָּחַרְתִּי בְּךָ כִּי אִם אֱלֹהִים, וַאֲנִי וְאַתָּה שְׁנֵינוּ חַיָּבִים בִּכְבוֹדוֹ. אָז ״וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּיו״ (בראשית כב:ח) בְּכַוָּנָה אַחַת, לְאַפּוֹקֵי עַד הֵנָּה הָיוּ חֲלוּקִים בְּדַעְתָּם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Kli Yakar reads my father as testing whether his father's affection remained before Yitzchak asks about the lamb.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Commentator's reconstruction of suspicion, not unspoken fact or an extra quotation. Keep distinct from Rashi.",
+      "keywords": [
+        "Kli Yakar",
+        "Genesis 22:7",
+        "Kli",
+        "Yakar",
+        "reads",
+        "my",
+        "father",
+        "as",
+        "testing",
+        "whether"
+      ],
+      "origin": {
+        "shard": "sages/kli-yakar/kli-yakar-genesis-1.json",
+        "sha256": "f4327e097f530ea8cf66a3012698d7905caa0d1d0aaa786e82fccf6a02558194",
+        "id": "work-104fb05d2f8939829d75",
+        "textSha256": "cd7f0084386047ae9870685489990c3edbae76824c3286b130c41a362e8a09ac",
+        "editionExportSha256": "8af96c4d2b2b222e3d362b4e8a27afd1c092df12b5c757cb7c6e06339f58c27f"
+      },
+      "earliestVerseRef": "Genesis 22:7",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-50edf825abd2f475f94dd4",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 22:8:1",
+      "canonicalRef": "Rashi on Genesis 22:8:1",
+      "verseRef": "Genesis 22:8",
+      "episodeKey": "genesis-22-8",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.22.8.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "יראה לו השה. כְּלוֹמַר יִרְאֶה וְיִבְחַר לוֹ הַשֶּׂה, וְאִם אֵין שֶׂה, לעולה בני. וְאַף עַל פִּי שֶׁהֵבִין יִצְחָק שֶׁהוּא הוֹלֵךְ לְהִשָּׁחֵט,",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads Avraham's answer about the lamb as letting Yitzchak understand that he himself might be the offering.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The edition ends the sentence across adjacent comments. Pair with 22:8:2 for its conclusion; never place this knowledge earlier.",
+      "keywords": [
+        "Rashi",
+        "Genesis 22:8",
+        "Rashi",
+        "reads",
+        "Avraham's",
+        "answer",
+        "about",
+        "the",
+        "lamb",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-3732a7d7014a6adc122d",
+        "textSha256": "c386363c85d738027e40a2c70a30057f547bf32dfd04a49d26cd0708c4876d5a",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 22:8",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context",
+      "requiresTogether": [
+        "yitz-1566932796a35aaf568659"
+      ]
+    },
+    {
+      "id": "yitz-1566932796a35aaf568659",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        4
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 22:8:2",
+      "canonicalRef": "Rashi on Genesis 22:8:2",
+      "verseRef": "Genesis 22:8",
+      "episodeKey": "genesis-22-8",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.22.8.2",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וילכו שניהם יחדו. בְּלֵב שָׁוֶה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads their walking together as the two proceeding of one mind.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Paired continuation of 22:8:1, not recorded words spoken by Yitzchak.",
+      "keywords": [
+        "Rashi",
+        "Genesis 22:8",
+        "Rashi",
+        "reads",
+        "their",
+        "walking",
+        "together",
+        "as",
+        "the",
+        "two"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-54f569383818c9024243",
+        "textSha256": "745915b2ba7e8be874230d18b851b4b16ffb6394ce54ee112c7cb2824c6272f0",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 22:8",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context",
+      "requiresTogether": [
+        "yitz-50edf825abd2f475f94dd4"
+      ]
+    },
+    {
+      "id": "yitz-5976062dd26826b130bfbb",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 24:62:1",
+      "canonicalRef": "Sforno on Genesis 24:62:1",
+      "verseRef": "Genesis 24:62",
+      "episodeKey": "genesis-24-62",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.24.62.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "בָּא מִבּוֹא בְּאֵר לַחַי רֹאִי. לְהִתְפַּלֵּל בַּמָּקוֹם שֶׁבּוֹ נִשְׁמְעָה תְּפִלַּת שִׁפְחָתוֹ, וְקוֹדֶם שֶׁהִתְפַּלֵּל כְּבָר נִשְׁלַם עִנְיָנוֹ בְּחָרָן וְקָרְבָה אִשְׁתּוֹ לָבוֹא, עַל דֶּרֶךְ \"טֶרֶם יִקְרָאוּ וַאֲנִי אֶעֱנֶה\" (ישעיהו סה:כד).",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno connects Yitzchak's prayer near Hagar's well with a marriage arrangement already concluded in Haran.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Haran is narrator-level context, not something he witnessed or foresaw.",
+      "keywords": [
+        "Sforno",
+        "Genesis 24:62",
+        "Sforno",
+        "connects",
+        "Yitzchak's",
+        "prayer",
+        "near",
+        "Hagar's",
+        "well",
+        "with"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-dbca3965e0bf2f126c94",
+        "textSha256": "38541c7d1610c0dab4bdc95ad8f9e8c13c8a8798c65ffaf24b2b8d47536c304f",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 24:62",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-715023e6fb592303b6f3ec",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 24:66:1",
+      "canonicalRef": "Rashi on Genesis 24:66:1",
+      "verseRef": "Genesis 24:66",
+      "episodeKey": "genesis-24-66",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.24.66.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויספר העבד. גִּלָּה לוֹ נִסִּים שֶׁנַּעֲשׂוּ לוֹ, שֶׁקָּפְצָה לוֹ הָאָרֶץ וְשֶׁנִּזְדַּמְּנָה לוֹ רִבְקָה בִּתְּפִלָּתוֹ (בראשית רבה):",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the servant's report as recounting extraordinary travel and his prayer being met by Rivkah's arrival.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A secondhand report to Yitzchak after the journey, not his own eyewitness testimony.",
+      "keywords": [
+        "Rashi",
+        "Genesis 24:66",
+        "Rashi",
+        "reads",
+        "the",
+        "servant's",
+        "report",
+        "as",
+        "recounting",
+        "extraordinary"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-af18c7ce17d0161bea69",
+        "textSha256": "401072e6eaeeeb93b776df082d4462026c0d391ed43fa05144f54b6e6c69fde9",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 24:66",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-685bb6af15b72291b5c38d",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Genesis 24:67:1",
+      "canonicalRef": "Ramban on Genesis 24:67:1",
+      "verseRef": "Genesis 24:67",
+      "episodeKey": "genesis-24-67",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.24.67.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיְבִאֶהָ יִצְחָק הָאֹהֱלָה שָׂרָה אִמּוֹ חָסֵר הַנִּסְמָךְ, וְכָמוֹהוּ רַבִּים. וְטַעַם הַכָּתוּב כִּי יְסַפֵּר בַּכָּבוֹד שֶׁנָּהַג יִצְחָק בְּאִמּוֹ, כִּי מֵעֵת שֶׁמֵּתָה שָׂרָה לֹא נָטוּ אָהֳלָהּ, כִּי אָמְרוּ לֹא תָּבֹא אִשָּׁה אַחֶרֶת אֶל אֹהֶל הַגְּבִירָה הַנִּכְבֶּדֶת, וְכַאֲשֶׁר רָאָה רִבְקָה הֱבִיאָהּ אֶל הָאֹהֶל הַהוּא לִכְבוֹדָהּ, וְשָׁם לְקָחָהּ. וְזֶה טַעַם \"וַיֶּאֱהָבֶהָ וַיִּנָּחֵם\", יִרְמֹז שֶׁהָיָה מִצְטַעֵר מְאֹד עַל אִמּוֹ וְרָחַק מִמֶּנּוּ מְנַחֵם, עַד שֶׁנִּחַם בְּאִשְׁתּוֹ בְּאַהֲבָתוֹ אוֹתָהּ, כִּי מָה טַעַם שֶׁיַּזְכִּיר הַכָּתוּב אַהֲבַת הָאִישׁ בְּאִשְׁתּוֹ. וְאוּנְקְלוֹס (תרגום אונקלוס על בראשית כ\"ד:ס\"ז) פֵּרֵשׁ, וַיְבִיאֶהָ יִצְחָק הָאֹהֱלָה וְהִנֵּה הִיא שָׂרָה אִמּוֹ, וְלָכֵן הִזְכִּיר הָאַהֲבָה, כִּי מִפְּנֵי צִדְקָתָהּ וְכִשְׁרוֹן מַעֲשֶׂיהָ אֲהֵבָהּ וְנִחַם בָּהּ. וְכָךְ הִזְכִּירוּ בִּבְרֵאשִׁית רַבָּה (בראשית רבה ס':ט\"ז), עַד שֶׁלֹּא מֵתָה שָׂרָה הָיְתָה בְּרָכָה מְצוּיָה בָּעִסָּה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban explains the honor shown to Sarah's tent and his consolation in loving Rivkah; he also reports Onkelos's reading about her righteousness.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Do not merge Ramban's account of the tent with Onkelos's explanation or quote either as private speech.",
+      "keywords": [
+        "Ramban",
+        "Genesis 24:67",
+        "Ramban",
+        "explains",
+        "the",
+        "honor",
+        "shown",
+        "to",
+        "Sarah's",
+        "tent"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-2.json",
+        "sha256": "cf56c2e45ecabe42e9dc72aeb8e942e7d7bcf328f421ad62b858fa5ed96142c5",
+        "id": "work-44baa83cfb73ff835049",
+        "textSha256": "8ae9607f14e5ea9faa660f9d6fd95b6f417aa625442ffaeffceef6ee5f589fea",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "earliestVerseRef": "Genesis 24:67",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-c5c86b33690ff6aaa5a849",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        5
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 24:67:2",
+      "canonicalRef": "Haamek Davar on Genesis 24:67:2",
+      "verseRef": "Genesis 24:67",
+      "episodeKey": "genesis-24-67",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.24.67.2",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויאהבה. דמזה דכתיב ותהי לו לאשה אין הוכחה שאהבה. שהרי הי׳ מוכרח לישאנה כי לא בנקל ימצא בתולה ממשפחתו דוקא. מש״ה הוצרך הכתוב לפרש שמצא ממנה קורת רוח מאהבה עד שבה התנחם מעצבונו על אמו:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv sees the added statement that Yitzchak loved Rivkah as distinguishing genuine comfort in her from the fact of their marriage.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Interpretation of the wording, not access to unrecorded thoughts or physical attraction.",
+      "keywords": [
+        "Netziv",
+        "Genesis 24:67",
+        "Netziv",
+        "sees",
+        "the",
+        "added",
+        "statement",
+        "that",
+        "Yitzchak",
+        "loved"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-c5b6fd4c6b1aaf2b3f4d",
+        "textSha256": "5f7229ae8e71e9e823cead72ec138792defc6590b51eced6b9caeab9c39ef1a0",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 24:67",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-48b5f3fb2109c036b0dbe8",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 25:21:1",
+      "canonicalRef": "Rashi on Genesis 25:21:1",
+      "verseRef": "Genesis 25:21",
+      "episodeKey": "genesis-25-21",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.25.21.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעתר. הִרְבָּה וְהִפְצִיר בִּתְפִלָּה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads the verb for Yitzchak's prayer as persistent, repeated entreaty.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The prayer's wording is not recorded; no oracle was given to him in 25:23.",
+      "keywords": [
+        "Rashi",
+        "Genesis 25:21",
+        "Rashi",
+        "reads",
+        "the",
+        "verb",
+        "for",
+        "Yitzchak's",
+        "prayer",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-44a957cdc1be54902dfa",
+        "textSha256": "d0c16b57fdad4758a40c41516653c5b44ac3c2ccb5f10f6b460efab6ec703440",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 25:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-92d1ddde1c3562c4b1b013",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 25:21:3",
+      "canonicalRef": "Rashi on Genesis 25:21:3",
+      "verseRef": "Genesis 25:21",
+      "episodeKey": "genesis-25-21",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.25.21.3",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "לנכח אשתו. זֶה עוֹמֵד בְּזָוִית זוֹ וּמִתְפַּלֵּל וְזוֹ עוֹמֶדֶת בְּזָוִית זוֹ וּמִתְפַּלֶּלֶת:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi reads opposite his wife as Yitzchak and Rivkah each praying from a separate corner.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. An interpretive picture, not the verse's literal description or firsthand memory.",
+      "keywords": [
+        "Rashi",
+        "Genesis 25:21",
+        "Rashi",
+        "reads",
+        "opposite",
+        "his",
+        "wife",
+        "as",
+        "Yitzchak",
+        "and"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-a0677969c5cac6fdb357",
+        "textSha256": "c555206b1c4b078d2b78483a57c09db2a014c857d725568c5a54792c954344e3",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 25:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-d993755fdfb9626ce8995d",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 25:21:1",
+      "canonicalRef": "Sforno on Genesis 25:21:1",
+      "verseRef": "Genesis 25:21",
+      "episodeKey": "genesis-25-21",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.25.21.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "לְנֹכַח אִשְׁתּוֹ. אַף עַל פִּי שֶׁהֻבְטַח עַל הַזֶּרַע שֶׁיִּירַשׁ, הִתְפַּלֵּל לָאֵל יִתְבָּרַךְ שֶׁיִּתֵּן לוֹ אוֹתוֹ הַזֶּרַע מִזֹּאת הַהֲגוּנָה הַנִּצֶּבֶת נִכְחוֹ:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno explains that despite the promise of descendants, Yitzchak prayed that they should come through this worthy wife.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Commentator's explanation, not the words of a prayer or knowledge of Rivkah's later oracle.",
+      "keywords": [
+        "Sforno",
+        "Genesis 25:21",
+        "Sforno",
+        "explains",
+        "that",
+        "despite",
+        "the",
+        "promise",
+        "of",
+        "descendants,"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-45890078e832cda1d1bb",
+        "textSha256": "6892c0695101ba3d990b735eb8c77aac3674d707da440ccfd71f5e0998ca0bdb",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 25:21",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-573eed8307f8f8a3a22332",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 26:17:1",
+      "canonicalRef": "Or HaChaim on Genesis 26:17:1",
+      "verseRef": "Genesis 26:17",
+      "episodeKey": "genesis-26-17",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.26.17.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיִּחַן בְּנַחַל גְּרָר. כִּי לֹא רָצָה לַעֲקוֹר אֶת דִּירָתוֹ מֵאֶרֶץ פְּלִשְׁתִּים בְּהֶחְלֵט, לְצַד מִצְוַת הַמֶּלֶךְ מַלְכּוֹ שֶׁל עוֹלָם הִיא לֵאמֹר (בראשית כו:ג) ״גּוּר בָּאָרֶץ הַזֹּאת״. וַהֲגַם שֶׁנֹּאמַר שֶׁהַמָּקוֹם הַהוּא לֹא הָיָה בִּכְלַל מַה שֶׁאָמַר לוֹ ה׳ ״שְׁכֹן בָּאָרֶץ״, אַף עַל פִּי כֵן אָנוּס הָיָה מֵהַמֶּלֶךְ אֲדוֹן הָאָרֶץ. וְאוּלַי כִּי עָשָׂה ה׳ כָּכָה לְנִסָּיוֹן, שֶׁהֲגַם שֶׁאָמַר לוֹ ה׳ ״לְךָ וּלְזַרְעֲךָ אֶתֵּן אֶת כָּל הָאֲרָצוֹת״, אַף עַל פִּי כֵן לֹא נְתָנוּהוּ אֲפִלּוּ לָשֶׁבֶת שָׁם כְּאַחַד הָעָם, אִם לֹא יְהַרְהֵר אַחַר הַשְּׁכִינָה, וּכְמוֹ כֵן עָשָׂה לְאַבְרָהָם.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim reads the move into the valley as Yitzchak remaining in the territory where Hashem had instructed him to dwell.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The commentator separately proposes a possible test of trust, not a Torah statement of motive.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 26:17",
+        "Or",
+        "HaChaim",
+        "reads",
+        "the",
+        "move",
+        "into",
+        "the",
+        "valley"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-2.json",
+        "sha256": "426419cf8603f32ef906147f9dc21a5906ec985491e698d1a9714fceca9a2ce7",
+        "id": "work-17727338d329fdf857e3",
+        "textSha256": "624291a59c62a7de7362f50b55e20c53cd0ed7d3c7095ecda6c8f429b43d12d6",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 26:17",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-39c16d1e61e32d9cb60115",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 26:18:2",
+      "canonicalRef": "Haamek Davar on Genesis 26:18:2",
+      "verseRef": "Genesis 26:18",
+      "episodeKey": "genesis-26-18",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.26.18.2",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויקרא להן שמות וגו׳. למען לא יוכלו לערער עליהם אחרי אשר כבר החזיק בם בימי אברהם בלי ערעור:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv reads preserving Avraham's old well names as identifying the earlier, undisputed claim to them.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Explanatory inference, not recorded internal strategy or a modern property ruling.",
+      "keywords": [
+        "Netziv",
+        "Genesis 26:18",
+        "Netziv",
+        "reads",
+        "preserving",
+        "Avraham's",
+        "old",
+        "well",
+        "names",
+        "as"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-2215e2b2ee7832169296",
+        "textSha256": "bc08b7c58d6c0b164e63da9918c07eee0ef67a58b6fdaede2ce51a926bfe4fa9",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 26:18",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-234debf00cac0252cf08a6",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 26:22:3",
+      "canonicalRef": "Haamek Davar on Genesis 26:22:3",
+      "verseRef": "Genesis 26:22",
+      "episodeKey": "genesis-26-22",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.26.22.3",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ולא רבו עליה. וזה היה בהשגחת ה׳:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv interprets the third well's lack of opposition as providence rather than chance.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Yitzchak's actual words acknowledging Hashem are in Genesis 26:22; the interpretation is Netziv's.",
+      "keywords": [
+        "Netziv",
+        "Genesis 26:22",
+        "Netziv",
+        "interprets",
+        "the",
+        "third",
+        "well's",
+        "lack",
+        "of",
+        "opposition"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-8f2005551953f27c0075",
+        "textSha256": "8f110e2543970fc2e17b589c13f9c60923efeee39de2d5016891f0b96a3dd2eb",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 26:22",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-7721eb1ca630d4cc5e5cab",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 26:27:1",
+      "canonicalRef": "Haamek Davar on Genesis 26:27:1",
+      "verseRef": "Genesis 26:27",
+      "episodeKey": "genesis-26-27",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.26.27.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "מדוע באתם אלי. מתחלה הראה להם שאינו נבעת מפניהם וכמו שהראה אברהם לעיל כ׳ ט״ו ע״כ אמר אם רק חברת מריעות באתם לעשות עמדי איזה אהבה תקוו ממני אחר שהראיתם לדעת ששנאתם אותי:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv reads Yitzchak's question as showing that he is not intimidated and as challenging the affections of former antagonists.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Distinguish the commentator's interpretation from Yitzchak's recorded question or a general instruction to be hostile.",
+      "keywords": [
+        "Netziv",
+        "Genesis 26:27",
+        "Netziv",
+        "reads",
+        "Yitzchak's",
+        "question",
+        "as",
+        "showing",
+        "that",
+        "he"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-e4222aa63336c4add216",
+        "textSha256": "bc478053ae809784ae566ff760de77c7eab17b808ae0c9ddc8383c04b205523a",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 26:27",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-341039b0277ce38b98f33f",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 26:30:1",
+      "canonicalRef": "Haamek Davar on Genesis 26:30:1",
+      "verseRef": "Genesis 26:30",
+      "episodeKey": "genesis-26-30",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.26.30.1",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "ויעש להם משתה. כדרך הצדיקים להתפייס בנקל ולהמצא למי שמבקש שלום:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv takes Yitzchak's feast as a righteous person's readiness to reconcile when others seek peace.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A reading of the hospitality, not a mandatory rule to trust every adversary.",
+      "keywords": [
+        "Netziv",
+        "Genesis 26:30",
+        "Netziv",
+        "takes",
+        "Yitzchak's",
+        "feast",
+        "as",
+        "a",
+        "righteous",
+        "person's"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-519576c11ba5db721aac",
+        "textSha256": "b882199d8922551bf3545bb463449d3505f14852faa87f2c2edfe02a4e1ee44f",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 26:30",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-71f4accd5019655f3738f3",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Netziv",
+      "authorId": "netziv",
+      "ref": "Haamek Davar on Genesis 26:31:5",
+      "canonicalRef": "Haamek Davar on Genesis 26:31:5",
+      "verseRef": "Genesis 26:31",
+      "episodeKey": "genesis-26-31",
+      "url": "https://www.sefaria.org/Haamek_Davar_on_Genesis.26.31.5",
+      "version": "Sefer Torat Elohim, Vilna 1879",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002095301",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "וילכו מאתו בשלום. יותר ממה שבקשו ממנו שלא יעשה עמם רעה אלא גם הוסיף אהבה ושלום. ועי׳ בפתיחת הספר הלז:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Netziv interprets the peaceful parting as giving friendship beyond the nonaggression the visitors had requested.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Not a universal demand that every harmed party reconcile or forget.",
+      "keywords": [
+        "Netziv",
+        "Genesis 26:31",
+        "Netziv",
+        "interprets",
+        "the",
+        "peaceful",
+        "parting",
+        "as",
+        "giving",
+        "friendship"
+      ],
+      "origin": {
+        "shard": "sages/netziv/netziv-genesis-1.json",
+        "sha256": "fc0200ec88365648568b47b20b950705517a7dc294da14839dc6dacba324915b",
+        "id": "work-fac4f455f07dcf3832c1",
+        "textSha256": "a8ae1c215424ff471a9a4d09d81fd6ee1cec88cac95074b3d2a7fef1aff3f19f",
+        "editionExportSha256": "d209664af01516bcd7c7e6185746d279a0255c7691aa3f7ce3f2bec43cc9664c"
+      },
+      "earliestVerseRef": "Genesis 26:31",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-ac1ae442200ca2e1593f82",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Sforno",
+      "authorId": "sforno",
+      "ref": "Sforno on Genesis 26:26:1",
+      "canonicalRef": "Sforno on Genesis 26:26:1",
+      "verseRef": "Genesis 26:26",
+      "episodeKey": "genesis-26-26",
+      "url": "https://www.sefaria.org/Sforno_on_Genesis.26.26.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַאֲבִימֶלֶךְ הָלַךְ. אַחַר שֶׁהִתְעוֹרֵר לִקְרֹא בְּשֵׁם ה', כָּרוּ שָׁם עַבְדֵי יִצְחָק בְּאֵר מַצְלַחַת בִּלְתִּי מְרִיבָה, וַאֲבִימֶלֶךְ הָלַךְ אֵלָיו לִכְרוֹת בְּרִית וְלֹא הִזִּיקוּהוּ עוֹד.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Sforno connects calling upon Hashem with finding an uncontested well and Avimelech coming to make a covenant.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. A commentator's account of this sequence, not a guarantee that prayer prevents every conflict.",
+      "keywords": [
+        "Sforno",
+        "Genesis 26:26",
+        "Sforno",
+        "connects",
+        "calling",
+        "upon",
+        "Hashem",
+        "with",
+        "finding",
+        "an"
+      ],
+      "origin": {
+        "shard": "sages/sforno/sforno-genesis-0.json",
+        "sha256": "d55470815cee081833a10ea2bb63c60a973632d8f4d31d925a59fd7f59ec8740",
+        "id": "work-a66a0717fecfd3515ffc",
+        "textSha256": "ea5f5cc3fba5c89be66c0a9b8ca3585e440cf7c6888efce36be71a6684a1fdcd",
+        "editionExportSha256": "7925b7935fbc174bde5261fc5dac5f7ea1fac4190480e56e068aa01d73f2606e"
+      },
+      "earliestVerseRef": "Genesis 26:26",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-1b224c5975250dde575a23",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Rashi",
+      "authorId": "rashi",
+      "ref": "Rashi on Genesis 27:36:1",
+      "canonicalRef": "Rashi on Genesis 27:36:1",
+      "verseRef": "Genesis 27:36",
+      "episodeKey": "genesis-27-36",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.27.36.1",
+      "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "hebrew": "הכי קרא שמו. לְשׁוֹן תֵּמַהּ הוּא, כְּמוֹ הֲכִי אָחִי אַתָּה, שֶׁמָּא לְכָךְ נִקְרָא שְׁמוֹ יַעֲקֹב עַל שֵׁם סוֹפוֹ שֶׁהוּא עָתִיד לְעָקְבֵנִי? תַּנְחוּמָא. לָמָּה חָרַד יִצְחָק? אָמַר שֶׁמָּא עָוֹן יֵשׁ בִּי שֶׁבֵּרַכְתִּי קָטָן לִפְנֵי גָּדוֹל וְשִׁנִּיתִי סֵדֶר הַיַּחַס, הִתְחִיל עֵשָׂו מְצָעֵק וַיַּעְקְבֵנִי זֶה פַעֲמַיִם, אָמַר לוֹ אָבִיו מֶה עָשָׂה לְךָ? אָמַר לוֹ אֶת בְּכֹרָתִי לָקָח, אָמַר בְּכָךְ הָיִיתִי מֵצֵר וְחָרֵד שֶׁמָּא עָבַרְתִּי עַל שׁוּרַת הַדִּין, עַכְשָׁו לַבְּכוֹר בֵּרַכְתִּי, גַּם בָּרוּךְ יִהְיֶה:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Rashi presents a midrash in which Esav's account of the birthright sale relieves Yitzchak's concern about giving the birth-order blessing wrongly.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Late midrashic explanation at this verse, not literal reported conversation or a reason known before Esav speaks.",
+      "keywords": [
+        "Rashi",
+        "Genesis 27:36",
+        "Rashi",
+        "presents",
+        "a",
+        "midrash",
+        "in",
+        "which",
+        "Esav's",
+        "account"
+      ],
+      "origin": {
+        "shard": "sages/rashi/rashi-genesis-1.json",
+        "sha256": "629f3d97ec04547b2ffa7a4768b46d07677cb2fdfa33f9ac85bd9e24b15f609a",
+        "id": "work-11fc2e46ca3c476be8b6",
+        "textSha256": "49c9fa31a73cf4c76ed4d4807c34778558a884fd53363abf58cda63c182de1d1",
+        "editionExportSha256": "7cdeb594b567d84be846238971723d542f98f54a0c21afaa45e12c35d54f4416"
+      },
+      "earliestVerseRef": "Genesis 27:36",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-6cee12ae04d984b34cb037",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ohr HaChaim",
+      "authorId": "ohr-hachaim",
+      "ref": "Or HaChaim on Genesis 27:39:1",
+      "canonicalRef": "Or HaChaim on Genesis 27:39:1",
+      "verseRef": "Genesis 27:39",
+      "episodeKey": "genesis-27-39",
+      "url": "https://www.sefaria.org/Or_HaChaim_on_Genesis.27.39.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "וַיַּעַן יִצְחָק אָבִיו. פֵּירוּשׁ נְתִינַת טַעַם לָמָּה חָזַר לְבָרְכוֹ, לְצַד רַחֲמֵי אָב כְּשֶׁבָּכָה נִכְמְרוּ רַחֲמָיו.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Or HaChaim explains the additional blessing as a father's compassion awakened by Esav's tears.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. The Torah records tears and a blessing; the motive is this commentator's interpretation.",
+      "keywords": [
+        "Ohr HaChaim",
+        "Genesis 27:39",
+        "Or",
+        "HaChaim",
+        "explains",
+        "the",
+        "additional",
+        "blessing",
+        "as",
+        "a"
+      ],
+      "origin": {
+        "shard": "sages/ohr-hachaim/ohr-hachaim-genesis-3.json",
+        "sha256": "00b4a4b79c0af5cb7a3d16faa475c45ad2e687867ab8e41b24fb9a532c13a55a",
+        "id": "work-8748dbe0d57e5da67c52",
+        "textSha256": "3dd125a180a7e937035ba022a54baba27223de0e0a5fd2ce15b9cb5640fa39f3",
+        "editionExportSha256": "2773ee0be76dffce91b0513373a061ecb0a5a7c9debcb77a2cde226bae98d647"
+      },
+      "earliestVerseRef": "Genesis 27:39",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "display-and-attributed-context"
+    },
+    {
+      "id": "yitz-2418abb0d27ad62de71092",
+      "personaIds": [
+        "yitzchak"
+      ],
+      "parshaIds": [
+        6
+      ],
+      "kind": "commentary",
+      "evidenceType": "commentary",
+      "evidenceRole": "attributed-interpretation",
+      "sourceLanguage": "he",
+      "author": "Ramban",
+      "authorId": "ramban",
+      "ref": "Ramban on Genesis 27:39:1",
+      "canonicalRef": "Ramban on Genesis 27:39:1",
+      "verseRef": "Genesis 27:39",
+      "episodeKey": "genesis-27-39",
+      "url": "https://www.sefaria.org/Ramban_on_Genesis.27.39.1",
+      "version": "Sefaria Vocalized Edition",
+      "versionSource": "https://www.sefaria.org/",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hebrew": "הִנֵּה מִשְׁמַנֵּי הָאָרֶץ יִהְיֶה מוֹשָׁבֶךָ טַעַם \"הִנֵּה\" לֵאמֹר הִנֵּה אוּכַל לָתֵת לְךָ מִשְׁמַנֵּי הָאָרֶץ וּמִטַּל הַשָּׁמַיִם, כִּי לִשְׁנֵיכֶם יַסְפִּיק שֶׁיִּהְיֶה מִשְׁמַנֵּי הָאָרֶץ וְטַל הַשָּׁמַיִם, אֲבָל בְּעִנְיַן הַמֶּמְשָׁלָה, שֶׁלּוֹ תִּהְיֶה וְלוֹ תַּעֲבֹד. וְלֹא נָתַן לוֹ גַּם כֵּן רֹב דָּגָן וְתִירוֹשׁ כְּאָחִיו, כִּי רָצָה לְכַבֵּד הַמְּבֹרָךְ רִאשׁוֹנָה עָלָיו. וְאַחֲרֵי כֵן אָמַר לְיַעֲקֹב \"וְיִתֶּן לְךָ אֶת בִּרְכַּת אַבְרָהָם לְרִשְׁתְּךָ אֶת אֶרֶץ מְגֻרֶיךָ\" (בראשית כ\"ח:ד'), לִהְיוֹת לוֹ רֹב הַדָּגָן וְהַתִּירוֹשׁ בְּאֶרֶץ כְּנַעַן מַתְּנַת אַבְרָהָם, וּלְעֵשָׂו יִהְיֶה הַטַּל וּמִשְׁמַנֵּי הָאָרֶץ בְּאֶרֶץ אַחֶרֶת:",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "reviewedClaim": "Ramban distinguishes fertile land and dew, possible for both sons, from Yaakov's precedence and the promise of Avraham.",
+      "voiceBoundary": "Attributed commentary, never first-person testimony. Not a retraction or equal division. The later chapter 28 cited by Ramban is retrospective, not this earlier speaker's memory.",
+      "keywords": [
+        "Ramban",
+        "Genesis 27:39",
+        "Ramban",
+        "distinguishes",
+        "fertile",
+        "land",
+        "and",
+        "dew,",
+        "possible",
+        "for"
+      ],
+      "origin": {
+        "shard": "sages/ramban/ramban-genesis-2.json",
+        "sha256": "cf56c2e45ecabe42e9dc72aeb8e942e7d7bcf328f421ad62b858fa5ed96142c5",
+        "id": "work-09f7aeed5f899ebac3e2",
+        "textSha256": "64e9bae1e2949e833b383137180b526faff9acbe9a85c1dbe28ee237fac47b34",
+        "editionExportSha256": "fd17ecc30b789bb491f8bcdba769010aca2386b97901672e2b01444199b10aec"
+      },
+      "earliestVerseRef": "Genesis 27:39",
+      "candidatePolicy": "requires-verse-aware-scope; attributed-interpretation-only",
+      "usePolicy": "source-panel-only"
+    }
+  ]
+}

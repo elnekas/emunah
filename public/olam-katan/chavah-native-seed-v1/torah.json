@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "chavah-torah-2-21-25",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 2:21-25",
+      "hebrew": "ויפל יהוה אלהים תרדמה על האדם ויישן ויקח אחת מצלעתיו ויסגר בשר תחתנה\nויבן יהוה אלהים את הצלע אשר לקח מן האדם לאשה ויבאה אל האדם\nויאמר האדם זאת הפעם עצם מעצמי ובשר מבשרי לזאת יקרא אשה כי מאיש לקחה זאת\nעל כן יעזב איש את אביו ואת אמו ודבק באשתו והיו לבשר אחד\nויהיו שניהם ערומים האדם ואשתו ולא יתבששו",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.2.21-25",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "partnership",
+        "wife",
+        "family",
+        "pareja",
+        "esposa",
+        "familia",
+        "אשה",
+        "בשר אחד"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 2:21–22: narrator describes Adam’s sleep, Hashem forming the woman and bringing her to him; this is not Chavah’s claimed memory of her own formation. 2:23 is Adam’s speech about her, not her words. 2:24 is narrator’s explanation, 2:25 joint narrative. No direct Chavah speech or private thoughts in these verses.",
+      "canonicalRef": "Genesis 2:21-25",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    },
+    {
+      "id": "chavah-torah-3-1-5",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 3:1-5",
+      "canonicalRef": "Genesis 3:1-5",
+      "hebrew": "וְהַנָּחָשׁ֙ הָיָ֣ה עָר֔וּם מִכֹּל֙ חַיַּ֣ת הַשָּׂדֶ֔ה אֲשֶׁ֥ר עָשָׂ֖ה יְהֹוָ֣ה אֱלֹהִ֑ים וַיֹּ֙אמֶר֙ אֶל־הָ֣אִשָּׁ֔ה אַ֚ף כִּֽי־אָמַ֣ר אֱלֹהִ֔ים לֹ֣א תֹֽאכְל֔וּ מִכֹּ֖ל עֵ֥ץ הַגָּֽן׃\nוַתֹּ֥אמֶר הָֽאִשָּׁ֖ה אֶל־הַנָּחָ֑שׁ מִפְּרִ֥י עֵֽץ־הַגָּ֖ן נֹאכֵֽל׃\nוּמִפְּרִ֣י הָעֵץ֮ אֲשֶׁ֣ר בְּתוֹךְ־הַגָּן֒ אָמַ֣ר אֱלֹהִ֗ים לֹ֤א תֹֽאכְלוּ֙ מִמֶּ֔נּוּ וְלֹ֥א תִגְּע֖וּ בּ֑וֹ פֶּן־תְּמֻתֽוּן׃\nוַיֹּ֥אמֶר הַנָּחָ֖שׁ אֶל־הָֽאִשָּׁ֑ה לֹֽא־מ֖וֹת תְּמֻתֽוּן׃\nכִּ֚י יֹדֵ֣עַ אֱלֹהִ֔ים כִּ֗י בְּיוֹם֙ אֲכׇלְכֶ֣ם מִמֶּ֔נּוּ וְנִפְקְח֖וּ עֵֽינֵיכֶ֑ם וִהְיִיתֶם֙ כֵּֽאלֹהִ֔ים יֹדְעֵ֖י ט֥וֹב וָרָֽע׃",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.3.1-5",
+      "version": "Miqra according to the Masorah",
+      "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+      "license": "CC-BY-SA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria. Five original verse strings, preserving the edition’s marks; joined with line breaks. This excerpt is CC BY-SA 4.0.",
+      "attributionUrl": "https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+      "sourceProvider": "Hebrew Wikisource MAM",
+      "keywords": [
+        "snake",
+        "serpent",
+        "temptation",
+        "touch",
+        "fruit",
+        "tree",
+        "desire",
+        "command",
+        "choice",
+        "serpiente",
+        "tentación",
+        "tocar",
+        "fruto",
+        "árbol",
+        "deseo",
+        "mandato",
+        "elección",
+        "נחש",
+        "לגעת",
+        "פרי",
+        "עץ",
+        "טוב ורע",
+        "פיתוי",
+        "בחירה"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 3:1 begins with narration and then the serpent addresses the woman. 3:2–3 Chavah answers the serpent: the statement about neither eating nor touching the particular tree is her reported account in this exchange. The directly recorded command to Adam in Genesis 2:16–17 says not to eat; it does not mention touching. Do not invent how Chavah learned the command or call the additional warning Hashem’s own quoted command. 3:4–5 the serpent speaks, not Chavah; its claims are its words, not Hashem’s or established truth. No additional private thoughts or dialogue are given.",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    },
+    {
+      "id": "chavah-torah-3-6-13",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 3:6-13",
+      "hebrew": "ותרא האשה כי טוב העץ למאכל וכי תאוה הוא לעינים ונחמד העץ להשכיל ותקח מפריו ותאכל ותתן גם לאישה עמה ויאכל\nותפקחנה עיני שניהם וידעו כי עירמם הם ויתפרו עלה תאנה ויעשו להם חגרת\nוישמעו את קול יהוה אלהים מתהלך בגן לרוח היום ויתחבא האדם ואשתו מפני יהוה אלהים בתוך עץ הגן\nויקרא יהוה אלהים אל האדם ויאמר לו איכה\nויאמר את קלך שמעתי בגן ואירא כי עירם אנכי ואחבא\nויאמר מי הגיד לך כי עירם אתה המן העץ אשר צויתיך לבלתי אכל ממנו אכלת\nויאמר האדם האשה אשר נתתה עמדי הוא נתנה לי מן העץ ואכל\nויאמר יהוה אלהים לאשה מה זאת עשית ותאמר האשה הנחש השיאני ואכל",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.3.6-13",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "choice",
+        "hiding",
+        "responsibility",
+        "elección",
+        "esconderse",
+        "responsabilidad",
+        "איכה"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 3:6 narrator describes Chavah seeing the tree as good to eat, desirable to the eyes and desirable for becoming wise, eating and giving to her husband, who eats. 3:7–8 joint narrative of awareness, covering, hearing Hashem and hiding. 3:9–12 Hashem addresses Adam; Adam, not Chavah, replies in 3:10 and 3:12. 3:13 Hashem addresses Chavah and she answers הנחש השיאני ואכל. Do not invent a private motive or additional words, and distinguish a supplied interpretation of the inner self from the Torah’s account.",
+      "canonicalRef": "Genesis 3:6-13",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    },
+    {
+      "id": "chavah-torah-3-16-21",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 3:16-21",
+      "hebrew": "אל האשה אמר הרבה ארבה עצבונך והרנך בעצב תלדי בנים ואל אישך תשוקתך והוא ימשל בך\nולאדם אמר כי שמעת לקול אשתך ותאכל מן העץ אשר צויתיך לאמר לא תאכל ממנו ארורה האדמה בעבורך בעצבון תאכלנה כל ימי חייך\nוקוץ ודרדר תצמיח לך ואכלת את עשב השדה\nבזעת אפיך תאכל לחם עד שובך אל האדמה כי ממנה לקחת כי עפר אתה ואל עפר תשוב\nויקרא האדם שם אשתו חוה כי הוא היתה אם כל חי\nויעש יהוה אלהים לאדם ולאשתו כתנות עור וילבשם",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.3.16-21",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "consequence",
+        "garments",
+        "Eve",
+        "consecuencias",
+        "vestiduras",
+        "חוּה",
+        "כתנות עור"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 3:16 Hashem addresses the woman about pain, pregnancy, childbirth and her relationship; those are words addressed to her, not her speech. 3:17–19 Hashem addresses Adam. 3:20 narrator reports Adam naming his wife Chavah and explains the name; she is not the speaker. 3:21 narrator reports Hashem making garments for both. No claim that she witnessed later childbirth when these words were spoken, and no unquoted private emotions.",
+      "canonicalRef": "Genesis 3:16-21",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    },
+    {
+      "id": "chavah-torah-4-1-2",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 4:1-2",
+      "hebrew": "והאדם ידע את חוה אשתו ותהר ותלד את קין ותאמר קניתי איש את יהוה\nותסף ללדת את אחיו את הבל ויהי הבל רעה צאן וקין היה עבד אדמה",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.4.1-2",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "birth",
+        "Cain",
+        "Abel",
+        "nacimiento",
+        "Caín",
+        "הבל",
+        "קין"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 4:1 narrator describes Adam and Chavah, her bearing Cain, and Chavah’s actual words קניתי איש את יהוה. V2 narrator describes the birth of Hevel and the occupations of the two brothers. Do not supply dialogue or pretend that the narrator’s words articulate her inner feelings.",
+      "canonicalRef": "Genesis 4:1-2",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    },
+    {
+      "id": "chavah-torah-4-25",
+      "personaIds": [
+        "chavah"
+      ],
+      "kind": "torah",
+      "author": null,
+      "ref": "Genesis 4:25",
+      "hebrew": "וידע אדם עוד את אשתו ותלד בן ותקרא את שמו שת כי שת לי אלהים זרע אחר תחת הבל כי הרגו קין",
+      "parshaIds": [
+        1
+      ],
+      "url": "https://www.sefaria.org/Genesis.4.25",
+      "version": "Tanach with Text Only",
+      "license": "Public Domain",
+      "licenseUrl": null,
+      "versionSource": "http://www.tanach.us/Tanach.xml",
+      "keywords": [
+        "Seth",
+        "loss",
+        "birth",
+        "pérdida",
+        "nacimiento",
+        "שת"
+      ],
+      "evidenceRole": "narrative-context",
+      "sourceSpeaker": "Genesis 4:25 narrator describes Adam knowing his wife again, her bearing and naming Seth; כי שת לי אלהים זרע אחר תחת הבל כי הרגו קין is Chavah’s own reported explanation. This states the loss and Cain’s act in her words, not that she witnessed the act or that any further private conversation or emotional reaction was recorded.",
+      "canonicalRef": "Genesis 4:25",
+      "excerptPart": 1,
+      "excerptParts": 1,
+      "sourceSpeakerLocale": "en"
+    }
+  ]
+}

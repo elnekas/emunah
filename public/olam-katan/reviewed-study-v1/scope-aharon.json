@@ -1,0 +1,154 @@
+{
+  "stageRanges": [
+    {
+      "stage": 13,
+      "start": "Exodus 1:1",
+      "end": "Exodus 6:1"
+    },
+    {
+      "stage": 14,
+      "start": "Exodus 6:2",
+      "end": "Exodus 9:35"
+    },
+    {
+      "stage": 20,
+      "start": "Exodus 27:20",
+      "end": "Exodus 30:10"
+    },
+    {
+      "stage": 21,
+      "start": "Exodus 30:11",
+      "end": "Exodus 34:35"
+    },
+    {
+      "stage": 26,
+      "start": "Leviticus 9:1",
+      "end": "Leviticus 11:47"
+    },
+    {
+      "stage": 35,
+      "start": "Numbers 4:21",
+      "end": "Numbers 7:89"
+    },
+    {
+      "stage": 36,
+      "start": "Numbers 8:1",
+      "end": "Numbers 12:16"
+    },
+    {
+      "stage": 38,
+      "start": "Numbers 16:1",
+      "end": "Numbers 18:32"
+    },
+    {
+      "stage": 39,
+      "start": "Numbers 19:1",
+      "end": "Numbers 22:1"
+    }
+  ],
+  "knownCanonicalCursors": [
+    "Exodus 4:16",
+    "Exodus 4:27",
+    "Exodus 7:2",
+    "Exodus 28:30",
+    "Exodus 32:5",
+    "Leviticus 9:7",
+    "Leviticus 9:22",
+    "Leviticus 10:3",
+    "Leviticus 10:19",
+    "Leviticus 10:20",
+    "Numbers 6:23",
+    "Numbers 8:3",
+    "Numbers 12:12",
+    "Numbers 17:13",
+    "Numbers 20:12",
+    "Numbers 20:26",
+    "Numbers 20:29",
+    "Numbers 20:28"
+  ],
+  "personaCursorWindows": {
+    "aharon": [
+      {
+        "stage": 13,
+        "start": "Exodus 4:16",
+        "end": "Exodus 4:16"
+      },
+      {
+        "stage": 13,
+        "start": "Exodus 4:27",
+        "end": "Exodus 4:27"
+      },
+      {
+        "stage": 14,
+        "start": "Exodus 7:2",
+        "end": "Exodus 7:2"
+      },
+      {
+        "stage": 20,
+        "start": "Exodus 28:30",
+        "end": "Exodus 28:30"
+      },
+      {
+        "stage": 21,
+        "start": "Exodus 32:5",
+        "end": "Exodus 32:5"
+      },
+      {
+        "stage": 26,
+        "start": "Leviticus 9:7",
+        "end": "Leviticus 9:7"
+      },
+      {
+        "stage": 26,
+        "start": "Leviticus 9:22",
+        "end": "Leviticus 9:22"
+      },
+      {
+        "stage": 26,
+        "start": "Leviticus 10:3",
+        "end": "Leviticus 10:3"
+      },
+      {
+        "stage": 26,
+        "start": "Leviticus 10:19",
+        "end": "Leviticus 10:19"
+      },
+      {
+        "stage": 26,
+        "start": "Leviticus 10:20",
+        "end": "Leviticus 10:20"
+      },
+      {
+        "stage": 35,
+        "start": "Numbers 6:23",
+        "end": "Numbers 6:23"
+      },
+      {
+        "stage": 36,
+        "start": "Numbers 8:3",
+        "end": "Numbers 8:3"
+      },
+      {
+        "stage": 36,
+        "start": "Numbers 12:12",
+        "end": "Numbers 12:12"
+      },
+      {
+        "stage": 38,
+        "start": "Numbers 17:13",
+        "end": "Numbers 17:13"
+      },
+      {
+        "stage": 39,
+        "start": "Numbers 20:12",
+        "end": "Numbers 20:12"
+      }
+    ]
+  },
+  "generationEndBefore": {
+    "aharon": "Numbers 20:28"
+  },
+  "sameStageOnly": [
+    "aharon"
+  ]
+}

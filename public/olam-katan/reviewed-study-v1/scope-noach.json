@@ -1,0 +1,76 @@
+{
+  "stageRanges": [
+    {
+      "stage": 1,
+      "start": "Genesis 1:1",
+      "end": "Genesis 6:8"
+    },
+    {
+      "stage": 2,
+      "start": "Genesis 6:9",
+      "end": "Genesis 11:32"
+    }
+  ],
+  "knownCanonicalCursors": [
+    "Genesis 5:29",
+    "Genesis 6:8",
+    "Genesis 6:14",
+    "Genesis 6:16",
+    "Genesis 6:22",
+    "Genesis 7:5",
+    "Genesis 8:7",
+    "Genesis 8:8",
+    "Genesis 8:9",
+    "Genesis 8:13",
+    "Genesis 8:14",
+    "Genesis 9:13",
+    "Genesis 9:20"
+  ],
+  "personaCursorWindows": {
+    "noach": [
+      {
+        "stage": 2,
+        "start": "Genesis 6:22",
+        "end": "Genesis 6:22"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 6:22",
+        "end": "Genesis 6:22"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 7:5",
+        "end": "Genesis 7:5"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 8:8",
+        "end": "Genesis 8:8"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 8:9",
+        "end": "Genesis 8:9"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 8:13",
+        "end": "Genesis 8:13"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 8:14",
+        "end": "Genesis 8:14"
+      },
+      {
+        "stage": 2,
+        "start": "Genesis 9:13",
+        "end": "Genesis 9:13"
+      }
+    ]
+  },
+  "sameStageOnly": [
+    "noach"
+  ]
+}

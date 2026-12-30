@@ -1,0 +1,26 @@
+/* Only inside the existing Olam Katan grounding drawer; keep the native study chrome. */
+.okd-reading{margin-block-start:.75rem;border-block-start:1px solid color-mix(in srgb, currentColor 22%, transparent);padding-block:.65rem .25rem;min-inline-size:0;max-inline-size:100%;max-block-size:min(21rem,42vh);max-block-size:min(21rem,42dvh);overflow:auto;overflow-wrap:anywhere}
+.okd-reading-head{display:flex;align-items:baseline;gap:.5rem}
+.okd-reading-head span,.okd-reading-kind,.okd-reading-edition,.okd-reading-actions small{font-size:.8em}
+.okd-reading-guide,.okd-reading-edition{margin:.35rem 0;line-height:1.45}
+.okd-reading-pick{display:grid;gap:.25rem;min-inline-size:0;font-weight:600}
+.okd-reading-pick select{box-sizing:border-box;min-inline-size:0;inline-size:100%;min-block-size:44px;font-family:inherit;font-size:max(16px,1em);border:1px solid currentColor;border-radius:.45rem;padding:.4rem;background-color:transparent;color:inherit}
+.okd-reading-pick option{background-color:Canvas;color:CanvasText}
+.okd-reading-entry{margin-block-start:.6rem}
+.okd-reading-entry blockquote{margin:.45rem 0;padding-inline-start:.6rem;border-inline-start:2px solid currentColor;text-align:start;line-height:1.65;white-space:pre-wrap}
+.okd-reading-actions{display:flex;gap:.35rem .75rem;align-items:center;flex-wrap:wrap}
+.okd-reading-actions button,.okd-reading-actions a{max-inline-size:100%;min-block-size:44px;white-space:normal;display:inline-flex;align-items:center}
+.okd-reading-actions a{text-decoration:underline;text-underline-offset:.15em}
+.okd-reading :is(button,a,select):focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+
+/* The expanded study uses the host's existing grid, palette and composer, including inside the island Insights iframe. */
+.okd-study-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25rem .65rem;width:100%;min-inline-size:0}
+.okd-study-heading{flex:1 1 9rem;min-inline-size:0}
+.okd-study-heading small{display:inline-flex;align-items:center;gap:.3rem}
+.okd-study-heading h2{margin:0;font:inherit;font-weight:600;overflow-wrap:anywhere}
+.okd-study-head .okd-study-back{flex:0 1 auto;min-block-size:44px;white-space:normal;line-height:1.25}
+.okd-study-shell[dir=rtl] .okd-study-back svg{transform:scaleX(-1)}
+.okd-study-shell .okd-chat-messages{min-block-size:0;min-inline-size:0}
+/* In the native Insights frame the existing drawer already owns the vertical scroll. */
+.okd-chat-inline .okd-grounding-drawer .okd-reading{max-block-size:none;overflow:visible}
+.okd-chat-inline .okd-reading .okd-reading-pick select{font-size:max(16px,1em)}
