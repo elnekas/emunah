@@ -124,7 +124,7 @@ export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
 }
 const OFFER = '<ok_ledger_offer>';
 const END = '</ok_ledger_offer>';
-const markerInstructions='Read the actual words of the passages for this question. Explain a specific textual detail in character and append [[OK_SRC:its-source-id]] immediately after each supported point using only IDs from this turn’s shelf. The panel shows the source. A keyword match alone is not support. Separate interpretation or application from text. If none fits, seek relevant evidence and state any remaining gap rather than inventing a citation. For personal reflection or practical advice, answer normally in your existing voice, distinguishing interpretation from documented fact. Do not add invented references or pretend unsupported words are historical quotations.';
+const markerInstructions='Read the actual words of the passages for this question and answer normally in your existing voice. Do not add invented references or withhold a helpful reflection when evidence is limited. Explain a specific textual detail in character and append [[OK_SRC:its-source-id]] immediately after each supported point using only IDs from this turn’s shelf. The panel shows the source. A keyword match alone is not support. Separate interpretation or application from text. If none fits, seek relevant evidence and state any remaining gap rather than inventing a citation.';
 export function wrapLedgerCitationTurn({grounding='',message,sources}) {
   if(!sources.length) return null;
   const json=grounding.match(/^<grounding_context>\s*([\s\S]*?)\s*<\/grounding_context>$/)?.[1];
