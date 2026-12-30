@@ -1,4 +1,5 @@
 import {playback} from './playback.js?v=listen-exit1';
+import {createStageWheel} from './island-travel.js?v=wheel1';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;
@@ -34,30 +35,7 @@ function align(world,node) {
 }
 
 export function fromStage(world,id,done) {
-  if(world.flightActive)return;
-  const a=world.cosmosNodes[world.currentParsha.id-1], b=world.cosmosNodes[id-1];
-  if(a===b || matchMedia('(prefers-reduced-motion: reduce)').matches)return done();
-  world.flightActive=true;
-  world.setViewMode('olam',true);
-  align(world,a);
-  const arc=Math.atan2(Math.sin(b.angle-a.angle),Math.cos(b.angle-a.angle));
-  const first=framing(a),last=framing(b);
-  const start=performance.now(), duration=620+Math.abs(arc)*265;
-  function fly(now) {
-    const t=Math.min(1,Math.max(0,(now-start)/duration));
-    const f=t*t*(3-2*t), angle=a.angle+f*arc, lift=Math.sin(Math.PI*f);
-    const radius=Math.hypot(a.x,a.z);
-    world.cameraTarget.set(radius*Math.cos(angle),first.y+(last.y-first.y)*f,radius*Math.sin(angle));
-    world.desiredCameraTarget.copy(world.cameraTarget);
-    world.orbitAngle=world.targetOrbitAngle=angle+Math.PI;
-    world.zoom=world.targetZoom=stageZoom/(first.size+(last.size-first.size)*f+lift*(.15+Math.abs(arc)*.33));
-    if(t<1)return requestAnimationFrame(fly);
-    world.flightActive=false;
-    world.setViewMode('stage',true);
-    land(world);
-    done();
-  }
-  requestAnimationFrame(fly);
+  return world.stageWheel.travel(id,done);
 }
 
 export function land(world) {
@@ -89,6 +67,7 @@ import {createIslandLabel} from './stage-label.js';
 
 export function connectStage(world) {
   const player=playback(world);
+  const wheel=world.stageWheel=createStageWheel(world);
   const islandLabel=createIslandLabel(world);
   const entries=new Map([
     [9,{label:'Vayeshev',load:()=>import('./vayeshev.js')}],
@@ -113,7 +92,8 @@ export function connectStage(world) {
   }
   let previous='';
   return {
-    detach(){islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
+    prewarm(id){const e=entries.get(id);if(e)load(e);},
+    detach(){wheel.reset();islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
     frame(){
       const id=world.currentParsha.id, key=world.viewMode+':'+id;
       if(key!==previous){
