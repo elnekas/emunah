@@ -896,3 +896,5 @@ Authorized late-2026 folder 32 direct unique originals R040–R071; 31 substanti
 - Deployed commit `678d6e6d708e6a6bfe5744ca1c0a5abae29008e9`; live catalog SHA256 `3260be3ebf8ee8756bc77de8f3eb33ad132e01b2505bade604bb37e7af52df3e`. Verified 392/392 live HTTP 206 MP3 responses and all three new GLB downloads. Actual full suite 175/176 with sole pre-existing unrelated native-ledger wording assertion reproduced on parent; Vite build passed. See [transport handoff](docs/olam-katan/INSTINCT-EN-TRANSPORT.md). Physical iPhone listening and per-speech animation timings remain separate work.
 
 - 2026-12-30: [Shemot r42 and inward-facing island carousel](docs/olam-katan/DEC30-SHEMOT-INSIDE-WHEEL.md) — runtime and eight current native miniatures, source manifest and rebuild script, 605 passing tests.
+
+**31 Dec · Olam Katan island transition:** The gray-blue travel mask was removed and the real destination remains in view on a single motion clock. [Implementation and test handoff](docs/olam-katan/DEC30-SHEMOT-INSIDE-WHEEL.md#unobstructed-island-to-island-travel-31-december-jerusalem). No island assets or recordings changed.
