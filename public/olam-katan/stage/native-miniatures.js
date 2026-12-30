@@ -35,7 +35,9 @@ export function createNativeMinis(world,loadGLB,available=ids) {
   let s=slots.get(parent);
   if(!s){s={parent,before:new Map(),copy:null};slots.set(parent,s)}
   if(e.state==='failed'){if(s.before.size){for(const [n,v] of s.before)if(n.parent===parent)n.visible=v;s.before.clear()}return}
-  if(e.model&&!s.copy){
+  // Keep the existing geometry visible while the replacement loads.
+  if(!e.model)return;
+  if(!s.copy){
    const copy=e.model.clone(true);copy.name='NativeMini-'+id;copy.position.copy(original.position);
    copy.scale.copy(original.scale);copy.traverse(o=>{o.userData={...meta};if(o.isMesh){o.castShadow=false;o.receiveShadow=false}});
    // A separate root preserves baked node transforms. No legacy procedural yaw.

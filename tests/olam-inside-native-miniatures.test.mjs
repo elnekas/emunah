@@ -32,8 +32,8 @@ test('Olam and neighboring stage use the same authored art, never the cached pro
  world.neighborStages=[{parsha:{id:13,name:'Shemot',hebrew:'שמות'},dir:'prev',group:parent}];
  let loads=0;const g=new T.BoxGeometry(.4,.5,.3),m=new T.MeshBasicMaterial({vertexColors:true}),pro=new T.Group();pro.add(new T.Mesh(g,m));
  const registry=createNativeMinis(world,async url=>{assert(url.endsWith('/mini/13.glb?v=native-r42-1'));loads++;return {scene:pro}},[13]);
- registry.frame();assert.equal(stock.visible,false);assert.equal(nodes[12].island.children[0].visible,false);assert(rim.visible);
- await new Promise(resolve=>setTimeout(resolve,0));registry.frame();
+ registry.frame();assert.equal(stock.visible,true);assert.equal(nodes[12].island.children[0].visible,true);assert(rim.visible);
+ await new Promise(resolve=>setTimeout(resolve,0));registry.frame();assert.equal(stock.visible,false);assert.equal(nodes[12].island.children[0].visible,false);
  const fullOld=new T.Group(),f=new T.Mesh();f.userData={type:'neighborParsha',parshaId:13};fullOld.add(f);parent.add(fullOld);registry.frame();assert.equal(fullOld.visible,false);
  const near=parent.getObjectByName('NativeMini-13'),circle=nodes[12].island.getObjectByName('NativeMini-13');
  assert(near&&circle);assert.equal(near.children[0].geometry,circle.children[0].geometry);assert.equal(near.children[0].geometry,g);
@@ -47,7 +47,7 @@ test('a missing derivative restores the existing island, releases the slot and d
  const island=new T.Group(),original=new T.Group();island.add(original);
  const w={viewMode:'olam',cosmosNodes:[{island}],currentParsha:{id:1}},quiet=console.warn;
  let calls=0;const reg=createNativeMinis(w,async()=>{calls++;throw Error('test missing')},[1]);
- try{console.warn=()=>{};reg.frame();assert(!original.visible);await new Promise(r=>setTimeout(r,0));reg.frame();reg.frame();assert(original.visible);assert.equal(calls,1);assert.equal(reg.covers(1),false);assert.equal(reg.epoch,1)}finally{console.warn=quiet}
+ try{console.warn=()=>{};reg.frame();assert(original.visible);await new Promise(r=>setTimeout(r,0));reg.frame();reg.frame();assert(original.visible);assert.equal(calls,1);assert.equal(reg.covers(1),false);assert.equal(reg.epoch,1)}finally{console.warn=quiet}
 });
 
 test('each shipped native miniature is the same A1-derived one-draw model when approached via Olam, neighbor or a cold wheel',async()=>{
@@ -65,10 +65,10 @@ test('each shipped native miniature is the same A1-derived one-draw model when a
     assert.equal(meshes.length,1);assert(meshes[0].material.isMeshBasicMaterial);assert(meshes[0].geometry.getAttribute('color'));mods.set(id,meshes[0]);return m;
    }finally{active--}
  });
- registry.frame();for(let i=0;i<500&&[9,10,11,12,13,14,15,16].some(id=>!registry.get(id));i++)await new Promise(r=>setTimeout(r,5));
- registry.frame();assert.equal(loads,8);assert.equal(peak,2);assert.equal(mods.size,8);
- const {createStageWheel}=await import('../public/olam-katan/stage/island-travel.js');const wheel=createStageWheel(w);wheel.frame();
- const ring=w.scene.getObjectByName('NativeStageWheel');assert.equal(ring.children.length,54);
+ const {createStageWheel}=await import('../public/olam-katan/stage/island-travel.js');const wheel=createStageWheel(w);registry.frame();wheel.frame();
+ const ring=w.scene.getObjectByName('NativeStageWheel');assert.equal(ring.children.length,54);for(let id=9;id<=16;id++){assert(nodes[id-1].island.children[0].visible);assert(ring.children[id-1].children.length>0)}
+ for(let i=0;i<500&&[9,10,11,12,13,14,15,16].some(id=>!registry.get(id));i++)await new Promise(r=>setTimeout(r,5));
+ registry.frame();wheel.frame();assert.equal(loads,8);assert.equal(peak,2);assert.equal(mods.size,8);
  for(let id=9;id<=16;id++){
   const meta=nodes[id-1].island.children.find(o=>o.name==='NativeMini-'+id);assert(meta);assert(!nodes[id-1].island.children[0].visible);
   let a,b;meta.traverse(o=>{if(o.isMesh)a=o});ring.children[id-1].traverse(o=>{if(o.isMesh)b=o});
