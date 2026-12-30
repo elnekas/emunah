@@ -27,7 +27,7 @@ test('station positions keep circular ordering and fit the contracted safe view'
  assert(Math.hypot(center.x,center.y,center.z)<1e-9);assert.equal(center.scale,1);
  for(let i=1;i<=54;i++){const p=stationPose(i,54,width,height,yaw,pitch);const x=Math.sin(yaw)*p.x-Math.cos(yaw)*p.z;
  const forward=Math.cos(yaw)*p.x+Math.sin(yaw)*p.z;const y=p.y*Math.cos(pitch)-forward*Math.sin(pitch);
- assert(Math.abs(x)<=.445*width+1e-9);assert(y>=-1e-9&&y<=.50*height+1e-9);assert(p.scale>0&&p.scale<=1);}
+ assert(Math.abs(x)<=.445*width+1e-9);assert(forward>=-1e-9);assert(y<=1e-9&&y>=-.32*height-1e-9);assert(p.scale>0&&p.scale<=1);}
  }
 });
 

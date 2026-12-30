@@ -1,0 +1,154 @@
+{
+  "9": {
+    "parsha": 9,
+    "name": "Vayeshev",
+    "source": "stage/miketz-local/a1-media/789c95f779de-beitssohar-reference.glb",
+    "sourceSha256": "789c95f779de291f39aab5238a40086fe3c8c7a0986ad1c08bd356383917f75b",
+    "sourceTriangles": 54499,
+    "triangles": 4175,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -0.43625012248891204,
+    "grid": 23,
+    "sha256": "654d79e60f78be4d1b7e73f7c97201cc35a619fbd02874c5f3e086161fcf44bf",
+    "bytes": 170928,
+    "silhouetteIoU": [
+      0.9509,
+      0.942,
+      0.931,
+      0.9439
+    ]
+  },
+  "10": {
+    "parsha": 10,
+    "name": "Miketz",
+    "source": "stage/miketz-local/miketz-relief.glb",
+    "sourceSha256": "7ba6233e5767403a286567f6d450fae1915da249c0f27194053a2c4441c8ba25",
+    "sourceTriangles": 66782,
+    "triangles": 4045,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -0.3141592653589793,
+    "grid": 18,
+    "sha256": "fa8ec41fece7938da45e032cba85e33128d56996101752421ef9f4eb9a5392b0",
+    "bytes": 170160,
+    "silhouetteIoU": [
+      0.9379,
+      0.9354,
+      0.9272,
+      0.9234
+    ]
+  },
+  "11": {
+    "parsha": 11,
+    "name": "Vayigash",
+    "source": "stage/vayigash-local/source/vayigash/vayigash_relief_review.glb",
+    "sourceSha256": "b805939fbf95d813e5d08af6b5d7c808b2a701bbb8b621cc00ffdf447863389a",
+    "sourceTriangles": 47637,
+    "triangles": 4017,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -0.25,
+    "grid": 26,
+    "sha256": "6cfb54b5233aa07ec2409d6ede4edb54b3a7ecb0730c878f1b49ac6657c03fe6",
+    "bytes": 152328,
+    "silhouetteIoU": [
+      0.9649,
+      0.9649,
+      0.9701,
+      0.9684
+    ]
+  },
+  "12": {
+    "parsha": 12,
+    "name": "Vayechi",
+    "source": "stage/vayechi-local/source/vayechi/vayechi_strata_review.glb",
+    "sourceSha256": "05744fe4517e77e81d9388fbf82d5fcf00514b5829de3021b4f12e9f8dbed6d5",
+    "sourceTriangles": 97189,
+    "triangles": 4149,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": 0,
+    "grid": 26,
+    "sha256": "b451946e75ef254a862d7a77da789e74aa769bb5e1f2de0c3163831feaa1fad7",
+    "bytes": 157672,
+    "silhouetteIoU": [
+      0.9746,
+      0.9691,
+      0.9725,
+      0.9714
+    ]
+  },
+  "13": {
+    "parsha": 13,
+    "name": "Shemot",
+    "source": "stage/exodus/13-island.glb",
+    "sourceSha256": "1f59a52b2f88943b564a410242bc49c61b034c6eeb12af4e28e3d0216044a537",
+    "sourceTriangles": 56551,
+    "triangles": 4181,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -1.0471975511965976,
+    "grid": 21,
+    "sha256": "d5fed5393a266a862a79bd2f13118ba13128b3058cf8aa15f96fd453a02d3d2d",
+    "bytes": 194744,
+    "silhouetteIoU": [
+      0.9533,
+      0.9555,
+      0.9508,
+      0.9623
+    ]
+  },
+  "14": {
+    "parsha": 14,
+    "name": "Vaera",
+    "source": "stage/exodus/14.glb",
+    "sourceSha256": "ebaef64846e8712b8e023da4c3378f3da7bc97eb609294e01b27f6196d667403",
+    "sourceTriangles": 55720,
+    "triangles": 3999,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -2.0943951023931953,
+    "grid": 27,
+    "sha256": "f214c9a4c5db79e24ed8e6ba8d1c1432945f44dc3f199a52725adb92c8b29bce",
+    "bytes": 188204,
+    "silhouetteIoU": [
+      0.9845,
+      0.9796,
+      0.9783,
+      0.9744
+    ]
+  },
+  "15": {
+    "parsha": 15,
+    "name": "Bo",
+    "source": "stage/exodus/15.glb",
+    "sourceSha256": "4a88ca9b7cc5cb89c642513954741b7513005a26d0d8f211700a9fdda96f5944",
+    "sourceTriangles": 48164,
+    "triangles": 4188,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": 0,
+    "grid": 30,
+    "sha256": "f84753648fef5209be3c9f9d99938dc1e588fdc47264f266da3482115de38244",
+    "bytes": 192736,
+    "silhouetteIoU": [
+      0.9816,
+      0.9851,
+      0.9836,
+      0.9802
+    ]
+  },
+  "16": {
+    "parsha": 16,
+    "name": "Beshalach",
+    "source": "stage/exodus/16-island.glb",
+    "sourceSha256": "a388cc57a5f75f139a484710576e59e3c68712053bc68e5816c567d95af36b92",
+    "sourceTriangles": 28190,
+    "triangles": 4096,
+    "orientation": "A1 study yaw baked; no extra rotation",
+    "yawRadians": -5.235987755982989,
+    "grid": 30,
+    "sha256": "491cbc2865b6416f78c49fabea7c574d2bac471a1b28ca918162d35dc29f6400",
+    "bytes": 203104,
+    "silhouetteIoU": [
+      0.983,
+      0.9836,
+      0.985,
+      0.9828
+    ]
+  }
+}

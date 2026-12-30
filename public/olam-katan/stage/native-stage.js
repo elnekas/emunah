@@ -1,5 +1,6 @@
 import {playback} from './playback.js?v=listen-exit1';
-import {createStageWheel} from './island-travel.js?v=wheel2';
+import {createStageWheel} from './island-travel.js?v=inside1';
+import {createNativeMinis} from './native-miniatures.js?v=inside1';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;
@@ -65,7 +66,8 @@ export function leaveStage(world,done) {
 import {installed} from './installed.js';
 import {createIslandLabel} from './stage-label.js';
 
-export function connectStage(world) {
+export function connectStage(world,loadMini) {
+  const minis=world.nativeMiniatures=createNativeMinis(world,loadMini);
   const player=playback(world);
   const wheel=world.stageWheel=createStageWheel(world);
   const islandLabel=createIslandLabel(world);
@@ -75,7 +77,7 @@ export function connectStage(world) {
     [11,{label:'Vayigash',load:()=>import('./vayigash-local/adapter.js')}],
     [12,{label:'Vayechi',load:()=>import('./vayechi-local/adapter.js')}],
   ]);
-  entries.set(13,{label:'Shemot',load:()=>import('./shemot-island.js')});
+  entries.set(13,{label:'Shemot',load:()=>import('./shemot-island.js?v=r42')});
   entries.set(16,{label:'Beshalach',load:()=>import('./beshalach-island.js')});
   for(const [id,label] of [[14,'Vaera'],[15,'Bo']]){
     entries.set(id,{label,load:async()=>{
@@ -95,18 +97,18 @@ export function connectStage(world) {
   let previous='';
   return {
     prewarm(id){const e=entries.get(id);if(e)return load(e);},
-    detach(){wheel.reset();islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
+    detach(){minis.detachNeighbors();wheel.reset();islandLabel.hide();player.stop();for(const entry of entries.values())entry.story?.detach()},
     frame(){
-      const id=world.currentParsha.id, key=world.viewMode+':'+id;
+      const id=world.currentParsha.id, key=world.viewMode+':'+id+':'+minis.epoch;
       if(key!==previous){
         previous=key;
         const neighbor=(pid,delta)=>(pid-1+delta+54)%54+1;
-        for(const [pid,entry] of entries)if(world.viewMode==='olam'||
-          (world.viewMode==='stage'&&[neighbor(pid,-1),pid,neighbor(pid,1)].includes(id)))load(entry);
+        for(const [pid,entry] of entries)if((world.viewMode==='stage'&&pid===id)||(!minis.covers(pid)&&(world.viewMode==='olam'||
+          (world.viewMode==='stage'&&[neighbor(pid,-1),pid,neighbor(pid,1)].includes(id)))))load(entry);
       }
       player.beginFrame();
       for(const entry of entries.values())entry.story?.frame();
-      player.endFrame();
+      player.endFrame();minis.frame();
       islandLabel.frame();
     }
   }
