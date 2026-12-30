@@ -1,4 +1,4 @@
-import {playback} from './playback.js?v=instinct-en1';
+import {playback} from './playback.js?v=listen-exit1';
 
 // The existing atlas owns the scene, camera, renderer, labels and input.
 const miniature = .215;

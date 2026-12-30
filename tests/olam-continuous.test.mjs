@@ -15,16 +15,16 @@ globalThis.fetch=realFetch;
 
 function setup(id,captioned=false,listen=false){
  let audio;
- const listeners={},plays=[];
+ const listeners={},plays=[],raf=[]; globalThis.requestAnimationFrame=fn=>(raf.push(fn),raf.length);
  globalThis.matchMedia=()=>({matches:false});
  globalThis.Audio=class {
-  constructor(){audio=this}
+  constructor(){audio=this;this.paused=true;this.currentTime=0}
   getAttribute(k){return this[k]}
-  async play(){plays.push(this.src)}
-  pause(){}
+  async play(){this.paused=false;plays.push(this.src)}
+  pause(){this.paused=true}
  };
  function el(){
-  return {style:{},dataset:{},children:[],contains(){return false},setAttribute(){},append(...nodes){
+  return {style:{},dataset:{},children:[],contains(n){return this===n||this.children.some(c=>c.contains(n))},getClientRects(){return this.hidden?[]:[{}]},focus(){document.activeElement=this},setAttribute(){},append(...nodes){
    for(const node of nodes){this.children.push(node);node.parentElement=this}
   }};
  }
@@ -40,6 +40,7 @@ function setup(id,captioned=false,listen=false){
   player.beginFrame();
   if(ready)player.ready({id,captioned,src:String(world.currentAliyahIndex+1),duration:62,paint(){}});
   player.endFrame();
+  for(const f of raf.splice(0))f();
  }
  frame(!listen);
  if(!listen)desktop.children[0].onclick();
@@ -137,4 +138,29 @@ test('English Listen cancels on navigation and cannot advance the next parsha',a
  world.currentParsha.id=16;frame(false);audio.onended();frame(false);
  assert.equal(world.currentAliyahIndex,0);assert.equal(plays.length,1);
  assert.equal(document.body.dataset.nativeStory,undefined);assert.equal(ambient.muted,false);
+});
+
+
+test('English Listen keeps Exit reachable during playback, pause and queued handoff',async()=>{
+ const {world,plays,frame,audio,marker,ambient,desktop}=setup(17,false,true);
+ await getCatalog();frame(false);
+ const listen=desktop.children[1],bar=document.body.children[0],[exit,seek,toggle]=bar.children;
+ world.camera.view={offsetX:23};listen.onclick();
+ assert.equal(document.activeElement,exit);
+ assert.equal(audio.paused,false);assert.equal(bar.style.display,'flex');assert.notEqual(exit.style.display,'none');assert.equal(exit.textContent,'Exit');
+ assert.equal(toggle.textContent,'Pause');toggle.onclick();assert.equal(audio.paused,true);assert.notEqual(seek.style.display,'none');
+ seek.value=18;seek.oninput();assert.equal(audio.currentTime,18);toggle.onclick();assert.equal(audio.paused,false);
+ world.camera.view.offsetX=88;exit.onclick();frame(false);
+ assert.equal(audio.paused,true);assert.equal(ambient.muted,false);assert.equal(marker.visible,true);assert.equal(world.camera.view.offsetX,23);
+ assert.equal(document.body.dataset.nativeStory,undefined);assert.equal(document.activeElement,listen);assert.equal(world.currentAliyahIndex,0);
+ listen.onclick();audio.onended();assert.equal(world.currentAliyahIndex,1);assert.equal(bar.style.display,'flex');assert.notEqual(exit.style.display,'none');
+ const count=plays.length;exit.onclick();frame(false);audio.onended();frame(false);
+ assert.equal(plays.length,count);assert.equal(audio.paused,true);assert.equal(document.body.dataset.nativeStory,undefined);assert.equal(ambient.muted,false);
+});
+
+for(const [lang,labels] of [['es',['Salir','Pausar','Continuar']],['he',['יציאה','השהיה','המשך']]])test('Listen exit and transport labels: '+lang,async()=>{
+ const {frame,desktop}=setup(17,false,true);document.documentElement.lang=lang;
+ await getCatalog();frame(false);desktop.children[1].onclick();
+ const [exit,,toggle]=document.body.children[0].children;
+ assert.equal(exit.textContent,labels[0]);assert.equal(toggle.textContent,labels[1]);toggle.onclick();assert.equal(toggle.textContent,labels[2]);exit.onclick();frame(false);assert.equal(document.body.dataset.nativeStory,undefined);
 });
