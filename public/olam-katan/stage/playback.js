@@ -31,7 +31,7 @@ export function playback(world){
   const b=button('▶ Play parsha',start);b.hidden=true;document.querySelector(selector).append(b);return b;
  });
  const listenButtons=buttons.map(old=>{
-  const b=button('',()=>start(true));b.dataset.instinctListen='';b.dataset.noLocalize='';b.hidden=true;old.after(b);return b;
+  const b=button('',()=>start(true));b.dataset.instinctListen='';b.dataset.noLocalize='';b.hidden=true;old.parentElement.append(b);return b;
  });
  const phone=buttons[1].parentElement;
  const pause=document.createElement('div');pause.className='top-actions';pause.dataset.storyPause='';
