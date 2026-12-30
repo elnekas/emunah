@@ -17,8 +17,11 @@ const figure = (kind, labels) => ({
 const chapterId = row => row.type + ':' + (row.lesson || row.key) + ':' + (row.ordinal || row.heading || '');
 const exactSourceKey = key => key === 'T14' ? 'T13' : key;
 export const sourceHasTimedVisuals = key => !!(sourceWatchTiming[exactSourceKey(key)]?.length || recentTopicCues[key]?.length || legacyTopicCues[key]?.length);
+export const isOriginalClockEditorialPreview=film=>['EMU-L26-R041','EMU-L26-R045','EMU-L26-R046','EMU-L26-R047','EMU-L26-R060','EMU-L26-R061'].includes(film?.sourceKey) && film?.alignmentStatus==='editorial-preview';
 export function sourceWatchCoverageLabel(film, hasTimedVisuals, language) {
   const es=language==='es';
+  if(film?.sourceKey==='EMU-L26-R060')return es?'Escenas revisadas en la grabación original':'Reviewed scenes in the original class';
+  if(isOriginalClockEditorialPreview(film))return es?'Mapa provisional de la clase; tiempos aproximados':'Provisional class map; approximate timings';
   const reviewed=film?.reviewedThrough;
   if (Number.isFinite(reviewed) && reviewed>0)
     return es ? 'Inicio revisado; escenas seleccionadas después' : 'Opening reviewed; selected scenes thereafter';
@@ -105,7 +108,7 @@ export function intervalAt(intervals, time) {
   return i < 0 ? null : { ...intervals[i], index: i };
 }
 export function navigationFor(intervals, time) {
-  return { previous:intervals.findLast(cue=>cue.start<time-3),next:intervals.find(cue=>cue.start>time+.3) };
+  return { previous:intervals.findLast(cue=>!cue.navigationHold&&cue.start<time-3),next:intervals.find(cue=>!cue.navigationHold&&cue.start>time+.3) };
 }
 
 

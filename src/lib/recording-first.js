@@ -5,13 +5,19 @@ import { buildWatchScenes } from './lesson-watch.js';
 
 import { explanatoryVisual, explanatoryCues } from '../data/explanatory-visuals.js';
 import { recordingImportedVisual } from '../data/imported-recording-cues.js';
+import { r041VisualPackage } from '../data/recording-r041.js';
+import { r045VisualPackage,isR045Occurrence } from '../data/recording-r045.js';
+import { r046VisualPackage } from '../data/recording-r046.js';
+import { r047VisualPackage } from '../data/recording-r047.js';
+import { r061CoreVisual } from '../data/recording-r061.js';
 
+import { R060,isR060Scoped,r060Audit,r060Scene } from '../data/recording-r060.js';
 const kinds = new Set(['chain','group','levels','facets','contrast','analogy','hierarchy','branch']);
 const teaching = new Set(['mapped','ledger-gap']);
 const artwork = {'prayer-paths':'/visuals/recording-43-paths.svg','face-in-water':'/visuals/recording-22-water.svg','mishkan-workshop':'/visuals/recording-54-workshop.svg','chanukah-oil':'/visuals/recording-56-oil.svg','chanukah-calendar':'/visuals/recording-56-calendar.svg'};
 const statuses = new Set([...teaching,'noninstructional','unreviewed']);
 const eps = .055;
-export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
+export const verifiedApplicationOccurrences = item => (item.additionalOccurrences??[]).filter(o=>o.source!==R060&&o.source!=='EMU-L26-R047'&&o.source!=='EMU-L26-R046'&&(o.source!=='EMU-L26-R045'||isR045Occurrence(o,item.concept)&&!o.fullClassOnly)&&recordingFilms[o.source]?.beats.some(b=>b.id===o.beat&&b.concept===item.concept&&b.start<=o.time&&o.time<b.end));
 const reviewedApplications = new Map(Object.entries(lessonLedgerAdditions).flatMap(([lesson,items]) =>
   items.filter(item=>item.reviewedApplication && item.source).flatMap(item=>[
     [item.source+':'+item.concept, {lesson,ordinal:item.after}],
@@ -37,6 +43,7 @@ function asFigure(type, labels, columns) {
 const canDraw = beat => checkFigure(beat.labels) || (/^[AS]\d\d$/.test(beat.lesson || '') && Number.isInteger(beat.ordinal) && beat.ordinal>=1 && !!clean(beat.canonicalHeading));
 
 export function validateRecordingFilm(recording) {
+  if(isR060Scoped(recording))return r060Audit(recording);
   const errors=[];
   if (!recording || !['en','es'].includes(recording.language) || !Number.isFinite(recording.duration) || recording.duration<=0 || !Array.isArray(recording.beats) || !recording.beats.length)
     return { ok:false, errors:['Invalid recording shape.'], mapped:0, gaps:0, pending:0, noninstructional:0 };
@@ -81,12 +88,82 @@ function canonicalFor(beat, lang, lessons, cache) {
   return headingToken(upcoming?.heading)===headingToken(beat.canonicalHeading) ? upcoming : null;
 }
 
-export function compileRecordingFilm(recording, lessons) {
+const r061ApplicationWindows = Object.freeze({
+  'R061.C27':['R061.pain-as-warning',1709.70,1803.85],
+  'R061.C29':['R061.pain-as-warning',1867.84,1897.37],
+  'R061.C35':['R061.moral-awareness-rings',2213.42,2262.83],
+  'R061.C36':['R061.moral-awareness-rings',2262.83,2346.43],
+  'R061.C37':['R061.moral-awareness-rings',2346.43,2385.94],
+});
+const r061ApplicationConcepts=new Set(Object.values(r061ApplicationWindows).map(x=>x[0]));
+function isR061ApplicationWindow(recording,b,language) {
+ const w=r061ApplicationWindows[b.id];
+ return recording.sourceKey==='EMU-L26-R061'&&recording.language==='en'&&language==='en'&&b.status==='ledger-gap'&&w&&b.concept===w[0]&&b.start===w[1]&&b.end===w[2];
+}
+
+export function compileRecordingFilm(recording, lessons, displayLanguage='en') {
   if (!validateRecordingFilm(recording).ok) return null;
   const cache=new Map();
+  if(recording.sourceKey===R060){
+    const getHeading=(key,n,lang)=>{
+      const lesson=lessons.get(key);if(!lesson)return null;
+      const k=key+'@'+lang;if(!cache.has(k))cache.set(k,buildWatchScenes(lesson,lang));
+      return cache.get(k)[n-1]?.heading;
+    };
+    return recording.beats.map(b=>r060Scene(b,getHeading,displayLanguage));
+  }
   return recording.beats.map(b=>{
     const language=b.language || recording.language;
     const canonical=canonicalFor(b,language,lessons,cache);
+    // Approved whole-class R047 scenes only. Never borrow legacy hints or create clips.
+    const r047=r047VisualPackage(recording,b,canonical,language);
+    if(r047){
+      const {matched,application,navigationHold,fullClassOnly,approvedTitle,...visual}=r047;
+      return {id:b.id,start:b.start,end:b.end,key:matched?b.lesson:recording.sourceKey,language,type:matched?b.status:'unreviewed',isFilm:true,concept:matched?b.concept:undefined,application,navigationHold,fullClassOnly,
+        scene:{heading:approvedTitle,body:'',...visual,clip:{duration_seconds:b.end-b.start}}};
+    }
+    // R046 reuses two existing applications; never pass them through the R045-only guard.
+    const r046=r046VisualPackage(recording,b,canonical,language);
+    if(r046){
+      const {matched,application,navigationHold,fullClassOnly,approvedTitle,...visual}=r046;
+      return {id:b.id,start:b.start,end:b.end,key:matched?b.lesson:recording.sourceKey,language,type:matched?b.status:'unreviewed',isFilm:true,concept:matched?b.concept:undefined,application,navigationHold,fullClassOnly,
+        scene:{heading:approvedTitle,body:'',...visual,clip:{duration_seconds:b.end-b.start}}};
+    }
+    const r045=r045VisualPackage(recording,b,canonical,language);
+    if (r045) {
+      const {matched,navigationHold,fullClassOnly,approvedTitle,...visual}=r045;
+      // Application destination is the exact verified canonical parent; no new excerpt.
+      const application=matched && b.status==='ledger-gap' ? reviewedApplications.get(b.id+':'+b.concept) || reviewedApplications.get(recording.sourceKey+':'+b.concept) || null : null;
+      const valid=matched&&(b.status!=='ledger-gap'||application?.lesson===b.lesson&&application?.ordinal===b.ordinal);
+      const type=valid?b.status:'unreviewed';
+      const title=valid?approvedTitle:!navigationHold&&teaching.has(b.status)?localized(language,'Visual match still under review','Correspondencia visual en revisión'):approvedTitle;
+      return {id:b.id,start:b.start,end:b.end,key:valid?b.lesson:recording.sourceKey,language,type,isFilm:true,concept:valid?b.concept:undefined,application:valid?application:null,navigationHold,fullClassOnly,
+        scene:{heading:title,body:'',...(valid?visual:{image:null,figure:null,diagram:null,explanatory:null,cues:[]}),clip:{duration_seconds:b.end-b.start}}};
+    }
+
+    // Explicitly scoped R041 visual selection, including intentional art-only scenes.
+    // Failed matches never silently fall back to an unrelated canonical diagram.
+    const r041=r041VisualPackage(recording,b,canonical);
+    if (r041) {
+      const {matched,...visual}=r041;
+      const missing=b.status==='mapped'&&!matched;
+      const type=missing?'unreviewed':b.status;
+      const title=missing?'Correspondencia visual en revisión':b.title;
+      return {id:b.id,start:b.start,end:b.end,key:matched?b.lesson:recording.sourceKey,language,type,isFilm:true,concept:b.concept,application:null,
+        scene:{heading:title,body:'',...visual,note:missing?undefined:b.note,clip:{duration_seconds:b.end-b.start}}};
+    }
+
+
+    if(r061ApplicationConcepts.has(b.concept)&&!isR061ApplicationWindow(recording,b,language)) {
+      return {id:b.id,start:b.start,end:b.end,key:recording.sourceKey,language,type:'unreviewed',isFilm:true,concept:b.concept,application:null,
+        scene:{heading:localized(language,'Visual match still under review','Correspondencia visual en revisión'),body:'',image:null,figure:null,diagram:null,explanatory:null,cues:[],clip:{duration_seconds:b.end-b.start}}};
+    }
+    const r061=r061CoreVisual(recording,b,canonical);
+    if(r061!==undefined){
+      const type=r061?'mapped':'unreviewed';
+      return {id:b.id,start:b.start,end:b.end,key:r061?b.lesson:recording.sourceKey,language,type,isFilm:true,concept:b.concept,application:null,
+        scene:{heading:r061?b.title:localized(language,'Visual match still under review','Correspondencia visual en revisión'),body:'',image:null,figure:null,diagram:null,explanatory:r061,cues:[],clip:{duration_seconds:b.end-b.start}}};
+    }
     const custom=asFigure(b.kind,b.labels,b.columns);
     const mapped=b.status==='mapped'&&canonical;
     const missing=b.status==='mapped'&&!canonical;
@@ -100,7 +177,9 @@ export function compileRecordingFilm(recording, lessons) {
     const image=authoredArt || (mapped ? canonical.image : null);
     const duration=b.end-b.start;
     const isMapped=Boolean(mapped);
-    const contextual=teaching.has(type) ? explanatoryVisual(b.concept) : null;
+    const r061Application=r061ApplicationConcepts.has(b.concept);
+    const r061Scope=isR061ApplicationWindow(recording,b,language);
+    const contextual=teaching.has(type)&&(!r061Application||r061Scope) ? explanatoryVisual(b.concept) : null;
     const canonicalExplainer=isMapped ? canonical?.explanatory : null;
     const sourceExplainer=recordingImportedVisual(canonicalExplainer,recording.sourceKey,b.id);
     // Replace the earlier generic branching art only in this exact opening beat.
@@ -134,6 +213,6 @@ export function recordingVisualAt(row, seconds) {
 
 export function filmsForLesson(key) {
   return Object.entries(recordingFilms).flatMap(([source,film]) => film.beats
-    .filter(b=>b.status==='mapped'&&b.lesson===key)
+    .filter(b=>b.status==='mapped'&&b.lesson===key&&source!==R060&&source!=='EMU-L26-R047'&&source!=='EMU-L26-R046'&&!(source==='EMU-L26-R045'&&b.fullClassOnly))
     .map(b=>({source,start:b.start,end:b.end,concept:b.concept,ordinal:b.ordinal,language:b.language||film.language,heading:b.canonicalHeading,title:b.title})));
 }
