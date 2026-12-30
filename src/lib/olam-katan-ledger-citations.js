@@ -98,7 +98,9 @@ export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
   const scope=all.filter(s=>mode!=='character'||!active||expand||s.parshaIds.some(id=>id<=active));
   const words=tokens(q);
   const ranked=scope.map((s,i)=>{
-    let score=0;
+    const original=normalize(s.hebrew);
+    let score=intersects(words,tokens(original))*3;
+    if(q.length>=5 && original.includes(q)) score+=15;
     for(const k of s.keywords??[]) {
       const key=normalize(k);
       if(key.length<3) continue;
@@ -122,7 +124,7 @@ export function selectLedgerSources(entries, {figure,mode,parsha,question}) {
 }
 const OFFER = '<ok_ledger_offer>';
 const END = '</ok_ledger_offer>';
-const markerInstructions='Optional citation notes for Olam Katan: answer normally in your existing voice, even when no citation is useful. If a passage in approved_source_shelf genuinely supports a point, you may append [[OK_SRC:its-source-id]] immediately after that point, one marker per source. Use only IDs from this turn’s shelf. Do not mention the marker, author or citation in a biblical character’s speech just to make a footnote; the reading panel identifies the author. An imagined voice or personal reflection is not the text of the source. Do not add invented references or withhold an otherwise helpful reply because you did not find a source.';
+const markerInstructions='Read the actual words of the passages for this question. Explain a specific textual detail in character and append [[OK_SRC:its-source-id]] immediately after each supported point using only IDs from this turn’s shelf. The panel shows the source. A keyword match alone is not support. Separate interpretation or application from text. If none fits, seek relevant evidence and state any remaining gap rather than inventing a citation.';
 export function wrapLedgerCitationTurn({grounding='',message,sources}) {
   if(!sources.length) return null;
   const json=grounding.match(/^<grounding_context>\s*([\s\S]*?)\s*<\/grounding_context>$/)?.[1];

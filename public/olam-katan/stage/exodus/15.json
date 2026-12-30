@@ -1,0 +1,502 @@
+{
+ "frames": [
+  {
+   "id": "a1-court",
+   "aliyah": 1,
+   "title": "Pharaoh's court",
+   "ref": "Exodus 10:3–11",
+   "set": "court",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.35,
+     0.36,
+     0.59,
+     false
+    ],
+    [
+     "aharon",
+     -0.7,
+     0.35,
+     0.56,
+     false
+    ],
+    [
+     "pharaoh",
+     0.44,
+     0.02,
+     0.62,
+     true
+    ]
+   ],
+   "camera": {
+    "focus_xyz": [
+     0.02,
+     0.94,
+     2.83
+    ],
+    "focus_width": 1.27,
+    "camera_offset_deg": 8,
+    "camera_height": 2.9
+   },
+   "caption": "Moshe and Aharon warn Pharaoh. He refuses to let everyone go."
+  },
+  {
+   "id": "a2-field-before",
+   "aliyah": 2,
+   "title": "Before the swarm",
+   "ref": "Exodus 10:12–13",
+   "set": "fields",
+   "camera": {
+    "focus_xyz": [
+     2.31,
+     0.7,
+     1.34
+    ],
+    "focus_width": 1.24,
+    "camera_offset_deg": 12,
+    "camera_height": 4.4
+   },
+   "caption": "An east wind blows through the day and night. These are some of the crops left after the hail."
+  },
+  {
+   "id": "a2-locusts",
+   "aliyah": 2,
+   "title": "Locusts arrive",
+   "ref": "Exodus 10:13–15",
+   "set": "fields",
+   "light": "dimming",
+   "props": [
+    "swarm",
+    "eaten"
+   ],
+   "camera": {
+    "focus_xyz": [
+     2.31,
+     0.7,
+     1.34
+    ],
+    "focus_width": 1.24,
+    "camera_offset_deg": 12,
+    "camera_height": 4.4
+   },
+   "caption": "By morning locusts cover the land and strip the remaining crops."
+  },
+  {
+   "id": "a2-field-after",
+   "aliyah": 2,
+   "title": "After the swarm",
+   "ref": "Exodus 10:18–20",
+   "set": "fields",
+   "props": [
+    "eaten"
+   ],
+   "camera": {
+    "focus_xyz": [
+     2.31,
+     0.7,
+     1.34
+    ],
+    "focus_width": 1.24,
+    "camera_offset_deg": 12,
+    "camera_height": 4.4
+   },
+   "caption": "A west wind carries the locusts away. No swarm remains; Pharaoh still refuses."
+  },
+  {
+   "id": "a2-darkness",
+   "aliyah": 2,
+   "title": "Darkness in Egypt",
+   "ref": "Exodus 10:21–23",
+   "set": "lane",
+   "light": "darkness",
+   "camera": {
+    "focus_xyz": [
+     2.27,
+     0.64,
+     -1.37
+    ],
+    "focus_width": 1.31,
+    "camera_offset_deg": -8,
+    "camera_height": 3.6
+   },
+   "caption": "A separate plague brings three days of darkness. People cannot see one another or move from their places."
+  },
+  {
+   "id": "a2-light",
+   "aliyah": 2,
+   "title": "Light in the home",
+   "ref": "Exodus 10:23",
+   "set": "threshold",
+   "light": "lamplight",
+   "props": [
+    "light",
+    "home"
+   ],
+   "camera": {
+    "focus_xyz": [
+     -0.12,
+     0.78,
+     -2.78
+    ],
+    "focus_width": 1.12,
+    "camera_offset_deg": 11,
+    "camera_height": 3.55
+   },
+   "caption": "The Israelites have light in their dwellings."
+  },
+  {
+   "id": "a3-livestock",
+   "aliyah": 3,
+   "title": "Leave the herds?",
+   "ref": "Exodus 10:24–29",
+   "set": "court",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.42,
+     0.32,
+     0.59,
+     false
+    ],
+    [
+     "pharaoh",
+     0.35,
+     -0.13,
+     0.63,
+     true
+    ]
+   ],
+   "camera": {
+    "focus_xyz": [
+     0.06,
+     0.96,
+     2.86
+    ],
+    "focus_width": 1.2,
+    "camera_offset_deg": 7,
+    "camera_height": 2.9
+   },
+   "caption": "Pharaoh says the families may go if the herds stay. Moshe refuses."
+  },
+  {
+   "id": "a4-warning",
+   "aliyah": 4,
+   "title": "Midnight warning",
+   "ref": "Exodus 11:4–8",
+   "set": "court",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.3,
+     0.41,
+     0.61,
+     false
+    ],
+    [
+     "pharaoh",
+     0.52,
+     -0.12,
+     0.61,
+     true
+    ]
+   ],
+   "camera": {
+    "focus_xyz": [
+     0.07,
+     0.93,
+     2.91
+    ],
+    "focus_width": 1.2,
+    "camera_offset_deg": -4,
+    "camera_height": 3.25
+   },
+   "caption": "Moshe tells Pharaoh what will happen around midnight."
+  },
+  {
+   "id": "a4-month",
+   "aliyah": 4,
+   "title": "The first month",
+   "ref": "Exodus 12:1–2",
+   "panel": [
+    "EXODUS 12:1–2",
+    "This month is to be the first of the months for you."
+   ],
+   "caption": "The instructions begin with the month."
+  },
+  {
+   "id": "a4-meal",
+   "aliyah": 4,
+   "title": "Meal instructions",
+   "ref": "Exodus 12:7–11",
+   "set": "threshold",
+   "light": "lamplight",
+   "props": [
+    "meal",
+    "light"
+   ],
+   "camera": {
+    "focus_xyz": [
+     -0.2,
+     0.79,
+     -2.76
+    ],
+    "focus_width": 1.08,
+    "camera_offset_deg": 10,
+    "camera_height": 4.7
+   },
+   "caption": "The meal instructions call for the offering, unleavened bread and bitter herbs, eaten in haste."
+  },
+  {
+   "id": "a5-threshold",
+   "aliyah": 5,
+   "title": "Posts and lintel",
+   "ref": "Exodus 12:21–28",
+   "set": "threshold",
+   "light": "lamplight",
+   "props": [
+    "marks",
+    "light"
+   ],
+   "camera": {
+    "focus_xyz": [
+     0.34,
+     0.83,
+     -2.88
+    ],
+    "focus_width": 0.98,
+    "camera_offset_deg": -13,
+    "camera_height": 3.45
+   },
+   "caption": "Both posts and the lintel are marked. The families are told to remain inside until morning."
+  },
+  {
+   "id": "a6-midnight",
+   "aliyah": 6,
+   "title": "Midnight in Egypt",
+   "ref": "Exodus 12:29–30",
+   "set": "lane",
+   "light": "midnight",
+   "camera": {
+    "focus_xyz": [
+     2.27,
+     0.64,
+     -1.37
+    ],
+    "focus_width": 1.31,
+    "camera_offset_deg": -8,
+    "camera_height": 3.6
+   },
+   "caption": "The firstborn die at midnight and a cry rises in Egypt."
+  },
+  {
+   "id": "a6-release",
+   "aliyah": 6,
+   "title": "Pharaoh releases them",
+   "ref": "Exodus 12:31–32",
+   "set": "court",
+   "light": "midnight",
+   "actors": [
+    [
+     "moshe_elder",
+     -0.34,
+     0.35,
+     0.6,
+     false
+    ],
+    [
+     "aharon",
+     -0.69,
+     0.48,
+     0.56,
+     false
+    ],
+    [
+     "pharaoh",
+     0.43,
+     -0.09,
+     0.62,
+     true
+    ]
+   ],
+   "camera": {
+    "focus_xyz": [
+     0.03,
+     0.95,
+     2.88
+    ],
+    "focus_width": 1.3,
+    "camera_offset_deg": 9,
+    "camera_height": 2.9
+   },
+   "caption": "Pharaoh summons Moshe and Aharon at night and tells the people to leave with their flocks and herds."
+  },
+  {
+   "id": "a6-rameses",
+   "aliyah": 6,
+   "title": "Leaving Rameses",
+   "ref": "Exodus 12:33–38",
+   "set": "departure",
+   "light": "sunrise",
+   "props": [
+    "crowd"
+   ],
+   "camera": {
+    "focus_xyz": [
+     -2.24,
+     0.59,
+     -1.35
+    ],
+    "focus_width": 1.4,
+    "camera_offset_deg": 18,
+    "camera_height": 5.25
+   },
+   "caption": "The people leave with their dough and wrapped kneading bowls. Families, livestock and others go with them."
+  },
+  {
+   "id": "a6-succoth",
+   "aliyah": 6,
+   "title": "Reaching Succoth",
+   "ref": "Exodus 12:37–39",
+   "set": "succoth",
+   "props": [
+    "crowd"
+   ],
+   "camera": {
+    "focus_xyz": [
+     -2.32,
+     0.57,
+     1.3
+    ],
+    "focus_width": 1.38,
+    "camera_offset_deg": 10,
+    "camera_height": 4.8
+   },
+   "caption": "The journey reaches Succoth."
+  },
+  {
+   "id": "a7-remember",
+   "aliyah": 7,
+   "title": "Tell your child",
+   "ref": "Exodus 13:3–10, 13:14–16",
+   "set": "threshold",
+   "props": [
+    "family"
+   ],
+   "camera": {
+    "focus_xyz": [
+     -0.13,
+     0.84,
+     -2.91
+    ],
+    "focus_width": 1.1,
+    "camera_offset_deg": 12,
+    "camera_height": 3.7
+   },
+   "caption": "Parents must tell their children how Hashem brought them out of Egypt."
+  },
+  {
+   "id": "a7-firstborn",
+   "aliyah": 7,
+   "title": "Remember and redeem",
+   "ref": "Exodus 13:1–2, 13:11–16",
+   "panel": [
+    "EXODUS 13:1–2, 11–16",
+    "Set the firstborn apart. Explain to your child how you went free from Egypt."
+   ],
+   "caption": "The people are commanded to set apart the firstborn and remember the Exodus."
+  }
+ ],
+ "slices": [
+  {
+   "id": "court",
+   "short": "Court",
+   "name": "Pharaoh’s court",
+   "root": "Slice_01_Bo_Court",
+   "stage_rotate_y_deg": 0,
+   "camera_offset_deg": 14,
+   "focus_xyz": [
+    0,
+    1.04,
+    2.48
+   ],
+   "focus_width": 1.55,
+   "description": "Exodus 10:3–11, 10:16–17, 10:24–29 and 12:31–32. The same audience apron supports several encounters; it is not a reconstruction of a named palace."
+  },
+  {
+   "id": "fields",
+   "short": "Fields",
+   "name": "Fields before the locusts",
+   "root": "Slice_02_Bo_Fields",
+   "stage_rotate_y_deg": -60,
+   "camera_offset_deg": 11,
+   "focus_xyz": [
+    2.32,
+    0.6,
+    1.34
+   ],
+   "focus_width": 1.43,
+   "description": "Exodus 10:12–15. What survived the hail remains in separate crop geometry so later scenes can show it stripped. No swarm is built into the island."
+  },
+  {
+   "id": "lane",
+   "short": "Egyptian lane",
+   "name": "Egyptian residential lane",
+   "root": "Slice_03_Bo_Egyptian_Lane",
+   "stage_rotate_y_deg": -120,
+   "camera_offset_deg": -9,
+   "focus_xyz": [
+    2.3,
+    0.63,
+    -1.32
+   ],
+   "focus_width": 1.47,
+   "description": "Exodus 10:21–23 and 12:29–30. An unoccupied lane for the Egyptian side of the story. Darkness and midnight are later scene states, not part of the land or ordinary backdrop."
+  },
+  {
+   "id": "threshold",
+   "short": "Threshold",
+   "name": "Israelite doorway and household",
+   "root": "Slice_04_Bo_Israelite_Threshold",
+   "stage_rotate_y_deg": -180,
+   "camera_offset_deg": -10,
+   "focus_xyz": [
+    0.1,
+    0.87,
+    -2.84
+   ],
+   "focus_width": 1.4,
+   "description": "Exodus 10:23, 12:7–11 and 12:21–28. One plain doorway and open-sided room. Both posts and lintel are separate so later dressing can mark them together. No marks or finished meal are baked in."
+  },
+  {
+   "id": "departure",
+   "short": "Rameses road",
+   "name": "Rameses departure road",
+   "root": "Slice_05_Bo_Rameses_Departure",
+   "stage_rotate_y_deg": -240,
+   "camera_offset_deg": -6,
+   "focus_xyz": [
+    -2.27,
+    0.46,
+    -1.31
+   ],
+   "focus_width": 1.45,
+   "description": "Exodus 12:33–39. A broad route through low settlement walls for the departure from Rameses. The walls are scenery, not a claim that the people passed a gate recorded in the text."
+  },
+  {
+   "id": "succoth",
+   "short": "Succoth",
+   "name": "Succoth arrival waypoint",
+   "root": "Slice_06_Bo_Succoth_Waypoint",
+   "stage_rotate_y_deg": -300,
+   "camera_offset_deg": 12,
+   "focus_xyz": [
+    -2.27,
+    0.45,
+    1.3
+   ],
+   "focus_width": 1.44,
+   "description": "Exodus 12:37. An open arrival clearing with no assumed camp plan. No sea crossing, pillar or Etham scene is in this stage."
+  }
+ ]
+}

@@ -65,12 +65,12 @@ const storyLayout={
   }
  ]
 };
-export async function readKit(painted=false){
+export async function readKit(painted=false,modelOverride=null){
  const instinct=painted==='story',detailed=instinct||painted==='legacy';
  const asset=instinct?'Instinct.glb':detailed?'Vayeshev.glb':'vayeshev_rotating_stage.glb';
  const [model,layout]=await Promise.all([asset,'vayeshev_stage_sectors.json'].map(async path=>{
   if(instinct&&path.endsWith('.json'))return storyLayout;
-  const r=await fetch(media('./kit/'+path));if(!r.ok)throw Error(path);return path.endsWith('glb')?r.arrayBuffer():r.json()
+  const r=await fetch(path.endsWith('.glb')&&modelOverride?modelOverride:media('./kit/'+path));if(!r.ok)throw Error(path);return path.endsWith('glb')?r.arrayBuffer():r.json()
  }));
  const n=new DataView(model).getUint32(12,true);
  const meta=JSON.parse(new TextDecoder().decode(new Uint8Array(model,20,n)));

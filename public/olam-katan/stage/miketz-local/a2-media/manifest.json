@@ -1,0 +1,49 @@
+{
+  "parshaId": 10,
+  "aliyah": 2,
+  "audio": {
+    "en": {
+      "url": "260a8c73e2ce-chris-a2.m4a",
+      "sha256": "260a8c73e2ce6618506b74e1d119f595ed10a8364132e704766ba542aadedf29",
+      "duration": 69.92,
+      "beats": [
+        {
+          "id": "biladai",
+          "source": "Genesis 41:15\u201316",
+          "visualStart": 0,
+          "visualEnd": 10.28
+        },
+        {
+          "id": "retells",
+          "source": "Genesis 41:17\u201324",
+          "visualStart": 10.28,
+          "visualEnd": 23.91
+        },
+        {
+          "id": "one-dream",
+          "source": "Genesis 41:25\u201328",
+          "visualStart": 23.91,
+          "visualEnd": 38.95
+        },
+        {
+          "id": "double-confirmation",
+          "source": "Genesis 41:29\u201332",
+          "visualStart": 38.95,
+          "visualEnd": 50.9
+        },
+        {
+          "id": "reserve-proposal",
+          "source": "Genesis 41:33\u201336",
+          "visualStart": 50.9,
+          "visualEnd": 62.12
+        },
+        {
+          "id": "recognition",
+          "source": "Genesis 41:37\u201338",
+          "visualStart": 62.12,
+          "visualEnd": 69.92
+        }
+      ]
+    }
+  }
+}

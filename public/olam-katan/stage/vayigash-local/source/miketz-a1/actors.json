@@ -1,0 +1,216 @@
+{
+  "pharaoh": {
+    "idle": {
+      "path": "art/pharaoh-idle.png",
+      "w": 195,
+      "h": 300,
+      "pivot": {
+        "x": 98,
+        "y": 293
+      },
+      "visible": 289
+    }
+  },
+  "chief-cupbearer-court": {
+    "idle": {
+      "path": "art/chief-cupbearer-court-idle.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 213
+    },
+    "prepare-cup": {
+      "path": "art/chief-cupbearer-court-prepare-cup.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 213
+    },
+    "offer-cup": {
+      "path": "art/chief-cupbearer-court-offer-cup.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    }
+  },
+  "chief-cupbearer": {
+    "idle": {
+      "path": "art/chief-cupbearer-idle.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    },
+    "listen": {
+      "path": "art/chief-cupbearer-listen.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    },
+    "gesture": {
+      "path": "art/chief-cupbearer-gesture.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    }
+  },
+  "yosef_prison": {
+    "idle": {
+      "path": "art/yosef_prison-idle.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 209
+    },
+    "listen": {
+      "path": "art/yosef_prison-listen.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 207
+    },
+    "check-in": {
+      "path": "art/yosef_prison-check-in.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 207
+    },
+    "oversee": {
+      "path": "art/yosef_prison-oversee.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 209
+    },
+    "sit": {
+      "path": "art/yosef_prison-sit.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 186
+    },
+    "turn": {
+      "path": "art/yosef_prison-turn.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    }
+  },
+  "chief-baker": {
+    "idle": {
+      "path": "art/chief-baker-idle.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    },
+    "listen": {
+      "path": "art/chief-baker-listen.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 211
+    },
+    "gesture": {
+      "path": "art/chief-baker-gesture.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 211
+    }
+  },
+  "yosef_changed": {
+    "idle": {
+      "path": "art/yosef_changed-idle.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 209
+    },
+    "listen": {
+      "path": "art/yosef_changed-listen.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 207
+    },
+    "turn": {
+      "path": "art/yosef_changed-turn.png",
+      "w": 256,
+      "h": 256,
+      "pivot": {
+        "x": 128,
+        "y": 238
+      },
+      "visible": 212
+    }
+  },
+  "yosef_viceroy": {
+    "idle": {
+      "path": "./art/yosef_viceroy-source-crop.png",
+      "w": 148,
+      "h": 296,
+      "visible": 296,
+      "pivot": {
+        "x": 74.0,
+        "y": 294
+      }
+    }
+  }
+}

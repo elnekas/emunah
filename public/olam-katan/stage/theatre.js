@@ -179,25 +179,25 @@ export function wheel(p,pid,kit=null){
  return {turn,kit,ground,parts,face,illuminate,get active(){return active},get moving(){return moving},get lift(){return lift}}
 }
 
-export function rig(p,kit){
- const deck=wheel(p,9,kit),turn=put(deck.active.apron,new Group()),players=new Map(),assets=new Map(),birds=[],drops=[];
+export function rig(p,kit,options={}){
+ const deck=options.deck??wheel(p,9,kit),turn=put(deck.active.apron,new Group()),players=new Map(),assets=new Map(),birds=[],drops=[];
  // During the cupbearer's dream and Pharaoh's birthday the Egyptian slice
  // takes a temporary court set. The underlying GLB is unchanged.
  let court;
- if(kit){
+ if(kit&&!options.deck&&!options.skipCourt){
   const egypt=deck.parts.find(t=>t.key==='potiphar');
   court=put(egypt.plot,new Group(),0,.205,egypt.apron.position.z-footing*kit.size);
   court.scale.setScalar(kit.size);
   scenery(court,'court',false);batch(court);court.visible=false;
   egypt.court=court
  }
- for(let j=0;j<2;j++){
+ for(let j=0;j<(options.effects===false?0:2);j++){
  const g=put(turn,new Group());birds.push(g);
  stone(g,ink,0,0,0,.22,.12,.105);stone(g,ink,.16,.08,0,.115,.115,.10);stone(g,sun,.25,.07,0,.08,.044,.036);
  for(let side of [-1,1]){const wing=put(g,new Group());stone(wing,'#506582',-.05,0,.20*side,.123,.053,.30)}
  }
- for(let j=0;j<3;j++)drops.push(stone(turn,'#a13b6a',0,0,0,.05,.075,.05));
- async function load(m){await Promise.all(Object.values({...m.actors,...m.props}).map(async a=>{assets.set(a.url,await texture(a.url))}))}
+ for(let j=0;j<(options.effects===false?0:3);j++)drops.push(stone(turn,'#a13b6a',0,0,0,.05,.075,.05));
+ async function load(m){await Promise.all(Object.values({...m.actors,...m.props}).map(async a=>{assets.set(a.url,await (options.texture??texture)(a.url))}))}
  function actor(spec,o,k){
  const key=spec.url+':'+k;
  let obj=players.get(key);
@@ -215,10 +215,14 @@ export function rig(p,kit){
  attr.needsUpdate=true;obj.f=f;obj.mirror=mirror;
  }
  const scale=o.h/spec.frames[0].visibleBounds.h;
- const floor=deck.active.groundAt?.(o.x,o.z*.90)||0;
- g.visible=true;g.position.set(o.x,floor+o.y+.032,o.z*.90);g.rotation.set(-.19,-deck.turn.rotation.y-deck.active.angle,o.lean||0,'YXZ');
+ const z=o.z*(options.depth??.90), floor=deck.active.groundAt?.(o.x,z);
+ if(options.requireGround&&floor==null){g.visible=s.visible=false;return}
+ const y=floor??0, opacity=o.opacity??1;
+ g.name=o.name??'';g.visible=true;g.position.set(o.x,y+o.y+(options.feet??.032),z);
+ g.rotation.set(options.pitch??-.19,-deck.turn.rotation.y-deck.active.angle,o.lean||0,'YXZ');
+ quad.material.opacity=opacity;
  quad.position.set(mirror*(f.w/2-f.pivot.x)*scale,(f.pivot.y-f.h/2)*scale,0);quad.scale.set(f.w*scale,f.h*scale,1);
- quad.renderOrder=20+o.z+o.y*.08;s.visible=o.y===0;s.position.set(o.x,floor+.028,o.z*.90);s.scale.set(o.h*.79,o.h*.38,1)
+ quad.renderOrder=20+o.z+o.y*.08;s.visible=o.y===0&&o.shadow!==false&&opacity>.5;s.position.set(o.x,y+.028,z);s.scale.set(o.h*.79,o.h*.38,1)
  }
  function paint(m,f,now,skip=false,manual=null){
  const key=manual??f.location,part=deck.face(key,now,skip);

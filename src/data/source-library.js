@@ -23,7 +23,10 @@ export const recentClasses = [
     "title": "El don, el mérito y la cercanía con Hashem",
     "lessons": [
       "A08",
-      "A09"
+      "A09",
+      "A11",
+      "A12",
+      "A15"
     ],
     "exact": []
   },
@@ -76,7 +79,9 @@ export const recentClasses = [
     "title": "Cómo decidir entre lo posible, lo bueno y lo práctico",
     "lessons": [
       "A16",
-      "A17"
+      "A17",
+      "A01",
+      "A09"
     ],
     "exact": []
   },
@@ -89,7 +94,9 @@ export const recentClasses = [
     "title": "Criterios para elegir estudios, relaciones y compromisos",
     "lessons": [
       "A16",
-      "A17"
+      "A17",
+      "A01",
+      "A09"
     ],
     "exact": []
   },
@@ -101,7 +108,8 @@ export const recentClasses = [
     "seconds": 2633,
     "title": "Daat, emunah, and the limits of sensory evidence",
     "lessons": [
-      "A01"
+      "A01",
+      "A07"
     ],
     "exact": []
   },
@@ -267,7 +275,7 @@ export const recentClasses = [
     "date": "2026-12-07",
     "seconds": 2399,
     "title": "Sinai, prophecy, and moral awareness",
-    "lessons": [],
+    "lessons": ["A01","A04","A09"],
     "exact": []
   }
 ];

@@ -43,7 +43,9 @@ test('all calendar IDs correspond to native 3D stages; explicit deep links stay 
 test('real welcome path resolves weekly selection before the 3D launch and retains the reader path',()=>{
  const html=readFileSync('public/olam-katan/index.html','utf8'),boot=readFileSync('public/olam-katan/runtime/open.js','utf8');
  assert.match(html,/id="ok-reading-region"/);assert.match(html,/id="ok-week-portion"/);
- assert.match(html,/open.js\?v=weekly1/);assert.match(boot,/let y=weeklyGate.entry\(s\(\)\);/);
+ // The module URL may be versioned for media/cache updates; the weekly bootstrap must still be loaded.
+ assert.match(html,/<script type="module" src="\.\/runtime\/open\.js\?v=[a-zA-Z0-9-]+"><\/script>/);
+ assert.match(boot,/import \{setupWeeklyGate\} from '\.\/weekly-parsha\.js';/);assert.match(boot,/let y=weeklyGate.entry\(s\(\)\);/);
  assert.match(boot,/!s\(\).searchParams.has\("entry"\)/);
  assert.ok(boot.indexOf('weeklyGate.entry(s())')<boot.indexOf('await import("./part-6NYE7JF7.js'));
 });

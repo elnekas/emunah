@@ -333,10 +333,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const busyRef = useRef(false);
   const sentFirstRef = useRef(false);
 
-  const groundingText = useMemo(
-    () => buildGroundingPayload({ mode, figure, parsha, lang }),
-    [mode, figure, parsha, lang]
-  );
+  const lastQuestion = useRef('');
 
   const starters = useMemo(
     () => getStarterPrompts(mode, figure, parsha, lang),
@@ -609,10 +606,14 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       }
       const saved=isRamchal ? readRamchalScopeHistory(messages) : null;
       const turn=isRamchal ? selectScopedRamchalTurn(selectionShelf,clean,previousOffer.current,saved?.found ? saved.scope : readingScope.current) : null;
-      const shelf=baalShemTovTurn?.sources ?? chasamSoferTurn?.sources ?? malbimTurn?.sources ?? bneiYissascharTurn?.sources ?? degelMachanehEphraimTurn?.sources ?? maorVaShemeshTurn?.sources ?? kedushatLeviTurn?.sources ?? nefeshTurn?.sources ?? abarbanelTurn?.sources ?? tzadokTurn?.sources ?? baalHaTurimTurn?.sources ?? meorEinayimTurn?.sources ?? shemMiShmuelTurn?.sources ?? meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question:clean});
-      const args={grounding:!sentFirstRef.current ? groundingText : '',message:clean,sources:shelf,scope:turn?.scope || null};
+      const followUp = /^(why|how so|what about that|tell me more|continue|por qué|dime más|continúa|למה|המשך|ספר עוד)[?!.¿\s]*$/iu.test(clean.replace(/^¿/,''));
+      const question = followUp && lastQuestion.current ? lastQuestion.current : clean;
+      const groundingText = !sentFirstRef.current || (mode==='mefaresh' && !isRamchal)
+        ? buildGroundingPayload({mode,figure,parsha,lang,question}) : '';
+      const shelf=baalShemTovTurn?.sources ?? chasamSoferTurn?.sources ?? malbimTurn?.sources ?? bneiYissascharTurn?.sources ?? degelMachanehEphraimTurn?.sources ?? maorVaShemeshTurn?.sources ?? kedushatLeviTurn?.sources ?? nefeshTurn?.sources ?? abarbanelTurn?.sources ?? tzadokTurn?.sources ?? baalHaTurimTurn?.sources ?? meorEinayimTurn?.sources ?? shemMiShmuelTurn?.sources ?? meiHaShiloachTurn?.sources ?? sfatEmetTurn?.sources ?? ohrHaChaimTurn?.sources ?? netzivTurn?.sources ?? kliYakarTurn?.sources ?? rambanTurn?.sources ?? sfornoTurn?.sources ?? turn?.sources ?? selectLedgerSources(seed,{mode,figure,parsha,question});
+      const args={grounding:groundingText,message:clean,sources:shelf,scope:turn?.scope || null};
       const payloadContent = isBaalShemTov ? (wrapBaalShemTovTurn({grounding:args.grounding,message:clean,turn:baalShemTovTurn})??wrapFirstUserMessage(groundingText,clean)) : isChasamSofer ? (wrapChasamSoferTurn({grounding:args.grounding,message:clean,turn:chasamSoferTurn})??wrapFirstUserMessage(groundingText,clean)) : isMalbim ? (wrapMalbimTurn({grounding:args.grounding,message:clean,turn:malbimTurn})??wrapFirstUserMessage(groundingText,clean)) : isBneiYissaschar ? (wrapBneiYissascharTurn({grounding:args.grounding,message:clean,turn:bneiYissascharTurn})??wrapFirstUserMessage(groundingText,clean)) : isDegelMachanehEphraim ? (wrapDegelMachanehEphraimTurn({grounding:args.grounding,message:clean,turn:degelMachanehEphraimTurn})??wrapFirstUserMessage(groundingText,clean)) : isMaorVaShemesh ? (wrapMaorVaShemeshTurn({grounding:args.grounding,message:clean,turn:maorVaShemeshTurn})??wrapFirstUserMessage(groundingText,clean)) : isKedushatLevi ? (wrapKedushatLeviTurn({grounding:args.grounding,message:clean,turn:kedushatLeviTurn})??wrapFirstUserMessage(groundingText,clean)) : isNefesh ? (wrapNefeshTurn({grounding:args.grounding,message:clean,turn:nefeshTurn})??wrapFirstUserMessage(groundingText,clean)) : isAbarbanel ? (wrapAbarbanelTurn({grounding:args.grounding,message:clean,turn:abarbanelTurn})??wrapFirstUserMessage(groundingText,clean)) : isTzadok ? (wrapTzadokTurn({grounding:args.grounding,message:clean,turn:tzadokTurn})??wrapFirstUserMessage(groundingText,clean)) : isBaalHaTurim ? (wrapBaalHaTurimTurn({grounding:args.grounding,message:clean,turn:baalHaTurimTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeorEinayim ? (wrapMeorEinayimTurn({grounding:args.grounding,message:clean,turn:meorEinayimTurn})??wrapFirstUserMessage(groundingText,clean)) : isShemMiShmuel ? (wrapShemMiShmuelTurn({grounding:args.grounding,message:clean,turn:shemMiShmuelTurn})??wrapFirstUserMessage(groundingText,clean)) : isMeiHaShiloach ? (wrapMeiHaShiloachTurn({grounding:args.grounding,message:clean,turn:meiHaShiloachTurn})??wrapFirstUserMessage(groundingText,clean)) : isSfatEmet ? (wrapSfatEmetTurn({grounding:args.grounding,message:clean,turn:sfatEmetTurn})??wrapFirstUserMessage(groundingText,clean)) : isOhrHaChaim ? (wrapOhrHaChaimTurn({grounding:args.grounding,message:clean,turn:ohrHaChaimTurn})??wrapFirstUserMessage(groundingText,clean)) : isNetziv ? (wrapNetzivTurn({grounding:args.grounding,message:clean,turn:netzivTurn})??wrapFirstUserMessage(groundingText,clean)) : isKliYakar ? (wrapKliYakarTurn({grounding:args.grounding,message:clean,turn:kliYakarTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamban ? (wrapRambanTurn({grounding:args.grounding,message:clean,turn:rambanTurn})??wrapFirstUserMessage(groundingText,clean)) : isSforno ? (wrapSfornoTurn({grounding:args.grounding,message:clean,turn:sfornoTurn})??wrapFirstUserMessage(groundingText,clean)) : isRamchal ? wrapRamchalTurn(args) :
-        (wrapLedgerCitationTurn(args) ?? (!sentFirstRef.current ? wrapFirstUserMessage(groundingText, clean) : clean));
+        (wrapLedgerCitationTurn(args) ?? (groundingText ? wrapFirstUserMessage(groundingText, clean) : clean));
 
       if(isSforno&&!sfornoActive.current||isRamban&&!rambanActive.current||isKliYakar&&!kliYakarActive.current||isNetziv&&!netzivActive.current||isOhrHaChaim&&!ohrHaChaimActive.current||isSfatEmet&&!sfatEmetActive.current||isMeiHaShiloach&&!meiHaShiloachActive.current||isShemMiShmuel&&!shemMiShmuelActive.current||isMeorEinayim&&!meorEinayimActive.current||isBaalHaTurim&&!baalHaTurimActive.current||isTzadok&&!tzadokActive.current||isAbarbanel&&!abarbanelActive.current||isNefesh&&!nefeshActive.current||isKedushatLevi&&!kedushatLeviActive.current||isMaorVaShemesh&&!maorVaShemeshActive.current||isDegelMachanehEphraim&&!degelMachanehEphraimActive.current||isBneiYissaschar&&!bneiYissascharActive.current||isMalbim&&!malbimActive.current||isChasamSofer&&!chasamSoferActive.current||isBaalShemTov&&!baalShemTovActive.current)return;
       setMessages((prev) => [...prev, { role: 'user', content: isRamchal||isSforno||isRamban||isKliYakar||isNetziv||isOhrHaChaim||isSfatEmet||isMeiHaShiloach||isShemMiShmuel||isMeorEinayim||isBaalHaTurim||isTzadok||isAbarbanel||isNefesh||isKedushatLevi||isMaorVaShemesh||isDegelMachanehEphraim||isBneiYissaschar||isMalbim||isChasamSofer||isBaalShemTov ? payloadContent : clean }]);
@@ -639,6 +640,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
       if(chasamSoferTurn)chasamSoferScope.current=chasamSoferTurn.scope;
       if(baalShemTovTurn)baalShemTovScope.current=baalShemTovTurn.scope;
       previousOffer.current = shelf.map(s=>s.id);
+      lastQuestion.current = question;
       sentFirstRef.current = true;
 
       const updated = await base44.agents.getConversation(conv.id);
