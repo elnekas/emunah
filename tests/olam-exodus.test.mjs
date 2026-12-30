@@ -50,13 +50,13 @@ test('Every installed Exodus adapter has an explicit timed-film or study-scenery
 const islands={
  13:{
   load:()=>import('../public/olam-katan/stage/shemot-island.js'),
-  hash:'b1d6db9195fcafe9e1ac018428a17ae12d379c63d56b3c823ad4293eb61842c3',
-  meshes:639,triangles:49712,
-  roots:['Shemot_Continuous_Terrain','Shemot_Layered_Cliff','Set_01_Nile_Bank','Set_02_Egyptian_Court','Set_03_Brick_Workyard','Set_04_Egyptian_Household','Set_05_Midian_Well','Set_06_Horeb_Approach'],
+  hash:'1f59a52b2f88943b564a410242bc49c61b034c6eeb12af4e28e3d0216044a537',
+  meshes:482,triangles:56631,unlit:482,
+  roots:['Shemot_Continuous_Terrain','Shemot_Layered_Cliff','Set_01_Nile_Bank','Set_02_Egyptian_Court','Set_03_Brick_Workyard','Set_04_Egyptian_Household','Set_05_Midian_Well','Set_06_Horeb_Approach','Nile_Fall','Nile_Spring'],
   // Aliyah 5 is still at Horeb. Ex 5:1 belongs to A7, never A5.
   anchors:['1:8','2:3','2:11','3:2','3:16','4:18','5:1'],
   yaw:[-60,0,-120,-300,-300,-240,-60],
-  min:[-4.759773254394531,-1.2869411706924438,-4.524755954742432],max:[4.311108589172363,2.247604997454286,4.658878803253174]
+  min:[-4.972757816314697,-6.300000190734863,-4.788705825805664],max:[4.558970928192139,3.506269931793213,4.788827419281006]
  },
  16:{
   load:()=>import('../public/olam-katan/stage/beshalach-island.js'),
@@ -76,9 +76,9 @@ for(const [id,m] of Object.entries(islands).map(([k,v])=>[Number(k),v])){
   const parse=()=>new GLTFLoader().parseAsync(Uint8Array.from(glb).buffer,'');
   const {scene}=await parse();
   for(const root of m.roots)assert.ok(scene.getObjectByName(root),root);
-  let meshes=0,triangles=0;
-  scene.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?.count??o.geometry.getAttribute('position').count)/3}});
-  assert.equal(meshes,m.meshes);assert.equal(triangles,m.triangles);
+  let meshes=0,triangles=0,unlit=0;
+  scene.traverse(o=>{if(o.isMesh){meshes++;triangles+=(o.geometry.index?.count??o.geometry.getAttribute('position').count)/3;if(o.material.isMeshBasicMaterial)unlit++}});
+  assert.equal(meshes,m.meshes);assert.equal(triangles,m.triangles);if(m.unlit!==undefined)assert.equal(unlit,m.unlit);
   const bb=new Box3().setFromObject(scene);
   for(const [actual,expected] of [[bb.min.toArray(),m.min],[bb.max.toArray(),m.max]])actual.forEach((v,i)=>assert.ok(Math.abs(v-expected[i])<1e-6));
   assert.equal(m.anchors.length,7);
@@ -89,7 +89,7 @@ for(const [id,m] of Object.entries(islands).map(([k,v])=>[Number(k),v])){
 
   // The actual production adapter must load these exact verified bytes at its expected path.
   t.mock.method(GLTFLoader.prototype,'loadAsync',async function(url){
-   assert.equal(url,new URL('../public/olam-katan/stage/exodus/'+id+'-island.glb',import.meta.url).href);
+   assert.equal(url,new URL('../public/olam-katan/stage/exodus/'+id+'-island.glb'+(id===13?'?v=r42':''),import.meta.url).href);
    return parse();
   });
   const ring=new Group(),mini=new Group(),stageGroup=new Group(),original=new Group(),neighborGroup=new Group(),neighborOriginal=new Group();

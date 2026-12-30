@@ -6,5 +6,5 @@ import {prepareScenery} from './scenery-island.js';
 const stageYaw=[-60,0,-120,-300,-300,-240,-60];
 export const prepare=(world,_player)=>prepareScenery(world,{
  id:13,stageYaw,
- loadModel:()=>new GLTFLoader().loadAsync(new URL('13-island.glb',new URL('./exodus/',import.meta.url)).href).then(g=>g.scene)
+ loadModel:()=>new GLTFLoader().loadAsync(new URL('13-island.glb?v=r42',new URL('./exodus/',import.meta.url)).href).then(g=>g.scene)
 });
