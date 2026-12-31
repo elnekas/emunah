@@ -1,12 +1,12 @@
 // Voice is an optional local interface for the ordinary chat, not another agent.
 // Feed speak() the rendered assistant bubble's plain text only (not a source drawer).
-const LOCALES = Object.freeze({ en: 'en-US', es: 'es-ES', he: 'he-IL' });
+const LOCALES = Object.freeze({ en: 'en-US', es: 'es-MX', he: 'he-IL' });
 const nop = () => {};
 const base = lang => String(lang ?? '').trim().toLowerCase().split(/[-_]/)[0].replace(/^iw$/, 'he');
 const hash = s => Array.from(String(s)).reduce((h, c) => (Math.imul(h, 31) + c.codePointAt(0)) >>> 0, 7);
 const keyOf = v => [v.voiceURI, v.name, v.lang].map(x => String(x ?? '')).join('\x00');
 
-export function voiceLocale(lang) { return LOCALES[base(lang)] || null; }
+export function voiceLocale(lang) { return Object.hasOwn(LOCALES, base(lang)) ? LOCALES[base(lang)] : null; }
 export function localVoiceFor(voices, lang, speakerId) {
   const target = voiceLocale(lang);
   if (!target) return null;
@@ -106,7 +106,7 @@ export function createDialogueVoice({ host = globalThis.window || {}, lang='en',
         ['not-allowed','service-not-allowed'].includes(e.error) ? 'denied' :
         e.error==='no-speech' ? 'noSpeech' : 'noMic',true); };
       r.onend=()=>endRec(job,true,'noSpeech');
-      job.timer=set(finishDictation,60000);
+      job.timer=set(()=>{ if(current()) finishDictation(); },60000);
       update();
       r.start();
       return true;
@@ -133,7 +133,7 @@ export function createDialogueVoice({ host = globalThis.window || {}, lang='en',
         u.pitch=[.96,1,1.04][Math.floor(h/4)%3];
         u.onend=()=>{if(job===talk && u===job.u) { clear(job.timer); u.onend=u.onerror=null;nextChunk(); }};
         u.onerror=()=>{if(job===talk && u===job.u)endTalk(job,true,'playFailed');};
-        job.timer=set(()=>endTalk(job,true,'playFailed'),35000);
+        job.timer=set(()=>{ if(job.u===u)endTalk(job,true,'playFailed'); },35000);
         syn.speak(u);
       } catch {endTalk(job,true,'playFailed');}
     }
