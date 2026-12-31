@@ -56,7 +56,8 @@ export function resolveCharacter(catalog, { archetypeId, characterId, actorName,
     if (arch) {
       // A direct atlas link with unknown named actor or an object must not
       // silently become a different person or an invented group dialogue.
-      if (strictEntry && (!arch.members.length || (characterId && ![arch.name,arch.id].some(x=>x.toLowerCase()===String(characterId).toLowerCase())))) return null;
+      const groupLabel=x=>String(x||'').toLowerCase().replace(/[&/]/g,' ').replace(/\s+/g,' ').trim();
+      if (strictEntry && (!arch.members.length || (characterId && ![arch.name,arch.id].some(x=>groupLabel(x)===groupLabel(characterId))))) return null;
       if (arch.members.length === 1) {
         const single = catalog.characters.find((c) => c.id === arch.members[0].id);
         if (single) return { ...single, members: arch.members, isIndividual: true };
