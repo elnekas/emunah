@@ -62,7 +62,7 @@ export async function demonstrateVoiceRoute({caller,request,conversation,policy,
  const upperUnits=policy.upperUnitsPerRequest+v.chars*policy.upperUnitsPerChar;
  if(!Number.isSafeInteger(upperUnits)||upperUnits<=0)return refuse('budget');
  const replayKey=request.conversationId+'|'+request.messageId+'|'+request.profileId+'|'+request.digest;
- if(!reserve({userId:caller.id,day,nonce:request.nonce,replayKey,chars:v.chars,upperUnits}))return refuse('quota');
+ if(!await reserve({userId:caller.id,day,nonce:request.nonce,replayKey,chars:v.chars,upperUnits}))return refuse('quota');
  // Neither the user question, raw assistant payload, identifiers, sources nor
  // conversation history is passed into the speech port.
  try{
