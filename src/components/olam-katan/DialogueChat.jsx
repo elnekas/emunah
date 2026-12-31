@@ -898,7 +898,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
       <DialogueVoice lang={lang} speakerId={figure.id} controllerRef={voiceRef} onOpenChange={setVoiceOpen}
         appendDraft={appendVoiceDraft} readReply={readVoiceAnswer}
-        replyReady={!!voiceAnswer} disabled={sending} />
+        replyReady={!!voiceAnswer} disabled={sending} signedIn={!!studyAccountId} conversationId={conversation?.id} messageId={voiceAnswer?lastMessage?.id:null} replyVersion={voiceAnswer?voiceSnapshot?.content:null} />
       <div className="okd-chat-input-bar">
         <textarea
           value={input}
