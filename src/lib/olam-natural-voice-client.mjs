@@ -28,15 +28,16 @@ export async function boundedVoiceBlob(response,signal){
  return new Blob(chunks,{type:mime});
 }
 // Own exactly one in-memory reply/profile. No retries or persistent files.
-export function createNaturalVoiceClient({fetchVoice,host=window,onState=()=>{}}){
- let request=null,audio=null,url='',key='',generation=0,disposed=false;
+export function createNaturalVoiceClient({fetchVoice,host=window,onState=()=>{},claimLane=()=>()=>{}}){
+ let request=null,audio=null,url='',key='',generation=0,playVersion=0,release=null,disposed=false;
  const emit=s=>{if(!disposed)onState(s);};
- const pause=()=>{if(audio){audio.pause();audio.currentTime=0;}};
- const clear=()=>{generation++;request?.abort();request=null;if(audio){audio.pause();audio.removeAttribute('src');audio.load();audio=null;}if(url)host.URL.revokeObjectURL(url);url='';key='';emit('idle');};
+ const pause=()=>{playVersion++;release?.();release=null;if(audio){audio.pause();audio.currentTime=0;}};
+ const clear=()=>{generation++;request?.abort();request=null;pause();if(audio){audio.pause();audio.removeAttribute('src');audio.load();audio=null;}if(url)host.URL.revokeObjectURL(url);url='';key='';emit('idle');};
  const stop=()=>{if(request){clear();return;}pause();emit(url?'ready':'idle');};
- const play=async()=>{if(!audio)return;const a=audio,g=generation;
-  try{await a.play();if(g===generation&&audio===a&& !a.paused)emit('playing');}
-  catch{if(g===generation&&audio===a)emit('ready');}
+ const play=async()=>{if(!audio)return;const a=audio,g=generation,p=++playVersion;
+  release?.();release=claimLane(()=>stop());
+  try{await a.play();if(g===generation&&audio===a&&p===playVersion&&!a.paused)emit('playing');else if(p!==playVersion&&audio===a)a.pause();}
+  catch{if(g===generation&&audio===a&&p===playVersion){pause();emit('ready');}}
  };
  const listen=async(payload,cacheKey)=>{
   if(disposed||request)return;

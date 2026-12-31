@@ -56,7 +56,10 @@ export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange
       onState:s=>{if(active)setState(s);},onDraft:s=>{if(active)draftRef.current(s);},
       onNotice:k=>{if(active)setNotice(k);}
     });
-    const natural=createNaturalVoiceClient({host:window,fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
+    let claimLane=()=>()=>{};
+    const mediaModule='/olam-katan/stage/instinct-media.js';
+    import(/* @vite-ignore */ mediaModule).then(m=>{if(active)claimLane=m.claimAudio;}).catch(()=>{});
+    const natural=createNaturalVoiceClient({host:window,claimLane:stop=>claimLane(stop),fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
     naturalRef.current=natural;setNaturalState('idle');
     const combined={...engine,stop(){resetNatural();engine.stop();}};
     controllerRef.current=combined;
