@@ -5,6 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
 import LedgerSources from '@/components/olam-katan/LedgerSources';
 import DialogueVoice from '@/components/olam-katan/DialogueVoice';
+import { voiceEligible, sameVoiceMessage, storedVoiceReply } from '@/lib/olam-voice-reply.mjs';
 import {
   selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages, offeredLedgerIds,
 } from '@/lib/olam-katan-ledger-citations';
@@ -333,7 +334,8 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
   const voiceRef = useRef(null);
-  const voiceSnapshot = useRef(null);
+  const [voiceSnapshot, setVoiceSnapshot] = useState(null);
+  const [voiceOpen, setVoiceOpen] = useState(false);
   const sentFirstRef = useRef(false);
 
   const lastQuestion = useRef('');
@@ -380,12 +382,27 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
   // Speak only the rendered, visible assistant bubble. The adjacent citation
   // drawer, source IDs, role instructions and user prompts are not speech input.
-  const voiceAnswer = lastMessage?.role === 'assistant' && !lastMessage.hidden
-    && typeof lastMessage.content === 'string' && lastMessage.content.trim()
-    && !lastMessage.tool_calls?.length
-    && (!lastMessage.reasoning?.start_date || !!lastMessage.reasoning.end_date)
-    && !sending && !error
-    && ((voiceSnapshot.current === lastMessage) || Number(lastMessage.usage?.completion_tokens) > 0);
+  const voiceAnswer = !sending && !error && voiceEligible(lastMessage)
+    && sameVoiceMessage(voiceSnapshot,lastMessage);
+  useEffect(() => {
+    if (!voiceOpen || sending || error || voiceAnswer || !voiceEligible(lastMessage) || !conversation?.id) return;
+    let active=true, timer, attempt=0;
+    // addMessage may finish before its response is delivered over the socket.
+    // Verify the visible response against the same stored turn when voice is
+    // open. The quiet interval throttles reads; it is not a completion signal.
+    const delays=[750,1200,2500];
+    const check=async()=>{
+      try {
+        const disk=await base44.agents.getConversation(conversation.id);
+        if(!active)return;
+        const confirmed=storedVoiceReply(messages,disk?.messages);
+        if(confirmed){setVoiceSnapshot(confirmed);return;}
+      } catch { /* Optional audio must never change the regular chat. */ }
+      if(active && ++attempt<delays.length)timer=setTimeout(check,delays[attempt]);
+    };
+    timer=setTimeout(check,delays[0]);
+    return ()=>{active=false;clearTimeout(timer);};
+  },[voiceOpen,sending,error,voiceAnswer,lastMessage,conversation?.id,messages]);
   const readVoiceAnswer = () => {
     if (!voiceAnswer) return '';
     const body = scrollRef.current?.querySelector('[data-okd-voice-answer="latest"]');
@@ -398,7 +415,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
     const clean = rawText.trim();
     if (!clean || busyRef.current) return;
     voiceRef.current?.stop();
-    voiceSnapshot.current = null;
+    setVoiceSnapshot(null);
     busyRef.current = true;
     setSending(true);
     setError(null);
@@ -669,7 +686,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         const rows = updated.messages;
         const lastUser = rows.filter(m => m.role === 'user').at(-1);
         const lastRow = rows.at(-1);
-        voiceSnapshot.current = lastUser?.content === payloadContent && lastRow?.role === 'assistant' ? lastRow : null;
+        setVoiceSnapshot(lastUser?.content === payloadContent && voiceEligible(lastRow) ? lastRow : null);
         setMessages(updated.messages);
       }
     } catch (e) {
@@ -871,7 +888,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         )}
       </div>
 
-      <DialogueVoice lang={lang} speakerId={figure.id} controllerRef={voiceRef}
+      <DialogueVoice lang={lang} speakerId={figure.id} controllerRef={voiceRef} onOpenChange={setVoiceOpen}
         appendDraft={appendVoiceDraft} readReply={readVoiceAnswer}
         replyReady={!!voiceAnswer} disabled={sending} />
       <div className="okd-chat-input-bar">
