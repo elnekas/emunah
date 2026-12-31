@@ -85,6 +85,8 @@
   }
 
   function openDialogue(params,origin) {
+    // The illustrated Reader can replace world markup while loading.
+    if(!overlay.isConnected)document.body.append(overlay);
     if(!isOpen()){launcher=origin||document.activeElement;captureBackground();}
     const query = new URLSearchParams({ lang: currentLang() });
     for (const [key, value] of Object.entries(params)) {
