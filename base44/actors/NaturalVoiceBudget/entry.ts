@@ -1,10 +1,11 @@
 import {Actor,ActorError} from 'base44:runtime/actors';
 import {freshNaturalBudget,validNaturalBudget,reserveNaturalBudget,settleNaturalBudget} from '../../shared/naturalVoiceBudget.ts';
+import {naturalVoicePolicy as p} from '../../shared/naturalVoicePolicy.ts';
 
 // Only narrowly scoped backend service calls can reserve credits. No public
 // socket, no caller-selected quota room, no reset and no real dialogue stored.
 export default class NaturalVoiceBudget extends Actor {
- static callable=['reserve','settle'];
+ static callable=['reserve','settle','status'];
  state=null;
  poisoned=false;
  queue=Promise.resolve();
@@ -16,6 +17,12 @@ export default class NaturalVoiceBudget extends Actor {
   }catch{this.poisoned=true;}
  }
  handleConnect(conn){conn.reject(4003,'Forbidden');}
+ async status(_args,{identity}){
+  if(identity?.type!=='service')throw new ActorError(403,'Forbidden');
+  await this.queue;
+  const s=this.state;
+  return {available:!this.poisoned&&validNaturalBudget(s)&&!s.halted&&!s.active&&s.attempts<p.maxAttempts&&s.spent+p.reserveUnits<=p.capUnits};
+ }
  async reserve(args,{identity}){
   if(identity?.type!=='service')throw new ActorError(403,'Forbidden');
   return this.serial(()=>reserveNaturalBudget(this.state,args,Date.now()));
