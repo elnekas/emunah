@@ -783,6 +783,14 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         </header>
       )}
 
+      {!inline && members.length > 0 && onSelectMember && (
+        <nav className="okd-full-members" aria-label={lang==='es'?'Elegir personaje':lang==='he'?'בחירת דמות':'Choose character'}>
+          {members.map(m => (
+            <button key={m.id} type="button" aria-pressed={m.id===figure.id}
+              className="okd-btn-chip" onClick={() => onSelectMember(m.id)}>{m.name}</button>
+          ))}
+        </nav>
+      )}
       {showGrounding && (
         <div className="okd-grounding-drawer">
           {mode === 'mefaresh' ? (
