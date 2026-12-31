@@ -1,4 +1,6 @@
-# Natural speech for Olam Katan — decision & handoff
+# Natural speech for Olam Katan — initial decision & handoff
+
+> Historical planning note. Subsequent authorized Gemini Charon/Kore implementation and its rollout limits are documented in [NATURAL-VOICE-RELEASE.md](./NATURAL-VOICE-RELEASE.md).
 
 **Status: design and synthetic contract only (2026-12-31).** The working full-screen character/Beit Midrash voice pilot remains unchanged at its verified checkpoint. No backend function, actor, paid adapter, external speech request, real conversation processing, or public audio file is added by this design. The owner liked both Cedar and Marin auditions. Their six intentionally synthetic audition clips cost 9.48168 Base44 credits in total. This is preference feedback, not consent to process personal dialogue or approval for recurring spending.
 
