@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Mic, Volume2, Square, X } from 'lucide-react';
 import { createDialogueVoice, VOICE_RATE_MIN, VOICE_RATE_MAX } from '@/lib/olam-dialogue-voice.mjs';
 import {base44} from '@/api/base44Client';
+import {appParams} from '@/lib/app-params';
 import {createNaturalVoiceClient,defaultNaturalProfile,naturalVoicePayload,digestVisible} from '@/lib/olam-natural-voice-client.mjs';
 import {naturalVoiceProse} from '@/lib/olam-natural-voice-prose.mjs';
 
@@ -59,7 +60,7 @@ export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange
     let claimLane=()=>()=>{};
     const mediaModule='/olam-katan/stage/instinct-media.js';
     import(/* @vite-ignore */ mediaModule).then(m=>{if(active)claimLane=m.claimAudio;}).catch(()=>{});
-    const natural=createNaturalVoiceClient({host:window,claimLane:stop=>claimLane(stop),fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
+    const natural=createNaturalVoiceClient({host:window,claimLane:stop=>claimLane(stop),fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json',...(appParams.appId?{'X-App-Id':appParams.appId}:{}),...(appParams.functionsVersion?{'Base44-Functions-Version':appParams.functionsVersion}:{})},body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
     naturalRef.current=natural;setNaturalState('idle');
     const combined={...engine,stop(){resetNatural();engine.stop();}};
     controllerRef.current=combined;
