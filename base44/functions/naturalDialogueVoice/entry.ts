@@ -28,6 +28,14 @@ async function gateway(client,request,payload,text,dry){
 }
 
 export default async function(req){
+ if(req.method==='GET'){
+  try{
+   const client=createClientFromRequest(req),user=await client.auth.me().catch(e=>[401,403].includes(e?.status||e?.response?.status)?null:Promise.reject(e));
+   if(!validUserIds(user?.id))return fail('auth',401);
+   const status=await client.asServiceRole.actors.NaturalVoiceBudget(p.room).status({});
+   return Response.json({available:status?.available===true},{headers:noStore});
+  }catch{return fail('unavailable',503);}
+ }
  if(req.method!=='POST')return fail('request',405);
  let payload,base44,user,first,budget;
  try{
