@@ -16,15 +16,16 @@ export function mockPlainReply(raw){
  return t||null;
 }
 export async function verifyProposedVoice({caller,request,conversation,policy,digestText}){
- if(!policy?.enabled)return refuse('disabled');
- if(!caller?.id||!policy.owners?.includes(caller.id))return refuse('auth');
+ if(policy?.enabled!==true)return refuse('disabled');
+ if(!Number.isSafeInteger(policy.maxChars)||policy.maxChars<=0||!Number.isSafeInteger(policy.maxBytes)||policy.maxBytes<=0)return refuse('policy');
+ if(!caller?.id||!Array.isArray(policy.owners)||!policy.owners.includes(caller.id))return refuse('auth');
  if(!request||typeof request!=='object'||Object.keys(request).some(k=>!fields.has(k)))return refuse('request');
  const {conversationId,messageId,digest,profileId,language,consentRevision,nonce}=request;
  if(![conversationId,messageId,profileId,nonce].every(validId)||!validDigest(digest)||!languages.has(language))return refuse('request');
  if(consentRevision!==policy.consentRevision)return refuse('consent');
- const profile=policy.profiles?.find(x=>x.id===profileId);
+ const profile=Array.isArray(policy.profiles)?policy.profiles.find(x=>x.id===profileId):null;
  // No automatic or silent substitute for a retired or unapproved voice.
- if(!profile?.available||!profile.languages?.includes(language)||!profile.provider||!profile.model||!profile.voice)return refuse('unavailable');
+ if(profile?.available!==true||!Array.isArray(profile.languages)||!profile.languages.includes(language)||!profile.provider||!profile.model||!profile.voice)return refuse('unavailable');
  if(!conversation||conversation.id!==conversationId||conversation.created_by_id!==caller.id||
   conversation.agent_name!=='olam_katan_dialogue'||
   !['character','mefaresh'].includes(conversation.metadata?.mode))return refuse('scope');
@@ -62,7 +63,9 @@ export async function demonstrateVoiceRoute({caller,request,conversation,policy,
  const upperUnits=policy.upperUnitsPerRequest+v.chars*policy.upperUnitsPerChar;
  if(!Number.isSafeInteger(upperUnits)||upperUnits<=0)return refuse('budget');
  const replayKey=request.conversationId+'|'+request.messageId+'|'+request.profileId+'|'+request.digest;
- if(!await reserve({userId:caller.id,day,nonce:request.nonce,replayKey,chars:v.chars,upperUnits}))return refuse('quota');
+ let admitted=false;
+ try{admitted=await reserve({userId:caller.id,day,nonce:request.nonce,replayKey,chars:v.chars,upperUnits});}catch{return refuse('quota');}
+ if(admitted!==true)return refuse('quota');
  // Neither the user question, raw assistant payload, identifiers, sources nor
  // conversation history is passed into the speech port.
  try{
