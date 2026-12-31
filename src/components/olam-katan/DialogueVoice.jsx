@@ -116,7 +116,7 @@ export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange
         </label>
         <p>{n.notice}</p>
         {naturalAvailable!==true&&<p role="status">{naturalAvailable===null?n.checking:n.unavailable}</p>}
-        {!profile&&<p>{n.choose}</p>
+        {!profile&&<p>{n.choose}</p>}
         <div className="okdv-tools">
           {naturalState==='generating'||naturalState==='playing'?<button type="button" onClick={()=>{if(naturalState==='generating')resetNatural();else naturalRef.current?.stop();}}>{t.stop}</button>:
           naturalState==='ready'?<button type="button" disabled={settingsDisabled||!replyReady} onClick={()=>naturalRef.current?.play()}><Volume2 aria-hidden/>{n.play}</button>:
