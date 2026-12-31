@@ -69,7 +69,11 @@ test('reserve before generation; parallel double clicks and failure never retry 
 test('bounded output and conservative budget fail closed',async()=>{
  const {base,calls}=fixture();
  const blocked={...base,reserve:createDemoReserve({dailyCalls:1,dailyChars:90,globalUnits:1})};
- assert.equal((await demonstrateVoiceRoute(blocked)).reason,'quota');assert.equal(calls.length,0);
+ assert.equal((await demonstrateVoiceRoute(blocked)).reason,'quota');
+ assert.equal((await demonstrateVoiceRoute({...base,reserve:async()=>false})).reason,'quota');
+ assert.equal((await demonstrateVoiceRoute({...base,reserve:async()=>{throw new Error('synthetic storage failure')}})).reason,'quota');
+ assert.equal((await demonstrateVoiceRoute({...base,reserve:async()=>({ok:false})})).reason,'quota');
+ assert.equal(calls.length,0);
  const bad=fixture();
  assert.equal((await demonstrateVoiceRoute({...bad.base,synth:async()=>({mime:'text/html',bytes:Uint8Array.of(1)})})).reason,'audio');
 });
