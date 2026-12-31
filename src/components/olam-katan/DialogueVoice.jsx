@@ -12,20 +12,21 @@ const css = `.okdv{flex:none;padding:0 .8rem;color:inherit;font:inherit}.okdv-to
 
 // Isolated from the agent client: this component can populate a draft or read
 // a rendered answer. It has no send operation and cannot submit a chat turn.
-export default function DialogueVoice({lang,speakerId,controllerRef,appendDraft,readReply,replyReady,disabled}){
+export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange,appendDraft,readReply,replyReady,disabled}){
   const [open,setOpen]=useState(false), [state,setState]=useState(initial), [notice,setNotice]=useState('');
   const draftRef=useRef(appendDraft); draftRef.current=appendDraft;
   const t=strings[lang]||strings.en;
   useEffect(()=>{
     if(!open)return;
+    onOpenChange(true);
     let active=true;
     const engine=createDialogueVoice({host:window,lang,speakerId,
       onState:s=>{if(active)setState(s);},onDraft:s=>{if(active)draftRef.current(s);},
       onNotice:k=>{if(active)setNotice(k);}
     });
     controllerRef.current=engine;
-    return ()=>{active=false;engine.dispose();if(controllerRef.current===engine)controllerRef.current=null;};
-  },[open,lang,speakerId,controllerRef]);
+    return ()=>{active=false;engine.dispose();onOpenChange(false);if(controllerRef.current===engine)controllerRef.current=null;};
+  },[open,lang,speakerId,controllerRef,onOpenChange]);
   const toggle=()=>{if(open)controllerRef.current?.stop();setNotice('');setOpen(v=>!v);};
   const start=()=>{setNotice('');controllerRef.current?.startDictation();};
   const listen=()=>{setNotice('');const text=readReply();if(text)controllerRef.current?.speak(text);};
