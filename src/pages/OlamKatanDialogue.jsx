@@ -4,6 +4,7 @@ import { Loader2 } from 'lucide-react';
 import {
   loadDialogueCatalog,
   resolveCharacter,
+  canonicalAtlasCharacter,
   resolveMefaresh,
   DIALOGUE_COPY,
 } from '@/lib/olam-katan-dialogue';
@@ -40,19 +41,20 @@ export default function OlamKatanDialogue({ onDismiss }) {
   const lang = ['en', 'es', 'he'].includes(params.get('lang')) ? params.get('lang') : 'en';
   const embedded = params.get('embedded') === '1';
   const inline = params.get('inline') === '1';
+  const directCharacter = initialMode === 'character' && params.get('direct') === '1';
   const archetypeParam = params.get('archetype') || '';
-  const charParam = params.get('char') || '';
+  const charParam = directCharacter ? canonicalAtlasCharacter(params.get('char') || '') : (params.get('char') || '');
   const actorName = params.get('actorName') || '';
   const mefareshParam = params.get('mefaresh') || '';
   const parshaParam = params.get('parsha') ? Number(params.get('parsha')) : null;
 
-  const identity={initialMode,lang,embedded,inline,archetypeParam,charParam,actorName,mefareshParam,parshaParam};
+  const identity={initialMode,lang,embedded,inline,directCharacter,archetypeParam,charParam,actorName,mefareshParam,parshaParam};
   // Member selection is local within one route; navigating to a different person's
   // URL must start from that person's data before any old shelf can be displayed.
   return <DialogueRoute key={JSON.stringify(Object.values(identity))} {...identity} onDismiss={onDismiss}/>;
 }
 
-function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charParam,actorName,mefareshParam,parshaParam,onDismiss}){
+function DialogueRoute({initialMode,lang,embedded,inline,directCharacter,archetypeParam,charParam,actorName,mefareshParam,parshaParam,onDismiss}){
   const auth=useAuth();
   const studyAccountId=auth.authChecked&&!auth.isLoadingAuth&&auth.isAuthenticated&&typeof auth.user?.id==='string'?auth.user.id:null;
   const navigate = useNavigate();
@@ -63,7 +65,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
   const [selectedMefareshId, setSelectedMefareshId] = useState(mefareshParam);
   const [activeParshaId, setActiveParshaId] = useState(parshaParam);
   const [stage, setStage] = useState(
-    inline && initialMode === 'character'
+    (inline || directCharacter) && initialMode === 'character'
       ? 'chat'
       : initialMode === 'beit-midrash' && !mefareshParam
         ? 'hall'
@@ -99,9 +101,9 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
     }
     return resolveCharacter(catalog, {
       archetypeId: archetypeParam,
-      characterId: selectedCharId, actorName, inline,
+      characterId: selectedCharId, actorName, inline, strictEntry:directCharacter,
     });
-  }, [catalog, initialMode, selectedMefareshId, archetypeParam, selectedCharId, actorName, inline]);
+  }, [catalog, initialMode, selectedMefareshId, archetypeParam, selectedCharId, actorName, inline, directCharacter]);
 
   // The legacy shared catalogue does not load this new asset. Only the actual,
   // explicitly selected individual Adam's chat entry may ask for it; other
@@ -272,7 +274,7 @@ function DialogueRoute({initialMode,lang,embedded,inline,archetypeParam,charPara
 
   const t = DIALOGUE_COPY[lang] || DIALOGUE_COPY.en;
 
-  if (loadError || (inline && catalog && !activeFigure)) {
+  if (loadError || ((inline || directCharacter) && catalog && !activeFigure)) {
     return (
       <div className="okd-root okd-center" lang={lang} dir={lang === 'he' ? 'rtl' : 'ltr'}>
         <p className="text-sm text-amber-200">{loadError || ({en:'No chat profile found for this character.', es:'No se encontró el perfil de este personaje.', he:'לא נמצא פרופיל לדמות זו.'})[lang]}</p>
