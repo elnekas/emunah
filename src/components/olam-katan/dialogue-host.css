@@ -15,6 +15,13 @@
 }
 :host .okd-root { height: 100%; min-height: 0; }
 :host(.ok-dialogue-surface) .okd-chat-header { padding-right: 56px; flex-wrap: wrap; }
+:host(.ok-dialogue-surface[data-dialogue-mode="character"]) .okd-root[dir="rtl"] .okd-chat-header { padding-right:18px; padding-left:56px; }
+:host(.ok-dialogue-surface[data-dialogue-mode="character"]) .okd-root { height:100%;min-height:0; }
+:host(.ok-dialogue-surface[data-dialogue-mode="character"]) .okd-chat-input-bar { flex:none; }
+:host(.ok-dialogue-surface[data-dialogue-mode="character"]) .okd-grounding-drawer { max-height:30cqh;overflow:auto; }
+.okd-full-members {flex:none;display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:4px 18px 8px;border-bottom:1px solid rgba(244,185,56,.22)}
+.okd-full-members .okd-btn-chip {min-height:38px}
+.okd-full-members .okd-btn-chip[aria-pressed=true] {color:#f7d37c;border-color:#f7d37c}
 :host .okd-root-inline {
   --chat-ink: var(--ink);
   --chat-muted: var(--muted);

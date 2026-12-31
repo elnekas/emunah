@@ -4,6 +4,8 @@ import { Send, Loader2, ArrowLeft, BookOpen, ChevronDown, ChevronUp, Sparkles } 
 import { base44 } from '@/api/base44Client';
 import { Image } from '@/components/ui/image';
 import LedgerSources from '@/components/olam-katan/LedgerSources';
+import DialogueVoice from '@/components/olam-katan/DialogueVoice';
+import { voiceEligible, sameVoiceMessage, storedVoiceReply } from '@/lib/olam-voice-reply.mjs';
 import {
   selectLedgerSources, wrapLedgerCitationTurn, annotateLedgerMessages, offeredLedgerIds,
 } from '@/lib/olam-katan-ledger-citations';
@@ -331,6 +333,9 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const bookCount=useMemo(()=>new Set((extended||[]).map(row=>row.corpusBook)).size,[extended]);
   const scrollRef = useRef(null);
   const busyRef = useRef(false);
+  const voiceRef = useRef(null);
+  const [voiceSnapshot, setVoiceSnapshot] = useState(null);
+  const [voiceOpen, setVoiceOpen] = useState(false);
   const sentFirstRef = useRef(false);
 
   const lastQuestion = useRef('');
@@ -375,9 +380,42 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
   const lastMessage = messages[messages.length - 1];
   const awaitingReply = !error && (sending || lastMessage?.role === 'user');
 
+  // Speak only the rendered, visible assistant bubble. The adjacent citation
+  // drawer, source IDs, role instructions and user prompts are not speech input.
+  const voiceAnswer = !sending && !error && voiceEligible(lastMessage)
+    && sameVoiceMessage(voiceSnapshot,lastMessage);
+  useEffect(() => {
+    if (!voiceOpen || sending || error || voiceAnswer || !voiceEligible(lastMessage) || !conversation?.id) return;
+    let active=true, timer, attempt=0;
+    // addMessage may finish before its response is delivered over the socket.
+    // Verify the visible response against the same stored turn when voice is
+    // open. The quiet interval throttles reads; it is not a completion signal.
+    const delays=[750,1200,2500];
+    const check=async()=>{
+      try {
+        const disk=await base44.agents.getConversation(conversation.id);
+        if(!active)return;
+        const confirmed=storedVoiceReply(messages,disk?.messages);
+        if(confirmed){setVoiceSnapshot(confirmed);return;}
+      } catch { /* Optional audio must never change the regular chat. */ }
+      if(active && ++attempt<delays.length)timer=setTimeout(check,delays[attempt]);
+    };
+    timer=setTimeout(check,delays[0]);
+    return ()=>{active=false;clearTimeout(timer);};
+  },[voiceOpen,sending,error,voiceAnswer,lastMessage,conversation?.id,messages]);
+  const readVoiceAnswer = () => {
+    if (!voiceAnswer) return '';
+    const body = scrollRef.current?.querySelector('[data-okd-voice-answer="latest"]');
+    return body?.innerText?.trim() || '';
+  };
+  const appendVoiceDraft = (words) => setInput(existing =>
+    existing.trim() ? existing.trimEnd() + ' ' + words : words);
+
   const sendText = async (rawText) => {
     const clean = rawText.trim();
     if (!clean || busyRef.current) return;
+    voiceRef.current?.stop();
+    setVoiceSnapshot(null);
     busyRef.current = true;
     setSending(true);
     setError(null);
@@ -645,6 +683,10 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
 
       const updated = await base44.agents.getConversation(conv.id);
       if (Array.isArray(updated?.messages)) {
+        const rows = updated.messages;
+        const lastUser = rows.filter(m => m.role === 'user').at(-1);
+        const lastRow = rows.at(-1);
+        setVoiceSnapshot(lastUser?.content === payloadContent && voiceEligible(lastRow) ? lastRow : null);
         setMessages(updated.messages);
       }
     } catch (e) {
@@ -741,6 +783,14 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         </header>
       )}
 
+      {!inline && members.length > 0 && onSelectMember && (
+        <nav className="okd-full-members" aria-label={lang==='es'?'Elegir personaje':lang==='he'?'בחירת דמות':'Choose character'}>
+          {members.map(m => (
+            <button key={m.id} type="button" aria-pressed={m.id===figure.id}
+              className="okd-btn-chip" onClick={() => onSelectMember(m.id)}>{m.name}</button>
+          ))}
+        </nav>
+      )}
       {showGrounding && (
         <div className="okd-grounding-drawer">
           {mode === 'mefaresh' ? (
@@ -814,7 +864,7 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
                   <p>{display}</p>
                 ) : (
                   <>
-                    <div className="okd-markdown">
+                    <div className="okd-markdown" data-okd-voice-answer={msg.role === 'assistant' && idx === visibleMessages.length - 1 && voiceAnswer ? 'latest' : undefined}>
                       <ReactMarkdown>{display}</ReactMarkdown>
                     </div>
                      {isRamchal && <small className="okd-ramchal-provenance">{ramchalBadge(msg.ledgerSources,lang)}</small>}
@@ -846,6 +896,9 @@ export default function DialogueChat({ mode, figure, parsha, lang = 'en', inline
         )}
       </div>
 
+      <DialogueVoice lang={lang} speakerId={figure.id} controllerRef={voiceRef} onOpenChange={setVoiceOpen}
+        appendDraft={appendVoiceDraft} readReply={readVoiceAnswer}
+        replyReady={!!voiceAnswer} disabled={sending} signedIn={!!studyAccountId} conversationId={conversation?.id} messageId={voiceAnswer?lastMessage?.id:null} replyVersion={voiceAnswer?voiceSnapshot?.content:null} />
       <div className="okd-chat-input-bar">
         <textarea
           value={input}

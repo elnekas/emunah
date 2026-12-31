@@ -31,13 +31,18 @@ export function loadDialogueCatalog() {
   return catalogPromise;
 }
 
-export function resolveCharacter(catalog, { archetypeId, characterId, actorName, inline }) {
+// Names used by illustrated cast labels, not alternate personas.
+const atlasCharacterNames = {'Yaakov → Yisrael':'yaakov','Esav (Tohu Fire)':'esav','Yosef (Yesod)':'yosef','Yehudah (Malchut)':'yehudah','Amalek (Safek)':'amalek','Bilam (Ayin Ra’ah)':'bilam','Yehoshua (Moon / Hod)':'yehoshua'};
+export function canonicalAtlasCharacter(value) {
+  return Object.hasOwn(atlasCharacterNames,value) ? atlasCharacterNames[value] : value;
+}
+export function resolveCharacter(catalog, { archetypeId, characterId, actorName, inline, strictEntry = false }) {
   if (!catalog) return null;
   if (characterId) {
     const exact = catalog.characters.find(
       (c) => c.id === characterId || c.name.toLowerCase() === String(characterId).toLowerCase()
     ) || (actorName && catalog.characters.find(c => c.name.toLowerCase() === actorName.toLowerCase()));
-    if (exact) {
+    if (exact && (!strictEntry || !archetypeId || exact.archetypeId === archetypeId)) {
       const arch = catalog.archetypes.find((a) => a.id === exact.archetypeId);
       return {
         ...exact,
@@ -49,6 +54,10 @@ export function resolveCharacter(catalog, { archetypeId, characterId, actorName,
   if (archetypeId) {
     const arch = catalog.archetypes.find((a) => a.id === archetypeId);
     if (arch) {
+      // A direct atlas link with unknown named actor or an object must not
+      // silently become a different person or an invented group dialogue.
+      const groupLabel=x=>String(x||'').toLowerCase().replace(/[&/]/g,' ').replace(/\s+/g,' ').trim();
+      if (strictEntry && (!arch.members.length || (characterId && ![arch.name,arch.id].some(x=>groupLabel(x)===groupLabel(characterId))))) return null;
       if (arch.members.length === 1) {
         const single = catalog.characters.find((c) => c.id === arch.members[0].id);
         if (single) return { ...single, members: arch.members, isIndividual: true };
@@ -56,7 +65,7 @@ export function resolveCharacter(catalog, { archetypeId, characterId, actorName,
       return { ...arch, archetypeId: arch.id, isIndividual: false };
     }
   }
-  const fallback = !inline && catalog.characters[0];
+  const fallback = !inline && !strictEntry && catalog.characters[0];
   return fallback ? { ...fallback, members: [], isIndividual: true } : null;
 }
 

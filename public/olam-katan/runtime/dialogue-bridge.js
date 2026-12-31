@@ -59,21 +59,45 @@
   const chat = overlay.querySelector('ok-dialogue');
   const closeBtn = overlay.querySelector('.ok-dialogue-close');
   let launcher;
-
+  let inertBefore=[];
+  const isOpen=()=>!overlay.classList.contains('hidden');
+  function captureBackground(){
+    inertBefore=[...document.body.children].filter(x=>x!==overlay&&!['SCRIPT','STYLE','LINK'].includes(x.tagName)).map(x=>[x,x.inert]);
+    inertBefore.forEach(([x])=>{x.inert=true;});
+  }
+  function updateViewport(){
+    const v=window.visualViewport;
+    if(v){
+      overlay.style.setProperty('--dialogue-height',v.height+'px');
+      overlay.style.setProperty('--dialogue-top',v.offsetTop+'px');
+    }
+  }
   function closeDialogue() {
+    if(!isOpen())return;
     overlay.classList.add('hidden');
     delete chat.dataset.query;
-    launcher?.focus({ preventScroll: true });
+    delete overlay.dataset.dialogueMode;
+    delete chat.dataset.dialogueMode;
+    inertBefore.forEach(([x,prior])=>{x.inert=prior;});
+    inertBefore=[];
+    if(launcher?.isConnected)launcher.focus({ preventScroll: true });
+    launcher=null;
   }
 
-  function openDialogue(params) {
-    launcher = document.activeElement;
+  function openDialogue(params,origin) {
+    // The illustrated Reader can replace world markup while loading.
+    if(!overlay.isConnected)document.body.append(overlay);
+    if(!isOpen()){launcher=origin||document.activeElement;captureBackground();}
     const query = new URLSearchParams({ lang: currentLang() });
     for (const [key, value] of Object.entries(params)) {
       if (value) query.set(key, value);
     }
     chat.dataset.query = query.toString();
-    overlay.setAttribute('aria-label', labels().olamKicker);
+    overlay.dataset.dialogueMode = params.mode==='character'?'character':'beit-midrash';
+    chat.dataset.dialogueMode = overlay.dataset.dialogueMode;
+    overlay.setAttribute('aria-label', params.mode==='character'?labels().charKicker:labels().olamKicker);
+    closeBtn.setAttribute('aria-label',({en:'Close conversation',es:'Cerrar conversación',he:'סגירת השיחה'})[currentLang()]);
+    updateViewport();
     overlay.classList.remove('hidden');
     closeBtn.focus({ preventScroll: true });
   }
@@ -83,11 +107,23 @@
     if (e.target === overlay) closeDialogue();
   });
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !overlay.classList.contains('hidden')) {
+    if (e.key === 'Escape' && isOpen()) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
       closeDialogue();
     }
+  },true);
+  overlay.addEventListener('keydown', e=>{
+    // Keep world shortcuts and arrow-navigation from stealing modal input.
+    e.stopPropagation();
   });
+  window.visualViewport?.addEventListener('resize',()=>{if(isOpen())updateViewport();});
+  window.visualViewport?.addEventListener('scroll',()=>{if(isOpen())updateViewport();});
   chat.addEventListener('ok-dialogue-close', closeDialogue);
+  window.addEventListener('ok:open-character-dialogue', ({detail}) => {
+    if (!detail?.params || !detail.launcher?.isConnected) return;
+    openDialogue({...detail.params,mode:'character',direct:'1'},detail.launcher);
+  });
 
   window.addEventListener('ok:character-entered', ({detail}) => {
     if (detail?.parshaId) activeParshaId = detail.parshaId;
@@ -99,7 +135,7 @@
   corePill.type = 'button';
   corePill.className = 'hidden';
   corePill.addEventListener('click', () => {
-    openDialogue({ mode: 'beit-midrash', parsha: activeParshaId });
+    openDialogue({ mode: 'beit-midrash', parsha: activeParshaId },corePill);
   });
   document.getElementById('cosmos-bar')?.append(corePill);
 

@@ -1,6 +1,28 @@
 let portion = '';
 let focus;
+const label = name => {
+  const l=document.documentElement.lang;
+  return name ? (l==='es'?'Hablar con '+name:l==='he'?'שיחה עם '+name:'Chat with '+name)
+    : (l==='es'?'Conversar':l==='he'?'שיחה':'Chat');
+};
+function configure(button,query,name=''){
+  button.dataset.query=query;
+  button.textContent=label(name);
+  button.setAttribute('aria-haspopup','dialog');
+  button.dataset.noLocalize='';
+}
+function launch(button){
+  if(!button?.dataset.query)return;
+  const params=new URLSearchParams(button.dataset.query);
+  params.delete('inline');
+  params.set('direct','1');
+  params.set('mode','character');
+  params.set('lang',document.documentElement.lang);
+  window.dispatchEvent(new CustomEvent('ok:open-character-dialogue',{detail:{params:Object.fromEntries(params),launcher:button}}));
+}
 
+// Character Insights are an invitation, not an automatically mounted chat.
+// The shared full-screen dialogue host opens only after an explicit click.
 export function showCharacter(key, name = '', reader = null) {
   const host = reader || document.getElementById('inspector-panel');
   if (!host) return;
@@ -19,27 +41,25 @@ export function showCharacter(key, name = '', reader = null) {
   focus = {key, name, reader};
   if (!panel) {
     panel = document.createElement('section');
-    panel.className = 'ok-inline-chat-panel';
+    // Retain the old marker only for world/profile layout coordination.
+    panel.className = 'ok-inline-chat-panel ok-character-chat-card';
     panel.dataset.noLocalize = '';
-    const chat = document.createElement('ok-dialogue');
-    chat.className = 'ok-inline-chat-surface';
-    chat.setAttribute('role', 'region');
-    panel.append(chat);
+    const button = document.createElement('button');
+    button.type='button';button.className='ok-chat-cta-btn ok-character-chat-btn';
+    button.addEventListener('click',()=>launch(button));
+    panel.append(button);
     if (reader) {
       const anchor = host.querySelector(':scope > ok-profile-recordings') || host.querySelector(':scope > header');
       if (anchor) anchor.after(panel); else host.append(panel);
     } else host.append(panel);
   }
-  const chat = panel.querySelector('ok-dialogue');
-  const params = new URLSearchParams({inline:'1', mode:'character', lang:document.documentElement.lang, char:kind === 'actor' ? id : name});
+  const button=panel.querySelector('button');
+  if(!button)return;
+  const params = new URLSearchParams({direct:'1', mode:'character', lang:document.documentElement.lang, char:kind === 'actor' ? id : reader?'':name});
   if (kind === 'group') params.set('archetype', id);
   if (kind === 'actor' && name) params.set('actorName', name);
   if (portion) params.set('parsha', portion);
-  const query = params.toString();
-  if (chat.dataset.query !== query) {
-    chat.setAttribute('aria-label', `Character chat: ${name || id}`);
-    chat.dataset.query = query;
-  }
+  configure(button,params.toString(),name);
   if (!reader) host.scrollTop = 0;
 }
 
@@ -59,20 +79,22 @@ function schedule(detail) {
   });
 }
 window.addEventListener('ok:selection', event => schedule(event.detail));
-document.addEventListener('ok-dialogue-close', ({target}) => {
-  if (target.id === 'focused-character-chat') document.getElementById('btn-back-to-story')?.click();
-  else target.closest('.ok-inline-chat-panel')?.remove();
-});
+
+// The 3D runtime already assigns data-query to this focused host. It is now a
+// button and does not instantiate or start a dialogue before the visitor taps.
+const focused=document.getElementById('focused-character-chat');
+function updateFocused(){
+  if(!focused?.dataset.query)return;
+  focused.textContent=label(document.getElementById('arch-ins-title')?.textContent||'');
+  focused.setAttribute('aria-haspopup','dialog');
+}
+focused?.addEventListener('click',()=>launch(focused));
+if(focused)new MutationObserver(updateFocused).observe(focused,{attributeFilter:['data-query']});
+window.addEventListener('ok:character-entered',updateFocused);
 let lang = document.documentElement.lang;
 new MutationObserver(() => {
   if (lang === document.documentElement.lang) return;
   lang = document.documentElement.lang;
-  const chat = document.getElementById('focused-character-chat');
-  if (chat?.dataset.query) {
-    const params = new URLSearchParams(chat.dataset.query);
-    params.set('lang', lang);
-    chat.dataset.query = params.toString();
-  }
-  if (!scheduled && focus && !focus.reader) schedule(focus);
+  updateFocused();
+  if (!scheduled && focus && (!focus.reader || focus.reader.isConnected)) schedule(focus);
 }).observe(document.documentElement, {attributeFilter:['lang']});
-
