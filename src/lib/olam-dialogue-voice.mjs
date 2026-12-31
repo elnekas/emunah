@@ -23,7 +23,7 @@ function matchingLocalVoices(voices,lang) {
   if(!target)return [];
   const matching=new Map();
   for(const v of Array.from(voices||[])) {
-    if(v && v.localService===true && base(v.lang)===base(target))matching.set(keyOf(v),v);
+    if(v && v.localService===true && base(v.lang)===base(target) && !matching.has(keyOf(v)))matching.set(keyOf(v),v);
   }
   return [...matching.values()].sort((a,b)=>Number(exactLocale(b,target))-Number(exactLocale(a,target)) || sortVoices(a,b));
 }

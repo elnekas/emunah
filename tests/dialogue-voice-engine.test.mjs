@@ -78,3 +78,44 @@ test('document hide or page exit aborts active voice and never restarts it',()=>
  z.doc.visibilityState='visible';z.doc.dispatchEvent(new Event('visibilitychange'));assert.equal(z.mics.length,1);z.api.speak('test');
  z.host.dispatchEvent(new Event('pagehide'));assert.equal(z.cancels(),1);assert.ok(!z.states.at(-1).speaking);assert.equal(z.timers.size,0);
 });
+
+test('picker enumerates only real same-language local voices including alternate dialects, without changing Auto',()=>{
+ const usa=v('US'), uk=v('UK','en-GB'), remote=v('Cloud','en-US',false), es=v('Spanish','es-MX'), opts=[];
+ const z=setup({voices:[uk,usa,{...usa},remote,es],options:{onVoiceOptions:x=>opts.push(x)}});
+ assert.deepEqual(opts.at(-1).options.map(x=>x.name),['US','UK']);
+ assert.equal(opts.at(-1).selectedId,'');assert.equal(opts.at(-1).activeName,'US');
+ const id=opts.at(-1).options.find(x=>x.name==='UK').id;
+ assert.equal(z.api.selectVoice(JSON.stringify(['Cloud','Cloud','en-US'])),false);
+ assert.equal(z.api.selectVoice(id),true);assert.equal(opts.at(-1).selectedId,id);assert.equal(z.utterances.length,0);
+ assert.equal(z.api.setRate(1.2),true);assert.equal(opts.at(-1).rate,1.2);
+ assert.equal(z.api.setRate(99),false);assert.equal(z.api.setRate(NaN),false);
+ assert.equal(z.api.preview(),true);assert.equal(z.mics.length,0);assert.deepEqual(z.draft,[]);
+ const sample=z.utterances[0];assert.match(sample.text,/Take a moment/);assert.equal(sample.voice,uk);assert.equal(sample.rate,1.2);assert.equal(sample.pitch,1);
+ assert.equal(z.api.selectVoice(''),false);assert.equal(z.api.setRate(1),false);sample.onend();
+ assert.equal(z.api.resetVoice(),true);assert.equal(opts.at(-1).rate,1);assert.equal(opts.at(-1).selectedId,'');assert.equal(opts.at(-1).activeName,'US');
+ assert.equal(z.api.speak('The actual reply'),true);assert.equal(z.utterances.at(-1).text,'The actual reply');assert.equal(z.utterances.at(-1).voice,usa);
+});
+test('preferences survive an empty inventory on reopen, resolve on enumeration and fall back safely after deletion',()=>{
+ const es=v('Pablo','es-MX'), es2=v('Jorge','es-ES'), remote=v('Cloud','es-MX',false), opts=[];
+ const remembered=JSON.stringify(['Jorge','Jorge','es-ES']);
+ const z=setup({lang:'es',voices:[],options:{onVoiceOptions:x=>opts.push(x),preference:{id:remembered,rate:1.15}}});
+ assert.equal(opts.at(-1).preferredId,remembered);assert.equal(opts.at(-1).selectedId,'');assert.equal(z.api.preview(),false);
+ z.syn.voices=[es,es2,remote];z.syn.dispatchEvent(new Event('voiceschanged'));assert.equal(opts.at(-1).selectedId,remembered);
+ z.api.preview();let i=0;while(i<z.utterances.length)z.utterances[i++].onend();
+ assert.match(z.utterances[0].text,/Hola/);assert.equal(z.utterances[0].voice,es2);
+ z.syn.voices=[es,remote,v('Wrong','en-US')];z.syn.dispatchEvent(new Event('voiceschanged'));
+ assert.equal(opts.at(-1).selectedId,'');assert.equal(opts.at(-1).preferredId,'');assert.equal(z.notices.at(-1),'voiceChanged');
+ assert.ok(z.api.speak('Respuesta'));assert.equal(z.utterances.at(-1).voice,es);
+});
+test('no voice except remote or other language cannot be previewed; losing chosen local voice mid-reply does not fall through',()=>{
+ const h=v('David','he-IL'), opts=[];
+ const z=setup({lang:'he',voices:[v('English'),v('Cloud','he-IL',false)],options:{onVoiceOptions:x=>opts.push(x)}});
+ assert.deepEqual(opts.at(-1).options,[]);assert.equal(z.api.preview(),false);assert.equal(z.utterances.length,0);assert.equal(z.notices.at(-1),'noVoice');
+ z.syn.voices.push(h);z.syn.dispatchEvent(new Event('voiceschanged'));
+ assert.ok(z.api.preview());assert.match(z.utterances[0].text,/שלום/);z.utterances[0].onend();
+ z.api.startDictation();assert.equal(z.api.preview(),false);assert.equal(z.mics[0].aborted,undefined);z.api.cancelDictation();
+ z.api.speak('hello '.repeat(120));const late=z.utterances.at(-1).onend;
+ z.syn.voices=z.syn.voices.filter(x=>x!==h);late();
+ assert.equal(z.utterances.length,2);assert.equal(z.notices.at(-1),'noVoice');assert.equal(z.states.at(-1).speaking,false);
+ assert.equal(z.timers.size,0);assert.equal(z.api.preview(),false);assert.equal(z.utterances.length,2);
+});
