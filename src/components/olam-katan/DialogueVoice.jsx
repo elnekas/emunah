@@ -17,18 +17,19 @@ const voiceLabels = {
   he: { settings:'הגדרות קול',auto:'אוטומטי',pace:'קצב דיבור',preview:'השמעת דוגמה',reset:'איפוס',refresh:'רענון קולות',voiceChanged:'הקול שנבחר אינו זמין. נעשה שימוש בקול מקומי זמין אחר.',limited:'הדפדפן מציע לכל היותר קול אחד בשפה הזו. כדי לבחור קולות נוספים עליהם להיות זמינים במכשיר.',hint:'ב-iPhone אפשר לנסות הגדרות ← נגישות ← קריאה ודיבור (תוכן מוקרא בגרסאות קודמות) ← קולות. ייתכן ש-Safari לא יציג קולות חדשים. לאחר מכן אפשר לרענן כאן.' }
 };
 const naturalLabels={
- en:{title:'Natural voice',notice:'Generate sends only this visible answer to Base44 and Google Gemini for a cost estimate and speech. Generation uses limited shared credits; actual costs may vary. Olam Katan does not save the audio.',generate:'Generate natural voice',play:'Play audio',generating:'Preparing audio…',ready:'Audio ready. Tap Play.',playing:'Playing natural voice…',error:'Natural voice unavailable or usage limit reached. You can still read or use device voice.',tooLong:'For natural voice, ask for a shorter reply (up to 700 characters), or use device voice.',choose:'Choose a natural voice',local:'Listen on device',auto:'Automatic'},
- es:{title:'Voz natural',notice:'Generar envía solo esta respuesta visible a Base44 y Google Gemini para estimar el coste y crear la voz. Usa créditos compartidos limitados; el coste real puede variar. Olam Katan no guarda el audio.',generate:'Generar voz natural',play:'Reproducir audio',generating:'Preparando audio…',ready:'Audio listo. Pulsa Reproducir.',playing:'Reproduciendo voz natural…',error:'La voz natural no está disponible o se alcanzó el límite. Puedes leer o usar la voz del dispositivo.',tooLong:'Para voz natural, pide una respuesta más breve (hasta 700 caracteres) o usa la voz del dispositivo.',choose:'Elegir voz natural',local:'Oír en el dispositivo',auto:'Automática'},
- he:{title:'קול טבעי',notice:'יצירה שולחת רק את התשובה המוצגת ל-Base44 ול-Google Gemini להערכת עלות ולהפקת קול. ההפקה משתמשת בקרדיטים משותפים מוגבלים; העלות בפועל עשויה להשתנות. עולם קטן אינו שומר את השמע.',generate:'יצירת קול טבעי',play:'השמעת שמע',generating:'מכין שמע…',ready:'השמע מוכן. לחצו להפעלה.',playing:'משמיע קול טבעי…',error:'הקול הטבעי אינו זמין או שהמכסה נוצלה. אפשר לקרוא או להשתמש בקול המכשיר.',tooLong:'לקול טבעי, בקשו תשובה קצרה יותר (עד 700 תווים), או השתמשו בקול המכשיר.',choose:'בחירת קול טבעי',local:'האזנה במכשיר',auto:'אוטומטי'}
+ en:{title:'Natural voice',notice:'Generate sends only this visible answer to Base44 and Google Gemini for a cost estimate and speech. Generation uses limited shared credits; actual costs may vary. Olam Katan does not save the audio.',generate:'Generate natural voice',play:'Play audio',generating:'Preparing audio…',ready:'Audio ready. Tap Play.',playing:'Playing natural voice…',checking:'Checking natural voice availability…',unavailable:'Natural voice is temporarily unavailable. Reopen Voice to check again, or use device voice.',error:'Natural voice unavailable or usage limit reached. You can still read or use device voice.',tooLong:'For natural voice, ask for a shorter reply (up to 700 characters), or use device voice.',choose:'Choose a natural voice',local:'Listen on device',auto:'Automatic'},
+ es:{title:'Voz natural',notice:'Generar envía solo esta respuesta visible a Base44 y Google Gemini para estimar el coste y crear la voz. Usa créditos compartidos limitados; el coste real puede variar. Olam Katan no guarda el audio.',generate:'Generar voz natural',play:'Reproducir audio',generating:'Preparando audio…',ready:'Audio listo. Pulsa Reproducir.',playing:'Reproduciendo voz natural…',checking:'Comprobando si la voz natural está disponible…',unavailable:'Voz natural no disponible por ahora. Vuelve a abrir Voz o usa la voz del dispositivo.',error:'La voz natural no está disponible o se alcanzó el límite. Puedes leer o usar la voz del dispositivo.',tooLong:'Para voz natural, pide una respuesta más breve (hasta 700 caracteres) o usa la voz del dispositivo.',choose:'Elegir voz natural',local:'Oír en el dispositivo',auto:'Automática'},
+ he:{title:'קול טבעי',notice:'יצירה שולחת רק את התשובה המוצגת ל-Base44 ול-Google Gemini להערכת עלות ולהפקת קול. ההפקה משתמשת בקרדיטים משותפים מוגבלים; העלות בפועל עשויה להשתנות. עולם קטן אינו שומר את השמע.',generate:'יצירת קול טבעי',play:'השמעת שמע',generating:'מכין שמע…',ready:'השמע מוכן. לחצו להפעלה.',playing:'משמיע קול טבעי…',checking:'בודק זמינות של קול טבעי…',unavailable:'הקול הטבעי אינו זמין כרגע. פתחו שוב את אפשרויות הקול או השתמשו בקול המכשיר.',error:'הקול הטבעי אינו זמין או שהמכסה נוצלה. אפשר לקרוא או להשתמש בקול המכשיר.',tooLong:'לקול טבעי, בקשו תשובה קצרה יותר (עד 700 תווים), או השתמשו בקול המכשיר.',choose:'בחירת קול טבעי',local:'האזנה במכשיר',auto:'אוטומטי'}
 };
 const voiceInitial={options:[],preferredId:'',selectedId:'',activeName:'',rate:1};
+const voiceHeaders=()=>({'Content-Type':'application/json',...(appParams.appId?{'X-App-Id':appParams.appId}:{}),...(appParams.functionsVersion?{'Base44-Functions-Version':appParams.functionsVersion}:{})});
 const initial = {canDictate:false,canSpeak:false,listening:false,speaking:false};
 const css = `.okdv{flex:none;padding:0 .8rem;color:inherit;font:inherit}.okdv-tools{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}.okdv button{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;padding:.3rem .65rem;font:inherit;font-size:.84rem;border:1px solid currentColor;border-radius:1rem;color:inherit;background:transparent;cursor:pointer}.okdv button[disabled]{opacity:.5;cursor:default}.okdv button:focus-visible{outline:2px solid currentColor;outline-offset:2px}.okdv button.okdv-toggle{border:0;padding-inline:.25rem}.okdv svg{width:16px;height:16px}.okdv-panel{max-block-size:min(31dvh,15rem);overflow:auto;overscroll-behavior:contain;padding:0 .15rem .4rem}.okdv p{font-size:.78rem;line-height:1.4;margin:.18rem 0 .4rem}.okdv p:empty{display:none}.okdv-settings{margin:.25rem 0 0}.okdv-settings summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.3rem;font-size:.8rem;list-style:none;width:fit-content}.okdv-settings summary::-webkit-details-marker{display:none}.okdv-settings summary::before{content:'▸';opacity:.65}.okdv-settings[open] summary::before{content:'▾'}.okdv-settings summary:focus-visible{outline:2px solid currentColor}.okdv-settings-field{display:grid;min-width:0;gap:.3rem;max-width:100%;margin:.3rem 0 .5rem;font-size:.8rem}.okdv-settings select{max-width:100%;width:100%;color:#26343b;background:#fcfaf5;border:1px solid #927f68;border-radius:.45rem;min-height:44px;font:inherit;font-size:16px;padding:0 .5rem}.okdv-settings input[type=range]{max-width:100%;width:100%;min-height:44px;accent-color:#ad8547}.okdv-settings .okdv-tools{gap:.25rem}.okdv-settings p{opacity:.86}`;
 
 // Isolated from the agent client: this component can populate a draft or read
 // a rendered answer. It has no send operation and cannot submit a chat turn.
 export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange,appendDraft,readReply,replyReady,disabled,signedIn,conversationId,messageId,replyVersion}){
-  const [naturalState,setNaturalState]=useState('idle'),[naturalChoice,setNaturalChoice]=useState('auto');
+  const [naturalState,setNaturalState]=useState('idle'),[naturalChoice,setNaturalChoice]=useState('auto'),[naturalAvailable,setNaturalAvailable]=useState(null);
   const naturalRef=useRef(null),epoch=useRef(0),hashing=useRef(false);
   const n=naturalLabels[lang]||naturalLabels.en;
   const profile=naturalChoice==='auto'?defaultNaturalProfile(speakerId):naturalChoice;
@@ -60,15 +61,20 @@ export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange
     let claimLane=()=>()=>{};
     const mediaModule='/olam-katan/stage/instinct-media.js';
     import(/* @vite-ignore */ mediaModule).then(m=>{if(active)claimLane=m.claimAudio;}).catch(()=>{});
-    const natural=createNaturalVoiceClient({host:window,claimLane:stop=>claimLane(stop),fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json',...(appParams.appId?{'X-App-Id':appParams.appId}:{}),...(appParams.functionsVersion?{'Base44-Functions-Version':appParams.functionsVersion}:{})},body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
+    const availability=new AbortController();
+    setNaturalAvailable(null);
+    if(signedIn)base44.functions.fetch('/naturalDialogueVoice',{method:'GET',headers:voiceHeaders(),signal:availability.signal})
+      .then(async r=>r.ok?(await r.json()).available===true:false)
+      .then(v=>{if(active)setNaturalAvailable(v);}).catch(()=>{if(active)setNaturalAvailable(false);});
+    const natural=createNaturalVoiceClient({host:window,claimLane:stop=>claimLane(stop),fetchVoice:(payload,signal)=>base44.functions.fetch('/naturalDialogueVoice',{method:'POST',headers:voiceHeaders(),body:JSON.stringify(payload),signal}),onState:s=>{if(active)setNaturalState(s);}});
     naturalRef.current=natural;setNaturalState('idle');
     const combined={...engine,stop(){resetNatural();engine.stop();}};
     controllerRef.current=combined;
     const hide=()=>{if(document.hidden)resetNatural();};
     const pagehide=()=>resetNatural();
     window.addEventListener('pagehide',pagehide);document.addEventListener('visibilitychange',hide);
-    return ()=>{active=false;epoch.current++;hashing.current=false;natural.dispose();naturalRef.current=null;engine.dispose();window.removeEventListener('pagehide',pagehide);document.removeEventListener('visibilitychange',hide);onOpenChange(false);if(controllerRef.current===combined)controllerRef.current=null;};
-  },[open,lang,speakerId,scope,controllerRef,onOpenChange]);
+    return ()=>{active=false;availability.abort();epoch.current++;hashing.current=false;natural.dispose();naturalRef.current=null;engine.dispose();window.removeEventListener('pagehide',pagehide);document.removeEventListener('visibilitychange',hide);onOpenChange(false);if(controllerRef.current===combined)controllerRef.current=null;};
+  },[open,lang,speakerId,scope,controllerRef,onOpenChange,signedIn]);
   const toggle=()=>{if(open)controllerRef.current?.stop();setNotice('');setOpen(v=>!v);};
   const start=()=>{resetNatural();setNotice('');controllerRef.current?.startDictation();};
   const listen=()=>{resetNatural();setNotice('');const text=readReply();if(text)controllerRef.current?.speak(text);};
@@ -78,7 +84,7 @@ export default function DialogueVoice({lang,speakerId,controllerRef,onOpenChange
   const resetVoice=()=>{setNotice('');controllerRef.current?.resetVoice();};
   const refresh=()=>{setNotice('');controllerRef.current?.refreshVoices();};
   const generateNatural=async()=>{
-    if(!signedIn||!conversationId||!messageId||!replyReady||!profile||!naturalRef.current||hashing.current||settingsDisabled)return;
+    if(!signedIn||naturalAvailable!==true||!conversationId||!messageId||!replyReady||!profile||!naturalRef.current||hashing.current||settingsDisabled)return;
     const plain=naturalVoiceProse(readReply());if(!plain){setNaturalState('error');return;}if([...plain].length>700){setNaturalState('tooLong');return;}
     const g=epoch.current,client=naturalRef.current;
     hashing.current=true;setNaturalState('generating');controllerRef.current?.cancelDictation();
