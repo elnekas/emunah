@@ -66,13 +66,17 @@ test('actual quota actor service identity + concurrent check/persist + no grant 
  globalThis.__noVoicePaidTestActorError=class extends Error{constructor(status,msg){super(msg);this.status=status;}};
  const {default:Actor}=await moduleWithStubs('base44/actors/NaturalVoiceBudget/entry.ts',[
   ["import {Actor,ActorError} from 'base44:runtime/actors';","const Actor=globalThis.__noVoicePaidTestActorBase,ActorError=globalThis.__noVoicePaidTestActorError;"],
-  ["'../../shared/naturalVoiceBudget.ts'","'"+file('base44/shared/naturalVoiceBudget.ts').href+"'"]
+  ["'../../shared/naturalVoiceBudget.ts'","'"+file('base44/shared/naturalVoiceBudget.ts').href+"'"],
+  ["'../../shared/naturalVoicePolicy.ts'","'"+file('base44/shared/naturalVoicePolicy.ts').href+"'"]
  ]);
  const a=await arg(),b=await arg({nonceHash:await sha256('nonce2'),replyHash:await sha256('reply2')});
  const actor=new Actor();await actor.handleStart();
+ assert.equal((await actor.status({},{identity:{type:'service'}})).available,true);
+ await assert.rejects(actor.status({},{identity:{type:'authenticated'}}),{status:403});
  await assert.rejects(actor.reserve(a,{identity:{type:'authenticated',userId:'any'}}),{status:403});
  const x=await Promise.all([actor.reserve(a,{identity:{type:'service'}}),actor.reserve(b,{identity:{type:'service'}})]);
  assert.equal(x.filter(r=>r.ok).length,1);assert.equal(calls,1);assert.equal(stored.active.leaseId,a.leaseId);
+ assert.equal((await actor.status({},{identity:{type:'service'}})).available,false);
  const reopened=new Actor();await reopened.handleStart();assert.equal((await reopened.reserve(b,{identity:{type:'service'}})).reason,'voice_busy');
  assert((await reopened.settle({leaseId:a.leaseId,kind:'charged',units:1500},{identity:{type:'service'}})).ok);
  assert.equal(stored.spent,1500);
@@ -96,7 +100,7 @@ test('actual request handler mocked through user-only SDK and fake gateway: veri
    auth:{me:async()=>opts.anon?null:{id:user}},
    agents:{getConversation:async()=>{reads++;phases.push('verify');const c=conversation();if(opts.other)c.created_by_id='wrong';if(opts.changed&&reads>1)c.messages[1].content='different';return c;}},
    asServiceRole:{
-    actors:{NaturalVoiceBudget:room=>{assert.equal(room,p.room);return {reserve:async(a)=>{phases.push('reserve');let v=reserveNaturalBudget(budget,a,1000);if(v.ok)budget=v.state;return {ok:v.ok,reason:v.reason}},settle:async(a)=>{phases.push('settle:'+a.kind);let v=settleNaturalBudget(budget,a);if(v.ok)budget=v.state;return {ok:v.ok}}}}},
+    actors:{NaturalVoiceBudget:room=>{assert.equal(room,p.room);return {status:async()=>({available:!opts.unavailable}),reserve:async(a)=>{phases.push('reserve');let v=reserveNaturalBudget(budget,a,1000);if(v.ok)budget=v.state;return {ok:v.ok,reason:v.reason}},settle:async(a)=>{phases.push('settle:'+a.kind);let v=settleNaturalBudget(budget,a);if(v.ok)budget=v.state;return {ok:v.ok}}}}},
     aiGateway:{connection:()=>({baseURL:'https://fake.invalid',token:'synthetic',headers:{}})}
    }
   });
@@ -111,7 +115,11 @@ test('actual request handler mocked through user-only SDK and fake gateway: veri
  };
  const invoke=body=>handler(new Request('https://fake.invalid/functions/naturalDialogueVoice',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}));
  try{
-  let x=setup(),res=await invoke(r);
+  let x=setup(),status=await handler(new Request('https://fake.invalid/functions/naturalDialogueVoice'));
+  assert.deepEqual(await status.json(),{available:true});assert.equal(x.paid,0);assert.equal(x.calls.length,0);
+  x=setup({anon:true});status=await handler(new Request('https://fake.invalid/functions/naturalDialogueVoice'));assert.equal(status.status,401);assert.equal(x.calls.length,0);
+  x=setup({unavailable:true});status=await handler(new Request('https://fake.invalid/functions/naturalDialogueVoice'));assert.deepEqual(await status.json(),{available:false});assert.equal(x.calls.length,0);
+  x=setup();let res=await invoke(r);
   assert.equal(res.status,200);assert.equal(res.headers.get('content-type'),'audio/wav');assert.match(res.headers.get('cache-control'),/no-store/);
   assert(isWav(new Uint8Array(await res.arrayBuffer())));assert.equal(x.budget.spent,1420);
   assert.deepEqual(x.phases,['verify','reserve','estimate','verify','paid','settle:charged']);
