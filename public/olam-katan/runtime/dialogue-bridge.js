@@ -77,6 +77,7 @@
     overlay.classList.add('hidden');
     delete chat.dataset.query;
     delete overlay.dataset.dialogueMode;
+    delete chat.dataset.dialogueMode;
     inertBefore.forEach(([x,prior])=>{x.inert=prior;});
     inertBefore=[];
     if(launcher?.isConnected)launcher.focus({ preventScroll: true });
@@ -91,6 +92,7 @@
     }
     chat.dataset.query = query.toString();
     overlay.dataset.dialogueMode = params.mode==='character'?'character':'beit-midrash';
+    chat.dataset.dialogueMode = overlay.dataset.dialogueMode;
     overlay.setAttribute('aria-label', params.mode==='character'?labels().charKicker:labels().olamKicker);
     closeBtn.setAttribute('aria-label',({en:'Close conversation',es:'Cerrar conversación',he:'סגירת השיחה'})[currentLang()]);
     updateViewport();
@@ -118,7 +120,7 @@
   chat.addEventListener('ok-dialogue-close', closeDialogue);
   window.addEventListener('ok:open-character-dialogue', ({detail}) => {
     if (!detail?.params || !detail.launcher?.isConnected) return;
-    openDialogue({...detail.params,mode:'character',direct:'1',parsha:detail.params.parsha||activeParshaId},detail.launcher);
+    openDialogue({...detail.params,mode:'character',direct:'1'},detail.launcher);
   });
 
   window.addEventListener('ok:character-entered', ({detail}) => {
