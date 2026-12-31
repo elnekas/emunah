@@ -73,7 +73,7 @@ export default async function(req){
   try{e=JSON.parse(new TextDecoder().decode(await boundedBytes(estimate.body,16384,estimate.headers.get('content-length'))));}
   catch{await settle('halt_before_generation');return fail('budget_paused',503);}
   const estimated=parseCreditUnits(e?.usage?.base44_credits);
-  if(estimated===null||estimated>p.maxEstimateUnits||estimated*4>p.reserveUnits){
+  if(e?.dry_run!==true||e.model!==p.model||estimated===null||estimated>p.maxEstimateUnits||estimated*4>p.reserveUnits){
     await settle('halt_before_generation');return fail('budget_paused',503);
   }
   // Re-read exactly this person's stored assistant reply after metering, just
